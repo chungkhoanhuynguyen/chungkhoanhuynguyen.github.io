@@ -6956,15 +6956,18 @@ try{(function(){const st=document.createElement('style');st.textContent=`@media 
 #quest{max-height:calc(100vh - 175px)!important;overflow-y:auto!important}
 }`;document.head.appendChild(st)})()}catch(e){}
 /* ===== GỘP XUYÊN CỤM TRONG THÀNH (28/11): sau khi từng cụm đã gộp riêng, các mảnh đứng yên cùng chất liệu trong thành (nhà, sạp, đèn, bậc…) được gộp tiếp theo 4 góc thành → mỗi chất liệu tối đa 4 lần vẽ thay vì mỗi cụm 1 lần. Chỉ gộp vật đứng yên ít nhất 8 giây. Tắt bằng ?nogop ===== */
-try{(function(){/* 28/11: đo thử chỉ bớt ~10 lần vẽ mà dễ để lại vật cũ khi game dời/ẩn đồ → tạm tắt, bật bằng ?gx */if(!/[?&]gx/.test(location.search)||/nogop/.test(location.search))return;const snap=new WeakMap(),done=new WeakSet();let made=0,hid=0;
+try{(function(){/* 29/11: bật lại — gộp theo "dáng" chất liệu (cùng màu/ảnh) thay vì từng bản sao chất liệu, và tự gỡ nếu game dời/ẩn cụm gốc; đo lại 29/11: 708 mảnh → 48 nhưng tổng tam giác tăng ~90k (mất cắt khuất từng mảnh), lần vẽ gần như không giảm → vẫn tắt, bật bằng ?gx */if(!/[?&]gx/.test(location.search)||/nogop/.test(location.search))return;const snap=new WeakMap(),done=new WeakSet(),MG=[];let made=0,hid=0;
+ const msig=m=>[m.type,m.color&&m.color.getHex(),m.map&&m.map.uuid,m.normalMap&&m.normalMap.uuid,m.emissive&&m.emissive.getHex(),m.emissiveMap&&m.emissiveMap.uuid,m.roughness,m.metalness,m.side,m.vertexColors?1:0,m.flatShading?1:0,m.fog?1:0,m.opacity].join('|');
+ const psig=o=>{let v=1;for(let q=o.parent;q;q=q.parent)if(!q.visible)v=0;if(!o.parent)v=-1;const e=o.matrixWorld.elements;return v+':'+e[12].toFixed(2)+','+e[13].toFixed(2)+','+e[14].toFixed(2)};
+ function check(){for(let i=MG.length-1;i>=0;i--){const g=MG[i];if(g.use.every((o,j)=>psig(o)===g.s[j]))continue;scene.remove(g.one);g.one.geometry.dispose();g.use.forEach(o=>{done.delete(o);snap.delete(o);if(o.parent)o.visible=true;hid--});MG.splice(i,1);made--}}
  function roots(){const S=new Set();try{(typeof ents!=='undefined'?ents:[]).forEach(e=>{if(e&&e.c&&e.c.g)S.add(e.c.g)})}catch(e){}try{if(hero&&hero.c)S.add(hero.c.g)}catch(e){}return S}
  function sig(o){const e=o.matrixWorld.elements;return e[12].toFixed(2)+','+e[13].toFixed(2)+','+e[14].toFixed(2)+','+e[0].toFixed(3)+','+e[2].toFixed(3)+(o.visible?1:0)}
  function okMesh(o,R){if(!o.isMesh||o.isSkinnedMesh||o.isInstancedMesh||done.has(o)||!o.visible||o.userData.gx)return false;if(o.name&&/^(gop_thanh|bai_luyen|cay_hoa)/.test(o.name))return false;const m=o.material;if(!m||Array.isArray(m)||m.transparent||m.alphaTest>0||m.isShaderMaterial||m.isMeshBasicMaterial)return false;const g=o.geometry;if(!g||!g.attributes.position||g.morphAttributes.position||g.attributes.position.count>20000)return false;
   let q=o;while(q){if(!q.visible)return false;if(R.has(q))return false;if(q.layers&&q.layers.mask===(1<<29))return false;q=q.parent}return true}
  let base=null;/* chỉ gộp những mảnh có sẵn khi dựng thành (lúc đầu), không đụng đồ rơi, xác, vật sinh ra sau */
- function scan(){try{const R=roots(),C=CITY+6,L=[];scene.updateMatrixWorld();if(!base){base=new WeakSet();scene.traverse(o=>{if(o.isMesh)base.add(o)})}
+ function scan(){try{const R=roots(),C=CITY+6,L=[];scene.updateMatrixWorld();check();if(!base){base=new WeakSet();scene.traverse(o=>{if(o.isMesh)base.add(o)})}
   scene.traverse(o=>{if(!base.has(o)||!okMesh(o,R))return;const e=o.matrixWorld.elements;if(Math.abs(e[12])>C||Math.abs(e[14])>C)return;const s=sig(o),p=snap.get(o);if(!p){snap.set(o,[s,performance.now()]);return}if(p[0]!==s){snap.set(o,[s,performance.now()]);return}if(performance.now()-p[1]<8000)return;L.push(o)});
-  const by=new Map();L.forEach(o=>{const g=o.geometry,e=o.matrixWorld.elements,qd=(e[12]>0?1:0)+(e[14]>0?2:0);const k=o.material.uuid+'|'+Object.keys(g.attributes).sort().join(',')+'|'+(g.index?1:0)+'|'+qd;if(!by.has(k))by.set(k,[]);by.get(k).push(o)});
+  const by=new Map();L.forEach(o=>{const g=o.geometry,e=o.matrixWorld.elements,qd=(e[12]>0?1:0)+(e[14]>0?2:0);const k=msig(o.material)+'|'+Object.keys(g.attributes).sort().join(',')+'|'+(g.index?1:0)+'|'+qd;if(!by.has(k))by.set(k,[]);by.get(k).push(o)});
   by.forEach(list=>{if(list.length<2)return;const idx=!!list[0].geometry.index;let nv=0,ni=0;const use=[];for(const o of list){const c=o.geometry.attributes.position.count;if(nv+c>150000)break;nv+=c;ni+=idx?o.geometry.index.count:0;use.push(o)}if(use.length<2)return;
    const names=Object.keys(use[0].geometry.attributes),A={};names.forEach(n=>A[n]=new Float32Array(nv*use[0].geometry.attributes[n].itemSize));const IX=idx?(nv>65535?new Uint32Array(ni):new Uint16Array(ni)):null;
    let vo=0,io=0;const N=new THREE.Matrix3(),v=new THREE.Vector3();
@@ -6976,9 +6979,9 @@ try{(function(){/* 28/11: đo thử chỉ bớt ~10 lần vẽ mà dễ để l�
     vo+=c}
    const NG=new THREE.BufferGeometry();names.forEach(n=>NG.setAttribute(n,new THREE.BufferAttribute(A[n],use[0].geometry.attributes[n].itemSize)));if(idx)NG.setIndex(new THREE.BufferAttribute(IX,1));NG.computeBoundingSphere();
    const one=new THREE.Mesh(NG,use[0].material);one.name='gop_xuyen';one.userData.gx=1;one.castShadow=use.some(o=>o.castShadow);one.receiveShadow=use.some(o=>o.receiveShadow);one.matrixAutoUpdate=false;scene.add(one);made++;
-   use.forEach(o=>{done.add(o);o.visible=false;hid++})});
+   use.forEach(o=>{done.add(o);o.visible=false;hid++});MG.push({one,use,s:use.map(psig)})});
   window.__gx=[made,hid]}catch(e){console.warn('gx',e)}}
- setTimeout(scan,9000);setTimeout(scan,18000);setInterval(scan,30000);
+ setTimeout(scan,9000);setTimeout(scan,18000);setInterval(scan,30000);setInterval(()=>{try{scene.updateMatrixWorld();check()}catch(e){}},2000);
 })()}catch(e){}
 
 /* ===== ÁNH SÁNG ĐỒ RƠI + PHI KIẾM RỰC RỠ + PHÁP BẢO SÁNG (28/11): (1) cột sáng đồ rơi là dải sáng mềm luôn quay mặt về camera (trước 2 tấm chéo nhau trông như ống vuông mờ), chân cột có quầng sáng tỏa; (2) ngự kiếm: kiếm to gấp rưỡi, lưỡi rực sáng, vệt sáng dài kéo sau đuôi, gió lướt, bay nhanh x1.8; (3) pháp bảo lơ lửng có hào quang thở nhịp + hạt sáng xoay quanh ===== */
