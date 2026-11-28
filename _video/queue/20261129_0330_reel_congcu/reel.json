@@ -1,0 +1,182 @@
+[
+ {
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "tags": [],
+  "kieu": "cong_cu",
+  "key": "CC1_TRAMA",
+  "tieu_de": "Tra 1 mã cổ phiếu trong 10 giây: lời hay lỗ, nợ vay, dòng tiền",
+  "hook": [
+   "TRA 1 MÃ",
+   "TRONG 10 GIÂY"
+  ],
+  "nhan": "CÔNG CỤ MIỄN PHÍ · SỐ 1",
+  "short_caption": "Gõ mã cổ phiếu, trang hiện ngay giá, 3 dòng báo cáo tài chính hay giấu rủi ro và lợi nhuận 12 quý. Miễn phí trên chungkhoanhuynguyen.com.",
+  "canh": [
+   {
+    "chu_to": "ĐANG CẦM MÃ NÀO?",
+    "loi": "Anh chị đang cầm một mã cổ phiếu mà không biết công ty đó đang lời hay lỗ? Có một trang miễn phí trả lời trong mười giây.",
+    "loi_doc": "Anh chị đang cầm một mã cổ phiếu mà không biết công ty đó đang lời hay lỗ? Có một trang miễn phí trả lời trong mười giây.",
+    "anh": [],
+    "hinh": "c1_trang.jpg"
+   },
+   {
+    "chu_to": "GÕ MÃ · RA GIÁ",
+    "loi": "Gõ mã vào, ví dụ HPG. Trang hiện ngay giá phiên gần nhất, thay đổi một tuần và một năm.",
+    "loi_doc": "Gõ mã vào, ví dụ Hòa Phát. Trang hiện ngay giá phiên gần nhất, thay đổi một tuần và một năm.",
+    "anh": [],
+    "hinh": "c1_gia.jpg"
+   },
+   {
+    "chu_to": "SOI 3 DÒNG BCTC",
+    "loi": "Phần đáng giá nhất: soi ba dòng báo cáo tài chính hay giấu rủi ro. Lỗ lũy kế, lãi vay, dòng tiền kinh doanh. Đèn xanh là ổn, đèn đỏ là phải hỏi lại.",
+    "loi_doc": "Phần đáng giá nhất: soi ba dòng báo cáo tài chính hay giấu rủi ro. Lỗ lũy kế, lãi vay, dòng tiền kinh doanh. Đèn xanh là ổn, đèn đỏ là phải hỏi lại.",
+    "anh": [],
+    "hinh": "c1_soi3.jpg"
+   },
+   {
+    "chu_to": "12 QUÝ LỢI NHUẬN",
+    "loi": "Kéo xuống là P/E, P/B, ROE so với trung vị thị trường, và biểu đồ lợi nhuận mười hai quý gần nhất.",
+    "loi_doc": "Kéo xuống là P E, P B, R O E so với trung vị thị trường, và biểu đồ lợi nhuận mười hai quý gần nhất.",
+    "anh": [],
+    "hinh": "c1_chiso.jpg"
+   }
+  ],
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ CẦM MÃ NÀO?",
+   "loi": "Anh chị đang cầm mã nào? Ghi mã đó dưới bình luận, em soi giúp ba dòng báo cáo tài chính.",
+   "loi_doc": "Anh chị đang cầm mã nào? Ghi mã đó dưới bình luận, em soi giúp ba dòng báo cáo tài chính.",
+   "anh": [],
+   "hinh": "c1_soi3.jpg"
+  },
+  "keo_web": {
+   "chu_to": "CHUNGKHOANHUYNGUYEN.COM",
+   "loi": "Trang tra mã nằm ở mục Mã cổ phiếu trên chungkhoanhuynguyen.com, hơn bốn trăm mã, cập nhật mỗi tuần.",
+   "loi_doc": "Trang tra mã nằm ở mục Mã cổ phiếu trên chứng khoán Huy Nguyễn chấm com, hơn bốn trăm mã, cập nhật mỗi tuần.",
+   "anh": [],
+   "hinh": "c1_trang.jpg"
+  }
+ },
+ {
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "tags": [],
+  "kieu": "cong_cu",
+  "key": "CC2_DINHGIA",
+  "tieu_de": "Mã của bạn đắt hay rẻ? Bảng P/E, P/B, ROE 40 cổ phiếu lớn miễn phí",
+  "hook": [
+   "MÃ BẠN CẦM",
+   "ĐẮT HAY RẺ?"
+  ],
+  "nhan": "CÔNG CỤ MIỄN PHÍ · SỐ 2",
+  "short_caption": "Bảng định giá 40 cổ phiếu vốn hóa lớn: giá, P/E, P/B, ROE, kèm trung vị thị trường để so. Miễn phí trên chungkhoanhuynguyen.com.",
+  "canh": [
+   {
+    "chu_to": "ĐẮT HAY RẺ?",
+    "loi": "Mã anh chị đang cầm, đắt hay rẻ so với cả thị trường? Có một bảng miễn phí để so trong một phút.",
+    "loi_doc": "Mã anh chị đang cầm, đắt hay rẻ so với cả thị trường? Có một bảng miễn phí để so trong một phút.",
+    "anh": [],
+    "hinh": "c2_trang.jpg"
+   },
+   {
+    "chu_to": "TRUNG VỊ THỊ TRƯỜNG",
+    "loi": "Đầu trang có mức trung vị thị trường: P/E 10,2 lần, P/B 1,17 lần, ROE 13%. Đây là thước để so.",
+    "loi_doc": "Đầu trang có mức trung vị thị trường: P E mười phẩy hai lần, P B một phẩy mười bảy lần, R O E mười ba phần trăm. Đây là thước để so.",
+    "anh": [],
+    "hinh": "c2_trungvi.jpg"
+   },
+   {
+    "chu_to": "40 MÃ LỚN",
+    "loi": "Bên dưới là 40 mã vốn hóa lớn nhất, đủ giá, P/E, P/B và ROE trên cùng một bảng.",
+    "loi_doc": "Bên dưới là bốn mươi mã vốn hóa lớn nhất, đủ giá, P E, P B và R O E trên cùng một bảng.",
+    "anh": [],
+    "hinh": "c2_bang.jpg"
+   },
+   {
+    "chu_to": "BẤM VÀO MÃ",
+    "loi": "Thấy mã nào lệch hẳn trung vị, bấm vào là ra trang chi tiết, kèm báo cáo tài chính để xem vì sao.",
+    "loi_doc": "Thấy mã nào lệch hẳn trung vị, bấm vào là ra trang chi tiết, kèm báo cáo tài chính để xem vì sao.",
+    "anh": [],
+    "hinh": "c2_hpg.jpg"
+   }
+  ],
+  "cau_hoi": {
+   "chu_to": "P/E THẤP = RẺ?",
+   "loi": "P/E thấp có chắc là rẻ không, hay lợi nhuận sắp đi xuống? Anh chị nghĩ sao?",
+   "loi_doc": "P E thấp có chắc là rẻ không, hay lợi nhuận sắp đi xuống? Anh chị nghĩ sao?",
+   "anh": [],
+   "hinh": "c2_bang.jpg"
+  },
+  "keo_web": {
+   "chu_to": "CHUNGKHOANHUYNGUYEN.COM",
+   "loi": "Bảng định giá cập nhật mỗi tuần trên chungkhoanhuynguyen.com, mục Định giá cổ phiếu.",
+   "loi_doc": "Bảng định giá cập nhật mỗi tuần trên chứng khoán Huy Nguyễn chấm com, mục Định giá cổ phiếu.",
+   "anh": [],
+   "hinh": "c2_trang.jpg"
+  }
+ },
+ {
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "tags": [],
+  "kieu": "cong_cu",
+  "key": "CC3_VANG",
+  "tieu_de": "Vàng SJC đắt hơn thế giới bao nhiêu? Trang tự tính 4 lần mỗi ngày",
+  "hook": [
+   "VÀNG SJC ĐẮT",
+   "HƠN 21 TRIỆU"
+  ],
+  "nhan": "CÔNG CỤ MIỄN PHÍ · SỐ 3",
+  "short_caption": "Sáng 28/11/2026: SJC bán ra 136 triệu/lượng, thế giới quy đổi 114,22 triệu, chênh 21,78 triệu (19,1%). Trang tự cập nhật 4 lần mỗi ngày làm việc trên chungkhoanhuynguyen.com.",
+  "canh": [
+   {
+    "chu_to": "ĐẮT HƠN BAO NHIÊU?",
+    "loi": "Mua một lượng vàng miếng SJC, anh chị đang trả cao hơn giá thế giới bao nhiêu? Có một trang tự tính sẵn.",
+    "loi_doc": "Mua một lượng vàng miếng SJC, anh chị đang trả cao hơn giá thế giới bao nhiêu? Có một trang tự tính sẵn.",
+    "anh": [],
+    "hinh": "c3_trang.jpg"
+   },
+   {
+    "chu_to": "CHÊNH 21,78 TRIỆU",
+    "loi": "Sáng 28/11, SJC bán ra 136 triệu một lượng, thế giới quy đổi chỉ 114,22 triệu. Chênh 21,78 triệu, tức 19,1%.",
+    "loi_doc": "Sáng hai mươi tám tháng mười một, S J C bán ra một trăm ba mươi sáu triệu một lượng, thế giới quy đổi chỉ một trăm mười bốn phẩy hai hai triệu. Chênh hai mươi mốt phẩy bảy tám triệu, tức mười chín phẩy một phần trăm.",
+    "anh": [],
+    "hinh": "c3_chenh.jpg"
+   },
+   {
+    "chu_to": "MUA XONG BÁN NGAY",
+    "loi": "Còn mua vào chỉ 131 triệu. Mua một lượng xong bán lại ngay là mất 5 triệu.",
+    "loi_doc": "Còn mua vào chỉ một trăm ba mươi mốt triệu. Mua một lượng xong bán lại ngay là mất năm triệu.",
+    "anh": [],
+    "hinh": "c3_muaban.jpg"
+   },
+   {
+    "chu_to": "CHÊNH RỘNG HAY HẸP",
+    "loi": "Trang tự cập nhật bốn lần mỗi ngày làm việc, có lịch sử để anh chị thấy khoảng chênh đang rộng ra hay hẹp lại.",
+    "loi_doc": "Trang tự cập nhật bốn lần mỗi ngày làm việc, có lịch sử để anh chị thấy khoảng chênh đang rộng ra hay hẹp lại.",
+    "anh": [],
+    "hinh": "c3_lichsu.jpg"
+   }
+  ],
+  "cau_hoi": {
+   "chu_to": "CHÊNH 21 TRIỆU…",
+   "loi": "Chênh hơn 21 triệu một lượng, anh chị còn mua vàng miếng, hay chuyển sang kênh khác?",
+   "loi_doc": "Chênh hơn hai mươi mốt triệu một lượng, anh chị còn mua vàng miếng, hay chuyển sang kênh khác?",
+   "anh": [],
+   "hinh": "c3_chenh.jpg"
+  },
+  "keo_web": {
+   "chu_to": "CHUNGKHOANHUYNGUYEN.COM",
+   "loi": "Trang giá vàng SJC và chênh lệch nằm trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Trang giá vàng S J C và chênh lệch nằm trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "hinh": "c3_trang.jpg"
+  }
+ }
+]
