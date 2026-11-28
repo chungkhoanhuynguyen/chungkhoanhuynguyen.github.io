@@ -1,0 +1,1 @@
+RV2811MM | 1:9 2:9 3:9 4:9 5:9 6:9 7:9 8:9 9:9 10:9 | đã soát V2 (NV1 29/11 00:50: QC ĐẠT văn phong, 73s, -10,8 LUFS; Gemini báo 'ô trống' 12–20s là khung số đang đếm/hiện dần – xem khung1/khung2 đủ số; câu kết có '?')
