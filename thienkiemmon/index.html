@@ -1168,8 +1168,8 @@ function refreshTL(){if(typeof hero!=='undefined'&&hero){const m=heroMax();if(he
  const sA=$('s3');if(sA){sA.style.right='22px';sA.style.bottom='18px'}
  const inv=$('inv');if(inv)inv.innerHTML=`<div><b>💎 ${TU.stone}</b> linh thạch</div>`+Object.keys(NH).filter(k=>k!=='ma').map(k=>`<span style="color:${NH[k].c}">${NH[k].n} ${TU.mat[k]}</span>`).join('')+(TU.tong?`<div style="color:${NH[TU.tong].c}">${TONG[TU.tong].n} · ${NH[TU.tong].n}</div>`:'<div>Chưa gia nhập tông môn</div>');
  $('xp').querySelector('i').style.transform=`scaleX(${Math.min(1,TU.xp/needXp())})`;saveTL()}
-const XPM=1,DRM=1;function catchUp(){try{const tops=ents.filter(e=>e.team==='bot').map(e=>botL(e)).sort((a,b)=>b-a).slice(0,10);if(!tops.length)return 1;const avg=tops.reduce((a,b)=>a+b,0)/tops.length,me=lvOf(TU.realm,TU.realm?TU.tang:TU.lv);return Math.min(1.5,Math.max(1,1+(avg-me)/200))}catch(e){return 1}}
-function gainXp(n){{const L0=lvOf(TU.realm,TU.realm?TU.tang:TU.lv);n*=L0<30?1.6:L0<60?1.25:1}n*=XPM*catchUp()*1/* 28/11: bí cảnh tu vi bình thường (trước x10) */*(1+(typeof eqOpt==='function'?eqOpt('xp')/100:0))*(typeof BUFF!=='undefined'&&BUFF.xp>performance.now()/1000?1.5:1);if(TU.realm>0&&TU.tang>=10){TU.xp=Math.min(TU.xp+n,needXp());refreshTL();return}TU.xp+=n;let up=false;
+const XPM=1,DRM=1;function catchUp(){try{const tops=ents.filter(e=>e.team==='bot').map(e=>botL(e)).sort((a,b)=>b-a).slice(0,10);if(!tops.length)return 1;const avg=tops.reduce((a,b)=>a+b,0)/tops.length,me=lvOf(TU.realm,TU.realm?TU.tang:TU.lv);const r=Math.min(1.5,Math.max(1,1+(avg-me)/200));return isFinite(r)?r:1}catch(e){return 1}}/* 28/11: 1 tu sĩ ảo lỗi cấp (NaN) từng làm mọi tu vi thành NaN */
+function gainXp(n){/* 28/11: chống tu vi hỏng (NaN) làm thanh tu vi đứng im mãi */n=+n;if(!isFinite(n)||n<0)n=0;if(!isFinite(TU.xp)||TU.xp<0)TU.xp=0;{const L0=lvOf(TU.realm,TU.realm?TU.tang:TU.lv);n*=L0<30?1.6:L0<60?1.25:1}n*=XPM*catchUp()*1/* 28/11: bí cảnh tu vi bình thường (trước x10) */*(1+(typeof eqOpt==='function'?(+eqOpt('xp')||0)/100:0))*(typeof BUFF!=='undefined'&&BUFF.xp>performance.now()/1000?1.5:1);if(TU.realm>0&&TU.tang>=10){TU.xp=Math.min(TU.xp+n,needXp());refreshTL();return}TU.xp+=n;let up=false;
  while(TU.xp>=needXp()){if(TU.realm===0){if(TU.lv>=10){TU.xp=needXp();break}TU.xp-=needXp();TU.lv++;up=true;if(TU.lv===10)chat('Đã đạt cấp 10! Về <b>Đại Quảng Trường</b>, mỗi góc có <b>Sứ Giả</b> của một tông môn để bái nhập (chi nhánh mỗi tông cũng có Sứ Giả).','s')}
   else{if(TU.tang>=10){TU.xp=needXp();chat(`${REALMS[TU.realm]} tầng 10 viên mãn! Gặp <b>Đột Phá Lão Tổ</b> ở quảng trường hoặc <b>Trưởng Lão</b> ở chi nhánh tông môn để đột phá.`,'s');break}TU.xp-=needXp();TU.tang++;up=true}}
  if(up){hero.max=heroMax();hero.hp=hero.max;$('lvup').textContent=realmText();$('lvup').style.opacity=1;setTimeout(()=>$('lvup').style.opacity=0,1400);burst(tmp.copy(hero.c.g.position).setY(hero.c.g.position.y+1),60,0xffd060,10);ring(hero.c.g.position,0xffd060,6,1);sfx('magic')}
@@ -3625,7 +3625,7 @@ try{(function(){
  setTimeout(()=>{try{const pb=$('pkbar');if(!pb||$('dhb'))return;const bt=document.createElement('button');bt.id='dhb';bt.title='Danh hiệu';bt.innerHTML='<svg viewBox="0 0 24 24"><path d="M12 2l3 5 5 1-3.5 4 1 6-5.5-3-5.5 3 1-6L4 8l5-1z"/><path d="M8 20h8"/></svg>';bt.onclick=()=>dhPanel();const ref=$('skb');pb.insertBefore(bt,ref?ref.nextSibling:null)}catch(e){}},1500);
  /* cộng chỉ số */
  const _hm=heroMax;heroMax=function(){return Math.round(_hm()*(1+b('hp')/100))};
- const _gx=gainXp;gainXp=function(n){return _gx(n*(1+b('xp')/100))};
+ const _gx=gainXp;gainXp=function(n){return _gx(n*(1+(+b('xp')||0)/100))};
  const _hit=hit;hit=function(att,e,dmg,crit){if(att===hero&&e!==hero){dmg*=1+b('atk')/100;if(!crit&&b('crit')&&Math.random()<b('crit')/100*2.5){crit=true;dmg*=1.5}}if(e===hero&&att!==hero)dmg*=1-b('def')/100;return _hit(att,e,dmg,crit)};
  /* đếm thành tựu: rương bí cảnh, hạ địch chiến trường */
  const _bh=bfHit;bfHit=function(c,r,dmg){const k0=BF.kills;const n=_bh(c,r,dmg);if(BF.kills>k0)TU.bfk=(TU.bfk||0)+(BF.kills-k0);return n};
@@ -4617,7 +4617,7 @@ try{(function(){
  const NEED=lv=>400*lv*lv,MAXM=lv=>10+lv*8,DK=lv=>300+lv*100;
  const bonus=()=>G.n?G.lv*1.5:0;window.__guildBonus=bonus;
  /* cộng công/tu vi theo cấp bang */
- const _ea=eqAtk;eqAtk=function(){return _ea()+Math.round(bonus())};const _gx=gainXp;gainXp=function(n){return _gx(n*(1+bonus()/100))};
+ const _ea=eqAtk;eqAtk=function(){return _ea()+Math.round(bonus())};const _gx=gainXp;gainXp=function(n){return _gx(n*(1+(+bonus()||0)/100))};
  function gpts(n){if(!G.n)return;G.xp+=n;let up=false;while(G.xp>=NEED(G.lv)&&G.lv<10){G.xp-=NEED(G.lv);G.lv++;up=true}if(up){banner('🏯 Bang '+esc(G.n)+' lên cấp '+G.lv,'+'+bonus().toFixed(1)+'% công & tu vi · '+MAXM(G.lv)+' chỗ');sfx('magic');announce(`Bang <b>${esc(G.n)}</b> đã lên <b>cấp ${G.lv}</b>!`)}save()}
  const today=()=>vnNow().day;
  function dq(){if(G.day!==today()){G.day=today();G.dk=0;G.done=0;save()}}
@@ -5174,7 +5174,7 @@ try{(function(){window.__PET2=1;
  const cur=()=>{const d=D();return d.L[d.a]||null};
  const mul=p=>p?1+(p.s-1)*.04:1;
  const sum=k=>{const p=cur();if(!p)return 0;return p.b.reduce((a,[kk,v])=>a+(kk===k?v:0),0)*mul(p)};window.__petStat=sum;
- const _ea=eqAtk;eqAtk=function(){return _ea()+Math.round(sum('atk'))};const _ed=eqDef;eqDef=function(){return _ed()+Math.round(sum('def'))};const _gx=gainXp;gainXp=function(n){return _gx(n*(1+sum('xp')/100))};
+ const _ea=eqAtk;eqAtk=function(){return _ea()+Math.round(sum('atk'))};const _ed=eqDef;eqDef=function(){return _ed()+Math.round(sum('def'))};const _gx=gainXp;gainXp=function(n){return _gx(n*(1+(+sum('xp')||0)/100))};
  /* ---------- mô hình ---------- */
  const M=(c,o)=>new T.MeshStandardMaterial(Object.assign({color:c,roughness:.55},o||{}));
  const SG=new T.SphereGeometry(1,14,10);
@@ -5830,7 +5830,7 @@ try{(function(){
  const st=document.createElement('style');st.textContent='#atkb{display:none!important}#atb.big{position:fixed!important;right:96px;bottom:22px;z-index:8;width:66px;height:66px;border-radius:50%!important;border:2px solid #d9a441!important;background:radial-gradient(circle,#6a2a10,#2a1006)!important;color:#ffe9b0!important;display:flex!important;flex-direction:column;align-items:center;justify-content:center;padding:0!important;font:700 12px "Noto Serif",serif}#atb.big svg{width:24px;height:24px;stroke:#ffe9b0}#atb.big .lbt{display:block!important;position:static!important;font-size:11px;line-height:1.1;margin-top:1px}#atb.big.on{box-shadow:0 0 14px #5fffd0;border-color:#5fffd0!important}body.creating #atb.big{display:none!important}@media (pointer:coarse),(max-height:500px){#atb.big{width:72px;height:72px;right:100px;bottom:18px}}';document.head.appendChild(st);
   /* tổ đội train: mỗi đồng đội còn sống đứng gần (≤60 bước) +10% tu vi khi đánh quái, tối đa +40% */
  window.__ptBonus=()=>{try{if(typeof PARTY==='undefined'||!PARTY||!PARTY.length)return 0;const hp=heroPos();return Math.min(4,PARTY.filter(e=>e&&!e.dead&&e!==hero&&e.c&&Math.hypot(e.c.g.position.x-hp.x,e.c.g.position.z-hp.z)<60).length)*10}catch(e){return 0}};
- const _gxp=gainXp;gainXp=function(n){const b=window.__ptBonus();return _gxp(b?n*(1+b/100):n)};
+ const _gxp=gainXp;gainXp=function(n){const b=+window.__ptBonus()||0;return _gxp(b?n*(1+b/100):n)};
  setInterval(()=>{try{const h=document.querySelector('#ptbar');if(!h)return;let t=h.querySelector('.ptxp');const b=window.__ptBonus();if(!t){t=document.createElement('div');t.className='ptxp';t.style.cssText='font:700 11px "Noto Serif",serif;color:#9fffb0;padding:1px 4px';h.insertBefore(t,h.firstChild.nextSibling)}t.textContent=b?'Tổ đội +'+b+'% tu vi':''}catch(e){}},2000);
  /* 26/11 tối: anh Huy muốn nút Tự luyện để lại trên thanh công cụ như cũ (to ở góc che ô chiêu) */
  window.addEventListener('click',e=>{const b=e.target&&e.target.closest&&e.target.closest('[data-brag]');if(b&&window.__lastCard&&window.__brag){e.stopPropagation();e.preventDefault();window.__brag(window.__lastCard)}},true);
