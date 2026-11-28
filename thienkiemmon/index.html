@@ -7013,6 +7013,59 @@ try{(function(){const R=LITE?130:220,ORIG=new WeakMap(),M=new THREE.Matrix4(),P=
  setInterval(tick,400);
 })()}catch(e){}
 
+/* ===== NHIỆM VỤ TỰ ĐỘNG + DẪN ĐƯỜNG (28/11): bấm 1 lần là tự làm — chính tuyến (tự tới nơi, gặp NPC, diệt quái, hạ boss, sang bước sau), săn yêu thú và hằng ngày (tự ra bãi luyện, xong tự về thành, tắt tự luyện). Sứ Giả Thánh Địa ở quảng trường dẫn đường tới chi nhánh tông môn để bái sư. Nút Bí Cảnh / Chiến Trường: về thành, chạy tới sứ giả rồi mới vào ===== */
+try{(function(){
+ const AQ={on:null,dst:null,cb:null,t0:0,pause:0};window.__aq=AQ;
+ const atOff=()=>{try{if(window.__atrain&&__atrain.S&&__atrain.S.on)__atrain.set(false,true)}catch(e){}};
+ const atOn=()=>{try{if(window.__atrain&&!(__atrain.S&&__atrain.S.on))__atrain.set(true)}catch(e){}};
+ const man=()=>(typeof joy!=='undefined'&&(Math.abs(joy.x||0)>.25||Math.abs(joy.y||0)>.25))||(typeof keys!=='undefined'&&['KeyW','KeyA','KeyS','KeyD','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].some(k=>keys[k]));
+ const npcByName=n=>NPCS.find(q=>q.name===n);
+ function goTo(x,z,cb,msg){atOff();const hp=heroPos();AQ.dst=[x,z];AQ.cb=cb||null;const d=Math.hypot(x-hp.x,z-hp.z),tgtCity=Math.max(Math.abs(x),Math.abs(z))<CITY;
+  if(d>220||(tgtCity&&!inCity(hp)&&d>60)){try{boom(hp.clone().setY(hp.y+1),40,[.6,1.6,2.4],6,.6,.6,-2);sfx('magic')}catch(e){}
+   if(tgtCity){hp.set(0,H(0,14),14)}else{const L=Math.hypot(x,z)||1,bx=x-x/L*9,bz=z-z/L*9;hp.set(bx,H(bx,bz)+.2,bz)}try{P.v.set(0,0,0)}catch(e){}}
+  setTimeout(()=>{try{P.route=routeTo(heroPos(),x,z);P.dest=null;P.auto=null}catch(e){}},150);if(msg)chat(msg,'s')}
+ function arrived(r){if(!AQ.dst)return false;const hp=heroPos();return Math.hypot(hp.x-AQ.dst[0],hp.z-AQ.dst[1])<(r||4)}
+ function stop(m){AQ.on=null;AQ.dst=null;AQ.cb=null;try{P.route=null;P.dest=null;P.auto=null}catch(e){}if(m)chat(m,'s')}
+ function home(m){atOff();goTo(0,10,()=>{if(m)chat(m,'s')})}
+ /* vòng chạy chung */
+ setInterval(()=>{try{if(creating||hero.dead)return;if(man()){AQ.pause=performance.now()+4000}
+  if(AQ.dst&&AQ.cb&&arrived()){const f=AQ.cb;AQ.cb=null;AQ.dst=null;try{P.route=null}catch(e){}f();return}
+  if(AQ.dst&&performance.now()>AQ.pause&&!(P.route&&P.route.length)&&!arrived(6)){P.route=routeTo(heroPos(),AQ.dst[0],AQ.dst[1])}
+  if(AQ.on==='sq')sqTick();else if(AQ.on==='hunt')huntTick()}catch(e){console.warn('aq',e)}},700);
+ /* ---- chính tuyến ---- */
+ let lastI=-1,lastStep=0;
+ function sqTick(){if(!window.__sqx)return;const s=__sqx.cur();if(!s){stop('📜 Chính tuyến đã xong hết.');return}const i=__sqx.idx();if(i!==lastI){lastI=i;lastStep=performance.now();AQ.dst=null;AQ.cb=null}
+  if(AQ.dst)return;/* đang chạy tới */
+  const p=__sqx.where();
+  if(s.t==='talk'){const n=npcByName(s.npc);if(!n){stop();return}goTo(n.pos[0],n.pos[1],()=>{try{npcAct('sqtalk')}catch(e){}chat('📜 Đã gặp '+esc(s.npc)+'.','s')},'📜 Tự đi gặp <b>'+esc(s.npc)+'</b>…');return}
+  if((s.t==='goto'||s.t==='boss')&&p){const hp=heroPos();if(Math.hypot(hp.x-p[0],hp.z-p[1])>14){goTo(p[0],p[1],()=>{},'📜 Tự tới nơi: '+esc(s.goal));return}
+   if(s.t==='boss'){atOff();let best=null,bd=1e9;for(const e of ents){if(e.team!=='enemy'||e.dead)continue;const d=e.c.g.position.distanceTo(hp);if(d<45&&d<bd){bd=d;best=e}}if(best){P.auto=best;try{if(typeof AUTO!=='undefined'&&!AUTO.on)toggleAuto()}catch(e){}}}return}
+  if(s.t==='kill'){atOn();return}
+  /* điều kiện (bái tông, đột phá, bí cảnh…): dẫn tới nơi rồi dừng để người chơi tự quyết */
+  if(/Tông|Sứ Giả|bái/i.test(s.goal)&&!TU.tong){const n=NPCS.find(q=>q.id==='su'&&/Thánh Địa/.test(q.title||''));if(n){goTo(n.pos[0],n.pos[1],()=>{try{npcPanel(n)}catch(e){}},'📜 Tới gặp Sứ Giả Thánh Địa để chọn tông môn…')}AQ.on=null;return}
+  if(/Bí Cảnh/i.test(s.goal)){const n=npcByName('Bí Cảnh Sứ');if(n)goTo(n.pos[0],n.pos[1],()=>{try{npcPanel(n)}catch(e){}},'📜 Tới Bí Cảnh Sứ…');AQ.on=null;return}
+  if(myL()<(window.__sqNeed?__sqNeed():1)||/cấp|tầng|đột phá/i.test(s.goal)){atOn();return}
+  stop('📜 Bước này cần tự làm: '+esc(s.goal))}
+ const myL=()=>lvOf(TU.realm,TU.realm?TU.tang:TU.lv);
+ setTimeout(function hk(){const b=document.getElementById('sqb');if(!b||!window.__sqx)return setTimeout(hk,1500);
+  b.onclick=()=>{if(AQ.on==='sq'){stop('📜 Đã dừng tự làm chính tuyến.');atOff();return}AQ.on='sq';lastI=-1;chat('📜 <b>Tự làm chính tuyến</b> — chạm dòng chính tuyến lần nữa để dừng, chạm cần gạt để tạm điều khiển.','s')};b.title='Chạm để tự làm chính tuyến, chạm lại để dừng'},3000);
+ /* ---- săn yêu thú ---- */
+ let hunt10=false;
+ function huntTick(){const q=document.getElementById('qt');const t=q?q.textContent:'';const m=/(\d+)\s*\/\s*10/.exec(t);atOn();if(m&&+m[1]>=10&&!hunt10){hunt10=true;AQ.on=null;home('🏹 Săn yêu thú xong — đã về thành, tắt tự luyện. Phần thưởng đã nhận.')}}
+ setTimeout(function hq(){const q=document.getElementById('qt');if(!q)return setTimeout(hq,1500);q.style.cursor='pointer';q.style.pointerEvents='auto';q.title='Chạm để tự săn yêu thú';q.addEventListener('click',()=>{if(AQ.on==='hunt'){AQ.on=null;atOff();chat('Đã dừng tự săn yêu thú.','s');return}hunt10=false;AQ.on='hunt';chat('🏹 <b>Tự săn yêu thú</b> — tự ra bãi hợp cấp, đủ 10 con sẽ tự về thành.','s')})},3000);
+ /* ---- hằng ngày: xong thì về thành, tắt tự luyện ---- */
+ let dqWas=false;setInterval(()=>{try{const R=window.__dq;if(!R)return;if(dqWas&&!R.on){home('📅 Nhiệm vụ hằng ngày xong — đã về thành, tắt tự luyện.')}dqWas=!!R.on}catch(e){}},1000);
+ /* ---- Sứ Giả Thánh Địa ở quảng trường dẫn đường tới chi nhánh ---- */
+ const _np=npcPanel;npcPanel=function(n){try{if(n&&n.id==='su'&&/Thánh Địa/.test(n.title||'')&&!TU.tong){const br=NPCS.find(q=>q.id==='su'&&q.tong===n.tong&&/Chi Nhánh/.test(q.title||''));if(br){const P2=$('npcp');P2.style.display='block';P2.dataset.src='npc';const k=n.tong;
+   P2.innerHTML='<b>'+esc(n.name)+'</b><p><b style="color:'+NH[k].c+'">'+esc(TONG[k].n)+'</b> — hệ '+esc(NH[k].n)+'. Muốn bái nhập bổn tông, ngươi phải tới <b>chi nhánh '+esc(TONG[k].n)+'</b> trong thành gặp Sứ Giả và Trưởng Lão xin gia nhập.</p><button data-x="aqlead" data-k="'+k+'">➜ Dẫn ta tới chi nhánh '+esc(TONG[k].n)+'</button><button data-x="close">Đóng</button>';return}}}catch(e){}return _np.apply(this,arguments)};
+ const _na=npcAct;npcAct=function(x,k){if(x==='aqlead'){const br=NPCS.find(q=>q.id==='su'&&q.tong===k&&/Chi Nhánh/.test(q.title||''));$('npcp').style.display='none';if(br)goTo(br.pos[0],br.pos[1],()=>{try{npcPanel(br)}catch(e){}},'Tự chạy tới chi nhánh '+esc(TONG[k].n)+'…');return}return _na.apply(this,arguments)};
+ /* ---- Bí Cảnh / Chiến Trường: về thành, chạy tới sứ giả ---- */
+ let bfNpc=null;setTimeout(()=>{try{const x=-20,z=-6;const n={id:'bfsu',name:'Sứ Giả Chiến Trường',title:'Chiến Trường Tiên Ma',pos:[x,z]};const e=spawn('npc',x,z,{robe:0x3a0a14,trim:0xffd36b,sash:0xffd36b,weapon:'saber',name:n.name,title:n.title,hp:1,col:'#ffd36b',spd:0});n.e=e;e.face=Math.atan2(-x,-z);NPCS.push(n);bfNpc=n;try{loadModel('e').then(()=>dressBot(e,'g'))}catch(_){}}catch(err){console.warn('bfsu',err)}},2200);
+ const _np2=npcPanel;npcPanel=function(n){if(n&&n.id==='bfsu'){try{if(typeof bfOpen==='function'&&bfOpen())return bfChoose()}catch(e){}const P2=$('npcp');P2.style.display='block';P2.innerHTML='<b>Sứ Giả Chiến Trường</b><p>Chiến Trường Tiên Ma mở lúc <b>20:00</b> mỗi tối, kéo dài 30 phút. Tới giờ hãy quay lại gặp ta để chọn phe.</p><button data-x="close">Đóng</button>';return}return _np2.apply(this,arguments)};
+ setInterval(()=>{try{const b=document.getElementById('bcbtn');if(b&&!b.__aq){b.__aq=1;b.onclick=()=>{const n=npcByName('Bí Cảnh Sứ');if(!n||Math.hypot(heroPos().x-n.pos[0],heroPos().z-n.pos[1])<6)return enterBC();goTo(n.pos[0],n.pos[1],()=>enterBC(),'✦ Về thành, chạy tới Bí Cảnh Sứ…')}}
+  const f=document.getElementById('bfbtn');if(f&&!f.__aq&&bfNpc){f.__aq=1;f.onclick=()=>{if(Math.hypot(heroPos().x-bfNpc.pos[0],heroPos().z-bfNpc.pos[1])<6)return bfChoose();goTo(bfNpc.pos[0],bfNpc.pos[1],()=>bfChoose(),'⚔ Về thành, chạy tới Sứ Giả Chiến Trường…')}}}catch(e){}},800);
+})()}catch(e){console.warn('aq+',e)}
+
 try{window.__enterBC=()=>{BC.day='';enterBC()};window.__bfJoin=sd=>bfJoin(sd||'tien');window.__BCo=BC;window.__BFo=BF}catch(e){}
 window.__wp={renderer,T,WEAPONS,fabaoModel,TIERS,FBE,RT,VB:()=>VB,hero:()=>hero,TD:{tdKiem,tdXuan,tdBang,tdAn,swordRain,phoenix,tornado,maVortex,dQi:()=>dragonE('qi'),dTh:()=>dragonE('thunder'),dFi:()=>dragonE('fire'),dBl:()=>dragonE('blood'),vortex:()=>{const T0=performance.now();maVortex();return performance.now()-T0},ice:()=>{const t=TU.tong,r=TU.realm,l=TU.learned;TU.tong='thuy';TU.realm=4;TU.learned=['Huyền Băng Trảm','Băng Phong Vạn Lý'];hero.mp=100;P.cds[1]=0;try{_useSkill(1+'')}finally{TU.tong=t;TU.realm=r;TU.learned=l}}},TU:()=>TU};setTimeout(()=>{if(typeof TKACCT!=='undefined')TKACCT.boot()},0);
 window.__demo={closeInv:()=>closeInv(),castAt:(id,x,z)=>{const h=heroPos(),o=h.clone(),f=hero.face;h.x=x;h.z=z;hero.face=Math.random()*6.28;try{castCP(id,true)}catch(e){}h.copy(o);hero.face=f},BF,bfJoin,bfBuild,allEnts:()=>ents,ICL:()=>ICL,equipWeapon:(a,b)=>equipWeapon(a,b),wearBest,equip:i=>{equip.silent=1;try{equip(i)}finally{equip.silent=0}},heroPos,TRIB:()=>TRIB,addCorpse,deathDrop,ents:()=>ents,foe:e=>foe(e),castCP,CP,mkBook,learnBook,P2P,NET,itemCard,optHTML,onHunt,rankTick,RANK,WFALL,castFX,VILLC:()=>window.__vc,tribGo,tribReady,needXp,bankPanel,CG,titles,leaveBC,zoneStream,ZPOP,GANGS,PARTY,ptInvite,hit,NET,netUpd,CORPSE,goInt,toggleFly,updFabao,GARR,WFIX,spawnMon,EV,EVT,npcAct,openInv,SQUADS:()=>SQUADS,CIT:()=>CIT,MUS,PK,togglePK,callReinf,maAct,gainXp,realmText,updPK,INV,BC,mkItem,dropItem,enterBC,TU,refreshTL,bloom:()=>bloom,LOOK,buildAvatar,setSW:(a,b,c)=>{hero.vw&&hero.vw.rotation.set(a,b,c)},hero,P,useSkill,ents,setView:(y,p,d)=>{yaw=y;pitch=p;dist=d}};
