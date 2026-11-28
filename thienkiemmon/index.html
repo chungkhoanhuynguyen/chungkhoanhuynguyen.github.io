@@ -7154,8 +7154,9 @@ try{(function(){
  let cur=null;
  function apply(){try{if(cur){cur.parent&&cur.parent.remove(cur);cur.geometry.dispose();cur.material.dispose();cur=null}if(LOOK.origin!=='bd')return;const root=(typeof vrmRoot!=='undefined'&&vrmRoot)||null;if(!root)return;const sm=findBody(root);if(!sm){window.__robeMiss='nobody:'+(()=>{const n=[];root.traverse(o=>{if(o.isSkinnedMesh)n.push(o.name)});return n.join('|')})();return}cur=build(sm,LOOK.cloth&&LOOK.cloth!=='#2a2a33'?LOOK.cloth:(LOOK.gender==='nam'?'#2c4a6a':'#8a3a5a'),LOOK.gender!=='nam')}catch(e){console.warn('truong bao',e)}}
  const _b=buildAvatar;buildAvatar=async function(){const r=await _b.apply(this,arguments);try{apply()}catch(e){}return r};window.__robe=apply;
- /* ô chọn thân thế trong thẻ Giới tính */
- setInterval(()=>{try{if(!creating)return;const bd=document.querySelector('#ncr .bd');const tab=document.querySelector('#ncr .tb button.on');if(!bd||!tab||!/Giới tính/.test(tab.textContent)||bd.querySelector('#thth'))return;
+ /* ô chọn thân thế trong thẻ Giới tính — 29/11: ẩn tới khi trường bào hoàn thiện (anh Huy), thử bằng ?bandia */
+ if(!/bandia/.test(location.search)&&LOOK.origin==='bd'){LOOK.origin='xk'}
+ setInterval(()=>{try{if(!creating||!/bandia/.test(location.search))return;const bd=document.querySelector('#ncr .bd');const tab=document.querySelector('#ncr .tb button.on');if(!bd||!tab||!/Giới tính/.test(tab.textContent)||bd.querySelector('#thth'))return;
   const d=document.createElement('div');d.id='thth';d.innerHTML='<div class="lb">Thân thế</div><div class="gd g2"><button data-or="xk" class="'+(LOOK.origin!=='bd'?'on':'')+'">Xuyên không<br><small style="font-size:10px;opacity:.8">giữ thân xác hiện đại</small></button><button data-or="bd" class="'+(LOOK.origin==='bd'?'on':'')+'">Nhập xác bản địa<br><small style="font-size:10px;opacity:.8">trường bào tiên hiệp</small></button></div>';bd.insertBefore(d,bd.firstChild);
   d.addEventListener('click',e=>{const b=e.target.closest('[data-or]');if(!b)return;e.stopPropagation();LOOK.origin=b.dataset.or;try{localStorage.setItem('tkm_look2',JSON.stringify(LOOK))}catch(_){}d.querySelectorAll('[data-or]').forEach(x=>x.classList.toggle('on',x===b));apply()})}catch(e){}},500);
  /* đổi màu trang phục → nhuộm lại trường bào */
