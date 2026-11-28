@@ -395,11 +395,12 @@ function bladeShape(L,W,tipCurve,curve=0){const s=new T.Shape();s.moveTo(-W/2,0)
  s.lineTo(-W/2,0);return s}
 /* ===== VŨ KHÍ v2: mỗi món một dáng riêng theo loại · ngũ hành · phẩm cấp (gộp lưới để nhẹ máy) ===== */
 const WEL={kim:[0xf4eccb,0xffe08a],moc:[0xcfe9d4,0x4fe07a],thuy:[0xd0e4f6,0x4ab8ff],hoa:[0xf4d4c4,0xff5a2a],tho:[0xe2d3b6,0xd89a50],ma:[0x5c4850,0xff2a4a]},WMV={},WGC={};
-function wmV(v){const el=v&&WEL[v.el]?v.el:'',t=v?Math.min(6,v.t|0):3,lv=t>=4?2:t>=2?1:0,k=el+lv;if(WMV[k])return WMV[k];const B=wmats(),M=Object.assign({},B),E=WEL[el];
+function wmV(v){const el=v&&WEL[v.el]?v.el:'',t=v?Math.min(6,v.t|0):3,lv=t>=4?2:t>=2?1:0,k=el+lv+'_'+t;if(WMV[k])return WMV[k];const B=wmats(),M=Object.assign({},B),E=WEL[el];
  if(E){M.steel=B.steel.clone();M.steel.color.setHex(E[0]);M.edge=B.edge.clone();M.edge.emissive.setHex(E[1]);M.rune=B.rune.clone();M.rune.emissive.setHex(E[1]);M.gem=B.gem.clone();M.gem.color.setHex(E[1]);M.gem.emissive.setHex(E[1]);M.silk=B.silk.clone();M.silk.color.setHex(E[1]).multiplyScalar(.75)}
  if(lv===0){M.gold=new T.MeshStandardMaterial({color:0x5d626b,metalness:1,roughness:.48});if(!E){M.steel=B.steel.clone();M.steel.color.setHex(0xaab2bc);M.steel.roughness=.3}}
  else if(lv===1)M.gold=new T.MeshStandardMaterial({color:el==='ma'?0x7a2030:0xb9c4cf,metalness:1,roughness:.24});
  else if(el==='ma')M.gold=new T.MeshStandardMaterial({color:0x8a1a2a,metalness:1,roughness:.25});
+ /* 29/11: không theo tông thì đường vân, lưỡi sáng, ngọc mang màu phẩm (Lục xanh lá, Tím, Hoàng vàng, Xích đỏ, Bạch Ngân vàng kim) — nhìn là biết phẩm */if(!E&&t>=2){const TCW=[0,0,0x2fd06a,0x9a52ff,0xffb52e,0xff4220,0xffcf4a][t];for(const nm of['rune','edge','gem']){if(!M[nm])continue;M[nm]=M[nm].clone();if(M[nm].emissive)M[nm].emissive.setHex(TCW);if(nm==='gem')M[nm].color.setHex(TCW);if(nm!=='edge'&&M[nm].emissiveIntensity!=null)M[nm].emissiveIntensity=Math.max(M[nm].emissiveIntensity,1.1)}if(M.silk){M.silk=M.silk.clone();M.silk.color.setHex(TCW).multiplyScalar(.7)}}
  Object.values(M).forEach(m=>m.userData.keep=1);return WMV[k]=M}
 function wvOf(it){if(!it)return null;let s=0;const n=it.name||it.kind||'';for(let i=0;i<n.length;i++)s=(s*31+n.charCodeAt(i))>>>0;return{t:it.tier|0,el:it.tong||null,s}}
 function wmerge(g){g.updateMatrixWorld(true);const inv=new T.Matrix4().copy(g.matrixWorld).invert(),B=new Map(),ms=[],mx=new T.Matrix4();g.traverse(o=>{if(o.isMesh)ms.push(o)});
