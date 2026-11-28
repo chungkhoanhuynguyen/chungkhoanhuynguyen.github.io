@@ -6468,7 +6468,7 @@ try{(function(){const IM=new T.Matrix4(),RM=new T.Matrix4();let st={npc:0,saved:
    const me=new T.Mesh(g,arr[0].material);me.castShadow=arr[0].castShadow;me.receiveShadow=arr[0].receiveShadow;me.name='npcMerged';b.add(me);arr.forEach(o=>o.visible=false);st.saved+=arr.length-1});st.npc++}catch(e){console.warn('mergeBody',e)}}
  setInterval(()=>{try{for(const e of ents){if(e===hero||!e.c||!e.c.b||e.c.b.userData.mg)continue;if((e.team==='npc'||e.team==='enemy'&&!e.c.beast)&&!e.av)mergeBody(e.c)}}catch(_){}},2500);
  /* ngân sách tu sĩ đầy đủ */
- const BUD=LITE?8:14;setInterval(()=>{try{if(typeof creating!=='undefined'&&creating)return;const c=camera.position;const L=[];for(const e of ents){if(e===hero||!e.av||!e.av.root)continue;const p=e.c.g.position;L.push([Math.hypot(p.x-c.x,p.z-c.z),e])}L.sort((a,b)=>a[0]-b[0]);L.forEach(([d,e],i)=>{const show=i<BUD||d<30||e.target===hero||e.pt;if(e.av.root.visible!==show)e.av.root.visible=show})}catch(_){}},500);
+ const BUD=LITE?6:12;/* 29/11: bớt tu sĩ vẽ đầy đủ (điện thoại 8→6, gần 30→18 m) */setInterval(()=>{try{if(typeof creating!=='undefined'&&creating)return;const c=camera.position;const L=[];for(const e of ents){if(e===hero||!e.av||!e.av.root)continue;const p=e.c.g.position;L.push([Math.hypot(p.x-c.x,p.z-c.z),e])}L.sort((a,b)=>a[0]-b[0]);L.forEach(([d,e],i)=>{const show=i<BUD||d<(LITE?18:26)||e.target===hero||e.pt;if(e.av.root.visible!==show)e.av.root.visible=show})}catch(_){}},500);
  window.__npcMerge=()=>st})()}catch(e){console.warn('gop nguoi khoi',e)}
 /* ===== TÓC GHÉP KHÔNG GÃY (27/11 tối): tóc lấy từ mẫu khác gắn thẳng vào đầu mẫu gốc (không dùng nhầm xương tóc cùng tên của mẫu gốc → sợi tóc bị kéo méo, rơi xuống mặt) ===== */
 try{(function(){const _rb=rebind;rebind=function(src,db){try{const n=([].concat(src.material)[0]||{}).name||'';if(src.userData&&(src.userData.part==='hair'||/HairBack/.test(n))){const f={};for(const k in db)if(!/^J_Sec/.test(k))f[k]=db[k];if(db.__v1!==undefined)f.__v1=db.__v1;return _rb(src,f)}}catch(_){}return _rb(src,db)}})()}catch(e){console.warn('toc ghep',e)}
@@ -7013,7 +7013,7 @@ try{(function(){if(/noic/.test(location.search))return;let R=LITE?130:220;window
    const a=o.instanceMatrix.array,ca=o.instanceColor&&d.c?o.instanceColor.array:null;let k=0;o.updateMatrixWorld();
    for(let i=0;i<d.n;i++){M.fromArray(d.m,i*16);P.setFromMatrixPosition(M).applyMatrix4(o.matrixWorld);const dx=P.x-cp.x,dz=P.z-cp.z,dd=Math.hypot(dx,dz);if(dd>R)continue;if(dd>25&&(dx*F.x+dz*F.z)/dd<-.35)continue;
     for(let j=0;j<16;j++)a[k*16+j]=d.m[i*16+j];if(ca)for(let j=0;j<3;j++)ca[k*3+j]=d.c[i*3+j];k++}
-   o.count=k;o.instanceMatrix.needsUpdate=true;if(ca)o.instanceColor.needsUpdate=true})}catch(e){}}
+   o.count=k;o.visible=k>0;/* 29/11: hết bản sao trong tầm thì ẩn hẳn (count 0 vẫn tốn 1 lần vẽ) */o.instanceMatrix.needsUpdate=true;if(ca)o.instanceColor.needsUpdate=true})}catch(e){}}
  setInterval(tick,400);
 })()}catch(e){}
 
