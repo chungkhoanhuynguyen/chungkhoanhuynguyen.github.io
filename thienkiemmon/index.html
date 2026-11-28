@@ -7275,7 +7275,7 @@ try{(function(){
  window.__gdGo=go;
  const _gp=guidePanel;guidePanel=function(k){_gp.apply(this,arguments);try{const P=$('npcp'),L=list();k=k||0;
   const css='display:flex;align-items:center;gap:6px;width:100%;text-align:left;padding:4px 6px;margin:2px 0;min-height:32px';
-  let h='<div style="margin:4px 0 6px;padding:6px;border:1px solid #d9a44188;border-radius:6px;background:#2a140a66"><b style="color:#ffd36b">Muốn làm gì? Chạm để tự chạy tới</b><div style="max-height:38vh;overflow:auto">'+L.map((d,i)=>`<button data-x="gdgo" data-k="${i}" style="${css}"><span style="font-size:16px;width:22px;text-align:center">${d[0]}</span><span><b>${d[1]}</b><br><small style="opacity:.8">${d[2]}</small></span></button>`).join('')+'</div></div>';
+  let h='<div style="margin:4px 0 6px;padding:6px;border:1px solid #d9a44188;border-radius:6px;background:#2a140a66"><b style="color:#ffd36b">Muốn làm gì? Chạm để tự chạy tới</b><div style="max-height:'+(innerHeight<520?'58vh':'38vh')+';overflow:auto">'+L.map((d,i)=>`<button data-x="gdgo" data-k="${i}" style="${css}"><span style="font-size:16px;width:22px;text-align:center">${d[0]}</span><span><b>${d[1]}</b><br><small style="opacity:.8">${d[2]}</small></span></button>`).join('')+'</div></div>';
   const tt=TOPIC[GUIDE[k][0]];const ti=tt?L.findIndex(d=>(d[1]+d[2]).includes(tt)):-1;
   P.querySelector('b').insertAdjacentHTML('afterend',h);if(ti>=0){const p=P.querySelector('p');if(p)p.insertAdjacentHTML('afterend',`<button data-x="gdgo" data-k="${ti}" style="border-color:#7fffb0;color:#7fffb0">➜ Dẫn tôi đi: ${L[ti][2]}</button>`)}}catch(e){console.warn('gd',e)}};
  const _na=npcAct;npcAct=function(x,k){if(x==='gdgo')return go(+k);return _na.apply(this,arguments)};
