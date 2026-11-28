@@ -7256,11 +7256,12 @@ try{(function(){
  const plen=(a,R)=>{let L=0,px=a.x,pz=a.z;R.forEach(p=>{L+=Math.hypot(p[0]-px,p[1]-pz);px=p[0];pz=p[1]});return L};
  const _rt=routeTo;routeTo=function(hp,tx,tz){const R=_rt.apply(this,arguments);try{if(!inCity(hp)||!inCity({x:tx,z:tz}))return R;const inP=(x,z)=>Math.abs(x)<31&&z>-30&&z<22;if(inP(hp.x,hp.z)===inP(tx,tz))return R;
   const s1=inP(hp.x,hp.z)?[[0,18],[0,24],[0,31]]:[[0,31],[0,24],[0,18]];const a=navPath(hp.x,hp.z,s1[0][0],s1[0][1])||[],b=navPath(s1[2][0],s1[2][1],tx,tz)||[];const R2=a.concat(s1,b,[[tx,tz]]);return plen(hp,R2)<plen(hp,R)*.8?R2:R}catch(e){return R}};
+ window.__arriveNear=function(x,z,r,fn){const t0=performance.now();const iv=setInterval(()=>{try{const hp=heroPos();if(performance.now()-t0>90000){clearInterval(iv);return}if(Math.hypot(hp.x-x,hp.z-z)<r){clearInterval(iv);const A=window.__aq;if(A&&A.cb){A.cb=null;A.dst=null}try{P.route=null}catch(e){}fn()}}catch(e){clearInterval(iv)}},400)};
  const forges=()=>NPCS.filter(n=>n.id==='tho_ren'&&(!n.tong||n.tong===TU.tong));
  window.__needForge=function(after){try{const hp=heroPos();const L=forges();if(L.some(n=>Math.hypot(n.pos[0]-hp.x,n.pos[1]-hp.z)<7))return false;
   let best=L[0],bd=1e9;L.forEach(n=>{const d=Math.hypot(n.pos[0]-hp.x,n.pos[1]-hp.z);if(d<bd){bd=d;best=n}});if(!best)return false;
   try{$('invw').style.display='none'}catch(e){}const go=window.__aq&&window.__aq.go;const tx=best.pos[0],tz=best.pos[1]+(best.tong?0:-2.5);
-  if(go)go(tx,tz,()=>{try{forgePanel(best.tong||null);if(after)setTimeout(after,200)}catch(e){}},'Hợp đồ, cường hóa phải nhờ <b>'+best.name+'</b> — đang tự chạy tới lò rèn…');else{P.route=routeTo(hp,tx,tz);chat('Hãy tới <b>'+best.name+'</b> để hợp đồ, cường hóa.','s')}
+  const opn=()=>{try{forgePanel(best.tong||null);if(after)setTimeout(after,200)}catch(e){}};window.__arriveNear(best.pos[0],best.pos[1],6.5,opn);if(go)go(tx,tz,opn,'Hợp đồ, cường hóa phải nhờ <b>'+best.name+'</b> — đang tự chạy tới lò rèn…');else{P.route=routeTo(hp,tx,tz);chat('Hãy tới <b>'+best.name+'</b> để hợp đồ, cường hóa.','s')}
   return true}catch(e){return false}};
 })()}catch(e){console.warn('npcnha',e)}
 /* ===== CẨM NANG DẪN ĐƯỜNG (29/11): mở Cẩm nang thấy ngay "Muốn làm gì? Chạm để tự chạy tới" — mỗi nơi 1 dòng: biểu tượng, việc làm được, tên NPC. Chạm là tự về thành (nếu xa), tự chạy tới, tới nơi tự mở bảng NPC. Mỗi mục kiến thức cũng có nút "Dẫn tôi đi" ===== */
@@ -7269,7 +7270,7 @@ try{(function(){
  function list(){try{return DIRS()}catch(e){return[]}}
  function go(i){const L=list(),d=L[i];if(!d)return;$('npcp').style.display='none';const t=d[3];const n=NPCS.find(q=>q.name===d[2]&&!q.fake)||NPCS.find(q=>q.name===d[2]);
   const open=()=>{try{if(n&&!n.fake)npcPanel(n)}catch(e){}};const A=window.__aq;
-  if(A&&A.go)A.go(t[0],t[1]+(n&&!n.fake?-2.2:0),open,'Đang tự chạy tới <b>'+d[2]+'</b> — '+d[1]+' (chạm cần gạt để dừng).');else{try{goTo(d[2],true)}catch(e){}}}
+  if(n&&!n.fake&&window.__arriveNear)window.__arriveNear(n.pos[0],n.pos[1],6.5,open);if(A&&A.go)A.go(t[0],t[1]+(n&&!n.fake?-2.2:0),open,'Đang tự chạy tới <b>'+d[2]+'</b> — '+d[1]+' (chạm cần gạt để dừng).');else{try{goTo(d[2],true)}catch(e){}}}
  window.__gdGo=go;
  const _gp=guidePanel;guidePanel=function(k){_gp.apply(this,arguments);try{const P=$('npcp'),L=list();k=k||0;
   const css='display:flex;align-items:center;gap:6px;width:100%;text-align:left;padding:4px 6px;margin:2px 0;min-height:32px';
