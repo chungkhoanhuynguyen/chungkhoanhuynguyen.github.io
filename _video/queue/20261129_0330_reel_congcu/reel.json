@@ -46,8 +46,8 @@
   ],
   "cau_hoi": {
    "chu_to": "ANH CHỊ CẦM MÃ NÀO?",
-   "loi": "Anh chị đang cầm mã nào? Ghi mã đó dưới bình luận, em soi giúp ba dòng báo cáo tài chính.",
-   "loi_doc": "Anh chị đang cầm mã nào? Ghi mã đó dưới bình luận, em soi giúp ba dòng báo cáo tài chính.",
+   "loi": "Anh chị đang cầm mã nào, ghi dưới bình luận để em soi giúp ba dòng báo cáo tài chính được không?",
+   "loi_doc": "Anh chị đang cầm mã nào, ghi dưới bình luận để em soi giúp ba dòng báo cáo tài chính được không?",
    "anh": [],
    "hinh": "c1_soi3.jpg"
   },
@@ -57,7 +57,8 @@
    "loi_doc": "Trang tra mã nằm ở mục Mã cổ phiếu trên chứng khoán Huy Nguyễn chấm com, hơn bốn trăm mã, cập nhật mỗi tuần.",
    "anh": [],
    "hinh": "c1_trang.jpg"
-  }
+  },
+  "_sua": "29/11 sửa QC"
  },
  {
   "toc": 1.1,
@@ -84,8 +85,8 @@
    },
    {
     "chu_to": "TRUNG VỊ THỊ TRƯỜNG",
-    "loi": "Đầu trang có mức trung vị thị trường: P/E 10,2 lần, P/B 1,17 lần, ROE 13%. Đây là thước để so.",
-    "loi_doc": "Đầu trang có mức trung vị thị trường: P E mười phẩy hai lần, P B một phẩy mười bảy lần, R O E mười ba phần trăm. Đây là thước để so.",
+    "loi": "Bảng vừa cập nhật mức trung vị thị trường: P/E 10,2 lần, P/B 1,17 lần, ROE 13%. Đây là thước để so.",
+    "loi_doc": "Bảng vừa cập nhật mức trung vị thị trường: P E mười phẩy hai lần, P B một phẩy mười bảy lần, R O E mười ba phần trăm. Đây là thước để so.",
     "anh": [],
     "hinh": "c2_trungvi.jpg"
    },
@@ -117,7 +118,8 @@
    "loi_doc": "Bảng định giá cập nhật mỗi tuần trên chứng khoán Huy Nguyễn chấm com, mục Định giá cổ phiếu.",
    "anh": [],
    "hinh": "c2_trang.jpg"
-  }
+  },
+  "_sua": "29/11 sửa QC"
  },
  {
   "toc": 1.1,
@@ -144,8 +146,8 @@
    },
    {
     "chu_to": "CHÊNH 21,78 TRIỆU",
-    "loi": "Sáng 28/11, SJC bán ra 136 triệu một lượng, thế giới quy đổi chỉ 114,22 triệu. Chênh 21,78 triệu, tức 19,1%.",
-    "loi_doc": "Sáng hai mươi tám tháng mười một, S J C bán ra một trăm ba mươi sáu triệu một lượng, thế giới quy đổi chỉ một trăm mười bốn phẩy hai hai triệu. Chênh hai mươi mốt phẩy bảy tám triệu, tức mười chín phẩy một phần trăm.",
+    "loi": "Bảng vừa cập nhật sáng 28/11: SJC bán ra 136 triệu một lượng, thế giới quy đổi chỉ 114,22 triệu. Chênh 21,78 triệu, tức 19,1%.",
+    "loi_doc": "Bảng vừa cập nhật sáng hai mươi tám tháng mười một: S J C bán ra một trăm ba mươi sáu triệu một lượng, thế giới quy đổi chỉ một trăm mười bốn triệu hai trăm hai mươi nghìn. Chênh hai mươi mốt triệu bảy trăm tám mươi nghìn, tức mười chín phẩy một phần trăm.",
     "anh": [],
     "hinh": "c3_chenh.jpg"
    },
@@ -177,6 +179,7 @@
    "loi_doc": "Trang giá vàng S J C và chênh lệch nằm trên chứng khoán Huy Nguyễn chấm com.",
    "anh": [],
    "hinh": "c3_trang.jpg"
-  }
+  },
+  "_sua": "29/11 sửa QC"
  }
 ]
