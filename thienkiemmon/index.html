@@ -7267,7 +7267,7 @@ try{(function(){
 /* ===== CẨM NANG DẪN ĐƯỜNG (29/11): mở Cẩm nang thấy ngay "Muốn làm gì? Chạm để tự chạy tới" — mỗi nơi 1 dòng: biểu tượng, việc làm được, tên NPC. Chạm là tự về thành (nếu xa), tự chạy tới, tới nơi tự mở bảng NPC. Mỗi mục kiến thức cũng có nút "Dẫn tôi đi" ===== */
 try{(function(){
  const TOPIC={'Lên cấp':'luyện','Tông môn & kỹ năng':'Sứ Giả','Trang bị':'Thợ Rèn','Sinh tồn':'Dược','Tổ đội & cướp bóc':'Chiến Trường','Công đức & danh hiệu':'Phong Thần','Phong Thần & thành tựu':'Phong Thần'};
- function list(){try{return DIRS()}catch(e){return[]}}
+ function list(){let L=[];try{L=DIRS()}catch(e){}try{const n=NPCS.find(q=>q.id==='bfsu');if(n&&!L.some(d=>d[2]===n.name))L.push(['⚔','Chiến Trường Tiên Ma (đánh theo phe)',n.name,n.pos]);const b=NPCS.find(q=>q.id==='banghoi');if(b&&!L.some(d=>d[2]===b.name))L.push(['⚑','Lập bang, vào bang hội',b.name,b.pos]);const l=NPCS.find(q=>q.id==='linhthu');if(l&&!L.some(d=>d[2]===l.name))L.push(['🐾','Mua, nuôi linh thú',l.name,l.pos])}catch(e){}return L}
  function go(i){const L=list(),d=L[i];if(!d)return;$('npcp').style.display='none';const t=d[3];const n=NPCS.find(q=>q.name===d[2]&&!q.fake)||NPCS.find(q=>q.name===d[2]);
   const open=()=>{try{if(n&&!n.fake)npcPanel(n)}catch(e){}};const A=window.__aq;
   if(n&&!n.fake&&window.__arriveNear)window.__arriveNear(n.pos[0],n.pos[1],6.5,open);if(A&&A.go)A.go(t[0],t[1]+(n&&!n.fake?-2.2:0),open,'Đang tự chạy tới <b>'+d[2]+'</b> — '+d[1]+' (chạm cần gạt để dừng).');else{try{goTo(d[2],true)}catch(e){}}}
