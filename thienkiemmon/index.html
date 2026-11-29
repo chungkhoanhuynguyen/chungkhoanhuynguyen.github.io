@@ -3566,29 +3566,29 @@ try{(function(){
  const W=()=>Object.values(INV.eq||{}).filter(Boolean);
  /* [id, tên, chỉ số, %, kiểu khung, cách đạt, điều kiện] */
  const L=[
-  ['snh','Sơ Nhập Giang Hồ','atk',1,'dong','Diệt 50 yêu thú',()=>(TU.kt||0)>=50],
-  ['tsy','Thợ Săn Yêu Thú','hp',1,'bac','Diệt 300 yêu thú',()=>(TU.kt||0)>=300],
-  ['dyg','Đồ Yêu Giả','atk',2,'vang','Diệt 1000 yêu thú',()=>(TU.kt||0)>=1000],
-  ['vys','Vạn Yêu Sát Thần','crit',2,'xich','Diệt 3000 yêu thú',()=>(TU.kt||0)>=3000],
+  ['snh','Sơ Nhập Giang Hồ','atk',1,'dong','Diệt 200 yêu thú',()=>(TU.kt||0)>=200],
+  ['tsy','Thợ Săn Yêu Thú','hp',1,'bac','Diệt 1.500 yêu thú',()=>(TU.kt||0)>=1500],
+  ['dyg','Đồ Yêu Giả','atk',2,'vang','Diệt 6.000 yêu thú',()=>(TU.kt||0)>=6000],
+  ['vys','Vạn Yêu Sát Thần','crit',2,'xich','Diệt 20.000 yêu thú',()=>(TU.kt||0)>=20000],
   ['lks','Luyện Khí Sơ Thành','xp',1,'dong','Đạt Luyện Khí',()=>TU.realm>=1],
   ['tcc','Trúc Cơ Chân Nhân','def',1,'bac','Đạt Trúc Cơ',()=>TU.realm>=2],
   ['kdt','Kết Đan Tông Sư','hp',2,'vang','Đạt Kết Đan',()=>TU.realm>=3],
   ['nalt','Nguyên Anh Lão Tổ','def',2,'tim','Đạt Nguyên Anh',()=>TU.realm>=4],
   ['htdn','Hóa Thần Đại Năng','atk',2,'xich','Đạt Hóa Thần',()=>TU.realm>=5],
-  ['phu','Phú Giáp Nhất Phương','spd',1,'vang','Có 5.000 linh thạch',()=>(TU.stone||0)>=5000],
-  ['tbn','Tầm Bảo Nhân','xp',2,'tim','Mở 10 rương Bí Cảnh',()=>(TU.bcc||0)>=10],
-  ['tmtb','Tiên Ma Tân Binh','hp',1,'bac','Hạ 10 địch ở Chiến Trường',()=>(TU.bfk||0)>=10],
-  ['tmct','Chiến Thần Tiên Ma','atk',2,'xich','Hạ 100 địch ở Chiến Trường',()=>(TU.bfk||0)>=100],
-  ['ht','Huyết Thủ','crit',1,'ma','Đồ sát 20 người',()=>(PK.tot||0)>=20],
-  ['nd','Nhân Đồ','crit',2,'ma','Đồ sát 60 người',()=>(PK.tot||0)>=60],
-  ['hn','Hiệp Nghĩa','def',1,'bac','Đạt 40 công đức',()=>(PK.cd||0)>=40],
-  ['tdh','Thiên Hạ Đại Hiệp','def',2,'vang','Đạt 700 công đức',()=>(PK.cd||0)>=700],
+  ['phu','Phú Giáp Nhất Phương','spd',1,'vang','Có 50.000 linh thạch',()=>(TU.stone||0)>=50000],
+  ['tbn','Tầm Bảo Nhân','xp',2,'tim','Mở 40 rương Bí Cảnh',()=>(TU.bcc||0)>=40],
+  ['tmtb','Tiên Ma Tân Binh','hp',1,'bac','Hạ 50 địch ở Chiến Trường',()=>(TU.bfk||0)>=50],
+  ['tmct','Chiến Thần Tiên Ma','atk',2,'xich','Hạ 500 địch ở Chiến Trường',()=>(TU.bfk||0)>=500],
+  ['ht','Huyết Thủ','crit',1,'ma','Đồ sát 60 người',()=>(PK.tot||0)>=60],
+  ['nd','Nhân Đồ','crit',2,'ma','Đồ sát 200 người',()=>(PK.tot||0)>=200],
+  ['hn','Hiệp Nghĩa','def',1,'bac','Đạt 150 công đức',()=>(PK.cd||0)>=150],
+  ['tdh','Thiên Hạ Đại Hiệp','def',2,'vang','Đạt 2.500 công đức',()=>(PK.cd||0)>=2500],
   ['tbc','Thần Binh Chủ Nhân','atk',1,'tim','Trang bị vũ khí phẩm Hoàng trở lên',()=>W().some(i=>i.slot==='weapon'&&i.tier>=4)],
   ['tk','Tiên Khí Gia Thân','atk',2,'xich','Trang bị vũ khí phẩm Bạch Ngân',()=>W().some(i=>i.slot==='weapon'&&i.tier>=6)],
   ['ch','Cường Hóa Đại Sư','def',1,'vang','Có trang bị 7 sao',()=>W().some(i=>(i.star||0)>=7)],
   ['ls','Liên Trảm Yêu Vương','spd',2,'xich','Đạt 30 liên sát',()=>(TU.mst||0)>=30],
-  ['bk','Bí Kíp Đại Gia','xp',1,'tim','Lĩnh ngộ 5 bí kíp',()=>(TU.cpk||[]).length>=5],
-  ['tn','Lão Làng Tu Tiên','hp',1,'dong','Vào game 3 ngày khác nhau',()=>(TU.days||[]).length>=3],
+  ['bk','Bí Kíp Đại Gia','xp',1,'tim','Lĩnh ngộ 8 bí kíp',()=>(TU.cpk||[]).length>=8],
+  ['tn','Lão Làng Tu Tiên','hp',1,'dong','Vào game 14 ngày khác nhau',()=>(TU.days||[]).length>=14],
   ['ph9','Huyền Phong Tạo Thế','atk',1,'tim','Đập vũ khí +9',()=>(window.__maxPlus?window.__maxPlus():0)>=9],
   ['ph12','Thần Binh Phá Không','atk',2,'xich','Đập vũ khí +12',()=>(window.__maxPlus?window.__maxPlus():0)>=12],
   ['ph15','Vạn Kiếm Quy Tông','crit',2,'thanh','Đập vũ khí +15',()=>(window.__maxPlus?window.__maxPlus():0)>=15],
@@ -3610,12 +3610,32 @@ try{(function(){
   ['tdma0','Huyết Ma Đồ','def',1,'bac','Huyết Ma Thánh Địa — đạt Trúc Cơ',()=>TU.tong==='ma'&&TU.realm>=2],
   ['tdma1','Huyết Ma Hộ Pháp','atk',2,'vang','Huyết Ma Thánh Địa — đạt Nguyên Anh',()=>TU.tong==='ma'&&TU.realm>=4],
   ['tdma2','Huyết Ma Lão Tổ','crit',2,'ma','Huyết Ma Thánh Địa — đạt Hóa Thần',()=>TU.tong==='ma'&&TU.realm>=5],
-  ['pt','Phong Thần Tân Tinh','hp',2,'thanh','Lọt Top 10 Phong Thần Bảng',()=>typeof RANK!=='undefined'&&RANK.me>=0&&RANK.me<10]];
+  ['pt','Phong Thần Tân Tinh','hp',2,'thanh','Lọt Top 10 Phong Thần Bảng',()=>typeof RANK!=='undefined'&&RANK.me>=0&&RANK.me<10],
+  /* 29/11: thêm danh hiệu đa dạng, khó đạt */
+  ['ls50','Huyết Chiến Bất Diệt','atk',2,'xich','Đạt 60 liên sát',()=>(TU.mst||0)>=60],
+  ['ls100','Bách Trảm Vô Song','crit',3,'thanh','Đạt 120 liên sát',()=>(TU.mst||0)>=120],
+  ['ho','Diệt Hồ Thánh Giả','hp',2,'xich','Hạ Cửu Vĩ Thiên Hồ 5 lần',()=>Object.keys(TU.hk||{}).filter(k=>/Cửu Vĩ/.test(k)).reduce((a,k)=>a+TU.hk[k],0)>=5],
+  ['long','Đồ Long Giả','atk',2,'xich','Hạ 50 rồng (mọi loài long)',()=>Object.keys(TU.hk||{}).filter(k=>/Long/.test(k)).reduce((a,k)=>a+TU.hk[k],0)>=50],
+  ['loai','Bách Thú Thông','xp',2,'tim','Hạ đủ 25 loài yêu thú khác nhau',()=>Object.keys(TU.hk||{}).length>=25],
+  ['loai2','Vạn Thú Chi Vương','hp',3,'thanh','Hạ đủ 45 loài yêu thú khác nhau',()=>Object.keys(TU.hk||{}).length>=45],
+  ['phu2','Phú Khả Địch Quốc','spd',2,'xich','Có 300.000 linh thạch',()=>(TU.stone||0)>=300000],
+  ['xich3','Tàng Bảo Các Chủ','def',2,'xich','Sở hữu 3 món phẩm Xích trở lên',()=>[...W(),...(INV.bag||[])].filter(i=>i&&i.tier>=5).length>=3],
+  ['bn','Bạch Ngân Thần Tướng','def',3,'thanh','Mặc 3 món phẩm Bạch Ngân',()=>W().filter(i=>i.tier>=6).length>=3],
+  ['ngay30','Trung Thành Tu Sĩ','hp',2,'vang','Vào game 30 ngày khác nhau',()=>(TU.days||[]).length>=30],
+  ['ht10','Hóa Thần Viên Mãn','atk',3,'thanh','Hóa Thần tầng 10',()=>TU.realm>=5&&(TU.tang||0)>=10],
+  ['cd5k','Chính Đạo Minh Chủ','def',3,'thanh','Đạt 6.000 công đức',()=>(PK.cd||0)>=6000],
+  ['sat5','Ma Đạo Chí Tôn','crit',3,'ma','Đồ sát 600 người',()=>(PK.tot||0)>=600],
+  ['u_top1','★ Thiên Hạ Đệ Nhất','atk',4,'doc','Độc nhất · đứng Top 1 Phong Thần Bảng',()=>typeof RANK!=='undefined'&&RANK.me===0],
+  ['u_kiem','★ Kiếm Đạo Độc Tôn','crit',4,'doc','Độc nhất · Thiên Kiếm, Hóa Thần tầng 10, vũ khí Bạch Ngân +15',()=>TU.tong==='kim'&&TU.realm>=5&&TU.tang>=10&&W().some(i=>i.slot==='weapon'&&i.tier>=6&&(i.plus|0)>=15)],
+  ['u_ma','★ Huyết Ma Thiên Tôn','atk',4,'doc','Độc nhất · Huyết Ma, đồ sát 1.500 người',()=>TU.tong==='ma'&&(PK.tot||0)>=1500],
+  ['u_hiep','★ Vạn Dân Kính Ngưỡng','def',4,'doc','Độc nhất · 15.000 công đức',()=>(PK.cd||0)>=15000],
+  ['u_yeu','★ Diệt Thế Yêu Hoàng','hp',4,'doc','Độc nhất · diệt 100.000 yêu thú',()=>(TU.kt||0)>=100000],
+  ['u_bf','★ Tiên Ma Chiến Thánh','atk',4,'doc','Độc nhất · hạ 3.000 địch ở Chiến Trường',()=>(TU.bfk||0)>=3000]];
  const BY={};L.forEach(d=>BY[d[0]]=d);
  /* hệ danh hiệu: mỗi hệ chỉ treo 1 (cái cao nhất thay cái thấp) */
- const GR={yt:['snh','tsy','dyg','vys'],cg:['lks','tcc','kdt','nalt','htdn'],bf:['tmtb','tmct'],pk:['ht','nd'],hn:['hn','tdh'],vk:['tbc','tk'],ph:['ph9','ph12','ph15'],td:['tdkim0','tdkim1','tdkim2','tdmoc0','tdmoc1','tdmoc2','tdthuy0','tdthuy1','tdthuy2','tdhoa0','tdhoa1','tdhoa2','tdtho0','tdtho1','tdtho2','tdma0','tdma1','tdma2']},GN={td:'Thánh địa',ph:'Cường hóa',yt:'Diệt yêu',cg:'Cảnh giới',bf:'Chiến trường',pk:'Đồ sát',hn:'Hiệp nghĩa',vk:'Thần binh',_:'Thành tựu riêng'},GI={td:'⛩',ph:'⚒',yt:'⚔',cg:'☯',bf:'⚑',pk:'☠',hn:'✪',vk:'✦',_:'❖'};
+ const GR={yt:['snh','tsy','dyg','vys'],lsg:['ls','ls50','ls100'],loai:['loai','loai2'],phu:['phu','phu2'],dn:['tn','ngay30'],doc:['u_top1','u_kiem','u_ma','u_hiep','u_yeu','u_bf'],cg:['lks','tcc','kdt','nalt','htdn'],bf:['tmtb','tmct'],pk:['ht','nd'],hn:['hn','tdh'],vk:['tbc','tk'],ph:['ph9','ph12','ph15'],td:['tdkim0','tdkim1','tdkim2','tdmoc0','tdmoc1','tdmoc2','tdthuy0','tdthuy1','tdthuy2','tdhoa0','tdhoa1','tdhoa2','tdtho0','tdtho1','tdtho2','tdma0','tdma1','tdma2']},GN={lsg:'Liên sát',loai:'Bách thú',phu:'Phú quý',dn:'Chuyên cần',doc:'Độc nhất',td:'Thánh địa',ph:'Cường hóa',yt:'Diệt yêu',cg:'Cảnh giới',bf:'Chiến trường',pk:'Đồ sát',hn:'Hiệp nghĩa',vk:'Thần binh',_:'Thành tựu riêng'},GI={lsg:'⚡',loai:'🐾',phu:'💰',dn:'📅',doc:'★',td:'⛩',ph:'⚒',yt:'⚔',cg:'☯',bf:'⚑',pk:'☠',hn:'✪',vk:'✦',_:'❖'};
  const gOf=id=>{for(const k in GR)if(GR[k].includes(id))return k;return '_'};
- const RK={dong:1,bac:2,vang:3,tim:4,ma:4,xich:5,thanh:6};
+ const RK={dong:1,bac:2,vang:3,tim:4,ma:4,xich:5,thanh:6,doc:7};
  function norm(){const o=on(),keep=[],seen={};o.filter(id=>BY[id]&&got().includes(id)).sort((x,y)=>L.indexOf(BY[y])-L.indexOf(BY[x])).forEach(id=>{const g=gOf(id);if(g!=='_'&&seen[g])return;seen[g]=1;keep.push(id)});TU.dhOn=keep.slice(0,5)}
  const got=()=>TU.dhGot||(TU.dhGot=[]),on=()=>TU.dhOn||(TU.dhOn=[]);
  function b(stat){let s=0;for(const id of on()){const d=BY[id];if(d&&d[2]===stat&&got().includes(id))s+=d[3]}return s}
@@ -3637,6 +3657,7 @@ try{(function(){
  .dhb.tim{--b1:#8a4ad0;--b2:#f0d8ff;--f1:#1e0838;--f2:#5a2496;--t:#f6e6ff}.dhb.tim .pl{filter:drop-shadow(0 0 4px rgba(190,120,255,.85))}.dhb.tim i{text-shadow:0 0 5px #c080ff,0 1px 1px #000}
  .dhb.xich{--b1:#ff8a2a;--b2:#fff0a0;--f1:#4a0404;--f2:#b8240c;--t:#fff3c8}.dhb.xich .pl{filter:drop-shadow(0 0 5px rgba(255,110,40,.95))}.dhb.xich i{text-shadow:0 0 5px #ff3a00,0 1px 1px #000}
  .dhb.ma{--b1:#c0102e;--b2:#ff8aa0;--f1:#0c0002;--f2:#4a000c;--t:#ffd6dc}.dhb.ma .pl{filter:drop-shadow(0 0 5px rgba(255,30,70,.9))}.dhb.ma i{text-shadow:0 0 6px #ff2040,0 1px 1px #000}
+ .dhb.doc{--b1:#ff3a6a;--b2:#ffe6a0;--f1:#2a0614;--f2:#8a1438;--t:#fff2c8}.dhb.doc .pl{background:linear-gradient(90deg,#ff3a6a,#ffd36b,#7fe8ff,#c77dff,#ff3a6a);background-size:300% 100%;animation:dhdoc 4s linear infinite;filter:drop-shadow(0 0 8px rgba(255,120,160,.9))}.dhb.doc i{text-shadow:0 0 6px #ff5a8a,0 1px 1px #000}@keyframes dhdoc{to{background-position:300% 0}}
  .dhb.thanh{--b1:#2ac8b8;--b2:#d8fff8;--f1:#03282e;--f2:#0e7a78;--t:#eafffb}.dhb.thanh .pl{filter:drop-shadow(0 0 6px rgba(80,255,230,.9))}.dhb.thanh i{text-shadow:0 0 5px #00e0d0,0 1px 1px #000}
  .dhb.dong i:after,.dhb.bac i:after{animation-duration:6s}
  @keyframes dhsh{0%,55%{left:-60%}100%{left:130%}}
