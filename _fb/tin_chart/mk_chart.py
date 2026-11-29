@@ -29,12 +29,13 @@ def ve(c):
     for a, b in c.get('st', []):
         t = fig.text(x, .885, a, fontsize=16, color='#9aa3b5', va='center'); x += t.get_window_extent(R).width / 1080 + .008
         t = fig.text(x, .885, b, fontsize=16, fontweight='bold', color='white', va='center'); x += t.get_window_extent(R).width / 1080 + .028
-    # hook
-    fig.text(.5, .812, c['hook1'], fontsize=c.get('co1', 34), fontweight='black', color=INK, ha='center', va='center')
-    fig.text(.5, .757, c['hook2'], fontsize=c.get('co2', 34), fontweight='black', color=INK, ha='center', va='center',
-             bbox=dict(boxstyle='round,pad=0.25', fc='#ffd23f', ec='none'))
-    fig.add_artist(plt.Line2D([0, 1], [.718, .718], color=INK, lw=3))
-    ax = fig.add_axes([.02, .095, .89, .605]); ax.yaxis.tick_right(); ax.tick_params(labelsize=15, colors='#5f5a69', length=0)
+    APP = c.get('kieu', 'app' if c['loai'] in ('nen', 'duong') else 'cu') == 'app'  # 29/11 anh Huy gợi ý: kiểu ảnh app giá – chart chiếm gần hết khung, thẻ tin báo, hook 2 dòng to đè lên chart (đen + đỏ)
+    if not APP:
+        fig.text(.5, .812, c['hook1'], fontsize=c.get('co1', 34), fontweight='black', color=INK, ha='center', va='center')
+        fig.text(.5, .757, c['hook2'], fontsize=c.get('co2', 34), fontweight='black', color=INK, ha='center', va='center',
+                 bbox=dict(boxstyle='round,pad=0.25', fc='#ffd23f', ec='none'))
+        fig.add_artist(plt.Line2D([0, 1], [.718, .718], color=INK, lw=3))
+    ax = fig.add_axes([.02, .095, .89, .74] if APP else [.02, .095, .89, .605]); ax.yaxis.tick_right(); ax.tick_params(labelsize=15, colors='#5f5a69', length=0)
     for s in ('top', 'left', 'bottom', 'right'): ax.spines[s].set_visible(False)
     ax.grid(color='#f1eef4', lw=1)
     if c['loai'] == 'nen':
@@ -74,7 +75,7 @@ def ve(c):
         if any(s.get('ten') for s in c['series']): ax.legend(loc='upper left', fontsize=15, frameon=False)
     for m in c.get('muc', []): lo, hi = min(lo, m['g']), max(hi, m['g'])
     if c['loai'] == 'cot': ax.set_ylim(0, hi); ax.set_yticks([])
-    else: pad = (hi - lo) * c.get('dem', .18); ax.set_ylim(lo - pad, hi + pad)
+    else: pad = (hi - lo) * c.get('dem', .42 if APP else .18); ax.set_ylim(lo - pad, hi + pad)
     for v in c.get('vung', []):
         ax.axhspan(v['duoi'], v['tren'], color=v.get('mau', '#c43c32'), alpha=.10, lw=0)
         ax.text(.02 if v.get('trai') else .97, v['tren'], v['chu'], transform=ax.get_yaxis_transform(), ha='left' if v.get('trai') else 'right', va='bottom', fontsize=15, fontweight='semibold', color=v.get('mau_chu', '#7a2620'))
@@ -92,6 +93,22 @@ def ve(c):
                     fontsize=15, fontweight='semibold', color='white', va='center', ha='left' if d.get('dx', 30) >= 0 else 'right', zorder=9,
                     bbox=dict(boxstyle='round,pad=0.45,rounding_size=0.9', fc=INK, ec='none'),
                     arrowprops=dict(arrowstyle='-', color=INK, lw=1.3, shrinkA=0, shrinkB=5))
+    if APP:
+        import matplotlib.patheffects as pe
+        st = [pe.withStroke(linewidth=10, foreground='white')]
+        f1 = c.get('co1') if c.get('kieu') == 'app' and c.get('co1') else min(60, int(60 * 24 / max(len(c['hook1']), 1)))
+        f2 = c.get('co2') if c.get('kieu') == 'app' and c.get('co2') else min(60, int(60 * 24 / max(len(c['hook2']), 1)))
+        fig.text(.04, c.get('hook_y', .17), c['hook1'], fontsize=f1, fontweight='black', color=INK, path_effects=st)
+        fig.text(.04, c.get('hook_y', .17) - .085, c['hook2'], fontsize=f2, fontweight='black', color='#d32f2f', path_effects=st)
+        if not c.get('the') and c.get('tin'): c['the'] = {'nhan': c.get('nhan', 'TIN NÓNG'), 'tieu_de': c['tin']}
+        if c.get('the'):  # thẻ tin báo: nhãn đỏ + tiêu đề đậm
+            t = c['the']; x0, w = c.get('the_x', .43), c.get('the_w', .55); y1 = .845
+            fig.patches.append(Rectangle((x0, y1 - .045), w, .045, transform=fig.transFigure, color='#c62828', zorder=5))
+            fig.text(x0 + .015, y1 - .0225, t['nhan'], fontsize=17, color='white', va='center', zorder=6)
+            import textwrap
+            ln = textwrap.wrap(t['tieu_de'], c.get('the_cr', 30)); h = .052 * len(ln) + .02
+            fig.patches.append(Rectangle((x0, y1 - .045 - h), w, h, transform=fig.transFigure, color='white', zorder=5))
+            for i, l in enumerate(ln): fig.text(x0 + .015, y1 - .045 - .035 - .052 * i, l, fontsize=c.get('the_co', 24), fontweight='bold', color=INK, va='center', zorder=6)
     if c.get('don_vi'): fig.text(.92, .705, c['don_vi'], fontsize=13, color='#8a8496', ha='right')
     if c.get('nguon'): fig.text(.025, .018, c['nguon'], fontsize=13, color='#8a8496')
     fig.text(.975, .02, 'chungkhoanhuynguyen.com', fontsize=17, fontweight='semibold', color='#8a8496', ha='right')

@@ -49,3 +49,7 @@ Kiểu ảnh anh Huy chọn (FB chính từng lên view nhiều): màn hình app
 - Caption bài FPT 21/11 theo văn phong này: _fb/anh_lo/out/FPT_2111.txt (dùng bản này khi đăng 20:00).
 - 9 nhóm chọn sẵn (thứ tự checkbox 2–10 trong hộp "Chia sẻ lên nhóm"): Hội Nhà Đầu Tư Chứng Khoán Cá Nhân, Tâm Sự Chứng Khoán, Diễn Đàn Chứng Khoán Việt Nam, Cộng Đồng Chứng Khoán Việt Nam, ĐẦU TƯ CHỨNG KHOÁN CHO NGƯỜI MỚI, Chứng khoán Gen Z, Cafef - CHỨNG KHOÁN, TỰ HỌC CHỨNG KHOÁN CHO NGƯỜI MỚI, CHỨNG KHOÁN VIỆT. Chọn bằng JS input[type=checkbox].click() theo tên → Xong → kiểm "Đã chọn 9 nhóm" + 2 switch (nhãn AI, Quảng bá) false → Đăng. Thành công: toast "Bạn đã gửi bài viết…".
 - 21/11 15:15 đã đăng: ảnh dòng tiền 28/100 (dongtien_2111.jpg) + 9 nhóm.
+
+
+### Mẫu caption tin + phân tích (anh Huy gửi 29/11)
+Dòng 1 tiêu đề châm biếm có con số + 1 emoji → đoạn tin (ai, làm gì, bao nhiêu) → đoạn đặt 2 con số cạnh nhau cho thấy cái khó → đoạn nghịch lý/nước cờ → 1 câu chốt dí dỏm + 1 emoji. Ví dụ: "PNJ gọi vốn 8.000 tỷ: CV đẹp nhất là bản kiểm điểm lỗ 6.271 tỷ 😅" … "Thuyết phục kế toán thì PNJ đã làm xong, còn thuyết phục ví tiền của nhà đầu tư mới là bài toán thật sự. 💎"
