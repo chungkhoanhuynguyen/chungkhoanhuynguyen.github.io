@@ -2,6 +2,8 @@
 # Ghi data/hh_ohlc.json: {sym: [{time, open, high, low, close, volume}]} – 1 năm gần nhất. Chạy trong info.yml.
 import json, datetime, time, urllib.request, urllib.parse
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"}
+import base64
+_h = lambda x: base64.b64decode(x).decode()
 Q1 = _h("aHR0cHM6Ly9xdWVyeTEuZmluYW5jZS55YWhvby5jb20vdjgvZmluYW5jZS9jaGFydC8=")
 def get(url):
     for k in range(3):
