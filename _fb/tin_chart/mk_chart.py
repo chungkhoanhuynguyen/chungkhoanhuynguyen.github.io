@@ -124,7 +124,7 @@ def ve(c):
             fig.patches.append(FancyBboxPatch((x0, y1 - .045 - h), w, h, boxstyle='square,pad=0', transform=fig.transFigure, fc='white', ec='#e6e2ea', lw=1.2, zorder=5))
             for i, l in enumerate(ln): fig.text(x0 + .015, y1 - .045 - .032 - .045 * i, l, fontsize=c.get('the_co', 21), fontweight='bold', color=INK, va='center', zorder=6)
     if c.get('don_vi'): fig.text(.92, .705, c['don_vi'], fontsize=13, color='#8a8496', ha='right')
-    if c.get('nguon'): fig.text(.025, .018, c['nguon'], fontsize=13, color='#8a8496')
+    if c.get('nguon') and not APP: fig.text(.025, .018, c['nguon'], fontsize=13, color='#8a8496')  # 29/11 anh Huy: kiểu app không ghi nguồn trên ảnh
     fig.text(.975, .02, 'chungkhoanhuynguyen.com', fontsize=17, fontweight='semibold', color='#8a8496', ha='right')
     fig.savefig(c['ra'], dpi=100, facecolor='white'); plt.close(fig)
 
