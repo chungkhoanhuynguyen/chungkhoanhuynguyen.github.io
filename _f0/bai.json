@@ -415,30 +415,133 @@
 "slug": "cach-mo-tai-khoan-chung-khoan-vps",
 "kw": "mở tài khoản chứng khoán VPS",
 "title": "Cách mở tài khoản chứng khoán VPS online trên điện thoại",
-"desc": "Hướng dẫn mở tài khoản chứng khoán VPS online bằng CCCD, có người hỗ trợ 1:1, và cách đổi người tư vấn sang Huy Nguyễn nếu đã có tài khoản VPS.",
+"desc": "Mở tài khoản chứng khoán VPS online bằng CCCD trong 5–10 phút: chuẩn bị gì, 4 bước, lỗi eKYC hay gặp, tiền cho lô đầu, cách đổi người tư vấn.",
 "body": [
 [
 "p",
-"VPS là một trong những công ty chứng khoán có nhiều nhà đầu tư cá nhân tại Việt Nam. Anh chị có thể mở tài khoản VPS online trên điện thoại trong vài phút."
+"Chị Hoa, 42 tuổi, gửi tiết kiệm 15 năm, tối qua tải ứng dụng VPS định mở tài khoản. Đến bước quay khuôn mặt, máy báo \"không khớp\" hai lần. Chị tắt máy, nghĩ chắc phải ra quầy. (Chị Hoa là ví dụ giả định.)"
+],
+[
+"p",
+"Thật ra mở online chỉ mất khoảng <b>5–10 phút, miễn phí</b>, nếu chuẩn bị đúng 4 thứ và tránh 3 lỗi hay gặp dưới đây. Đọc xong, anh chị tự mở được, và biết làm gì ngay sau khi có số tài khoản."
 ],
 [
 "h2",
-"Các bước mở tài khoản VPS"
+"Mở tài khoản VPS cần chuẩn bị gì?"
+],
+[
+"p",
+"Cần đúng 4 thứ, đều phải đứng tên chính mình:"
+],
+[
+"ul",
+[
+"Căn cước công dân gắn chip còn hạn.",
+"Số điện thoại và email chính chủ để nhận mã OTP.",
+"Tài khoản ngân hàng đứng tên mình để nạp, rút tiền.",
+"Điện thoại có camera, chỗ ngồi đủ sáng, không ngược sáng."
+]
+],
+[
+"h2",
+"4 bước mở tài khoản VPS online"
+],
+[
+"p",
+"Bấm nút mở tài khoản bên dưới rồi làm theo 4 bước; người hỗ trợ Huy Nguyễn đã được gắn sẵn, không cần nhập mã."
 ],
 [
 "ol",
 [
-"Bấm vào link mở tài khoản VPS bên dưới (đã gắn sẵn người hỗ trợ, không cần nhập mã).",
-"Nhập số điện thoại, email, xác nhận OTP.",
-"Chụp CCCD hai mặt và quay khuôn mặt.",
-"Ký hợp đồng điện tử và nhận thông tin đăng nhập."
+"Nhập số điện thoại, email, xác nhận mã OTP.",
+"Chụp hai mặt CCCD, kiểm lại họ tên, ngày sinh máy tự điền.",
+"Quay khuôn mặt theo hướng dẫn để xác thực (eKYC).",
+"Ký hợp đồng điện tử, nhận số tài khoản và mật khẩu qua tin nhắn hoặc email."
 ]
 ],
 [
 "cta",
 "Bấm nút bên dưới, người hỗ trợ Huy Nguyễn đã được gắn sẵn, không cần nhập mã.",
 "https://openaccount.vps.com.vn/?MKTID=BJIE",
-"Mở tài khoản VPS"
+"Mở tài khoản online"
+],
+[
+"h2",
+"Ba lỗi hay gặp khi mở online"
+],
+[
+"p",
+"Phần lớn người bỏ dở kẹt ở ảnh CCCD hoặc bước quay mặt, không phải vì thủ tục khó."
+],
+[
+"table",
+[
+[
+"Lỗi",
+"Cách xử lý"
+],
+[
+"Ảnh CCCD lóa,<br>mất góc",
+"Chụp trên nền tối,<br>đủ sáng, đủ 4 góc"
+],
+[
+"Báo không khớp<br>khuôn mặt",
+"Bỏ kính, quay về phía<br>nguồn sáng"
+],
+[
+"Không liên kết<br>được ngân hàng",
+"Tài khoản ngân hàng<br>phải đúng tên mình"
+]
+]
+],
+[
+"h2",
+"Có số tài khoản rồi, làm gì trước?"
+],
+[
+"p",
+"Đổi mật khẩu và mã PIN đặt lệnh ngay, rồi nạp thử một khoản nhỏ. Cách nạp từng bước xem <a href=\"/f0/cach-nap-tien-vao-tai-khoan-chung-khoan.html\">cách nạp tiền vào tài khoản chứng khoán</a>."
+],
+[
+"ol",
+[
+"Đổi mật khẩu đăng nhập và mã PIN.",
+"Nạp thử một khoản nhỏ, rút thử về ngân hàng để chắc liên kết đúng.",
+"Đọc <a href=\"/f0/cach-mua-co-phieu-lan-dau.html\">cách mua cổ phiếu lần đầu</a> và <a href=\"/f0/gio-giao-dich-chung-khoan.html\">giờ giao dịch</a> trước khi đặt lệnh."
+]
+],
+[
+"h2",
+"Cần bao nhiêu tiền cho lô cổ phiếu đầu tiên?"
+],
+[
+"p",
+"Vài triệu đồng là đủ. Lô chẵn là <b>100 cổ phiếu</b>; muốn mua ít hơn thì đặt lệnh lô lẻ (1–99 cổ phiếu), xem <a href=\"/f0/lo-chan-lo-le.html\">lô chẵn, lô lẻ</a>. Ví dụ giả định:"
+],
+[
+"table",
+[
+[
+"Giá 1 cổ phiếu",
+"Tiền mua 100 cổ phiếu"
+],
+[
+"10.000 đ",
+"1 triệu"
+],
+[
+"20.000 đ",
+"2 triệu"
+],
+[
+"50.000 đ",
+"5 triệu"
+]
+]
+],
+[
+"p",
+"Cộng thêm phí giao dịch và thuế khi bán, xem <a href=\"/f0/phi-giao-dich-va-thue-chung-khoan.html\">phí giao dịch và thuế</a>. Giá từng mã cập nhật mỗi phiên ở trang <a href=\"/soi-ma-mien-phi.html\">soi mã miễn phí</a>."
 ],
 [
 "h2",
@@ -455,6 +558,10 @@
 [
 "h2",
 "Đã có tài khoản VPS? Đổi người tư vấn sang Huy Nguyễn"
+],
+[
+"p",
+"Không cần mở tài khoản mới; đổi trong ứng dụng SmartOne khoảng 1 phút:"
 ],
 [
 "ol",
@@ -474,18 +581,38 @@
 873
 ],
 [
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Mở hộ bằng giấy tờ người khác.</b> Tài khoản phải đứng tên chính mình; tiền chỉ rút được về ngân hàng đúng tên.",
+"<b>Chưa đổi mật khẩu, mã PIN.</b> Mật khẩu gửi qua tin nhắn nên đổi ngay lần đầu đăng nhập.",
+"<b>Nạp hết tiền rồi mới học đặt lệnh.</b> Nạp thử ít trước, học các loại lệnh rồi mới mua."
+]
+],
+[
 "p",
-"Cần bao nhiêu tiền cho lô cổ phiếu đầu tiên và các lỗi eKYC hay gặp, xem bài <a href=\"/f0/cach-mo-tai-khoan-chung-khoan.html\">cách mở (tạo, đăng ký) tài khoản chứng khoán online</a>."
+"Muốn mở thêm tài khoản thứ hai, hướng dẫn mở tài khoản MBS ở <a href=\"/mo-tai-khoan-chung-khoan.html#mbs\">trang mở tài khoản chứng khoán</a>. Các bước chung cho mọi công ty: <a href=\"/f0/cach-mo-tai-khoan-chung-khoan.html\">cách mở tài khoản chứng khoán online</a>."
+],
+[
+"p",
+"Kẹt ở bước nào, anh chị nhắn Zalo 0365.188.286 – em hướng dẫn từng bước."
 ]
 ],
 "faq": [
 [
-"Đã có tài khoản VPS, muốn Huy Nguyễn hỗ trợ thì làm sao?",
-"Vào SmartOne → Quản lý dịch vụ → Đổi chuyên gia tư vấn → nhập ID BJIE (Nguyễn Huy Anh), tích cả 3 mục và Gửi yêu cầu."
+"Mở tài khoản chứng khoán VPS online mất bao lâu?",
+"Thường khoảng 5–10 phút nếu chuẩn bị sẵn CCCD gắn chip, số điện thoại, email và tài khoản ngân hàng đứng tên mình. Lỗi hay gặp nhất là ảnh CCCD lóa và quay mặt ngược sáng."
 ],
 [
 "Mở tài khoản VPS có mất phí không?",
 "Mở tài khoản thường miễn phí, phí chỉ phát sinh khi giao dịch theo biểu phí của VPS."
+],
+[
+"Đã có tài khoản VPS, muốn Huy Nguyễn hỗ trợ thì làm sao?",
+"Vào SmartOne → Quản lý dịch vụ → Đổi chuyên gia tư vấn → nhập ID BJIE (Nguyễn Huy Anh), tích cả 3 mục và Gửi yêu cầu."
 ]
 ],
 "rel": [
@@ -495,20 +622,7 @@
 "cach-mua-co-phieu-lan-dau"
 ],
 "grp": 1,
-"add": [
-[
-"h2",
-"Tóm lại"
-],
-[
-"ul",
-[
-"Chuẩn bị CCCD, số điện thoại, email và tài khoản ngân hàng chính chủ.",
-"Làm theo các bước eKYC trên ứng dụng, nhận số tài khoản qua tin nhắn hoặc email.",
-"Đổi mật khẩu, mã PIN ngay và học <a href=\"/f0/cac-loai-lenh-chung-khoan.html\">các loại lệnh</a> trước khi giao dịch."
-]
-]
-]
+"mod": "2026-11-29"
 },
 {
 "slug": "mo-tai-khoan-chung-khoan-tren-dien-thoai",
@@ -1020,28 +1134,23 @@
 [
 [
 "Tiêu chí",
-"Vì sao quan trọng",
-"Kiểm nhanh"
+"Vì sao · kiểm nhanh"
 ],
 [
-"Ứng dụng ổn định",
-"Phiên thị trường biến động mạnh, ứng dụng treo là mất cơ hội hoặc không bán được",
-"Đọc đánh giá trên kho ứng dụng"
+"Ứng dụng<br>ổn định",
+"Phiên biến động mạnh, app treo<br>là không bán được · đọc đánh giá"
 ],
 [
 "Phí giao dịch",
-"Giao dịch nhiều thì phí cộng dồn lớn",
-"Xem biểu phí công khai"
+"Giao dịch nhiều, phí cộng dồn<br>· xem biểu phí công khai"
 ],
 [
 "Người hỗ trợ",
-"Người mới dễ đặt nhầm lệnh, nhầm giá",
-"Hỏi thử 1 câu xem có ai trả lời"
+"Người mới dễ nhầm lệnh, nhầm giá<br>· hỏi thử 1 câu"
 ],
 [
 "Lãi vay ký quỹ",
-"Chỉ quan trọng nếu sau này vay",
-"Xem lãi suất công bố"
+"Chỉ cần nếu sau này vay<br>· xem lãi suất công bố"
 ]
 ]
 ],
@@ -1085,11 +1194,11 @@
 "cta",
 "Mở tài khoản cùng Huy Nguyễn để được hỗ trợ 1:1 trong giai đoạn đầu.",
 "https://openaccount.vps.com.vn/?MKTID=BJIE",
-"Mở tài khoản VPS"
+"Mở tài khoản online"
 ],
 [
 "p",
-"<small>Giá đóng cửa 17/11/2026 từ dữ liệu bảng giá của web. Ví dụ chị Lan là giả định minh hoạ. Bài chia sẻ kiến thức, không phải khuyến nghị mua bán.</small>"
+"<small>Giá đóng cửa 17/11/2026 từ dữ liệu bảng giá của web. Ví dụ chị Lan là giả định minh hoạ.</small>"
 ]
 ],
 "faq": [
@@ -1114,7 +1223,7 @@
 "mo-tai-khoan-chung-khoan-tren-dien-thoai"
 ],
 "grp": 1,
-"mod": "2026-11-17"
+"mod": "2026-11-29"
 },
 {
 "slug": "cach-mua-co-phieu-lan-dau",
@@ -37585,8 +37694,15 @@
 "Là phần trăm thu nhập mỗi tháng dùng để trả các khoản nợ: gốc cộng lãi của vay mua nhà, trả góp xe, điện thoại, vay tiêu dùng, thẻ tín dụng. Công thức:"
 ],
 [
-"p",
-"<b>Tỷ lệ trả nợ = Tổng tiền trả nợ mỗi tháng ÷ Tổng thu nhập mỗi tháng × 100%</b>"
+"table",
+[
+[
+"Công thức"
+],
+[
+"Tổng tiền trả nợ mỗi tháng<br>÷ Tổng thu nhập mỗi tháng × 100%"
+]
+]
 ],
 [
 "p",
@@ -37672,12 +37788,15 @@
 "Tra lợi nhuận từng quý"
 ],
 [
-"p",
-"Ví dụ cụ thể: hai vợ chồng thu nhập 50 triệu, khoản vay mua nhà hết ưu đãi từ 8,5% lên 14% đẩy tỷ lệ trả nợ từ 42% lên 59%, xem bài <a href='/f0/het-uu-dai-lai-suat-vay-mua-nha.html'>hết ưu đãi lãi vay mua nhà</a>."
+"h2",
+"Ví dụ có số thật"
 ],
 [
-"p",
-"<small>Chia sẻ kiến thức, không phải khuyến nghị vay hay đầu tư.</small>"
+"ul",
+[
+"hai vợ chồng thu nhập 50 triệu, khoản vay mua nhà hết ưu đãi từ 8,5% lên 14% đẩy tỷ lệ trả nợ từ 42% lên 59%, xem bài <a href='/f0/het-uu-dai-lai-suat-vay-mua-nha.html'>hết ưu đãi lãi vay mua nhà</a>.",
+"Đi đấu giá đất với 1,2 tỷ để dành: trúng lô 100 m² ở 60 triệu/m² phải vay 4,8 tỷ, riêng tiền lãi giả định 40 triệu/tháng đã bằng 114% thu nhập 35 triệu – xem <a href=\"/f0/dau-gia-dat-tien-dat-truoc-bo-coc.html\">đấu giá đất: vì sao trúng rồi vẫn bỏ cọc</a>."
+]
 ]
 ],
 "faq": [
@@ -37695,13 +37814,15 @@
 ]
 ],
 "rel": [
+"dau-gia-dat-tien-dat-truoc-bo-coc",
 "het-uu-dai-lai-suat-vay-mua-nha",
 "quy-du-phong-truoc-khi-dau-tu",
 "cho-vay-tieu-dung-va-cho-vay-doanh-nghiep-khac-gi",
 "tinh-tien-tra-gop-vay-mua-nha",
 "luong-thuc-te-la-gi",
 "tich-san-cho-nguoi-luong-10-trieu"
-]
+],
+"mod": "2026-11-29"
 },
 {
 "slug": "dan-so-vang-la-gi",
@@ -38046,16 +38167,24 @@
 "Nguyên tắc quản trị rủi ro"
 ],
 [
-"p",
-"Chỉ dùng tiền nhàn rỗi, không thế chấp tài sản duy nhất của gia đình, giữ quỹ dự phòng, tính trước kịch bản đất đứng im 3 năm mà vẫn trả được lãi."
+"ul",
+[
+"Chỉ dùng tiền nhàn rỗi, không thế chấp tài sản duy nhất của gia đình.",
+"Giữ quỹ dự phòng riêng, không dồn hết vào lô đất.",
+"Tính trước kịch bản đất đứng im 3 năm mà vẫn trả được lãi bằng thu nhập."
+]
 ],
 [
-"p",
-"Ví dụ mới nhất là đất quanh các ga đường sắt tốc độ cao: lô 2 tỷ vay 1,2 tỷ, tiền lãi đến năm 2035 đã bằng 54% giá mua. Phép tính đầy đủ ở bài <a href=\"/f0/duong-sat-toc-do-cao-bac-nam-ai-tra-tien.html\">đường sắt tốc độ cao 67 tỷ USD: ai trả tiền, tiền về túi ai</a>."
+"h2",
+"Ví dụ có số thật"
 ],
 [
-"p",
-"Ví dụ mới: đất Phú Quốc trước APEC 2027 – lô 2,4 tỷ vay 1,4 tỷ, lãi 10% mỗi tháng gần 11,7 triệu; giảm 30% như năm 2018 thì mất khoảng 1 tỷ. Phép tính ở bài <a href=\"/f0/apec-2027-phu-quoc-dat-co-sot-lai.html\">APEC 2027 Phú Quốc: đất có sốt như 2018?</a>"
+"ul",
+[
+"<b>Đấu giá đất:</b> Mê Linh khởi điểm 5,6 triệu/m², trúng hơn 83 triệu. Đặt trước 112 triệu nhưng trúng 60 triệu/m² là phải nộp 6 tỷ, vay 4,8 tỷ – lãi 40 triệu/tháng. Xem <a href=\"/f0/dau-gia-dat-tien-dat-truoc-bo-coc.html\">đấu giá đất: vì sao trúng rồi vẫn bỏ cọc</a>.",
+"<b>Đất quanh ga đường sắt tốc độ cao:</b> lô 2 tỷ vay 1,2 tỷ, tiền lãi đến năm 2035 đã bằng 54% giá mua – <a href=\"/f0/duong-sat-toc-do-cao-bac-nam-ai-tra-tien.html\">phép tính đầy đủ</a>.",
+"<b>Đất Phú Quốc trước APEC 2027:</b> lô 2,4 tỷ vay 1,4 tỷ, lãi 10% mỗi tháng gần 11,7 triệu; giảm 30% như năm 2018 thì mất khoảng 1 tỷ – <a href=\"/f0/apec-2027-phu-quoc-dat-co-sot-lai.html\">APEC 2027 Phú Quốc</a>."
+]
 ]
 ],
 "faq": [
@@ -38065,6 +38194,7 @@
 ]
 ],
 "rel": [
+"dau-gia-dat-tien-dat-truoc-bo-coc",
 "apec-2027-phu-quoc-dat-co-sot-lai",
 "duong-sat-toc-do-cao-bac-nam-ai-tra-tien",
 "quy-du-phong-truoc-khi-dau-tu",
@@ -38072,7 +38202,7 @@
 "bong-bong-tai-san-la-gi",
 "quan-tri-von-la-gi"
 ],
-"mod": "2026-11-24"
+"mod": "2026-11-29"
 },
 {
 "slug": "ly-thuyet-tro-choi-la-gi",
@@ -44932,5 +45062,353 @@
 "mua-trung-binh-gia-dca",
 "quy-du-phong-truoc-khi-dau-tu"
 ]
+},
+{
+"slug": "dau-gia-dat-tien-dat-truoc-bo-coc",
+"kw": "đấu giá đất bỏ cọc",
+"grp": 7,
+"date": "2026-11-29",
+"title": "Đấu giá đất: đặt trước 20–50%, vì sao trúng rồi vẫn bỏ cọc?",
+"desc": "Mê Linh khởi điểm 5,6 triệu/m², trúng hơn 83 triệu. Cọc 112 triệu nhưng trúng phải nộp cả lô 6 tỷ. Luật mới siết cọc 20–50%, phép thử trước khi giơ biển.",
+"faq": [
+[
+"Tiền đặt trước đấu giá đất bao nhiêu phần trăm?",
+"Luật Đấu giá tài sản (sửa đổi) thông qua ngày 20/11/2026 quy định đất ở 20–50% giá khởi điểm, hiệu lực 1/7/2027. Từ 6/1/2026 đến 28/2/2027 áp Nghị quyết 66.11: 10–50%; luật cũ là 5–20%."
+],
+[
+"Trúng đấu giá đất rồi bỏ cọc bị gì?",
+"Mất khoản tiền đặt trước. Theo Nghị quyết 66.11/2026, người trúng mà không nộp tiền có thể bị cấm tham gia đấu giá 2–5 năm; nộp thiếu bị cấm 6 tháng–3 năm. Năm 2026 ở Phát Diệm (Ninh Bình) đã có 26 người bị cấm 3 năm."
+],
+[
+"Có 1,2 tỷ đi đấu giá lô 100 m² được không?",
+"Vào phiên thì được nếu đủ tiền đặt trước, nhưng nếu chỉ dùng tiền mình có thì giá tối đa khoảng 12 triệu/m². Trúng 60 triệu/m² thì phải vay 4,8 tỷ; lãi giả định 10%/năm là 40 triệu/tháng, chưa tính gốc."
+]
+],
+"rel": [
+"vay-mua-dat-nen-rui-ro",
+"ty-le-tra-no-tren-thu-nhap-la-gi",
+"tinh-tien-tra-gop-vay-mua-nha",
+"mua-nha-lai-suat-0-phan-tram",
+"bong-bong-tai-san-la-gi",
+"apec-2027-phu-quoc-dat-co-sot-lai"
+],
+"body": [
+[
+"p",
+"Tối thứ Năm, anh Cường – thợ điện nước, hai vợ chồng để dành 8 năm được <b>1,2 tỷ</b> – nhận tin nhắn nhóm Zalo: \"40 lô đất ven đô, trúng xong bán lại chênh 300 triệu, đi thôi!\" Tiền đặt trước chỉ 112 triệu. Anh thấy nhẹ người."
+],
+[
+"p",
+"Anh Cường là nhân vật giả định như trong video, số liệu thật, em tự tính. Đọc xong, anh chị biết tiền đặt trước là gì, vì sao luật phải siết, và tự soi được nhà mình có nên giơ biển hay không."
+],
+[
+"ul",
+[
+"<b>Giá khởi điểm:</b> giá thấp nhất nhà nước đưa ra để bắt đầu trả giá.",
+"<b>Phiên, lô (thửa):</b> buổi đấu giá và từng mảnh đất được đem ra đấu.",
+"<b>Giơ biển:</b> trả giá cao hơn người trước; ai trả cao nhất là trúng.",
+"<b>Bỏ cọc:</b> trúng rồi không nộp đủ tiền, chấp nhận mất khoản đã nộp trước."
+]
+],
+[
+"h2",
+"Đấu giá đất ở Mê Linh trúng cao gấp bao nhiêu lần?"
+],
+[
+"p",
+"Gần <b>15 lần</b>. Phiên 29/12/2025 ở Mê Linh (Hà Nội) có 40 thửa, khởi điểm 5,6 triệu/m²; lô trúng cao nhất hơn 83 triệu/m², thấp nhất cũng hơn 53 triệu (Báo Đầu tư 14/1/2026)."
+],
+[
+"table",
+[
+[
+"Phiên Mê Linh 29/12/2025",
+"Con số"
+],
+[
+"Giá khởi điểm",
+"5,6 triệu/m²"
+],
+[
+"Giá trúng thấp nhất",
+"hơn 53 triệu/m²"
+],
+[
+"Giá trúng cao nhất",
+"<b>hơn 83 triệu/m²</b>"
+],
+[
+"Tổng khởi điểm 40 thửa",
+"≈ 23,2 tỷ<br>(em tự tính)"
+],
+[
+"Tổng tiền trúng",
+"hơn 322 tỷ"
+]
+]
+],
+[
+"p",
+"Cả 40 thửa cộng lại cao hơn khởi điểm khoảng 298,8 tỷ. Con số ấy lan nhanh trong các nhóm đất, và chính nó khiến người như anh Cường nghĩ \"trúng là có lời\"."
+],
+[
+"h2",
+"Tiền đặt trước đấu giá đất là gì?"
+],
+[
+"p",
+"Là khoản phải nộp trước để được vào phiên, tính theo <b>giá khởi điểm</b>, không theo giá trúng. Không trúng thì được trả lại; trúng mà không nộp đủ tiền thì mất khoản này (dân gian gọi là \"bỏ cọc\")."
+],
+[
+"ul",
+[
+"Lô 100 m², khởi điểm 5,6 triệu/m² → cả lô 560 triệu.",
+"Đặt trước 20% → <b>112 triệu</b> là được giơ biển.",
+"Nếu đặt trước 50% → 280 triệu."
+]
+],
+[
+"h2",
+"Luật mới siết tiền đặt trước thế nào?"
+],
+[
+"p",
+"Đất ở phải đặt trước <b>20–50%</b> giá khởi điểm. Sáng 20/11/2026, Quốc hội thông qua Luật Đấu giá tài sản (sửa đổi) – luật mới có hiệu lực từ 1/7/2027 (Công Thương, VietnamPlus 20/11/2026)."
+],
+[
+"table",
+[
+[
+"Giai đoạn",
+"Tiền đặt trước"
+],
+[
+"Luật cũ",
+"5–20%"
+],
+[
+"Nghị quyết 66.11/2026<br>(6/1/2026 – 28/2/2027)",
+"10–50%"
+],
+[
+"Luật mới, đất ở<br>(từ 1/7/2027)",
+"<b>20–50%</b>"
+]
+]
+],
+[
+"p",
+"Ngay lúc này, theo Nghị quyết 66.11 của Chính phủ, người trúng đấu giá đất mà không nộp tiền có thể bị cấm tham gia đấu giá 2–5 năm; nộp thiếu bị cấm 6 tháng–3 năm (VietnamFinance, Báo Đầu tư 6/1/2026)."
+],
+[
+"h2",
+"Đặt trước 112 triệu, trúng rồi phải nộp bao nhiêu?"
+],
+[
+"p",
+"Phải nộp <b>cả lô</b>. Em giả định anh Cường trúng 60 triệu/m² – giữa mức thấp nhất và cao nhất ở Mê Linh – lô 100 m² là 6 tỷ. Số 1,2 tỷ để dành chỉ đủ 20%; phải vay thêm 4,8 tỷ."
+],
+[
+"table",
+[
+[
+"Giá trúng<br>(lô 100 m²)",
+"Phải vay<br>thêm",
+"Lãi mỗi tháng<br>(% thu nhập)"
+],
+[
+"12 tr/m² = 1,2 tỷ",
+"0",
+"0"
+],
+[
+"30 tr/m² = 3 tỷ",
+"1,8 tỷ",
+"15 tr (43%)"
+],
+[
+"53 tr/m² = 5,3 tỷ",
+"4,1 tỷ",
+"34,2 tr (98%)"
+],
+[
+"60 tr/m² = 6 tỷ",
+"4,8 tỷ",
+"<b>40 tr (114%)</b>"
+],
+[
+"83 tr/m² = 8,3 tỷ",
+"7,1 tỷ",
+"59,2 tr (169%)"
+]
+]
+],
+[
+"p",
+"Giả định để so, không phải dự báo: lãi vay 10%/năm, chỉ tính tiền lãi chưa tính gốc, thu nhập cả nhà 35 triệu/tháng. Ở mức 60 triệu/m², riêng tiền lãi đã hơn cả thu nhập."
+],
+[
+"h2",
+"Vì sao người ta trả giá thật cao rồi bỏ cọc?"
+],
+[
+"p",
+"Vì khi tiền đặt trước thấp, cái giá của việc bỏ đi rất rẻ. Ở lô cao nhất Mê Linh, đặt trước 20% (1,12 triệu/m²) chỉ bằng <b>1,35%</b> giá trúng; kể cả mức 50% cũng chỉ khoảng 3,4%."
+],
+[
+"ul",
+[
+"<b>Trúng để bán lại:</b> nhiều người không định ở, chỉ mong bán \"chênh\" trước hạn nộp tiền ghi trong quy chế phiên. Không bán kịp thì bỏ cọc.",
+"<b>Thổi giá:</b> Báo Đầu tư từng viết về chuyện thổi giá rồi bỏ cọc – giá trúng cao có thể bị lấy làm mốc rao bán đất quanh đó.",
+"<b>Trả giá theo đám đông:</b> phòng đấu đông người, giá nhảy liên tục, dễ giơ biển quá số tiền mình có."
+]
+],
+[
+"table",
+[
+[
+"Vụ việc",
+"Chuyện gì xảy ra"
+],
+[
+"Thanh Oai 8/2024",
+"55 trường hợp bỏ cọc,<br>≈ 80% người trúng"
+],
+[
+"Thủ Thiêm 2021",
+"Trúng 3.820 tỷ (gấp 6,6<br>khởi điểm), bỏ cọc 115 tỷ"
+],
+[
+"Thủ Thiêm đấu lại",
+"Khởi điểm gần 1.902 tỷ,<br>≈ một nửa giá từng trúng"
+],
+[
+"Phát Diệm 3/2026",
+"26 người bị cấm<br>đấu giá đất 3 năm"
+]
+]
+],
+[
+"p",
+"Nguồn: Người Quan Sát 23/12/2024; 24hmoney 17/8/2026, Tiền Phong 18/8/2026; Báo Đấu thầu 11/6/2026."
+],
+[
+"h2",
+"\"Trúng xong bán lại chênh 300 triệu\" có thật không?"
+],
+[
+"p",
+"Đó thường là <b>giá rao</b>, chưa phải giá đã bán. Sau phiên Mê Linh, một số lô được rao chênh 250–500 triệu (Báo Đầu tư 14/1/2026). Nhưng ai sẽ mua lại?"
+],
+[
+"ul",
+[
+"Lô 138 m² trúng giá cao nhất: hơn <b>11,4 tỷ</b>.",
+"Thu nhập bình quân ở Mê Linh: khoảng 75 triệu/người/năm.",
+"Tức lô ấy bằng khoảng 153 năm thu nhập của một người ở đó (em tự tính)."
+]
+],
+[
+"p",
+"Lần trước đông không có nghĩa lần sau vẫn đông. Hoài Đức 8/2024: hơn 700 hồ sơ cho 19 lô, trúng cao nhất 133,3 triệu/m² (gấp 18,3 lần khởi điểm, VTC News)."
+],
+[
+"p",
+"Phiên 4/11/2024 cùng huyện chỉ còn khoảng 140 người, cao nhất 103,3 triệu – thấp hơn 22,5% (Báo Đầu tư 23/11/2024)."
+],
+[
+"h2",
+"Phép thử trước khi giơ biển"
+],
+[
+"p",
+"Câu hỏi duy nhất: nếu trúng ở giá mình định trả, mỗi tháng nhà mình trả nợ bao nhiêu so với thu nhập cả nhà? Đây là mốc em tự đặt để soi, anh chị cân theo nhà mình."
+],
+[
+"table",
+[
+[
+"Trả nợ mỗi tháng",
+"Nghĩa là"
+],
+[
+"Không phải vay",
+"Chỉ còn lo chuyện giá"
+],
+[
+"Dưới 30% thu nhập",
+"Vẫn phải tính kỹ từng kỳ"
+],
+[
+"Từ 30% trở lên",
+"Căng"
+],
+[
+"Trên 50%",
+"<b>Rất căng</b> – một tháng<br>hụt thu là vỡ kế hoạch"
+]
+]
+],
+[
+"p",
+"Cách tự tính tỷ lệ này xem bài <a href=\"/f0/ty-le-tra-no-tren-thu-nhap-la-gi.html\">tỷ lệ trả nợ trên thu nhập</a>; tính tiền trả cả gốc lẫn lãi theo tháng ở <a href=\"/f0/tinh-tien-tra-gop-vay-mua-nha.html\">tính tiền trả góp vay mua nhà</a>."
+],
+[
+"h2",
+"Anh Cường có mấy con đường?"
+],
+[
+"p",
+"Ba con đường, và cả ba đều giữ được 1,2 tỷ. Cuối cùng anh Cường chọn không đi phiên này; tuần sau anh Hùng kể giá lên 70 triệu thì run tay rút, tiền đặt trước được trả lại."
+],
+[
+"ol",
+[
+"<b>Không đi phiên này</b> – tiền để dành vẫn còn nguyên.",
+"<b>Đi, nhưng chỉ trả trong tiền mình có</b> – 1,2 tỷ cho 100 m² là tối đa khoảng 12 triệu/m², chưa kể thuế phí. Ở Mê Linh, lô trúng thấp nhất đã hơn 53 triệu/m², nên mức này khó trúng ở một phiên như thế – đó cũng là một câu trả lời.",
+"<b>Đứng ngoài, hỏi giá đã bán thật</b> quanh đó, không hỏi giá rao."
+]
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Nhìn tiền đặt trước, quên giá cả lô.</b> 112 triệu chỉ là vé vào; trúng là phải nộp hàng tỷ trong thời hạn ngắn.",
+"<b>Tin giá rao là giá bán.</b> \"Chênh 300 triệu\" trong nhóm chat chưa phải tiền đã về túi ai.",
+"<b>Nghĩ bỏ cọc là xong.</b> Nay ngoài mất cọc còn có thể bị cấm đấu giá 2–5 năm."
+]
+],
+[
+"h2",
+"Checklist trước khi nộp hồ sơ"
+],
+[
+"ul",
+[
+"Tính giá cả lô ở mức mình định trả, không chỉ tiền đặt trước.",
+"Ghi rõ số tiền tối đa sẽ giơ biển – vượt là dừng.",
+"Tính tiền lãi mỗi tháng nếu phải vay, so với thu nhập cả nhà.",
+"Hỏi giá những lô đã bán thật quanh đó.",
+"Đọc hạn nộp tiền trong quy chế phiên đấu giá.",
+"Hỏi chị em, người nhà đã từng đi đấu giá: lần trước ra sao?"
+]
+],
+[
+"p",
+"Ba mốc nên ghi lịch: 11/12/2026 Thủ Thiêm dự kiến đấu giá trực tuyến 3.790 căn hộ, đặt trước hơn 3.650 tỷ (Tạp chí Kinh tế Tài chính 11/11/2026); 28/2/2027 Nghị quyết 66.11 hết hạn; 1/7/2027 luật mới có hiệu lực."
+],
+[
+"p",
+"Rủi ro khi vay để mua đất lúc sốt, xem thêm <a href=\"/f0/vay-mua-dat-nen-rui-ro.html\">vay mua đất nền lúc sốt</a>. Muốn tính xem nhà mình gánh được khoản vay bao nhiêu, anh chị nhắn Zalo 0365.188.286 – em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Công Thương, Tin nhanh chứng khoán, VietnamPlus 20/11/2026; VietnamFinance, Báo Đầu tư 6/1/2026; Báo Đầu tư 14/1/2026, 23/11/2024; Người Quan Sát 23/12/2024; VTC News 19–20/8/2024; 24hmoney 17/8/2026; Tiền Phong 18/8/2026; Báo Đấu thầu 11/6/2026; Tạp chí Kinh tế Tài chính 11/11/2026. Nhân vật là giả định; em tự tính các phép nhân, chia.</small>"
+]
+],
+"mod": "2026-11-29"
 }
 ]
