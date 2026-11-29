@@ -3412,7 +3412,7 @@ try{(function(){
 
 /* ===== BÍ CẢNH+ (25/11): mở mỗi 2 tiếng vào giờ chẵn, mỗi lần 5 phút (27/11: trước 20); tu vi x10, rơi đồ x100; bot người chơi vào đông tranh rương, quái và rương hồi liên tục ===== */
 try{(function(){
- const DUR=15,FORCE=/bcnow/.test(location.search);let T0=0,CT=40,hudT=0,annKey='',preKey='';
+ const DUR=5,STAY=15,FORCE=/bcnow/.test(location.search);let T0=0,CT=40,hudT=0,annKey='',preKey='';
  function open(){if(FORCE)return true;const t=vnNow();return t.h%2===0&&t.m<DUR}
  function left(){if(FORCE)return DUR*60;const t=vnNow();return Math.max(1,(DUR-1-t.m)*60+(60-t.s))}
  function nextTxt(){const t=vnNow();const h=(t.h%2===0&&t.m<DUR)?t.h:(t.h+(t.h%2?1:2))%24;return String(h).padStart(2,'0')+':00'}
@@ -3436,8 +3436,9 @@ try{(function(){
    if(best){if(bd<2.2){best.open=true;best.m.children[1].rotation.x=-1.2;best.m.children[1].position.z=-.4;const q=best.m.position;boom(q.clone().setY(q.y+1),30,[2.4,2,.6],6,.6,.6,2);if(q.distanceTo(hp)<30){sfx('pickup');bubble(e,pick(SAY.slice(4)))}if(Math.random()<.25)chat('<span class="n">'+esc(e.name)+'</span>: '+pick(['vừa mở được rương bí cảnh','rương này đồ ngon phết','bí cảnh đông quá, tranh không kịp']),'');e.trav=false;e.wp=null}
     else{e.trav=true;e.wp=e.wp||new T.Vector3();e.wp.copy(best.m.position)}}})}
  const _e=enterBC;enterBC=function(){if(BC.in||hero.dead||creating)return;if(typeof BF!=='undefined'&&BF.in)return chat('Đang ở Chiến Trường Tiên Ma, chưa vào Bí Cảnh được.','k');
-  if(!open())return chat('Bí Cảnh Huyết Nguyệt chưa mở. Bí cảnh mở vào các <b>giờ chẵn</b> (0h, 2h, 4h … 22h), mỗi lần '+DUR+' phút. Lần tới: <b>'+nextTxt()+'</b>.','k');
-  BC.day='';_e();if(!BC.in)return;BC.t=left();CT=35;const L=hl();bcFoes.forEach(e=>{if(e.c.beast)e.lv=L});const b=$('bcbtn');if(b)b.remove()};
+  if(!open())return chat('Bí Cảnh Huyết Nguyệt chưa mở. Bí cảnh mở vào các <b>giờ chẵn</b> (0h, 2h, 4h … 22h), cổng mở '+DUR+' phút để vào, ở trong tối đa '+STAY+' phút. Lần tới: <b>'+nextTxt()+'</b>.','k');
+  BC.day='';_e();if(!BC.in)return;/* 30/11: cổng mở 5 phút để vào, ở trong tối đa 15 phút rồi tự đưa ra (đồng hồ thật, không phụ thuộc khung hình) */BC.t=STAY*60;BC.until=Date.now()+STAY*60000;CT=35;const L=hl();bcFoes.forEach(e=>{if(e.c.beast)e.lv=L});const b=$('bcbtn');if(b)b.remove()};
+ setInterval(()=>{try{if(BC.in&&BC.until){const r=(BC.until-Date.now())/1000;BC.t=Math.max(0,Math.min(BC.t,r));if(r<=0){BC.until=0;leaveBC('Hết 15 phút trong Bí Cảnh. Đã đưa về Đại Quảng Trường.')}}}catch(e){}},1000);
  const _l=leaveBC;leaveBC=function(m){(BC.bots||[]).forEach(e=>{e.hostile=0;e.trav=false;e.wp=null;e.fleeT=0});_l(m)};
  function hud(){const b=$('bcbtn'),ok=open()&&!creating&&!hero.dead&&!BC.in&&!(typeof BF!=='undefined'&&BF.in);
   const t=vnNow(),key=t.day+'-'+t.h;if(open()&&annKey!==key&&!creating){annKey=key;announce('✦ Bí Cảnh Huyết Nguyệt đã mở — rương báu và hung thú tinh anh, trong '+DUR+' phút!')}
