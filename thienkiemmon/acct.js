@@ -142,7 +142,7 @@ var TKACCT = (function () {
   function pick(i) { ss('tkm_slot', user.uid + ':' + i); ss('tkm_new', null); ss('tkm_auto', '1'); ss('tkm_pend', 'L' + (prof.chars[i].save || '')); restore(prof.chars[i].save); acctBank(); location.reload(); }
   function resume() { var a; try { a = JSON.parse(ls('tkm_auth') || 'null'); } catch (e) { } if (!a) return Promise.reject(err('NO_SESSION')); user = { uid: a.u, email: a.e }; return token(); }
   function boot() {
-    if (/noacct/.test(location.search) || /crazygames/.test(location.hostname) || /[?&]cg\b/.test(location.search)) return;
+    if (/noacct/.test(location.search)) return;
     var s = ss('tkm_slot');
     /* 26/11: tải lại trang (F5) thì về màn chọn máy chủ / nhân vật — chỉ vào thẳng game ngay sau khi vừa bấm chọn hoặc tạo nhân vật */
     if (s === 'off') { ss('tkm_slot', null); s = null; }
