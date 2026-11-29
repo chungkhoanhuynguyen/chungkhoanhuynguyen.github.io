@@ -2799,10 +2799,10 @@ const RUNEX={};function sectRune(k){if(RUNEX[k])return RUNEX[k];const c=k==='ma'
  for(let i=0;i<24;i++){g.save();g.rotate(i/24*6.283);g.translate(0,-215);g.font='bold 22px serif';const glyph={kim:'⚔',moc:'❦',thuy:'≈',hoa:'✹',tho:'▲',ma:'☠'}[k]||'✦';g.fillText(i%3?'·':glyph,-8,8);g.restore()}
  for(let i=0;i<n;i++){g.save();g.rotate(i/n*6.283);g.beginPath();g.arc(0,-120,22,0,6.283);g.stroke();g.restore()}g.beginPath();g.arc(0,0,40,0,6.283);g.fill()})}
 function castFX(k){const tg=TU.tong||'kim',col=new T.Color(tg==='ma'?'#ff2a4a':NH[tg]?NH[tg].c:'#ffd36b'),hp=heroPos().clone(),gy=hp.y+.08;
- const mk=(p,sz,dur,spin)=>{const m=new T.Mesh(new T.PlaneGeometry(sz,sz),new T.MeshBasicMaterial({map:sectRune(tg),color:col.clone().multiplyScalar(2.2),transparent:true,blending:T.AdditiveBlending,depthWrite:false,side:T.DoubleSide,fog:false}));m.rotation.x=-Math.PI/2;m.position.set(p.x,p.y,p.z);addFx(m,dur,(o,kk)=>{o.m.rotation.z+=spin*.016;const s=kk<.15?kk/.15:1;o.m.scale.setScalar(.3+.7*s);o.m.material.opacity=kk>.7?(1-kk)/.3:1})};
+ const mk=(p,sz,dur,spin)=>{const m=new T.Mesh(new T.PlaneGeometry(sz,sz),new T.MeshBasicMaterial({map:sectRune(tg),color:col.clone().multiplyScalar(1.35),transparent:true,blending:T.AdditiveBlending,depthWrite:false,side:T.DoubleSide,fog:false}));m.rotation.x=-Math.PI/2;m.position.set(p.x,p.y,p.z);addFx(m,dur,(o,kk)=>{o.m.rotation.z+=spin*.016;const s=kk<.15?kk/.15:1;o.m.scale.setScalar(.3+.7*s);o.m.material.opacity=kk>.7?(1-kk)/.3:1})};
  mk(new T.Vector3(hp.x,gy,hp.z),7,1.4,2.5);
- const pil=new T.Mesh(new T.CylinderGeometry(1.4,2.2,14,24,1,true),new T.MeshBasicMaterial({color:col.clone().multiplyScalar(1.6),transparent:true,opacity:.5,blending:T.AdditiveBlending,depthWrite:false,side:T.DoubleSide,fog:false}));pil.position.set(hp.x,hp.y+7,hp.z);addFx(pil,.8,(o,kk)=>{o.m.material.opacity=.55*(1-kk);o.m.scale.set(1-kk*.6,1+kk*.5,1-kk*.6)});
- for(let i=0;i<(LITE?30:70);i++){const a=i/70*6.283*3,r=1.2+i*.02;emit(hp.x+Math.cos(a)*r,hp.y+.2+i*.05,hp.z+Math.sin(a)*r,-Math.sin(a)*3,2.5+Math.random()*2,Math.cos(a)*3,col.r*2.4,col.g*2.4,col.b*2.4,.35,.9,-1,1)}
+ /* 29/11: bỏ cột sáng trắng 14 m khi ra chiêu (anh Huy ghét ánh trắng) */
+ for(let i=0;i<(LITE?30:70);i++){const a=i/70*6.283*3,r=1.2+i*.02;emit(hp.x+Math.cos(a)*r,hp.y+.2+i*.05,hp.z+Math.sin(a)*r,-Math.sin(a)*3,2.5+Math.random()*2,Math.cos(a)*3,col.r*2,col.g*2,col.b*2,.35,.9,-1,1)}
  flashAt(hp.clone().setY(hp.y+1),col.getHex(),6);ring(hp,col.getHex(),6,.6);
  const t=nearestEnemy(hp,26);if(t){const tp=t.c.g.position.clone();tp.y=H(tp.x,tp.z)+.1;setTimeout(()=>mk(tp,11,1.6,-3),120)}}
 const _useSkill=useSkill;useSkill=function(k){const mp=hero.mp;_useSkill(k);if(k!=='A'&&k!=='3'&&hero.mp<mp)try{castFX(k)}catch(e){}};
@@ -7570,6 +7570,51 @@ try{(function(){if(window.__LANG!=='en'||typeof GUIDE==='undefined')return;const
 ['Rankings & feats','The Top 10 of the Divine Rankings get personal titles (First Under Heaven +5% … Rising Star +1% ATK, DEF, HP); rank changes are announced server-wide. Killing beasts builds a <b>kill streak</b> (spirit stones every 10); total and per-species kill milestones unlock <b>achievements</b>, each +0.5% ATK permanently.'],
 ['Online play','Log in with ID + password; each account can create <b>up to 5 heroes</b>, saved to the server every 30 seconds. Real players look exactly like other cultivators — nobody knows who is real, and hiding in the crowd is a tactic. Type in the chat box to talk to the whole world.']];
  E.forEach((g,i)=>{if(GUIDE[i])GUIDE[i]=g})})()}catch(e){console.warn('gden',e)}
+
+/* ===== CHIÊU ĐẸP v2 (29/11): (1) mỗi tông một màu riêng — chiêu không còn trắng/vàng giống nhau: vòng sáng, cột sáng, mảng phát sáng trắng của chiêu tự nhuộm theo màu tông (Thiên Kiếm vàng kim, Dao Trì lục ngọc + hồng, Bắc Minh băng lam, Kim Ô lửa cam, Thái Sơn đất vàng, Huyết Ma đỏ máu) và bớt chói; (2) dấu ấn riêng mỗi chiêu tại chỗ trúng: mưa kiếm cắm đất, rừng tinh thể băng trồi lên, lưỡi lửa bùng, cánh hoa xoáy, đá vỡ tung, gai máu — gói 1 lần vẽ cho cả loạt. ?noskv để tắt ===== */
+try{(function(){if(/noskv/.test(location.search))return;
+ const COL={kim:[1,.78,.32],moc:[.45,1,.55],thuy:[.4,.8,1],hoa:[1,.45,.12],tho:[.95,.68,.3],ma:[1,.12,.22]};
+ const COL2={kim:[1,.95,.7],moc:[1,.55,.8],thuy:[.85,.97,1],hoa:[1,.85,.3],tho:[1,.9,.55],ma:[.6,.05,.5]};
+ let SK=null,skT=0;const on=()=>SK&&performance.now()-skT<2600;
+ const tint=c=>{if(!c||!c.isColor||!SK)return;const mx=Math.max(c.r,c.g,c.b),mn=Math.min(c.r,c.g,c.b);if(mx<=0)return;if(mn/mx>.72){const k=COL[SK],I=Math.min(1.25,mx);c.setRGB(k[0]*I,k[1]*I,k[2]*I)}};
+ const _af=addFx;addFx=function(m,d,u){if(on()){try{m.traverse(o=>{if(o.material){[].concat(o.material).forEach(mt=>{if(mt.userData.skv)return;if(mt.blending===T.AdditiveBlending||mt.transparent){if(!mt.userData.shared){tint(mt.color);if(mt.opacity>.85)mt.opacity=.85}}})}})}catch(e){}}return _af.apply(this,arguments)};
+ const _rg=ring;ring=function(p,color,size,dur){if(on()){const k=COL[SK];color=new T.Color(k[0],k[1],k[2]).getHex()}return _rg.call(this,p,color,size,dur)};
+ try{const _ci=circle;circle=function(p,rad,col,dur,spin){if(on()&&Array.isArray(col)){const k=COL[SK],I=Math.max(col[0],col[1],col[2])*.75;col=[k[0]*I,k[1]*I,k[2]*I]}return _ci.call(this,p,rad,col,dur,spin)}}catch(e){}
+ /* dấu ấn */
+ const G={kim:merge([new T.BoxGeometry(.09,1.5,.025).translate(0,.75,0),new T.BoxGeometry(.34,.06,.06),new T.ConeGeometry(.045,.22,4).translate(0,1.6,0),new T.CylinderGeometry(.025,.025,.3,5).translate(0,-.17,0)]),
+  thuy:new T.OctahedronGeometry(.5,0).scale(.55,2.6,.55),hoa:new T.ConeGeometry(.32,1.6,6,1,true).translate(0,.8,0),moc:new T.PlaneGeometry(.34,.5).rotateX(-.4),tho:new T.IcosahedronGeometry(.42,0),ma:new T.ConeGeometry(.2,2.2,5).translate(0,1.1,0)};
+ for(const k in G)G[k].userData.keep=1;
+ const MA=new T.MeshBasicMaterial({transparent:true,blending:T.AdditiveBlending,depthWrite:false,side:T.DoubleSide,fog:false,toneMapped:false});MA.userData.skv=1;MA.userData.shared=1;
+ const MN=new T.MeshLambertMaterial({transparent:true,opacity:.92,emissive:0x202020});MN.userData.skv=1;MN.userData.shared=1;
+ const D=new T.Object3D(),C=new T.Color();
+ function mark(tg,p){const N=LITE?12:22,glow=tg!=='tho'&&tg!=='thuy',geo=G[tg];if(!geo)return;const m=new T.InstancedMesh(geo,glow?MA:MN,N);m.frustumCulled=false;m.userData.nomerge=1;m.userData.noic=1;
+  const S=[];for(let i=0;i<N;i++){const a=i/N*6.283+Math.random()*.5,r=tg==='thuy'||tg==='ma'?1.5+Math.random()*4.5:Math.random()*5.5;S.push({x:p.x+Math.cos(a)*r,z:p.z+Math.sin(a)*r,a,r,ry:Math.random()*6.28,dl:Math.random()*.35,s:.8+Math.random()*.6,vx:Math.cos(a)*(2+Math.random()*3),vz:Math.sin(a)*(2+Math.random()*3),vy:4+Math.random()*5});
+   const c1=COL[tg],c2=COL2[tg],q=Math.random();C.setRGB(c1[0]+(c2[0]-c1[0])*q,c1[1]+(c2[1]-c1[1])*q,c1[2]+(c2[2]-c1[2])*q);if(!glow)C.multiplyScalar(tg==='tho'?.55:1);m.setColorAt(i,C)}
+  m.instanceColor.needsUpdate=true;const y0=(()=>{try{return H(p.x,p.z)}catch(e){return p.y}})();const DUR=1.9;
+  _af(m,DUR,(o,k)=>{const t=k*DUR;for(let i=0;i<N;i++){const q=S[i],u=Math.max(0,t-q.dl);let x=q.x,z=q.z,y=y0,sx=q.s,sy=q.s,rx=0,rz=0,ry=q.ry;const fade=Math.min(1,(DUR-t)/.5);
+    if(tg==='kim'){const f=Math.min(1,u/.35);y=y0+(1-f)*14-.25*f;rz=.18*Math.sin(q.ry);sy*=1.3}
+    else if(tg==='thuy'){const f=Math.min(1,u/.22);sy=q.s*(f<1?f:1)*(t>DUR-.4?fade:1);sx=q.s*(t>DUR-.4?fade:1);rz=(q.r-3)*.06;y=y0-.2}
+    else if(tg==='hoa'){const f=u/1.2;sy=q.s*Math.sin(Math.min(1,f)*Math.PI)*1.6;sx=q.s*(1-f*.5);y=y0;ry=q.ry+u*3}
+    else if(tg==='moc'){const r=q.r*.4+u*2.2,a=q.a+u*2.6;x=p.x+Math.cos(a)*r;z=p.z+Math.sin(a)*r;y=y0+.3+u*2.4;rx=u*5;ry=a;sx=sy=q.s*fade}
+    else if(tg==='tho'){y=Math.max(y0+.1,y0+q.vy*u-9*u*u);x=q.x+q.vx*u*.5;z=q.z+q.vz*u*.5;rx=u*6;rz=u*4;sx=sy=q.s*fade}
+    else if(tg==='ma'){const f=Math.min(1,u/.18);sy=q.s*f*fade;sx=q.s*.8;rz=(q.r-3)*.12;y=y0-.1}
+    if(u<=0){sx=sy=0}D.position.set(x,y,z);D.rotation.set(rx,ry,rz);D.scale.set(sx,sy,sx);D.updateMatrix();o.m.setMatrixAt(i,D.matrix)}o.m.instanceMatrix.needsUpdate=true;if(glow)o.m.material.opacity=1})}
+ const tgt=()=>{try{const hp=heroPos(),t=nearestEnemy(hp,26);if(t)return t.c.g.position.clone();return hp.clone().add(new T.Vector3(Math.sin(hero.face)*7,0,Math.cos(hero.face)*7))}catch(e){return heroPos().clone()}};
+ const wrap=(name,get)=>{const f=window[name];if(typeof f!=='function')return;const W=function(){const tg=TU.tong||'kim';SK=tg;skT=performance.now();let r;try{r=f.apply(this,arguments)}finally{}try{const p=get?get():tgt();setTimeout(()=>{try{mark(tg,p)}catch(e){}},300)}catch(e){}return r};window[name]=W;return W};
+ try{swordRain=wrap('swordRain')||swordRain}catch(e){}try{tdKiem=wrap('tdKiem')||tdKiem}catch(e){}try{tdXuan=wrap('tdXuan',()=>heroPos().clone())||tdXuan}catch(e){}try{tdBang=wrap('tdBang')||tdBang}catch(e){}try{tdAn=wrap('tdAn')||tdAn}catch(e){}try{dragonE=wrap('dragonE')||dragonE}catch(e){}try{phoenix=wrap('phoenix')||phoenix}catch(e){}try{maVortex=wrap('maVortex',()=>heroPos().clone())||maVortex}catch(e){}try{tornado=wrap('tornado')||tornado}catch(e){}
+ window.__skMark=(tg,x,z)=>mark(tg,new T.Vector3(x,0,z));
+})()}catch(e){console.warn('skv',e)}
+
+/* ===== VŨ KHÍ SÁNG KIM LOẠI (29/11): binh khí có bản đồ phản chiếu riêng (trời chiều ấm, đường chân trời sáng, đất tối) → lưỡi thép bóng loáng có ánh chạy theo góc nhìn thay vì xám phẳng; thép nhuộm nhẹ theo phẩm (Tím ánh tím, Hoàng ánh vàng, Xích ánh đỏ, Bạch Ngân bạc lam). Chỉ binh khí/pháp bảo dùng, cảnh không đổi. ?nowenv ===== */
+try{(function(){if(/nowenv/.test(location.search))return;let ENV=null;
+ function env(){if(ENV)return ENV;const c=document.createElement('canvas');c.width=256;c.height=128;const g=c.getContext('2d');const gr=g.createLinearGradient(0,0,0,128);gr.addColorStop(0,'#1c2330');gr.addColorStop(.36,'#5d6a7c');gr.addColorStop(.47,'#c8b08a');gr.addColorStop(.52,'#8a6a48');gr.addColorStop(.62,'#2a221c');gr.addColorStop(1,'#0c0a08');g.fillStyle=gr;g.fillRect(0,0,256,128);
+  g.globalAlpha=.35;for(let i=0;i<6;i++){g.fillStyle=i%2?'#d8dde6':'#6f86a6';g.fillRect(i*44+8,30+(i%3)*6,18,26)}g.globalAlpha=1;
+  const t=new T.CanvasTexture(c);t.mapping=T.EquirectangularReflectionMapping;t.encoding=T.sRGBEncoding;try{const pm=new T.PMREMGenerator(renderer);ENV=pm.fromEquirectangular(t).texture;pm.dispose();t.dispose()}catch(e){ENV=t}return ENV}
+ const TT=[null,null,null,0xc9a8ff,0xffe2a0,0xffb0a0,0xdde8ff];
+ const fix=(m,k,tier)=>{if(!m||!m.isMeshStandardMaterial||m.userData.wenv)return;m.userData.wenv=1;m.envMap=env();m.envMapIntensity=k;if(m.metalness>=.45)m.metalness=Math.max(m.metalness,.88);if(m.roughness>.35)m.roughness=.35;if(m.emissiveIntensity>=1&&!m.userData.glow&&m.emissive&&m.emissive.getHex()<0x303030)m.emissiveIntensity=.35;m.needsUpdate=true};
+ const _w=wmV;wmV=function(v){const M=_w.apply(this,arguments);try{if(M&&!M.__env){M.__env=1;const t=v?Math.min(6,v.t|0):3;for(const key of['steel','dsteel','gold','edge','silver','dark']){if(M[key]&&M[key].isMeshStandardMaterial){fix(M[key],key==='edge'?.8:1,t)}}if(TT[t]&&M.steel&&M.steel!==wmats().steel&&!M.steel.userData.tt){M.steel.userData.tt=1;M.steel.color.lerp(new T.Color(TT[t]),.35)}}}catch(e){console.warn('wenv',e)}return M};
+ window.__wenv=()=>!!ENV;
+})()}catch(e){console.warn('wenv+',e)}
 
 try{window.__enterBC=()=>{BC.day='';enterBC()};window.__bfJoin=sd=>bfJoin(sd||'tien');window.__BCo=BC;window.__BFo=BF}catch(e){}
 window.__wp={renderer,T,WEAPONS,fabaoModel,TIERS,FBE,RT,VB:()=>VB,hero:()=>hero,TD:{tdKiem,tdXuan,tdBang,tdAn,swordRain,phoenix,tornado,maVortex,dQi:()=>dragonE('qi'),dTh:()=>dragonE('thunder'),dFi:()=>dragonE('fire'),dBl:()=>dragonE('blood'),vortex:()=>{const T0=performance.now();maVortex();return performance.now()-T0},ice:()=>{const t=TU.tong,r=TU.realm,l=TU.learned;TU.tong='thuy';TU.realm=4;TU.learned=['Huyền Băng Trảm','Băng Phong Vạn Lý'];hero.mp=100;P.cds[1]=0;try{_useSkill(1+'')}finally{TU.tong=t;TU.realm=r;TU.learned=l}}},TU:()=>TU};setTimeout(()=>{if(typeof TKACCT!=='undefined')TKACCT.boot()},0);
