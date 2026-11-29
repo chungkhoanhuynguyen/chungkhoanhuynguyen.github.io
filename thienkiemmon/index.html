@@ -8101,10 +8101,14 @@ try{(function(){if(/[?&]noveil\b/.test(location.search))return;
  const st=document.createElement('style');st.textContent='#tpveil{position:fixed;inset:0;z-index:9000;background:radial-gradient(ellipse at 50% 50%,#1a1030 0%,#06040c 75%);display:none;align-items:center;justify-content:center;flex-direction:column;color:#ffd77a;font:700 18px serif;letter-spacing:2px;opacity:0;transition:opacity .18s ease-out;pointer-events:auto}#tpveil.on{opacity:1}#tpveil i{display:block;width:70px;height:70px;margin-bottom:14px;border-radius:50%;border:3px solid #6a4ab0;border-top-color:#ffd77a;animation:tpv 0.9s linear infinite}@keyframes tpv{to{transform:rotate(360deg)}}#tpveil small{margin-top:8px;font:12px sans-serif;color:#b8a8d8;letter-spacing:0}';document.head.appendChild(st);
  const V=document.createElement('div');V.id='tpveil';V.innerHTML='<i></i><span></span><small></small>';document.body.appendChild(V);
  const EN=()=>window.__LANG==='en';
- function show(name){V.querySelector('span').textContent=EN()?'Teleporting…':'Đang truyền tống…';V.querySelector('small').textContent=name||'';V.style.display='flex';requestAnimationFrame(()=>V.classList.add('on'))}
- function hide(){V.classList.remove('on');setTimeout(()=>{V.style.display='none'},200)}
- function settle(cb){const R=renderer,t0=performance.now();let last=-1,calm=0;const step=()=>{let n=0;try{R.compile(scene,camera);n=R.info.programs.length}catch(e){}if(n===last)calm++;else{calm=0;last=n}
-   if((calm>=3&&performance.now()-t0>900)||performance.now()-t0>4000){window.__veilMs=Math.round(performance.now()-t0);cb();return}setTimeout(step,250)};setTimeout(step,120)}
+ function show(name){window.__veilT0=performance.now();VON=true;V.querySelector('span').textContent=EN()?'Teleporting…':'Đang truyền tống…';V.querySelector('small').textContent=name||'';V.style.display='flex';requestAnimationFrame(()=>V.classList.add('on'))}
+ function hide(){VON=false;V.classList.remove('on');setTimeout(()=>{V.style.display='none'},200)}
+ function settle(cb){const R=renderer,t0=window.__veilT0||performance.now();let last=-1,calm=0;const step=()=>{let n=0;try{R.compile(scene,camera);n=R.info.programs.length}catch(e){}if(n===last)calm++;else{calm=0;last=n}
+   if((calm>=3&&performance.now()-t0>5000)||performance.now()-t0>8000){window.__veilMs=Math.round(performance.now()-t0);cb();return}setTimeout(step,250)};setTimeout(step,120)}
+ /* 30/11: MỌI kiểu dịch chuyển (về thành, bí cảnh, chiến trường, phó bản, bản đồ…) — nhân vật nhảy >60 m trong một lần là hiện màn chờ 5 giây, tạm ngừng vẽ 1 nhịp để màn tối kịp che trước khi máy dịch hình */
+ let VON=false,hooked=null,skipTo=0;const _rr=renderer.render.bind(renderer);renderer.render=function(sc,cam){if(performance.now()<skipTo)return;return _rr(sc,cam)};
+ function jump(){if(VON)return;if(typeof creating!=='undefined'&&creating)return;show('');skipTo=performance.now()+220;setTimeout(()=>settle(hide),240)}
+ function hook(){try{const v=hero&&hero.c&&hero.c.g&&hero.c.g.position;if(!v||v===hooked)return;hooked=v;const _s=v.set.bind(v),_c=v.copy.bind(v);v.set=function(x,y,z){if(Math.hypot(x-this.x,z-this.z)>60&&performance.now()>15000)jump();return _s(x,y,z)};v.copy=function(o){if(o&&Math.hypot(o.x-this.x,o.z-this.z)>60&&performance.now()>15000)jump();return _c(o)}}catch(e){}}setInterval(hook,1000);
  window.__tpVeil=(name,fn)=>{show(name);setTimeout(()=>{try{fn&&fn()}catch(e){console.warn(e)}settle(hide)},200)};
  const _tp=tpTo;tpTo=function(i){if(TU.stone<2||!MONS[+i])return _tp.apply(this,arguments);const a=arguments,self=this;window.__tpVeil(MONS[+i][1],()=>_tp.apply(self,a))};
 })()}catch(e){console.warn('tpveil',e)}
