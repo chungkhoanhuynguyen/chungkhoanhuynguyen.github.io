@@ -4,7 +4,7 @@
 var TKACCT = (function () {
   var KEY = 'AIzaSyDuPm6aG0nltOIrTbtKMKMWgzGtQk5k7n8', PID = 'thuthanhlacduong';
   var FS = 'https://firestore.googleapis.com/v1/projects/' + PID + '/databases/(default)/documents';
-  var KEYS = ['tkm_inv', 'tkm_pk', 'tkm_tl', 'tkm_bc', 'tkm_look2', 'tkm_bank', 'tkm_guild', 'tkm_social'], MAXC = 5;
+  var KEYS = ['tkm_inv', 'tkm_pk', 'tkm_tl', 'tkm_bc', 'tkm_look2', 'tkm_guild', 'tkm_social'], MAXC = 5;
   var user = null, prof = null, slot = -1, denied = false, tok = null, tokExp = 0;
   var ls = function (k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { } };
   var ss = function (k, v) { try { if (v === undefined) return sessionStorage.getItem(k); if (v === null) sessionStorage.removeItem(k); else sessionStorage.setItem(k, v); } catch (e) { } };
@@ -43,6 +43,8 @@ var TKACCT = (function () {
   }
   function writeProf() { return fsReq('PATCH', '/tkm_players/' + user.uid, { fields: { j: { stringValue: JSON.stringify(prof) }, t: { integerValue: String(Date.now()) } } }).catch(function () { }); }
   function snapshot() { var o = {}; KEYS.forEach(function (k) { var v = ls(k); if (v != null) o[k] = v; }); return JSON.stringify(o); }
+  /* 30/11: Bảo Khố dùng chung cả tài khoản (lưu ở prof.bank, không theo nhân vật); lần đầu gộp bảo khố cũ của mọi nhân vật */
+  function acctBank() { try { if (!prof) return; if (prof.bank == null) { var st = 0, its = [];(prof.chars || []).forEach(function (c) { if (!c || !c.save) return; try { var b = JSON.parse(JSON.parse(c.save).tkm_bank || 'null'); if (b) { st += +b.stone || 0; (b.items || []).forEach(function (x) { if (x) its.push(x) }) } } catch (e) { } }); prof.bank = JSON.stringify({ stone: st, items: its, bal: 1 }) } ls('tkm_bank', prof.bank) } catch (e) { } }
   function restore(save) { KEYS.forEach(function (k) { ls(k, null); }); if (!save) return; try { var o = JSON.parse(save); Object.keys(o).forEach(function (k) { if (KEYS.indexOf(k) >= 0) ls(k, o[k]); }); } catch (e) { } }
   /* 26/11: đổi/tạo nhân vật — trang cũ lúc đóng vẫn ghi dữ liệu nhân vật cũ vào máy, nên phải nạp lại dữ liệu đúng nhân vật NGAY khi trang mới mở, trước khi game đọc (trước đây tạo mới bị lẫn dữ liệu nhân vật cũ rồi ghi đè lên) */
   (function () { var pd = ss('tkm_pend'); if (pd == null) return; ss('tkm_pend', null); if (pd === 'wipe') restore(null); else if (pd.charAt(0) === 'L') restore(pd.slice(1) || null); })();
@@ -50,7 +52,7 @@ var TKACCT = (function () {
   function save(force) {
     if (!user || !prof || slot < 0 || denied) return Promise.resolve();
     var now = Date.now(); if (!force && now - lastSave < 20000) return Promise.resolve(); lastSave = now;
-    var g = window.TKGAME || {}; prof.chars[slot] = { name: g.name ? g.name() : 'Đại hiệp', lv: g.lv ? g.lv() : '', save: snapshot(), updated: now }; prof.updated = now;
+    var g = window.TKGAME || {}; prof.chars[slot] = { name: g.name ? g.name() : 'Đại hiệp', lv: g.lv ? g.lv() : '', save: snapshot(), updated: now }; { var bk = ls('tkm_bank'); if (bk != null) prof.bank = bk; } prof.updated = now;
     return writeProf();
   }
   // ---------- trực tuyến: vị trí + chat thế giới (thăm dò định kỳ) ----------
@@ -134,10 +136,10 @@ var TKACCT = (function () {
     var b = show(h);
     b.querySelectorAll('.ch').forEach(function (el) { el.onclick = function (ev) { if (ev.target.dataset.del) return; pick(+el.dataset.i); }; });
     b.querySelectorAll('[data-del]').forEach(function (el) { el.onclick = function () { var i = +el.dataset.del; if (!confirm('Xóa vĩnh viễn nhân vật "' + (cs[i].name || '') + '"?')) return; cs[i] = null; while (cs.length && !cs[cs.length - 1]) cs.pop(); writeProf(); charView(); }; });
-    var nb = b.querySelector('#anew'); if (nb) nb.onclick = function () { var i = cs.findIndex(function (c) { return !c; }); if (i < 0) i = cs.length; ss('tkm_slot', user.uid + ':' + i); ss('tkm_new', '1'); ss('tkm_auto', '1'); ss('tkm_pend', 'wipe'); restore(null); location.reload(); };
+    var nb = b.querySelector('#anew'); if (nb) nb.onclick = function () { var i = cs.findIndex(function (c) { return !c; }); if (i < 0) i = cs.length; ss('tkm_slot', user.uid + ':' + i); ss('tkm_new', '1'); ss('tkm_auto', '1'); ss('tkm_pend', 'wipe'); restore(null); acctBank(); location.reload(); };
     b.querySelector('#aout').onclick = function () { ls('tkm_auth', null); user = null; prof = null; tok = null; ss('tkm_slot', null); loginView(); };
   }
-  function pick(i) { ss('tkm_slot', user.uid + ':' + i); ss('tkm_new', null); ss('tkm_auto', '1'); ss('tkm_pend', 'L' + (prof.chars[i].save || '')); restore(prof.chars[i].save); location.reload(); }
+  function pick(i) { ss('tkm_slot', user.uid + ':' + i); ss('tkm_new', null); ss('tkm_auto', '1'); ss('tkm_pend', 'L' + (prof.chars[i].save || '')); restore(prof.chars[i].save); acctBank(); location.reload(); }
   function resume() { var a; try { a = JSON.parse(ls('tkm_auth') || 'null'); } catch (e) { } if (!a) return Promise.reject(err('NO_SESSION')); user = { uid: a.u, email: a.e }; return token(); }
   function boot() {
     if (/noacct/.test(location.search)) return;
