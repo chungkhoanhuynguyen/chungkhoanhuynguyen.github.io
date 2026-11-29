@@ -20,7 +20,7 @@ async def main():
                 pg.on('pageerror',lambda e: errs.append(str(e)[:80]))
                 try:
                     await pg.goto('file://'+f,wait_until='domcontentloaded',timeout=15000); await pg.wait_for_timeout(600)
-                    r=await pg.evaluate(JS); r['f']=f.replace('/tmp/cw/',''); r['err']=errs[:2]; out.append(r)
+                    r=await pg.evaluate(JS); r['f']=f.replace('/tmp/cw/',''); r['err']=[] if any('HKTD: ten mien' in x for x in errs) else errs[:2]  # thienkiemmon khoá tên miền: chạy file:// báo lỗi là cố ý; out.append(r)
                 except Exception as e: out.append({'f':f.replace('/tmp/cw/',''),'fail':str(e)[:60]})
                 await pg.close()
         await asyncio.gather(*[one(f) for f in files])

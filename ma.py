@@ -267,7 +267,7 @@ def page(fn, title, desc, h1, body, ld_extra=None):
 CTA = ('<div class="cta"><a class="btn b1" href="/mo-tai-khoan-chung-khoan.html">Mở tài khoản chứng khoán</a>'
        '<a class="btn b2" href="https://zalo.me/0365188286" rel="noopener">Tư vấn 1:1 qua Zalo</a><a class="btn b2" href="https://zalo.me/g/jbnbiq994" rel="noopener">Nhóm Zalo cộng đồng</a><a class="btn b2" href="/#hoidap">Hỏi đáp PRO</a></div>')
 NAV = ('<h2>Khám phá thêm</h2><ul><li><a href="/dinh-gia-co-phieu.html">Định giá cổ phiếu</a></li>'
-       '<li><a href="/bao-cao-2026.html">Báo cáo lệnh 2016–2026</a></li><li><a href="/tu-van-dau-tu-chung-khoan.html">Tư vấn đầu tư chứng khoán</a></li><li><a href="/hoc/">Học chứng khoán</a></li><li><a href="/f0/">Cẩm nang F0</a></li><li><a href="/the-gioi-hang-hoa.html">Thế giới &amp; hàng hóa</a></li><li><a href="/gia-vang-sjc-hom-nay.html">Giá vàng SJC hôm nay</a></li><li><a href="/may-tinh-vay-mua-nha.html">Máy tính vay mua nhà</a></li><li><a href="/ma/">Tra cứu mã cổ phiếu</a></li></ul>')
+       '<li><a href="/bao-cao-2026.html">Báo cáo lệnh 2016–2026</a></li><li><a href="/tu-van-dau-tu-chung-khoan.html">Tư vấn đầu tư chứng khoán</a></li><li><a href="/hoc/">Học chứng khoán</a></li><li><a href="/f0/">Cẩm nang F0</a></li><li><a href="/the-gioi-hang-hoa.html">Thế giới &amp; hàng hóa</a></li><li><a href="/gia-vang-sjc-hom-nay.html">Giá vàng SJC hôm nay</a></li><li><a href="/may-tinh-vay-mua-nha.html">Máy tính vay mua nhà</a></li><li><a href="/phep-thu-no.html">Phép thử nợ 3 câu</a></li><li><a href="/chu-de/">Đọc theo chủ đề</a></li><li><a href="/ma/">Tra cứu mã cổ phiếu</a></li></ul>')
 EXTRA = []
 # 2) Định giá cổ phiếu
 top = sorted(made, key=lambda t: -(FD[t].get("mc") or 0))[:40]
@@ -438,7 +438,8 @@ body = ["<p>Nhập số tiền vay, số năm, lãi ưu đãi và lãi thả n�
         f"<div id='vay-o' aria-live='polite'><p>Ví dụ vay 2 tỷ, 20 năm, ưu đãi 7%/năm 24 tháng rồi 11%/năm, trả gốc đều: tháng đầu {_t(_R[0][1])} triệu, tháng 25 {_t(_R[24][1])} triệu, tổng lãi {_t(_TL)} triệu.</p></div>",
         "<p class='vgt'>Số mặc định chỉ là ví dụ để minh họa, không phải lãi suất của ngân hàng nào. Anh chị nhập lãi suất trong hợp đồng hoặc bảng lãi ngân hàng báo cho mình.</p>",
         "<h2>Câu hỏi thường gặp</h2>" + "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faqc),
-        "<p>Đọc thêm: <a href='/gia-vang-sjc-hom-nay.html'>giá vàng SJC hôm nay</a> · <a href='/f0/'>cẩm nang tài chính cho người mới</a> · <a href='/the-gioi-hang-hoa.html'>lãi suất Mỹ, USD hôm nay</a>.</p>",
+        "<p>Có số tiền trả mỗi tháng rồi? Làm tiếp <a href='/phep-thu-no.html'><b>phép thử nợ 3 câu</b></a> để biết khoản vay có quá sức nhà mình không.</p>",
+        "<p>Đọc thêm: <a href='/chu-de/nha-dat-va-vay.html'>chủ đề nhà đất và vay</a> · <a href='/gia-vang-sjc-hom-nay.html'>giá vàng SJC hôm nay</a> · <a href='/f0/'>cẩm nang tài chính cho người mới</a> · <a href='/the-gioi-hang-hoa.html'>lãi suất Mỹ, USD hôm nay</a>.</p>",
         "<style>.vayf{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;margin:16px 0;padding:14px 16px;border:1px solid var(--gold);border-radius:12px;background:var(--panel)}"
         ".vayf label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600;color:var(--mute)}.vayf input,.vayf select{font:700 17px/1.3 inherit;font-family:inherit;padding:10px 12px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);width:100%;min-width:0}"
         ".vk{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}.vk>div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px}.vk .k{margin:0;font-size:13px;color:var(--mute)}.vk .v{margin:0;font-size:21px;font-weight:800;font-variant-numeric:tabular-nums}.vk .v.do{color:#c0392b}"
@@ -448,8 +449,34 @@ EXTRA.append(page("may-tinh-vay-mua-nha.html", "Máy tính vay mua nhà, đất:
      "Tính tiền trả mỗi tháng khi vay mua nhà, đất: lãi ưu đãi, lãi thả nổi, trả gốc đều hoặc trả đều, tổng tiền lãi và tỷ lệ trên thu nhập. Miễn phí, không cần đăng ký.",
      "Máy tính vay mua nhà, đất", body,
      [{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqc]}]))
+# C2 (Phòng Web 29/11): phép thử nợ 3 câu, /no.js tính trên máy khách; ví dụ tĩnh cho máy tìm kiếm và khi tắt JS.
+_nfi = lambda i, l, v: f"<label for='{i}'>{l}<input id='{i}' inputmode='decimal' value='{v}'></label>"
+faqn = [("Phép thử nợ 3 câu là gì?", "Ba câu tự hỏi trước khi vay hoặc khi đang có nợ: (1) thu nhập giảm một nửa thì tiền dự phòng đỡ được mấy tháng; (2) tiền trả nợ mỗi tháng có quá 30% thu nhập không; (3) nếu phải bán gấp tài sản thì trả hết nợ còn lại bao nhiêu."),
+        ("Vì sao lấy mốc 6 tháng và 30%?", "Đây là mốc tự kiểm tra Chứng Khoán Huy Nguyễn dùng: 6 tháng là khoảng thời gian thường cần để tìm việc mới hoặc xoay xở khi thu nhập giảm; 30% thu nhập cho tiền trả nợ để còn chỗ cho chi tiêu và tiết kiệm. Không phải quy định của ngân hàng."),
+        ("Vì sao bán gấp lại phải hạ giá?", "Bán nhà, đất, xe hay cổ phiếu trong lúc cần tiền gấp thường phải chấp nhận giá thấp hơn giá thị trường để bán được nhanh. Mặc định máy tính giả sử hạ 20%, anh chị chỉnh theo tài sản của mình."),
+        ("Số liệu tôi nhập có bị gửi đi đâu không?", "Không. Phép tính chạy ngay trên điện thoại hoặc máy tính của anh chị, trang không lưu và không gửi số liệu đi đâu.")]
+body = ["<p>Ba câu hỏi giúp cả nhà biết khoản nợ đang nằm ở vùng an toàn hay không: <b>thu nhập giảm một nửa còn trả nổi 6 tháng?</b>, <b>trả nợ có quá 30% thu nhập?</b>, <b>bán gấp tài sản thì trả hết nợ còn bao nhiêu?</b> Nhập số của nhà mình, đèn xanh, vàng, đỏ hiện ngay.</p>",
+        "<form class='vayf' id='nof' autocomplete='off'>" + _nfi("no-thu", "Thu nhập gia đình/tháng (triệu)", "40") + _nfi("no-tra", "Tiền trả nợ/tháng, gốc + lãi (triệu)", "18")
+        + _nfi("no-chi", "Chi tiêu thiết yếu/tháng, chưa tính trả nợ (triệu)", "15") + _nfi("no-tm", "Tiền mặt, tiết kiệm rút được ngay (triệu)", "100")
+        + _nfi("no-ts", "Tài sản bán được: nhà, đất, xe, cổ phiếu (triệu)", "3.000") + _nfi("no-du", "Dư nợ còn lại (triệu)", "1.800")
+        + _nfi("no-gg", "Bán gấp phải hạ giá (%)", "20") + "</form>",
+        "<div id='no-o' aria-live='polite'><p>Ví dụ: thu nhập 40 triệu, trả nợ 18 triệu, chi thiết yếu 15 triệu, dự phòng 100 triệu. Thu nhập giảm còn 20 triệu thì mỗi tháng thiếu 13 triệu, tiền dự phòng đỡ được khoảng 7,7 tháng. Trả nợ bằng 45% thu nhập, vượt mốc 30%. Bán gấp tài sản 3 tỷ hạ giá 20% thu 2,4 tỷ, cộng dự phòng trừ dư nợ 1,8 tỷ còn 700 triệu.</p></div>",
+        "<p class='vgt'>Số mặc định chỉ là ví dụ minh họa. Đây là mốc tự kiểm tra cho gia đình, không phải quy định của ngân hàng hay lời khuyên vay, trả nợ hoặc mua bán tài sản.</p>",
+        "<h2>Đọc kết quả thế nào?</h2><ul><li><b>Câu 1</b>: xanh khi tiền dự phòng đỡ được từ 6 tháng trở lên (hoặc thu nhập giảm nửa vẫn đủ), vàng từ 3 đến dưới 6 tháng, đỏ dưới 3 tháng.</li><li><b>Câu 2</b>: xanh khi trả nợ không quá 30% thu nhập, vàng tới 50%, đỏ trên 50%.</li><li><b>Câu 3</b>: xanh khi bán gấp vẫn trả hết nợ và còn dư, vàng khi phần dư dưới 20% dư nợ, đỏ khi bán hết vẫn chưa đủ trả nợ.</li></ul>",
+        "<p>Sắp vay mua nhà? Tính trước tiền trả mỗi tháng và tiền trả khi hết ưu đãi bằng <a href='/may-tinh-vay-mua-nha.html'>máy tính vay mua nhà, đất</a>, rồi đưa con số đó vào phép thử ở trên.</p>",
+        "<h2>Câu hỏi thường gặp</h2>" + "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faqn),
+        "<p>Đọc thêm: <a href='/chu-de/nha-dat-va-vay.html'>chủ đề nhà đất và vay</a> · <a href='/f0/het-uu-dai-lai-suat-vay-mua-nha.html'>hết ưu đãi lãi suất vay mua nhà</a> · <a href='/f0/'>cẩm nang tài chính cho người mới</a>.</p>",
+        "<style>.vayf{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;margin:16px 0;padding:14px 16px;border:1px solid var(--gold);border-radius:12px;background:var(--panel)}"
+        ".vayf label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600;color:var(--mute)}.vayf input{font:700 17px/1.3 inherit;font-family:inherit;padding:10px 12px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);width:100%;min-width:0}"
+        ".nt{display:flex;gap:12px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}.nt b{display:block;font-size:16px}.nt p{margin:4px 0 0;font-size:15px}"
+        ".nd{flex:none;width:18px;height:18px;border-radius:50%;margin-top:4px}.nd-xanh{background:#0a8a4a}.nd-vang{background:#d4a017}.nd-do{background:#c0392b}.nd-xam{background:#9aa4bb}.nt-do{border-left:4px solid #c0392b}.nt-vang{border-left:4px solid #d4a017}.nt-xanh{border-left:4px solid #0a8a4a}"
+        ".vgt{font-size:13px;color:var(--mute)}@media(max-width:600px){.vayf{grid-template-columns:1fr}}</style><script src='/no.js' defer></script>", CTA, NAV]
+EXTRA.append(page("phep-thu-no.html", "Phép thử nợ 3 câu: nhà mình nợ bao nhiêu là quá sức? | Chứng Khoán Huy Nguyễn",
+     "Tự kiểm tra khoản nợ gia đình bằng 3 câu: thu nhập giảm nửa còn trả nổi 6 tháng, trả nợ có quá 30% thu nhập, bán gấp tài sản còn bao nhiêu. Miễn phí.",
+     "Phép thử nợ của nhà mình", body,
+     [{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqn]}]))
 sp = os.path.join(ROOT, "sitemap.xml"); sm = open(sp, encoding="utf-8").read()
-sm = re.sub(r"<url><loc>" + re.escape(B) + r"/(ma/[^<]*|thi-truong-chung-khoan-hom-nay\.html|dinh-gia-co-phieu\.html|tu-van-dau-tu-chung-khoan\.html|gioi-thieu\.html|lien-he\.html|chinh-sach-bao-mat\.html|the-gioi-hang-hoa\.html|ket-qua-kinh-doanh-quy\.html|soi-ma-mien-phi\.html|gia-vang-sjc-hom-nay\.html|may-tinh-vay-mua-nha\.html)</loc>.*?</url>\n", "", sm)
+sm = re.sub(r"<url><loc>" + re.escape(B) + r"/(ma/[^<]*|thi-truong-chung-khoan-hom-nay\.html|dinh-gia-co-phieu\.html|tu-van-dau-tu-chung-khoan\.html|gioi-thieu\.html|lien-he\.html|chinh-sach-bao-mat\.html|the-gioi-hang-hoa\.html|ket-qua-kinh-doanh-quy\.html|soi-ma-mien-phi\.html|gia-vang-sjc-hom-nay\.html|may-tinh-vay-mua-nha\.html|phep-thu-no\.html)</loc>.*?</url>\n", "", sm)
 add = "".join(f"<url><loc>{u}</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>\n" for u in EXTRA) + f"<url><loc>{B}/ma/</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>\n" + \
       "".join(f"<url><loc>{B}/ma/{t}.html</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>\n" for t in made)
 sm = sm.replace("</urlset>", add + "</urlset>")

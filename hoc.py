@@ -17,6 +17,27 @@ _F0T = {x["slug"]: x["title"] for x in json.load(open(os.path.join(ROOT, "_f0/ba
 e = lambda s: html.escape(s or "", quote=True)
 def dmy(d): y, m, dd = d.split("-"); return "%s/%s/%s" % (int(dd), int(m), y)
 SER = ["LS", "TG", "BF", "KT"]
+# B5 (Phòng Web 29/11): trang chủ đề (hub) /chu-de/<slug>.html gom bài F0 + bài học video + công cụ cùng chủ đề; bài liên kết ngược về hub
+import re as _rx
+CD = [("vang", "Vàng", "Giá vàng, vàng SJC và vàng trong danh mục: bài viết, video và công cụ",
+       "Mọi thứ về vàng cho người đi làm: giá vàng SJC hôm nay và mức chênh với thế giới, mua vàng đỉnh lỗ bao nhiêu, vàng và chứng khoán đi cùng hay ngược chiều, nên giữ bao nhiêu phần tài sản bằng vàng.",
+       r"(?<!đỏ, )vàng|\bsjc\b|gia-vang|vang-", [("/gia-vang-sjc-hom-nay.html", "Giá vàng SJC hôm nay và chênh lệch thế giới"), ("/the-gioi-hang-hoa.html", "Giá vàng thế giới, dầu, USD hôm nay")]),
+      ("lai-suat-tiet-kiem", "Lãi suất & tiết kiệm", "Lãi suất tiết kiệm, lãi vay và tác động tới túi tiền, cổ phiếu",
+       "Lãi suất quyết định tiền gửi sinh lời bao nhiêu, khoản vay nặng hay nhẹ và vì sao cổ phiếu lên xuống theo. Gom các bài về gửi tiết kiệm, lãi suất thực, Fed, lãi suất ngân hàng và so sánh tiết kiệm với tích sản cổ phiếu.",
+       r"lãi suất|tiết kiệm|tiền gửi|lai-suat|tiet-kiem|tien-gui", [("/may-tinh-vay-mua-nha.html", "Máy tính vay mua nhà, đất"), ("/the-gioi-hang-hoa.html", "Lãi suất Mỹ, USD hôm nay")]),
+      ("nha-dat-va-vay", "Nhà đất & vay", "Nhà đất, vay mua nhà và cổ phiếu bất động sản",
+       "Trước khi vay mua nhà, đất: trả mỗi tháng bao nhiêu, hết ưu đãi tăng thêm bao nhiêu, nợ bao nhiêu là quá sức. Kèm các bài về rủi ro đất nền, cổ phiếu bất động sản và cách đọc báo cáo tài chính doanh nghiệp địa ốc.",
+       r"nhà đất|bất động sản|vay mua|đất nền|chung cư|mua nhà|nha-dat|bat-dong-san|dat-nen|vay-mua|mua-nha|chung-cu", [("/may-tinh-vay-mua-nha.html", "Máy tính vay mua nhà, đất"), ("/phep-thu-no.html", "Phép thử nợ của nhà mình (3 câu)")]),
+      ("tin-nong-tien-tui", "Tin nóng tiền túi", "Tin nóng kinh tế và ảnh hưởng tới túi tiền người đi làm",
+       "Tin kinh tế nóng trong tuần kể lại bằng số liệu có nguồn: thuế, tỷ giá, giá gạo, cà phê, nợ xấu, lãi vay. Mỗi bài trả lời một câu: chuyện này làm túi tiền của anh chị thay đổi ra sao.",
+       None, [("/the-gioi-hang-hoa.html", "Thế giới & hàng hóa hôm nay"), ("/gia-vang-sjc-hom-nay.html", "Giá vàng SJC hôm nay")])]
+CDN = {c[0]: c[1] for c in CD}
+CD_TIN = {"Tin nóng trong ngày", "Tin nóng kể chuyện", "Vĩ mô nóng"}
+def chu_de(txt, series=""):
+    t = (txt or "").lower(); o = [c[0] for c in CD if c[4] and _rx.search(c[4], t)]
+    if series in CD_TIN: o.append("tin-nong-tien-tui")
+    return o
+def cd_li(ks): return "".join(f'<li><a href="/chu-de/{k}.html">Chủ đề: {e(CDN[k])}</a></li>' for k in ks)
 
 CSS = """:root{--bg:#f6f4f8;--panel:#fff;--line:#e3dfe9;--fg:#1f1b26;--mute:#5f5a69;--acc:#6a2d86;--gold:#b8892f}
 @media (prefers-color-scheme:dark){:root{--bg:#070b14;--panel:#0e1526;--line:#1f2b45;--fg:#f1ead9;--mute:#9aa4bb;--acc:#c77dff;--gold:#d9b26a}}
@@ -120,7 +141,7 @@ for v in R:
     tv = set(t.lower() for t in v["tags"])
     rel = sorted([x for x in R if x is not v and x not in (prv, nxt)], key=lambda x: (-len(tv & set(t.lower() for t in x["tags"])), x["d"]))[:5]
     if rel:
-        p.append('<h2>Xem thêm</h2><ul>' + "".join(f'<li><a href="/hoc/{x["slug"]}.html">{e(x["h1"])}</a></li>' for x in rel) + '<li><a href="/f0/">Cẩm nang chứng khoán cho người mới</a></li><li><a href="/hoc/">Toàn bộ thư viện bài học có video</a></li></ul>')
+        p.append('<h2>Xem thêm</h2><ul>' + cd_li(chu_de(v["h1"] + " " + v["slug"] + " " + " ".join(v["tags"]), v.get("series", ""))) + "".join(f'<li><a href="/hoc/{x["slug"]}.html">{e(x["h1"])}</a></li>' for x in rel) + '<li><a href="/f0/">Cẩm nang chứng khoán cho người mới</a></li><li><a href="/hoc/">Toàn bộ thư viện bài học có video</a></li></ul>')
     if v["src"] or v["img"]:
         p.append('<div class="src">' + (f"<b>Nguồn số liệu:</b> {e(v['src'])}<br>" if v["src"] else "") + (f"<b>Ảnh trong video:</b> {e(v['img'])}" if v["img"] else "") + "</div>")
     p.append("</article></main>" + FOOT)
@@ -248,12 +269,12 @@ for x in F:
     p.append('<div style="margin:22px 0;padding:16px;border:1px solid #6b21a855;border-radius:12px;background:#6b21a80a"><b>📘 Cẩm nang F0 – Đầu tư cổ phiếu từ A đến Z</b><br>43 trang, 18 bài cho người mới bắt đầu. Nhắn Zalo <b>0365.188.286</b> chữ <b>F0</b>, em gửi miễn phí.<br><a class="btn b1" style="margin-top:10px" href="https://zalo.me/0365188286" target="_blank" rel="noopener">Nhận Cẩm nang F0 qua Zalo</a></div>')
     p.append("<h2>Câu hỏi thường gặp</h2>" + "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in x["faq"]))
     p.append('<div class="pn">' + (f'<a href="{FP(pv)}"><small>← Bài trước</small>{e(pv["title"])}</a>' if pv else '<span></span>') + (f'<a href="{FP(nx)}" style="text-align:right"><small>Bài tiếp theo →</small>{e(nx["title"])}</a>' if nx else '<a href="/f0/" style="text-align:right"><small>Hoàn thành lộ trình →</small>Về mục lục cẩm nang</a>') + '</div>')
-    p.append('<h2>Đọc tiếp</h2><ul>' + "".join(f'<li><a href="{FP(FM[r])}">{e(FM[r]["title"])}</a></li>' for r in x["rel"] if r in FM) + f'<li><a href="{HP(x.get("grp", 1))}">Tất cả bài chủ đề {e(GN[x.get("grp", 1)])}</a></li><li><a href="/f0/tu-dien-thuat-ngu-chung-khoan.html">Từ điển thuật ngữ chứng khoán A–Z</a></li><li><a href="/hoc/">Thư viện bài học có video</a></li></ul>')
+    p.append('<h2>Đọc tiếp</h2><ul>' + cd_li(chu_de(x["title"] + " " + x["slug"])) + "".join(f'<li><a href="{FP(FM[r])}">{e(FM[r]["title"])}</a></li>' for r in x["rel"] if r in FM) + f'<li><a href="{HP(x.get("grp", 1))}">Tất cả bài chủ đề {e(GN[x.get("grp", 1)])}</a></li><li><a href="/f0/tu-dien-thuat-ngu-chung-khoan.html">Từ điển thuật ngữ chứng khoán A–Z</a></li><li><a href="/hoc/">Thư viện bài học có video</a></li></ul>')
     p.append(f'<div class="cta"><a class="btn b1" href="/mo-tai-khoan-chung-khoan.html">Mở tài khoản chứng khoán</a><a class="btn b2" href="https://zalo.me/0365188286" rel="noopener">Tư vấn 1:1 qua Zalo</a><a class="btn b2" href="https://zalo.me/g/jbnbiq994" rel="noopener">Nhóm Zalo hỏi đáp</a><a class="btn b2" href="{YT}?sub_confirmation=1" rel="noopener">Kênh YouTube</a></div>')
     p.append("</article></main>" + FOOT)
     fn = FP(x)[1:]; fkeep.add(fn)
     open(os.path.join(ROOT, fn), "w", encoding="utf-8").write("\n".join(p))
-HNAV = '<nav class="toc"><b>Chủ đề</b><ol>' + "".join(f'<li><a href="{HP(g)}">{GN[g]}</a></li>' for g in GN) + '<li><a href="/f0/tu-dien-thuat-ngu-chung-khoan.html">Từ điển thuật ngữ A–Z</a></li></ol></nav>'
+HNAV = '<nav class="toc"><b>Chủ đề</b><ol>' + "".join(f'<li><a href="{HP(g)}">{GN[g]}</a></li>' for g in GN) + '<li><a href="/f0/tu-dien-thuat-ngu-chung-khoan.html">Từ điển thuật ngữ A–Z</a></li><li><a href="/chu-de/">Chủ đề: vàng, lãi suất, nhà đất, tin nóng</a></li></ol></nav>'
 for g in GN:
     L = [x for x in FV if x.get("grp", 1) == g]
     if not L: continue
@@ -309,10 +330,47 @@ open(os.path.join(ROOT, "f0/index.html"), "w", encoding="utf-8").write("\n".join
 for f in os.listdir(os.path.join(ROOT, "f0")):
     if f != "index.html" and "f0/" + f not in fkeep: os.remove(os.path.join(ROOT, "f0", f))
 
+# ---- B5: trang chủ đề /chu-de/ ----
+os.makedirs(os.path.join(ROOT, "chu-de"), exist_ok=True)
+CD6 = [(f"/chu-de/{c[0]}.html", c[1]) for c in CD] + [(HP(3), "Đọc báo cáo tài chính"), (HP(1), "F0 nhập môn")]
+CDNAV = '<nav class="toc"><b>Các chủ đề khác</b><ol>' + "".join(f'<li><a href="{u}">{e(n)}</a></li>' for u, n in CD6) + '</ol></nav>'
+ckeep = set(); CDU = []
+for k, ten, tl, gt, rx, tools in CD:
+    LF = [x for x in FV if k in chu_de(x["title"] + " " + x["slug"])]
+    LV = sorted([v for v in R if k in chu_de(v["h1"] + " " + v["slug"] + " " + " ".join(v["tags"]), v.get("series", ""))], key=lambda v: v["d"], reverse=True)[:40]
+    if len(LF) + len(LV) < 5: continue
+    url = f"{B}/chu-de/{k}.html"
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": B + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Chủ đề", "item": B + "/chu-de/"},
+            {"@type": "ListItem", "position": 3, "name": ten, "item": url}]},
+        {"@type": "CollectionPage", "name": tl, "url": url, "inLanguage": "vi", "description": gt[:155],
+         "hasPart": [{"@type": "Article", "headline": x["title"][:110], "url": B + FP(x)} for x in LF] + [{"@type": "Article", "headline": v["h1"][:110], "url": f"{B}/hoc/{v['slug']}.html"} for v in LV]}]}
+    p = [head(f"{tl[:52]} | Huy Nguyễn" if len(tl) > 52 else f"{tl} | Chứng Khoán Huy Nguyễn", (gt[:152] + "…") if len(gt) > 155 else gt, url, B + "/img/og.png", ld), "<main>",
+         f'<div class="bc"><a href="/">Trang chủ</a> › <a href="/chu-de/">Chủ đề</a> › {e(ten)}</div><h1>{e(tl)}</h1>',
+         f'<p>{e(gt)}</p><p class="meta">{len(LF)} bài cẩm nang · {len(LV)} bài có video · cập nhật {dmy(now.strftime("%Y-%m-%d"))}</p>',
+         '<div class="sum"><b>Công cụ miễn phí:</b> ' + " · ".join(f'<a href="{u}">{e(n)}</a>' for u, n in tools) + '</div>']
+    if LF: p.append("<h2>Bài cẩm nang</h2><ol class=\"f0l\">" + "".join(f'<li><a href="{FP(x)}"><b>{e(x["title"])}</b></a><br><small>{e(x["desc"])}</small></li>' for x in LF) + "</ol>")
+    if LV: p.append("<h2>Bài có video</h2><div class=\"grid\">" + "".join(f'<a class="card" href="/hoc/{v["slug"]}.html"><img src="{anh(v)}" alt="{e(v["h1"])}" width="480" height="270" loading="lazy"><span>{e(v["h1"])}</span></a>' for v in LV) + "</div>")
+    p += [CDNAV, '<div class="cta"><a class="btn b1" href="https://zalo.me/0365188286" rel="noopener">Hỏi Huy Nguyễn qua Zalo</a><a class="btn b2" href="/f0/">Cẩm nang F0</a><a class="btn b2" href="/hoc/">Thư viện bài học</a></div></main>' + FOOT]
+    fn = f"chu-de/{k}.html"; ckeep.add(fn); CDU.append((url, ten, len(LF) + len(LV), gt))
+    open(os.path.join(ROOT, fn), "w", encoding="utf-8").write("\n".join(p))
+url = B + "/chu-de/"
+ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Chủ đề tài chính cá nhân và chứng khoán", "url": url, "inLanguage": "vi",
+      "hasPart": [{"@type": "CollectionPage", "name": n, "url": u} for u, n, _, _ in CDU]}
+p = [head("Chủ đề: vàng, lãi suất, nhà đất, tin nóng tiền túi | Chứng Khoán Huy Nguyễn", "Đọc theo chủ đề: vàng, lãi suất, tiết kiệm, nhà đất và vay, tin nóng tiền túi, đọc BCTC, F0 nhập môn. Mỗi chủ đề gom bài viết, video, công cụ miễn phí.", url, B + "/img/og.png", ld), "<main>",
+     '<div class="bc"><a href="/">Trang chủ</a> › Chủ đề</div><h1>Đọc theo chủ đề</h1><p>Chọn chủ đề anh chị đang quan tâm. Mỗi trang gom bài cẩm nang, bài có video và công cụ tính miễn phí.</p><ol class="f0l">']
+p.append("".join(f'<li><a href="{u}"><b>{e(n)}</b></a> <small>({c} bài)</small><br><small>{e(g)}</small></li>' for u, n, c, g in CDU) + "".join(f'<li><a href="{HP(g)}"><b>{t}</b></a><br><small>{e(HI[g])}</small></li>' for g, t in ((3, "Đọc báo cáo tài chính"), (1, "F0 nhập môn"))) + "</ol>")
+p.append('<div class="cta"><a class="btn b1" href="/f0/">Cẩm nang F0</a><a class="btn b2" href="/hoc/">Thư viện bài học</a></div></main>' + FOOT)
+ckeep.add("chu-de/index.html"); open(os.path.join(ROOT, "chu-de/index.html"), "w", encoding="utf-8").write("\n".join(p))
+for f in os.listdir(os.path.join(ROOT, "chu-de")):
+    if "chu-de/" + f not in ckeep: os.remove(os.path.join(ROOT, "chu-de", f))
+
 today = now.strftime("%Y-%m-%d")
 U = [(B + "/", today, "daily", "1.0"), (B + "/hoc/", today, "daily", "0.9"), (B + "/bao-cao-2026.html", today, "weekly", "0.7")]
 U += [(f"{B}/hoc/{v['slug']}.html", v["d"], "monthly", "0.8") for v in R]
-U += [(B + "/f0/", today, "weekly", "0.9"), (B + "/f0/tu-dien-thuat-ngu-chung-khoan.html", today, "weekly", "0.9")] + [(B + HP(g), today, "weekly", "0.9") for g in GN] + [(B + FP(x), FDATE, "monthly", "0.9" if x.get("root") else "0.8") for x in F if not x.get("canon")]
+U += [(B + "/f0/", today, "weekly", "0.9"), (B + "/f0/tu-dien-thuat-ngu-chung-khoan.html", today, "weekly", "0.9")] + [(B + HP(g), today, "weekly", "0.9") for g in GN] + [(B + "/chu-de/", today, "weekly", "0.9")] + [(u, today, "daily", "0.9") for u, _, _, _ in CDU] + [(B + FP(x), FDATE, "monthly", "0.9" if x.get("root") else "0.8") for x in F if not x.get("canon")]
 open(os.path.join(ROOT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join(f"<url><loc>{u}</loc><lastmod>{d}</lastmod><changefreq>{c}</changefreq><priority>{pr}</priority></url>\n" for u, d, c, pr in U) + "</urlset>\n")
 print("hoc:", len(R), "bai")
