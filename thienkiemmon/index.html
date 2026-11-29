@@ -4684,16 +4684,16 @@ try{(function(){
 try{(function(){
  const G=(()=>{try{return JSON.parse(localStorage.getItem('tkm_guild')||'null')}catch(e){return null}})()||{n:null,lv:1,xp:0,mem:[],day:'',dk:0,done:0};
  const save=()=>{try{localStorage.setItem('tkm_guild',JSON.stringify(G))}catch(e){}};window.__guild=G;
- const NEED=lv=>400*lv*lv,MAXM=lv=>10+lv*8,DK=lv=>300+lv*100;
+ /* 29/11 cân đối: bang cấp 10 mất khoảng 5 tuần chơi đều (trước vài giờ) */const NEED=lv=>600*lv*lv,MAXM=lv=>10+lv*8,DK=lv=>300+lv*100;
  const bonus=()=>G.n?G.lv*1.5:0;window.__guildBonus=bonus;
  /* cộng công/tu vi theo cấp bang */
  const _ea=eqAtk;eqAtk=function(){return _ea()+Math.round(bonus())};const _gx=gainXp;gainXp=function(n){return _gx(n*(1+(+bonus()||0)/100))};
  function gpts(n){if(!G.n)return;G.xp+=n;let up=false;while(G.xp>=NEED(G.lv)&&G.lv<10){G.xp-=NEED(G.lv);G.lv++;up=true}if(up){banner('🏯 Bang '+esc(G.n)+' lên cấp '+G.lv,'+'+bonus().toFixed(1)+'% công & tu vi · '+MAXM(G.lv)+' chỗ');sfx('magic');announce(`Bang <b>${esc(G.n)}</b> đã lên <b>cấp ${G.lv}</b>!`)}save()}
  const today=()=>vnNow().day;
  function dq(){if(G.day!==today()){G.day=today();G.dk=0;G.done=0;save()}}
- window.__guildKill=()=>{if(!G.n)return;dq();if(G.done)return;G.dk++;if(G.dk>=DK(G.lv)){G.done=1;gpts(200*G.lv);TU.stone+=100*G.lv;saveTL();refreshTL();banner('🏯 Hoàn thành nhiệm vụ bang hôm nay','+'+(100*G.lv)+' linh thạch · +'+(200*G.lv)+' điểm bang');sfx('magic')}else if(G.dk%25===0)save()};
+ window.__guildKill=()=>{if(!G.n)return;dq();if(G.done)return;G.dk++;if(G.dk>=DK(G.lv)){G.done=1;gpts(300*G.lv);TU.stone+=100*G.lv;saveTL();refreshTL();banner('🏯 Hoàn thành nhiệm vụ bang hôm nay','+'+(100*G.lv)+' linh thạch · +'+(200*G.lv)+' điểm bang');sfx('magic')}else if(G.dk%25===0)save()};
  /* thành viên ảo cũng góp: mỗi phút cộng lượt diệt theo số người */
- setInterval(()=>{if(!G.n||creating)return;dq();if(!G.done){G.dk+=Math.round(G.mem.length*(.6+Math.random()*.8));if(G.dk>=DK(G.lv))window.__guildKill()}gpts(Math.round(G.mem.length*1.5));save()},60000);
+ setInterval(()=>{if(!G.n||creating)return;dq();if(!G.done){G.dk+=Math.round(G.mem.length*(.6+Math.random()*.8));if(G.dk>=DK(G.lv))window.__guildKill()}{const d=today();if(G.pd!==d){G.pd=d;G.pp=0}const add=Math.min(3000-(G.pp||0),Math.round(Math.min(15,G.mem.length*.3)));if(add>0){G.pp=(G.pp||0)+add;gpts(add)}}save()},60000);
  /* tu sĩ ảo xin vào bang */
  setInterval(()=>{try{if(!G.n||creating||G.mem.length>=MAXM(G.lv)||Math.random()<.5)return;const c=ents.filter(e=>e.team==='bot'&&!e.dead&&e.name&&!e.cg&&!G.mem.includes(e.name));if(!c.length)return;const e=c[Math.floor(Math.random()*c.length)];G.mem.push(e.name);save();
    chat('<span style="color:#7fe8ff">[Bang]</span> <b>'+esc(e.name)+'</b> đã gia nhập bang '+esc(G.n)+'. '+pick(['Chào ae bang','Hello cả nhà','Xin chỉ giáo','Có gì cần cứ gọi t']),'s')}catch(er){}},45000);
@@ -4702,7 +4702,7 @@ try{(function(){
  function panel(){dq();const P=$('npcp');P.style.display='block';P.dataset.src='guild';
   if(!G.n){P.innerHTML='<b>🏯 Bang hội</b><p>Lập bang tốn <b>500 linh thạch</b>. Thành viên cùng làm nhiệm vụ bang mỗi ngày, bang lên cấp thì mọi người được cộng công và tu vi.</p><input id="gname" maxlength="14" placeholder="Tên bang (tối đa 14 chữ)" style="width:100%;min-height:36px;margin:4px 0;font-size:14px"><button data-x="gmk" '+(TU.stone<500?'disabled':'')+'>Lập bang (500 linh thạch)</button>'+gList()+'<button data-x="close">Đóng</button>';return}
   P.innerHTML='<b>🏯 Bang '+esc(G.n)+' · cấp '+G.lv+'</b><p>Điểm bang: '+G.xp+'/'+NEED(G.lv)+' · Thưởng bang: <b>+'+bonus().toFixed(1)+'% công & tu vi</b><br>Thành viên: '+(G.mem.length+1)+'/'+(MAXM(G.lv)+1)+'<br>Nhiệm vụ bang hôm nay: diệt <b>'+Math.min(G.dk,DK(G.lv))+'/'+DK(G.lv)+'</b> yêu thú (cả bang cùng đếm)'+(G.done?' — <b style="color:#7fffb0">đã xong</b>':'')+'</p>'+
-   '<div style="max-height:22vh;overflow:auto;font-size:12px;border:1px solid rgba(217,164,65,.3);border-radius:6px;padding:4px 6px;margin-bottom:4px">'+gRows()+'</div>'+'<button data-x="gdon" '+(TU.stone<200?'disabled':'')+'>Góp 200 linh thạch → +60 điểm bang</button>'+(G.lead?'<button data-x="gleave">Thoát bang</button>':'<button data-x="gquit">Giải tán bang</button>')+'<button data-x="close">Đóng</button>'}
+   '<div style="max-height:22vh;overflow:auto;font-size:12px;border:1px solid rgba(217,164,65,.3);border-radius:6px;padding:4px 6px;margin-bottom:4px">'+gRows()+'</div>'+'<button data-x="gdon" '+(TU.stone<200?'disabled':'')+'>Góp 200 linh thạch (tối đa 30 lần/ngày) → +25 điểm bang</button>'+(G.lead?'<button data-x="gleave">Thoát bang</button>':'<button data-x="gquit">Giải tán bang</button>')+'<button data-x="close">Đóng</button>'}
  /* 27/11: chức vụ rõ ràng, chữ sáng gọn; danh sách bang đang chiêu mộ để xin gia nhập; thoát bang */
  const RC={'bang chủ':'#ffd36b','phó bang':'#ffa64a','trưởng lão':'#c79bff','thành viên':'#cfd8e3'};
  function gRows(){const L=G.lead?[[G.lead,'bang chủ']].concat(G.mem.map((n,i)=>[n,i<2?'phó bang':i<5?'trưởng lão':'thành viên'])).concat([[LOOK.name,'thành viên',1]]):[[LOOK.name,'bang chủ',1]].concat(G.mem.map((n,i)=>[n,i<2?'phó bang':i<5?'trưởng lão':'thành viên']));
@@ -4718,7 +4718,7 @@ try{(function(){
  setInterval(()=>{const t=vnNow();const k=t.day+t.h;if((t.h===12||t.h===21)&&t.m<2&&window.__wbFix!==k&&window.__spawnWB){window.__wbFix=k;try{window.__spawnWB()}catch(e){}}if((t.h===11||t.h===20)&&t.m===55&&window.__wbAnn!==k){window.__wbAnn=k;announce('5 phút nữa <b>Boss thế giới</b> xuất hiện ngoài thành!')}},20000);
  const _na=npcAct;npcAct=function(x,k){
   if(x==='gmk'){const v=(($('gname')||{}).value||'').replace(/[<>&"'`]/g,'').trim().slice(0,14);if(v.length<2){chat('Tên bang cần ít nhất 2 chữ.','k');return}if(TU.stone<500)return;TU.stone-=500;saveTL();refreshTL();G.n=v;G.lv=1;G.xp=0;G.mem=[];save();banner('🏯 Lập bang '+v+' thành công','Tu sĩ sẽ dần xin gia nhập');announce(`<b>${esc(LOOK.name)}</b> đã lập bang <b>${esc(v)}</b>!`);sfx('magic');panel();return}
-  if(x==='gdon'){if(TU.stone<200)return;TU.stone-=200;saveTL();refreshTL();gpts(60);panel();return}
+  if(x==='gdon'){dq();if((G.don||0)>=30&&G.donD===today()){chat('Hôm nay đã góp đủ 30 lần.','k');return}if(G.donD!==today()){G.donD=today();G.don=0}if(TU.stone<200)return;TU.stone-=200;G.don=(G.don||0)+1;saveTL();refreshTL();gpts(25);panel();return}
   if(x==='gjoin'){const b=BG()[+k];if(!b||G.n)return;$('npcp').style.display='none';chat('Đã gửi đơn xin gia nhập bang <b>'+esc(b.n)+'</b>, chờ bang chủ duyệt…','s');setTimeout(()=>{if(G.n)return;let nm=[];try{nm=ents.filter(e=>e.team==='bot'&&e.name&&e.name!==b.lead&&!e.cg&&!e.guard&&!e.gank&&!/\s/.test(e.name)).map(e=>e.name)}catch(_){}G.n=b.n;G.lv=b.lv;G.xp=0;G.lead=b.lead;G.mem=nm.sort(()=>Math.random()-.5).slice(0,Math.min(b.c,40));save();banner('🏯 Gia nhập bang '+b.n,'Bang chủ '+b.lead+' đã duyệt đơn');chat0('<span style="color:#7fe8ff">[Bang]</span> <span class="n">'+esc(b.lead)+'</span>: chào mừng '+esc(LOOK.name)+' vào bang!','');sfx('magic')},3000+Math.random()*4000);return}if(x==='gleave'){if(!confirm('Thoát bang '+G.n+'?'))return;G.n=null;G.mem=[];G.lv=1;G.xp=0;G.lead=null;save();$('npcp').style.display='none';chat('Đã thoát bang.','s');return}if(x==='gquit'){if(!confirm('Giải tán bang?'))return;G.n=null;G.mem=[];G.lv=1;G.xp=0;save();$('npcp').style.display='none';return}
   return _na(x,k)};
  /* nút trên thanh công cụ */
