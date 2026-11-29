@@ -1,0 +1,1649 @@
+[
+ {
+  "key": "SN2911VANGLO",
+  "tieu_de": "Vàng tăng suốt tuần, SJC đắt thêm 2,5 triệu mà người mua tuần trước vẫn lỗ: vàng nhẫn Doji lỗ 3,5 triệu mỗi lượng???",
+  "hook": [
+   "VÀNG TĂNG CẢ TUẦN",
+   "SAO VẪN LỖ 3,5TR?"
+  ],
+  "nhan": "ĐIỀU TRA · 29/11/2026",
+  "short_caption": "Sáng 29/11/2026 vàng miếng SJC mua 131 triệu, bán 136 triệu đồng/lượng, tăng 2,5 triệu sau một tuần; nhưng chênh mua – bán 5 triệu nên người mua tuần trước vẫn lỗ 2,5 triệu, vàng nhẫn Doji lỗ 3,5 triệu mỗi lượng. Nguồn: Thanh Niên 29/11/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "MUA HAY ĐỨNG NGOÀI?",
+   "loi": "Chênh mua bán 5 triệu, anh chị chọn A: vẫn mua tích lũy, hay B: đứng ngoài chờ?",
+   "loi_doc": "Chênh mua bán năm triệu, anh chị chọn A: vẫn mua tích lũy, hay B: đứng ngoài chờ?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "MUA HAY ĐỨNG NGOÀI?",
+    "dong": [
+     [
+      "A: VẪN MUA",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: ĐỨNG NGOÀI",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "TĂNG 2,5 TRIỆU",
+    "loi": "Vàng tăng suốt một tuần, vậy người mua tuần trước lời bao nhiêu? Khoan, sáng 29/11 nhiều người vẫn đang lỗ.",
+    "loi_doc": "Vàng tăng suốt một tuần, vậy người mua tuần trước lời bao nhiêu? Khoan, sáng hai mươi chín tháng mười một nhiều người vẫn đang lỗ.",
+    "anh": [
+     "gold bullion bars||gold bars"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG MIẾNG SJC · 29/11",
+     "dong": [
+      [
+       "BÁN 136 TRIỆU",
+       100,
+       "vang"
+      ],
+      [
+       "+2,5 TRIỆU SAU 1 TUẦN",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Thanh Niên 29/11/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "VÀNG TĂNG CẢ TUẦN",
+      "SAO VẪN LỖ?"
+     ],
+     "lat": "CHÊNH MUA BÁN 5 TRIỆU",
+     "tu": "Khoan",
+     "phu": "Thanh Niên 29/11/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "lỗ"
+    ]
+   },
+   {
+    "chu_to": "MUA 131 · BÁN 136",
+    "loi": "SJC mua vào 131 triệu, bán ra 136 triệu một lượng. Hai chiều chênh nhau đúng 5 triệu, nên ai mua tuần trước bán lại vẫn lỗ 2,5 triệu.",
+    "loi_doc": "SJC mua vào một trăm ba mươi mốt triệu, bán ra một trăm ba mươi sáu triệu một lượng. Hai chiều chênh nhau đúng năm triệu, nên ai mua tuần trước bán lại vẫn lỗ hai phẩy năm triệu.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "VÀNG MIẾNG SJC · TRIỆU/LƯỢNG",
+     "hang": [
+      [
+       "SJC MUA VÀO",
+       131
+      ],
+      [
+       "SJC BÁN RA",
+       136
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 150,
+     "nd": 0,
+     "nguon": "Thanh Niên 29/11/2026"
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "VÀNG MIẾNG SJC · TRIỆU/LƯỢNG",
+     "a": [
+      "MUA VÀO",
+      131
+     ],
+     "b": [
+      "BÁN RA",
+      136
+     ],
+     "dv": " TR",
+     "max": 150,
+     "tu_b": "5 triệu",
+     "nguon": "Thanh Niên 29/11/2026"
+    },
+    "tu_khoa": [
+     "5 triệu"
+    ]
+   },
+   {
+    "chu_to": "NHẪN DOJI LỖ 3,5 TRIỆU",
+    "loi": "Vàng nhẫn còn tệ hơn. Doji chỉ tăng 1,5 triệu trong tuần, bán ra 134,5 triệu, chênh mua bán vẫn 5 triệu, người mua lỗ 3,5 triệu mỗi lượng.",
+    "loi_doc": "Vàng nhẫn còn tệ hơn. Doji chỉ tăng một phẩy năm triệu trong tuần, bán ra một trăm ba mươi bốn phẩy năm triệu, chênh mua bán vẫn năm triệu, người mua lỗ ba phẩy năm triệu mỗi lượng.",
+    "anh": [
+     "gold rings jewelry||gold ring"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG NHẪN DOJI · 29/11",
+     "dong": [
+      [
+       "TĂNG 1,5 TRIỆU",
+       64,
+       "trang"
+      ],
+      [
+       "CHÊNH 5 TRIỆU",
+       64,
+       "trang"
+      ],
+      [
+       "LỖ 3,5 TRIỆU",
+       100,
+       "do"
+      ]
+     ],
+     "nguon": "Thanh Niên 29/11/2026"
+    },
+    "tu_khoa": [
+     "3,5 triệu"
+    ]
+   },
+   {
+    "chu_to": "THẾ GIỚI 3.653 ĐÔ",
+    "loi": "Trong khi đó vàng thế giới hồi lên 3.653 đô một ounce, tăng 116 đô so với cuối tuần trước. Giá tăng, nhưng phí chênh mua bán mới là thứ ăn vào túi người mua.",
+    "loi_doc": "Trong khi đó vàng thế giới hồi lên ba nghìn sáu trăm năm mươi ba đô một ounce, tăng một trăm mười sáu đô so với cuối tuần trước. Giá tăng, nhưng phí chênh mua bán mới là thứ ăn vào túi người mua.",
+    "anh": [
+     "gold bullion bars||gold bars"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG THẾ GIỚI · 29/11",
+     "dong": [
+      [
+       "3.653 USD/OUNCE",
+       96,
+       "vang"
+      ],
+      [
+       "+116 USD SO VỚI TUẦN TRƯỚC",
+       50,
+       "trang"
+      ]
+     ],
+     "nguon": "Thanh Niên 29/11/2026"
+    },
+    "tu_khoa": [
+     "3.653"
+    ]
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wolframbarren_erkennen_-_how_to_detect_tungsten_filled_gold_bars.ogv",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_crystallization_phenomenon_when_liquid_gold_solidifies_is_full_of_dendrites..webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "gold bars bullion"
+ },
+ {
+  "key": "SN2911THUONGTET",
+  "tieu_de": "Thưởng Tết 2027 ở Bắc Ninh: cao nhất hơn 564 triệu, thấp nhất 100.000 đồng, bình quân 8,9 triệu – anh chị ở mức nào???",
+  "hook": [
+   "THƯỞNG 564 TRIỆU",
+   "AI CHỈ 100 NGHÌN?"
+  ],
+  "nhan": "ĐIỀU TRA · 28/11/2026",
+  "short_caption": "Theo Tuổi Trẻ 28/11/2026, gần 3.000 doanh nghiệp ở Bắc Ninh lên kế hoạch thưởng Tết Nguyên đán 2027 cho hơn 613.000 lao động: bình quân trên 8,915 triệu đồng/người, cao nhất trên 564 triệu đồng (doanh nghiệp FDI), thấp nhất 100.000 đồng.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "CÔNG TY ANH CHỊ?",
+   "loi": "Thưởng Tết năm nay, công ty anh chị A: trên 1 tháng lương, hay B: dưới 1 tháng?",
+   "loi_doc": "Thưởng Tết năm nay, công ty anh chị A: trên một tháng lương, hay B: dưới một tháng?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CÔNG TY ANH CHỊ?",
+    "dong": [
+     [
+      "A: TRÊN 1 THÁNG",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: DƯỚI 1 THÁNG",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "564 TRIỆU",
+    "loi": "Một người lao động ở Bắc Ninh được thưởng Tết hơn 564 triệu đồng, còn người khác chỉ 100 nghìn. Khoan, cả hai đều nằm trong cùng một báo cáo.",
+    "loi_doc": "Một người lao động ở Bắc Ninh được thưởng Tết hơn năm trăm sáu mươi tư triệu đồng, còn người khác chỉ một trăm nghìn. Khoan, cả hai đều nằm trong cùng một báo cáo.",
+    "anh": [
+     "vietnamese dong banknotes||money"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "THƯỞNG TẾT NGUYÊN ĐÁN 2027",
+     "dong": [
+      [
+       "CAO NHẤT: 564 TRIỆU",
+       80,
+       "vang"
+      ],
+      [
+       "THẤP NHẤT: 100.000 Đ",
+       64,
+       "do"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 28/11/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "THƯỞNG 564 TRIỆU",
+      "AI CHỈ 100 NGHÌN?"
+     ],
+     "lat": "CÙNG 1 BÁO CÁO",
+     "tu": "Khoan",
+     "phu": "Sở Nội vụ Bắc Ninh · Tuổi Trẻ 28/11/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "564"
+    ]
+   },
+   {
+    "chu_to": "613.000 NGƯỜI",
+    "loi": "Sở Nội vụ Bắc Ninh cho biết gần 3.000 doanh nghiệp đã lên kế hoạch thưởng Tết cho hơn 613.000 lao động. Bình quân trên 8,9 triệu đồng một người.",
+    "loi_doc": "Sở Nội vụ Bắc Ninh cho biết gần ba nghìn doanh nghiệp đã lên kế hoạch thưởng Tết cho hơn sáu trăm mười ba nghìn lao động. Bình quân trên tám phẩy chín triệu đồng một người.",
+    "anh": [
+     "factory workers assembly line||factory workers"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "BẮC NINH · TẾT NGUYÊN ĐÁN 2027",
+     "dong": [
+      [
+       "GẦN 3.000 DOANH NGHIỆP",
+       56,
+       "trang"
+      ],
+      [
+       "HƠN 613.000 LAO ĐỘNG",
+       56,
+       "trang"
+      ],
+      [
+       "BÌNH QUÂN 8,915 TRIỆU",
+       72,
+       "vang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 28/11/2026"
+    },
+    "tu_khoa": [
+     "8,9 triệu"
+    ]
+   },
+   {
+    "chu_to": "GẤP 63 LẦN",
+    "loi": "Mức cao nhất thuộc doanh nghiệp vốn nước ngoài, gấp khoảng 63 lần mức bình quân. Lương bình quân năm 2026 ở Bắc Ninh là 11,09 triệu đồng một tháng.",
+    "loi_doc": "Mức cao nhất thuộc doanh nghiệp vốn nước ngoài, gấp khoảng sáu mươi ba lần mức bình quân. Lương bình quân năm hai nghìn không trăm hai mươi sáu ở Bắc Ninh là mười một phẩy không chín triệu đồng một tháng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "THƯỞNG TẾT 2027 · TRIỆU ĐỒNG",
+     "hang": [
+      [
+       "BÌNH QUÂN",
+       8.915
+      ],
+      [
+       "CAO NHẤT (FDI)",
+       564
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 600,
+     "nd": 1,
+     "nguon": "Tuổi Trẻ 28/11/2026"
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "THƯỞNG TẾT 2027 · TRIỆU ĐỒNG",
+     "a": [
+      "BÌNH QUÂN",
+      8.9
+     ],
+     "b": [
+      "CAO NHẤT FDI",
+      564
+     ],
+     "dv": " TR",
+     "max": 600,
+     "tu_b": "63 lần",
+     "nguon": "Sở Nội vụ Bắc Ninh · Tuổi Trẻ 28/11/2026"
+    },
+    "tu_khoa": [
+     "63 lần"
+    ]
+   },
+   {
+    "chu_to": "TĂNG LƯƠNG 7,8%",
+    "loi": "Từ 1/1/2027 lương tối thiểu vùng tăng 7,8%, nhiều doanh nghiệp sẽ chốt thưởng vào tháng 1. Có tiền thưởng rồi, giữ lại bao nhiêu mới là chuyện của mình.",
+    "loi_doc": "Từ một tháng một năm hai nghìn không trăm hai mươi bảy lương tối thiểu vùng tăng bảy phẩy tám phần trăm, nhiều doanh nghiệp sẽ chốt thưởng vào tháng một. Có tiền thưởng rồi, giữ lại bao nhiêu mới là chuyện của mình.",
+    "anh": [
+     "piggy bank savings||savings"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "TỪ 1/1/2027",
+     "dong": [
+      [
+       "LƯƠNG TỐI THIỂU VÙNG",
+       56,
+       "trang"
+      ],
+      [
+       "+7,8%",
+       120,
+       "vang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 28/11/2026"
+    },
+    "tu_khoa": [
+     "7,8%"
+    ]
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 8
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline_(time_lapse).webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "counting cash banknotes"
+ },
+ {
+  "key": "SN2911CUOC",
+  "tieu_de": "Xăng E5 còn 18.390 đồng, diesel giảm 5 kỳ trong tháng 11: phí giao hàng mới giảm từ 12% xuống 10%, giá chợ khi nào giảm theo???",
+  "hook": [
+   "XĂNG CÒN 18.390",
+   "CƯỚC GIẢM ĐƯỢC 2%?"
+  ],
+  "nhan": "ĐIỀU TRA · 29/11/2026",
+  "short_caption": "Theo VietNamNet 29/11/2026: sau kỳ điều hành chiều 26/11, xăng E5 RON 92 còn 18.390 đồng/lít, diesel còn 24.960 đồng/lít; Viettel Post giảm phụ phí xăng dầu từ 12% xuống 10%, GHTK giảm từ 7% xuống 6,35%, nhà xe Quý Thảo giảm 30.000 đồng mỗi vé.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ĐÃ THẤY GIẢM CHƯA?",
+   "loi": "Xăng giảm cả tháng, anh chị A: đã thấy giá ship, giá chợ giảm, hay B: chưa thấy gì?",
+   "loi_doc": "Xăng giảm cả tháng, anh chị A: đã thấy giá ship, giá chợ giảm, hay B: chưa thấy gì?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ĐÃ THẤY GIẢM CHƯA?",
+    "dong": [
+     [
+      "A: ĐÃ GIẢM",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHƯA THẤY",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "E5 CÒN 18.390",
+    "loi": "Xăng giảm liên tục, vậy tiền ship đơn hàng của mình có rẻ theo không? Khoan, mãi tới cuối tháng 11 mới có hãng giảm, và giảm khá ít.",
+    "loi_doc": "Xăng giảm liên tục, vậy tiền ship đơn hàng của mình có rẻ theo không? Khoan, mãi tới cuối tháng mười một mới có hãng giảm, và giảm khá ít.",
+    "anh": [
+     "gas station fuel pump||fuel pump"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "XĂNG E5 RON 92 · TỪ CHIỀU 26/11",
+     "dong": [
+      [
+       "18.390 Đ/LÍT",
+       104,
+       "vang"
+      ],
+      [
+       "DIESEL 24.960 Đ/LÍT",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "VietNamNet 29/11/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "XĂNG GIẢM CẢ THÁNG",
+      "SHIP RẺ THEO CHƯA?"
+     ],
+     "lat": "GIẢM KHÁ ÍT",
+     "tu": "Khoan",
+     "phu": "VietNamNet 29/11/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "18.390"
+    ]
+   },
+   {
+    "chu_to": "DIESEL GIẢM 5 KỲ",
+    "loi": "Từ đầu tháng 11, dầu diesel có 5 kỳ giảm và một kỳ giữ nguyên. Riêng kỳ chiều 26/11, diesel giảm thêm 1.380 đồng một lít.",
+    "loi_doc": "Từ đầu tháng mười một, dầu diesel có năm kỳ giảm và một kỳ giữ nguyên. Riêng kỳ chiều hai mươi sáu tháng mười một, diesel giảm thêm một nghìn ba trăm tám mươi đồng một lít.",
+    "anh": [
+     "delivery truck highway||truck"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "DẦU DIESEL · THÁNG 11/2026",
+     "dong": [
+      [
+       "5 KỲ GIẢM",
+       100,
+       "vang"
+      ],
+      [
+       "KỲ 26/11: −1.380 Đ/LÍT",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "VietNamNet 29/11/2026"
+    },
+    "tu_khoa": [
+     "1.380"
+    ]
+   },
+   {
+    "chu_to": "12% XUỐNG 10%",
+    "loi": "Viettel Post giảm phụ phí xăng dầu từ 12% xuống 10% từ ngày 24/11. Giao Hàng Tiết Kiệm giảm phụ phí giao tiêu chuẩn từ 7% xuống 6,35%.",
+    "loi_doc": "Viettel Post giảm phụ phí xăng dầu từ mười hai phần trăm xuống mười phần trăm từ ngày hai mươi tư tháng mười một. Giao Hàng Tiết Kiệm giảm phụ phí giao tiêu chuẩn từ bảy phần trăm xuống sáu phẩy ba mươi lăm phần trăm.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "PHỤ PHÍ XĂNG DẦU VIETTEL POST · %",
+     "hang": [
+      [
+       "TRƯỚC 24/11",
+       12
+      ],
+      [
+       "TỪ 24/11",
+       10
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "%",
+     "max": 15,
+     "nd": 0,
+     "nguon": "VietNamNet 29/11/2026"
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "PHỤ PHÍ XĂNG DẦU · %",
+     "a": [
+      "TRƯỚC 24/11",
+      12
+     ],
+     "b": [
+      "TỪ 24/11",
+      10
+     ],
+     "dv": "%",
+     "max": 15,
+     "tu_b": "10%",
+     "nguon": "Viettel Post · VietNamNet 29/11/2026"
+    },
+    "tu_khoa": [
+     "10%"
+    ]
+   },
+   {
+    "chu_to": "VÉ XE −30.000",
+    "loi": "Nhà xe Quý Thảo giảm 30.000 đồng mỗi vé, trả lại mức đã tăng hồi giữa tháng 9. Xăng giảm nhanh, cước giảm chậm, người mua cuối cùng luôn là người chờ lâu nhất.",
+    "loi_doc": "Nhà xe Quý Thảo giảm ba mươi nghìn đồng mỗi vé, trả lại mức đã tăng hồi giữa tháng chín. Xăng giảm nhanh, cước giảm chậm, người mua cuối cùng luôn là người chờ lâu nhất.",
+    "anh": [
+     "bus station passengers||bus"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÉ XE KHÁCH QUÝ THẢO",
+     "dong": [
+      [
+       "−30.000 Đ/VÉ",
+       100,
+       "vang"
+      ],
+      [
+       "TRẢ LẠI MỨC TĂNG GIỮA THÁNG 9",
+       46,
+       "trang"
+      ]
+     ],
+     "nguon": "VietNamNet 29/11/2026"
+    },
+    "tu_khoa": [
+     "30.000"
+    ]
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Filling_Up_Gas_Tank.webm",
+    "tu": 0,
+    "den": 8
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_ship.webm",
+    "tu": 18,
+    "den": 38
+   }
+  ],
+  "broll_tim": "gas station fuel pump"
+ },
+ {
+  "key": "SP2911LAIVAY",
+  "tieu_de": "Có ngân hàng cho vay cá nhân 7,03% mà trả lãi gửi 7,1%, nơi khác cho vay bình quân tới 12,34%: chênh nhau gần gấp đôi",
+  "hook": [
+   "CHO VAY 7,03%",
+   "TRẢ LÃI GỬI 7,1%?"
+  ],
+  "nhan": "TIN NÓNG · 29/11/2026",
+  "short_caption": "Theo VietNamNet 29/11/2026, tháng 10/2026 Hong Leong Bank công bố lãi cho vay bình quân khách cá nhân 7,03%/năm, thấp hơn lãi huy động bình quân 7,1%/năm; CIMB có lãi cho vay bình quân cao nhất nhóm ngân hàng ngoại, 12,34%/năm.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "VAY Ở ĐÂU?",
+   "loi": "Đi vay, anh chị ưu tiên A: lãi thấp nhất, hay B: ngân hàng quen?",
+   "loi_doc": "Đi vay, anh chị ưu tiên A: lãi thấp nhất, hay B: ngân hàng quen?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "VAY Ở ĐÂU?",
+    "dong": [
+     [
+      "A: LÃI THẤP NHẤT",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: NGÂN HÀNG QUEN",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "CHO VAY RẺ HƠN GỬI",
+    "loi": "Có ngân hàng cho vay rẻ hơn cả lãi trả cho người gửi. Tháng 10, Hong Leong Bank cho khách cá nhân vay bình quân 7,03%, còn trả lãi gửi bình quân 7,1%.",
+    "loi_doc": "Có ngân hàng cho vay rẻ hơn cả lãi trả cho người gửi. Tháng mười, Hong Leong Bank cho khách cá nhân vay bình quân bảy phẩy không ba phần trăm, còn trả lãi gửi bình quân bảy phẩy một phần trăm.",
+    "anh": [
+     "bank counter customer||bank"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "HONG LEONG · KHÁCH CÁ NHÂN · T10",
+     "hang": [
+      [
+       "CHO VAY",
+       7.03
+      ],
+      [
+       "HUY ĐỘNG",
+       7.1
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "%",
+     "max": 9,
+     "nd": 2,
+     "nguon": "VietNamNet 29/11/2026"
+    }
+   },
+   {
+    "chu_to": "CIMB 12,34%",
+    "loi": "Ngược lại, CIMB có lãi cho vay bình quân cao nhất nhóm ngân hàng ngoại, 12,34% một năm, chênh lãi vay và gửi tới 7,25 điểm.",
+    "loi_doc": "Ngược lại, CIMB có lãi cho vay bình quân cao nhất nhóm ngân hàng ngoại, mười hai phẩy ba mươi tư phần trăm một năm, chênh lãi vay và gửi tới bảy phẩy hai mươi lăm điểm.",
+    "anh": [
+     "loan contract signing||contract"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CIMB · CHO VAY BÌNH QUÂN T10",
+     "dong": [
+      [
+       "12,34%/NĂM",
+       110,
+       "do"
+      ],
+      [
+       "CHÊNH VAY – GỬI 7,25 ĐIỂM",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "VietNamNet 29/11/2026"
+    }
+   },
+   {
+    "chu_to": "WOORI 6,1%",
+    "loi": "Woori Bank cho vay mới bình quân 6,1%, thấp hơn mặt bằng ngân hàng nội. Cùng là đi vay, chọn đúng chỗ có thể lệch cả chục triệu tiền lãi mỗi năm.",
+    "loi_doc": "Woori Bank cho vay mới bình quân sáu phẩy một phần trăm, thấp hơn mặt bằng ngân hàng nội. Cùng là đi vay, chọn đúng chỗ có thể lệch cả chục triệu tiền lãi mỗi năm.",
+    "anh": [
+     "calculator money||calculator"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "LÃI CHO VAY BÌNH QUÂN T10 · %",
+     "hang": [
+      [
+       "WOORI",
+       6.1
+      ],
+      [
+       "CIMB",
+       12.34
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "%",
+     "max": 14,
+     "nd": 2,
+     "nguon": "VietNamNet 29/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP2911MOODYS",
+  "tieu_de": "Moody's nâng Việt Nam lên Ba1 ngày 27/11/2026, chỉ còn cách hạng Đầu tư một bậc: tiền vay của đất nước sắp rẻ hơn?",
+  "hook": [
+   "MOODY'S NÂNG HẠNG",
+   "CÒN 1 BẬC NỮA?"
+  ],
+  "nhan": "TIN NÓNG · 28/11/2026",
+  "short_caption": "Ngày 27/11/2026 Moody's nâng xếp hạng tín nhiệm Chính phủ Việt Nam từ Ba2 lên Ba1, triển vọng Ổn định, còn cách ngưỡng Đầu tư một bậc; Moody's dẫn GDP 9 tháng tăng 9%, FDI đăng ký 10 tháng tăng 74% (CafeF 28/11/2026, theo Bộ Tài chính).",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ĐIỀU GÌ THAY ĐỔI?",
+   "loi": "Nâng hạng tín nhiệm, anh chị nghĩ A: có lợi cho túi tiền nhà mình, hay B: chuyện xa vời?",
+   "loi_doc": "Nâng hạng tín nhiệm, anh chị nghĩ A: có lợi cho túi tiền nhà mình, hay B: chuyện xa vời?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ĐIỀU GÌ THAY ĐỔI?",
+    "dong": [
+     [
+      "A: CÓ LỢI",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: XA VỜI",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "BA2 LÊN BA1",
+    "loi": "Ngày 27/11, Moody's nâng xếp hạng tín nhiệm Chính phủ Việt Nam từ Ba2 lên Ba1, triển vọng ổn định.",
+    "loi_doc": "Ngày hai mươi bảy tháng mười một, Moody's nâng xếp hạng tín nhiệm Chính phủ Việt Nam từ Ba hai lên Ba một, triển vọng ổn định.",
+    "anh": [
+     "Hanoi city skyline||Hanoi skyline"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "MOODY'S · 27/11/2026",
+     "dong": [
+      [
+       "BA2 LÊN BA1",
+       120,
+       "vang"
+      ],
+      [
+       "TRIỂN VỌNG ỔN ĐỊNH",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 28/11/2026"
+    }
+   },
+   {
+    "chu_to": "CÒN 1 BẬC",
+    "loi": "Mức này chỉ còn cách ngưỡng Đầu tư đúng một bậc. Lý do chính Moody's nêu là cải cách thể chế và quản trị.",
+    "loi_doc": "Mức này chỉ còn cách ngưỡng Đầu tư đúng một bậc. Lý do chính Moody's nêu là cải cách thể chế và quản trị.",
+    "anh": [
+     "government building Vietnam||Hanoi"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "KHOẢNG CÁCH TỚI HẠNG ĐẦU TƯ",
+     "dong": [
+      [
+       "CÒN 1 BẬC",
+       120,
+       "vang"
+      ],
+      [
+       "BAA3 = NGƯỠNG ĐẦU TƯ",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 28/11/2026"
+    }
+   },
+   {
+    "chu_to": "GDP 9% · FDI +74%",
+    "loi": "Moody's dẫn số liệu GDP 9 tháng năm 2026 tăng 9%, vốn FDI đăng ký 10 tháng tăng 74%. Hạng càng cao, chi phí đi vay của quốc gia và doanh nghiệp càng có cơ hội giảm.",
+    "loi_doc": "Moody's dẫn số liệu GDP chín tháng năm hai nghìn không trăm hai mươi sáu tăng chín phần trăm, vốn FDI đăng ký mười tháng tăng bảy mươi tư phần trăm. Hạng càng cao, chi phí đi vay của quốc gia và doanh nghiệp càng có cơ hội giảm.",
+    "anh": [
+     "factory construction industrial park||factory"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "MOODY'S DẪN SỐ LIỆU",
+     "dong": [
+      [
+       "GDP 9 THÁNG: +9%",
+       72,
+       "vang"
+      ],
+      [
+       "FDI ĐĂNG KÝ 10 THÁNG: +74%",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 28/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP2911NHATBAN",
+  "tieu_de": "Nhật Bản đề xuất hỗ trợ 10 triệu yen, khoảng 1,62 tỷ đồng, cho mỗi con từ thứ ba trở đi",
+  "hook": [
+   "SINH CON THỨ BA",
+   "NHẬN 1,6 TỶ?"
+  ],
+  "nhan": "TIN NÓNG · 28/11/2026",
+  "short_caption": "Theo Tuổi Trẻ 28/11/2026 (dẫn Japan Times), tại cuộc họp ngày 27/11 Ban Chiến lược dân số của đảng LDP cầm quyền ở Nhật Bản đề xuất hỗ trợ 10 triệu yen (khoảng 1,62 tỉ đồng) cho mỗi trẻ từ con thứ ba trở đi, kèm giảm thuế cho gia đình nuôi con.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ĐỦ ĐỂ SINH THÊM?",
+   "loi": "Nếu được hỗ trợ 1,6 tỷ, anh chị A: sẵn sàng sinh thêm, hay B: vẫn không đủ?",
+   "loi_doc": "Nếu được hỗ trợ một phẩy sáu tỷ, anh chị A: sẵn sàng sinh thêm, hay B: vẫn không đủ?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ĐỦ ĐỂ SINH THÊM?",
+    "dong": [
+     [
+      "A: SINH THÊM",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: VẪN KHÔNG ĐỦ",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "10 TRIỆU YEN",
+    "loi": "Sinh con thứ ba được hỗ trợ 10 triệu yen, khoảng 1,62 tỷ đồng. Đây là đề xuất của đảng cầm quyền Nhật Bản tại cuộc họp ngày 27/11.",
+    "loi_doc": "Sinh con thứ ba được hỗ trợ mười triệu yen, khoảng một phẩy sáu mươi hai tỷ đồng. Đây là đề xuất của đảng cầm quyền Nhật Bản tại cuộc họp ngày hai mươi bảy tháng mười một.",
+    "anh": [
+     "Tokyo street families||Tokyo street"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐỀ XUẤT CỦA LDP · 27/11",
+     "dong": [
+      [
+       "10 TRIỆU YEN",
+       104,
+       "vang"
+      ],
+      [
+       "KHOẢNG 1,62 TỶ ĐỒNG",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 28/11/2026"
+    }
+   },
+   {
+    "chu_to": "KÈM GIẢM THUẾ",
+    "loi": "Ngoài tiền mặt, LDP còn đề xuất giảm thuế diện rộng cho gia đình nuôi con, mở rộng giữ trẻ miễn phí và hỗ trợ điều trị hiếm muộn.",
+    "loi_doc": "Ngoài tiền mặt, LDP còn đề xuất giảm thuế diện rộng cho gia đình nuôi con, mở rộng giữ trẻ miễn phí và hỗ trợ điều trị hiếm muộn.",
+    "anh": [
+     "Japanese yen banknotes||yen"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "GÓI ĐỀ XUẤT DÂN SỐ",
+     "dong": [
+      [
+       "TIỀN MẶT TỪ CON THỨ 3",
+       54,
+       "vang"
+      ],
+      [
+       "GIẢM THUẾ GIA ĐÌNH",
+       54,
+       "trang"
+      ],
+      [
+       "GIỮ TRẺ MIỄN PHÍ",
+       54,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 28/11/2026"
+    }
+   },
+   {
+    "chu_to": "CHUYỆN CỦA KINH TẾ",
+    "loi": "Dân số giảm là bài toán của cả nền kinh tế: ít người làm thì ít người tiêu dùng, ít người đóng thuế. Vì thế Nhật sẵn sàng chi tiền thật.",
+    "loi_doc": "Dân số giảm là bài toán của cả nền kinh tế: ít người làm thì ít người tiêu dùng, ít người đóng thuế. Vì thế Nhật sẵn sàng chi tiền thật.",
+    "anh": [
+     "Tokyo crowd crossing||Shibuya crossing"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "MỤC TIÊU",
+     "dong": [
+      [
+       "LÀM CHẬM",
+       80,
+       "trang"
+      ],
+      [
+       "ĐÀ GIẢM DÂN SỐ",
+       80,
+       "vang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 28/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP2911CATRA",
+  "tieu_de": "Cá tra lên 35.000 – 38.000 đồng/kg ngày 29/11: người nuôi lời 9.000 – 15.000 đồng mỗi ký",
+  "hook": [
+   "CÁ TRA 38.000Đ",
+   "LỜI 15.000Đ/KÝ?"
+  ],
+  "nhan": "TIN NÓNG · 29/11/2026",
+  "short_caption": "Theo Tuổi Trẻ 29/11/2026, ngày 29/11 thương lái mua cá tra nguyên liệu ở Đồng bằng sông Cửu Long giá 35.000 – 38.000 đồng/kg tùy khu vực và cỡ cá; người nuôi cho biết trừ chi phí còn lời 9.000 – 15.000 đồng/kg.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "BỀN HAY NGẮN?",
+   "loi": "Cá tra được giá, anh chị nghĩ A: người nuôi lời bền, hay B: chỉ một mùa?",
+   "loi_doc": "Cá tra được giá, anh chị nghĩ A: người nuôi lời bền, hay B: chỉ một mùa?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "BỀN HAY NGẮN?",
+    "dong": [
+     [
+      "A: LỜI BỀN",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: MỘT MÙA",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "38.000 ĐỒNG/KG",
+    "loi": "Ngày 29/11, thương lái mua cá tra ở miền Tây với giá 35.000 đến 38.000 đồng một ký, tùy khu vực và cỡ cá.",
+    "loi_doc": "Ngày hai mươi chín tháng mười một, thương lái mua cá tra ở miền Tây với giá ba mươi lăm nghìn đến ba mươi tám nghìn đồng một ký, tùy khu vực và cỡ cá.",
+    "anh": [
+     "fish farm Mekong delta||fish pond"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CÁ TRA NGUYÊN LIỆU · 29/11",
+     "dong": [
+      [
+       "35.000–38.000",
+       96,
+       "vang"
+      ],
+      [
+       "ĐỒNG/KG",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 29/11/2026"
+    }
+   },
+   {
+    "chu_to": "LỜI 15.000/KÝ",
+    "loi": "Người nuôi ở Cần Thơ cho biết trừ chi phí còn lời 9.000 đến 15.000 đồng một ký, mức lời được xem là lý tưởng.",
+    "loi_doc": "Người nuôi ở Cần Thơ cho biết trừ chi phí còn lời chín nghìn đến mười lăm nghìn đồng một ký, mức lời được xem là lý tưởng.",
+    "anh": [
+     "fish market catfish||fish market"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "LỜI SAU CHI PHÍ",
+     "dong": [
+      [
+       "9.000–15.000",
+       96,
+       "vang"
+      ],
+      [
+       "ĐỒNG/KG",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 29/11/2026"
+    }
+   },
+   {
+    "chu_to": "AO 360 TẤN",
+    "loi": "Một ao 10.000 mét vuông thả 400.000 con, sau khoảng 8 tháng thu 360 tấn. Giá đầu ra tốt thì cả chuỗi từ ao nuôi đến nhà máy chế biến cùng được hưởng.",
+    "loi_doc": "Một ao mười nghìn mét vuông thả bốn trăm nghìn con, sau khoảng tám tháng thu ba trăm sáu mươi tấn. Giá đầu ra tốt thì cả chuỗi từ ao nuôi đến nhà máy chế biến cùng được hưởng.",
+    "anh": [
+     "seafood processing factory||fish processing"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "1 AO 10.000 M2",
+     "dong": [
+      [
+       "400.000 CON GIỐNG",
+       56,
+       "trang"
+      ],
+      [
+       "KHOẢNG 8 THÁNG",
+       56,
+       "trang"
+      ],
+      [
+       "360 TẤN",
+       110,
+       "vang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 29/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP2911CHILANG",
+  "tieu_de": "Sân Chi Lăng hạ giá hơn 1.500 tỷ đồng, đấu giá lần 8 vẫn không ai nộp tiền đặt trước",
+  "hook": [
+   "HẠ 1.516 TỶ",
+   "VẪN KHÔNG AI MUA?"
+  ],
+  "nhan": "TIN NÓNG · 27/11/2026",
+  "short_caption": "Theo Dân trí 27/11/2026, đợt đấu giá thứ 8 khu đất sân vận động Chi Lăng (Đà Nẵng) giá khởi điểm 8.190 tỷ đồng, thấp hơn 1.516 tỷ so với lần đầu tháng 4, nhưng không có khách hàng nộp tiền đặt trước; Đà Nẵng đang chuẩn bị đấu giá lần 9.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "GIẢM NỮA MỚI CÓ NGƯỜI?",
+   "loi": "Đất vàng 55.000 m2, anh chị nghĩ A: giảm nữa sẽ có người mua, hay B: vấn đề không nằm ở giá?",
+   "loi_doc": "Đất vàng năm mươi lăm nghìn mét vuông, anh chị nghĩ A: giảm nữa sẽ có người mua, hay B: vấn đề không nằm ở giá?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "GIẢM NỮA MỚI CÓ NGƯỜI?",
+    "dong": [
+     [
+      "A: GIẢM NỮA SẼ BÁN",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: KHÔNG PHẢI GIÁ",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "LẦN THỨ 8",
+    "loi": "Lần đấu giá thứ 8, khu đất sân vận động Chi Lăng ở Đà Nẵng vẫn không có ai nộp tiền đặt trước.",
+    "loi_doc": "Lần đấu giá thứ tám, khu đất sân vận động Chi Lăng ở Đà Nẵng vẫn không có ai nộp tiền đặt trước.",
+    "anh": [
+     "Da Nang city aerial||Da Nang"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "SÂN CHI LĂNG · ĐÀ NẴNG",
+     "dong": [
+      [
+       "LẦN 8",
+       120,
+       "vang"
+      ],
+      [
+       "0 NGƯỜI ĐẶT TRƯỚC",
+       64,
+       "do"
+      ]
+     ],
+     "nguon": "Dân trí 27/11/2026"
+    }
+   },
+   {
+    "chu_to": "CÒN 8.190 TỶ",
+    "loi": "Giá khởi điểm còn 8.190 tỷ đồng, thấp hơn 1.516 tỷ so với hơn 9.706 tỷ ở lần đầu tháng 4. Tiền đặt trước giảm còn 850 tỷ.",
+    "loi_doc": "Giá khởi điểm còn tám nghìn một trăm chín mươi tỷ đồng, thấp hơn một nghìn năm trăm mười sáu tỷ so với hơn chín nghìn bảy trăm lẻ sáu tỷ ở lần đầu tháng tư. Tiền đặt trước giảm còn tám trăm năm mươi tỷ.",
+    "anh": [
+     "empty land plot city||vacant lot"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "GIÁ KHỞI ĐIỂM · TỶ ĐỒNG",
+     "hang": [
+      [
+       "LẦN 1 (T4)",
+       9706
+      ],
+      [
+       "LẦN 8",
+       8190
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 11000,
+     "nd": 0,
+     "nguon": "Dân trí 27/11/2026"
+    }
+   },
+   {
+    "chu_to": "55.000 M2",
+    "loi": "Khu đất rộng hơn 55.000 mét vuông, đấu giá để thi hành án, số nợ gốc còn phải thi hành hơn 3.665 tỷ đồng. Đà Nẵng đang chuẩn bị lần thứ 9.",
+    "loi_doc": "Khu đất rộng hơn năm mươi lăm nghìn mét vuông, đấu giá để thi hành án, số nợ gốc còn phải thi hành hơn ba nghìn sáu trăm sáu mươi lăm tỷ đồng. Đà Nẵng đang chuẩn bị lần thứ chín.",
+    "anh": [
+     "stadium aerial view||stadium"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CHỜ ĐẤU GIÁ LẦN 9",
+     "dong": [
+      [
+       "HƠN 55.000 M2",
+       80,
+       "vang"
+      ],
+      [
+       "NỢ GỐC CÒN 3.665 TỶ",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "Dân trí 27/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP2911KHOINGOAI",
+  "tieu_de": "Khối ngoại bán ròng khoảng 17 tỷ USD trong 5 năm, sở hữu chỉ còn khoảng 8% vốn hóa chứng khoán Việt Nam",
+  "hook": [
+   "BÁN RÒNG 17 TỶ ĐÔ",
+   "SỞ HỮU CÒN 8%?"
+  ],
+  "nhan": "TIN NÓNG · 29/11/2026",
+  "short_caption": "Theo CafeF 29/11/2026, Tổng Giám đốc Dragon Capital Lê Anh Tuấn cho biết 5 năm qua nhà đầu tư nước ngoài bán ròng lũy kế khoảng 17 tỷ USD trên chứng khoán Việt Nam, tỷ lệ sở hữu chỉ khoảng 8% vốn hóa, so với 18% ở Malaysia, trên 20% ở Thái Lan và 35% ở Hàn Quốc.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "CÒN QUAY LẠI KHÔNG?",
+   "loi": "Khối ngoại bán 5 năm, anh chị nghĩ A: rồi sẽ quay lại, hay B: không trông chờ nữa?",
+   "loi_doc": "Khối ngoại bán năm năm, anh chị nghĩ A: rồi sẽ quay lại, hay B: không trông chờ nữa?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CÒN QUAY LẠI KHÔNG?",
+    "dong": [
+     [
+      "A: SẼ QUAY LẠI",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: KHÔNG TRÔNG CHỜ",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "17 TỶ ĐÔ",
+    "loi": "Trong 5 năm, nhà đầu tư nước ngoài đã bán ròng khoảng 17 tỷ đô trên chứng khoán Việt Nam, tương đương khoảng 20% dự trữ ngoại hối.",
+    "loi_doc": "Trong năm năm, nhà đầu tư nước ngoài đã bán ròng khoảng mười bảy tỷ đô trên chứng khoán Việt Nam, tương đương khoảng hai mươi phần trăm dự trữ ngoại hối.",
+    "anh": [
+     "stock exchange board||stock market screen"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "BÁN RÒNG LŨY KẾ 5 NĂM",
+     "dong": [
+      [
+       "17 TỶ USD",
+       110,
+       "do"
+      ],
+      [
+       "KHOẢNG 20% DỰ TRỮ NGOẠI HỐI",
+       48,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 29/11/2026"
+    }
+   },
+   {
+    "chu_to": "8% SO VỚI 35%",
+    "loi": "Tỷ lệ sở hữu của khối ngoại chỉ còn khoảng 8% vốn hóa, trong khi Malaysia 18%, Thái Lan trên 20%, Hàn Quốc 35%.",
+    "loi_doc": "Tỷ lệ sở hữu của khối ngoại chỉ còn khoảng tám phần trăm vốn hóa, trong khi Malaysia mười tám phần trăm, Thái Lan trên hai mươi phần trăm, Hàn Quốc ba mươi lăm phần trăm.",
+    "anh": [
+     "stock trading screen||trading"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "SỞ HỮU KHỐI NGOẠI · % VỐN HÓA",
+     "hang": [
+      [
+       "VIỆT NAM",
+       8
+      ],
+      [
+       "MALAYSIA",
+       18
+      ],
+      [
+       "HÀN QUỐC",
+       35
+      ]
+     ],
+     "noi": [
+      0
+     ],
+     "dv": "%",
+     "max": 40,
+     "nd": 0,
+     "nguon": "CafeF 29/11/2026"
+    }
+   },
+   {
+    "chu_to": "FDI VẪN VÀO",
+    "loi": "Nghịch lý: tiền đầu tư trực tiếp vẫn đổ vào nhà máy, nhưng trên sàn chứng khoán thì rút ra. Cổ phiếu tiêu dùng đầu ngành giờ được định giá dưới 15 lần lợi nhuận.",
+    "loi_doc": "Nghịch lý: tiền đầu tư trực tiếp vẫn đổ vào nhà máy, nhưng trên sàn chứng khoán thì rút ra. Cổ phiếu tiêu dùng đầu ngành giờ được định giá dưới mười lăm lần lợi nhuận.",
+    "anh": [
+     "factory production line||factory"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "NGHỊCH LÝ",
+     "dong": [
+      [
+       "FDI VÀO NHÀ MÁY",
+       64,
+       "vang"
+      ],
+      [
+       "TIỀN RÚT KHỎI SÀN",
+       64,
+       "do"
+      ],
+      [
+       "P/E TIÊU DÙNG DƯỚI 15",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 29/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {"ra": "_fb/tin_chart/out/SN2911VANGLO.jpg", "nhan": "ĐIỀU TRA · 29/11/2026",
+  "ten": "Vàng miếng SJC sáng 29/11", "sym": "Triệu đồng/lượng · 29/11/2026", "gia": "136 triệu", "doi": "Bán ra, +2,5 triệu sau 1 tuần", "mau_doi": "xanh",
+  "st": [["Chênh mua – bán SJC", "5 triệu"], ["Mua SJC tuần trước", "lỗ 2,5 triệu"], ["Nhẫn Doji", "lỗ 3,5 triệu"]],
+  "hook1": "Vàng tăng suốt tuần.", "hook2": "Mua nhẫn vẫn lỗ 3,5 triệu???",
+  "tin": "Sáng 29/11 SJC mua 131, bán 136 triệu/lượng, tăng 2,5 triệu sau một tuần. Chênh mua – bán 5 triệu nên người mua vẫn lỗ.",
+  "loai": "cot", "cot": [["SJC mua vào", 131, "131"], ["SJC bán ra", 136, "136"]], "noi": [1], "chenh": "Chênh 5 triệu/lượng",
+  "nguon": "Nguồn: Thanh Niên 29/11/2026", "co1": 34},
+ {"ra": "_fb/tin_chart/out/SN2911THUONGTET.jpg", "nhan": "ĐIỀU TRA · 28/11/2026",
+  "ten": "Thưởng Tết 2027 · Bắc Ninh", "sym": "Triệu đồng/người · Sở Nội vụ Bắc Ninh", "gia": "564 triệu", "doi": "Cao nhất (DN FDI)", "mau_doi": "xanh",
+  "st": [["Bình quân", "8,915 triệu"], ["Thấp nhất", "100.000 đồng"], ["Số lao động", "hơn 613.000"]],
+  "hook1": "Cùng 1 tỉnh, cùng 1 cái Tết.", "hook2": "564 triệu và 100 nghìn???",
+  "tin": "Gần 3.000 doanh nghiệp ở Bắc Ninh lên kế hoạch thưởng Tết 2027 cho hơn 613.000 lao động: bình quân 8,915 triệu, cao nhất trên 564 triệu.",
+  "loai": "cot", "cot": [["Bình quân", 8.915, "8,9 tr"], ["Cao nhất (FDI)", 564, "564 tr"]], "noi": [1], "chenh": "Gấp khoảng 63 lần",
+  "nguon": "Nguồn: Tuổi Trẻ 28/11/2026 (Sở Nội vụ Bắc Ninh)", "co1": 32},
+ {"ra": "_fb/tin_chart/out/SN2911CUOC.jpg", "nhan": "ĐIỀU TRA · 29/11/2026",
+  "ten": "Phụ phí xăng dầu Viettel Post", "sym": "% · từ 24/11/2026", "gia": "10%", "doi": "Giảm từ 12%", "mau_doi": "xanh",
+  "st": [["Xăng E5 RON 92", "18.390 đ/lít"], ["Diesel tháng 11", "5 kỳ giảm"], ["GHTK", "7% xuống 6,35%"]],
+  "hook1": "Xăng giảm cả tháng.", "hook2": "Phụ phí ship bớt 2 điểm %???",
+  "tin": "Sau kỳ điều hành 26/11, xăng E5 còn 18.390 đồng/lít. Viettel Post giảm phụ phí xăng dầu từ 12% xuống 10%, GHTK từ 7% xuống 6,35%.",
+  "loai": "cot", "cot": [["Trước 24/11", 12, "12%"], ["Từ 24/11", 10, "10%"]], "noi": [1], "chenh": "Giảm 2 điểm %",
+  "nguon": "Nguồn: VietNamNet 29/11/2026", "co1": 34}
+]

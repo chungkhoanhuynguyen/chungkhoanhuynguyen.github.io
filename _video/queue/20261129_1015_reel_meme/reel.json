@@ -1,0 +1,25 @@
+[
+ {
+  "key": "SN2911MEME",
+  "kieu": "meme",
+  "thoi_luong": 20,
+  "nhan": "THƯỞNG TẾT · 28/11/2026",
+  "tieu_de_2dong": ["THƯỞNG TẾT CAO NHẤT 564 TRIỆU", "THẤP NHẤT 100.000 ĐỒNG"],
+  "cau_chot": "Báo: thưởng Tết cao nhất 564 triệu…\nNgười nhận 100 nghìn:",
+  "bieu_do": {"tieu": "THƯỞNG TẾT 2027 BẮC NINH · TRIỆU ĐỒNG", "diem": [["Bình quân", 8.915], ["Cao nhất", 564]], "nd": 1, "dv": "", "nguon": "Tuổi Trẻ 28/11/2026 (Sở Nội vụ Bắc Ninh)", "mau": "do"},
+  "clip": [
+   {"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Krazy_George_leads_the_crowd_in_a_cheer_01.webm", "tu": 0, "den": 6},
+   {"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oktoberfest_2022_dance.webm", "tu": 0, "den": 6}
+  ],
+  "clip_du_phong": [
+   {"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lindy_Hop_dancing_at_Mobtown_Ballroom,_October_2024.webm", "tu": 1, "den": 7}
+  ],
+  "nguon_clip": "Wikimedia Commons – Krazy George leads the crowd in a cheer; Oktoberfest 2022 dance; Lindy Hop dancing at Mobtown Ballroom (10/2024)",
+  "tu_khoa_anh": "crowd cheering",
+  "giu_tieng": 0,
+  "music_db": 0,
+  "caption": "Bắc Ninh: gần 3.000 doanh nghiệp lên kế hoạch thưởng Tết Nguyên đán 2027 cho hơn 613.000 lao động.\n\nBình quân trên 8,915 triệu đồng/người. Cao nhất trên 564 triệu (doanh nghiệp FDI), thấp nhất 100.000 đồng.\n\nNguồn số liệu: Tuổi Trẻ 28/11/2026 (Sở Nội vụ Bắc Ninh). Nguồn clip: Wikimedia Commons (giấy phép mở).",
+  "binh_chon": ["1️⃣ Vui vì có thưởng", "2️⃣ Buồn vì so sánh"],
+  "tags": ["thuongtet", "tet2027", "chungkhoan", "huynguyenchungkhoan"]
+ }
+]
