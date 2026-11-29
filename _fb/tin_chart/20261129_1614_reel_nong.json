@@ -1,0 +1,23 @@
+[
+ {"ra": "_fb/tin_chart/out/SN2911NOXH34.jpg", "nhan": "ĐIỀU TRA · 28/11/2026",
+  "ten": "Nhà ở xã hội Hà Nội cuối năm", "sym": "Triệu đồng/m² · 28/11/2026", "gia": "34,3 triệu", "doi": "Dương Nội, đủ thuế phí", "mau_doi": "do",
+  "st": [["Dương Nội chưa VAT", "khoảng 32 triệu"], ["Thượng Thanh", "29,4 triệu"], ["Hạ Bằng", "23,5 triệu"]],
+  "hook1": "Nhà cho người thu nhập thấp.", "hook2": "Mà 34 triệu một m2???",
+  "tin": "Hà Nội: nhiều dự án nhà ở xã hội mở bán cuối năm. Dương Nội khoảng 34,3 triệu/m² tính cả VAT và phí bảo trì, Thượng Thanh trung bình 29,4 triệu.",
+  "loai": "cot", "cot": [["Hạ Bằng", 23.5, "23,5"], ["Thượng Thanh", 29.4, "29,4"], ["Dương Nội", 34.3, "34,3"]], "noi": [2], "chenh": "Chênh 10,8 triệu/m²",
+  "nguon": "Nguồn: Tiền Phong 28/11/2026", "co1": 32},
+ {"ra": "_fb/tin_chart/out/SN2911LAI50TR.jpg", "nhan": "ĐIỀU TRA · 29/11/2026",
+  "ten": "Gửi 50 triệu, kỳ hạn 9 tháng", "sym": "Tiền lãi nhận cuối kỳ · CafeF 29/11/2026", "gia": "937.500 đ", "doi": "Chênh giữa 2 cách gửi", "mau_doi": "do",
+  "st": [["Sacombank online", "2.475.000 đ"], ["MB tại quầy", "1.537.500 đ"], ["MB online hơn", "412.500 đ"]],
+  "hook1": "Cùng 50 triệu, cùng 9 tháng.", "hook2": "Lãi lệch gần 1 triệu???",
+  "tin": "Ngày 29/11, gửi 50 triệu kỳ hạn 9 tháng: Sacombank online 6,6%/năm nhận 2.475.000 đồng, MB tại quầy 4,1%/năm nhận 1.537.500 đồng.",
+  "loai": "cot", "cot": [["MB tại quầy", 1537.5, "1,54 tr"], ["Sacombank online", 2475, "2,48 tr"]], "noi": [1], "chenh": "Chênh 937.500 đồng",
+  "nguon": "Nguồn: CafeF 29/11/2026", "co1": 32},
+ {"ra": "_fb/tin_chart/out/SN2911USD26.jpg", "nhan": "ĐIỀU TRA · 29/11/2026",
+  "ten": "USD bán ra tại Vietcombank", "sym": "Đồng/USD · sáng 29/11/2026", "gia": "26.030", "doi": "+50 đồng so với cuối tuần trước", "mau_doi": "do",
+  "st": [["Vietcombank mua CK", "25.650"], ["ACB bán ra", "26.020"], ["USD-Index", "104,04 điểm"]],
+  "hook1": "Đô tăng suốt tuần.", "hook2": "Đổi 1.000 USD thêm 50 nghìn???",
+  "tin": "Sáng 29/11 Vietcombank bán USD 26.030 đồng, tăng 50 đồng so với cuối tuần trước. Euro, bảng Anh, yen cũng tăng.",
+  "loai": "cot", "cot": [["Cuối tuần trước", 25980, "25.980"], ["Sáng 29/11", 26030, "26.030"]], "noi": [1], "chenh": "+50 đồng/USD",
+  "nguon": "Nguồn: Thanh Niên 29/11/2026", "co1": 34}
+]

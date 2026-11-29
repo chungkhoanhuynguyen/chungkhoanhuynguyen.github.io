@@ -1,0 +1,1620 @@
+[
+ {
+  "key": "SN2911NOXH34",
+  "tieu_de": "Nhà ở xã hội Hà Nội bung hàng cuối năm: Dương Nội khoảng 34,3 triệu/m² tính cả VAT và phí bảo trì, Thượng Thanh 29,4 triệu – nhà cho người thu nhập thấp đang đắt lên???",
+  "hook": [
+   "NHÀ Ở XÃ HỘI",
+   "34 TRIỆU MỘT M2?"
+  ],
+  "nhan": "ĐIỀU TRA · 28/11/2026",
+  "short_caption": "Theo Tiền Phong 28/11/2026, nhà ở xã hội tại Hà Nội mở bán cuối năm: Dương Nội khoảng 32 triệu đồng/m² chưa VAT, khoảng 34,3 triệu nếu tính 5% VAT và 2% phí bảo trì; Thượng Thanh trung bình 29,4 triệu; Hạ Bằng 23,5 triệu.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "RẺ HAY ĐẮT?",
+   "loi": "Nhà ở xã hội hơn ba mươi triệu một mét vuông, anh chị thấy A: vẫn hợp lý, hay B: quá sức người thu nhập thấp?",
+   "loi_doc": "Nhà ở xã hội hơn ba mươi triệu một mét vuông, anh chị thấy A: vẫn hợp lý, hay B: quá sức người thu nhập thấp?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "RẺ HAY ĐẮT?",
+    "dong": [
+     [
+      "A: HỢP LÝ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: QUÁ SỨC",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "34,3 TRIỆU/M2",
+    "loi": "Nhà ở xã hội mà hơn 34 triệu một mét vuông? Khoan, đây là con số Tiền Phong ghi ngày 28/11 cho dự án ở Dương Nội, Hà Nội.",
+    "loi_doc": "Nhà ở xã hội mà hơn ba mươi tư triệu một mét vuông? Khoan, đây là con số Tiền Phong ghi ngày hai mươi tám tháng mười một cho dự án ở Dương Nội, Hà Nội.",
+    "anh": [
+     "apartment building construction||apartment block"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "NHÀ Ở XÃ HỘI DƯƠNG NỘI",
+     "dong": [
+      [
+       "KHOẢNG 34,3 TRIỆU/M2",
+       84,
+       "vang"
+      ],
+      [
+       "GỒM 5% VAT + 2% PHÍ BẢO TRÌ",
+       50,
+       "trang"
+      ]
+     ],
+     "nguon": "Tiền Phong 28/11/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "NHÀ Ở XÃ HỘI",
+      "34 TRIỆU MỘT M2?"
+     ],
+     "lat": "GIÁ ĐANG ĐẮT LÊN",
+     "tu": "Khoan",
+     "phu": "Tiền Phong 28/11/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "34"
+    ]
+   },
+   {
+    "chu_to": "32 TRIỆU CHƯA THUẾ",
+    "loi": "Khoảng 1.056 căn, rộng 64 đến 77 mét vuông, giá khoảng 32 triệu chưa VAT, cộng thuế và phí bảo trì lên 34,3 triệu.",
+    "loi_doc": "Khoảng một nghìn không trăm năm mươi sáu căn, rộng sáu mươi tư đến bảy mươi bảy mét vuông, giá khoảng ba mươi hai triệu chưa VAT, cộng thuế và phí bảo trì lên ba mươi tư phẩy ba triệu.",
+    "anh": [
+     "apartment building||apartment block"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "DƯƠNG NỘI · KHOẢNG 1.056 CĂN",
+     "dong": [
+      [
+       "64–77 M2",
+       84,
+       "vang"
+      ],
+      [
+       "32 TR/M2 CHƯA VAT",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "Tiền Phong 28/11/2026"
+    },
+    "tu_khoa": [
+     "1.056"
+    ]
+   },
+   {
+    "chu_to": "23,5 ĐẾN 34,3",
+    "loi": "So với nơi khác: Thượng Thanh trung bình 29,4 triệu, Hạ Bằng 23,5 triệu một mét vuông. Cùng là nhà ở xã hội, chênh nhau hơn 10 triệu mỗi mét vuông.",
+    "loi_doc": "So với nơi khác: Thượng Thanh trung bình hai mươi chín phẩy bốn triệu, Hạ Bằng hai mươi ba phẩy năm triệu một mét vuông. Cùng là nhà ở xã hội, chênh nhau hơn mười triệu mỗi mét vuông.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "NHÀ Ở XÃ HỘI HÀ NỘI · TRIỆU/M2",
+     "hang": [
+      [
+       "HẠ BẰNG",
+       23.5
+      ],
+      [
+       "THƯỢNG THANH",
+       29.4
+      ],
+      [
+       "DƯƠNG NỘI",
+       34.3
+      ]
+     ],
+     "noi": [
+      2
+     ],
+     "dv": "",
+     "max": 40,
+     "nd": 1,
+     "nguon": "Tiền Phong 28/11/2026"
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "NHÀ Ở XÃ HỘI · TRIỆU/M2",
+     "a": [
+      "HẠ BẰNG",
+      23.5
+     ],
+     "b": [
+      "DƯƠNG NỘI",
+      34.3
+     ],
+     "dv": " TR",
+     "max": 40,
+     "tu_b": "10 triệu",
+     "nguon": "Tiền Phong 28/11/2026"
+    },
+    "tu_khoa": [
+     "10 triệu"
+    ]
+   },
+   {
+    "chu_to": "NỘP HỒ SƠ TỪ 30/11",
+    "loi": "Dương Nội nhận hồ sơ từ 30/11, Thượng Thanh 126 căn nhận từ 28/12.",
+    "loi_doc": "Dương Nội nhận hồ sơ từ ba mươi tháng mười một, Thượng Thanh một trăm hai mươi sáu căn nhận từ hai mươi tám tháng mười hai.",
+    "anh": [
+     "apartment building construction||apartment block"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "LỊCH NHẬN HỒ SƠ",
+     "dong": [
+      [
+       "DƯƠNG NỘI: TỪ 30/11",
+       64,
+       "vang"
+      ],
+      [
+       "THƯỢNG THANH: 126 CĂN, TỪ 28/12",
+       50,
+       "trang"
+      ]
+     ],
+     "nguon": "Tiền Phong 28/11/2026"
+    },
+    "tu_khoa": [
+     "126"
+    ]
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Studio_Ocho_Ocho_Construction_Timelapse.webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline_(time_lapse).webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "apartment building construction"
+ },
+ {
+  "key": "SN2911LAI50TR",
+  "tieu_de": "Gửi 50 triệu kỳ hạn 9 tháng ngày 29/11: Sacombank online nhận 2.475.000 đồng, MB tại quầy chỉ 1.537.500 đồng – cùng số tiền lệch gần 1 triệu???",
+  "hook": [
+   "GỬI 50 TRIỆU",
+   "LỆCH GẦN 1 TRIỆU?"
+  ],
+  "nhan": "ĐIỀU TRA · 29/11/2026",
+  "short_caption": "Theo CafeF 29/11/2026, gửi 50 triệu đồng kỳ hạn 9 tháng: Sacombank online 6,6%/năm nhận 2.475.000 đồng tiền lãi, MB tại quầy 4,1%/năm nhận 1.537.500 đồng; riêng MB gửi online hơn tại quầy 1,1 điểm %, tương ứng 412.500 đồng.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "QUẦY HAY APP?",
+   "loi": "Anh chị đang gửi tiết kiệm kiểu nào, A: ra quầy cho yên tâm, hay B: gửi online lấy lãi cao hơn?",
+   "loi_doc": "Anh chị đang gửi tiết kiệm kiểu nào, A: ra quầy cho yên tâm, hay B: gửi online lấy lãi cao hơn?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "QUẦY HAY APP?",
+    "dong": [
+     [
+      "A: RA QUẦY",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: GỬI ONLINE",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "CÙNG 50 TRIỆU",
+    "loi": "Cùng gửi 50 triệu, cùng 9 tháng, sao tiền lãi lệch nhau gần 1 triệu? Khoan, bảng lãi suất ngày 29/11 cho thấy chỗ gửi và cách gửi mới quyết định.",
+    "loi_doc": "Cùng gửi năm mươi triệu, cùng chín tháng, sao tiền lãi lệch nhau gần một triệu? Khoan, bảng lãi suất ngày hai mươi chín tháng mười một cho thấy chỗ gửi và cách gửi mới quyết định.",
+    "anh": [
+     "bank savings money||money"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "GỬI 50 TRIỆU · KỲ HẠN 9 THÁNG",
+     "dong": [
+      [
+       "LỆCH GẦN 1 TRIỆU",
+       96,
+       "vang"
+      ],
+      [
+       "CÙNG SỐ TIỀN, CÙNG KỲ HẠN",
+       50,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 29/11/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "GỬI 50 TRIỆU",
+      "LÃI LỆCH 1 TRIỆU?"
+     ],
+     "lat": "DO CHỖ GỬI VÀ CÁCH GỬI",
+     "tu": "Khoan",
+     "phu": "CafeF 29/11/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "1 triệu"
+    ]
+   },
+   {
+    "chu_to": "2.475.000 VS 1.537.500",
+    "loi": "Sacombank gửi online 6,6% một năm, 9 tháng nhận 2.475.000 đồng. MB gửi tại quầy 4,1%, chỉ nhận 1.537.500 đồng. Chênh 937.500 đồng.",
+    "loi_doc": "Sacombank gửi online sáu phẩy sáu phần trăm một năm, chín tháng nhận hai triệu bốn trăm bảy mươi lăm nghìn đồng. MB gửi tại quầy bốn phẩy một phần trăm, chỉ nhận một triệu năm trăm ba mươi bảy nghìn năm trăm đồng. Chênh chín trăm ba mươi bảy nghìn năm trăm đồng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "TIỀN LÃI 9 THÁNG · NGHÌN ĐỒNG",
+     "hang": [
+      [
+       "MB TẠI QUẦY 4,1%",
+       1537.5
+      ],
+      [
+       "SACOMBANK ONLINE 6,6%",
+       2475
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 2800,
+     "nd": 0,
+     "nguon": "CafeF 29/11/2026"
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "TIỀN LÃI 9 THÁNG · NGHÌN ĐỒNG",
+     "a": [
+      "MB QUẦY",
+      1537.5
+     ],
+     "b": [
+      "SACOMBANK ONLINE",
+      2475
+     ],
+     "dv": "",
+     "max": 2800,
+     "tu_b": "937.500",
+     "nguon": "CafeF 29/11/2026"
+    },
+    "tu_khoa": [
+     "937.500"
+    ]
+   },
+   {
+    "chu_to": "ONLINE HƠN 412.500",
+    "loi": "Ngay trong một ngân hàng cũng lệch. MB gửi online hơn tại quầy 1,1 điểm phần trăm, tức thêm 412.500 đồng với 50 triệu.",
+    "loi_doc": "Ngay trong một ngân hàng cũng lệch. MB gửi online hơn tại quầy một phẩy một điểm phần trăm, tức thêm bốn trăm mười hai nghìn năm trăm đồng với năm mươi triệu.",
+    "anh": [
+     "mobile banking smartphone||smartphone"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "MB · ONLINE SO VỚI TẠI QUẦY",
+     "dong": [
+      [
+       "+1,1 ĐIỂM %",
+       110,
+       "vang"
+      ],
+      [
+       "THÊM 412.500 ĐỒNG",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 29/11/2026"
+    },
+    "tu_khoa": [
+     "412.500"
+    ]
+   },
+   {
+    "chu_to": "4,1% ĐẾN 6,6%",
+    "loi": "Bảy ngân hàng, kỳ hạn 9 tháng: tại quầy 4,1 đến 6,3%, online 4,6 đến 6,6%.",
+    "loi_doc": "Bảy ngân hàng, kỳ hạn chín tháng: tại quầy bốn phẩy một đến sáu phẩy ba phần trăm, online bốn phẩy sáu đến sáu phẩy sáu phần trăm.",
+    "anh": [
+     "bank savings money||money"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "KỲ HẠN 9 THÁNG · 7 NGÂN HÀNG",
+     "dong": [
+      [
+       "QUẦY: 4,1–6,3%",
+       72,
+       "trang"
+      ],
+      [
+       "ONLINE: 4,6–6,6%",
+       72,
+       "vang"
+      ]
+     ],
+     "nguon": "CafeF 29/11/2026"
+    },
+    "tu_khoa": [
+     "6,6"
+    ]
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline_(time_lapse).webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "bank savings money"
+ },
+ {
+  "key": "SN2911USD26",
+  "tieu_de": "Sáng 29/11 Vietcombank bán USD 26.030 đồng, tăng suốt tuần: đổi 1.000 USD đắt thêm 50 nghìn đồng so với cuối tuần trước???",
+  "hook": [
+   "ĐỔI 1.000 ĐÔ",
+   "ĐẮT THÊM 50 NGHÌN?"
+  ],
+  "nhan": "ĐIỀU TRA · 29/11/2026",
+  "short_caption": "Sáng 29/11/2026 Vietcombank mua chuyển khoản 25.650, bán ra 26.030 đồng/USD, tăng 50 đồng so với cuối tuần trước; ACB bán 26.020 đồng; USD-Index lên 104,04 điểm. Nguồn: Thanh Niên 29/11/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "GIỮ ĐÔ HAY ĐỒNG?",
+   "loi": "Đô tăng cả tuần, nhà anh chị A: vẫn giữ tiền đồng, hay B: có giữ chút ngoại tệ?",
+   "loi_doc": "Đô tăng cả tuần, nhà anh chị A: vẫn giữ tiền đồng, hay B: có giữ chút ngoại tệ?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "GIỮ ĐÔ HAY ĐỒNG?",
+    "dong": [
+     [
+      "A: TIỀN ĐỒNG",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CÓ NGOẠI TỆ",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "26.030 ĐỒNG",
+    "loi": "Đổi 1.000 đô sáng nay tốn thêm bao nhiêu? Khoan, Vietcombank sáng 29/11 bán ra 26.030 đồng một đô, tăng suốt tuần.",
+    "loi_doc": "Đổi một nghìn đô sáng nay tốn thêm bao nhiêu? Khoan, Vietcombank sáng hai mươi chín tháng mười một bán ra hai mươi sáu nghìn không trăm ba mươi đồng một đô, tăng suốt tuần.",
+    "anh": [
+     "us dollar banknotes||dollar"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VIETCOMBANK · SÁNG 29/11",
+     "dong": [
+      [
+       "BÁN 26.030 Đ/USD",
+       96,
+       "vang"
+      ],
+      [
+       "+50 ĐỒNG SO VỚI TUẦN TRƯỚC",
+       50,
+       "trang"
+      ]
+     ],
+     "nguon": "Thanh Niên 29/11/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "ĐỔI 1.000 ĐÔ",
+      "TỐN THÊM BAO NHIÊU?"
+     ],
+     "lat": "THÊM 50 NGHÌN ĐỒNG",
+     "tu": "Khoan",
+     "phu": "Thanh Niên 29/11/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "26.030"
+    ]
+   },
+   {
+    "chu_to": "+50 NGHÌN / 1.000 ĐÔ",
+    "loi": "Mỗi đô tăng 50 đồng so với cuối tuần trước. Đổi 1.000 đô, anh chị trả thêm 50 nghìn đồng. ACB cũng tăng 30 đồng, bán ra 26.020.",
+    "loi_doc": "Mỗi đô tăng năm mươi đồng so với cuối tuần trước. Đổi một nghìn đô, anh chị trả thêm năm mươi nghìn đồng. ACB cũng tăng ba mươi đồng, bán ra hai mươi sáu nghìn không trăm hai mươi.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "VIETCOMBANK BÁN RA · ĐỒNG/USD",
+     "hang": [
+      [
+       "CUỐI TUẦN TRƯỚC",
+       25980
+      ],
+      [
+       "SÁNG 29/11",
+       26030
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 26100,
+     "nd": 0,
+     "nguon": "Thanh Niên 29/11/2026"
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "VCB BÁN RA · ĐỒNG/USD",
+     "a": [
+      "TUẦN TRƯỚC",
+      25980
+     ],
+     "b": [
+      "29/11",
+      26030
+     ],
+     "dv": "",
+     "max": 26100,
+     "tu_b": "50 nghìn",
+     "nguon": "Thanh Niên 29/11/2026"
+    },
+    "tu_khoa": [
+     "50 nghìn"
+    ]
+   },
+   {
+    "chu_to": "EURO, YEN CŨNG TĂNG",
+    "loi": "Không riêng đô. Euro ở Vietcombank tăng 53 đồng, bán 29.090. Bảng Anh tăng 98 đồng. Chỉ số USD thế giới lên 104,04 điểm.",
+    "loi_doc": "Không riêng đô. Euro ở Vietcombank tăng năm mươi ba đồng, bán hai mươi chín nghìn không trăm chín mươi. Bảng Anh tăng chín mươi tám đồng. Chỉ số USD thế giới lên một trăm lẻ bốn phẩy không bốn điểm.",
+    "anh": [
+     "currency exchange banknotes||money"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "NGOẠI TỆ TẠI VIETCOMBANK · 29/11",
+     "dong": [
+      [
+       "EURO: +53 Đ",
+       72,
+       "vang"
+      ],
+      [
+       "BẢNG ANH: +98 Đ",
+       60,
+       "trang"
+      ],
+      [
+       "USD-INDEX 104,04",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "Thanh Niên 29/11/2026"
+    },
+    "tu_khoa": [
+     "104,04"
+    ]
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline_(time_lapse).webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "us dollar banknotes"
+ },
+ {
+  "key": "SP2911SODOAI",
+  "tieu_de": "Tự nhận đất người khác là của nhà, dùng AI sửa sổ đỏ sang tên người mua: một người mất 250 triệu tiền cọc",
+  "hook": [
+   "AI SỬA SỔ ĐỎ",
+   "MẤT CỌC 250 TRIỆU"
+  ],
+  "nhan": "TIN NÓNG · 28/11/2026",
+  "short_caption": "Ngày 28/11/2026 Viện kiểm sát khu vực 11 tỉnh Đắk Lắk phê chuẩn khởi tố một người tự xưng cán bộ công an, dùng AI sửa sổ đỏ sang tên người mua và nhận 250 triệu đồng tiền cọc thửa đất không phải của mình (Dân trí 28/11/2026).",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ KIỂM GÌ?",
+   "loi": "Trước khi đặt cọc đất, anh chị A: xem sổ gốc và ra văn phòng đất đai, hay B: tin người quen giới thiệu?",
+   "loi_doc": "Trước khi đặt cọc đất, anh chị A: xem sổ gốc và ra văn phòng đất đai, hay B: tin người quen giới thiệu?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ KIỂM GÌ?",
+    "dong": [
+     [
+      "A: XEM SỔ GỐC",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: TIN NGƯỜI QUEN",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "250 TRIỆU TIỀN CỌC",
+    "loi": "Đặt cọc 250 triệu mua đất, nhận sổ đỏ đã sang tên mình qua Zalo, rồi mới biết sổ đó do AI sửa. Ngày 28/11, Viện kiểm sát ở Đắk Lắk phê chuẩn khởi tố vụ này.",
+    "loi_doc": "Đặt cọc hai trăm năm mươi triệu mua đất, nhận sổ đỏ đã sang tên mình qua Zalo, rồi mới biết sổ đó do AI sửa. Ngày hai mươi tám tháng mười một, Viện kiểm sát ở Đắk Lắk phê chuẩn khởi tố vụ này.",
+    "anh": [
+     "land plot real estate||land"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐẮK LẮK · 28/11/2026",
+     "dong": [
+      [
+       "CỌC 250 TRIỆU",
+       100,
+       "do"
+      ],
+      [
+       "SỔ ĐỎ DO AI SỬA",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "Dân trí 28/11/2026"
+    }
+   },
+   {
+    "chu_to": "TỰ XƯNG CÔNG AN",
+    "loi": "Theo Dân trí, người này thường tự giới thiệu là cán bộ công an, nhận thửa đất của người khác là đất nhà mình, rồi sửa cả ảnh số dư tài khoản.",
+    "loi_doc": "Theo Dân trí, người này thường tự giới thiệu là cán bộ công an, nhận thửa đất của người khác là đất nhà mình, rồi sửa cả ảnh số dư tài khoản.",
+    "anh": [
+     "smartphone screen||smartphone"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CÁCH LÀM",
+     "dong": [
+      [
+       "NHẬN VƠ ĐẤT NGƯỜI KHÁC",
+       56,
+       "trang"
+      ],
+      [
+       "AI SỬA SỔ ĐỎ",
+       72,
+       "vang"
+      ],
+      [
+       "SỬA ẢNH SỐ DƯ",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Dân trí 28/11/2026"
+    }
+   },
+   {
+    "chu_to": "3 BƯỚC TRƯỚC KHI CỌC",
+    "loi": "Viện kiểm sát khuyến cáo: xem bản gốc giấy chứng nhận, xác minh tại văn phòng đăng ký đất đai, và công chứng hợp đồng. Ảnh qua Zalo không phải giấy tờ.",
+    "loi_doc": "Viện kiểm sát khuyến cáo: xem bản gốc giấy chứng nhận, xác minh tại văn phòng đăng ký đất đai, và công chứng hợp đồng. Ảnh qua Zalo không phải giấy tờ.",
+    "anh": [
+     "notary document signing||document"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "TRƯỚC KHI ĐẶT CỌC",
+     "dong": [
+      [
+       "1. XEM SỔ GỐC",
+       64,
+       "vang"
+      ],
+      [
+       "2. HỎI VĂN PHÒNG ĐẤT ĐAI",
+       56,
+       "trang"
+      ],
+      [
+       "3. CÔNG CHỨNG",
+       64,
+       "vang"
+      ]
+     ],
+     "nguon": "Dân trí 28/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP2911VNEID",
+  "tieu_de": "Tiền lạ vào tài khoản rồi có người gọi đòi lại vì 'tài khoản chưa liên kết VNeID': Công an Hà Nội cảnh báo ngày 29/11",
+  "hook": [
+   "TIỀN LẠ VỀ TK",
+   "TRẢ LẠI CÓ SAI?"
+  ],
+  "nhan": "TIN NÓNG · 29/11/2026",
+  "short_caption": "Ngày 29/11/2026 Công an TP Hà Nội cảnh báo thủ đoạn chuyển nhầm tiền rồi viện lý do tài khoản chưa liên kết VNeID để đòi chuyển trả sang tài khoản khác; khuyến cáo giữ nguyên tiền và nhờ ngân hàng xác minh (Dân trí 29/11/2026).",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "GẶP THÌ LÀM GÌ?",
+   "loi": "Tiền lạ vào tài khoản, anh chị A: báo ngân hàng xử lý, hay B: tự chuyển trả cho nhanh?",
+   "loi_doc": "Tiền lạ vào tài khoản, anh chị A: báo ngân hàng xử lý, hay B: tự chuyển trả cho nhanh?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "GẶP THÌ LÀM GÌ?",
+    "dong": [
+     [
+      "A: BÁO NGÂN HÀNG",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: TỰ CHUYỂN TRẢ",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "TIỀN LẠ VỀ TÀI KHOẢN",
+    "loi": "Tự nhiên có tiền lạ vào tài khoản, rồi có người gọi bảo tài khoản chưa liên kết VNeID nên bị khóa, nhờ chuyển trả sang số khác. Ngày 29/11, Công an Hà Nội cảnh báo đây là bẫy.",
+    "loi_doc": "Tự nhiên có tiền lạ vào tài khoản, rồi có người gọi bảo tài khoản chưa liên kết VNeID nên bị khóa, nhờ chuyển trả sang số khác. Ngày hai mươi chín tháng mười một, Công an Hà Nội cảnh báo đây là bẫy.",
+    "anh": [
+     "smartphone banking app||smartphone"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CÔNG AN HÀ NỘI · 29/11/2026",
+     "dong": [
+      [
+       "CHUYỂN NHẦM TIỀN",
+       84,
+       "vang"
+      ],
+      [
+       "+ CHIÊU VNEID",
+       72,
+       "do"
+      ]
+     ],
+     "nguon": "Dân trí 29/11/2026"
+    }
+   },
+   {
+    "chu_to": "GIỮ NGUYÊN, BÁO NGÂN HÀNG",
+    "loi": "Khuyến cáo là giữ nguyên số tiền, không rút, không tự chuyển tiếp, đề nghị ngân hàng xác minh giao dịch, và không bấm đường dẫn người lạ gửi.",
+    "loi_doc": "Khuyến cáo là giữ nguyên số tiền, không rút, không tự chuyển tiếp, đề nghị ngân hàng xác minh giao dịch, và không bấm đường dẫn người lạ gửi.",
+    "anh": [
+     "bank counter||bank"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "KHUYẾN CÁO",
+     "dong": [
+      [
+       "GIỮ NGUYÊN SỐ TIỀN",
+       72,
+       "vang"
+      ],
+      [
+       "NHỜ NGÂN HÀNG XÁC MINH",
+       56,
+       "trang"
+      ],
+      [
+       "KHÔNG BẤM LINK LẠ",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Dân trí 29/11/2026"
+    }
+   },
+   {
+    "chu_to": "CỐ TÌNH GIỮ: TỚI 5 NĂM",
+    "loi": "Nhưng cũng đừng tiêu luôn. Theo Điều 579 Bộ luật Dân sự phải hoàn trả; cố tình không trả, đủ yếu tố có thể bị xử lý hình sự, cao nhất 5 năm tù.",
+    "loi_doc": "Nhưng cũng đừng tiêu luôn. Theo Điều năm trăm bảy mươi chín Bộ luật Dân sự phải hoàn trả; cố tình không trả, đủ yếu tố có thể bị xử lý hình sự, cao nhất năm năm tù.",
+    "anh": [
+     "law court gavel||justice"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CHIẾM GIỮ TRÁI PHÉP TÀI SẢN",
+     "dong": [
+      [
+       "CAO NHẤT 5 NĂM TÙ",
+       96,
+       "do"
+      ],
+      [
+       "NẾU CỐ TÌNH KHÔNG TRẢ",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "Dân trí 29/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP2911LUAT23",
+  "tieu_de": "Từ 1/12/2026, Luật 23/2026/QH16 có hiệu lực: chia nhỏ giao dịch để né ngưỡng báo cáo là dấu hiệu đáng ngờ, dịch vụ tài sản mã hóa vào diện báo cáo phòng chống rửa tiền",
+  "hook": [
+   "TỪ 1/12",
+   "CHIA NHỎ BỊ SOI?"
+  ],
+  "nhan": "TIN NÓNG · 28/11/2026",
+  "short_caption": "Luật số 23/2026/QH16 có hiệu lực từ 1/12/2026, sửa Luật Ngân hàng Nhà nước, Luật Phòng chống rửa tiền và Luật Các tổ chức tín dụng; chia nhỏ giao dịch để né ngưỡng báo cáo được nêu là dấu hiệu đáng ngờ, nhưng không đồng nghĩa phạm tội (CafeF 26/11/2026; Tuổi Trẻ 28/11/2026).",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ THẤY SAO?",
+   "loi": "Luật mới soi kỹ giao dịch, anh chị thấy A: an toàn hơn, hay B: phiền hơn?",
+   "loi_doc": "Luật mới soi kỹ giao dịch, anh chị thấy A: an toàn hơn, hay B: phiền hơn?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ THẤY SAO?",
+    "dong": [
+     [
+      "A: AN TOÀN HƠN",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: PHIỀN HƠN",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "TỪ 1/12/2026",
+    "loi": "Hay chia nhỏ chuyển khoản cho đỡ bị hỏi? Từ 1/12, Luật số 23 năm 2026 có hiệu lực, sửa ba luật cùng lúc: Ngân hàng Nhà nước, Phòng chống rửa tiền và Các tổ chức tín dụng.",
+    "loi_doc": "Hay chia nhỏ chuyển khoản cho đỡ bị hỏi? Từ một tháng mười hai, Luật số hai mươi ba năm hai nghìn không trăm hai mươi sáu có hiệu lực, sửa ba luật cùng lúc: Ngân hàng Nhà nước, Phòng chống rửa tiền và Các tổ chức tín dụng.",
+    "anh": [
+     "bank building||bank"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "LUẬT SỐ 23/2026/QH16",
+     "dong": [
+      [
+       "HIỆU LỰC 1/12/2026",
+       84,
+       "vang"
+      ],
+      [
+       "SỬA 3 LUẬT",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 26/11/2026, Tuổi Trẻ 28/11/2026"
+    }
+   },
+   {
+    "chu_to": "CHIA NHỎ = ĐÁNG NGỜ",
+    "loi": "Điều 33a nêu dấu hiệu giao dịch đáng ngờ, ví dụ chia nhỏ giao dịch để né ngưỡng báo cáo. Nhưng bài báo nói rõ: đáng ngờ không đồng nghĩa phạm tội.",
+    "loi_doc": "Điều ba mươi ba a nêu dấu hiệu giao dịch đáng ngờ, ví dụ chia nhỏ giao dịch để né ngưỡng báo cáo. Nhưng bài báo nói rõ: đáng ngờ không đồng nghĩa phạm tội.",
+    "anh": [
+     "smartphone banking app||smartphone"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐIỀU 33A",
+     "dong": [
+      [
+       "CHIA NHỎ GIAO DỊCH",
+       72,
+       "vang"
+      ],
+      [
+       "= DẤU HIỆU ĐÁNG NGỜ",
+       60,
+       "do"
+      ],
+      [
+       "KHÔNG ĐỒNG NGHĨA PHẠM TỘI",
+       48,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 26/11/2026, Tuổi Trẻ 28/11/2026"
+    }
+   },
+   {
+    "chu_to": "TIỀN SỐ CŨNG VÀO DIỆN",
+    "loi": "Dịch vụ tài sản mã hóa được đưa vào nhóm phải báo cáo phòng chống rửa tiền. Ngân hàng cũng phải xác minh kỹ hơn ai là chủ sở hữu hưởng lợi.",
+    "loi_doc": "Dịch vụ tài sản mã hóa được đưa vào nhóm phải báo cáo phòng chống rửa tiền. Ngân hàng cũng phải xác minh kỹ hơn ai là chủ sở hữu hưởng lợi.",
+    "anh": [
+     "cryptocurrency bitcoin||bitcoin"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐIỂM MỚI KHÁC",
+     "dong": [
+      [
+       "TÀI SẢN MÃ HÓA",
+       72,
+       "vang"
+      ],
+      [
+       "VÀO DIỆN BÁO CÁO",
+       56,
+       "trang"
+      ],
+      [
+       "XÁC MINH CHỦ HƯỞNG LỢI",
+       50,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 26/11/2026, Tuổi Trẻ 28/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP2911GOPVON10TY",
+  "tieu_de": "Ký hợp đồng góp vốn vào dự án khu dân cư chưa được phê duyệt: 4 người mất hơn 10 tỷ đồng, Công an Bắc Ninh bắt tạm giam ngày 29/11",
+  "hook": [
+   "GÓP VỐN DỰ ÁN",
+   "MẤT HƠN 10 TỶ"
+  ],
+  "nhan": "TIN NÓNG · 29/11/2026",
+  "short_caption": "Ngày 29/11/2026 Công an thành phố Bắc Ninh khởi tố, bắt tạm giam chủ tịch hai công ty vì ký hợp đồng góp vốn vào các dự án khu dân cư chưa được phê duyệt, chiếm đoạt hơn 10 tỷ đồng của 4 người (CafeF 29/11/2026, theo Tiền Phong).",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "GÓP VỐN DỰ ÁN?",
+   "loi": "Được mời góp vốn dự án đất, anh chị A: đòi xem giấy phê duyệt, hay B: tin lời hứa lợi nhuận?",
+   "loi_doc": "Được mời góp vốn dự án đất, anh chị A: đòi xem giấy phê duyệt, hay B: tin lời hứa lợi nhuận?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "GÓP VỐN DỰ ÁN?",
+    "dong": [
+     [
+      "A: XEM PHÊ DUYỆT",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: TIN LỜI HỨA",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "HƠN 10 TỶ ĐỒNG",
+    "loi": "Ký hợp đồng góp vốn làm khu dân cư, 4 người mất hơn 10 tỷ đồng. Ngày 29/11, Công an thành phố Bắc Ninh khởi tố và bắt tạm giam chủ tịch hai công ty.",
+    "loi_doc": "Ký hợp đồng góp vốn làm khu dân cư, bốn người mất hơn mười tỷ đồng. Ngày hai mươi chín tháng mười một, Công an thành phố Bắc Ninh khởi tố và bắt tạm giam chủ tịch hai công ty.",
+    "anh": [
+     "land plot real estate||land"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "BẮC NINH · 29/11/2026",
+     "dong": [
+      [
+       "HƠN 10 TỶ ĐỒNG",
+       100,
+       "do"
+      ],
+      [
+       "4 NGƯỜI GÓP VỐN",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 29/11/2026 (theo Tiền Phong)"
+    }
+   },
+   {
+    "chu_to": "DỰ ÁN CHƯA PHÊ DUYỆT",
+    "loi": "Theo cơ quan điều tra, các dự án đều chưa được cấp có thẩm quyền phê duyệt, tiền huy động bị dùng để trả nợ cũ và chi tiêu cá nhân.",
+    "loi_doc": "Theo cơ quan điều tra, các dự án đều chưa được cấp có thẩm quyền phê duyệt, tiền huy động bị dùng để trả nợ cũ và chi tiêu cá nhân.",
+    "anh": [
+     "construction site||construction"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "THEO CƠ QUAN ĐIỀU TRA",
+     "dong": [
+      [
+       "DỰ ÁN CHƯA PHÊ DUYỆT",
+       64,
+       "vang"
+      ],
+      [
+       "TIỀN TRẢ NỢ CŨ",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 29/11/2026 (theo Tiền Phong)"
+    }
+   },
+   {
+    "chu_to": "VỤ THỨ HAI TRONG 3 NGÀY",
+    "loi": "Trước đó ngày 27/11, cũng Công an thành phố Bắc Ninh thông báo tìm bị hại trong một vụ góp vốn bất động sản khác. Đất chưa có giấy phê duyệt thì đừng góp.",
+    "loi_doc": "Trước đó ngày hai mươi bảy tháng mười một, cũng Công an thành phố Bắc Ninh thông báo tìm bị hại trong một vụ góp vốn bất động sản khác. Đất chưa có giấy phê duyệt thì đừng góp.",
+    "anh": [
+     "contract document signing||document"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "BẮC NINH · 27/11/2026",
+     "dong": [
+      [
+       "TÌM BỊ HẠI",
+       84,
+       "vang"
+      ],
+      [
+       "VỤ GÓP VỐN BĐS KHÁC",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 28/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP2911MOTRAI",
+  "tieu_de": "Livestream 'mổ trai lấy ngọc' hứa trúng tiền tỷ: vụ ở Quảng Ninh có 32.167 người bị lừa, hơn 263,9 tỷ đồng bị chiếm đoạt",
+  "hook": [
+   "MỔ TRAI TRÚNG TỶ?",
+   "263,9 TỶ BỐC HƠI"
+  ],
+  "nhan": "TIN NÓNG · 28/11/2026",
+  "short_caption": "Công an tỉnh Hưng Yên cảnh báo livestream 'mổ trai lấy ngọc' hứa trúng thưởng tiền tỷ rồi đòi phí thuế, bảo hiểm, chống rửa tiền; vụ xét xử ngày 4/11/2026 ở Quảng Ninh có 32.167 người bị lừa, hơn 263,9 tỷ đồng (CafeF 28/11/2026).",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "TRÚNG THƯỞNG MÀ ĐÓNG PHÍ?",
+   "loi": "Trúng thưởng mà bị đòi đóng phí trước, anh chị A: dừng ngay, hay B: đóng thử một lần?",
+   "loi_doc": "Trúng thưởng mà bị đòi đóng phí trước, anh chị A: dừng ngay, hay B: đóng thử một lần?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "TRÚNG THƯỞNG MÀ ĐÓNG PHÍ?",
+    "dong": [
+     [
+      "A: DỪNG NGAY",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: ĐÓNG THỬ",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "VÀI TRĂM NGHÌN, TRÚNG TỶ?",
+    "loi": "Mua combo trai vài trăm nghìn, livestream mổ ra ngọc, hứa trúng thưởng tiền tỷ. Ngày 28/11, Công an Hưng Yên cảnh báo đây là chiêu lừa.",
+    "loi_doc": "Mua combo trai vài trăm nghìn, livestream mổ ra ngọc, hứa trúng thưởng tiền tỷ. Ngày hai mươi tám tháng mười một, Công an Hưng Yên cảnh báo đây là chiêu lừa.",
+    "anh": [
+     "pearl oyster||pearl"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "LIVESTREAM MỔ TRAI",
+     "dong": [
+      [
+       "COMBO VÀI TRĂM NGHÌN",
+       56,
+       "trang"
+      ],
+      [
+       "HỨA TRÚNG TIỀN TỶ",
+       84,
+       "vang"
+      ]
+     ],
+     "nguon": "CafeF 28/11/2026"
+    }
+   },
+   {
+    "chu_to": "RỒI ĐÒI PHÍ",
+    "loi": "Trúng rồi thì bị đòi chuyển tiền: thuế, phí bảo hiểm, phí chống rửa tiền, phí kiểm định. Trúng thưởng thật không bắt đóng phí kiểu đó.",
+    "loi_doc": "Trúng rồi thì bị đòi chuyển tiền: thuế, phí bảo hiểm, phí chống rửa tiền, phí kiểm định. Trúng thưởng thật không bắt đóng phí kiểu đó.",
+    "anh": [
+     "smartphone livestream||smartphone"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "SAU KHI TRÚNG",
+     "dong": [
+      [
+       "PHÍ THUẾ",
+       64,
+       "do"
+      ],
+      [
+       "PHÍ BẢO HIỂM",
+       64,
+       "do"
+      ],
+      [
+       "PHÍ CHỐNG RỬA TIỀN",
+       64,
+       "do"
+      ]
+     ],
+     "nguon": "CafeF 28/11/2026"
+    }
+   },
+   {
+    "chu_to": "32.167 NGƯỜI",
+    "loi": "Một vụ ở Quảng Ninh xét xử ngày 4/11: theo cáo trạng, 36 bị cáo lừa 32.167 người, chiếm đoạt hơn 263,9 tỷ đồng.",
+    "loi_doc": "Một vụ ở Quảng Ninh xét xử ngày bốn tháng mười một: theo cáo trạng, ba mươi sáu bị cáo lừa ba mươi hai nghìn một trăm sáu mươi bảy người, chiếm đoạt hơn hai trăm sáu mươi ba phẩy chín tỷ đồng.",
+    "anh": [
+     "courtroom||court"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VỤ ÁN QUẢNG NINH · 4/11/2026",
+     "dong": [
+      [
+       "32.167 NGƯỜI BỊ LỪA",
+       72,
+       "vang"
+      ],
+      [
+       "HƠN 263,9 TỶ ĐỒNG",
+       84,
+       "do"
+      ]
+     ],
+     "nguon": "CafeF 28/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP2911SACXE",
+  "tieu_de": "Từ 15/12/2026, khu sạc xe điện trong chung cư phải thành khoang cháy riêng, có báo cháy, chữa cháy tự động và camera 24/24: chung cư cũ có 6 tháng rà soát",
+  "hook": [
+   "SẠC XE ĐIỆN",
+   "CHUNG CƯ PHẢI SỬA?"
+  ],
+  "nhan": "TIN NÓNG · 28/11/2026",
+  "short_caption": "Thông tư 31/2026/TT-BXD có hiệu lực từ 15/12/2026: khu vực sạc xe điện trong chung cư phải là khoang cháy riêng, có báo cháy, chữa cháy tự động và camera kết nối phòng trực 24/24; chung cư hiện hữu có 6 tháng rà soát (Tuổi Trẻ 28/11/2026).",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "AI TRẢ TIỀN SỬA?",
+   "loi": "Chi phí làm lại khu sạc, anh chị nghĩ A: chủ đầu tư lo, hay B: cư dân cùng góp?",
+   "loi_doc": "Chi phí làm lại khu sạc, anh chị nghĩ A: chủ đầu tư lo, hay B: cư dân cùng góp?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "AI TRẢ TIỀN SỬA?",
+    "dong": [
+     [
+      "A: CHỦ ĐẦU TƯ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CƯ DÂN GÓP",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "TỪ 15/12/2026",
+    "loi": "Nhà anh chị sạc xe điện dưới hầm chung cư? Từ 15/12, Thông tư 31 của Bộ Xây dựng bắt khu sạc phải là khoang cháy riêng.",
+    "loi_doc": "Nhà anh chị sạc xe điện dưới hầm chung cư? Từ mười lăm tháng mười hai, Thông tư ba mươi mốt của Bộ Xây dựng bắt khu sạc phải là khoang cháy riêng.",
+    "anh": [
+     "electric vehicle charging||electric car charging"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "THÔNG TƯ 31/2026/TT-BXD",
+     "dong": [
+      [
+       "HIỆU LỰC 15/12/2026",
+       84,
+       "vang"
+      ],
+      [
+       "KHU SẠC = KHOANG CHÁY RIÊNG",
+       50,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 28/11/2026"
+    }
+   },
+   {
+    "chu_to": "BÁO CHÁY + CAMERA 24/24",
+    "loi": "Không phụ thuộc diện tích, khu sạc phải có báo cháy tự động, chữa cháy tự động, camera nối phòng trực 24/24, điện tự ngắt khi có tín hiệu cháy.",
+    "loi_doc": "Không phụ thuộc diện tích, khu sạc phải có báo cháy tự động, chữa cháy tự động, camera nối phòng trực hai mươi tư trên hai mươi tư, điện tự ngắt khi có tín hiệu cháy.",
+    "anh": [
+     "fire sprinkler system||sprinkler"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "BẮT BUỘC",
+     "dong": [
+      [
+       "BÁO CHÁY TỰ ĐỘNG",
+       60,
+       "vang"
+      ],
+      [
+       "CHỮA CHÁY TỰ ĐỘNG",
+       60,
+       "vang"
+      ],
+      [
+       "CAMERA 24/24",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 28/11/2026"
+    }
+   },
+   {
+    "chu_to": "CHUNG CƯ CŨ: 6 THÁNG",
+    "loi": "Chung cư đang có người ở được 6 tháng kể từ ngày thông tư có hiệu lực để rà soát lại thiết kế phòng cháy chữa cháy.",
+    "loi_doc": "Chung cư đang có người ở được sáu tháng kể từ ngày thông tư có hiệu lực để rà soát lại thiết kế phòng cháy chữa cháy.",
+    "anh": [
+     "apartment building||apartment block"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CHUNG CƯ HIỆN HỮU",
+     "dong": [
+      [
+       "6 THÁNG",
+       130,
+       "vang"
+      ],
+      [
+       "ĐỂ RÀ SOÁT PCCC",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 28/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ }
+]
