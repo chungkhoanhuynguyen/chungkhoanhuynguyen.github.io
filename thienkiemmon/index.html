@@ -7185,7 +7185,13 @@ try{(function(){
   const mat=new T.MeshStandardMaterial({map:robeTex(hex),roughness:.78,metalness:.05,side:T.DoubleSide});
   const rb=new T.SkinnedMesh(g,mat);rb.name='truongBao';rb.frustumCulled=false;rb.castShadow=true;sm.parent.add(rb);rb.position.copy(sm.position);rb.quaternion.copy(sm.quaternion);rb.scale.copy(sm.scale);rb.updateMatrixWorld(true);rb.bind(sk,sm.bindMatrix);return rb}
  let cur=null;
- function apply(){try{if(cur){cur.parent&&cur.parent.remove(cur);cur.geometry.dispose();cur.material.dispose();cur=null}if(LOOK.origin!=='bd')return;const root=(typeof vrmRoot!=='undefined'&&vrmRoot)||null;if(!root)return;const sm=findBody(root);if(!sm){window.__robeMiss='nobody:'+(()=>{const n=[];root.traverse(o=>{if(o.isSkinnedMesh)n.push(o.name)});return n.join('|')})();return}cur=build(sm,LOOK.cloth&&LOOK.cloth!=='#2a2a33'?LOOK.cloth:(LOOK.gender==='nam'?'#2c4a6a':'#8a3a5a'),LOOK.gender!=='nam')}catch(e){console.warn('truong bao',e)}}
+ /* 29/11 v2: trường bào dựng trong Blender (chars/robe_nm.glb): thân + vạt dài tới gót, tay áo rộng rủ, cổ giao lĩnh, đai lưng, viền gấu; gán trọng số xương riêng cho vạt (theo hông, đùi kéo nhẹ → bước chân không lòi qua vạt); nhuộm theo Màu trang phục; ẩn áo quần hiện đại bên trong */
+ let RB=null,RBL=false,hidL=[];const loadRB=()=>{if(RB||RBL)return;RBL=true;new T.GLTFLoader().load('chars/robe_nm.glb?v=2911',g=>{g.scene.traverse(o=>{if(o.isSkinnedMesh&&!RB)RB={geo:o.geometry,inv:o.skeleton.boneInverses,names:o.skeleton.bones.map(b=>b.name)}})},undefined,()=>{RBL=false})};loadRB();
+ const restore=()=>{hidL.forEach(o=>o.visible=true);hidL=[]};
+ function build(sm,hex,fem){restore();if(!RB){loadRB();return null}const by={};sm.skeleton.bones.forEach(b=>by[b.name]=b);const bones=RB.names.map(n=>by[n]||sm.skeleton.bones[0]);const sk=new T.Skeleton(bones,RB.inv);
+  const mat=new T.MeshStandardMaterial({vertexColors:true,color:new T.Color(hex).lerp(new T.Color(1,1,1),.25),roughness:.82,side:T.DoubleSide});const m=new T.SkinnedMesh(RB.geo,mat);m.name='TruongBao';m.frustumCulled=false;m.castShadow=true;sm.parent.add(m);m.bind(sk,sm.bindMatrix);
+  let root=sm;while(root.parent&&root.parent.type!=='Scene')root=root.parent;root.traverse(o=>{if(o.isMesh&&o!==m&&o.visible&&o.material&&[].concat(o.material).some(q=>/Tops|Bottoms|Onepiece|Shoes|_CLOTH/i.test(q.name||''))){o.visible=false;hidL.push(o)}});m.geometry.dispose=()=>{};return m}
+ function apply(){try{if(cur){cur.parent&&cur.parent.remove(cur);cur.geometry.dispose();cur.material.dispose();cur=null}if(LOOK.origin!=='bd'){restore();return}const root=(typeof vrmRoot!=='undefined'&&vrmRoot)||null;if(!root)return;const sm=findBody(root);if(!sm){window.__robeMiss='nobody:'+(()=>{const n=[];root.traverse(o=>{if(o.isSkinnedMesh)n.push(o.name)});return n.join('|')})();return}cur=build(sm,LOOK.cloth&&LOOK.cloth!=='#2a2a33'?LOOK.cloth:(LOOK.gender==='nam'?'#2c4a6a':'#8a3a5a'),LOOK.gender!=='nam')}catch(e){console.warn('truong bao',e)}}
  const _b=buildAvatar;buildAvatar=async function(){const r=await _b.apply(this,arguments);try{apply()}catch(e){}return r};window.__robe=apply;
  /* ô chọn thân thế trong thẻ Giới tính — 29/11: ẩn tới khi trường bào hoàn thiện (anh Huy), thử bằng ?bandia */
  if(!/bandia/.test(location.search)&&LOOK.origin==='bd'){LOOK.origin='xk'}
@@ -7194,7 +7200,7 @@ try{(function(){
   d.addEventListener('click',e=>{const b=e.target.closest('[data-or]');if(!b)return;e.stopPropagation();LOOK.origin=b.dataset.or;try{localStorage.setItem('tkm_look2',JSON.stringify(LOOK))}catch(_){}d.querySelectorAll('[data-or]').forEach(x=>x.classList.toggle('on',x===b));apply()})}catch(e){}},500);
  /* đổi màu trang phục → nhuộm lại trường bào */
  setInterval(()=>{try{const root=typeof vrmRoot!=='undefined'&&vrmRoot;if(LOOK.origin==='bd'&&root&&(!cur||!cur.parent||(()=>{let q=cur;while(q&&q!==root)q=q.parent;return !q})()))apply();if(LOOK.origin!=='bd'&&cur)apply()}catch(e){}},900);
- let lastC=null;setInterval(()=>{try{if(LOOK.origin==='bd'&&cur&&LOOK.cloth!==lastC){lastC=LOOK.cloth;cur.material.map=robeTex(LOOK.cloth||'#2c4a6a');cur.material.needsUpdate=true}}catch(e){}},700);
+ let lastC=null;setInterval(()=>{try{if(LOOK.origin==='bd'&&cur&&LOOK.cloth!==lastC){lastC=LOOK.cloth;cur.material.color.set(LOOK.cloth||'#2c4a6a').lerp(new T.Color(1,1,1),.25)}}catch(e){}},700);
 })()}catch(e){console.warn('ban dia',e)}
 
 /* ===== LÀNG QUÊ QUANH THÀNH (29/11): mỗi thôn có ruộng lúa/ruộng mạ xếp luống quanh rào, đống rơm vàng, cây ăn quả, giếng đá — mỗi thôn gộp 1 lưới màu đỉnh = 1 lần vẽ, ở xa tự không vẽ; ?nolang để tắt ===== */
