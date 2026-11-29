@@ -18,44 +18,57 @@ D = lambda s: dt.date.fromisoformat(s)
 
 def ve(c):
     fig = plt.figure(figsize=(10.8, 10.8), dpi=100)
-    # đầu tối
-    fig.patches.append(Rectangle((0, .865), 1, .135, transform=fig.transFigure, color='#0b1222', zorder=0))
-    fig.text(.025, .963, c['ten'], fontsize=31, fontweight='bold', color='white', va='center')
-    fig.text(.025, .925, c.get('sym', ''), fontsize=19, color='#9aa3b5', va='center')
+    APP = c.get('kieu', 'app' if c['loai'] in ('nen', 'duong') else 'cu') == 'app'
     col = '#22c55e' if c.get('mau_doi', 'xanh') == 'xanh' else '#f05252'
-    fig.text(.975, .958, c['gia'], fontsize=46, fontweight='black', color=col, ha='right', va='center')
-    fig.text(.975, .918, c['doi'], fontsize=22, fontweight='bold', color=col, ha='right', va='center')
-    x = .025; R = fig.canvas.get_renderer()
-    for a, b in c.get('st', []):
-        t = fig.text(x, .885, a, fontsize=16, color='#9aa3b5', va='center'); x += t.get_window_extent(R).width / 1080 + .008
-        t = fig.text(x, .885, b, fontsize=16, fontweight='bold', color='white', va='center'); x += t.get_window_extent(R).width / 1080 + .028
-    APP = c.get('kieu', 'app' if c['loai'] in ('nen', 'duong') else 'cu') == 'app'  # 29/11 anh Huy gợi ý: kiểu ảnh app giá – chart chiếm gần hết khung, thẻ tin báo, hook 2 dòng to đè lên chart (đen + đỏ)
+    if APP:  # 29/11 anh Huy: đầu gọn kiểu app giá (nền trắng, mã to, giá to, bỏ hàng số phụ)
+        col = '#16a34a' if c.get('mau_doi', 'xanh') == 'xanh' else '#dc2626'
+        fig.text(.035, .955, c.get('ma_ngan', c['ten']), fontsize=34, fontweight='bold', color=INK, va='center')
+        fig.text(.035, .915, c.get('ten_dai', c.get('sym', '')), fontsize=17, color='#6b6577', va='center')
+        fig.text(.965, .955, c['gia'], fontsize=40, fontweight='bold', color=col, ha='right', va='center')
+        fig.text(.965, .915, c['doi'], fontsize=17, fontweight='semibold', color=col, ha='right', va='center')
+        fig.add_artist(plt.Line2D([.035, .965], [.885, .885], color='#e6e2ea', lw=1.5))
+    else:
+        fig.patches.append(Rectangle((0, .865), 1, .135, transform=fig.transFigure, color='#0b1222', zorder=0))
+        fig.text(.025, .963, c['ten'], fontsize=31, fontweight='bold', color='white', va='center')
+        fig.text(.025, .925, c.get('sym', ''), fontsize=19, color='#9aa3b5', va='center')
+        fig.text(.975, .958, c['gia'], fontsize=46, fontweight='black', color=col, ha='right', va='center')
+        fig.text(.975, .918, c['doi'], fontsize=22, fontweight='bold', color=col, ha='right', va='center')
+        x = .025; R = fig.canvas.get_renderer()
+        for a, b in c.get('st', []):
+            t = fig.text(x, .885, a, fontsize=16, color='#9aa3b5', va='center'); x += t.get_window_extent(R).width / 1080 + .008
+            t = fig.text(x, .885, b, fontsize=16, fontweight='bold', color='white', va='center'); x += t.get_window_extent(R).width / 1080 + .028
+    # 29/11 anh Huy gợi ý: kiểu ảnh app giá – chart chiếm gần hết khung, thẻ tin báo, hook 2 dòng to đè lên chart (đen + đỏ)
     if not APP:
         fig.text(.5, .812, c['hook1'], fontsize=c.get('co1', 34), fontweight='black', color=INK, ha='center', va='center')
         fig.text(.5, .757, c['hook2'], fontsize=c.get('co2', 34), fontweight='black', color=INK, ha='center', va='center',
                  bbox=dict(boxstyle='round,pad=0.25', fc='#ffd23f', ec='none'))
         fig.add_artist(plt.Line2D([0, 1], [.718, .718], color=INK, lw=3))
-    ax = fig.add_axes([.02, .095, .89, .74] if APP else [.02, .095, .89, .605]); ax.yaxis.tick_right(); ax.tick_params(labelsize=15, colors='#5f5a69', length=0)
+    ax = fig.add_axes([.02, .05, .89, .80] if APP else [.02, .095, .89, .605]); ax.yaxis.tick_right(); ax.tick_params(labelsize=15, colors='#5f5a69', length=0)
     for s in ('top', 'left', 'bottom', 'right'): ax.spines[s].set_visible(False)
     ax.grid(color='#f1eef4', lw=1)
     if c['loai'] == 'nen':
-        from lay_gia import lay
-        b = [r for r in lay(c['ma'], c.get('n', 125)) if r['time'] <= c['den_ngay']]
+        if c.get('hh'):  # 29/11: nến hàng hóa/tỷ giá thế giới từ data/hh_ohlc.json (ohlc.py): gold, silver, brent, wti, dxy, usdvnd, btc, sp500
+            b = [r for r in json.load(open(ROOT + '/data/hh_ohlc.json'))[c['hh']] if r['time'] <= c['den_ngay']][-(c.get('n', 125) + 50):]
+        else:
+            from lay_gia import lay
+            b = [r for r in lay(c['ma'], c.get('n', 125)) if r['time'] <= c['den_ngay']]
         xs = [D(r['time']) for r in b]; w = .6
         for xx, r in zip(xs, b):
             u = r['close'] >= r['open']; cl = UP if u else DN
             ax.vlines(xx, r['low'], r['high'], color=cl, lw=1.2)
-            ax.add_patch(Rectangle((md.date2num(xx) - w / 2, min(r['open'], r['close'])), w, max(abs(r['close'] - r['open']), .4), color=cl))
+            ax.add_patch(Rectangle((md.date2num(xx) - w / 2, min(r['open'], r['close'])), w, max(abs(r['close'] - r['open']), (r['high'] - r['low']) * .04 + 1e-9), color=cl))
         cs = [r['close'] for r in b]
         for n, cl in ((20, '#d08a1e'), (50, '#6a2d86')):
             m = [None if i < n - 1 else sum(cs[i - n + 1:i + 1]) / n for i in range(len(cs))]
             ax.plot([xx for xx, v in zip(xs, m) if v], [v for v in m if v], color=cl, lw=2.6)
         lo, hi = min(r['low'] for r in b), max(r['high'] for r in b)
         ax2 = ax.twinx(); ax2.bar(xs, [r['volume'] for r in b], color=[(UP if r['close'] >= r['open'] else DN) for r in b], alpha=.3, width=.7)
-        ax2.set_ylim(0, max(r['volume'] for r in b) * 5.5); ax2.set_yticks([]); ax2.yaxis.set_visible(False)
+        ax2.set_ylim(0, max(r['volume'] for r in b) * (9 if APP else 5.5)); ax2.set_yticks([]); ax2.yaxis.set_visible(False)
         for sp in ax2.spines.values(): sp.set_visible(False)
         ax.yaxis.tick_right(); ax.set_zorder(ax2.get_zorder() + 1); ax.patch.set_visible(False)
         ax.axhline(cs[-1], color='#6a2d86', lw=1, ls=':', alpha=.6)
+        if c.get('hh') and len(xs) > 50:  # đã lấy dư 50 phiên để MA50 chạy từ mép trái
+            ax.set_xlim(md.date2num(xs[50]) - 2, md.date2num(xs[-1]) + 3); lo = min(r['low'] for r in b[50:]); hi = max(r['high'] for r in b[50:])
     elif c['loai'] == 'cot':  # 28/11: so 2–3 con số thật – cot: [[nhãn, giá trị, chữ trên cột], ...], noi: [chỉ số tô đỏ], chenh: chữ nhãn chênh
         hs = c['cot']; xs = list(range(len(hs)))
         cls = [DN if i in c.get('noi', [len(hs) - 1]) else '#3b4cc0' for i in xs]
@@ -87,6 +100,7 @@ def ve(c):
     else: ax.xaxis.set_major_locator(md.MonthLocator()); ax.xaxis.set_major_formatter(md.DateFormatter('T%-m'))
     if c.get('y_cham'): ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: '{:,.0f}'.format(v).replace(',', '.')))
     if c['loai'] != 'cot': ax.tick_params(axis='x', labelsize=17, colors=INK)
+    if APP: ax.set_xticklabels([]); ax.tick_params(axis='x', length=0)
     for d in c.get('diem', []):
         xx = D(d['t']); ax.scatter([xx], [d['g']], s=90, facecolor='white', edgecolor=INK, lw=2.4, zorder=8)
         ax.annotate(d['chu'], (xx, d['g']), xytext=(d.get('dx', 30), d.get('dy', 0)), textcoords='offset points',
@@ -95,20 +109,20 @@ def ve(c):
                     arrowprops=dict(arrowstyle='-', color=INK, lw=1.3, shrinkA=0, shrinkB=5))
     if APP:
         import matplotlib.patheffects as pe
-        st = [pe.withStroke(linewidth=10, foreground='white')]
-        f1 = c.get('co1') if c.get('kieu') == 'app' and c.get('co1') else min(60, int(60 * 24 / max(len(c['hook1']), 1)))
-        f2 = c.get('co2') if c.get('kieu') == 'app' and c.get('co2') else min(60, int(60 * 24 / max(len(c['hook2']), 1)))
-        fig.text(.04, c.get('hook_y', .17), c['hook1'], fontsize=f1, fontweight='black', color=INK, path_effects=st)
-        fig.text(.04, c.get('hook_y', .17) - .085, c['hook2'], fontsize=f2, fontweight='black', color='#d32f2f', path_effects=st)
+        st = [pe.withStroke(linewidth=7, foreground='white')]
+        f1 = c.get('co1') if c.get('kieu') == 'app' and c.get('co1') else min(54, int(54 * 24 / max(len(c['hook1']), 1)))
+        f2 = c.get('co2') if c.get('kieu') == 'app' and c.get('co2') else min(54, int(54 * 24 / max(len(c['hook2']), 1)))
+        fig.text(.04, c.get('hook_y', .145), c['hook1'], fontsize=f1, fontweight='black', color=INK, path_effects=st)
+        fig.text(.04, c.get('hook_y', .145) - .08, c['hook2'], fontsize=f2, fontweight='black', color='#d32f2f', path_effects=st)
         if not c.get('the') and c.get('tin'): c['the'] = {'nhan': c.get('nhan', 'TIN NÓNG'), 'tieu_de': c['tin']}
         if c.get('the'):  # thẻ tin báo: nhãn đỏ + tiêu đề đậm
-            t = c['the']; x0, w = c.get('the_x', .43), c.get('the_w', .55); y1 = .845
-            fig.patches.append(Rectangle((x0, y1 - .045), w, .045, transform=fig.transFigure, color='#c62828', zorder=5))
-            fig.text(x0 + .015, y1 - .0225, t['nhan'], fontsize=17, color='white', va='center', zorder=6)
+            t = c['the']; x0, w = c.get('the_x', .43), c.get('the_w', .55); y1 = .87
+            fig.patches.append(Rectangle((x0, y1 - .045), w, .045, transform=fig.transFigure, color='#b91c1c', zorder=5))
+            fig.text(x0 + .015, y1 - .0225, t['nhan'], fontsize=15, color='white', va='center', zorder=6)
             import textwrap
-            ln = textwrap.wrap(t['tieu_de'], c.get('the_cr', 30)); h = .052 * len(ln) + .02
-            fig.patches.append(Rectangle((x0, y1 - .045 - h), w, h, transform=fig.transFigure, color='white', zorder=5))
-            for i, l in enumerate(ln): fig.text(x0 + .015, y1 - .045 - .035 - .052 * i, l, fontsize=c.get('the_co', 24), fontweight='bold', color=INK, va='center', zorder=6)
+            ln = textwrap.wrap(t['tieu_de'], c.get('the_cr', 34)); h = .045 * len(ln) + .02
+            fig.patches.append(FancyBboxPatch((x0, y1 - .045 - h), w, h, boxstyle='square,pad=0', transform=fig.transFigure, fc='white', ec='#e6e2ea', lw=1.2, zorder=5))
+            for i, l in enumerate(ln): fig.text(x0 + .015, y1 - .045 - .032 - .045 * i, l, fontsize=c.get('the_co', 21), fontweight='bold', color=INK, va='center', zorder=6)
     if c.get('don_vi'): fig.text(.92, .705, c['don_vi'], fontsize=13, color='#8a8496', ha='right')
     if c.get('nguon'): fig.text(.025, .018, c['nguon'], fontsize=13, color='#8a8496')
     fig.text(.975, .02, 'chungkhoanhuynguyen.com', fontsize=17, fontweight='semibold', color='#8a8496', ha='right')
