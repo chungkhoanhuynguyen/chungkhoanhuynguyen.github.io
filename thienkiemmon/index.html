@@ -376,11 +376,11 @@ const mSkin=M(0xeec4a0),mHair=M(0x141416,{roughness:.45}),mSteel=M(0xd8e6f2,{met
 /* ---------- binh khí 3D: đại kiếm, kiếm, thương, đao, cung ---------- */
 const WM={};
 function wmats(){if(WM.steel)return WM;
- WM.steel=new T.MeshStandardMaterial({color:0xdfe8f2,metalness:1,roughness:.16,envMapIntensity:1.5});
- WM.dsteel=new T.MeshStandardMaterial({color:0x8f99a6,metalness:1,roughness:.3});
+ /* 29/11: điện thoại không có bản đồ phản chiếu → kim loại 100% thành đen sì (ảnh anh gửi). Giảm độ kim loại + chút tự sáng để lưỡi vẫn bạc sáng */WM.steel=new T.MeshStandardMaterial({color:0xdfe8f2,metalness:LITE?.55:.85,roughness:LITE?.3:.18,envMapIntensity:1.5,emissive:0x1c2430,emissiveIntensity:LITE?1:.4});
+ WM.dsteel=new T.MeshStandardMaterial({color:0x8f99a6,metalness:LITE?.5:.85,roughness:.32,emissive:0x141a22,emissiveIntensity:LITE?1:.3});
  WM.edge=new T.MeshStandardMaterial({color:0xffffff,metalness:1,roughness:.06,emissive:0x7fd8ff,emissiveIntensity:1.6});WM.edge.userData.glow=1;
  WM.rune=new T.MeshStandardMaterial({color:0x111111,emissive:0x7fd8ff,emissiveIntensity:2.6});WM.rune.userData.glow=1;
- WM.gold=new T.MeshStandardMaterial({color:0xd9a441,metalness:1,roughness:.26});
+ WM.gold=new T.MeshStandardMaterial({color:0xd9a441,metalness:LITE?.55:.9,roughness:.28,emissive:0x2a1a04,emissiveIntensity:LITE?1:.3});
  WM.leather=new T.MeshStandardMaterial({color:0x2a1410,roughness:.7});
  WM.wood=new T.MeshStandardMaterial({map:tex('lacquered_cherry_wood_Diffuse'),color:0x8a2a1a,roughness:.4,metalness:.1});
  WM.gem=new T.MeshStandardMaterial({color:0xff2040,emissive:0xff1030,emissiveIntensity:2.2,roughness:.1});
@@ -397,9 +397,9 @@ function bladeShape(L,W,tipCurve,curve=0){const s=new T.Shape();s.moveTo(-W/2,0)
 const WEL={kim:[0xf4eccb,0xffe08a],moc:[0xcfe9d4,0x4fe07a],thuy:[0xd0e4f6,0x4ab8ff],hoa:[0xf4d4c4,0xff5a2a],tho:[0xe2d3b6,0xd89a50],ma:[0x5c4850,0xff2a4a]},WMV={},WGC={};
 function wmV(v){const el=v&&WEL[v.el]?v.el:'',t=v?Math.min(6,v.t|0):3,lv=t>=4?2:t>=2?1:0,k=el+lv+'_'+t;if(WMV[k])return WMV[k];const B=wmats(),M=Object.assign({},B),E=WEL[el];
  if(E){M.steel=B.steel.clone();M.steel.color.setHex(E[0]);M.edge=B.edge.clone();M.edge.emissive.setHex(E[1]);M.rune=B.rune.clone();M.rune.emissive.setHex(E[1]);M.gem=B.gem.clone();M.gem.color.setHex(E[1]);M.gem.emissive.setHex(E[1]);M.silk=B.silk.clone();M.silk.color.setHex(E[1]).multiplyScalar(.75)}
- if(lv===0){M.gold=new T.MeshStandardMaterial({color:0x5d626b,metalness:1,roughness:.48});if(!E){M.steel=B.steel.clone();M.steel.color.setHex(0xaab2bc);M.steel.roughness=.3}}
- else if(lv===1)M.gold=new T.MeshStandardMaterial({color:el==='ma'?0x7a2030:0xb9c4cf,metalness:1,roughness:.24});
- else if(el==='ma')M.gold=new T.MeshStandardMaterial({color:0x8a1a2a,metalness:1,roughness:.25});
+ if(lv===0){M.gold=new T.MeshStandardMaterial({color:0x7d838c,metalness:LITE?.5:.9,roughness:.45,emissive:0x15181c,emissiveIntensity:LITE?1:.3});if(!E){M.steel=B.steel.clone();M.steel.color.setHex(0xaab2bc);M.steel.roughness=.3}}
+ else if(lv===1)M.gold=new T.MeshStandardMaterial({color:el==='ma'?0x7a2030:0xb9c4cf,metalness:LITE?.55:.9,roughness:.26,emissive:0x15181c,emissiveIntensity:LITE?1:.3});
+ else if(el==='ma')M.gold=new T.MeshStandardMaterial({color:0x8a1a2a,metalness:LITE?.55:.9,roughness:.27});
  /* 29/11: không theo tông thì đường vân, lưỡi sáng, ngọc mang màu phẩm (Lục xanh lá, Tím, Hoàng vàng, Xích đỏ, Bạch Ngân vàng kim) — nhìn là biết phẩm */if(!E&&t>=2){const TCW=[0,0,0x2fd06a,0x9a52ff,0xffb52e,0xff4220,0xffcf4a][t];for(const nm of['rune','edge','gem']){if(!M[nm])continue;M[nm]=M[nm].clone();if(M[nm].emissive)M[nm].emissive.setHex(TCW);if(nm==='gem')M[nm].color.setHex(TCW);if(nm!=='edge'&&M[nm].emissiveIntensity!=null)M[nm].emissiveIntensity=Math.max(M[nm].emissiveIntensity,1.1)}if(M.silk){M.silk=M.silk.clone();M.silk.color.setHex(TCW).multiplyScalar(.7)}}
  Object.values(M).forEach(m=>m.userData.keep=1);return WMV[k]=M}
 function wvOf(it){if(!it)return null;let s=0;const n=it.name||it.kind||'';for(let i=0;i<n.length;i++)s=(s*31+n.charCodeAt(i))>>>0;return{t:it.tier|0,el:it.tong||null,s}}
