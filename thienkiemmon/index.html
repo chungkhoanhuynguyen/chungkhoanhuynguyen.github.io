@@ -7475,7 +7475,7 @@ try{(function(){if(/nofsh/.test(location.search))return;
 try{(function(){
  const EN=()=>window.__LANG==='en';const t=(vi,en)=>EN()?en:vi;
  /* --- cân bằng tu vi --- */
- /* 29/11 chiều: anh Huy dặn giữ tu vi như cũ để thử nghiệm alpha — chỉ bật cân bằng khi có ?bal hoặc window.__BAL */if(/[?&]bal\b/.test(location.search)||window.__BAL){const RM=[1,3,5,10,18,24,32,40];/* 29/11: mục tiêu ~1 tháng tới Hóa Thần tầng 10 (~2 giờ chơi/ngày ≈ 35.000 quái) */const _nx=needXp;needXp=function(){return Math.round(_nx.apply(this,arguments)*(RM[TU.realm|0]||RM[RM.length-1]))}}
+ /* 29/11 chiều: anh Huy dặn giữ tu vi như cũ để thử nghiệm alpha — chỉ bật cân bằng khi có ?bal hoặc window.__BAL */if(/[?&]bal\b/.test(location.search)||window.__BAL){const RM=[1,2,3,5,8,12,16,20];/* 29/11: mục tiêu ~15 ngày tới Hóa Thần tầng 10 (~2 giờ chơi/ngày ≈ 17.500 quái) */const _nx=needXp;needXp=function(){return Math.round(_nx.apply(this,arguments)*(RM[TU.realm|0]||RM[RM.length-1]))}}
  /* --- ví ngọc --- */
  const SH=Object.assign({ng:0,ngk:0,pity:0,p10:0,pts:0,day:'',on:0,mc:0,mcDay:'',first:{},log:[]},(()=>{try{return JSON.parse(localStorage.getItem('tkm_shop')||'{}')}catch(e){return{}}})());
  const sv=()=>{try{localStorage.setItem('tkm_shop',JSON.stringify(SH))}catch(e){}};window.__SHOP=SH;
