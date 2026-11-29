@@ -1,5 +1,11 @@
 # Tin nóng 2026-11-29 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
+- **[6] Ngân hàng thứ 7 tại Mỹ đóng cửa trong năm nay** – VnExpress Kinh doanh · Sun, 29 Nov 2026
+  United Fidelity Bank nắm giữ hơn 5,4 tỷ USD tiền gửi vừa bị đóng cửa, ghi nhận vụ đổ vỡ ngân hàng lớn nhất trong hai năm.
+  https://vnexpress.net/ngan-hang-thu-7-tai-my-dong-cua-trong-nam-nay-5150201.html
+- **[6] Đồng tiền mất giá kỷ lục, dân Iran sống thế nào giữa bão giá?** – Tuổi Trẻ Thế giới · 11/29/2026 2:16:
+  Đồng rial mất giá kỷ lục, hiện giờ phải cần tới 3 triệu rial mới đổi được một 1 USD, dân Iran đang chật vật sống “thắt lưng buộc bụng” giữa những ngày bão giá.
+  https://tuoitre.vn/dong-tien-mat-gia-ky-luc-dan-iran-song-the-nao-giua-bao-gia-100261129134652846.htm
 - **[6] Lạm phát cao, người Mỹ vẫn chi kỷ lục 13 tỉ USD mua sắm trực tuyến ngày Black Friday** – Tuổi Trẻ Thế giới · 11/29/2026 8:55:
   Chi tiêu trực tuyến dịp Black Friday tại Mỹ lập kỷ lục 13,1 tỉ USD, tăng 11%, và được dự báo tiếp tục tăng lên 15,1 tỉ USD trong ngày Cyber Monday.
   https://tuoitre.vn/lam-phat-cao-nguoi-my-van-chi-ky-luc-13-ti-usd-mua-sam-truc-tuyen-ngay-black-friday-100261129084139515.htm
@@ -24,6 +30,9 @@
 - **[5] Bộ Công Thương: Thuế bổ sung Mỹ đề xuất áp với Việt Nam có thể giảm** – VnExpress Kinh doanh · Thu, 26 Nov 2026
   Mỹ dự kiến áp thuế bổ sung tối đa 35% với Việt Nam, nhưng Bộ Công Thương cho biết mức này có thể giảm còn 20% nếu hai nước đạt hiệp định thương mại đối ứng.
   https://vnexpress.net/bo-cong-thuong-thue-bo-sung-my-de-xuat-ap-voi-viet-nam-co-the-giam-5148936.html
+- **[5] WHO kêu gọi Mỹ dỡ bỏ lệnh trừng phạt Cuba** – Tuổi Trẻ Thế giới · 11/29/2026 12:44
+  Ngày 29-11, Tổng giám đốc Tổ chức Y tế thế giới (WHO) Tedros Adhanom Ghebreyesus kêu gọi Mỹ dỡ bỏ các biện pháp trừng phạt đối với Cuba, trong bối cảnh quốc đảo Caribe này đang đối mặt với cuộc khủng hoảng kinh tế nghiêm
+  https://tuoitre.vn/who-keu-goi-my-do-bo-lenh-trung-phat-cuba-100261129122445331.htm
 - **[5] Tư lệnh Mỹ và tư lệnh Iran đấu khẩu chuyện kiểm soát vùng biển** – Tuổi Trẻ Thế giới · 11/28/2026 6:38:
   Hải quân Iran cáo buộc Mỹ đánh cắp hai tàu chở dầu và thu phí để bảo đảm tàu thuyền đi qua eo biển Hormuz an toàn, nhưng Washington bác bỏ.
   https://tuoitre.vn/tu-lenh-my-va-tu-lenh-iran-dau-khau-chuyen-kiem-soat-vung-bien-100261128182727525.htm
@@ -45,6 +54,9 @@
 - **[4] 'Ngòi nổ' hạt nhân khiến hai lãnh đạo Bắc Âu điện đàm với ông Putin** – VnExpress Thế giới · Fri, 27 Nov 2026
   Lo ngại căng thẳng với Nga ở biển Baltic vượt tầm kiểm soát, hai lãnh đạo Bắc Âu đã tìm cách điện đàm với ông Putin để "tháo ngòi nổ".
   https://vnexpress.net/ngoi-no-hat-nhan-khien-hai-lanh-dao-bac-au-dien-dam-voi-ong-putin-5148947.html
+- **[4] Chứng khoán Mỹ sắp giao dịch 23 giờ mỗi ngày** – VnExpress Kinh doanh · Sun, 29 Nov 2026
+  Từ tuần sau, Nasdaq và một số sở giao dịch lớn tại Mỹ sẽ kéo dài thời gian giao dịch lên 23 giờ mỗi ngày, 5 ngày mỗi tuần.
+  https://vnexpress.net/chung-khoan-my-sap-giao-dich-23-gio-moi-ngay-5150207.html
 - **[4] Thủ tướng: Thuế Mỹ áp với Việt Nam sẽ thấp hơn nhiều mức 35%** – VnExpress Kinh doanh · Fri, 27 Nov 2026
   Việt Nam và Mỹ đang hoàn tất các vấn đề kỹ thuật để ký kết hiệp định thương mại đối ứng, và mức thuế áp dụng sẽ thấp hơn nhiều ngưỡng tối đa 35% phía Mỹ đề xuất, theo Thủ tướng.
   https://vnexpress.net/thu-tuong-thue-my-ap-voi-viet-nam-se-thap-hon-nhieu-muc-35-5149602.html
@@ -63,15 +75,3 @@
 - **[4] Giá vàng thế giới tăng trở lại sau khi mất mốc 3.500 USD** – VnExpress Kinh doanh · Wed, 25 Nov 2026
   Mỗi ounce vàng đảo chiều tăng hơn 30 USD, ngay sau khi xuống sát 3.420 USD vì báo cáo lạm phát Mỹ.
   https://vnexpress.net/gia-vang-the-gioi-tang-tro-lai-sau-khi-mat-moc-3-500-usd-5148917.html
-- **[4] Tin độc quyền Washington Post: Iran dùng Starlink của tỉ phú Elon Musk trong hoạt động tấn công Mỹ** – Tuổi Trẻ Thế giới · 11/29/2026 7:06:
-  Sáng 29-11 (giờ Việt Nam), báo Washington Post của Mỹ đăng tin độc quyền: "Iran đã dùng Starlink của ông Elon Musk để giúp thực hiện các cuộc tấn công nhằm vào Mỹ".
-  https://tuoitre.vn/tin-doc-quyen-washington-post-iran-dung-starlink-cua-ti-phu-elon-musk-trong-hoat-dong-tan-cong-my-100261129062028855.htm
-- **[4] Tin tức thế giới 29-11: Ukraine tấn công 3 cơ sở dầu mỏ Nga; Động đất rung chuyển Los Angeles** – Tuổi Trẻ Thế giới · 11/29/2026 6:15:
-  Ukraine hạn chế truyền thông đưa tin về hậu quả các cuộc tập kích của Nga; Cướp biển Somalia chiếm tàu UAE ngoài khơi Yemen.
-  https://tuoitre.vn/tin-tuc-the-gioi-29-11-ukraine-tan-cong-3-co-so-dau-mo-nga-dong-dat-rung-chuyen-los-angeles-100261129050443541.htm
-- **[4] Cố vấn Lãnh tụ tối cao Iran cảnh báo Iraq về quan hệ với Mỹ** – Tuổi Trẻ Thế giới · 11/28/2026 10:51
-  Cố vấn Lãnh tụ tối cao Iran cảnh báo Baghdad không trở thành công cụ của Tổng thống Trump, trong bối cảnh Iraq siết kiểm soát biên giới sau điều tra buôn lậu dầu mỏ.
-  https://tuoitre.vn/co-van-lanh-tu-toi-cao-iran-canh-bao-iraq-ve-quan-he-voi-my-100261128220526926.htm
-- **[4] Lễ Tạ ơn bão táp và bão giá của nhiều gia đình Mỹ** – Tuổi Trẻ Thế giới · 11/28/2026 5:21:
-  Giá cả thực phẩm leo thang, bão lớn gây ngập lụt, mất điện và làm tê liệt hàng nghìn chuyến bay đã khiến mùa Lễ Tạ ơn năm nay trở nên khó khăn với nhiều gia đình Mỹ.
-  https://tuoitre.vn/le-ta-on-bao-tap-va-bao-gia-cua-nhieu-gia-dinh-my-100261128161736215.htm
