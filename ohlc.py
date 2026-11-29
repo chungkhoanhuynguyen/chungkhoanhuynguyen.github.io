@@ -1,8 +1,13 @@
 # ohlc.py – nến ngày (mở/cao/thấp/đóng) hàng hóa & tỷ giá thế giới cho ảnh FB chart kỹ thuật (QL1 29/11, anh Huy muốn biểu đồ nến)
 # Ghi data/hh_ohlc.json: {sym: [{time, open, high, low, close, volume}]} – 1 năm gần nhất. Chạy trong info.yml.
-import json, datetime
-from world import get, Q1
-import urllib.parse
+import json, datetime, time, urllib.request, urllib.parse
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"}
+Q1 = _h("aHR0cHM6Ly9xdWVyeTEuZmluYW5jZS55YWhvby5jb20vdjgvZmluYW5jZS9jaGFydC8=")
+def get(url):
+    for k in range(3):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r: return json.loads(r.read())
+        except Exception as e: print('lỗi', e); time.sleep(3)
 SYM = {"gold": "GC=F", "silver": "SI=F", "brent": "BZ=F", "wti": "CL=F", "dxy": "DX-Y.NYB", "usdvnd": "VND=X", "btc": "BTC-USD", "sp500": "^GSPC"}
 out = {}
 for k, s in SYM.items():
