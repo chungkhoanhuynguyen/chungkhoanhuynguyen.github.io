@@ -10,6 +10,12 @@ def live(v):
     # chỉ xuất bản khi đã có id YouTube và đã tới ngày ra mắt (video từ hàng chờ có id rỗng)
     return bool(v.get("id")) and bool(v.get("d")) and now >= datetime.datetime.fromisoformat(v["d"] + "T20:00:00")
 R = [v for v in V if live(v)]
+# R&D 29/11 (Google Search Central – VideoObject khuyến nghị "duration" ISO 8601): lấy độ dài từ data/view/hist.json (do_view.py ghi "dur")
+try: _DUR = {k: h.get("dur") for k, h in json.load(open(os.path.join(ROOT, "data/view/hist.json"), encoding="utf-8")).items() if h.get("dur")}
+except Exception: _DUR = {}
+def _iso(i):
+    s = _DUR.get(i)
+    return {"duration": "PT%dM%dS" % (int(s) // 60, int(s) % 60)} if s else {}
 # Nối 2 chiều video ↔ bài F0 (NV2 12/11): _f0/noi_video.json {KEY video: slug bài F0}
 try: _NV = json.load(open(os.path.join(ROOT, "_f0/noi_video.json"), encoding="utf-8"))
 except Exception: _NV = {}
@@ -123,7 +129,7 @@ for v in R:
          "author": {"@type": "Organization", "name": "Chứng Khoán Huy Nguyễn", "url": B + "/"},
          "publisher": {"@type": "Organization", "name": "Chứng Khoán Huy Nguyễn", "logo": {"@type": "ImageObject", "url": B + "/img/icon-512.png"}}},
         {"@type": "VideoObject", "name": v["title"][:100], "description": v["sum"], "thumbnailUrl": [thumb, f"{B}/img/yt/{v['k']}.jpg"],
-         "uploadDate": up, "embedUrl": f"https://www.youtube.com/embed/{v['id']}", "url": f"https://www.youtube.com/watch?v={v['id']}", "inLanguage": "vi"}]}
+         "uploadDate": up, "embedUrl": f"https://www.youtube.com/embed/{v['id']}", "url": f"https://www.youtube.com/watch?v={v['id']}", "inLanguage": "vi", **_iso(v["id"])}]}
     p = [head(_ngan(v["h1"]) + " | Chứng Khoán Huy Nguyễn", desc_of(v)[:158], url, thumb, ld), "<main><article>",
          f'<div class="bc"><a href="/">Trang chủ</a> › <a href="/hoc/">Thư viện bài học</a> › {e(v["series"])}</div>',
          f'<h1>{e(v["h1"])}</h1><div class="meta">{e(v["series"])} · {dmy(v["d"])} · Video + bài viết</div>',
@@ -236,7 +242,7 @@ for x in F:
          "author": {"@type": "Person", "name": "Huy Nguyễn", "url": B + "/"},
          "publisher": {"@type": "Organization", "name": "Chứng Khoán Huy Nguyễn", "logo": {"@type": "ImageObject", "url": B + "/img/icon-512.png"}}},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in x["faq"]]}]
-         + [{"@type": "VideoObject", "name": v[1][:100], "description": x["desc"], "thumbnailUrl": "https://i.ytimg.com/vi/%s/hqdefault.jpg" % v[0], "uploadDate": v[2] + "T12:00:00+07:00", "contentUrl": "https://www.youtube.com/watch?v=" + v[0], "embedUrl": "https://www.youtube.com/embed/" + v[0]} for v in YTM.get(x["slug"], [])[:2]]}
+         + [{"@type": "VideoObject", "name": v[1][:100], "description": x["desc"], "thumbnailUrl": "https://i.ytimg.com/vi/%s/hqdefault.jpg" % v[0], "uploadDate": v[2] + "T12:00:00+07:00", "contentUrl": "https://www.youtube.com/watch?v=" + v[0], "embedUrl": "https://www.youtube.com/embed/" + v[0], **_iso(v[0])} for v in YTM.get(x["slug"], [])[:2]]}
     p = [head(x["title"] + " | Chứng Khoán Huy Nguyễn", x["desc"], (B + "/f0/%s.html" % x["canon"]) if x.get("canon") else url, B + "/img/og.png", ld), "<main><article>",
          '<div class="bc"><a href="/">Trang chủ</a> › <a href="/f0/">Cẩm nang F0</a> › <a href="%s">%s</a></div>' % (HP(x.get("grp", 1)), GN[x.get("grp", 1)]),
          f'<h1>{e(x["title"])}</h1><div class="meta">Cẩm nang chứng khoán cho người mới · Huy Nguyễn</div>',

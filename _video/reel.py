@@ -57,9 +57,14 @@ def anh_khung(ph, t, T, bw, bh, k=0):
     if ph.info.get("the"):  # thẻ số liệu CHẠY: cột mọc, số đếm lên (anh Huy 7/11)
         import the_so; ph = the_so.ve(ph.info["the"], t); ph.info["fit"] = 1
     if ph.info.get("fit"):  # thẻ số liệu: giữ trọn khung, phóng rất nhẹ
-        r = min(bw / ph.width, bh / ph.height) * (1.0 + 0.02 * min(1, t / max(T, 0.1)))
-        q = ph.resize((int(ph.width * r), int(ph.height * r)), Image.BILINEAR)
-        p = Image.new("RGB", (bw, bh), (20, 10, 38)); p.paste(q, ((bw - q.width) // 2, (bh - q.height) // 2)); return p
+        # R&D 29/11: "nhịp đẩy" toạ độ thực (affine, không làm tròn pixel) – phóng 90%→100% khung trong cả cảnh, cứ 1,6s đẩy thêm
+        # một nấc trong 0,2s (nhịp cắt Shorts); không bao giờ vượt 100% nên KHÔNG cắt mép nhãn. Thử 3 ảnh × cảnh 6s/10s (khung_qa):
+        # khung gần đứng yên TB 93%→88%, đoạn đứng hình >=0,4s 9→0, giật 0. Bản cũ: phóng 2%, làm tròn pixel → đứng hình từng quãng.
+        _e = lambda x: max(0.0, min(1.0, x)) ** 2 * (3 - 2 * max(0.0, min(1.0, x)))
+        nb = max(1, int(T / 1.6)); b6 = min(nb, int(t / 1.6)); fr = _e((t - b6 * 1.6) / 0.2) if b6 < nb else 0
+        z = min(bw / ph.width, bh / ph.height) * min(1.0, 0.90 + 0.04 * min(1, t / max(T, 0.1)) + 0.06 / nb * (b6 + fr))
+        a = 1 / z
+        return ph.transform((bw, bh), Image.AFFINE, (a, 0, ph.width / 2 - bw / 2 * a, 0, a, ph.height / 2 - bh / 2 * a), Image.BICUBIC, fillcolor=(20, 10, 38))
     u = dx2.ease(min(1, t / max(T, 0.1))) if hasattr(dx2, "ease") else min(1, t / max(T, 0.1))
     z = 1.04 + 0.10 * (u if k % 2 == 0 else 1 - u)
     r = max(bw / ph.width, bh / ph.height) * z

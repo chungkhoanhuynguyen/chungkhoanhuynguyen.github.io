@@ -45,6 +45,8 @@ for ten, url in KENH.items():
             h["t"] = e.get("title", h["t"])
             if e.get("upload_date"):
                 h["up"] = e["upload_date"]
+            if e.get("duration"):
+                h["dur"] = int(e["duration"])  # R&D 29/11: hoc.py dùng cho VideoObject.duration
             h["v"][hom_nay] = v
             dem[ten] += 1
 json.dump(hist, open(f"{D}/hist.json", "w"), ensure_ascii=False, separators=(",", ":"))
