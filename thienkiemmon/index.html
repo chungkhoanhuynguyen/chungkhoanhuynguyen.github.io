@@ -4044,10 +4044,10 @@ try{(function(){if(/nowings/.test(location.search))return;
 try{(function(){let done=0;/* 29/11: dịch từng ít một (mỗi nhịp 1–3 vật, chỉ lúc rảnh) thay vì dịch cả cảnh một phát → hết đứng hình 1–3 giây ở giây thứ 9 trên máy yếu; ?warmall để dùng cách cũ */
  if(!/warmall/.test(location.search)){const seen=new Set(),Q=[];let started=0;
   const key=(o,m)=>m.uuid+(o.isInstancedMesh?'i':'')+(o.isSkinnedMesh?'s':'')+(o.receiveShadow?'r':'')+(o.castShadow?'c':'')+(o.isPoints?'p':'')+(o.isSprite?'S':'');
-  const busy=()=>creating||document.hidden||(typeof hero!=='undefined'&&hero&&(hero.dashT>0||hero.castT>0||hero.atk>0));
+  const busy=()=>document.hidden||(typeof hero!=='undefined'&&hero&&(hero.dashT>0||hero.castT>0||hero.atk>0));
   function collect(){scene.traverse(o=>{if(!o.material)return;const ms=Array.isArray(o.material)?o.material:[o.material];let nw=false;for(const m of ms){const k=key(o,m);if(!seen.has(k)){seen.add(k);nw=true}}if(nw)Q.push(o)})}
   function step(){if(!Q.length){if(started<2){started++;setTimeout(()=>{collect();step()},30000)}return}if(busy()){setTimeout(step,400);return}const t0=performance.now(),lim=LITE?14:24,list=[];while(Q.length&&list.length<3){const o=Q.shift();if(o.parent)list.push(o)}if(list.length){const px=Object.create(scene);px.traverse=cb=>{for(const o of list)cb(o)};try{renderer.compile(px,camera)}catch(e){}}const dt=performance.now()-t0;setTimeout(step,dt>lim?Math.min(600,dt*3):60)}
-  const go=()=>{if(creating){setTimeout(go,3000);return}started=1;collect();step()};setTimeout(go,6000);return}
+  const go=()=>{started=1;collect();step()};setTimeout(go,2500);return}/* 29/11: dịch shader ngay trong lúc người chơi đang tạo/chọn nhân vật (đứng yên) thay vì đợi vào game */
  function warm(){if(done>=1||creating)return;done++;try{const hid=[],E=new Set();try{ents.forEach(e=>e.c&&e.c.g&&E.add(e.c.g))}catch(_){};(function w(o){if(E.has(o)&&!o.visible)return;if(!o.visible&&!o.isLight){hid.push(o);o.visible=true}o.children.forEach(w)})(scene);renderer.compile(scene,camera);hid.forEach(o=>o.visible=false)}catch(e){console.warn('warm',e)}}
  setTimeout(warm,9000);setTimeout(warm,45000)})()}catch(e){}
 /* ===== ĐỨNG YÊN THÌ NÉT (25/11): khi nhân vật đứng yên ~1,5 giây (không đánh, không xoay camera) vẽ ở độ nét cao nhất của máy; chạy/đánh thì về mức tự động để mượt ===== */
