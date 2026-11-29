@@ -4549,7 +4549,7 @@ try{(function(){
  window.__eco={W};
 })()}catch(e){console.warn('eco+',e)}
 /* ===== CÂN BẰNG HÚT TU VI (26/11): hút kẻ yếu hơn được rất ít (theo bình phương chênh cấp), hút cùng một người nhiều lần trong 15 phút giảm dần ===== */
-window.__soulRt=function(vl,ml,nm){const r=Math.max(0,vl)/Math.max(1,ml);let k=Math.min(1.3,Math.max(.02,r*r));const S=window.__soulS||(window.__soulS={}),now=Date.now();const q=S[nm]=(S[nm]||[]).filter(t=>now-t<900000);k/=1+q.length*.6;q.push(now);return k};
+window.__soulRt=function(vl,ml,nm){const r=Math.max(0,vl)/Math.max(1,ml);/* 29/11: hồn tỉ lệ mượt theo cấp nạn nhân (yếu hơn nửa cấp → ~44%, ngang cấp 100%, mạnh hơn tối đa 150%) — không cắt cứng */let k=Math.min(1.5,Math.max(.05,Math.pow(r,1.2)));const S=window.__soulS||(window.__soulS={}),now=Date.now();const q=S[nm]=(S[nm]||[]).filter(t=>now-t<900000);k/=1+q.length*.6;q.push(now);return k};
 /* ===== BOT ONLINE THEO GIỜ + TỰ KIẾM ĐỒ (26/11): mỗi bot có lịch chơi riêng (tối, trưa, cú đêm, cuối giờ hành chính…), giờ thấp điểm vắng hẳn, giờ vàng 19–23h đông; login/logout tự nhiên (đôi khi chào/off); đồ của bot tự kiếm: đánh quái có lúc rơi đồ, hôi/mua được đồ tốt hơn thì mặc luôn — phẩm đồ làm bot mạnh/trâu hơn thật ===== */
 try{(function(){const __TL=lv=>{try{return tierForLv(lv)}catch(_){return Math.max(0,Math.min(6,Math.floor((lv||1)/30)))}};
  const PAT=[[[19,24],[12,13]],[[20,23]],[[22,24],[0,3]],[[17,23]],[[11,14],[20,24]],[[8,11],[19,22]],[[6,9],[18,22]],[[13,18],[21,24]],[[0,6]],[[9,17]]];
@@ -7519,7 +7519,7 @@ try{(function(){if(/nofsh/.test(location.search))return;
 try{(function(){
  const EN=()=>window.__LANG==='en';const t=(vi,en)=>EN()?en:vi;
  /* --- cân bằng tu vi --- */
- /* 29/11 chiều: anh Huy dặn giữ tu vi như cũ để thử nghiệm alpha — chỉ bật cân bằng khi có ?bal hoặc window.__BAL */if(/[?&]bal\b/.test(location.search)||window.__BAL){const RM=[1,2,3,5,8,12,16,20];/* 29/11: mục tiêu ~15 ngày tới Hóa Thần tầng 10 (~2 giờ chơi/ngày ≈ 17.500 quái) */const _nx=needXp;needXp=function(){return Math.round(_nx.apply(this,arguments)*(RM[TU.realm|0]||RM[RM.length-1]))}}
+ /* 29/11 tối: mục tiêu cày ~1 ngày (khoảng 10 giờ đánh quái) tới Hóa Thần tầng 10 — bật mặc định, ?nobal để tắt */if(!/[?&]nobal\b/.test(location.search)&&window.__BAL!==false){const RM=[1,1.3,1.6,2,2.2,2.5,3,3.5];/* ≈ 5.600 quái ≈ 10 giờ cày tới Hóa Thần tầng 10; rơi đồ giữ nguyên */const _nx=needXp;needXp=function(){return Math.round(_nx.apply(this,arguments)*(RM[TU.realm|0]||RM[RM.length-1]))}}
  /* --- ví ngọc --- */
  const SH=Object.assign({ng:0,ngk:0,pity:0,p10:0,pts:0,day:'',on:0,mc:0,mcDay:'',first:{},log:[]},(()=>{try{return JSON.parse(localStorage.getItem('tkm_shop')||'{}')}catch(e){return{}}})());
  const sv=()=>{try{localStorage.setItem('tkm_shop',JSON.stringify(SH))}catch(e){}};window.__SHOP=SH;
