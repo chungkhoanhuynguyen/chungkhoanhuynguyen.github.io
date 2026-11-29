@@ -1,0 +1,1 @@
+RV2911DG | 1:9 2:9 3:9 4:9 5:9 6:9 7:9 8:9 9:9 10:9 | đã soát V1 (NV1 30/11: 67s, -10,8 LUFS, QC ĐẠT văn phong; 17 khung sạch, số khớp nguồn; Gemini 'chữ đè 0:24' là chuyển thẻ; cảnh báo đứng hình 85% giống các reel thẻ số đã đạt)
