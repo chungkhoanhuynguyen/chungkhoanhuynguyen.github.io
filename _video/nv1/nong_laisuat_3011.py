@@ -42,7 +42,7 @@ S = [
            "Agribank vừa cập nhật biểu lãi suất mới, báo chí đưa tin từ tối hai mươi tám tháng mười một. Gửi online kỳ hạn sáu đến mười một tháng, lãi từ sáu phẩy sáu phần trăm mỗi năm còn ba phẩy năm phần trăm, gần như chia đôi. "
            "Sáng nay chú Bình, lái xe đã nghỉ hưu ở Nam Định, nhận tin nhắn của con gái: bố ơi, lãi mới còn khoảng một nửa thôi.")),
  dict(k='bignum', anh=TP, cap=('6,6% CÒN 3,5%', 'LÃI TÍNH CHO CẢ NĂM'), cols=CR, value=3.5, fmt='{:,.1f}', unit='%', top='LÃI ONLINE 6 ĐẾN 11 THÁNG, AGRIBANK', sub='Trước đó 6,6% mỗi năm (Kenh14, Znews 29/11/2026)', col=RED,
-      say=("Ba phẩy năm phần trăm. Giảm ba phẩy một điểm phần trăm nghĩa là trừ thẳng vào con số lãi: sáu phẩy sáu trừ ba phẩy một, còn ba phẩy năm. Con số này là lãi tính cho cả năm, gửi sáu tháng thì nhận khoảng một nửa số đó. "
+      say=("Lãi mới chỉ còn ba phẩy năm phần trăm. Giảm ba phẩy một điểm phần trăm nghĩa là trừ thẳng vào con số lãi: sáu phẩy sáu trừ ba phẩy một, còn ba phẩy năm. Con số này là lãi tính cho cả năm, gửi sáu tháng thì nhận khoảng một nửa số đó. "
            "Vì sao lãi giảm nhanh như vậy, ai được lợi, và cuốn sổ của chú Bình nên đi đâu?")),
  # ---------------- CHƯƠNG 1 ----------------
  dict(k='giay', ch='Chương 1 – Biểu lãi mới nói gì?', cap=('BIỂU LÃI ONLINE MỚI', 'KỲ HẠN NÀO CŨNG GIẢM'), cols=CR, moc=True, giay=dict(tieu_de='LÃI ONLINE AGRIBANK, CŨ VÀ MỚI', so='Theo Kenh14 và Znews, 29/11/2026', dau='ĐÃ ĐỌC', dieu=[
@@ -74,12 +74,12 @@ S = [
         ('me', 'Lãi gửi giảm thế, người vay chắc mừng lắm nhỉ?'),
         ('Anh Quân (con rể)', 'Hơn 20 nơi cho vay có gói ưu đãi giảm lãi, kèm điều kiện'),
         ('Anh Quân (con rể)', 'Tháng 10, 12 trên 21 ngân hàng lãi vay bình quân còn tăng')]),
-      say=("Chú hỏi con rể, anh Quân, đang trả góp căn hộ: người vay chắc mừng lắm? Anh Quân trả lời: cũng có hơn hai mươi ngân hàng và công ty cho vay công bố gói ưu đãi, giảm lãi khá nhiều, nhưng kèm điều kiện. Còn tính chung thì chỉ giảm chút ít. "
+      say=("Chú hỏi con rể, anh Quân, đang trả góp căn hộ: người vay chắc mừng lắm? Anh Quân trả lời: cũng có hơn hai mươi ngân hàng và công ty cho vay công bố gói ưu đãi, giảm lãi khá nhiều, nhưng kèm điều kiện. "
            "Còn tính bình quân mọi khoản vay, tháng mười, mười hai trong hai mươi mốt ngân hàng lại có lãi vay tăng. Vay mới thì rẻ hơn chút, người đang vay như anh Quân thì gần như chưa được giảm. Người gửi thấy lãi giảm ngay, người vay thì phải chờ.")),
  # ---------------- CHƯƠNG 3 ----------------
  dict(k='bignum', ch='Chương 3 – Lãi thật đang âm?', anh=BT, short=True, cap=('LÃI GỬI 3,5%', 'GIÁ CẢ TĂNG KHOẢNG 5%'), cols=CR, moc=True, value=5.09, fmt='{:,.2f}', unit='%', top='GIÁ CẢ THÁNG 10/2026 SO VỚI CÙNG KỲ', sub='Chỉ số giá tiêu dùng, Cục Thống kê (Nhân Dân 3/11/2026)', col=RED,
       say=("Còn một con số chú Bình chưa để ý. Theo Cục Thống kê, giá cả tháng mười cao hơn cùng kỳ năm ngoái khoảng năm phần trăm. "
-           "Lãi thật là lãi gửi trừ đi phần giá cả tăng. Nếu giá cả cứ tăng khoảng năm phần trăm như vậy, gửi ba phẩy năm phần trăm thì lãi thật xấp xỉ âm một phẩy năm. Tiền trong sổ vẫn tăng về con số, nhưng mua được ít hàng hơn.")),
+           "Lãi thật là lãi gửi trừ đi phần giá cả tăng. Nếu giá cả cứ tăng khoảng năm phần trăm như vậy, gửi ba phẩy năm phần trăm thì lãi thật xấp xỉ âm một phẩy năm điểm phần trăm. Tiền trong sổ vẫn tăng về con số, nhưng mua được ít hàng hơn.")),
  dict(k='bars', anh=TP, cap=('CÙNG KỲ 12 THÁNG', 'NƠI 5,4%, NƠI 7,1%'), cols=CC, moc=True,
       bars=[('Agribank 12 tháng', 5.4, GOLD, '5,4%'), ('Giá cả tăng', 5.09, RED, '5,09%'), ('Tốt nhất 12 tháng', 7.1, GREEN, '7,1%')],
       say=("So cùng kỳ hạn mười hai tháng cho công bằng. Agribank năm phẩy bốn phần trăm, vừa nhỉnh hơn mức giá cả tăng. "
@@ -130,7 +130,7 @@ S = [
  # ---------------- CHƯƠNG 6 ----------------
  dict(k='checklist', ch='Chương 6 – Phép thử cho cuốn sổ', anh=HN, cap=('PHÉP THỬ', 'LÃI CỦA ANH CHỊ TRỪ 5%'), cols=CC, moc=True,
       items=[('Ra số âm: tiền đang mất sức mua', RED), ('Từ 0 đến 2,5 điểm: giữ được sức mua', GREEN), ('Trên 2,5 điểm: đọc kỹ điều kiện', GOLD), ('Sổ nào đáo hạn trong 30 ngày?', GOLD)],
-      say=("Em gợi ý một phép thử tự soi. Lấy lãi suất cuốn sổ của anh chị, trừ đi khoảng năm phần trăm giá cả tăng. Ví dụ sổ năm phẩy bốn phần trăm, trừ năm còn dương một chút. Nếu ra số âm, tiền đang mất sức mua. "
+      say=("Em gợi ý một phép thử tự soi. Lấy lãi suất cuốn sổ của anh chị, trừ đi khoảng năm phần trăm giá cả tăng. Ví dụ sổ năm phẩy bốn phần trăm, trừ năm phần trăm thì còn dương một chút. Nếu ra số âm, tiền đang mất sức mua. "
            "Nếu dương dưới hai phẩy năm điểm, tiền đang giữ được sức mua. Nếu cao hơn nữa, nhiều khả năng là mức ưu đãi, hãy đọc kỹ điều kiện. Đây là mốc tự soi, không phải lời khuyên.")),
  dict(k='checklist', anh=TP, cap=('3 ĐIỀU THEO DÕI TỚI TẾT', 'CHUNGKHOANHUYNGUYEN.COM'), cols=CC, moc=True,
       items=[('Các ngân hàng khác có giảm theo?', GOLD), ('Giá cả tháng 11 tăng bao nhiêu?', GOLD), ('Lãi vay có giảm thật?', RED)],
@@ -147,7 +147,7 @@ S = [
 ]
 import ql_post; S = ql_post.tach(S, max_tu=50, anh_mac_dinh='Ho Chi Minh City skyline night')
 for c in S: c['say'] = lib.doc(c['say'])
-TIEU = 'Lãi Suất Tiết Kiệm Giảm Mạnh: Agribank 6 Tháng 6,6% Còn 3,5%, Gửi 500 Triệu Hụt Gần 8 Triệu?'
+TIEU = 'Lãi Suất Tiết Kiệm Giảm Mạnh: Gửi 500 Triệu Hụt Gần 8 Triệu?'
 MT = ("NÓNG: Agribank vừa giảm mạnh lãi suất tiết kiệm online – kỳ hạn 6–11 tháng từ 6,6%/năm còn 3,5%/năm (giảm 3,1 điểm), giữa làn sóng hạ lãi. "
       "Vì sao lãi giảm khi NHNN bơm ròng hơn 97.000 tỷ, vì sao người gửi thiệt ngay mà người vay chưa chắc được, lãi thật đang âm ra sao, mức 9% kèm điều kiện gì, lần trước năm 2023 người gửi đã làm gì, và phép thử cho cuốn sổ của anh chị.\n\n"
       "Nguồn số liệu:\n"
