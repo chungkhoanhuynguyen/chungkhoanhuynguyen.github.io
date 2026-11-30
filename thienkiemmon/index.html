@@ -8660,7 +8660,7 @@ try{(function(){if(/nopkfx/.test(location.search))return;const TC=[0x9fd8ff,0x9f
 /* ===== BIỂN MÂY MÉP THẾ GIỚI (30/11): ngoài mép đất trước là mặt biển xanh tối trống trơn — giờ phủ biển mây trôi mềm (mây cuộn, sáng theo ngày đêm, mờ dần ra xa), mép đất tự dò theo địa hình nên không phủ sông hồ trong đất liền. 1 lần vẽ. Tắt: ?nosea2 ===== */
 try{(function(){if(/nosea2/.test(location.search))return;
  const build=()=>{if(typeof H!=='function'||!window.__SC)return setTimeout(build,2000);const ND=72,ED=new Float32Array(ND);
-  for(let k=0;k<ND;k++){const a=k/ND*6.2832,cx=Math.cos(a),cz=Math.sin(a);let r=60,low=0,e=0;for(;r<6000;r+=20){let h=0;try{h=H(cx*r,cz*r)}catch(_){h=-9}if(h<-1.2){if(++low>=5){e=r-80;break}}else low=0}ED[k]=e||6000}
+  for(let k=0;k<ND;k++){const a=k/ND*6.2832,cx=Math.cos(a),cz=Math.sin(a);let r=60,low=0,e=0;for(;r<6000;r+=20){let h=0;try{h=H(cx*r,cz*r)}catch(_){h=-9}if(h<-1.2){if(++low>=18){e=r-18*20+20;break}}else low=0}/* 30/11 tối: trước 5 điểm thấp liền (100 m) là coi như biển → hồ/thung lũng trong đất bị phủ mây trắng cả bãi train; giờ phải thấp liền 360 m */ED[k]=e||6000}
   const N=110,S=9000,g=new T.PlaneGeometry(S,S,N,N);g.rotateX(-Math.PI/2);const p=g.attributes.position,al=new Float32Array(p.count);
   for(let i=0;i<p.count;i++){const x=p.getX(i),z=p.getZ(i),d=Math.hypot(x,z);let a=Math.atan2(z,x);if(a<0)a+=6.2832;const f=a/6.2832*ND,i0=Math.floor(f)%ND,i1=(i0+1)%ND,e=ED[i0]+(ED[i1]-ED[i0])*(f-Math.floor(f));al[i]=Math.min(1,Math.max(0,(d-e)/180))}
   g.setAttribute('al',new T.BufferAttribute(al,1));
@@ -8671,7 +8671,7 @@ try{(function(){if(/nosea2/.test(location.search))return;
   const me=new T.Mesh(g,m);me.position.y=.6;me.renderOrder=-1;me.frustumCulled=false;me.userData.noBake=1;me.userData.nomerge=1;me.userData.keepTex=1;__SC.add(me);
   /* lớp mây thứ 2 cao hơn, thưa, trôi ngược — tạo chiều sâu */
   const m2=m.clone();m2.uniforms=Object.assign(T.UniformsUtils.clone(T.UniformsLib.fog),{t:U.t,day:U.day,sky:U.sky});m2.fragmentShader=m.fragmentShader.replace('float a=vA*mix(.72,.97,d);','float a=vA*smoothstep(.55,.85,d)*.55;').replace('vec2 p=vW.xz*.0045;','vec2 p=vW.xz*.0028+vec2(40.,13.);');
-  const me2=new T.Mesh(g,m2);me2.position.y=14;me2.renderOrder=-1;me2.frustumCulled=false;me2.userData.noBake=1;me2.userData.nomerge=1;__SC.add(me2);
+  const me2=new T.Mesh(g,m2);me2.position.y=3;me2.renderOrder=-1;me2.frustumCulled=false;me2.userData.noBake=1;me2.userData.nomerge=1;__SC.add(me2);
   window.__sea2={me,me2,ED};
   /* thác đổ từ mép đất xuống biển mây: 10 dải gộp 1 lần vẽ + sương chân thác */
   try{const gs=[];const mists=[];for(let k=0;k<ND;k+=4){const e=ED[k];if(e>=5900)continue;const a=k/ND*6.2832,cx=Math.cos(a),cz=Math.sin(a);let r=e-40,top=0;for(let q=0;q<6;q++){const h=H(cx*r,cz*r);if(h>2){top=h;break}r-=25}if(top<3)continue;const w=26+top*.4,hh=top+30;const pg=new T.PlaneGeometry(w,hh,1,1);pg.translate(0,-hh/2+top,0);pg.rotateY(-a+Math.PI/2);pg.translate(cx*(r+6),0,cz*(r+6));gs.push(pg);mists.push([cx*(r+14),cz*(r+14),w])}
