@@ -96,7 +96,7 @@ var TKACCT = (function () {
     document.head.appendChild(st);
   }
   var LMUS = null;
-  function lmusStart() { try { if (!LMUS) { LMUS = new Audio('audio/login.mp3?v=3011'); LMUS.loop = true; LMUS.volume = 0.55; } if (LMUS.paused && !LMUS._stop) LMUS.play().catch(function () { }); } catch (e) { } }
+  function lmusStart() { try { if (!LMUS) { LMUS = new Audio('audio/login.mp3?v=3012'); LMUS.loop = true; LMUS.volume = 0.55; } if (LMUS.paused && !LMUS._stop) LMUS.play().catch(function () { }); } catch (e) { } }
   window.tkLoginMusStop = function () { if (!LMUS) { LMUS = { _stop: 1 }; return; } LMUS._stop = 1; var a = LMUS; if (!a.pause) return; var t = setInterval(function () { a.volume = Math.max(0, a.volume - 0.05); if (a.volume <= 0.01) { clearInterval(t); a.pause(); } }, 120); };
   (function () { var f = function () { if (document.getElementById('acctov') || (document.getElementById('load') && document.getElementById('load').style.display !== 'none') || document.querySelector('#cgo')) lmusStart(); document.removeEventListener('pointerdown', f, true); document.removeEventListener('keydown', f, true); }; document.addEventListener('pointerdown', f, true); document.addEventListener('keydown', f, true); setTimeout(lmusStart, 300); })();
   var SRV = [['Thanh Long', 'Đông nghịt', 'r'], ['Bạch Hổ', 'Rất đông', 'r'], ['Chu Tước', 'Rất đông', 'r'], ['Huyền Vũ', 'Đông', 'o']];
