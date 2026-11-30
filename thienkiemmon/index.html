@@ -8140,7 +8140,7 @@ try{(function(){let last=0;
    P.dest=null;hero.face=Math.atan2(dx,dz);const now=performance.now();if(now-last>550){last=now;let used=false;for(const x of skillsUnlocked()){const k=x[0];if(P.cds[k]>0||hero.mp<30)continue;useSkill(k);used=true;break}if(!used)useSkill('A')}}}catch(e){}},300)})()}catch(e){console.warn('autobc',e)}
 /* ===== MẠNG QUẢNG CÁO (30/11): CrazyGames SDK v3 khi chạy trên CrazyGames; Google H5 Games Ads trên trang riêng khi đã có mã AdSense ===== */
 try{(function(){
- const ADS_CLIENT='';/* ← dán mã AdSense dạng ca-pub-xxxxxxxxxxxxxxxx khi Google duyệt */
+ const ADS_CLIENT='ca-pub-1473458130993450';/* ← dán mã AdSense dạng ca-pub-xxxxxxxxxxxxxxxx khi Google duyệt */
  const onCG=/crazygames/.test(location.hostname)||/[?&]cg\b/.test(location.search)||/crazygames/.test(document.referrer||'');
  const sc=(src,a)=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.async=true;if(a)for(const k in a)s.setAttribute(k,a[k]);s.onload=ok;s.onerror=no;document.head.appendChild(s)});
  if(onCG){sc('https://sdk.crazygames.com/crazygames-sdk-v3.js').then(async()=>{try{await window.CrazyGames.SDK.init();window.__CG=1;const g=CrazyGames.SDK.game;let on=false;setInterval(()=>{try{const play=!document.hidden&&typeof hero!=='undefined'&&hero&&!(typeof creating!=='undefined'&&creating);if(play!==on){on=play;on?g.gameplayStart():g.gameplayStop()}}catch(e){}},2000)}catch(e){console.warn('cg',e)}}).catch(()=>{});return}
