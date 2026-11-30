@@ -1,0 +1,222 @@
+{
+ "1": {
+  "t": "pk",
+  "a": [
+   "trang",
+   "dienthoai",
+   "worried"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "worried"
+  ],
+  "label": "21:40 · TÁM GIÂY SAU",
+  "cap": [
+   "CUỘC GỌI TẮT SAU 8 GIÂY",
+   "\"EM NHẮN SỐ TÀI KHOẢN\""
+  ],
+  "nguoc": true
+ },
+ "4": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "chitay",
+   "smile"
+  ],
+  "label": "HUY NGUYỄN · VĂN PHÒNG",
+  "cap": [
+   "CUỐI PHIM: 1 CÂU HỎI",
+   "5 PHÚT LÀ ĐẶT XONG"
+  ]
+ },
+ "14": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "noi",
+   "worried"
+  ],
+  "label": "HUY NGUYỄN · VĂN PHÒNG",
+  "cap": [
+   "TRANG LÀ HƯ CẤU",
+   "KỊCH BẢN THÌ CÓ THẬT"
+  ],
+  "nguoc": true
+ },
+ "19": {
+  "t": "pk",
+  "a": [
+   "trang",
+   "dienthoai",
+   "worried"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "worried"
+  ],
+  "label": "TỐI THỨ HAI · NHÀ TRANG VÀ HÙNG",
+  "cap": [
+   "QUEN ĐIỆN THOẠI",
+   "CHƯA CHẮC QUEN NGHI NGỜ"
+  ]
+ },
+ "22": {
+  "t": "pk",
+  "a": [
+   "trang",
+   "dienthoai",
+   "worried"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "worried"
+  ],
+  "label": "21:47 · NHÀ TRANG VÀ HÙNG",
+  "cap": [
+   "HỒNG KÔNG: 15 LẦN CHUYỂN",
+   "TRANG VẪN CHƯA BẤM"
+  ],
+  "nguoc": true
+ },
+ "23": {
+  "t": "pk",
+  "a": [
+   "trang",
+   "noi",
+   "worried"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "worried"
+  ],
+  "label": "TRANG NHỚ LẠI · NĂM 2020",
+  "cap": [
+   "\"NĂM 2020 BỐ CŨNG",
+   "BỊ CÔNG AN GIẢ GỌI\""
+  ]
+ },
+ "24": {
+  "t": "pk",
+  "a": [
+   "trang",
+   "noi",
+   "relief"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "worried"
+  ],
+  "label": "TRANG NHỚ LẠI · NĂM 2020",
+  "cap": [
+   "KHÔNG CÓ",
+   "VỤ ÁN NÀO CẢ"
+  ]
+ },
+ "26": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "noi",
+   "worried"
+  ],
+  "label": "HUY NGUYỄN · VĂN PHÒNG",
+  "cap": [
+   "2023: \"CON ĐANG CẤP CỨU\"",
+   "CHUYỂN 200 TRIỆU"
+  ]
+ },
+ "30": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "chitay",
+   "smile"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "worried"
+  ],
+  "label": "SÁNG THỨ BA · VĂN PHÒNG",
+  "cap": [
+   "CHI TIẾT 1",
+   "CUỘC GỌI CHỈ 8 GIÂY"
+  ],
+  "nguoc": true
+ },
+ "31": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "noi",
+   "smile"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "worried"
+  ],
+  "label": "SÁNG THỨ BA · VĂN PHÒNG",
+  "cap": [
+   "GỌI RẤT NGẮN, ÍT BIỂU CẢM",
+   "LÀ DẤU HIỆU CẦN NGHI"
+  ]
+ },
+ "33": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "chitay",
+   "smile"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "relief"
+  ],
+  "label": "SÁNG THỨ BA · VĂN PHÒNG",
+  "cap": [
+   "CHI TIẾT 3: Ở NHÀ",
+   "TÚ GỌI LÀ \"CHỊ HAI\""
+  ],
+  "nguoc": true
+ },
+ "39": {
+  "t": "pk",
+  "a": [
+   "trang",
+   "noi",
+   "smile"
+  ],
+  "b": [
+   "hung",
+   "dienthoai",
+   "smile"
+  ],
+  "label": "PHÉP THỬ · NHÀ MÌNH",
+  "cap": [
+   "CHƯA CÓ CÂU MẬT KHẨU?",
+   "TỐI NAY ĐẶT, 5 PHÚT"
+  ]
+ },
+ "42": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "chitay",
+   "smile"
+  ],
+  "label": "HUY NGUYỄN · VĂN PHÒNG",
+  "cap": [
+   "CÒN PHÂN VÂN?",
+   "NHẮN ZALO, EM XEM CÙNG"
+  ],
+  "nguoc": true
+ }
+}

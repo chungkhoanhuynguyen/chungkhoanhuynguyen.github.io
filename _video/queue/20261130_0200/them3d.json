@@ -1,0 +1,239 @@
+{
+ "3": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "chitay",
+   "smile"
+  ],
+  "label": "HUY NGUYỄN · VĂN PHÒNG",
+  "cap": [
+   "CUỐI PHIM: 1 PHÉP THỬ",
+   "NHÀ MÌNH THEO KỊP CHƯA?"
+  ]
+ },
+ "5": {
+  "t": "cf",
+  "a": [
+   "cuong",
+   "noi",
+   "worried"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "grin"
+  ],
+  "label": "SÁNG THỨ HAI · QUÁN NƯỚC",
+  "cap": [
+   "\"VƯỢT THÌ SAO",
+   "LƯƠNG NHÀ ANH VẪN THẾ?\""
+  ],
+  "nguoc": true
+ },
+ "9": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "chitay",
+   "smile"
+  ],
+  "label": "HUY NGUYỄN · VĂN PHÒNG",
+  "cap": [
+   "QUÝ 3 TĂNG NHANH GẤP 3,4",
+   "KHOẢNG CÁCH ĐANG HẸP LẠI"
+  ]
+ },
+ "11": {
+  "t": "cf",
+  "a": [
+   "cuong",
+   "noi",
+   "worried"
+  ],
+  "b": [
+   "hung",
+   "dienthoai",
+   "grin"
+  ],
+  "label": "QUÁN NƯỚC · HÙNG ĐỌC TIN",
+  "cap": [
+   "NIKKEI: CÓ THỂ NĂM NAY",
+   "CHƯA AI CHẮC"
+  ]
+ },
+ "17": {
+  "t": "cf",
+  "a": [
+   "cuong",
+   "noi",
+   "worried"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "worried"
+  ],
+  "label": "QUÁN NƯỚC · CƯỜNG TÍNH LƯƠNG",
+  "cap": [
+   "MỘT NGƯỜI LÀM",
+   "KHÓ ĐỦ CHO CẢ NHÀ"
+  ],
+  "nguoc": true
+ },
+ "20": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "noi",
+   "worried"
+  ],
+  "label": "HUY NGUYỄN · VĂN PHÒNG",
+  "cap": [
+   "100 NGƯỜI THÁI: 16 NGƯỜI",
+   "TỪ 65 TUỔI TRỞ LÊN"
+  ]
+ },
+ "22": {
+  "t": "cf",
+  "a": [
+   "cuong",
+   "dienthoai",
+   "worried"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "worried"
+  ],
+  "label": "CƯỜNG GỌI BÁC TƯ",
+  "cap": [
+   "\"RỒI NĂM 1997",
+   "THÌ SẬP\""
+  ]
+ },
+ "24": {
+  "t": "cf",
+  "a": [
+   "cuong",
+   "dienthoai",
+   "worried"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "worried"
+  ],
+  "label": "CƯỜNG GỌI BÁC TƯ",
+  "cap": [
+   "TÍNH BẰNG ĐÔ LA",
+   "MẤT GẦN 40% TRONG 2 NĂM"
+  ],
+  "nguoc": true
+ },
+ "29": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "chitay",
+   "smile"
+  ],
+  "b": [
+   "cuong",
+   "noi",
+   "worried"
+  ],
+  "label": "CHIỀU THỨ HAI · VĂN PHÒNG",
+  "cap": [
+   "CẢ NĂM NAY, THEO IMF",
+   "VẪN KÉM KHOẢNG 57 TỶ ĐÔ"
+  ]
+ },
+ "31": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "chitay",
+   "smile"
+  ],
+  "b": [
+   "cuong",
+   "noi",
+   "worried"
+  ],
+  "label": "CHIỀU THỨ HAI · VĂN PHÒNG",
+  "cap": [
+   "NGƯỜI THÁI 8.057 ĐÔ",
+   "NGƯỜI VIỆT 5.066 ĐÔ"
+  ],
+  "nguoc": true
+ },
+ "33": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "noi",
+   "smile"
+  ],
+  "b": [
+   "cuong",
+   "noi",
+   "worried"
+  ],
+  "label": "CHIỀU THỨ HAI · VĂN PHÒNG",
+  "cap": [
+   "LÃI VỀ NHÀ ĐẦU TƯ",
+   "NGƯỜI LÀM NHẬN TIỀN CÔNG"
+  ]
+ },
+ "38": {
+  "t": "cf",
+  "a": [
+   "cuong",
+   "noi",
+   "worried"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "smile"
+  ],
+  "label": "PHÉP THỬ · NHÀ MÌNH",
+  "cap": [
+   "TĂNG DƯỚI 5% HOẶC GIẢM",
+   "NGHĨ ĐẾN CON ĐƯỜNG 1"
+  ],
+  "nguoc": true
+ },
+ "41": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "chitay",
+   "smile"
+  ],
+  "label": "HUY NGUYỄN · VĂN PHÒNG",
+  "cap": [
+   "EM TÍNH CÙNG",
+   "ANH CHỊ TỰ QUYẾT"
+  ]
+ },
+ "21": {
+  "t": "cf",
+  "a": [
+   "cuong",
+   "dienthoai",
+   "worried"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "worried"
+  ],
+  "label": "CƯỜNG GỌI BÁC TƯ",
+  "cap": [
+   "\"CUỐI THẬP NIÊN 80",
+   "THÁI LAN TĂNG 2 CON SỐ\""
+  ]
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "4": {
+  "t": "pk",
+  "a": [
+   "trang",
+   "noi",
+   "worried"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "grin"
+  ],
+  "label": "TỐI THỨ HAI · NHÀ TRANG VÀ HÙNG",
+  "cap": [
+   "\"VAY 4,5 TỶ",
+   "RỒI GIÁ CỨ LÊN LÀ ỔN\""
+  ],
+  "nguoc": true
+ },
+ "10": {
+  "t": "pk",
+  "a": [
+   "trang",
+   "noi",
+   "worried"
+  ],
+  "b": [
+   "hung",
+   "dienthoai",
+   "grin"
+  ],
+  "label": "HÙNG ĐỌC TIN GIÁ NHÀ",
+  "cap": [
+   "HÙNG TIN RẰNG",
+   "GIÁ CÒN LÊN"
+  ]
+ },
+ "18": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "noi",
+   "worried"
+  ],
+  "label": "HUY NGUYỄN · VĂN PHÒNG",
+  "cap": [
+   "NHÀ MẤT GIÁ, LƯƠNG ĐỨNG",
+   "NỢ THÌ VẪN NGUYÊN"
+  ],
+  "nguoc": true
+ },
+ "25": {
+  "t": "pk",
+  "a": [
+   "trang",
+   "dienthoai",
+   "smile"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "worried"
+  ],
+  "label": "MẸ HÙNG GỌI LÊN",
+  "cap": [
+   "\"BAO GIỜ NHÀ MÌNH",
+   "CÓ ĐỨA THỨ HAI?\""
+  ]
+ },
+ "29": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "chitay",
+   "smile"
+  ],
+  "label": "HUY NGUYỄN · VĂN PHÒNG",
+  "cap": [
+   "KHÁC NHẬT KHÔNG CÓ NGHĨA",
+   "GIÁ NHÀ CHỈ CÓ LÊN"
+  ],
+  "nguoc": true
+ },
+ "32": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "noi",
+   "worried"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "worried"
+  ],
+  "label": "SÁNG THỨ BA · VĂN PHÒNG",
+  "cap": [
+   "ÔNG TANAKA TRẢ NỢ",
+   "GẦN HẾT ĐỜI"
+  ]
+ },
+ "33": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "chitay",
+   "smile"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "worried"
+  ],
+  "label": "SÁNG THỨ BA · VĂN PHÒNG",
+  "cap": [
+   "GIÁ ĐỨNG YÊN 10 NĂM",
+   "NGƯỜI VAY NẶNG ĐÃ MỆT"
+  ],
+  "nguoc": true
+ },
+ "35": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "chitay",
+   "smile"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "relief"
+  ],
+  "label": "SÁNG THỨ BA · VĂN PHÒNG",
+  "cap": [
+   "VAY NẶNG CHỜ GIÁ LÊN",
+   "LÀ ĐẶT CƯỢC"
+  ]
+ },
+ "38": {
+  "t": "pk",
+  "a": [
+   "trang",
+   "dienthoai",
+   "relief"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "smile"
+  ],
+  "label": "TỐI ẤY · NHÀ TRANG VÀ HÙNG",
+  "cap": [
+   "\"MÌNH MUA CHỖ Ở",
+   "KHÔNG MUA ĐỂ CHỜ GIÁ\""
+  ],
+  "nguoc": true
+ },
+ "40": {
+  "t": "pk",
+  "a": [
+   "trang",
+   "noi",
+   "smile"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "worried"
+  ],
+  "label": "PHÉP THỬ · NHÀ TRANG",
+  "cap": [
+   "CĂN MỚI 12 NĂM THU NHẬP",
+   "CĂN CŨ KHOẢNG 8 NĂM"
+  ]
+ },
+ "41": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "chitay",
+   "smile"
+  ],
+  "label": "HUY NGUYỄN · VĂN PHÒNG",
+  "cap": [
+   "MỐC EM TỰ ĐẶT",
+   "ANH CHỊ TỰ ĐIỀU CHỈNH"
+  ],
+  "nguoc": true
+ },
+ "44": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "noi",
+   "smile"
+  ],
+  "label": "HUY NGUYỄN · VĂN PHÒNG",
+  "cap": [
+   "KHÔNG KHUYẾN NGHỊ",
+   "ANH CHỊ TỰ QUYẾT"
+  ]
+ },
+ "24": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "noi",
+   "worried"
+  ],
+  "label": "HUY NGUYỄN · VĂN PHÒNG",
+  "cap": [
+   "DÂN SỐ VÀNG DỰ BÁO",
+   "KẾT THÚC KHOẢNG 2036"
+  ]
+ },
+ "27": {
+  "t": "vp",
+  "a": [
+   "huy",
+   "chitay",
+   "smile"
+  ],
+  "b": [
+   "hung",
+   "noi",
+   "worried"
+  ],
+  "label": "SÁNG THỨ BA · VĂN PHÒNG",
+  "cap": [
+   "VIỆT NAM TĂNG HƠN 8%",
+   "CÒN 10 NĂM DÂN SỐ VÀNG"
+  ],
+  "nguoc": true
+ }
+}
