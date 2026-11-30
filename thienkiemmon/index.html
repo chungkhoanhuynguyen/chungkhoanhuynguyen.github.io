@@ -978,7 +978,7 @@ function snz(t,dur,type,f0,f1,peak,a=.01,q=1){const s=AC.createBufferSource();s.
 function stn(t,dur,type,f0,f1,peak,a=.005){const o=AC.createOscillator();o.type=type;o.frequency.setValueAtTime(f0,t);o.frequency.exponentialRampToValueAtTime(f1,t+dur);const g=AC.createGain();env(g,t,a,peak,dur);o.connect(g);g.connect(AM);o.start(t);o.stop(t+a+dur+.05);return o}
 
 /* ---------- nhạc nền & âm thanh môi trường (tự soạn, xuất file trong audio/) ---------- */
-function loadBuf(n){if(MUS.buf[n])return MUS.buf[n];return MUS.buf[n]=fetch('audio/'+n+'.mp3?v=2811m').then(r=>r.arrayBuffer()).then(b=>new Promise((ok,no)=>AC.decodeAudioData(b,ok,no))).catch(()=>null)}
+function loadBuf(n){if(MUS.buf[n])return MUS.buf[n];return MUS.buf[n]=fetch('audio/'+n+'.mp3?v=3011').then(r=>r.arrayBuffer()).then(b=>new Promise((ok,no)=>AC.decodeAudioData(b,ok,no))).catch(()=>null)}
 function playLoop(n,gainV,fade){const o={g:AC.createGain(),src:null,n};o.g.gain.value=0;o.g.connect(MUS.bus);loadBuf(n).then(b=>{if(!b||o.dead)return;const sN=AC.createBufferSource();sN.buffer=b;sN.loop=true;sN.connect(o.g);sN.start();o.src=sN;o.g.gain.setTargetAtTime(gainV,AC.currentTime,fade)});return o}
 function stopLoop(o,fade){if(!o)return;o.dead=1;o.g.gain.setTargetAtTime(0,AC.currentTime,fade);setTimeout(()=>{try{o.src&&o.src.stop();o.g.disconnect()}catch(e){}},fade*6000)}
 function updAudio(dt){if(!AC||creating)return;MUS.t-=dt;MUS.hold-=dt;const hp=heroPos();
