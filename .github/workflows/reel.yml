@@ -8,10 +8,10 @@ on:
       batch: {description: "Tên lô", required: true}
 permissions:
   contents: write
-# Đẩy nhiều bản liên tiếp: chỉ bản mới nhất được dựng, tránh bản cũ xong sau đè lên Release
+# NV1 1/12: mỗi commit 1 nhóm riêng, KHÔNG huỷ lẫn nhau (lô 1614 bị huỷ 3 lần vì commit sau 36s)
 concurrency:
-  group: reel-${{ github.ref }}
-  cancel-in-progress: true
+  group: reel-${{ github.sha }}
+  cancel-in-progress: false
 jobs:
   plan:
     runs-on: ubuntu-latest
