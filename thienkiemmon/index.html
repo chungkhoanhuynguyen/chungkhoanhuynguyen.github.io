@@ -7125,7 +7125,7 @@ try{(function(){if(/nogx|nogop/.test(location.search))return;const snap=new Weak
    use.forEach(o=>{done.add(o);o.visible=false;hid++});MG.push({one,use,s:use.map(psig)})});
   window.__gx=[made,hid]}catch(e){console.warn('gx',e)}}
  setTimeout(scan,9000);setTimeout(scan,18000);setInterval(scan,30000);
- setInterval(()=>{try{scene.updateMatrixWorld();check();const cp=camera.position,r=R();for(const g of MG){const s=g.one.geometry.boundingSphere;g.one.visible=Math.hypot(s.center.x-cp.x,s.center.z-cp.z)-s.radius<r}}catch(e){}},500);
+ setInterval(()=>{try{/* 30/11: bỏ updateMatrixWorld cả cảnh (25 ms/lần) — khung hình nào cũng tự cập nhật rồi */check();const cp=camera.position,r=R();for(const g of MG){const s=g.one.geometry.boundingSphere;g.one.visible=Math.hypot(s.center.x-cp.x,s.center.z-cp.z)-s.radius<r}}catch(e){}},500);
 })()}catch(e){}
 
 /* ===== ÁNH SÁNG ĐỒ RƠI + PHI KIẾM RỰC RỠ + PHÁP BẢO SÁNG (28/11): (1) cột sáng đồ rơi là dải sáng mềm luôn quay mặt về camera (trước 2 tấm chéo nhau trông như ống vuông mờ), chân cột có quầng sáng tỏa; (2) ngự kiếm: kiếm to gấp rưỡi, lưỡi rực sáng, vệt sáng dài kéo sau đuôi, gió lướt, bay nhanh x1.8; (3) pháp bảo lơ lửng có hào quang thở nhịp + hạt sáng xoay quanh ===== */
@@ -7169,7 +7169,7 @@ try{(function(){if(/noic/.test(location.search))return;let R=LITE?130:220;window
    for(let i=0;i<d.n;i++){M.fromArray(d.m,i*16);P.setFromMatrixPosition(M).applyMatrix4(o.matrixWorld);const dx=P.x-cp.x,dz=P.z-cp.z,dd=Math.hypot(dx,dz);if(dd>R)continue;if(dd>25&&(dx*F.x+dz*F.z)/dd<-.35)continue;
     for(let j=0;j<16;j++)a[k*16+j]=d.m[i*16+j];if(ca)for(let j=0;j<3;j++)ca[k*3+j]=d.c[i*3+j];k++}
    o.count=k;d.k=k;d.ck=k>0?a[12]+','+a[14]+','+a[(k-1)*16+12]:'';if(k===0){if(o.visible){o.visible=false;d.hid=1}}else if(d.hid){o.visible=true;d.hid=0}/* 29/11: hết bản sao trong tầm thì ẩn hẳn (count 0 vẫn tốn 1 lần vẽ) */o.instanceMatrix.needsUpdate=true;if(ca)o.instanceColor.needsUpdate=true})}catch(e){}}
- setInterval(tick,400);
+ setInterval(tick,650);
 })()}catch(e){}
 
 /* ===== NHIỆM VỤ TỰ ĐỘNG + DẪN ĐƯỜNG (28/11): bấm 1 lần là tự làm — chính tuyến (tự tới nơi, gặp NPC, diệt quái, hạ boss, sang bước sau), săn yêu thú và hằng ngày (tự ra bãi luyện, xong tự về thành, tắt tự luyện). Sứ Giả Thánh Địa ở quảng trường dẫn đường tới chi nhánh tông môn để bái sư. Nút Bí Cảnh / Chiến Trường: về thành, chạy tới sứ giả rồi mới vào ===== */
