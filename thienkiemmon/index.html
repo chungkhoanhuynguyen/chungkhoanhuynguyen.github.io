@@ -113,7 +113,7 @@ canvas#gl{display:block;position:fixed;inset:0;width:100%;height:100%}
 <script src="lib/ShaderPass.js"></script>
 <script src="lib/UnrealBloomPass.js"></script>
 <script src="lib/GLTFLoader.js"></script><script src="lib/meshopt_decoder.js"></script>
-<script src="lib/SkeletonUtils.js"></script><script src="lib/fflate.min.js"></script><script src="lib/FBXLoader.js"></script><script src="lib/KTX2Loader.js"></script><script src="acct.js?v=22"></script>
+<script src="lib/SkeletonUtils.js"></script><script src="lib/fflate.min.js"></script><script src="lib/FBXLoader.js"></script><script src="lib/KTX2Loader.js"></script><script src="acct.js?v=23"></script>
 <script>
 /* ===== TIẾNG ANH / TIẾNG VIỆT (29/11): chọn ngôn ngữ (máy không phải tiếng Việt tự vào tiếng Anh). Bộ dịch cụm từ chạy trên mọi chữ giao diện (bảng, nút, thông báo) — có bộ nhớ đệm, chữ không dấu bỏ qua ngay nên không tốn máy. Tên riêng (tông môn, NPC, chiêu) giữ âm Hán-Việt như game kiếm hiệp quốc tế. ?lang=en / ?lang=vi ===== */
 try{(function(){
@@ -984,7 +984,7 @@ function playLoop(n,gainV,fade){const o={g:AC.createGain(),src:null,n};o.g.gain.
 function stopLoop(o,fade){if(!o)return;o.dead=1;o.g.gain.setTargetAtTime(0,AC.currentTime,fade);setTimeout(()=>{try{o.src&&o.src.stop();o.g.disconnect()}catch(e){}},fade*6000)}
 function updAudio(dt){if(!AC||creating)return;MUS.t-=dt;MUS.hold-=dt;const hp=heroPos();
  if(MUS.t<=0){MUS.t=1;const fight=BC.in||ents.some(e=>!e.dead&&e.target===hero&&e.c.g.position.distanceTo(hp)<28);if(fight)MUS.hold=7;
-  /* 30/11 tối: ngoài bãi train không bật nhạc (chỉ gió, chim); nhạc đánh chỉ ở Chiến Trường */const want=BC.in?'battle':(inCity(hp)?'city':'none');if(want!==MUS.want){MUS.want=want;stopLoop(MUS.cur,1.2);MUS.cur=want==='none'?null:playLoop(want,want==='battle'?.55:.7,1.5)}
+  /* 30/11 tối: ngoài bãi train không bật nhạc (chỉ gió, chim); nhạc đánh chỉ ở Chiến Trường */const want=window.__ONCG?'none':BC.in?'battle':(inCity(hp)?'city':'none');/* 1/12: bản CrazyGames tắt nhạc nền tự làm */if(want!==MUS.want){MUS.want=want;stopLoop(MUS.cur,1.2);MUS.cur=want==='none'?null:playLoop(want,want==='battle'?.55:.7,1.5)}
   if(!MUS.amb.wind&&noiseBuf){const src=AC.createBufferSource();src.buffer=noiseBuf;src.loop=true;const f=AC.createBiquadFilter();f.type='lowpass';f.frequency.value=380;f.Q.value=.7;const g=AC.createGain();g.gain.value=0;src.connect(f);f.connect(g);g.connect(MUS.bus||AM);src.start();MUS.amb.wind={g,f}}
   if(MUS.amb.wind){const t=AC.currentTime,out=!inCity(hp)&&!BC.in,hi=Math.max(0,(hp.y-10)/60),gust=.5+.5*Math.sin(t*.23)*Math.sin(t*.61+1);MUS.amb.wind.g.gain.setTargetAtTime((out?.05+.1*gust:.015)+hi*.15+(P.fly?.12:0),t,1.2);MUS.amb.wind.f.frequency.setTargetAtTime(260+gust*420+hi*300,t,1.5)}
   if(!MUS.amb.water){MUS.amb.water=playLoop('water',0,1);MUS.amb.birds=playLoop('birds',0,1);MUS.amb.crowd=playLoop('crowd',0,1)}{const nc=typeof CIT!=='undefined'?CIT.filter(e=>e.c.g.visible&&e.c.g.position.distanceTo(hp)<40).length:0;MUS.amb.crowd.g.gain.setTargetAtTime(inCity(hp)&&!BC.in?Math.min(.9,.15+nc*.06):0,AC.currentTime,1.2)}
