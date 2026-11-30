@@ -16270,7 +16270,15 @@
 ],
 [
 "h2",
-"Tóm lại"
+"Kẻ gian giả giọng người thân thì sao?"
+],
+[
+"p",
+"Kiểu mới là gọi video giả mặt, giả giọng người thân để xin tiền gấp: AI chỉ cần khoảng 3 giây giọng nói để nhái. Ba dấu hiệu nhận ra và cách đặt câu mật khẩu cả nhà, em viết ở bài <a href=\"/f0/lua-dao-gia-giong-ai.html\">lừa đảo giả giọng bằng AI</a>."
+],
+[
+"h2",
+"Chứng khoán có phải lừa đảo không?"
 ],
 [
 "p",
@@ -16292,12 +16300,13 @@
 ]
 ],
 "rel": [
+"lua-dao-gia-giong-ai",
 "co-nen-dau-tu-chung-khoan-khong",
 "tai-khoan-chung-khoan-co-mat-tien-khong",
 "sai-lam-cua-f0",
 "cach-mo-tai-khoan-chung-khoan"
 ],
-"add": []
+"mod": "2026-11-30"
 },
 {
 "slug": "dau-tu-chung-khoan-cho-nguoi-di-lam",
@@ -25011,8 +25020,8 @@
 "Nhận ra mình đang ở giai đoạn nào chưa bao giờ dễ. Nhưng chỉ cần nhớ rằng giai đoạn cuồng nhiệt luôn cảm giác như an toàn nhất, bạn đã có lý do để kiểm tra lại mức đòn bẩy và tỷ trọng của mình."
 ],
 [
-"p",
-"Xem thêm <a href=\"/f0/tam-ly-fomo-va-hoang-loan.html\">tâm lý FOMO và hoảng loạn</a> và <a href=\"/f0/stop-loss-bao-nhieu-phan-tram.html\">cắt lỗ bao nhiêu phần trăm</a>. Nội dung chỉ mang tính giáo dục, không phải khuyến nghị mua bán."
+"h2",
+"Bong bóng gần đây ở đâu?"
 ],
 [
 "p",
@@ -25021,6 +25030,18 @@
 [
 "p",
 "Bài học gần nhất: cơn sốt đất đặc khu 2018 (Vân Đồn 7,2 → 23 triệu/m², Phú Quốc sau đó giảm 30–40%), so với đợt rao đất trước APEC 2027, ở bài <a href=\"/f0/apec-2027-phu-quoc-dat-co-sot-lai.html\">APEC 2027 Phú Quốc</a>."
+],
+[
+"h2",
+"Bong bóng nhà đất lớn nhất lịch sử ra sao?"
+],
+[
+"p",
+"Nhật Bản 1990: đất thương mại 6 thành phố lớn mất 87% từ đỉnh, chứng khoán chờ 34 năm mới về lại đỉnh 1989. Diễn biến, số liệu và phép so với giá nhà Hà Nội hiện nay ở bài <a href=\"/f0/bong-bong-bat-dong-san-nhat-ban.html\">bong bóng nhà đất Nhật 1990</a>."
+],
+[
+"p",
+"Xem thêm <a href=\"/f0/tam-ly-fomo-va-hoang-loan.html\">tâm lý FOMO và hoảng loạn</a> và <a href=\"/f0/stop-loss-bao-nhieu-phan-tram.html\">cắt lỗ bao nhiêu phần trăm</a>. Nội dung chỉ mang tính giáo dục, không phải khuyến nghị mua bán."
 ]
 ],
 "faq": [
@@ -25038,15 +25059,15 @@
 ]
 ],
 "rel": [
+"bong-bong-bat-dong-san-nhat-ban",
 "apec-2027-phu-quoc-dat-co-sot-lai",
 "xuat-khau-dien-tu-2026-bong-bong-ai",
 "tam-ly-fomo-va-hoang-loan",
 "stop-loss-bao-nhieu-phan-tram",
 "lai-kep-trong-dau-tu"
 ],
-"add": [],
 "grp": 5,
-"mod": "2026-11-24"
+"mod": "2026-11-30"
 },
 {
 "slug": "quy-tac-72-la-gi",
@@ -38312,7 +38333,7 @@
 "body": [
 [
 "p",
-"Năm 1988, kinh tế Thái Lan tăng <b>13,3%</b>, nhanh hơn cả Việt Nam bây giờ. Nhà máy Nhật đổ vào Bangkok giống như đang đổ vào Bắc Ninh, Bình Dương. Gần 40 năm sau, Thái Lan vẫn chưa thành nước giàu: năm 2026 Quỹ Tiền tệ Quốc tế (IMF) dự báo họ chỉ tăng <b>2,1%</b>, còn Việt Nam <b>8,4%</b>."
+"Năm 1988, kinh tế Thái Lan tăng <b>13,3%</b>, nhanh hơn cả Việt Nam bây giờ. Nhà máy Nhật đổ vào Bangkok giống như đang đổ vào Bắc Ninh, Bình Dương. Gần 40 năm sau, Thái Lan vẫn chưa thành nước giàu: năm 2026 Quỹ Tiền tệ Quốc tế (IMF) dự báo họ chỉ tăng 2,1%, còn Việt Nam 8,4%."
 ],
 [
 "p",
@@ -38328,7 +38349,28 @@
 ],
 [
 "p",
-"Ngân hàng Thế giới dùng thu nhập bình quân đầu người (GNI) để xếp hạng. Ngưỡng thành nước thu nhập cao hiện là <b>14.375 USD</b> một người mỗi năm. Năm 2025, Thái Lan khoảng <b>7.690 USD</b>, Việt Nam <b>4.970 USD</b> và vừa vào nhóm thu nhập trung bình cao (số Ngân hàng Thế giới, báo Tiền Phong tổng hợp 9/7/2026)."
+"Ngân hàng Thế giới xếp hạng các nước theo thu nhập bình quân đầu người (GNI), số năm 2025 do báo Tiền Phong tổng hợp ngày 9/7/2026:"
+],
+[
+"table",
+[
+[
+"GNI/người 2025",
+"USD"
+],
+[
+"Ngưỡng nước<br>thu nhập cao",
+"<b>14.375</b>"
+],
+[
+"Thái Lan",
+"7.690"
+],
+[
+"Việt Nam",
+"4.970<br>(trung bình cao)"
+]
+]
 ],
 [
 "p",
@@ -38355,12 +38397,11 @@
 "Hai cái bẫy nhỏ bên trong cái bẫy lớn"
 ],
 [
-"p",
-"<b>Nợ hộ gia đình.</b> Cuối năm 2025, nợ của các hộ gia đình Thái bằng <b>86,7% GDP</b>, khoảng 12,72 nghìn tỷ baht, phần tăng thêm chủ yếu là vay tiêu dùng cá nhân (SCB EIC, The Nation 15/4/2026). Vay để tiêu thì không sinh ra thu nhập để trả nợ."
-],
+"ul",
 [
-"p",
+"<b>Nợ hộ gia đình.</b> Cuối năm 2025, nợ của các hộ gia đình Thái bằng <b>86,7% GDP</b>, khoảng 12,72 nghìn tỷ baht, phần tăng thêm chủ yếu là vay tiêu dùng cá nhân (SCB EIC, The Nation 15/4/2026). Vay để tiêu thì không sinh ra thu nhập để trả nợ.",
 "<b>Già trước khi giàu.</b> Từ năm 2023, hơn 20% dân số Thái từ 60 tuổi trở lên, dự báo lên 28% vào năm 2033; gần một nửa người cao tuổi không có tiết kiệm (The Nation 28/9/2025). Người trẻ vừa trả nợ của mình, vừa nuôi cha mẹ."
+]
 ],
 [
 "p",
@@ -38406,12 +38447,19 @@
 ]
 ],
 [
-"p",
-"Ba điểm giống đến giật mình: tăng nhanh nhờ nhà máy nước ngoài, xuất khẩu là động cơ chính, và cửa sổ dân số vàng đang khép. Theo dự báo của Cục Thống kê và Quỹ Dân số Liên hợp quốc, năm 2024 Việt Nam có 14,2 triệu người từ 60 tuổi, sẽ thành nước dân số già năm 2034 và hết <a href=\"/f0/dan-so-vang-la-gi.html\">dân số vàng</a> khoảng năm 2036."
+"ul",
+[
+"<b>Ba điểm giống:</b> tăng nhanh nhờ nhà máy nước ngoài, xuất khẩu là động cơ chính, và cửa sổ dân số vàng đang khép.",
+"Theo dự báo của Cục Thống kê và Quỹ Dân số Liên hợp quốc, năm 2024 Việt Nam có 14,2 triệu người từ 60 tuổi, sẽ thành nước dân số già năm 2034 và hết <a href=\"/f0/dan-so-vang-la-gi.html\">dân số vàng</a> khoảng năm 2036."
+]
 ],
 [
 "p",
 "Điểm khác: Việt Nam còn khoảng 10 năm, và đang tăng nhanh (GDP 2025 +8,02%, quý 3/2026 +9,95% theo Tổng cục Thống kê). Mười năm đó dùng thế nào sẽ quyết định mình thành Hàn Quốc hay thành Thái Lan thứ hai."
+],
+[
+"p",
+"Quy mô kinh tế thì Việt Nam đang đuổi rất sát: quý 3/2026 tăng 9,95% so với 2,9% của Thái Lan, IMF dự báo vượt năm 2028. Vì sao quy mô gần bằng mà lương vẫn thua, em tách riêng ở bài <a href=\"/f0/viet-nam-vuot-thai-lan-gdp.html\">Việt Nam vượt Thái Lan?</a>"
 ],
 [
 "h2",
@@ -38505,13 +38553,15 @@
 ]
 ],
 "rel": [
+"viet-nam-vuot-thai-lan-gdp",
 "thang-du-thuong-mai-viet-nam-my",
 "dan-so-vang-la-gi",
 "ty-le-tra-no-tren-thu-nhap-la-gi",
 "luong-thuc-te-la-gi",
 "viet-nam-dang-no-bao-nhieu",
 "lam-phat-va-chung-khoan"
-]
+],
+"mod": "2026-11-30"
 },
 {
 "slug": "87-phan-tram-tai-san-nam-o-nha-dat",
@@ -45410,5 +45460,862 @@
 ]
 ],
 "mod": "2026-11-29"
+},
+{
+"slug": "lua-dao-gia-giong-ai",
+"kw": "lừa đảo giả giọng AI",
+"grp": 1,
+"date": "2026-11-30",
+"title": "Lừa đảo giả giọng bằng AI: 3 dấu hiệu và câu mật khẩu cả nhà",
+"desc": "AI chỉ cần khoảng 3 giây giọng nói để nhái. Người Việt mất 18.900 tỷ vì lừa đảo năm 2024. 3 dấu hiệu cuộc gọi giả người thân và cách đặt câu mật khẩu cả nhà.",
+"faq": [
+[
+"Lừa đảo giả giọng bằng AI là gì?",
+"Kẻ gian dùng công cụ AI nhái giọng nói, có khi cả khuôn mặt (deepfake), của người thân để gọi điện hoặc gọi video xin chuyển tiền gấp. Theo McAfee (2023), chỉ cần khoảng 3 giây âm thanh là đủ để nhái giọng."
+],
+[
+"Làm sao biết cuộc gọi video là giả?",
+"Ba dấu hiệu thường gặp: cuộc gọi rất ngắn rồi chuyển sang nhắn tin, khuôn mặt ít biểu cảm; tiền chuyển vào tài khoản tên người lạ kèm lời dặn đừng lo; cách xưng hô khác thói quen trong nhà. Cách chắc nhất là gác máy, gọi lại số cũ đã lưu."
+],
+[
+"Câu mật khẩu gia đình là gì, đặt thế nào?",
+"Là một câu hỏi chỉ người trong nhà biết câu trả lời, thống nhất trước để xác minh khi có ai xin tiền gấp (Công an tỉnh Tây Ninh khuyến nghị 13/8/2026). Không dùng ngày sinh, số điện thoại hay thông tin có trên mạng xã hội."
+]
+],
+"rel": [
+"chung-khoan-co-phai-lua-dao-khong",
+"tai-khoan-chung-khoan-co-mat-tien-khong",
+"quy-du-phong-truoc-khi-dau-tu",
+"sai-lam-cua-f0"
+],
+"body": [
+[
+"p",
+"Chín giờ bốn mươi tối, điện thoại chị Trang rung: cuộc gọi video từ Tú, em trai đang làm ở Nhật. Mặt hơi mờ, giọng đúng giọng Tú: \"Đồng nghiệp em cấp cứu, chị chuyển gấp giúp em <b>80 triệu</b>.\" Tám giây sau cuộc gọi tắt, kèm tin nhắn: \"Mạng yếu, em gửi số tài khoản.\""
+],
+[
+"p",
+"Chị Trang là nhân vật giả định như trong video, các con số là số thật có nguồn. Đọc xong, anh chị biết 3 dấu hiệu nhận ra cuộc gọi giả và đặt được câu mật khẩu cho cả nhà trong 5 phút."
+],
+[
+"ul",
+[
+"<b>Deepfake:</b> hình hoặc giọng giả do AI tạo ra, trông và nghe như người thật.",
+"<b>Xác thực sinh trắc học:</b> quét khuôn mặt trên app ngân hàng trước khi chuyển khoản lớn.",
+"<b>Cảnh báo tài khoản nghi vấn:</b> dòng chữ app ngân hàng hiện lên khi tài khoản nhận từng bị báo lừa đảo."
+]
+],
+[
+"h2",
+"AI cần bao nhiêu giây để nhái giọng một người?"
+],
+[
+"p",
+"Khoảng <b>3 giây</b>. Theo hãng bảo mật McAfee (2023), 3 giây âm thanh là đủ để công cụ AI nhái giọng; 70% người lớn được hỏi không tự tin phân biệt giọng thật với giọng nhái."
+],
+[
+"p",
+"Giả cả khuôn mặt cũng đã có. Đầu năm 2024, một nhân viên công ty Arup ở Hồng Kông họp video với \"giám đốc tài chính\" và đồng nghiệp – tất cả đều là hình giả – rồi chuyển 15 lần, tổng <b>25,6 triệu USD</b> (Fortune 17/5/2024)."
+],
+[
+"h2",
+"Người Việt mất bao nhiêu tiền vì lừa đảo qua mạng?"
+],
+[
+"p",
+"Hàng nghìn tỷ mỗi năm, tuỳ cách đếm. Mỗi nguồn đếm một kiểu nên em để cạnh nhau, anh chị đừng cộng hay trừ chúng với nhau."
+],
+[
+"table",
+[
+[
+"Kỳ · nguồn",
+"Thiệt hại"
+],
+[
+"2024 · khảo sát<br>Hiệp hội An ninh mạng",
+"≈ <b>18.900 tỷ</b><br>cứ 220 người dùng<br>có 1 nạn nhân"
+],
+[
+"11 tháng 2025<br>· Hiệp hội + Bộ Công an",
+"trên 6.000 tỷ<br>cứ 555 người dùng<br>có 1 nạn nhân"
+],
+[
+"Cả năm 2025 · Cục<br>An ninh mạng (ước)",
+"trên 8.000 tỷ"
+],
+[
+"2020 → hết 2025<br>· Bộ Công an",
+"hơn 24.000 vụ<br>gần 40.000 tỷ"
+]
+]
+],
+[
+"p",
+"Năm 2026, 9 tháng có hơn 1.800 vụ lừa đảo trực tuyến, giảm 20% cùng kỳ (Tiền Phong 13/11/2026). Nhưng đó là số vụ được trình báo: khảo sát 2025 cho thấy chỉ <b>32,12%</b> nạn nhân báo cơ quan chức năng."
+],
+[
+"h2",
+"Ngân hàng chặn được bao nhiêu giao dịch lừa đảo?"
+],
+[
+"p",
+"Khoảng 1 trong 3 lượt cảnh báo dẫn tới dừng hoặc huỷ giao dịch. Lớp chặn này được xây dần từ năm 2024:"
+],
+[
+"table",
+[
+[
+"Mốc",
+"Lớp chặn"
+],
+[
+"1/7/2024",
+"Chuyển trên 10 triệu/lần<br>hoặc 20 triệu/ngày<br>phải quét khuôn mặt"
+],
+[
+"Tháng 8/2024",
+"Tài khoản liên quan<br>lừa đảo giảm 72%,<br>giao dịch giảm 50%"
+],
+[
+"Đến 28/9/2026",
+"5,6 triệu lượt cảnh báo<br>1,9 triệu lượt dừng/huỷ<br>trên 6.300 tỷ"
+]
+]
+],
+[
+"p",
+"1,9 triệu chia 5,6 triệu là khoảng <b>34%</b> (em tự tính). Cứ 3 lượt cảnh báo thì 2 lượt người dùng vẫn bấm tiếp – có lần là giao dịch thật, có lần thì không."
+],
+[
+"h2",
+"Ai dễ bị lừa giả giọng nhất?"
+],
+[
+"p",
+"Không chỉ người già. Dữ liệu của ví MoMo (Tiền Phong 12/5/2026): một nửa số nạn nhân lừa đảo tài chính ví ghi nhận là <b>sinh viên dưới 22 tuổi</b>. Quen điện thoại không có nghĩa là quen nghi ngờ."
+],
+[
+"p",
+"Kịch bản của chị Trang đã xảy ra thật. Năm 2023 ở Thanh Hoá, kẻ gian chiếm Facebook của một người chị ở Nhật, gọi video giả mặt vào nhóm gia đình; người em mất gần <b>350 triệu</b> (Đại Đoàn Kết 19/6/2023)."
+],
+[
+"table",
+[
+[
+"Năm · chiêu",
+"Ví dụ có thật"
+],
+[
+"2020 · giả danh<br>công an, toà án",
+"hơn 65% số vụ<br>6 tháng đầu năm;<br>1 vụ ở Hà Nội mất 13 tỷ"
+],
+[
+"2023 · con<br>đang cấp cứu",
+"phụ huynh ở Hà Nội<br>chuyển 200 triệu"
+],
+[
+"2023–2024 ·<br>video giả mặt",
+"Thanh Hoá ≈ 350 triệu;<br>Arup 25,6 triệu USD"
+]
+]
+],
+[
+"p",
+"Công nghệ mới, kịch bản vẫn cũ: lúc nào cũng ép làm ngay, và đánh vào nỗi sợ người thân gặp nạn hay sợ dính vào vụ án."
+],
+[
+"h2",
+"3 dấu hiệu nhận ra cuộc gọi video giả người thân"
+],
+[
+"p",
+"Anh chị không cần nghe ra giọng giả, chỉ cần nhìn 3 chi tiết dưới đây theo thứ tự."
+],
+[
+"ol",
+[
+"<b>Cuộc gọi rất ngắn, mặt ít biểu cảm.</b> Người thật đang gấp thì càng muốn nói lâu; hình giả sợ bị nhìn kỹ nên tắt sớm rồi chuyển sang nhắn tin (Công an tỉnh Ninh Bình, CafeF 9/6/2026).",
+"<b>Tiền vào tài khoản tên người lạ</b>, kèm câu \"tên khác chị đừng lo\". Người thân thật không ngại để anh chị gọi lại số cũ.",
+"<b>Cách xưng hô khác thói quen nhà mình.</b> Trong video, người gọi mở đầu \"chị ơi\", trong khi ở nhà Tú luôn gọi \"chị Hai\". Kẻ gian có giọng, nhưng không có thói quen của nhà mình."
+]
+],
+[
+"h2",
+"Câu mật khẩu gia đình đặt thế nào?"
+],
+[
+"p",
+"Là một câu hỏi chỉ người trong nhà trả lời được, thống nhất trước khi có chuyện. Công an tỉnh Tây Ninh (13/8/2026) khuyên đặt câu xác minh và không gọi lại số mới do người đang liên hệ đưa."
+],
+[
+"ol",
+[
+"Họp cả nhà 5 phút, chọn một câu hỏi về kỷ niệm riêng, ví dụ \"Con chó đầu tiên của nhà mình tên gì?\".",
+"Không dùng ngày sinh, số điện thoại, tên trường – những thứ có thể có trên mạng xã hội.",
+"Dạy cả ông bà và con nhỏ, vì kẻ gian nhắm vào người dễ tin nhất.",
+"Quy ước: ai xin tiền gấp, giọng giống đến đâu cũng phải trả lời được câu này.",
+"Không bao giờ ghi câu mật khẩu lên mạng hay nhóm chat."
+]
+],
+[
+"h2",
+"Phép thử: nhà mình đã có mấy lớp khoá?"
+],
+[
+"p",
+"Ba lớp khoá: gác máy rồi gọi lại số cũ đã lưu; một câu mật khẩu chung; thấy cảnh báo của ngân hàng là dừng lại gọi người thân trước. Soi nhà mình theo bảng dưới."
+],
+[
+"table",
+[
+[
+"Nhà mình",
+"Mức"
+],
+[
+"Có câu mật khẩu,<br>cả nhà đều thuộc",
+"Khoá chắc"
+],
+[
+"Có, nhưng ông bà<br>hoặc con nhỏ chưa biết",
+"Còn chỗ hở"
+],
+[
+"Chưa có",
+"Tối nay đặt,<br>mất 5 phút"
+]
+]
+],
+[
+"p",
+"Đây là mốc em tự đặt để soi, không phải quy định chung; anh chị điều chỉnh theo nhà mình."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>\"Toàn lừa người già thôi.\"</b> Một nửa nạn nhân trên ví MoMo là sinh viên dưới 22 tuổi.",
+"<b>Gọi lại số người kia vừa đưa.</b> Số đó do kẻ gian nghe máy; phải gọi số cũ đã lưu.",
+"<b>Thấy cảnh báo vẫn bấm tiếp vì sợ người thân chờ.</b> Hai phút gọi xác minh rẻ hơn 80 triệu."
+]
+],
+[
+"h2",
+"Lỡ chuyển tiền rồi thì làm gì?"
+],
+[
+"p",
+"Làm ngay trong vài phút đầu, càng sớm càng có cơ hội ngân hàng khoá tạm tài khoản nhận."
+],
+[
+"ol",
+[
+"Gọi tổng đài ngân hàng của mình, báo giao dịch bị lừa, đề nghị kiểm tra, tìm lại giao dịch.",
+"Báo công an gần nhất, mang theo ảnh chụp tin nhắn, số tài khoản, lịch sử cuộc gọi.",
+"Báo cho cả nhà và nhóm bạn bè: tài khoản mạng xã hội của người thân có thể đã bị chiếm."
+]
+],
+[
+"p",
+"Về chứng khoán, cách phân biệt thật – giả em viết ở bài <a href=\"/f0/chung-khoan-co-phai-lua-dao-khong.html\">chứng khoán có phải lừa đảo không</a>. Em không bao giờ nhắn trước để xin chuyển tiền hay mời đầu tư; tin nhắn nào đòi chuyển tiền mà anh chị phân vân, cứ nhắn Zalo 0365.188.286, em xem cùng miễn phí."
+],
+[
+"p",
+"<small>Nguồn: McAfee (BusinessWire 1/5/2023); Fortune 17/5/2024; Tuổi Trẻ 16/12/2024; VietNamNet 7/1/2026; Đại biểu Nhân dân 14/5/2026; VOV 30/12/2025; Tiền Phong 13/11/2026, 12/5/2026; LuatVietnam 27/12/2023 (QĐ 2345/QĐ-NHNN); VietTimes 26/9/2024; CafeF 8/10/2026, 9/6/2026; Đại Đoàn Kết 19/6/2023; Báo Đầu tư 22/9/2020; VTC News 15/3/2023; Công an tỉnh Tây Ninh 13/8/2026. Nhân vật là giả định.</small>"
+]
+],
+"mod": "2026-11-30"
+},
+{
+"slug": "viet-nam-vuot-thai-lan-gdp",
+"kw": "Việt Nam vượt Thái Lan",
+"grp": 8,
+"date": "2026-11-30",
+"title": "Việt Nam vượt Thái Lan? GDP tăng gần 10%, sao lương vẫn thua",
+"desc": "Quý 3/2026 Việt Nam tăng 9,95%, Thái Lan 2,9%. Quy mô sắp đuổi kịp, nhưng mỗi người Thái vẫn làm ra gấp 1,6 lần, lương sàn Bangkok gấp 1,5 lần.",
+"faq": [
+[
+"Việt Nam đã vượt Thái Lan về GDP chưa?",
+"Chưa, tính theo đô la Mỹ. Năm 2025 GDP Việt Nam khoảng 514 tỷ USD (Cục Thống kê), Thái Lan khoảng 577 tỷ USD (Ngân hàng Thế giới). IMF (10/2026) dự báo Việt Nam vượt vào năm 2028; tính theo sức mua (PPP), năm 2025 Việt Nam đã nhỉnh hơn khoảng 4 tỷ USD."
+],
+[
+"GDP bình quân đầu người Việt Nam và Thái Lan chênh bao nhiêu?",
+"Theo Ngân hàng Thế giới, năm 2025 mỗi người Thái làm ra khoảng 8.057 USD, người Việt khoảng 5.066 USD, Thái Lan gấp khoảng 1,6 lần. Dân số Việt Nam đông hơn nên quy mô gần bằng nhau nhưng chia ra mỗi người vẫn ít hơn."
+],
+[
+"Lương tối thiểu Thái Lan và Việt Nam chênh bao nhiêu?",
+"Bangkok từ 1/7/2025 là 400 baht/ngày; tính 26 ngày công khoảng 10.400 baht, quy đổi khoảng 7,9 triệu đồng/tháng. Lương tối thiểu vùng I Việt Nam từ 1/1/2026 là 5,31 triệu đồng, mức sàn Bangkok gấp khoảng 1,5 lần (em tự tính, tỷ giá 29/11/2026)."
+]
+],
+"rel": [
+"bay-thu-nhap-trung-binh-la-gi",
+"luong-thuc-te-la-gi",
+"dan-so-vang-la-gi",
+"viet-nam-nhap-khau-gi-tu-my",
+"thang-du-thuong-mai-viet-nam-my",
+"viet-nam-dang-no-bao-nhieu"
+],
+"body": [
+[
+"p",
+"Quý 3/2026, kinh tế Việt Nam tăng <b>9,95%</b>, Thái Lan tăng 2,9%. Cùng buổi sáng mạng xã hội rộn tin \"Việt Nam sắp vượt Thái Lan\", anh Cường – thợ điện nước – nhận tin nhắn của đứa cháu làm ở Bangkok: \"Lương con bên này vẫn hơn ở nhà chú ạ.\""
+],
+[
+"p",
+"Anh Cường là nhân vật giả định như trong video, số liệu thật có nguồn, phép chia em tự tính. Đọc xong, anh chị biết Việt Nam đang hơn Thái Lan ở đâu, thua ở đâu, và tự soi túi tiền nhà mình có theo kịp nền kinh tế không."
+],
+[
+"ul",
+[
+"<b>GDP (quy mô kinh tế):</b> tổng giá trị cả nước làm ra trong một năm.",
+"<b>GDP bình quân đầu người:</b> GDP chia cho số dân – gần với túi tiền mỗi người hơn.",
+"<b>Theo sức mua (PPP):</b> quy đổi theo giá cả trong mỗi nước, không theo tỷ giá."
+]
+],
+[
+"h2",
+"Việt Nam đã vượt Thái Lan về GDP chưa?"
+],
+[
+"p",
+"Chưa, nếu tính bằng đô la Mỹ. Khoảng cách đang hẹp lại rất nhanh vì Việt Nam tăng nhanh gấp khoảng <b>3,4 lần</b> Thái Lan trong quý 3/2026."
+],
+[
+"table",
+[
+[
+"GDP (tỷ USD)",
+"Việt Nam · Thái Lan"
+],
+[
+"1996 (IMF)",
+"31,4 · 183,0<br>Thái gấp 5,8 lần"
+],
+[
+"2025",
+"514 · 577<br>Thái gấp 1,12 lần"
+],
+[
+"2026 (IMF dự báo)",
+"542,1 · 599,1<br>VN kém 57 tỷ"
+],
+[
+"2028 (IMF dự báo)",
+"<b>638,3 · 615,7</b>"
+]
+]
+],
+[
+"p",
+"Số 2025: Việt Nam theo Cục Thống kê, Thái Lan theo Ngân hàng Thế giới – hai nơi tính hơi khác nhau nhưng cùng kết luận. Ba mươi năm, từ chỗ kém gần 6 lần tới chỗ chỉ kém khoảng 12%: đó là thật, và đáng tự hào."
+],
+[
+"h2",
+"Bao giờ Việt Nam vượt Thái Lan?"
+],
+[
+"p",
+"Chưa ai chắc; mỗi nơi nói một mốc. Tính theo sức mua thì năm 2025 Việt Nam đã nhỉnh hơn: 1.885 so với 1.881 nghìn tỷ USD, hơn khoảng 4 tỷ (Tuổi Trẻ 28/4/2026 dẫn Cục Thống kê). Số theo sức mua lớn hơn nhiều vì quy đổi theo giá cả trong nước, đừng so với bảng trên."
+],
+[
+"table",
+[
+[
+"Nguồn",
+"Mốc vượt (GDP danh nghĩa)"
+],
+[
+"IMF 10/2026",
+"Năm 2028"
+],
+[
+"Cục Thống kê<br>(Tuổi Trẻ 28/4/2026)",
+"Giữa 2027 và 2030"
+],
+[
+"Nikkei Asia<br>(Báo Chính phủ 8/1/2026)",
+"Có thể ngay năm 2026"
+]
+]
+],
+[
+"p",
+"Video mạng nói \"quý 4 vượt Thái Lan\" thì cần đọc kỹ: quý 4 chưa kết thúc nên chưa có số, và so riêng một quý dễ ra kết quả đẹp. Tính cả năm 2026, IMF vẫn dự báo Việt Nam kém khoảng <b>57 tỷ USD</b>."
+],
+[
+"h2",
+"Vì sao kinh tế lớn nhanh mà lương chưa lớn theo?"
+],
+[
+"p",
+"Vì quy mô to chưa phải mỗi người giàu. Việt Nam có hơn 102 triệu dân, đông hơn Thái Lan nhiều, nên quy mô gần bằng mà chia ra mỗi người vẫn ít hơn."
+],
+[
+"table",
+[
+[
+"Mỗi người (2025)",
+"Con số"
+],
+[
+"Thái Lan · GDP/người",
+"8.057 USD"
+],
+[
+"Việt Nam · GDP/người",
+"5.066 USD"
+],
+[
+"Chênh lệch",
+"<b>≈ 1,6 lần</b>"
+],
+[
+"Lương sàn Bangkok<br>400 baht × 26 ngày",
+"≈ 7,9 triệu đ/tháng"
+],
+[
+"Lương tối thiểu vùng I<br>Việt Nam 2026",
+"5,31 triệu đ/tháng"
+]
+]
+],
+[
+"p",
+"Lương sàn Bangkok gấp khoảng <b>1,5 lần</b> vùng I, chưa tính tăng ca (em quy đổi 33,96 baht/USD và 25.831 đ/USD ngày 29/11/2026). Thu nhập bình quân của lao động Việt Nam quý 3/2026 là 9,2 triệu đồng/tháng (Cục Thống kê)."
+],
+[
+"h2",
+"Ai đang làm ra hàng xuất khẩu của Việt Nam?"
+],
+[
+"p",
+"Phần lớn là doanh nghiệp có vốn nước ngoài (gọi tắt FDI) – như các nhà máy điện thoại, may mặc của Hàn Quốc, Nhật, Đài Loan. Chín tháng 2026, khu vực FDI chiếm <b>80,7%</b> kim ngạch xuất khẩu (Cục Thống kê)."
+],
+[
+"ul",
+[
+"Năm 2025, riêng khối FDI ở Việt Nam xuất 365,72 tỷ USD, bằng khoảng 77% tổng xuất khẩu 475,04 tỷ (em tự tính, VCCI 21/1/2026).",
+"Con số ấy còn lớn hơn toàn bộ xuất khẩu của Thái Lan năm 2025: 339,64 tỷ USD (The Nation 23/1/2026).",
+"Lãi của doanh nghiệp vốn ngoại thuộc nhà đầu tư; phần người lao động Việt nhận trực tiếp chủ yếu là tiền công."
+]
+],
+[
+"h2",
+"Người Thái giàu hơn, sao cũng kêu khó?"
+],
+[
+"p",
+"Vì nợ và già. Nợ hộ gia đình Thái bằng <b>85,9% GDP</b> (quý 1/2026, The Nation 15/7/2026): cứ 10 đồng cả nước làm ra, các gia đình đang nợ gần 9 đồng. Năm 2026 Thái Lan dự báo chỉ tăng khoảng 2,5%."
+],
+[
+"table",
+[
+[
+"Chỉ tiêu",
+"Việt Nam · Thái Lan"
+],
+[
+"Người từ 65 tuổi<br>(2025, WB)",
+"9,5% · 16,0%"
+],
+[
+"Tăng trưởng<br>quý 3/2026",
+"9,95% · 2,9%"
+],
+[
+"Thái Lan 1988 → 1998<br>(IMF)",
+"+13,3% → −7,6%"
+]
+]
+],
+[
+"p",
+"Cuối thập niên 1980 Thái Lan cũng tăng hai con số nhờ nhà máy, cũng được gọi là \"con hổ châu Á\", rồi sập năm 1997. Giống không có nghĩa là sẽ lặp lại – chuyện ấy em viết kỹ ở bài <a href=\"/f0/bay-thu-nhap-trung-binh-la-gi.html\">bẫy thu nhập trung bình</a>."
+],
+[
+"h2",
+"Phép thử: túi tiền nhà mình có chạy cùng nền kinh tế?"
+],
+[
+"p",
+"Lấy tổng tiền cả nhà nhận về năm nay so với năm ngoái, rồi soi theo bảng. Đây là mốc em tự đặt, không phải lời khuyên chung."
+],
+[
+"table",
+[
+[
+"Thu nhập nhà mình<br>so năm ngoái",
+"Đọc thế nào"
+],
+[
+"Tăng trên 10%",
+"Đang chạy cùng<br>nền kinh tế"
+],
+[
+"Tăng 5–10%",
+"Giữ nhịp"
+],
+[
+"Dưới 5% hoặc giảm",
+"Kinh tế lớn,<br>túi mình chưa lớn"
+]
+]
+],
+[
+"p",
+"Nhóm cuối có ba con đường như anh Cường cân nhắc: học thêm một nghề có chứng chỉ; đi làm nước ngoài nhưng tính đủ tiền nhà, xa gia đình, rủi ro hợp đồng; và để dành đều, cân nhắc kỹ trước khi vay mượn chỉ vì đọc tin vui."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Tin tiêu đề \"quý 4 vượt Thái Lan\".</b> Quý chưa hết thì chưa có số; một quý đẹp chưa phải một năm đẹp.",
+"<b>Ghép số khác nguồn.</b> GDP/người (8.057 · 5.066 USD) khác thu nhập GNI/người ở bài bẫy thu nhập trung bình (7.690 · 4.970) – hai thước đo, đừng trộn.",
+"<b>Nghĩ kinh tế to là mình giàu.</b> Quy mô chia cho 102 triệu người, và 80,7% xuất khẩu là của khối vốn ngoại."
+]
+],
+[
+"h2",
+"Checklist cho gia đình"
+],
+[
+"ul",
+[
+"So tổng thu nhập năm nay với năm ngoái (phép thử ở trên).",
+"So mức tăng ấy với giá cả – xem <a href=\"/f0/luong-thuc-te-la-gi.html\">lương thực tế là gì</a>.",
+"Cộng các khoản trả nợ hằng tháng, chia cho thu nhập: <a href=\"/f0/ty-le-tra-no-tren-thu-nhap-la-gi.html\">tỷ lệ trả nợ</a>.",
+"Ghi một kỹ năng hoặc chứng chỉ có thể học trong năm tới."
+]
+],
+[
+"p",
+"Số vĩ mô, tỷ giá cập nhật mỗi ngày em để ở trang <a href=\"/the-gioi-hang-hoa.html\">thế giới &amp; hàng hoá</a>. Muốn tính thu nhập nhà mình đang tăng nhanh hay chậm so với giá cả, anh chị nhắn Zalo 0365.188.286, em tính cùng."
+],
+[
+"p",
+"<small>Nguồn: Cục Thống kê (GDP 2025, quý 3/2026, thu nhập lao động, xuất khẩu FDI); Ngân hàng Thế giới (cập nhật 11/2026); IMF WEO 10/2026; Tuổi Trẻ 28/4/2026; Báo Chính phủ 8/1/2026; The Nation 16/11/2026, 15/7/2026, 1/7/2025, 23/1/2026; Cổng TTĐT Hà Tĩnh 11/11/2025; VCCI 21/1/2026. Nhân vật là giả định; các phép chia em tự tính.</small>"
+]
+],
+"mod": "2026-11-30"
+},
+{
+"slug": "bong-bong-bat-dong-san-nhat-ban",
+"kw": "bong bóng bất động sản Nhật Bản",
+"grp": 7,
+"date": "2026-11-30",
+"title": "Bong bóng nhà đất Nhật 1990: đất mất 87%, Việt Nam có giống?",
+"desc": "Đất thương mại Nhật mất 87%, chứng khoán chờ 34 năm mới về đỉnh. Căn hộ mới Hà Nội 107 triệu/m², giá nhà bằng 23,5 năm thu nhập. Phép thử trước khi vay.",
+"faq": [
+[
+"Bong bóng bất động sản Nhật Bản xảy ra khi nào?",
+"Cuối thập niên 1980, khi lãi suất thấp 2,5% được giữ tới tháng 5/1989 và ngân hàng cho vay mạnh vào bất động sản. Chỉ số Nikkei lập đỉnh 38.915,87 điểm ngày 29/12/1989; hơn một năm sau lãi suất lên 6% (30/8/1990), giá đất và cổ phiếu lao dốc."
+],
+[
+"Giá đất Nhật giảm bao nhiêu sau bong bóng?",
+"Giá đất thương mại 6 thành phố lớn giảm 87% từ đỉnh (Nippon.com). Năm 2006, đất ở vùng Tokyo chỉ còn khoảng 41% mức năm 1991. Chỉ số Nikkei mất 34 năm 2 tháng mới về lại đỉnh 1989 (22/2/2024)."
+],
+[
+"Việt Nam có thành Nhật Bản thứ hai không?",
+"Có điểm giống: giá nhà tăng nhanh hơn thu nhập nhiều (23,5 lần thu nhập theo UN-Habitat) và hơn 1/4 dư nợ ngân hàng vào bất động sản. Có điểm khác lớn: nợ công Việt Nam khoảng 34% GDP so với hơn 200% của Nhật, kinh tế còn tăng trên 8% và còn khoảng 10 năm dân số vàng. Không ai dự báo chắc được."
+]
+],
+"rel": [
+"bong-bong-tai-san-la-gi",
+"mua-nha-lai-suat-0-phan-tram",
+"ty-le-tra-no-tren-thu-nhap-la-gi",
+"tinh-tien-tra-gop-vay-mua-nha",
+"dan-so-vang-la-gi",
+"het-uu-dai-lai-suat-vay-mua-nha"
+],
+"body": [
+[
+"p",
+"Phiên cuối năm 1989, chứng khoán Nhật lập đỉnh. Ai mua hôm ấy phải chờ <b>34 năm</b> mới thấy chỉ số về lại. Còn tối nay ở Hà Nội, chị Trang đọc tin căn hộ mới khoảng 107 triệu/m², và chồng chị nhắn: \"Mua đi em, đất không bao giờ giảm.\""
+],
+[
+"p",
+"Chị Trang là nhân vật giả định như trong video, số liệu thật có nguồn, phép tính em tự làm. Đọc xong, anh chị biết bong bóng Nhật đã xảy ra thế nào, Việt Nam giống và khác ở đâu, và có một phép thử 10 giây trước khi vay mua nhà."
+],
+[
+"ul",
+[
+"<b>Bong bóng:</b> giá tăng vượt xa thu nhập, người mua chủ yếu vì tin giá còn lên.",
+"<b>Nikkei:</b> chỉ số đo giá cổ phiếu chung của Nhật, giống VN-Index ở Việt Nam.",
+"<b>Dân số già:</b> từ 14% dân số trở lên là người 65 tuổi trở lên."
+]
+],
+[
+"h2",
+"Bong bóng nhà đất Nhật 1990 lớn cỡ nào?"
+],
+[
+"p",
+"Đất thương mại ở 6 thành phố lớn về sau giảm <b>87%</b> từ đỉnh (Nippon.com 6/3/2019). Đến năm 2006, đất ở vùng Tokyo chỉ còn khoảng 41% mức năm 1991."
+],
+[
+"table",
+[
+[
+"Chỉ số Nikkei",
+"Điểm"
+],
+[
+"Đỉnh 29/12/1989",
+"38.915,87"
+],
+[
+"Đáy 3/2009",
+"7.054,98<br>(−81,9%)"
+],
+[
+"Về lại đỉnh 22/2/2024",
+"39.098,68<br>sau 34 năm 2 tháng"
+],
+[
+"Đóng cửa 30/11/2026",
+"<b>60.070,75</b>"
+]
+]
+],
+[
+"p",
+"Ai mua đúng đỉnh 1989, đến 30/11/2026 chỉ số cao hơn khoảng <b>54%</b> – nghe nhiều, nhưng sau gần 37 năm chỉ khoảng 1,2%/năm, thấp hơn lãi tiết kiệm ở mình (em tự tính, chưa gồm cổ tức; quá khứ không bảo đảm tương lai)."
+],
+[
+"h2",
+"Vì sao bong bóng Nhật vỡ?"
+],
+[
+"p",
+"Vì tiền rẻ kéo dài rồi đột ngột đắt lên. Lãi suất 2,5% được giữ tới tháng 5/1989 trong lúc ngân hàng cho vay mạnh vào bất động sản (Bộ Tài chính Nhật); rồi qua 5 lần nâng, lãi lên <b>6%</b> ngày 30/8/1990."
+],
+[
+"ul",
+[
+"Lãi suất về 0% từ 2/1999, âm từ 1/2016 (gửi tiền ở ngân hàng trung ương còn bị trừ), đến 3/2024 mới bỏ lãi âm (Reuters).",
+"Lương bình quân người Nhật 1991–2022 chỉ tăng 2,8%, trong khi bình quân các nước OECD tăng 32,5% (Al Jazeera 18/7/2023).",
+"Nhà mất giá, lương gần như đứng yên, còn khoản nợ thì vẫn nguyên."
+]
+],
+[
+"h2",
+"Nhật già đi nhanh thế nào?"
+],
+[
+"p",
+"Nhật mất 24 năm (1970–1994) để tỷ lệ người từ 65 tuổi đi từ 7% lên 14%. Năm 2025 con số ấy là <b>29,4%</b>, và mỗi phụ nữ Nhật chỉ còn khoảng 1,14 con."
+],
+[
+"table",
+[
+[
+"Dân số",
+"Nhật Bản · Việt Nam"
+],
+[
+"Bắt đầu già hoá<br>(65+ ≥ 7%)",
+"1970 · 2011"
+],
+[
+"Thành dân số già<br>(65+ ≥ 14%)",
+"1994 · 2034<br>(VN dự báo)"
+],
+[
+"Số năm",
+"24 · 23"
+],
+[
+"Số con/phụ nữ 2025",
+"1,14 · 1,93"
+]
+]
+],
+[
+"p",
+"Việt Nam đi quãng ấy nhanh gần bằng Nhật (23 năm, em tự tính từ dự báo Cục Thống kê – UNFPA). Dân số vàng dự báo kết thúc khoảng năm 2036 – xem thêm <a href=\"/f0/dan-so-vang-la-gi.html\">dân số vàng là gì</a>."
+],
+[
+"h2",
+"Việt Nam giống Nhật ngày ấy ở đâu?"
+],
+[
+"p",
+"Giá nhà chạy nhanh hơn lương rất nhiều, và nhiều tiền vay chảy vào nhà đất. Căn hộ mới ở Hà Nội tăng khoảng <b>55%</b> trong 2 năm."
+],
+[
+"table",
+[
+[
+"Chỉ tiêu",
+"Con số"
+],
+[
+"Căn hộ mới Hà Nội<br>quý 3/2024 → 3/2026",
+"69 → 107<br>triệu/m²"
+],
+[
+"Căn hộ cũ Hà Nội<br>quý 3/2026",
+"75 triệu/m²"
+],
+[
+"Giá nhà ÷ thu nhập<br>VN · thế giới",
+"23,5 · 11,2 lần"
+],
+[
+"Dư nợ bất động sản<br>31/8/2026",
+"5,21 triệu tỷ<br>25,39% tổng dư nợ"
+]
+]
+],
+[
+"p",
+"Nói gọn: cứ 4 đồng ngân hàng cho vay thì hơn 1 đồng vào bất động sản (Phó Thống đốc NHNN, VnBusiness 15/10/2026). Nguồn giá căn hộ: Savills qua CafeF, VnBusiness; tỷ lệ giá nhà/thu nhập: UN-Habitat qua Pháp luật VN 8/8/2026."
+],
+[
+"h2",
+"Việt Nam khác Nhật ở đâu?"
+],
+[
+"p",
+"Hai chỗ lớn: nợ công thấp hơn rất nhiều và kinh tế còn đà tăng. Nhưng khác cũng không có nghĩa là giá nhà chỉ có lên."
+],
+[
+"table",
+[
+[
+"Chỉ tiêu",
+"Con số"
+],
+[
+"Nợ công/GDP<br>Việt Nam · Nhật",
+"≈ 34% · ≈ 207%"
+],
+[
+"Tăng trưởng<br>Việt Nam 2025",
+"+8,02%"
+],
+[
+"Dân số vàng<br>Việt Nam còn",
+"≈ 10 năm"
+]
+]
+],
+[
+"h2",
+"Vay mua nhà lúc này: con số của nhà chị Trang"
+],
+[
+"p",
+"Nhà chị Trang có 1,9 tỷ, thu nhập hai vợ chồng 45 triệu/tháng, muốn căn 60 m². Em giả định lãi vay 9%/năm, chỉ tính tiền lãi, chưa tính gốc."
+],
+[
+"table",
+[
+[
+"Căn 60 m²",
+"Căn mới · căn cũ"
+],
+[
+"Giá (107 · 75 tr/m²)",
+"6,42 · 4,5 tỷ"
+],
+[
+"Phải vay",
+"4,52 · 2,6 tỷ"
+],
+[
+"Tiền lãi/tháng",
+"<b>33,9</b> · 19,5 triệu"
+],
+[
+"% thu nhập 45 triệu",
+"75% · 43%"
+],
+[
+"Bằng bao nhiêu năm<br>thu nhập",
+"11,9 · 8,3 năm"
+]
+]
+],
+[
+"p",
+"Giá nhà không cần sập; chỉ cần <b>đứng yên 10 năm</b> trong lúc lãi tăng là người vay nặng đã rất mệt. Đó là bài học của ông Tanaka trong video: trả nợ gần hết đời cho căn nhà mua năm 1990."
+],
+[
+"h2",
+"Phép thử 10 giây trước khi vay mua nhà"
+],
+[
+"p",
+"Lấy giá căn nhà chia cho thu nhập cả năm của cả nhà. Mốc dưới đây em tự đặt để soi, không phải lời khuyên chung."
+],
+[
+"table",
+[
+[
+"Giá nhà ÷ thu nhập năm",
+"Đọc thế nào"
+],
+[
+"Dưới 10 năm",
+"Còn dư địa"
+],
+[
+"10–20 năm",
+"Tính kỹ từng kỳ trả nợ"
+],
+[
+"Trên 20 năm",
+"Khoản vay dựa nhiều<br>vào giá tương lai"
+]
+]
+],
+[
+"p",
+"Căn mới của nhà Trang khoảng 12 năm thu nhập, căn cũ khoảng 8 năm. Em không dự báo giá nhà tăng hay giảm; phép thử chỉ để biết khoản vay có vừa sức nhà mình hay không."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>\"Đất không bao giờ giảm.\"</b> Người Nhật từng tin vậy; 15 năm sau đất ở vùng Tokyo còn chưa tới một nửa.",
+"<b>Tính trả nợ theo lãi ưu đãi.</b> Khoản vay dài hơn thời gian ưu đãi nhiều năm – xem <a href=\"/f0/het-uu-dai-lai-suat-vay-mua-nha.html\">hết ưu đãi lãi suất</a>.",
+"<b>Lấy chuyện cả nước để quyết một căn nhà.</b> Việt Nam khác Nhật không có nghĩa căn mình mua sẽ lên giá."
+]
+],
+[
+"h2",
+"Checklist trước khi ký hợp đồng vay"
+],
+[
+"ul",
+[
+"Chia giá nhà cho thu nhập năm (phép thử ở trên).",
+"Tính tiền lãi + gốc mỗi tháng ở mức lãi thả nổi, không chỉ lãi ưu đãi.",
+"Thử kịch bản: lãi tăng 2 điểm % mà giá nhà đứng yên 5 năm.",
+"Giữ quỹ dự phòng ít nhất 6 tháng trả nợ.",
+"So căn mới với căn cũ cùng diện tích trước khi chốt."
+]
+],
+[
+"p",
+"Bài học bong bóng nói chung em viết ở <a href=\"/f0/bong-bong-tai-san-la-gi.html\">bong bóng tài sản là gì</a>. Nếu anh chị đang định vay mua nhà và muốn tính nhà mình gánh được bao nhiêu, nhắn Zalo 0365.188.286 – em chỉ tính khả năng trả nợ, không tư vấn mua hay bán nhà."
+],
+[
+"p",
+"<small>Nguồn: Nippon.com 6/3/2024, 6/3/2019, 29/10/2014, 3/6/2026; RTÉ 23/3/2006; Bộ Tài chính Nhật (MOF/PRI); Reuters 3/2024; Al Jazeera 18/7/2023; Japan Times 14/9/2025; Cục Thống kê (VietNamNet 11/7/2025, Nhân Dân 5/3/2026, 13/1/2025); Tuổi Trẻ 27/1/2026; Pháp luật VN 8/8/2026; CafeF 2/11/2026, 29/10/2026; VnBusiness 15/10/2026; Doanh nghiệp Hội nhập 13/10/2024; IMF F&amp;D 9/2026; Báo Chính phủ 5/1/2026. Nikkei 30/11/2026: dữ liệu giá web. Nhân vật là giả định.</small>"
+]
+],
+"mod": "2026-11-30"
 }
 ]
