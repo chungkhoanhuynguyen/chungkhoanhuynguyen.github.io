@@ -20,9 +20,13 @@ async def main():
                 pg.on('pageerror',lambda e: errs.append(str(e)[:80]))
                 try:
                     await pg.goto('file://'+f,wait_until='domcontentloaded',timeout=15000); await pg.wait_for_timeout(600)
-                    r=await pg.evaluate(JS); r['f']=f.replace('/tmp/cw/',''); r['err']=[] if any('HKTD: ten mien' in x for x in errs) else errs[:2]  # thienkiemmon khoá tên miền: chạy file:// báo lỗi là cố ý; out.append(r)
+                    r=await pg.evaluate(JS); r['f']=f.replace('/tmp/cw/',''); r['err']=[] if any('HKTD: ten mien' in x for x in errs) else errs[:2]; out.append(r)  # thienkiemmon khoá tên miền: chạy file:// báo lỗi là cố ý
                 except Exception as e: out.append({'f':f.replace('/tmp/cw/',''),'fail':str(e)[:60]})
                 await pg.close()
         await asyncio.gather(*[one(f) for f in files])
     json.dump(out,open('/tmp/scan_mob.json','w'),ensure_ascii=False)
+    tr=[r['f'] for r in out if r.get('bad')]; js=[r['f'] for r in out if r.get('err')]; nho=[r['f'] for r in out if r.get('small')]; nut=[r['f'] for r in out if r.get('tap')]; hong=[r['f'] for r in out if r.get('fail')]
+    print(f"Tong {len(out)}/{len(files)} trang | tran ngang {len(tr)} | loi JS {len(js)} | chu<12px {len(nho)} | nut<24px {len(nut)} | khong mo {len(hong)}")
+    for n,l in (('TRAN',tr),('JS',js),('CHU',nho),('NUT',nut),('HONG',hong)):
+        if l: print(n,l[:8])
 asyncio.run(main())

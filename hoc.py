@@ -10,6 +10,12 @@ def live(v):
     # chỉ xuất bản khi đã có id YouTube và đã tới ngày ra mắt (video từ hàng chờ có id rỗng)
     return bool(v.get("id")) and bool(v.get("d")) and now >= datetime.datetime.fromisoformat(v["d"] + "T20:00:00")
 R = [v for v in V if live(v)]
+# B4: gộp trang video trùng ý (trang phụ giữ nguyên, canonical về trang chính, không vào sitemap)
+try: GOP = {k: g for k, g in json.load(open(os.path.join(ROOT, "_hoc/gop.json"), encoding="utf-8")).items() if not k.startswith("_")}
+except Exception: GOP = {}
+_RS = {v["slug"]: v for v in R}; GOP = {k: g for k, g in GOP.items() if k in _RS and g in _RS and g not in GOP}
+GOPN = {}
+for _k, _g in GOP.items(): GOPN.setdefault(_g, []).append(_k)
 # R&D 29/11 (Google Search Central – VideoObject khuyến nghị "duration" ISO 8601): lấy độ dài từ data/view/hist.json (do_view.py ghi "dur")
 try: _DUR = {k: h.get("dur") for k, h in json.load(open(os.path.join(ROOT, "data/view/hist.json"), encoding="utf-8")).items() if h.get("dur")}
 except Exception: _DUR = {}
@@ -130,11 +136,13 @@ for v in R:
          "publisher": {"@type": "Organization", "name": "Chứng Khoán Huy Nguyễn", "logo": {"@type": "ImageObject", "url": B + "/img/icon-512.png"}}},
         {"@type": "VideoObject", "name": v["title"][:100], "description": v["sum"], "thumbnailUrl": [thumb, f"{B}/img/yt/{v['k']}.jpg"],
          "uploadDate": up, "embedUrl": f"https://www.youtube.com/embed/{v['id']}", "url": f"https://www.youtube.com/watch?v={v['id']}", "inLanguage": "vi", **_iso(v["id"])}]}
-    p = [head(_ngan(v["h1"]) + " | Chứng Khoán Huy Nguyễn", desc_of(v)[:158], url, thumb, ld), "<main><article>",
+    p = [head(_ngan(v["h1"]) + " | Chứng Khoán Huy Nguyễn", desc_of(v)[:158], (f"{B}/hoc/{GOP[v['slug']]}.html" if v["slug"] in GOP else url), thumb, ld), "<main><article>",
          f'<div class="bc"><a href="/">Trang chủ</a> › <a href="/hoc/">Thư viện bài học</a> › {e(v["series"])}</div>',
          f'<h1>{e(v["h1"])}</h1><div class="meta">{e(v["series"])} · {dmy(v["d"])} · Video + bài viết</div>',
          f'<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/{v["id"]}?rel=0" title="{e(v["h1"])}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>',
          f'<div class="sum"><b>Tóm tắt:</b> {e(v["sum"])}</div>']
+    if v["slug"] in GOP: p.append(f'<div class="sum">📌 <b>Bài đầy đủ hơn cùng chủ đề:</b> <a href="/hoc/{GOP[v["slug"]]}.html">{e(_RS[GOP[v["slug"]]]["h1"])}</a></div>')
+    for _d in GOPN.get(v["slug"], []): p.append(f'<div class="sum">🎬 <b>Thêm một video cùng chủ đề:</b> <a href="/hoc/{_d}.html">{e(_RS[_d]["h1"])}</a></div>')
     if _NV.get(v["k"]) in _F0T: p.append(f'<div class="sum">📖 <b>Bài viết chi tiết cùng chủ đề:</b> <a href="/f0/{_NV[v["k"]]}.html">{e(_F0T[_NV[v["k"]]])}</a></div>')
     if v["intro"]: p.append(f"<p>{e(v['intro'])}</p>")
     for t, s in v["body"]:
@@ -145,7 +153,7 @@ for v in R:
         p.append('<nav class="pn">' + (f'<a href="/hoc/{prv["slug"]}.html"><small>← Bài trước</small>{e(prv["h1"])}</a>' if prv else "<span></span>") +
                  (f'<a href="/hoc/{nxt["slug"]}.html"><small>Bài tiếp →</small>{e(nxt["h1"])}</a>' if nxt else "<span></span>") + "</nav>")
     tv = set(t.lower() for t in v["tags"])
-    rel = sorted([x for x in R if x is not v and x not in (prv, nxt)], key=lambda x: (-len(tv & set(t.lower() for t in x["tags"])), x["d"]))[:5]
+    rel = sorted([x for x in R if x is not v and x not in (prv, nxt) and x["slug"] not in GOP], key=lambda x: (-len(tv & set(t.lower() for t in x["tags"])), x["d"]))[:5]
     if rel:
         p.append('<h2>Xem thêm</h2><ul>' + cd_li(chu_de(v["h1"] + " " + v["slug"] + " " + " ".join(v["tags"]), v.get("series", ""))) + "".join(f'<li><a href="/hoc/{x["slug"]}.html">{e(x["h1"])}</a></li>' for x in rel) + '<li><a href="/f0/">Cẩm nang chứng khoán cho người mới</a></li><li><a href="/hoc/">Toàn bộ thư viện bài học có video</a></li></ul>')
     if v["src"] or v["img"]:
@@ -246,7 +254,7 @@ for x in F:
     p = [head(x["title"] + " | Chứng Khoán Huy Nguyễn", x["desc"], (B + "/f0/%s.html" % x["canon"]) if x.get("canon") else url, B + "/img/og.png", ld), "<main><article>",
          '<div class="bc"><a href="/">Trang chủ</a> › <a href="/f0/">Cẩm nang F0</a> › <a href="%s">%s</a></div>' % (HP(x.get("grp", 1)), GN[x.get("grp", 1)]),
          f'<h1>{e(x["title"])}</h1><div class="meta">Cẩm nang chứng khoán cho người mới · Huy Nguyễn</div>',
-         f'<div class="sum"><b>Tóm tắt:</b> {e(x["desc"])}</div>',
+         f'<div class="sum"><b>Tóm tắt:</b> {e(x["desc"])}</div>' + (f'<div class="sum">📌 <b>Bài đầy đủ hơn cùng chủ đề:</b> <a href="/f0/{x["canon"]}.html">{e(_F0T.get(x["canon"], x["canon"]))}</a></div>' if x.get("canon") else ""),
          '<div style="margin:20px 0;padding:14px 16px;border-radius:12px;background:#0068ff12;border:1px solid #0068ff55"><b>💬 Học cùng cộng đồng: hỏi đáp miễn phí cho người mới, nhận bảng tổng hợp BCTC và nhận định thị trường mỗi ngày</b><br><a href="https://zalo.me/g/jbnbiq994" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;background:#0068ff;color:#fff;padding:9px 16px;border-radius:999px;font-weight:700;text-decoration:none">Tham gia nhóm Zalo cộng đồng (miễn phí)</a></div>']
     g = x.get("grp", 1); gi = [y for y in F if y.get("grp", 1) == g and (not y.get("canon") or y is x)]; k = gi.index(x)
     p.insert(3, f'<div class="step"><a href="{HP(g)}" style="color:inherit;text-decoration:none">Bước {g}: {GN[g]}</a> · Bài {k + 1}/{len(gi)}</div>')
@@ -343,7 +351,7 @@ CDNAV = '<nav class="toc"><b>Các chủ đề khác</b><ol>' + "".join(f'<li><a 
 ckeep = set(); CDU = []
 for k, ten, tl, gt, rx, tools in CD:
     LF = [x for x in FV if k in chu_de(x["title"] + " " + x["slug"])]
-    LV = sorted([v for v in R if k in chu_de(v["h1"] + " " + v["slug"] + " " + " ".join(v["tags"]), v.get("series", ""))], key=lambda v: v["d"], reverse=True)[:40]
+    LV = sorted([v for v in R if v["slug"] not in GOP and k in chu_de(v["h1"] + " " + v["slug"] + " " + " ".join(v["tags"]), v.get("series", ""))], key=lambda v: v["d"], reverse=True)[:40]
     if len(LF) + len(LV) < 5: continue
     url = f"{B}/chu-de/{k}.html"
     ld = {"@context": "https://schema.org", "@graph": [
@@ -375,7 +383,7 @@ for f in os.listdir(os.path.join(ROOT, "chu-de")):
 
 today = now.strftime("%Y-%m-%d")
 U = [(B + "/", today, "daily", "1.0"), (B + "/hoc/", today, "daily", "0.9"), (B + "/bao-cao-2026.html", today, "weekly", "0.7")]
-U += [(f"{B}/hoc/{v['slug']}.html", v["d"], "monthly", "0.8") for v in R]
+U += [(f"{B}/hoc/{v['slug']}.html", v["d"], "monthly", "0.8") for v in R if v["slug"] not in GOP]
 U += [(B + "/f0/", today, "weekly", "0.9"), (B + "/f0/tu-dien-thuat-ngu-chung-khoan.html", today, "weekly", "0.9")] + [(B + HP(g), today, "weekly", "0.9") for g in GN] + [(B + "/chu-de/", today, "weekly", "0.9")] + [(u, today, "daily", "0.9") for u, _, _, _ in CDU] + [(B + FP(x), FDATE, "monthly", "0.9" if x.get("root") else "0.8") for x in F if not x.get("canon")]
 open(os.path.join(ROOT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join(f"<url><loc>{u}</loc><lastmod>{d}</lastmod><changefreq>{c}</changefreq><priority>{pr}</priority></url>\n" for u, d, c, pr in U) + "</urlset>\n")

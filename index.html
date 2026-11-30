@@ -2560,9 +2560,13 @@ function drawAstro(t){g.clearRect(0,0,W,H);const mob=W<900,cx=mob?W*.5:W*.72,cy=
   g.globalCompositeOperation="source-over"}
 
 function fit(){W=box.clientWidth;H=box.clientHeight;cv.width=W*DPR;cv.height=H*DPR;g.setTransform(DPR,0,0,DPR,0,0);drawAstro(performance.now())}
-fit();addEventListener("resize",fit);var on=true,raf=0;function loop(t){drawAstro(t);if(on&&!RM)raf=requestAnimationFrame(loop)}
-if("IntersectionObserver" in window)new IntersectionObserver(function(e){on=e[0].isIntersecting;if(on&&!RM){cancelAnimationFrame(raf);raf=requestAnimationFrame(loop)}}).observe(box);
-if(!RM)raf=requestAnimationFrame(loop);
+/* E3 30/11: máy yếu (điện thoại ≤4 nhân, RAM ≤4GB, tiết kiệm dữ liệu) chỉ vẽ 1 khung tĩnh; máy mạnh quay ở 30 khung/giây, bắt đầu sau khi trang tải xong */
+var NC=navigator.hardwareConcurrency||4,DM=navigator.deviceMemory||8,SD=navigator.connection&&navigator.connection.saveData;
+if(!RM&&(SD||NC<=4||DM<=4||(matchMedia("(pointer:coarse)").matches&&NC<8)))RM=true;
+fit();addEventListener("resize",fit);var on=true,raf=0,lt=0,go=false;function loop(t){if(t-lt>=33){lt=t;drawAstro(t)}if(on&&!RM)raf=requestAnimationFrame(loop)}
+function start(){go=true;if(on&&!RM){cancelAnimationFrame(raf);raf=requestAnimationFrame(loop)}}
+if("IntersectionObserver" in window)new IntersectionObserver(function(e){on=e[0].isIntersecting;if(on&&go&&!RM){cancelAnimationFrame(raf);raf=requestAnimationFrame(loop)}}).observe(box);
+if(!RM){var st=function(){(window.requestIdleCallback||setTimeout)(start,{timeout:2500})};document.readyState==="complete"?st():addEventListener("load",st)}
 if(!RM&&matchMedia("(pointer:fine)").matches)box.addEventListener("pointermove",function(e){var r=box.getBoundingClientRect();mx=(e.clientX-r.left)/r.width-.5;my=(e.clientY-r.top)/r.height-.5});
 })();
 </script>
