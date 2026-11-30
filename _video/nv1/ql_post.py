@@ -15,8 +15,9 @@ def tach(S, max_tu=95, anh_mac_dinh='Ho Chi Minh City skyline'):
         if c['k'] in ('end', 'map', 'scale', 'section') or len(parts) == 1: out.append(c); continue   # cảnh bản đồ bay 1 mạch, không tách
         c['say'] = parts[0]; out.append(c)
         for p in parts[1:]:
-            if c['k'] in ('checklist', 'bars', 'cards', 'bignum', 'chat', 'noti', 'call', 'giay'):   # giữ hình số liệu / điện thoại, tránh ảnh lạc đề
+            if c['k'] in ('checklist', 'bars', 'cards', 'bignum', 'chat', 'noti', 'call', 'giay', '3d'):   # giữ hình số liệu / điện thoại / cảnh 3D (NV1 1/12: 3D tách ra không rơi thành 'text')
                 d = {k: v for k, v in c.items() if k not in ('ch', 'say', 'moc')}; d['say'] = p
+                if c['k'] == '3d' and isinstance(d.get('cam'), dict) and 'from' in d['cam']: d['cam'] = {'from': d['cam']['to'], 'to': d['cam']['from']}   # máy lùi ngược lại cho khỏi lặp
                 for kk, ds in (('chat', 'msgs'), ('noti', 'items'), ('call', 'loi')):   # cảnh điện thoại nối tiếp: tin đã hiện đủ, không phát lại
                     if kk in d: d[kk] = dict(d[kk], co_san=len(d[kk].get(ds, [])))
                 out.append(d)
