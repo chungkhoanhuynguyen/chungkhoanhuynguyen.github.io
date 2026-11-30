@@ -1,7 +1,7 @@
-# Tốc độ web – Lighthouse điện thoại (2026-11-23)
+# Tốc độ web – Lighthouse điện thoại (2026-11-30)
 
 | Trang | Tốc độ | SEO | Dễ dùng | Chuẩn | LCP | CLS | Cần sửa |
 |---|---|---|---|---|---|---|---|
-| https://chungkhoanhuynguyen.com/ | 73 | 100 | 100 | 93 | 2.4 s | 0.032 | Browser errors were logged to the console; Minimize main-thread work; Reduce JavaScript execution time |
-| hoanhuynguyen.com/dinh-gia-co-phieu.html | 87 | 100 | 100 | 93 | 2.5 s | 0.162 | Browser errors were logged to the console; `<td>` elements in a large `<table>` do not have table headers.; Issues were logged in the `Issues` panel in Chrome Devtools |
-| https://chungkhoanhuynguyen.com/f0/ | 90 | 100 | 100 | 93 | 2.9 s | 0.004 | Browser errors were logged to the console; Issues were logged in the `Issues` panel in Chrome Devtools |
+| https://chungkhoanhuynguyen.com/ | 75 | 100 | 100 | 100 | 2.4 s | 0 | Minimize main-thread work; Reduce JavaScript execution time; Reduce the impact of third-party code |
+| hoanhuynguyen.com/dinh-gia-co-phieu.html | 85 | 100 | 100 | 100 | 2.0 s | 0.136 | Reduce the impact of third-party code; `<td>` elements in a large `<table>` do not have table headers.; Reduce unused JavaScript |
+| https://chungkhoanhuynguyen.com/f0/ | 92 | 100 | 100 | 100 | 2.4 s | 0.004 | Reduce the impact of third-party code; Reduce unused JavaScript |
