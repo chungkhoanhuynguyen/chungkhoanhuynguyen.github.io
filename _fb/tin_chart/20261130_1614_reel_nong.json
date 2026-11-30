@@ -1,0 +1,147 @@
+[
+ {
+  "ra": "_fb/tin_chart/out/SN3011VANG191.jpg",
+  "ten": "Vàng thế giới (XAU/USD)",
+  "sym": "USD/ounce · đóng cửa 27/11/2026",
+  "gia": "3.639,6",
+  "doi": "Đáy 3.425,2 (25/11)",
+  "mau_doi": "do",
+  "st": [
+   [
+    "SJC bán ra đỉnh T1",
+    "191,3 tr"
+   ],
+   [
+    "SJC mua vào 28/11",
+    "131 tr"
+   ],
+   [
+    "Người mua đỉnh lỗ",
+    "60,3 tr/lượng"
+   ]
+  ],
+  "hook1": "Mua vàng đỉnh 191 triệu.",
+  "hook2": "Bán lại lỗ 60 triệu???",
+  "loai": "nen",
+  "hh": "gold",
+  "den_ngay": "2026-11-27",
+  "n": 245,
+  "diem": [
+   {
+    "t": "2026-01-29",
+    "g": 5586.2,
+    "chu": "Đỉnh 5.586,2 (29/1)",
+    "dx": 80,
+    "dy": 40
+   },
+   {
+    "t": "2026-11-25",
+    "g": 3425.2,
+    "chu": "Đáy 3.425,2 (25/11)",
+    "dx": -90,
+    "dy": 20
+   }
+  ],
+  "muc": [
+   {
+    "g": 3639.6,
+    "chu": "3.639,6"
+   }
+  ],
+  "nguon": "Nến GC=F · MA20 cam, MA50 tím · SJC: Dân trí 30/11/2026",
+  "nhan": "GIÁ VÀNG · 30/11/2026",
+  "tin": "Mua vàng ở đỉnh 191 triệu đồng, nhà đầu tư lỗ hơn 60 triệu đồng/lượng",
+  "ma_ngan": "XAU/USD",
+  "ten_dai": "Vàng thế giới · USD/ounce · đóng cửa 27/11"
+ },
+ {
+  "ra": "_fb/tin_chart/out/SN3011SHARKTHUY.jpg",
+  "nhan": "ĐIỀU TRA · 30/11/2026",
+  "ten": "Vốn điều lệ theo cáo trạng",
+  "sym": "Tỉ đồng · Tuổi Trẻ 30/11/2026",
+  "gia": "32 lên 962 tỉ",
+  "doi": "Bị cáo buộc nâng khống, gấp hơn 30 lần",
+  "mau_doi": "do",
+  "st": [
+   [
+    "Cáo buộc lừa đảo",
+    "8.400 tỉ"
+   ],
+   [
+    "Bị hại",
+    "10.123"
+   ],
+   [
+    "Lãi kỳ vọng",
+    "15–20%/năm"
+   ]
+  ],
+  "hook1": "Hứa lãi 15–20% mỗi năm.",
+  "hook2": "10.123 bị hại???",
+  "tin": "Ngày 1/12 xét xử vụ bị cáo buộc lừa đảo 8.400 tỉ, tòa dựng rạp cho hơn 10.000 bị hại.",
+  "loai": "cot",
+  "cot": [
+   [
+    "Ban đầu",
+    32,
+    "32"
+   ],
+   [
+    "Sau nâng khống",
+    962,
+    "962"
+   ]
+  ],
+  "noi": [
+   1
+  ],
+  "chenh": "Gấp hơn 30 lần",
+  "nguon": "Nguồn: Tuổi Trẻ 30/11/2026 (theo cáo trạng)",
+  "co1": 32
+ },
+ {
+  "ra": "_fb/tin_chart/out/SN3011XANG17.jpg",
+  "nhan": "ĐIỀU TRA · 30/11/2026",
+  "ten": "Xăng E5 RON 92",
+  "sym": "Đồng/lít · kỳ điều hành 15h ngày 26/11",
+  "gia": "18.390 đ",
+  "doi": "Giảm 7.630 đ sau 6 kỳ từ 1/11",
+  "mau_doi": "xanh",
+  "st": [
+   [
+    "Đang bán từ 26/11",
+    "18.390 đ"
+   ],
+   [
+    "Trích Quỹ bình ổn",
+    "1.400 đ/lít"
+   ],
+   [
+    "Nếu ko trích quỹ",
+    "16.990 đ"
+   ]
+  ],
+  "hook1": "Xăng giảm 6 kỳ liền.",
+  "hook2": "Lẽ ra còn 16.990???",
+  "tin": "Nếu không trích Quỹ bình ổn, giá xăng có thể xuống dưới 17.000 đồng/lít",
+  "loai": "cot",
+  "cot": [
+   [
+    "Đang bán",
+    18390,
+    "18.390"
+   ],
+   [
+    "Nếu ko trích quỹ",
+    16990,
+    "16.990"
+   ]
+  ],
+  "noi": [
+   1
+  ],
+  "chenh": "Chênh 1.400 đ/lít",
+  "nguon": "Nguồn: Dân trí 29/11/2026",
+  "co1": 32
+ }
+]

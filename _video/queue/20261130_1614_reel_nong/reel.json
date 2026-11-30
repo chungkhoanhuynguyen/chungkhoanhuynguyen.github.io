@@ -1,0 +1,1863 @@
+[
+ {
+  "key": "SN3011VANG191",
+  "tieu_de": "Mua vàng miếng SJC ở đỉnh 191,3 triệu cuối tháng 1, ngày 28/11 tiệm chỉ mua vào 131 triệu: người mua đỉnh lỗ khoảng 60,3 triệu mỗi lượng – giữ hay cắt???",
+  "hook": [
+   "MUA ĐỈNH 191 TR",
+   "NAY LỖ 60 TRIỆU?"
+  ],
+  "nhan": "ĐIỀU TRA · 30/11/2026",
+  "short_caption": "Theo Dân trí 30/11/2026, vàng miếng SJC từng lập đỉnh 191,3 triệu đồng/lượng chiều bán ra cuối tháng 1; ngày 28/11 giá 131–136 triệu, chênh mua bán 5 triệu, người mua ở đỉnh đang lỗ khoảng 60,3 triệu đồng/lượng, gần 31,5%.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "GIỮ HAY CẮT?",
+   "loi": "Ôm vàng mua đỉnh đang lỗ 60 triệu một lượng, anh chị A: giữ chờ về bờ, hay B: cắt để làm việc khác?",
+   "loi_doc": "Ôm vàng mua đỉnh đang lỗ sáu mươi triệu một lượng, anh chị A: giữ chờ về bờ, hay B: cắt để làm việc khác?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "GIỮ HAY CẮT?",
+    "dong": [
+     [
+      "A: GIỮ CHỜ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CẮT LỖ",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "LỖ 60 TRIỆU MỖI LƯỢNG",
+    "loi": "Mua vàng miếng ở đỉnh, giờ bán lại mất bao nhiêu? Khoan, Dân trí ngày 30/11 tính ra: lỗ khoảng 60 triệu mỗi lượng.",
+    "loi_doc": "Mua vàng miếng ở đỉnh, giờ bán lại mất bao nhiêu? Khoan, Dân trí ngày ba mươi tháng mười một tính ra: lỗ khoảng sáu mươi triệu mỗi lượng.",
+    "anh": [
+     "gold bullion bars||gold bars"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG MIẾNG SJC",
+     "dong": [
+      [
+       "ĐỈNH BÁN 191,3 TR",
+       80,
+       "vang"
+      ],
+      [
+       "28/11 MUA VÀO 131 TR",
+       64,
+       "do"
+      ]
+     ],
+     "nguon": "Dân trí 30/11/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "MUA ĐỈNH 191 TR",
+      "NAY LỖ 60 TRIỆU?"
+     ],
+     "lat": "LỖ GẦN 31,5%",
+     "tu": "Khoan",
+     "phu": "Dân trí 30/11/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "60 triệu"
+    ]
+   },
+   {
+    "chu_to": "ĐỈNH 191,3 TRIỆU",
+    "loi": "Cuối tháng 1, SJC bán ra 191,3 triệu một lượng. Ngày 28/11, tiệm mua vào 131 triệu, bán ra 136 triệu. Mua đỉnh, bán lại lỗ khoảng 60,3 triệu, gần 31,5%.",
+    "loi_doc": "Cuối tháng một, SJC bán ra một trăm chín mươi mốt phẩy ba triệu một lượng. Ngày hai mươi tám tháng mười một, tiệm mua vào một trăm ba mươi mốt triệu, bán ra một trăm ba mươi sáu triệu. Mua đỉnh, bán lại lỗ khoảng sáu mươi phẩy ba triệu, gần ba mươi mốt phẩy năm phần trăm.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "SJC · TRIỆU ĐỒNG/LƯỢNG",
+     "hang": [
+      [
+       "ĐỈNH THÁNG 1",
+       191.3
+      ],
+      [
+       "BÁN RA 28/11",
+       136
+      ],
+      [
+       "MUA VÀO 28/11",
+       131
+      ]
+     ],
+     "noi": [
+      2
+     ],
+     "dv": "",
+     "max": 200,
+     "nd": 1,
+     "nguon": "Dân trí 30/11/2026"
+    },
+    "dt": {
+     "loai": "ban_goc",
+     "dong": [
+      [
+       "Mặt hàng này từng lập đỉnh lịch sử 191,3 triệu đồng/lượng ở chiều bán ra vào cuối tháng 1.",
+       "dau"
+      ],
+      [
+       "Đến ngày 28/11, giá vàng tăng lên 131-136 triệu đồng/lượng (mua vào - bán ra) […]",
+       ""
+      ],
+      [
+       "Nếu mua vàng ở mức đỉnh bán ra 191,3 triệu đồng/lượng […] nhà đầu tư đang lỗ khoảng 60,3 triệu đồng/lượng, tương đương gần 31,5%.",
+       "dam"
+      ]
+     ],
+     "to": [
+      [
+       0,
+       "191,3"
+      ],
+      [
+       1,
+       "131"
+      ],
+      [
+       2,
+       "60,3"
+      ]
+     ],
+     "nhan": "BẢN GỐC · DÂN TRÍ",
+     "nguon": "Trích nguyên văn Dân trí 30/11/2026 · chữ dựng lại cho dễ đọc"
+    },
+    "tu_khoa": [
+     "60,3"
+    ]
+   },
+   {
+    "chu_to": "CHÊNH 5 TRIỆU",
+    "loi": "Riêng khoảng chênh mua bán đã là 5 triệu. Vừa mua 136 triệu, bán lại ngay chỉ được 131 triệu, dù giá chưa đổi.",
+    "loi_doc": "Riêng khoảng chênh mua bán đã là năm triệu. Vừa mua một trăm ba mươi sáu triệu, bán lại ngay chỉ được một trăm ba mươi mốt triệu, dù giá chưa đổi.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CHÊNH MUA – BÁN SJC 28/11",
+     "dong": [
+      [
+       "5 TRIỆU/LƯỢNG",
+       100,
+       "do"
+      ]
+     ],
+     "nguon": "Dân trí 30/11/2026"
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "SJC NGÀY 28/11 · TRIỆU ĐỒNG/LƯỢNG",
+     "a": [
+      "BÁN RA",
+      136
+     ],
+     "b": [
+      "MUA VÀO",
+      131
+     ],
+     "dv": " TR",
+     "max": 145,
+     "tu_b": "131",
+     "nguon": "Dân trí 30/11/2026"
+    },
+    "tu_khoa": [
+     "5 triệu"
+    ]
+   },
+   {
+    "chu_to": "THẾ GIỚI CŨNG RƠI",
+    "loi": "Vàng thế giới tuần qua có lúc xuống 3.426 đô một ounce, thấp nhất từ tháng 8/2025, rồi chốt tuần 3.653 đô. Vàng hay cổ phiếu, giá vốn mới quyết định lãi lỗ.",
+    "loi_doc": "Vàng thế giới tuần qua có lúc xuống ba nghìn bốn trăm hai mươi sáu đô một ounce, thấp nhất từ tháng tám năm hai nghìn không trăm hai mươi lăm, rồi chốt tuần ba nghìn sáu trăm năm mươi ba đô. Vàng hay cổ phiếu, giá vốn mới quyết định lãi lỗ.",
+    "anh": [
+     "gold bullion bars||gold bars"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG THẾ GIỚI TUẦN 23–29/11",
+     "dong": [
+      [
+       "CÓ LÚC 3.426 USD",
+       80,
+       "do"
+      ],
+      [
+       "CHỐT TUẦN 3.653 USD",
+       64,
+       "vang"
+      ]
+     ],
+     "nguon": "Dân trí 30/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wolframbarren_erkennen_-_how_to_detect_tungsten_filled_gold_bars.ogv",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_crystallization_phenomenon_when_liquid_gold_solidifies_is_full_of_dendrites..webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "gold bars"
+ },
+ {
+  "key": "SN3011SHARKTHUY",
+  "tieu_de": "Hứa lợi nhuận 15–20% mỗi năm, vốn điều lệ bị cáo buộc nâng khống từ 32 tỉ lên 962 tỉ: ngày 1/12 xét xử vụ lừa đảo hơn 8.400 tỉ với 10.123 bị hại – vì sao nhiều người vẫn tin???",
+  "hook": [
+   "HỨA LÃI 15-20%",
+   "10.123 BỊ HẠI???"
+  ],
+  "nhan": "ĐIỀU TRA · 30/11/2026",
+  "short_caption": "Theo Tuổi Trẻ 30/11/2026, ngày 1/12 TAND TP Hà Nội xét xử sơ thẩm bị cáo Nguyễn Ngọc Thủy (Shark Thủy) và 28 đồng phạm, vụ bị cáo buộc lừa đảo hơn 8.400 tỉ đồng, triệu tập 10.123 bị hại; theo cáo trạng, vốn điều lệ bị nâng khống từ 32 tỉ lên 962 tỉ, khách được giới thiệu lợi nhuận kỳ vọng 15–20%/năm.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "HỎI KỸ HAY TỪ CHỐI?",
+   "loi": "Có người mời góp vốn, hứa lãi 15% mỗi năm, anh chị A: hỏi kỹ giấy tờ, hay B: từ chối luôn?",
+   "loi_doc": "Có người mời góp vốn, hứa lãi mười lăm phần trăm mỗi năm, anh chị A: hỏi kỹ giấy tờ, hay B: từ chối luôn?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "HỎI KỸ HAY TỪ CHỐI?",
+    "dong": [
+     [
+      "A: HỎI KỸ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: TỪ CHỐI",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "10.123 BỊ HẠI",
+    "loi": "Hơn mười nghìn người cùng góp tiền vào một tập đoàn giáo dục, sao lại thành bị hại? Khoan, ngày 1/12, tòa Hà Nội xét xử vụ bị cáo buộc lừa đảo hơn 8.400 tỉ.",
+    "loi_doc": "Hơn mười nghìn người cùng góp tiền vào một tập đoàn giáo dục, sao lại thành bị hại? Khoan, ngày một tháng mười hai, tòa Hà Nội xét xử vụ bị cáo buộc lừa đảo hơn tám nghìn bốn trăm tỉ.",
+    "anh": [
+     "courthouse building||court"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "XÉT XỬ 1/12 – 14/12",
+     "dong": [
+      [
+       "HƠN 8.400 TỈ",
+       96,
+       "do"
+      ],
+      [
+       "10.123 BỊ HẠI",
+       80,
+       "vang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 30/11/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "10.123 BỊ HẠI",
+      "VÌ SAO VẪN TIN?"
+     ],
+     "lat": "XỬ TỪ 1/12",
+     "tu": "Khoan",
+     "phu": "Tuổi Trẻ 30/11/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "8.400"
+    ]
+   },
+   {
+    "chu_to": "TÒA DỰNG RẠP",
+    "loi": "Tòa án Hà Nội dựng rạp trong sân, xếp hàng nghìn ghế, lắp màn hình cho bị hại theo dõi. 29 bị cáo, gần 80 luật sư, phiên xử dự kiến hai tuần.",
+    "loi_doc": "Tòa án Hà Nội dựng rạp trong sân, xếp hàng nghìn ghế, lắp màn hình cho bị hại theo dõi. Hai mươi chín bị cáo, gần tám mươi luật sư, phiên xử dự kiến hai tuần.",
+    "anh": [
+     "rows of chairs tent||chairs"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "PHIÊN TÒA SƠ THẨM",
+     "dong": [
+      [
+       "29 BỊ CÁO",
+       84,
+       "vang"
+      ],
+      [
+       "GẦN 80 LUẬT SƯ",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "32 TỈ THÀNH 962 TỈ",
+    "loi": "Theo cáo trạng, vốn điều lệ bị cáo buộc nâng khống từ 32 tỉ lên 962 tỉ, gấp hơn 30 lần. Khách được giới thiệu lợi nhuận kỳ vọng 15 đến 20% mỗi năm.",
+    "loi_doc": "Theo cáo trạng, vốn điều lệ bị cáo buộc nâng khống từ ba mươi hai tỉ lên chín trăm sáu mươi hai tỉ, gấp hơn ba mươi lần. Khách được giới thiệu lợi nhuận kỳ vọng mười lăm đến hai mươi phần trăm mỗi năm.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "VỐN ĐIỀU LỆ · TỈ ĐỒNG",
+     "hang": [
+      [
+       "THEO CÁO TRẠNG",
+       32
+      ],
+      [
+       "NÂNG KHỐNG",
+       962
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 1000,
+     "nd": 0,
+     "nguon": "Tuổi Trẻ 30/11/2026"
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "VỐN ĐIỀU LỆ · TỈ ĐỒNG (THEO CÁO TRẠNG)",
+     "a": [
+      "BAN ĐẦU",
+      32
+     ],
+     "b": [
+      "SAU NÂNG KHỐNG",
+      962
+     ],
+     "dv": "",
+     "max": 1000,
+     "tu_b": "962",
+     "nguon": "Tuổi Trẻ 30/11/2026"
+    },
+    "tu_khoa": [
+     "962"
+    ]
+   },
+   {
+    "chu_to": "TRẢ ĐỀU LÚC ĐẦU",
+    "loi": "Thời gian đầu, gốc lãi trả đủ nên nhiều người bỏ thêm tiền, rủ cả người thân. Khi khó khăn, bị cáo buộc lấy tiền người mới trả người cũ.",
+    "loi_doc": "Thời gian đầu, gốc lãi trả đủ nên nhiều người bỏ thêm tiền, rủ cả người thân. Khi khó khăn, bị cáo buộc lấy tiền người mới trả người cũ.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CÁO TRẠNG MÔ TẢ",
+     "dong": [
+      [
+       "TRẢ ĐỦ LÚC ĐẦU",
+       64,
+       "vang"
+      ],
+      [
+       "RỦ NGƯỜI THÂN",
+       64,
+       "trang"
+      ],
+      [
+       "NGƯỜI MỚI TRẢ NGƯỜI CŨ",
+       56,
+       "do"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 30/11/2026"
+    },
+    "dt": {
+     "loai": "ban_goc",
+     "dong": [
+      [
+       "Khách hàng được giới thiệu mua cổ phần với mức lợi nhuận kỳ vọng 15-20% mỗi năm.",
+       "dau"
+      ],
+      [
+       "Thời gian đầu, việc thanh toán tiền gốc và lợi nhuận được thực hiện đầy đủ khi hợp đồng đến hạn, khiến nhiều nhà đầu tư tiếp tục bỏ thêm tiền, giới thiệu người thân, bạn bè cùng tham gia.",
+       ""
+      ],
+      [
+       "[…] lấy tiền của nhà đầu tư mới trả cho nhà đầu tư cũ.",
+       "dam"
+      ]
+     ],
+     "to": [
+      [
+       1,
+       "rủ cả người thân"
+      ],
+      [
+       2,
+       "người mới"
+      ]
+     ],
+     "nhan": "BẢN GỐC · TUỔI TRẺ",
+     "nguon": "Trích nguyên văn Tuổi Trẻ 30/11/2026 (theo cáo trạng)"
+    },
+    "tu_khoa": [
+     "người mới"
+    ]
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline_(time_lapse).webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "counting cash money"
+ },
+ {
+  "key": "SN3011XANG17",
+  "tieu_de": "Xăng E5 giảm 6 kỳ liền còn 18.390 đồng/lít, nhưng nếu không trích Quỹ bình ổn 1.400 đồng thì có thể chỉ khoảng 16.990: nên trích quỹ hay giảm hết cho dân???",
+  "hook": [
+   "XĂNG 18.390 Đ",
+   "LẼ RA 16.990?"
+  ],
+  "nhan": "ĐIỀU TRA · 30/11/2026",
+  "short_caption": "Theo Dân trí 29/11/2026, từ 15h ngày 26/11 xăng E5 RON 92 còn 18.390 đồng/lít, giảm 7.630 đồng sau 6 kỳ từ 1/11; kỳ 26/11 liên Bộ vẫn trích 1.400 đồng/lít xăng sinh học vào Quỹ bình ổn, nếu không trích E5 có thể về khoảng 16.990 đồng/lít.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "TRÍCH QUỸ HAY GIẢM HẾT?",
+   "loi": "Xăng đang giảm, anh chị muốn A: vẫn trích quỹ phòng khi giá tăng, hay B: giảm hết cho dân ngay?",
+   "loi_doc": "Xăng đang giảm, anh chị muốn A: vẫn trích quỹ phòng khi giá tăng, hay B: giảm hết cho dân ngay?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "TRÍCH QUỸ HAY GIẢM HẾT?",
+    "dong": [
+     [
+      "A: TRÍCH QUỸ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: GIẢM HẾT",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "TRÍCH 1.400 Đ/LÍT",
+    "loi": "Xăng giảm 6 kỳ liền, sao chưa rẻ hơn nữa? Khoan, mỗi lít xăng E5 đang có 1.400 đồng được trích vào Quỹ bình ổn.",
+    "loi_doc": "Xăng giảm sáu kỳ liền, sao chưa rẻ hơn nữa? Khoan, mỗi lít xăng E5 đang có một nghìn bốn trăm đồng được trích vào Quỹ bình ổn.",
+    "anh": [
+     "gas station fuel pump||gas pump"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "XĂNG E5 RON 92 TỪ 26/11",
+     "dong": [
+      [
+       "18.390 Đ/LÍT",
+       96,
+       "vang"
+      ],
+      [
+       "GIẢM 7.630 Đ SAU 6 KỲ",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Dân trí 29/11/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "XĂNG GIẢM 6 KỲ",
+      "SAO CHƯA RẺ HƠN?"
+     ],
+     "lat": "TRÍCH 1.400 Đ/LÍT",
+     "tu": "Khoan",
+     "phu": "Dân trí 29/11/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "1.400"
+    ]
+   },
+   {
+    "chu_to": "LẼ RA 16.990",
+    "loi": "Từ 15 giờ ngày 26/11, E5 còn 18.390 đồng một lít. Dân trí tính: nếu không trích quỹ kỳ này, E5 có thể chỉ khoảng 16.990 đồng.",
+    "loi_doc": "Từ mười lăm giờ ngày hai mươi sáu tháng mười một, E5 còn mười tám nghìn ba trăm chín mươi đồng một lít. Dân trí tính: nếu không trích quỹ kỳ này, E5 có thể chỉ khoảng mười sáu nghìn chín trăm chín mươi đồng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "XĂNG E5 · ĐỒNG/LÍT",
+     "hang": [
+      [
+       "ĐANG BÁN",
+       18390
+      ],
+      [
+       "NẾU KHÔNG TRÍCH",
+       16990
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 20000,
+     "nd": 0,
+     "nguon": "Dân trí 29/11/2026"
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "XĂNG E5 RON 92 · ĐỒNG/LÍT",
+     "a": [
+      "ĐANG BÁN TỪ 26/11",
+      18390
+     ],
+     "b": [
+      "NẾU KHÔNG TRÍCH QUỸ",
+      16990
+     ],
+     "dv": " Đ",
+     "max": 20000,
+     "tu_b": "16.990",
+     "nguon": "Dân trí 29/11/2026"
+    },
+    "tu_khoa": [
+     "16.990"
+    ]
+   },
+   {
+    "chu_to": "50 LÍT = 70 NGHÌN",
+    "loi": "Bản gốc ghi: mỗi lít xăng sinh học trích 1.400 đồng, dầu diesel 500 đồng. Đổ 50 lít một tháng, phần vào quỹ là 70 nghìn đồng.",
+    "loi_doc": "Bản gốc ghi: mỗi lít xăng sinh học trích một nghìn bốn trăm đồng, dầu diesel năm trăm đồng. Đổ năm mươi lít một tháng, phần vào quỹ là bảy mươi nghìn đồng.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐỔ 50 LÍT/THÁNG",
+     "dong": [
+      [
+       "70.000 Đ VÀO QUỸ",
+       90,
+       "do"
+      ],
+      [
+       "1.400 Đ X 50 LÍT",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Dân trí 29/11/2026"
+    },
+    "dt": {
+     "loai": "ban_goc",
+     "dong": [
+      [
+       "Cụ thể, mỗi lít xăng sinh học được trích 1.400 đồng, mỗi lít dầu diesel trích 500 đồng và mỗi kg dầu mazut trích 1.000 đồng.",
+       "dau"
+      ],
+      [
+       "Nếu không tính khoản tiền trích lập quỹ trong kỳ điều hành ngày 26/11, giá xăng E5 RON 92 có thể giảm sâu hơn, về mức khoảng 16.990 đồng/lít.",
+       "dam"
+      ]
+     ],
+     "to": [
+      [
+       0,
+       "1.400"
+      ],
+      [
+       1,
+       "70 nghìn"
+      ]
+     ],
+     "nhan": "BẢN GỐC · DÂN TRÍ",
+     "nguon": "Trích nguyên văn Dân trí 29/11/2026 · chữ dựng lại cho dễ đọc"
+    },
+    "tu_khoa": [
+     "70 nghìn"
+    ]
+   },
+   {
+    "chu_to": "QUỸ ĐỂ LÀM GÌ?",
+    "loi": "Quỹ được lập để kìm giá bán lẻ khi giá thế giới tăng mạnh. Tháng 3 năm nay, Chính phủ lần đầu tạm ứng 8.000 tỷ từ ngân sách cho quỹ.",
+    "loi_doc": "Quỹ được lập để kìm giá bán lẻ khi giá thế giới tăng mạnh. Tháng ba năm nay, Chính phủ lần đầu tạm ứng tám nghìn tỷ từ ngân sách cho quỹ.",
+    "anh": [
+     "oil pumpjack||oil field"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "QUỸ BÌNH ỔN XĂNG DẦU",
+     "dong": [
+      [
+       "THÁNG 3/2026",
+       64,
+       "trang"
+      ],
+      [
+       "TẠM ỨNG 8.000 TỶ",
+       84,
+       "vang"
+      ]
+     ],
+     "nguon": "Dân trí 29/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Filling_Up_Gas_Tank.webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pumpjack_at_the_Kern_River_Oil_Field.webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "gas station fuel pump"
+ },
+ {
+  "key": "SP3011MY23H",
+  "tieu_de": "Từ 6/12, Nasdaq và NYSE dự kiến giao dịch gần 23 giờ mỗi ngày, chỉ nghỉ đúng 1 tiếng: phiên qua đêm Mỹ rơi vào ban ngày châu Á",
+  "hook": [
+   "CK MỸ 23 GIỜ",
+   "CHỈ NGHỈ 1 TIẾNG?"
+  ],
+  "nhan": "TIN NÓNG · 30/11/2026",
+  "short_caption": "Theo Dân trí 30/11/2026 dẫn Euronews, từ 6/12 Nasdaq và NYSE dự kiến thêm phiên qua đêm 21h–4h giờ miền Đông Mỹ, nếu SEC thông qua thị trường sẽ mở gần 23 giờ mỗi ngày, chỉ nghỉ từ 20h đến 21h.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "TIỆN HAY MỆT?",
+   "loi": "Chứng khoán mở gần 23 giờ một ngày, anh chị A: thích vì tiện, hay B: sợ mất ngủ?",
+   "loi_doc": "Chứng khoán mở gần hai mươi ba giờ một ngày, anh chị A: thích vì tiện, hay B: sợ mất ngủ?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "TIỆN HAY MỆT?",
+    "dong": [
+     [
+      "A: TIỆN",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: MẤT NGỦ",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "TỪ 6/12",
+    "loi": "Từ 6/12, Nasdaq và Sở Giao dịch New York dự kiến mở thêm phiên qua đêm. Nếu Ủy ban Chứng khoán Mỹ thông qua, phố Wall chỉ nghỉ đúng một giờ mỗi ngày.",
+    "loi_doc": "Từ sáu tháng mười hai, Nasdaq và Sở Giao dịch New York dự kiến mở thêm phiên qua đêm. Nếu Ủy ban Chứng khoán Mỹ thông qua, phố Wall chỉ nghỉ đúng một giờ mỗi ngày.",
+    "anh": [
+     "stock exchange trading screen||stock market"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "NASDAQ · NYSE",
+     "dong": [
+      [
+       "GẦN 23 GIỜ/NGÀY",
+       90,
+       "vang"
+      ],
+      [
+       "CHỈ NGHỈ 1 GIỜ",
+       64,
+       "do"
+      ]
+     ],
+     "nguon": "Dân trí 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "21 GIỜ ĐẾN 4 GIỜ",
+    "loi": "Phiên qua đêm chạy từ 21 giờ tới 4 giờ sáng giờ miền Đông nước Mỹ, từ tối chủ nhật đến tối thứ sáu. Khoảng nghỉ duy nhất là từ 20 đến 21 giờ.",
+    "loi_doc": "Phiên qua đêm chạy từ hai mươi mốt giờ tới bốn giờ sáng giờ miền Đông nước Mỹ, từ tối chủ nhật đến tối thứ sáu. Khoảng nghỉ duy nhất là từ hai mươi đến hai mươi mốt giờ.",
+    "anh": [
+     "night city skyline||night city"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "GIỜ MIỀN ĐÔNG MỸ",
+     "dong": [
+      [
+       "PHIÊN CHÍNH 9H30–16H",
+       60,
+       "trang"
+      ],
+      [
+       "QUA ĐÊM 21H–4H",
+       72,
+       "vang"
+      ],
+      [
+       "NGHỈ 20H–21H",
+       60,
+       "do"
+      ]
+     ],
+     "nguon": "Dân trí 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "17.000 TỶ ĐÔ",
+    "loi": "Giữa năm 2024, nhà đầu tư nước ngoài nắm 17.000 tỷ đô cổ phiếu Mỹ, tăng 97% so với 2019. Phố Wall muốn giữ dòng tiền đó.",
+    "loi_doc": "Giữa năm hai nghìn không trăm hai mươi tư, nhà đầu tư nước ngoài nắm mười bảy nghìn tỷ đô cổ phiếu Mỹ, tăng chín mươi bảy phần trăm so với hai nghìn không trăm mười chín.",
+    "anh": [
+     "New York Stock Exchange||Wall Street"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "NƯỚC NGOÀI NẮM CỔ PHIẾU MỸ",
+     "dong": [
+      [
+       "17.000 TỶ USD",
+       90,
+       "vang"
+      ],
+      [
+       "+97% SO VỚI 2019",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "Dân trí 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "ĐÚNG BAN NGÀY CHÂU Á",
+    "loi": "Phiên qua đêm của Mỹ trùng giờ làm việc ban ngày ở châu Á. Nhà đầu tư bên mình mua bán cổ phiếu Mỹ ngay trong giờ hành chính.",
+    "loi_doc": "Phiên qua đêm của Mỹ trùng giờ làm việc ban ngày ở châu Á. Nhà đầu tư bên mình mua bán cổ phiếu Mỹ ngay trong giờ hành chính.",
+    "anh": [
+     "Asian office workers||office"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "PHIÊN QUA ĐÊM MỸ",
+     "dong": [
+      [
+       "= BAN NGÀY CHÂU Á",
+       72,
+       "vang"
+      ]
+     ],
+     "nguon": "Dân trí 30/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP3011SUA3300",
+  "tieu_de": "Vinamilk tạm ứng cổ tức 15%, Sữa Quốc tế Lof 32%: hai công ty sữa sắp chi hơn 3.300 tỷ đồng tiền mặt, SCIC nhận gần 1.129 tỷ",
+  "hook": [
+   "2 CTY SỮA CHI",
+   "HƠN 3.300 TỶ?"
+  ],
+  "nhan": "TIN NÓNG · 30/11/2026",
+  "short_caption": "Theo Dân trí 30/11/2026, Vinamilk tạm ứng cổ tức đợt 2 năm 2026 tỷ lệ 15% (1.500 đồng/cổ phiếu), dự chi gần 3.135 tỷ đồng; Sữa Quốc tế Lof tạm ứng 32% (3.200 đồng/cổ phiếu), khoảng 198 tỷ đồng, đăng ký cuối cùng 4/12.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "CỔ TỨC HAY TĂNG GIÁ?",
+   "loi": "Chọn cổ phiếu, anh chị A: ưu tiên cổ tức tiền mặt đều, hay B: ưu tiên giá tăng?",
+   "loi_doc": "Chọn cổ phiếu, anh chị A: ưu tiên cổ tức tiền mặt đều, hay B: ưu tiên giá tăng?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CỔ TỨC HAY TĂNG GIÁ?",
+    "dong": [
+     [
+      "A: CỔ TỨC",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: TĂNG GIÁ",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "3.135 TỶ",
+    "loi": "Vinamilk vừa thông báo tạm ứng cổ tức đợt 2 năm nay 15%, tức 1.500 đồng mỗi cổ phiếu. Gần 2,09 tỷ cổ phiếu, dự chi gần 3.135 tỷ đồng.",
+    "loi_doc": "Vinamilk vừa thông báo tạm ứng cổ tức đợt hai năm nay mười lăm phần trăm, tức một nghìn năm trăm đồng mỗi cổ phiếu. Gần hai phẩy không chín tỷ cổ phiếu, dự chi gần ba nghìn một trăm ba mươi lăm tỷ đồng.",
+    "anh": [
+     "milk cartons supermarket||milk"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VINAMILK · ĐỢT 2/2026",
+     "dong": [
+      [
+       "15% = 1.500 Đ/CP",
+       72,
+       "vang"
+      ],
+      [
+       "GẦN 3.135 TỶ",
+       84,
+       "do"
+      ]
+     ],
+     "nguon": "Dân trí 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "SCIC NHẬN 1.129 TỶ",
+    "loi": "Cổ đông lớn nhất SCIC nắm 36% vốn, nhận gần 1.129 tỷ. Nhóm F&N của Singapore nắm 24,99%, nhận hơn 783 tỷ.",
+    "loi_doc": "Cổ đông lớn nhất SCIC nắm ba mươi sáu phần trăm vốn, nhận gần một nghìn một trăm hai mươi chín tỷ. Nhóm F và N của Singapore nắm hai mươi tư phẩy chín chín phần trăm, nhận hơn bảy trăm tám mươi ba tỷ.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "NHẬN CỔ TỨC ĐỢT 2 · TỶ ĐỒNG",
+     "hang": [
+      [
+       "SCIC 36%",
+       1129
+      ],
+      [
+       "F&N 24,99%",
+       783
+      ]
+     ],
+     "noi": [
+      0
+     ],
+     "dv": "",
+     "max": 1200,
+     "nd": 0,
+     "nguon": "Dân trí 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "LOF 32%",
+    "loi": "Sữa Quốc tế Lof tạm ứng 32%, 3.200 đồng mỗi cổ phiếu, khoảng 198 tỷ. Chốt quyền ngày 4/12, dự kiến trả tiền ngày 23/12.",
+    "loi_doc": "Sữa Quốc tế Lof tạm ứng ba mươi hai phần trăm, ba nghìn hai trăm đồng mỗi cổ phiếu, khoảng một trăm chín mươi tám tỷ. Chốt quyền ngày bốn tháng mười hai, dự kiến trả tiền ngày hai mươi ba tháng mười hai.",
+    "anh": [
+     "dairy cows farm||dairy farm"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "SỮA QUỐC TẾ LOF (IDP)",
+     "dong": [
+      [
+       "32% = 3.200 Đ/CP",
+       72,
+       "vang"
+      ],
+      [
+       "CHỐT 4/12 · TRẢ 23/12",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Dân trí 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "LÃI 9 THÁNG +31%",
+    "loi": "Chín tháng, Vinamilk lãi sau thuế 8.605 tỷ, tăng 31%. Hai đợt tạm ứng năm nay 40%, gần 8.360 tỷ, hơn 85% kế hoạch lợi nhuận cả năm.",
+    "loi_doc": "Chín tháng, Vinamilk lãi sau thuế tám nghìn sáu trăm lẻ năm tỷ, tăng ba mươi mốt phần trăm. Hai đợt tạm ứng năm nay bốn mươi phần trăm, gần tám nghìn ba trăm sáu mươi tỷ, hơn tám mươi lăm phần trăm kế hoạch lợi nhuận cả năm.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "VINAMILK 9 THÁNG 2026",
+     "dong": [
+      [
+       "LÃI 8.605 TỶ",
+       84,
+       "vang"
+      ],
+      [
+       "+31% CÙNG KỲ",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "Dân trí 30/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP3011VAY5TY",
+  "tieu_de": "Cho vay 5 tỷ, 12 năm sau mới kiện đòi hơn 15,8 tỷ: tòa phúc thẩm chỉ buộc trả hơn 6,16 tỷ vì hết thời hiệu khởi kiện",
+  "hook": [
+   "CHO VAY 5 TỶ",
+   "CHỈ ĐÒI ĐƯỢC 6,16?"
+  ],
+  "nhan": "TIN NÓNG · 30/11/2026",
+  "short_caption": "Theo VietNamNet 30/11/2026 (Bản án 531/2026/DS-PT ngày 22/10/2026 của TAND tỉnh An Giang), người cho vay 5 tỷ năm 2012 kiện năm 2024 đòi hơn 15,8 tỷ gồm lãi 1,66%/tháng; sơ thẩm buộc trả hơn 15,6 tỷ, phúc thẩm sửa còn hơn 6,16 tỷ do đã hết thời hiệu khởi kiện.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "GIẤY TỜ HAY TIN NHAU?",
+   "loi": "Cho người quen vay tiền, anh chị A: luôn làm giấy và đòi đúng hạn, hay B: tin nhau là đủ?",
+   "loi_doc": "Cho người quen vay tiền, anh chị A: luôn làm giấy và đòi đúng hạn, hay B: tin nhau là đủ?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "GIẤY TỜ HAY TIN NHAU?",
+    "dong": [
+     [
+      "A: LÀM GIẤY",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: TIN NHAU",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "ĐÒI 15,8 TỶ",
+    "loi": "Năm 2012 cho một công ty vay 5 tỷ. 12 năm sau mới kiện, đòi hơn 15,8 tỷ cả gốc lẫn lãi. Tòa phúc thẩm chỉ buộc trả hơn 6,16 tỷ.",
+    "loi_doc": "Năm hai nghìn không trăm mười hai cho một công ty vay năm tỷ. Mười hai năm sau mới kiện, đòi hơn mười lăm phẩy tám tỷ cả gốc lẫn lãi. Tòa phúc thẩm chỉ buộc trả hơn sáu phẩy một sáu tỷ.",
+    "anh": [
+     "court gavel||gavel"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "TỶ ĐỒNG",
+     "hang": [
+      [
+       "CHO VAY",
+       5
+      ],
+      [
+       "ĐÒI",
+       15.8
+      ],
+      [
+       "ĐƯỢC",
+       6.16
+      ]
+     ],
+     "noi": [
+      2
+     ],
+     "dv": "",
+     "max": 17,
+     "nd": 2,
+     "nguon": "VietNamNet 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "TRẢ 1,5 TỶ RỒI THÔI",
+    "loi": "Tháng 8/2013, hai bên xác nhận còn nợ 6 tỷ, gồm 5 tỷ gốc và 1 tỷ lãi. Đến tháng 1/2016, công ty mới trả 1,5 tỷ, sau đó dừng.",
+    "loi_doc": "Tháng tám năm hai nghìn không trăm mười ba, hai bên xác nhận còn nợ sáu tỷ, gồm năm tỷ gốc và một tỷ lãi. Đến tháng một năm hai nghìn không trăm mười sáu, công ty mới trả một phẩy năm tỷ, sau đó dừng.",
+    "anh": [
+     "signing contract||contract"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "DÒNG THỜI GIAN",
+     "dong": [
+      [
+       "1/2012: VAY 5 TỶ",
+       60,
+       "trang"
+      ],
+      [
+       "8/2013: XÁC NHẬN NỢ 6 TỶ",
+       54,
+       "vang"
+      ],
+      [
+       "1/2016: TRẢ 1,5 TỶ",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "VietNamNet 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "KIỆN MUỘN 8 NĂM",
+    "loi": "Tháng 5/2024 mới khởi kiện, tính lãi 1,66% một tháng. Sơ thẩm buộc trả hơn 15,6 tỷ, nhưng phúc thẩm cho rằng đã hết thời hiệu khởi kiện.",
+    "loi_doc": "Tháng năm năm hai nghìn không trăm hai mươi tư mới khởi kiện, tính lãi một phẩy sáu sáu phần trăm một tháng. Sơ thẩm buộc trả hơn mười lăm phẩy sáu tỷ, nhưng phúc thẩm cho rằng đã hết thời hiệu khởi kiện.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "BẢN ÁN 531/2026/DS-PT · 22/10/2026",
+     "dong": [
+      [
+       "SƠ THẨM: 15,6 TỶ",
+       64,
+       "trang"
+      ],
+      [
+       "PHÚC THẨM: 6,16 TỶ",
+       72,
+       "vang"
+      ]
+     ],
+     "nguon": "VietNamNet 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "MẤT 9,82 TỶ",
+    "loi": "Khoản hơn 9,82 tỷ còn lại không được chấp nhận. Cho vay mà để quá lâu mới đòi, có thể mất phần lớn tiền lãi.",
+    "loi_doc": "Khoản hơn chín phẩy tám hai tỷ còn lại không được chấp nhận. Cho vay mà để quá lâu mới đòi, có thể mất phần lớn tiền lãi.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "KHÔNG ĐƯỢC CHẤP NHẬN",
+     "dong": [
+      [
+       "HƠN 9,82 TỶ",
+       100,
+       "do"
+      ]
+     ],
+     "nguon": "VietNamNet 30/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP3011AGRIBANK",
+  "tieu_de": "Agribank hạ lãi tiết kiệm online kỳ hạn 6–9 tháng từ 6,6% xuống 3,5%/năm: 9 ngân hàng giảm lãi huy động trong tháng 11",
+  "hook": [
+   "LÃI 6,6% CÒN 3,5%",
+   "GỬI ĐÂU BÂY GIỜ?"
+  ],
+  "nhan": "TIN NÓNG · 30/11/2026",
+  "short_caption": "Theo Dân trí 30/11/2026, trong tháng 11 có 9 ngân hàng giảm lãi huy động; Agribank hạ lãi online kỳ hạn 6–9 tháng từ 6,6% xuống 3,5%/năm, kỳ 12 tháng từ 6,8% xuống 5,4%/năm, trong khi BIDV và VietinBank vẫn niêm yết 6,6% kỳ 6 tháng.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "CHUYỂN HAY Ở LẠI?",
+   "loi": "Lãi online 6 tháng còn 3,5%, anh chị A: chuyển sang ngân hàng khác, hay B: vẫn gửi chỗ quen?",
+   "loi_doc": "Lãi online sáu tháng còn ba phẩy năm phần trăm, anh chị A: chuyển sang ngân hàng khác, hay B: vẫn gửi chỗ quen?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUYỂN HAY Ở LẠI?",
+    "dong": [
+     [
+      "A: CHUYỂN",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: Ở LẠI",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "GIẢM 3,1 ĐIỂM",
+    "loi": "Tháng 11 có 9 ngân hàng giảm lãi huy động. Mạnh nhất là Agribank: lãi online kỳ hạn 6 đến 9 tháng từ 6,6% xuống còn 3,5% một năm.",
+    "loi_doc": "Tháng mười một có chín ngân hàng giảm lãi huy động. Mạnh nhất là Agribank: lãi online kỳ hạn sáu đến chín tháng từ sáu phẩy sáu phần trăm xuống còn ba phẩy năm phần trăm một năm.",
+    "anh": [
+     "bank savings counter||bank"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "AGRIBANK ONLINE 6–9 THÁNG · %/NĂM",
+     "hang": [
+      [
+       "TRƯỚC",
+       6.6
+      ],
+      [
+       "NAY",
+       3.5
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 8,
+     "nd": 1,
+     "nguon": "Dân trí 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "12 THÁNG CÒN 5,4%",
+    "loi": "Kỳ hạn 12 tháng giảm từ 6,8% xuống 5,4%, bằng Vietcombank. Trong khi BIDV và VietinBank vẫn 6,8%.",
+    "loi_doc": "Kỳ hạn mười hai tháng giảm từ sáu phẩy tám phần trăm xuống năm phẩy bốn phần trăm, bằng Vietcombank. Trong khi BIDV và VietinBank vẫn sáu phẩy tám phần trăm.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "KỲ HẠN 12 THÁNG · %/NĂM",
+     "hang": [
+      [
+       "AGRIBANK",
+       5.4
+      ],
+      [
+       "VIETCOMBANK",
+       5.4
+      ],
+      [
+       "BIDV, VIETINBANK",
+       6.8
+      ]
+     ],
+     "noi": [
+      0
+     ],
+     "dv": "",
+     "max": 8,
+     "nd": 1,
+     "nguon": "Dân trí 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "6 THÁNG CHÊNH GẤP ĐÔI",
+    "loi": "Kỳ 6 tháng còn chênh hơn: Agribank 3,5%, Vietcombank 3%, BIDV và VietinBank 6,6%. Cùng nhóm ngân hàng Nhà nước mà chênh gần gấp đôi.",
+    "loi_doc": "Kỳ sáu tháng còn chênh hơn: Agribank ba phẩy năm phần trăm, Vietcombank ba phần trăm, BIDV và VietinBank sáu phẩy sáu phần trăm. Cùng nhóm ngân hàng Nhà nước mà chênh gần gấp đôi.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "KỲ HẠN 6 THÁNG · %/NĂM",
+     "hang": [
+      [
+       "VIETCOMBANK",
+       3
+      ],
+      [
+       "AGRIBANK",
+       3.5
+      ],
+      [
+       "BIDV, VIETINBANK",
+       6.6
+      ]
+     ],
+     "noi": [
+      0
+     ],
+     "dv": "",
+     "max": 8,
+     "nd": 1,
+     "nguon": "Dân trí 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "VPBANK CŨNG GIẢM",
+    "loi": "Nhóm tư nhân, VPBank giảm từ 26/11: kỳ 6 đến 11 tháng còn 6,5%, kỳ 36 tháng từ 6% xuống 5,5%. Lãi gửi giảm thì tiền nhàn rỗi có thêm lý do cân nhắc kênh khác.",
+    "loi_doc": "Nhóm tư nhân, VPBank giảm từ hai mươi sáu tháng mười một: kỳ sáu đến mười một tháng còn sáu phẩy năm phần trăm, kỳ ba mươi sáu tháng từ sáu phần trăm xuống năm phẩy năm phần trăm. Lãi gửi giảm thì tiền nhàn rỗi có thêm lý do cân nhắc kênh khác.",
+    "anh": [
+     "bank building||bank"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VPBANK TỪ 26/11",
+     "dong": [
+      [
+       "6–11 THÁNG: 6,5%",
+       64,
+       "vang"
+      ],
+      [
+       "36 THÁNG: CÒN 5,5%",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "Dân trí 30/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP3011DATO",
+  "tieu_de": "Từ 1/7/2027, hai trường hợp được chuyển sang đất ở mà không phải xin phép, không phải nộp tiền sử dụng đất: nhà mình có thuộc diện này?",
+  "hook": [
+   "LÊN ĐẤT Ở",
+   "KHÔNG MẤT TIỀN?"
+  ],
+  "nhan": "TIN NÓNG · 30/11/2026",
+  "short_caption": "Theo Dân trí 30/11/2026, Điều 54 Luật Đất đai (sửa đổi), hiệu lực từ 1/7/2027, quy định hai trường hợp chuyển sang đất ở không phải xin phép và không phải nộp tiền sử dụng đất: đất có nguồn gốc là đất ở chuyển lại thành đất ở, và đất phi nông nghiệp không phải đất ở, sử dụng ổn định lâu dài, phù hợp quy hoạch.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "NHÀ MÌNH THUỘC DIỆN NÀO?",
+   "loi": "Thửa đất nhà anh chị A: thuộc hai trường hợp này, hay B: vẫn phải xin phép?",
+   "loi_doc": "Thửa đất nhà anh chị A: thuộc hai trường hợp này, hay B: vẫn phải xin phép?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "NHÀ MÌNH THUỘC DIỆN NÀO?",
+    "dong": [
+     [
+      "A: THUỘC DIỆN",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: PHẢI XIN",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "TỪ 1/7/2027",
+    "loi": "Luật Đất đai sửa đổi có hiệu lực từ 1/7/2027. Điều 54 nêu hai trường hợp chuyển sang đất ở mà không phải xin phép, không phải nộp tiền sử dụng đất.",
+    "loi_doc": "Luật Đất đai sửa đổi có hiệu lực từ một tháng bảy năm hai nghìn không trăm hai mươi bảy. Điều năm mươi tư nêu hai trường hợp chuyển sang đất ở mà không phải xin phép, không phải nộp tiền sử dụng đất.",
+    "anh": [
+     "residential land plot||land"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "LUẬT ĐẤT ĐAI (SỬA ĐỔI) · ĐIỀU 54",
+     "dong": [
+      [
+       "2 TRƯỜNG HỢP",
+       96,
+       "vang"
+      ],
+      [
+       "KHÔNG XIN PHÉP · KHÔNG NỘP TIỀN",
+       44,
+       "trang"
+      ]
+     ],
+     "nguon": "Dân trí 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "TRƯỜNG HỢP 1",
+    "loi": "Thứ nhất: đất vốn là đất ở, đã chuyển sang mục đích khác, nay muốn chuyển lại thành đất ở.",
+    "loi_doc": "Thứ nhất: đất vốn là đất ở, đã chuyển sang mục đích khác, nay muốn chuyển lại thành đất ở.",
+    "anh": [
+     "village houses||houses"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "TRƯỜNG HỢP 1",
+     "dong": [
+      [
+       "VỐN LÀ ĐẤT Ở",
+       80,
+       "vang"
+      ],
+      [
+       "NAY CHUYỂN LẠI ĐẤT Ở",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Dân trí 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "TRƯỜNG HỢP 2",
+    "loi": "Thứ hai: hộ gia đình, cá nhân có đất phi nông nghiệp không phải đất ở, sử dụng ổn định lâu dài, và thửa đất phù hợp quy hoạch.",
+    "loi_doc": "Thứ hai: hộ gia đình, cá nhân có đất phi nông nghiệp không phải đất ở, sử dụng ổn định lâu dài, và thửa đất phù hợp quy hoạch.",
+    "anh": [
+     "land use planning map||map"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "TRƯỜNG HỢP 2",
+     "dong": [
+      [
+       "PHI NÔNG NGHIỆP",
+       72,
+       "vang"
+      ],
+      [
+       "ỔN ĐỊNH LÂU DÀI",
+       60,
+       "trang"
+      ],
+      [
+       "PHÙ HỢP QUY HOẠCH",
+       60,
+       "do"
+      ]
+     ],
+     "nguon": "Dân trí 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "CÒN LẠI PHẢI XIN",
+    "loi": "Chuyển đất trồng lúa, đất nông nghiệp sang phi nông nghiệp vẫn phải xin phép và nộp nghĩa vụ tài chính. Đất có lên đất ở được không, giá trị chênh rất lớn.",
+    "loi_doc": "Chuyển đất trồng lúa, đất nông nghiệp sang phi nông nghiệp vẫn phải xin phép và nộp nghĩa vụ tài chính. Đất có lên đất ở được không, giá trị chênh rất lớn.",
+    "anh": [
+     "rice field||rice paddy"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VẪN PHẢI XIN PHÉP",
+     "dong": [
+      [
+       "ĐẤT LÚA, NÔNG NGHIỆP",
+       64,
+       "do"
+      ],
+      [
+       "SANG PHI NÔNG NGHIỆP",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "Dân trí 30/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP3011TAISAN600",
+  "tieu_de": "Tài sản tài chính cá nhân người Việt từ 360 tỉ USD cuối 2022, McKinsey dự báo 600 tỉ USD năm 2027: chỉ 6% doanh nghiệp gia đình có hiến chương",
+  "hook": [
+   "TỪ 360 TỈ ĐÔ",
+   "LÊN 600 TỈ ĐÔ?"
+  ],
+  "nhan": "TIN NÓNG · 30/11/2026",
+  "short_caption": "Theo Tuổi Trẻ 30/11/2026 dẫn McKinsey, tài sản tài chính cá nhân tại Việt Nam ước 360 tỉ USD cuối 2022, dự báo 600 tỉ USD năm 2027; khảo sát PwC 2025 với 32 doanh nghiệp gia đình: chỉ 6% có hiến chương gia đình, 22% có thỏa thuận cổ đông.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ĐÃ TÍNH CHƯA?",
+   "loi": "Chuyện thừa kế tài sản gia đình, anh chị A: đã tính rồi, hay B: chưa nghĩ tới?",
+   "loi_doc": "Chuyện thừa kế tài sản gia đình, anh chị A: đã tính rồi, hay B: chưa nghĩ tới?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ĐÃ TÍNH CHƯA?",
+    "dong": [
+     [
+      "A: ĐÃ TÍNH",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHƯA",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "600 TỈ ĐÔ",
+    "loi": "Tiền mặt, tiền gửi, trái phiếu, chứng khoán của người Việt ước 360 tỉ đô cuối năm 2022. McKinsey dự báo năm 2027 đạt 600 tỉ đô.",
+    "loi_doc": "Tiền mặt, tiền gửi, trái phiếu, chứng khoán của người Việt ước ba trăm sáu mươi tỉ đô cuối năm hai nghìn không trăm hai mươi hai. McKinsey dự báo năm hai nghìn không trăm hai mươi bảy đạt sáu trăm tỉ đô.",
+    "anh": [
+     "Ho Chi Minh City skyline||city"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "TÀI SẢN TÀI CHÍNH CÁ NHÂN · TỈ USD",
+     "hang": [
+      [
+       "CUỐI 2022",
+       360
+      ],
+      [
+       "DỰ BÁO 2027",
+       600
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 650,
+     "nd": 0,
+     "nguon": "McKinsey, dẫn theo Tuổi Trẻ 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "1.233 NGƯỜI",
+    "loi": "Knight Frank ghi nhận Việt Nam có khoảng 1.233 người sở hữu tài sản ròng từ 30 triệu đô trở lên, dự báo lên khoảng 1.960 người năm 2031.",
+    "loi_doc": "Knight Frank ghi nhận Việt Nam có khoảng một nghìn hai trăm ba mươi ba người sở hữu tài sản ròng từ ba mươi triệu đô trở lên, dự báo lên khoảng một nghìn chín trăm sáu mươi người năm hai nghìn không trăm ba mươi mốt.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "NGƯỜI CÓ TỪ 30 TRIỆU USD",
+     "hang": [
+      [
+       "HIỆN NAY",
+       1233
+      ],
+      [
+       "DỰ BÁO 2031",
+       1960
+      ]
+     ],
+     "noi": [
+      0
+     ],
+     "dv": "",
+     "max": 2100,
+     "nd": 0,
+     "nguon": "Knight Frank, dẫn theo Tuổi Trẻ 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "CHỈ 6%",
+    "loi": "Nhưng khảo sát PwC năm 2025: chỉ 6% doanh nghiệp gia đình Việt có hiến chương gia đình, 22% có thỏa thuận cổ đông. Thế giới là 26% và 48%.",
+    "loi_doc": "Nhưng khảo sát PwC năm hai nghìn không trăm hai mươi lăm: chỉ sáu phần trăm doanh nghiệp gia đình Việt có hiến chương gia đình, hai mươi hai phần trăm có thỏa thuận cổ đông. Thế giới là hai mươi sáu và bốn mươi tám phần trăm.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "CÓ HIẾN CHƯƠNG GIA ĐÌNH · %",
+     "hang": [
+      [
+       "VIỆT NAM",
+       6
+      ],
+      [
+       "TOÀN CẦU",
+       26
+      ]
+     ],
+     "noi": [
+      0
+     ],
+     "dv": "",
+     "max": 30,
+     "nd": 0,
+     "nguon": "PwC 2025, dẫn theo Tuổi Trẻ 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "CỔ PHIẾU CHIA SAO?",
+    "loi": "Tài sản càng lớn, càng nhiều cổ phần, cổ phiếu. Không thống nhất ai quyết định, ai thừa kế, thì công ty gia đình dễ lục đục khi chuyển giao.",
+    "loi_doc": "Tài sản càng lớn, càng nhiều cổ phần, cổ phiếu. Không thống nhất ai quyết định, ai thừa kế, thì công ty gia đình dễ lục đục khi chuyển giao.",
+    "anh": [
+     "family meeting table||meeting"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CHUYỂN GIAO TÀI SẢN",
+     "dong": [
+      [
+       "AI QUYẾT ĐỊNH?",
+       72,
+       "vang"
+      ],
+      [
+       "AI THỪA KẾ?",
+       72,
+       "do"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 30/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ }
+]
