@@ -7081,7 +7081,7 @@ try{(function(){let mine=null;setInterval(()=>{try{const inD=(typeof BC!=='undef
  if(typeof skyM!=='undefined'&&skyM){if(!skyM.parent)scene.add(skyM);skyM.visible=true;skyM.frustumCulled=false;const m=skyM.material;if(m){if(m.transparent&&m.opacity<1){m.opacity=1}}}}catch(e){}},1000)})()}catch(e){}
 
 /* ===== QUẦN ÁO KHÔNG LÒI DA (28/11): khi gập gối, da chân nằm dưới quần lòi ra thành mảng trắng → quần áo được ưu tiên vẽ đè lên da (lệch độ sâu nhẹ, không tốn thêm lần vẽ) ===== */
-try{(function(){const done=new WeakSet();setInterval(()=>{try{scene.traverse(o=>{if(!o.isSkinnedMesh)return;(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>{if(!m||done.has(m))return;done.add(m);if(/_CLOTH|Bottoms|Tops|Shoes|Onepiece|Accessory/i.test(m.name||'')){m.polygonOffset=true;m.polygonOffsetFactor=-2;m.polygonOffsetUnits=-4;m.needsUpdate=true}})})}catch(e){}},700)})()}catch(e){}
+try{(function(){const done=new WeakSet();setInterval(()=>{try{scene.traverse(o=>{if(!o.isSkinnedMesh)return;(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>{if(!m||done.has(m))return;done.add(m);if(/_CLOTH|Bottoms|Tops|Shoes|Onepiece|Accessory/i.test(m.name||'')){m.polygonOffset=true;m.polygonOffsetFactor=-2;m.polygonOffsetUnits=-4;m.needsUpdate=true}})})}catch(e){}},4000)/* 30/11: duyệt cả cảnh 0,7 s/lần tốn ~30 ms → 4 s/lần */})()}catch(e){}
 
 /* ===== ĐIỆN THOẠI GỌN MÀN HÌNH (28/11): màn ngang thấp (điện thoại) — bảng xem đồ chia 2 cột chữ nhỏ, bảng giao dịch 16 ô một hàng, chữ hướng dẫn góc trái không đè cần điều khiển, nhiệm vụ không bị nhãn nút che ===== */
 try{(function(){const st=document.createElement('style');st.textContent=`@media (max-height:520px) and (orientation:landscape){
