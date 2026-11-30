@@ -113,7 +113,7 @@ canvas#gl{display:block;position:fixed;inset:0;width:100%;height:100%}
 <script src="lib/ShaderPass.js"></script>
 <script src="lib/UnrealBloomPass.js"></script>
 <script src="lib/GLTFLoader.js"></script><script src="lib/meshopt_decoder.js"></script>
-<script src="lib/SkeletonUtils.js"></script><script src="lib/fflate.min.js"></script><script src="lib/FBXLoader.js"></script><script src="lib/KTX2Loader.js"></script><script src="acct.js?v=20"></script>
+<script src="lib/SkeletonUtils.js"></script><script src="lib/fflate.min.js"></script><script src="lib/FBXLoader.js"></script><script src="lib/KTX2Loader.js"></script><script src="acct.js?v=21"></script>
 <script>
 /* ===== TIẾNG ANH / TIẾNG VIỆT (29/11): chọn ngôn ngữ (máy không phải tiếng Việt tự vào tiếng Anh). Bộ dịch cụm từ chạy trên mọi chữ giao diện (bảng, nút, thông báo) — có bộ nhớ đệm, chữ không dấu bỏ qua ngay nên không tốn máy. Tên riêng (tông môn, NPC, chiêu) giữ âm Hán-Việt như game kiếm hiệp quốc tế. ?lang=en / ?lang=vi ===== */
 try{(function(){
@@ -8342,7 +8342,7 @@ try{(function(){if(/nomonfx/.test(location.search))return;
 })()}catch(e){console.warn('monfx',e)}
 
 /* ===== CẢNH XA KHỔNG LỒ QUANH HUYỀN KIẾM THÀNH (30/11): phông nền không tới được, luôn ở chân trời theo người chơi nên không bị nhà cửa che hết. Bắc: Vạn Kiếm Sơn với thanh cự kiếm cắm xuyên mây và nghìn kiếm cắm trên sườn. Đông: Thiên Cung trôi trên mây, thác đổ. Tây: Cửu Thiên Kiếm Trận, vòng cự kiếm xoay quanh lõi linh quang. Nam: các trụ đá chống trời mang tháp. Màu tự hòa vào sương theo ngày đêm, đêm có linh quang lung linh. Ít khối, không va chạm. Tắt: ?nohkbg ===== */
-try{(function(){if(/nohkbg/.test(location.search)||typeof camera==='undefined')return;
+try{(function(){if(!/[?&]hkbg/.test(location.search)||typeof camera==='undefined')return;
  const G=new T.Group();G.renderOrder=-2;scene.add(G);const TINT=[];
  const L=(c,k,o)=>{const m=new T.MeshLambertMaterial(Object.assign({color:c,fog:false},o||{}));m.userData.b=new T.Color(c);m.userData.k=k*.45;TINT.push(m);return m};
  const tex=f=>{const c=document.createElement('canvas');c.width=c.height=128;f(c.getContext('2d'));return new T.CanvasTexture(c)};
