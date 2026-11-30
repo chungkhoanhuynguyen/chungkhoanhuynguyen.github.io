@@ -1,4 +1,4 @@
-# Tin nóng 2026-11-29 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-11-30 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[6] Ngân hàng thứ 7 tại Mỹ đóng cửa trong năm nay** – VnExpress Kinh doanh · Sun, 29 Nov 2026
   United Fidelity Bank nắm giữ hơn 5,4 tỷ USD tiền gửi vừa bị đóng cửa, ghi nhận vụ đổ vỡ ngân hàng lớn nhất trong hai năm.
@@ -9,9 +9,6 @@
 - **[6] Lạm phát cao, người Mỹ vẫn chi kỷ lục 13 tỉ USD mua sắm trực tuyến ngày Black Friday** – Tuổi Trẻ Thế giới · 11/29/2026 8:55:
   Chi tiêu trực tuyến dịp Black Friday tại Mỹ lập kỷ lục 13,1 tỉ USD, tăng 11%, và được dự báo tiếp tục tăng lên 15,1 tỉ USD trong ngày Cyber Monday.
   https://tuoitre.vn/lam-phat-cao-nguoi-my-van-chi-ky-luc-13-ti-usd-mua-sam-truc-tuyen-ngay-black-friday-100261129084139515.htm
-- **[6] Tin tức thế giới 28-11: Mỹ nổ súng vào tàu rời Iran; Ukraine dùng vũ khí laser** – Tuổi Trẻ Thế giới · 11/28/2026 6:02:
-  Mỹ vô hiệu hóa tàu đang cố rời Iran, trong khi Tehran tuyên bố sẽ đối đầu với lệnh phong tỏa; OpenAI kiện ngược lại Apple.
-  https://tuoitre.vn/tin-tuc-the-gioi-28-11-my-no-sung-vao-tau-roi-iran-ukraine-dung-vu-khi-laser-10026112805542239.htm
 - **[6] Một ngân hàng lớn ở Mỹ phá sản** – Thanh Niên Thế giới · Sun, 29 Nov 26 0
   Giới chức Mỹ đóng cửa ngân hàng United Fidelity với gần 6 tỉ USD tài sản do lo ngại khả năng đáp ứng nhu cầu rút tiền của khách hàng, đánh dấu vụ phá sản ngân hàng lớn nhất nước này kể từ năm 2024.
   https://thanhnien.vn/mot-ngan-hang-lon-o-my-pha-san-185261129072621149.htm
@@ -30,6 +27,9 @@
 - **[5] Bộ Công Thương: Thuế bổ sung Mỹ đề xuất áp với Việt Nam có thể giảm** – VnExpress Kinh doanh · Thu, 26 Nov 2026
   Mỹ dự kiến áp thuế bổ sung tối đa 35% với Việt Nam, nhưng Bộ Công Thương cho biết mức này có thể giảm còn 20% nếu hai nước đạt hiệp định thương mại đối ứng.
   https://vnexpress.net/bo-cong-thuong-thue-bo-sung-my-de-xuat-ap-voi-viet-nam-co-the-giam-5148936.html
+- **[5] SpaceX phản ứng giận dữ về thông tin Iran dùng vệ tinh Starlink tấn công Mỹ** – Tuổi Trẻ Thế giới · 11/30/2026 7:24:
+  Tập đoàn SpaceX của tỉ phú Elon Musk phản ứng giận dữ, cho rằng thông tin của báo Washington Post "sai sự thật" và yêu cầu xin lỗi.
+  https://tuoitre.vn/spacex-phan-ung-gian-du-ve-thong-tin-iran-dung-ve-tinh-starlink-tan-cong-my-100261130065420676.htm
 - **[5] WHO kêu gọi Mỹ dỡ bỏ lệnh trừng phạt Cuba** – Tuổi Trẻ Thế giới · 11/29/2026 12:44
   Ngày 29-11, Tổng giám đốc Tổ chức Y tế thế giới (WHO) Tedros Adhanom Ghebreyesus kêu gọi Mỹ dỡ bỏ các biện pháp trừng phạt đối với Cuba, trong bối cảnh quốc đảo Caribe này đang đối mặt với cuộc khủng hoảng kinh tế nghiêm
   https://tuoitre.vn/who-keu-goi-my-do-bo-lenh-trung-phat-cuba-100261129122445331.htm
@@ -42,18 +42,18 @@
 - **[5] Tin tức quốc tế ngày 28.11: Quân đội Mỹ bắn tàu vi phạm lệnh phong tỏa Iran** – Thanh Niên Thế giới · Sat, 28 Nov 26 0
   Quân đội Mỹ thông báo vô hiệu hóa tàu đang cố vượt phong tỏa tại eo biển Hormuz, Tổng thống Nga Vladimir Putin dự lễ bàn giao tàu ngầm hạt nhân mới là những tin tức quốc tế nổi bật sáng 28.11.
   https://thanhnien.vn/tin-tuc-quoc-te-ngay-2811-quan-doi-my-ban-tau-vi-pham-lenh-phong-toa-iran-185261128064114505.htm
+- **[4] Iran xem xét phương án quân sự để phá vòng phong tỏa của Mỹ** – VnExpress Thế giới · Mon, 30 Nov 2026
+  Quan chức quốc phòng Iran cho biết nước này đang cân nhắc những phương án sử dụng biện pháp quân sự để phá vòng phong tỏa của Mỹ.
+  https://vnexpress.net/iran-xem-xet-phuong-an-quan-su-de-pha-vong-phong-toa-cua-my-5150421.html
+- **[4] SpaceX bác tin Iran sử dụng Starlink để tập kích lực lượng Mỹ** – VnExpress Thế giới · Mon, 30 Nov 2026
+  SpaceX của Elon Musk bác bỏ thông tin rằng công nghệ vệ tinh Starlink của họ đã bị Iran sử dụng để tấn công các mục tiêu quân sự Mỹ.
+  https://vnexpress.net/spacex-bac-tin-iran-su-dung-starlink-de-tap-kich-luc-luong-my-5150329.html
 - **[4] Hai máy bay Mỹ va quệt, gãy cánh khi chuẩn bị xuất phát** – VnExpress Thế giới · Sat, 28 Nov 2026
   Hai máy bay của American Airlines va chạm nhau khi đang di chuyển trên đường lăn để chuẩn bị cất cánh tại sân bay bang Virginia.
   https://vnexpress.net/hai-may-bay-my-va-quet-gay-canh-khi-chuan-bi-xuat-phat-5149849.html
 - **[4] Iran tuyên bố bắn cảnh cáo, buộc F-16 Mỹ bỏ nhiệm vụ** – VnExpress Thế giới · Fri, 27 Nov 2026
   Iran đăng video bám bắt "F-16 Mỹ", cho biết phi cơ phải cơ động gấp và hủy nhiệm vụ sau phát bắn cảnh cáo của đơn vị phòng không.
   https://vnexpress.net/iran-tuyen-bo-ban-canh-cao-buoc-f-16-my-bo-nhiem-vu-5149640.html
-- **[4] Bão ập vào miền đông nước Mỹ, gần một triệu hộ mất điện** – VnExpress Thế giới · Fri, 27 Nov 2026
-  Mưa lớn cùng gió mạnh từ trận bão càn quét khu vực miền trung và miền đông nước Mỹ, khiến gần một triệu hộ mất điện.
-  https://vnexpress.net/bao-ap-vao-mien-dong-nuoc-my-gan-mot-trieu-ho-mat-dien-5149407.html
-- **[4] 'Ngòi nổ' hạt nhân khiến hai lãnh đạo Bắc Âu điện đàm với ông Putin** – VnExpress Thế giới · Fri, 27 Nov 2026
-  Lo ngại căng thẳng với Nga ở biển Baltic vượt tầm kiểm soát, hai lãnh đạo Bắc Âu đã tìm cách điện đàm với ông Putin để "tháo ngòi nổ".
-  https://vnexpress.net/ngoi-no-hat-nhan-khien-hai-lanh-dao-bac-au-dien-dam-voi-ong-putin-5148947.html
 - **[4] Chứng khoán Mỹ sắp giao dịch 23 giờ mỗi ngày** – VnExpress Kinh doanh · Sun, 29 Nov 2026
   Từ tuần sau, Nasdaq và một số sở giao dịch lớn tại Mỹ sẽ kéo dài thời gian giao dịch lên 23 giờ mỗi ngày, 5 ngày mỗi tuần.
   https://vnexpress.net/chung-khoan-my-sap-giao-dich-23-gio-moi-ngay-5150207.html
@@ -72,6 +72,6 @@
 - **[4] Ngân hàng vẫn chào lãi suất tiết kiệm tới 9,6% một năm** – VnExpress Kinh doanh · Thu, 26 Nov 2026
   Lãi suất niêm yết hạ nhiệt, song mức ưu đãi tại nhiều nhà băng vẫn trên 9% một năm, áp dụng kèm điều kiện hạn chế rút trước hạn.
   https://vnexpress.net/ngan-hang-van-chao-lai-suat-tiet-kiem-toi-9-6-mot-nam-5148499.html
-- **[4] Giá vàng thế giới tăng trở lại sau khi mất mốc 3.500 USD** – VnExpress Kinh doanh · Wed, 25 Nov 2026
-  Mỗi ounce vàng đảo chiều tăng hơn 30 USD, ngay sau khi xuống sát 3.420 USD vì báo cáo lạm phát Mỹ.
-  https://vnexpress.net/gia-vang-the-gioi-tang-tro-lai-sau-khi-mat-moc-3-500-usd-5148917.html
+- **[4] Iran tuyên bố bắn rơi drone ở Hormuz, dàn quân dọc biên giới đối phó Mỹ** – Tuổi Trẻ Thế giới · 11/29/2026 10:39
+  Iran nói đã bắn hạ một drone trinh sát ở Hormuz và bố trí lực lượng dọc biên giới đề phòng Mỹ tấn công trên bộ.
+  https://tuoitre.vn/iran-tuyen-bo-ban-roi-drone-o-hormuz-dan-quan-doc-bien-gioi-doi-pho-my-100261129102929558.htm
