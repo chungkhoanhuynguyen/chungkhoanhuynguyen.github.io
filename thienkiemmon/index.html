@@ -2769,7 +2769,7 @@ function bankPanel(){const P=$('npcp');P.style.display='block';P.dataset.src='np
  `<div class="bkst"><span>Trong kho<br><b>💎 ${fm(BANK.stone)}</b></span><span style="text-align:right">Trên người<br><b>💎 ${fm(TU.stone)}</b></span></div>`+
  `<div style="display:flex;gap:4px;margin:6px 0"><button data-x="bdep" data-k="half" style="flex:1" ${TU.stone<10?'disabled':''}>Gửi ½</button><button data-x="bdep" data-k="all" style="flex:1" ${TU.stone<10?'disabled':''}>Gửi hết</button><button data-x="bwd" style="flex:1" ${BANK.stone<1?'disabled':''}>Rút hết</button></div>`+
  `<div class="bkh">Kho đồ <small>${BANK.items.length}/20 · chạm để rút về túi</small></div><div class="bkg">${vault.join('')}</div>`+
- `<div class="bkh">Túi của bạn <small>phẩm Lam trở lên · chạm để gửi</small></div><div class="bkg" style="max-height:26vh;overflow:auto">${bag||'<small style="grid-column:1/-1;opacity:.7">Không có món đủ phẩm để gửi</small>'}</div>`+
+ `<div class="bkh">Túi của bạn <small>phẩm Lục trở lên · chạm để gửi</small></div><div class="bkg" style="max-height:26vh;overflow:auto">${bag||'<small style="grid-column:1/-1;opacity:.7">Không có món đủ phẩm để gửi</small>'}</div>`+
  '<button data-x="close" style="margin-top:8px;width:100%">Đóng</button>';P._fee=fee}
 function bankAct(x,k){const P=$('npcp');if(x==='bdep'){const n=k==='all'?TU.stone:Math.floor(TU.stone/2),fee=Math.ceil(n*.3);TU.stone-=n;BANK.stone+=n-fee;chat(`Gửi ${n} linh thạch, phí ${fee}. Trong kho: ${BANK.stone}.`,'s');sfx('coin')}
  else if(x==='bwd'){TU.stone+=BANK.stone;chat(`Rút ${BANK.stone} linh thạch.`,'s');BANK.stone=0;sfx('coin')}
