@@ -1,0 +1,152 @@
+[
+ {
+  "ra": "_fb/tin_chart/out/SN3011VANG11.jpg",
+  "ten": "Vàng thế giới (XAU/USD)",
+  "sym": "USD/ounce · đóng cửa 27/11/2026",
+  "gia": "3.668,5",
+  "doi": "Hồi từ đáy 3.425,2 (25/11)",
+  "mau_doi": "xanh",
+  "st": [
+   [
+    "SJC mua – bán 30/11",
+    "131 – 136 tr"
+   ],
+   [
+    "Chênh mua bán",
+    "5 tr/lượng"
+   ],
+   [
+    "Giảm 5/11–22/11",
+    "11 tr/lượng"
+   ]
+  ],
+  "hook1": "Mất 11 triệu.",
+  "hook2": "Hồi được 3 triệu???",
+  "loai": "nen",
+  "hh": "gold",
+  "den_ngay": "2026-11-27",
+  "n": 125,
+  "diem": [
+   {
+    "t": "2026-11-09",
+    "g": 4157.7,
+    "chu": "4.157,7 (9/11)",
+    "dx": -60,
+    "dy": -10
+   },
+   {
+    "t": "2026-11-25",
+    "g": 3425.2,
+    "chu": "Đáy 3.425,2 (25/11)",
+    "dx": -90,
+    "dy": 20
+   }
+  ],
+  "muc": [
+   {
+    "g": 3668.5,
+    "chu": "3.668,5"
+   }
+  ],
+  "nguon": "Nến GC=F · MA20 cam, MA50 tím · SJC: CafeF 30/11/2026",
+  "nhan": "GIÁ VÀNG · 30/11/2026",
+  "tin": "Vàng trong nước hồi 2,5–3 triệu/lượng sau khi giảm 11 triệu từ 5/11 đến 22/11; sáng 30/11 SJC 131–136 triệu",
+  "ma_ngan": "XAU/USD",
+  "ten_dai": "Vàng thế giới · USD/ounce · đóng cửa 27/11"
+ },
+ {
+  "ra": "_fb/tin_chart/out/SN3011GUI18TR.jpg",
+  "nhan": "ĐIỀU TRA · 30/11/2026",
+  "ten": "Muốn lãi 18 triệu/tháng",
+  "sym": "Tiền gốc cần gửi · lãi online khảo sát 29/11",
+  "gia": "3,22 – 9 tỷ",
+  "doi": "Tùy ngân hàng, kỳ hạn",
+  "mau_doi": "do",
+  "st": [
+   [
+    "Big4 3 tháng 2,4%",
+    "9 tỷ"
+   ],
+   [
+    "Big4 12 tháng 5,4%",
+    "4 tỷ"
+   ],
+   [
+    "LPBank 12 tháng 6,7%",
+    "3,22 tỷ"
+   ]
+  ],
+  "hook1": "Không đi làm, lãi 18 triệu.",
+  "hook2": "Cần gửi tới 9 tỷ???",
+  "tin": "Muốn nhận lãi 18 triệu/tháng: gửi 12 tháng ở Big4 lãi 5,4% cần 4 tỷ, gửi 3 tháng lãi 2,4% cần 9 tỷ.",
+  "loai": "cot",
+  "cot": [
+   [
+    "LPBank 12T",
+    3.22,
+    "3,22"
+   ],
+   [
+    "Big4 12T",
+    4,
+    "4"
+   ],
+   [
+    "Big4 3T",
+    9,
+    "9"
+   ]
+  ],
+  "noi": [
+   2
+  ],
+  "chenh": "Chênh 5,78 tỷ",
+  "nguon": "Nguồn: CafeF 30/11/2026",
+  "co1": 32
+ },
+ {
+  "ra": "_fb/tin_chart/out/SN3011VAYNHA.jpg",
+  "nhan": "ĐIỀU TRA · 30/11/2026",
+  "ten": "Vay mua căn hộ Hà Nội",
+  "sym": "Tỷ đồng · CafeF 30/11/2026",
+  "gia": "13,5 triệu",
+  "doi": "Trả gốc + lãi mỗi tháng (thời gian ưu đãi)",
+  "mau_doi": "do",
+  "st": [
+   [
+    "Giá căn hộ",
+    "4,1 tỷ"
+   ],
+   [
+    "Vay ngân hàng",
+    "1,5 tỷ"
+   ],
+   [
+    "Lãi ưu đãi 2–3 năm đầu",
+    "6 – 7,5%"
+   ]
+  ],
+  "hook1": "Vay 1,5 tỷ mua nhà.",
+  "hook2": "Hết ưu đãi thì sao???",
+  "tin": "Lãi suất hạ nhiệt, người mua nhà trở lại: vay 1,5 tỷ mua căn 4,1 tỷ, trả khoảng 13,5 triệu/tháng trong thời gian ưu đãi.",
+  "loai": "cot",
+  "cot": [
+   [
+    "Giá căn hộ",
+    4.1,
+    "4,1"
+   ],
+   [
+    "Vay ngân hàng",
+    1.5,
+    "1,5"
+   ]
+  ],
+  "noi": [
+   1
+  ],
+  "chenh": "Chênh 2,6 tỷ",
+  "nguon": "Nguồn: CafeF 30/11/2026",
+  "co1": 32
+ }
+]

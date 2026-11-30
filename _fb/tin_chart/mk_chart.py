@@ -39,7 +39,7 @@ def ve(c):
             t = fig.text(x, .885, b, fontsize=16, fontweight='bold', color='white', va='center'); x += t.get_window_extent(R).width / 1080 + .028
     # 29/11 anh Huy gợi ý: kiểu ảnh app giá – chart chiếm gần hết khung, thẻ tin báo, hook 2 dòng to đè lên chart (đen + đỏ)
     if not APP:
-        fig.text(.5, .812, c['hook1'], fontsize=c.get('co1', 34), fontweight='black', color=INK, ha='center', va='center')
+        fig.text(.5, c.get('h1y', .824), c['hook1'], fontsize=c.get('co1', 34), fontweight='black', color=INK, ha='center', va='center')
         fig.text(.5, .757, c['hook2'], fontsize=c.get('co2', 34), fontweight='black', color=INK, ha='center', va='center',
                  bbox=dict(boxstyle='round,pad=0.25', fc='#ffd23f', ec='none'))
         fig.add_artist(plt.Line2D([0, 1], [.718, .718], color=INK, lw=3))

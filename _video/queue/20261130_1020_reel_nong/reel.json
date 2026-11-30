@@ -1,0 +1,1841 @@
+[
+ {
+  "key": "SN3011GUI18TR",
+  "tieu_de": "Muốn có 18 triệu mỗi tháng mà không đi làm: gửi kỳ hạn 12 tháng ở Big4 cần 4 tỷ, kỳ hạn 3 tháng cần tới 9 tỷ – tiền tiết kiệm còn nuôi nổi ai???",
+  "hook": [
+   "18 TRIỆU/THÁNG",
+   "GỬI 3,2 HAY 9 TỶ?"
+  ],
+  "nhan": "ĐIỀU TRA · 30/11/2026",
+  "short_caption": "Theo CafeF 30/11/2026 (lãi suất online khảo sát ngày 29/11), muốn nhận lãi khoảng 18 triệu đồng/tháng: gửi 12 tháng ở BIDV, VietinBank, Vietcombank lãi 5,4%/năm cần 4 tỷ; gửi 3 tháng lãi 2,4%/năm cần 9 tỷ; LPBank 12 tháng 6,7%/năm cần khoảng 3,22 tỷ.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "GỬI HẾT HAY CHIA?",
+   "loi": "Có 4 tỷ trong tay, anh chị A: gửi hết ngân hàng ăn lãi, hay B: chia sang nhiều kênh?",
+   "loi_doc": "Có bốn tỷ trong tay, anh chị A: gửi hết ngân hàng ăn lãi, hay B: chia sang nhiều kênh?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "GỬI HẾT HAY CHIA?",
+    "dong": [
+     [
+      "A: GỬI HẾT",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHIA KÊNH",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "CÓ THỂ TỚI 9 TỶ",
+    "loi": "Muốn có 18 triệu mỗi tháng mà không phải đi làm, cần gửi ngân hàng bao nhiêu? Khoan, CafeF ngày 30/11 tính ra có trường hợp phải gửi tới 9 tỷ.",
+    "loi_doc": "Muốn có mười tám triệu mỗi tháng mà không phải đi làm, cần gửi ngân hàng bao nhiêu? Khoan, CafeF ngày ba mươi tháng mười một tính ra có trường hợp phải gửi tới chín tỷ.",
+    "anh": [
+     "bank cash money||banknotes"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "LÃI 18 TRIỆU/THÁNG CẦN GỬI",
+     "dong": [
+      [
+       "TỪ 3,22 TỶ",
+       90,
+       "vang"
+      ],
+      [
+       "ĐẾN 9 TỶ ĐỒNG",
+       80,
+       "do"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "18 TRIỆU/THÁNG",
+      "GỬI 3,2 HAY 9 TỶ?"
+     ],
+     "lat": "CÓ NƠI CẦN 9 TỶ",
+     "tu": "Khoan",
+     "phu": "CafeF 30/11/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "9 tỷ"
+    ]
+   },
+   {
+    "chu_to": "2,4% THÌ CẦN 9 TỶ",
+    "loi": "BIDV, VietinBank, Vietcombank trả 2,4% một năm cho kỳ hạn 3 tháng. Muốn lãi 18 triệu mỗi tháng phải gửi 9 tỷ. Gửi 12 tháng lãi 5,4%, vẫn cần 4 tỷ.",
+    "loi_doc": "BIDV, VietinBank, Vietcombank trả hai phẩy bốn phần trăm một năm cho kỳ hạn ba tháng. Muốn lãi mười tám triệu mỗi tháng phải gửi chín tỷ. Gửi mười hai tháng lãi năm phẩy bốn phần trăm, vẫn cần bốn tỷ.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "BIDV · VIETINBANK · VIETCOMBANK",
+     "dong": [
+      [
+       "3 THÁNG 2,4%: 9 TỶ",
+       72,
+       "do"
+      ],
+      [
+       "12 THÁNG 5,4%: 4 TỶ",
+       72,
+       "vang"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    },
+    "dt": {
+     "loai": "ban_goc",
+     "dong": [
+      [
+       "Với mục tiêu thu về 18 triệu đồng/tháng, tương đương 54 triệu đồng sau 1 kỳ hạn 3 tháng […]",
+       "dau"
+      ],
+      [
+       "BIDV, VietinBank và Vietcombank cùng niêm yết lãi suất 2,4%/năm cho kỳ hạn 3 tháng; 3%/năm cho kỳ hạn 9 tháng; 5,4%/năm cho kỳ hạn 12 tháng.",
+       ""
+      ],
+      [
+       "- Gửi tiết kiệm kỳ hạn 3 tháng: Tiền gốc = 54 triệu đồng/(2,4% x 3/12) = 9.000.000.000 đồng (9 tỷ đồng)",
+       "dam"
+      ],
+      [
+       "- Gửi tiết kiệm kỳ hạn 12 tháng: Tiền gốc = 216 triệu đồng/(5,4% x 12/12) = 4.000.000.000 đồng (4 tỷ đồng)",
+       "dam"
+      ]
+     ],
+     "to": [
+      [
+       1,
+       "BIDV"
+      ],
+      [
+       2,
+       "9 tỷ"
+      ],
+      [
+       3,
+       "4 tỷ"
+      ]
+     ],
+     "nhan": "BẢN GỐC · CAFEF",
+     "nguon": "Trích nguyên văn CafeF 30/11/2026 · chữ dựng lại cho dễ đọc"
+    },
+    "tu_khoa": [
+     "9 tỷ"
+    ]
+   },
+   {
+    "chu_to": "CHÊNH GẦN 800 TRIỆU",
+    "loi": "Chọn nơi trả cao hơn thì đỡ hơn: LPBank 6,7% kỳ hạn 12 tháng, cần khoảng 3,22 tỷ. So với 4 tỷ ở nhóm Big4, đỡ gần 800 triệu tiền gốc.",
+    "loi_doc": "Chọn nơi trả cao hơn thì đỡ hơn: LPBank sáu phẩy bảy phần trăm kỳ hạn mười hai tháng, cần khoảng ba phẩy hai hai tỷ. So với bốn tỷ ở nhóm Big4, đỡ gần tám trăm triệu tiền gốc.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "TIỀN GỐC CẦN GỬI · TỶ ĐỒNG",
+     "hang": [
+      [
+       "LPBANK 12T",
+       3.22
+      ],
+      [
+       "BIG4 12T",
+       4
+      ],
+      [
+       "BIG4 3T",
+       9
+      ]
+     ],
+     "noi": [
+      0
+     ],
+     "dv": "",
+     "max": 10,
+     "nd": 2,
+     "nguon": "CafeF 30/11/2026"
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "KỲ HẠN 12 THÁNG · TỶ ĐỒNG",
+     "a": [
+      "BIG4 5,4%",
+      4
+     ],
+     "b": [
+      "LPBANK 6,7%",
+      3.22
+     ],
+     "dv": " TỶ",
+     "max": 5,
+     "tu_b": "3,22",
+     "nguon": "CafeF 30/11/2026"
+    },
+    "tu_khoa": [
+     "3,22"
+    ]
+   },
+   {
+    "chu_to": "LÃI CÒN ĐỔI",
+    "loi": "Lưu ý đây là lãi online khảo sát ngày 29/11, có thể thay đổi theo thời điểm và số tiền gửi. Bao nhiêu tiền mới đủ sống bằng lãi, là câu hỏi ai giữ tiền nhàn rỗi cũng phải tự tính.",
+    "loi_doc": "Lưu ý đây là lãi online khảo sát ngày hai mươi chín tháng mười một, có thể thay đổi theo thời điểm và số tiền gửi. Bao nhiêu tiền mới đủ sống bằng lãi, là câu hỏi ai giữ tiền nhàn rỗi cũng phải tự tính.",
+    "anh": [
+     "bank counter||bank"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "LÃI ONLINE · KHẢO SÁT 29/11",
+     "dong": [
+      [
+       "CÓ THỂ THAY ĐỔI",
+       72,
+       "vang"
+      ],
+      [
+       "THEO THỜI ĐIỂM, SỐ TIỀN",
+       50,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline_(time_lapse).webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "counting cash money"
+ },
+ {
+  "key": "SN3011VAYNHA",
+  "tieu_de": "Vay 1,5 tỷ mua căn hộ 4,1 tỷ, mỗi tháng trả khoảng 13,5 triệu trong thời gian ưu đãi: lãi vay mua nhà về 6–7,5%, hết ưu đãi thì sao???",
+  "hook": [
+   "VAY 1,5 TỶ MUA NHÀ",
+   "13,5 TR/THÁNG?"
+  ],
+  "nhan": "ĐIỀU TRA · 30/11/2026",
+  "short_caption": "Theo CafeF 30/11/2026, lãi vay mua nhà ưu đãi 2–3 năm đầu ở nhiều ngân hàng còn khoảng 6–7,5%; một người mua căn hộ 4,1 tỷ đồng ở Hà Nội vay 1,5 tỷ, trả cả gốc và lãi khoảng 13,5 triệu đồng/tháng trong thời gian ưu đãi. Chuyên gia khuyên tính cả kịch bản lãi tăng trở lại.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "MUA HAY CHỜ?",
+   "loi": "Vay 1,5 tỷ mua nhà lúc này, anh chị thấy A: hợp lý, hay B: nên chờ thêm?",
+   "loi_doc": "Vay một phẩy năm tỷ mua nhà lúc này, anh chị thấy A: hợp lý, hay B: nên chờ thêm?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "MUA HAY CHỜ?",
+    "dong": [
+     [
+      "A: HỢP LÝ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHỜ THÊM",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "13,5 TRIỆU MỖI THÁNG",
+    "loi": "Vay 1,5 tỷ mua nhà, mỗi tháng trả 13,5 triệu, nghe có dễ thở không? Khoan, đó mới là mức trong thời gian ưu đãi, theo CafeF ngày 30/11.",
+    "loi_doc": "Vay một phẩy năm tỷ mua nhà, mỗi tháng trả mười ba phẩy năm triệu, nghe có dễ thở không? Khoan, đó mới là mức trong thời gian ưu đãi, theo CafeF ngày ba mươi tháng mười một.",
+    "anh": [
+     "apartment building||apartment block"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VAY MUA NHÀ · HÀ NỘI",
+     "dong": [
+      [
+       "VAY 1,5 TỶ",
+       90,
+       "vang"
+      ],
+      [
+       "TRẢ 13,5 TRIỆU/THÁNG",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "VAY 1,5 TỶ MUA NHÀ",
+      "13,5 TR/THÁNG?"
+     ],
+     "lat": "MỚI LÀ MỨC ƯU ĐÃI",
+     "tu": "Khoan",
+     "phu": "CafeF 30/11/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "13,5"
+    ]
+   },
+   {
+    "chu_to": "CĂN 4,1 TỶ, VAY 1,5 TỶ",
+    "loi": "Một người quê Ninh Bình mua căn hộ 4,1 tỷ ở Hà Nội, vay ngân hàng 1,5 tỷ. Với lãi ưu đãi hiện tại, cả gốc và lãi khoảng 13,5 triệu một tháng.",
+    "loi_doc": "Một người quê Ninh Bình mua căn hộ bốn phẩy một tỷ ở Hà Nội, vay ngân hàng một phẩy năm tỷ. Với lãi ưu đãi hiện tại, cả gốc và lãi khoảng mười ba phẩy năm triệu một tháng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "CĂN HỘ HÀ NỘI · TỶ ĐỒNG",
+     "hang": [
+      [
+       "GIÁ CĂN HỘ",
+       4.1
+      ],
+      [
+       "VAY NGÂN HÀNG",
+       1.5
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 5,
+     "nd": 1,
+     "nguon": "CafeF 30/11/2026"
+    },
+    "dt": {
+     "loai": "ban_goc",
+     "dong": [
+      [
+       "[…] vừa quyết định vay ngân hàng 1,5 tỷ đồng để mua căn hộ tại Hà Nội với giá 4,1 tỷ đồng.",
+       "dau"
+      ],
+      [
+       "Với mức lãi suất trong thời gian ưu đãi như hiện nay, mỗi tháng gia đình tôi phải trả cả gốc và lãi khoảng 13,5 triệu đồng.",
+       "dam"
+      ]
+     ],
+     "to": [
+      [
+       0,
+       "4,1 tỷ"
+      ],
+      [
+       1,
+       "13,5"
+      ]
+     ],
+     "nhan": "BẢN GỐC · CAFEF",
+     "nguon": "Trích nguyên văn CafeF 30/11/2026 · chữ dựng lại cho dễ đọc"
+    },
+    "tu_khoa": [
+     "4,1 tỷ"
+    ]
+   },
+   {
+    "chu_to": "ƯU ĐÃI 6 – 7,5%",
+    "loi": "Mức ưu đãi 2 đến 3 năm đầu ở nhiều ngân hàng hiện chỉ còn khoảng 6 đến 7,5%. Nhưng chính người vay cũng nói: lãi vay mua nhà thực ra chưa giảm sâu.",
+    "loi_doc": "Mức ưu đãi hai đến ba năm đầu ở nhiều ngân hàng hiện chỉ còn khoảng sáu đến bảy phẩy năm phần trăm. Nhưng chính người vay cũng nói: lãi vay mua nhà thực ra chưa giảm sâu.",
+    "anh": [
+     "bank counter||bank"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "LÃI VAY MUA NHÀ ƯU ĐÃI",
+     "dong": [
+      [
+       "6 – 7,5%/NĂM",
+       100,
+       "vang"
+      ],
+      [
+       "CHỈ 2–3 NĂM ĐẦU",
+       60,
+       "do"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    },
+    "dt": {
+     "loai": "ban_goc",
+     "dong": [
+      [
+       "Lãi suất vay mua nhà thực ra chưa giảm sâu, nhưng mức ưu đãi trong 2-3 năm đầu tại nhiều ngân hàng hiện chỉ còn khoảng 6-7,5%.",
+       "dam"
+      ]
+     ],
+     "to": [
+      [
+       0,
+       "chưa giảm sâu"
+      ]
+     ],
+     "nhan": "BẢN GỐC · CAFEF",
+     "nguon": "Trích nguyên văn CafeF 30/11/2026"
+    },
+    "tu_khoa": [
+     "7,5"
+    ]
+   },
+   {
+    "chu_to": "TÍNH CẢ LÚC LÃI TĂNG",
+    "loi": "Chuyên gia khuyên đừng chỉ nhìn lãi ưu đãi ban đầu, phải tính khả năng trả nợ cả khi lãi tăng trở lại. Lãi vay cũng là con số thị trường chứng khoán theo dõi sát với nhóm ngân hàng và bất động sản.",
+    "loi_doc": "Chuyên gia khuyên đừng chỉ nhìn lãi ưu đãi ban đầu, phải tính khả năng trả nợ cả khi lãi tăng trở lại. Lãi vay cũng là con số thị trường chứng khoán theo dõi sát với nhóm ngân hàng và bất động sản.",
+    "anh": [
+     "apartment building construction||apartment block"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CHUYÊN GIA KHUYÊN",
+     "dong": [
+      [
+       "TÍNH CẢ KỊCH BẢN",
+       64,
+       "trang"
+      ],
+      [
+       "LÃI TĂNG TRỞ LẠI",
+       84,
+       "do"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Studio_Ocho_Ocho_Construction_Timelapse.webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline_(time_lapse).webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "apartment building construction"
+ },
+ {
+  "key": "SN3011VANG11",
+  "tieu_de": "Vàng miếng mất 11 triệu từ 5/11 đến 22/11, một tuần mới hồi 2,5–3 triệu: sáng 30/11 SJC 131–136 triệu, mua xong bán ngay vẫn lỗ 5 triệu???",
+  "hook": [
+   "MẤT 11 TRIỆU",
+   "HỒI ĐƯỢC 3 TRIỆU?"
+  ],
+  "nhan": "ĐIỀU TRA · 30/11/2026",
+  "short_caption": "Theo CafeF 30/11/2026: sáng 30/11 vàng miếng SJC, PNJ, DOJI, Bảo Tín Mạnh Hải niêm yết 131–136 triệu đồng/lượng, chênh mua bán 5 triệu; Bảo Tín Minh Châu chênh tới 6,5 triệu. Giá trong nước hồi khoảng 2,5–3 triệu trong tuần sau khi giảm 11 triệu từ 5/11 đến 22/11.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "GỠ HAY CÒN XA?",
+   "loi": "Mất 11 triệu, hồi được 3 triệu, người đang giữ vàng thấy A: đang gỡ dần, hay B: còn xa mới về bờ?",
+   "loi_doc": "Mất mười một triệu, hồi được ba triệu, người đang giữ vàng thấy A: đang gỡ dần, hay B: còn xa mới về bờ?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "GỠ HAY CÒN XA?",
+    "dong": [
+     [
+      "A: ĐANG GỠ DẦN",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CÒN XA",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "HỒI 3, MẤT 11",
+    "loi": "Mất 11 triệu một lượng, hồi được 3 triệu, người mua vàng đã gỡ chưa? Khoan, sáng 30/11 mua xong bán ngay vẫn lỗ 5 triệu.",
+    "loi_doc": "Mất mười một triệu một lượng, hồi được ba triệu, người mua vàng đã gỡ chưa? Khoan, sáng ba mươi tháng mười một mua xong bán ngay vẫn lỗ năm triệu.",
+    "anh": [
+     "gold bullion bars||gold bars"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG MIẾNG TRONG NƯỚC",
+     "dong": [
+      [
+       "−11 TRIỆU (5/11–22/11)",
+       64,
+       "do"
+      ],
+      [
+       "+2,5–3 TRIỆU TUẦN QUA",
+       64,
+       "vang"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "MẤT 11 TRIỆU",
+      "HỒI ĐƯỢC 3 TRIỆU?"
+     ],
+     "lat": "MUA BÁN NGAY LỖ 5",
+     "tu": "Khoan",
+     "phu": "CafeF 30/11/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "11"
+    ]
+   },
+   {
+    "chu_to": "17 NGÀY MẤT 11 TRIỆU",
+    "loi": "Theo CafeF, vàng trong nước giảm mạnh 11 triệu một lượng từ ngày 5/11 đến 22/11. Tuần qua mới hồi được khoảng 2,5 đến 3 triệu.",
+    "loi_doc": "Theo CafeF, vàng trong nước giảm mạnh mười một triệu một lượng từ ngày năm tháng mười một đến hai mươi hai tháng mười một. Tuần qua mới hồi được khoảng hai phẩy năm đến ba triệu.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG TRONG NƯỚC",
+     "dong": [
+      [
+       "GIẢM 11 TRIỆU/LƯỢNG",
+       72,
+       "do"
+      ],
+      [
+       "HỒI 2,5 – 3 TRIỆU",
+       72,
+       "vang"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    },
+    "dt": {
+     "loai": "ban_goc",
+     "dong": [
+      [
+       "Tuần qua, giá vàng trong nước đã có sự hồi phục khoảng 2,5 – 3 triệu đồng/lượng sau khi giảm mạnh 11 triệu đồng/lượng từ ngày 5/11 đến ngày 22/11.",
+       "dam"
+      ],
+      [
+       "Cuối ngày 29/11, giá vàng miếng trên thị trường phổ biến ở mức 131,0 – 136,0 triệu đồng/lượng.",
+       ""
+      ]
+     ],
+     "to": [
+      [
+       0,
+       "11 triệu"
+      ],
+      [
+       1,
+       "Tuần qua"
+      ]
+     ],
+     "nhan": "BẢN GỐC · CAFEF",
+     "nguon": "Trích nguyên văn CafeF 30/11/2026"
+    },
+    "tu_khoa": [
+     "11 triệu"
+    ]
+   },
+   {
+    "chu_to": "CHÊNH 5 ĐẾN 6,5 TRIỆU",
+    "loi": "Sáng 30/11, SJC, PNJ, DOJI, Bảo Tín Mạnh Hải cùng niêm yết 131 triệu mua vào, 136 triệu bán ra, chênh 5 triệu. Ở Bảo Tín Minh Châu, chênh tới 6,5 triệu.",
+    "loi_doc": "Sáng ba mươi tháng mười một, SJC, PNJ, DOJI, Bảo Tín Mạnh Hải cùng niêm yết một trăm ba mươi mốt triệu mua vào, một trăm ba mươi sáu triệu bán ra, chênh năm triệu. Ở Bảo Tín Minh Châu, chênh tới sáu phẩy năm triệu.",
+    "anh": [
+     "gold shop counter||jewellery store"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG MIẾNG SÁNG 30/11 (TRIỆU/LƯỢNG)",
+     "dong": [
+      [
+       "MUA 131",
+       90,
+       "trang"
+      ],
+      [
+       "BÁN 136",
+       90,
+       "vang"
+      ],
+      [
+       "CHÊNH 5 TRIỆU",
+       56,
+       "do"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "CHÊNH MUA – BÁN · TRIỆU/LƯỢNG",
+     "a": [
+      "SJC, PNJ, DOJI",
+      5
+     ],
+     "b": [
+      "BẢO TÍN MINH CHÂU",
+      6.5
+     ],
+     "dv": " TR",
+     "max": 8,
+     "tu_b": "6,5",
+     "nguon": "CafeF 30/11/2026"
+    },
+    "tu_khoa": [
+     "6,5"
+    ]
+   },
+   {
+    "chu_to": "THẾ GIỚI ĐÁY 15 THÁNG",
+    "loi": "Thế giới: vàng có lúc rơi về 3.426 đô một ounce, thấp nhất 15 tháng, rồi đóng tuần ở 3.653 đô. Vàng lên xuống mạnh, khoảng chênh mua bán mới là thứ người mua chịu chắc chắn.",
+    "loi_doc": "Thế giới: vàng có lúc rơi về ba nghìn bốn trăm hai mươi sáu đô một ounce, thấp nhất mười lăm tháng, rồi đóng tuần ở ba nghìn sáu trăm năm mươi ba đô. Vàng lên xuống mạnh, khoảng chênh mua bán mới là thứ người mua chịu chắc chắn.",
+    "anh": [
+     "gold bullion bars||gold bars"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG GIAO NGAY THẾ GIỚI",
+     "dong": [
+      [
+       "ĐÁY 3.426 USD",
+       80,
+       "do"
+      ],
+      [
+       "ĐÓNG TUẦN 3.653 USD",
+       72,
+       "vang"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wolframbarren_erkennen_-_how_to_detect_tungsten_filled_gold_bars.ogv",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_crystallization_phenomenon_when_liquid_gold_solidifies_is_full_of_dendrites..webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "gold bars"
+ },
+ {
+  "key": "SP3011KOSPI",
+  "tieu_de": "Chứng khoán Hàn Quốc tăng 116% rồi gần như mất sạch: Kospi chỉ còn tăng khoảng 17%, khối ngoại rút kỷ lục 154 tỷ USD",
+  "hook": [
+   "KOSPI TĂNG 116%",
+   "CÒN LẠI 17%?"
+  ],
+  "nhan": "TIN NÓNG · 30/11/2026",
+  "short_caption": "Theo CafeF 30/11/2026, chỉ số Kospi của Hàn Quốc từng tăng tới 116% tính đến cuối tháng 6/2026, nay mức tăng từ đầu năm chỉ còn khoảng 17%; khối ngoại rút kỷ lục 154 tỷ USD, Samsung Electronics và SK Hynix đóng góp gần 80% mức tăng nửa đầu năm.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "THEO HAY TRÁNH?",
+   "loi": "Thị trường tăng 116% nhờ 2 cổ phiếu, anh chị A: vẫn dám theo sóng, hay B: tránh xa đòn bẩy?",
+   "loi_doc": "Thị trường tăng một trăm mười sáu phần trăm nhờ hai cổ phiếu, anh chị A: vẫn dám theo sóng, hay B: tránh xa đòn bẩy?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "THEO HAY TRÁNH?",
+    "dong": [
+     [
+      "A: DÁM THEO",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: TRÁNH ĐÒN BẨY",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "116% RỒI CÒN 17%",
+    "loi": "Tăng 116% trong nửa năm rồi gần như mất sạch. CafeF ngày 30/11: chỉ số Kospi của Hàn Quốc giờ chỉ còn tăng khoảng 17% từ đầu năm.",
+    "loi_doc": "Tăng một trăm mười sáu phần trăm trong nửa năm rồi gần như mất sạch. CafeF ngày ba mươi tháng mười một: chỉ số Kospi của Hàn Quốc giờ chỉ còn tăng khoảng mười bảy phần trăm từ đầu năm.",
+    "anh": [
+     "stock market screen||stock exchange"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "KOSPI HÀN QUỐC · 2026",
+     "dong": [
+      [
+       "ĐỈNH: +116%",
+       90,
+       "vang"
+      ],
+      [
+       "NAY: KHOẢNG +17%",
+       80,
+       "do"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "2 MÃ GÁNH 80%",
+    "loi": "Đà tăng chủ yếu nhờ Samsung Electronics và SK Hynix, hai mã đóng góp gần 80% mức tăng nửa đầu năm. Từ đỉnh, Samsung mất khoảng một nửa, SK Hynix giảm khoảng 62%.",
+    "loi_doc": "Đà tăng chủ yếu nhờ Samsung Electronics và SK Hynix, hai mã đóng góp gần tám mươi phần trăm mức tăng nửa đầu năm. Từ đỉnh, Samsung mất khoảng một nửa, SK Hynix giảm khoảng sáu mươi hai phần trăm.",
+    "anh": [
+     "computer chip semiconductor||microchip"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "TỪ ĐỈNH ĐẾN NAY",
+     "dong": [
+      [
+       "SAMSUNG: MẤT KHOẢNG 1/2",
+       64,
+       "do"
+      ],
+      [
+       "SK HYNIX: GIẢM KHOẢNG 62%",
+       64,
+       "do"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "KHỐI NGOẠI RÚT 154 TỶ ĐÔ",
+    "loi": "Khối ngoại rút khỏi thị trường kỷ lục 154 tỷ đô. Nhà đầu tư cá nhân lại từng đổ tiền vào quỹ đòn bẩy và vay ký quỹ, nên khi đảo chiều, cú giảm càng mạnh.",
+    "loi_doc": "Khối ngoại rút khỏi thị trường kỷ lục một trăm năm mươi tư tỷ đô. Nhà đầu tư cá nhân lại từng đổ tiền vào quỹ đòn bẩy và vay ký quỹ, nên khi đảo chiều, cú giảm càng mạnh.",
+    "anh": [
+     "stock market trading||stock exchange"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VỐN NGOẠI RÚT RA",
+     "dong": [
+      [
+       "154 TỶ USD",
+       110,
+       "vang"
+      ],
+      [
+       "MỨC KỶ LỤC",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "BÀI HỌC ĐÒN BẨY",
+    "loi": "Bài học được nhắc lại: câu chuyện tăng trưởng tốt vẫn thành rủi ro khi đi cùng đòn bẩy, đám đông và chỉ dựa vào một ngành.",
+    "loi_doc": "Bài học được nhắc lại: câu chuyện tăng trưởng tốt vẫn thành rủi ro khi đi cùng đòn bẩy, đám đông và chỉ dựa vào một ngành.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "3 THỨ CỘNG LẠI",
+     "dong": [
+      [
+       "ĐÒN BẨY",
+       72,
+       "do"
+      ],
+      [
+       "ĐÁM ĐÔNG",
+       72,
+       "vang"
+      ],
+      [
+       "MỘT NGÀNH",
+       72,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP3011EVERGRANDE",
+  "tieu_de": "Từng được định giá khoảng 87 tỷ USD, hơn cả Ford và GM khi chưa bán chiếc xe nào: công ty xe điện của Evergrande bị quyết định hủy niêm yết, chỉ còn 7 nhân viên",
+  "hook": [
+   "TỪNG 87 TỶ ĐÔ",
+   "CÒN 7 NHÂN VIÊN?"
+  ],
+  "nhan": "TIN NÓNG · 30/11/2026",
+  "short_caption": "Theo CafeF 30/11/2026, ngày 27/11 Sở Giao dịch Chứng khoán Hồng Kông quyết định hủy niêm yết Evergrande NEV (mã 0708), hiệu lực từ 14/12 nếu không có yêu cầu xem xét lại; công ty từng được định giá khoảng 87 tỷ USD, nay chỉ còn 7 nhân viên tính đến cuối tháng 6.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "TIN GÌ KHI MUA?",
+   "loi": "Định giá theo câu chuyện, anh chị A: từng tin, hay B: chỉ tin lợi nhuận thật?",
+   "loi_doc": "Định giá theo câu chuyện, anh chị A: từng tin, hay B: chỉ tin lợi nhuận thật?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "TIN GÌ KHI MUA?",
+    "dong": [
+     [
+      "A: TỪNG TIN",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHỈ TIN LỢI NHUẬN",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "HỦY NIÊM YẾT",
+    "loi": "Ngày 27/11, Sở Giao dịch Chứng khoán Hồng Kông quyết định hủy niêm yết công ty xe điện của Evergrande, mã 0708. Nếu không xin xem lại, hiệu lực từ 14/12.",
+    "loi_doc": "Ngày hai mươi bảy tháng mười một, Sở Giao dịch Chứng khoán Hồng Kông quyết định hủy niêm yết công ty xe điện của Evergrande, mã không bảy không tám. Nếu không xin xem lại, hiệu lực từ mười bốn tháng mười hai.",
+    "anh": [
+     "electric car charging||electric car"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "HKEX · 27/11/2026",
+     "dong": [
+      [
+       "HỦY NIÊM YẾT MÃ 0708",
+       72,
+       "do"
+      ],
+      [
+       "HIỆU LỰC TỪ 14/12",
+       64,
+       "vang"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "87 TỶ ĐÔ, CHƯA BÁN XE",
+    "loi": "Có thời điểm công ty này được định giá khoảng 87 tỷ đô, lớn hơn cả Ford và General Motors, dù khi đó chưa bán được chiếc xe nào.",
+    "loi_doc": "Có thời điểm công ty này được định giá khoảng tám mươi bảy tỷ đô, lớn hơn cả Ford và General Motors, dù khi đó chưa bán được chiếc xe nào.",
+    "anh": [
+     "car factory assembly line||car factory"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "THỜI ĐỈNH CAO",
+     "dong": [
+      [
+       "KHOẢNG 87 TỶ USD",
+       90,
+       "vang"
+      ],
+      [
+       "HƠN CẢ FORD VÀ GM",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "780 TỶ CÒN 13,45 TỶ",
+    "loi": "Theo Caixin, vốn hóa đạt đỉnh khoảng 780 tỷ đô la Hồng Kông tháng 2/2021, đến tháng 7/2023 chỉ còn 13,45 tỷ. Cuối tháng 5/2023 mới giao được hơn 1.000 xe.",
+    "loi_doc": "Theo Caixin, vốn hóa đạt đỉnh khoảng bảy trăm tám mươi tỷ đô la Hồng Kông tháng hai năm hai nghìn không trăm hai mươi mốt, đến tháng bảy năm hai nghìn không trăm hai mươi ba chỉ còn mười ba phẩy bốn lăm tỷ. Cuối tháng năm năm hai nghìn không trăm hai mươi ba mới giao được hơn một nghìn xe.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "VỐN HÓA · TỶ ĐÔ LA HỒNG KÔNG",
+     "hang": [
+      [
+       "2/2021",
+       780
+      ],
+      [
+       "7/2023",
+       13.45
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 800,
+     "nd": 0,
+     "nguon": "Caixin, dẫn theo CafeF 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "CÒN ĐÚNG 7 NGƯỜI",
+    "loi": "Cổ phiếu đã bị đình chỉ giao dịch từ 1/4/2025. Công ty bỏ sản xuất ô tô, chỉ còn 7 nhân viên tính đến cuối tháng 6. Câu chuyện hay chưa chắc thành lợi nhuận.",
+    "loi_doc": "Cổ phiếu đã bị đình chỉ giao dịch từ một tháng tư năm hai nghìn không trăm hai mươi lăm. Công ty bỏ sản xuất ô tô, chỉ còn bảy nhân viên tính đến cuối tháng sáu. Câu chuyện hay chưa chắc thành lợi nhuận.",
+    "anh": [
+     "empty office||office"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "EVERGRANDE NEV NAY",
+     "dong": [
+      [
+       "7 NHÂN VIÊN",
+       110,
+       "do"
+      ],
+      [
+       "BỎ SẢN XUẤT Ô TÔ",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP3011MUSK",
+  "tieu_de": "Tài sản Elon Musk tăng 39,7 tỷ USD trong 24 giờ: ngày 27/11 Tesla tăng 5,22% lên 400 USD, SpaceX tăng 4,83%",
+  "hook": [
+   "39,7 TỶ ĐÔ",
+   "TRONG 24 GIỜ?"
+  ],
+  "nhan": "TIN NÓNG · 30/11/2026",
+  "short_caption": "Theo CafeF 30/11/2026, tài sản tỷ phú Elon Musk tăng thêm 39,7 tỷ USD trong 24 giờ; ngày 27/11 cổ phiếu Tesla đóng cửa tăng 5,22% lên 400 USD, SpaceX trên Nasdaq tăng 4,83% lên 133,59 USD, tài sản ròng tăng 4,8% lên 859 tỷ USD.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "GIÀU THẬT HAY GIẤY?",
+   "loi": "Tài sản tính bằng giá cổ phiếu, anh chị thấy A: giàu thật, hay B: giàu trên giấy?",
+   "loi_doc": "Tài sản tính bằng giá cổ phiếu, anh chị thấy A: giàu thật, hay B: giàu trên giấy?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "GIÀU THẬT HAY GIẤY?",
+    "dong": [
+     [
+      "A: GIÀU THẬT",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: TRÊN GIẤY",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "39,7 TỶ ĐÔ MỘT NGÀY",
+    "loi": "39,7 tỷ đô trong 24 giờ. CafeF ngày 30/11 dẫn Chỉ số Tỷ phú: đó là số tài sản Elon Musk tăng thêm, nhờ giá cổ phiếu.",
+    "loi_doc": "Ba mươi chín phẩy bảy tỷ đô trong hai mươi bốn giờ. CafeF ngày ba mươi tháng mười một dẫn Chỉ số Tỷ phú: đó là số tài sản Elon Musk tăng thêm, nhờ giá cổ phiếu.",
+    "anh": [
+     "stock market screen||stock exchange"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "TÀI SẢN TĂNG TRONG 24 GIỜ",
+     "dong": [
+      [
+       "+39,7 TỶ USD",
+       100,
+       "vang"
+      ],
+      [
+       "NHỜ GIÁ CỔ PHIẾU",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "TESLA +5,22%",
+    "loi": "Ngày 27/11, Tesla đóng cửa tăng 5,22% lên 400 đô. SpaceX trên Nasdaq tăng 4,83% lên 133,59 đô.",
+    "loi_doc": "Ngày hai mươi bảy tháng mười một, Tesla đóng cửa tăng năm phẩy hai hai phần trăm lên bốn trăm đô. SpaceX trên Nasdaq tăng bốn phẩy tám ba phần trăm lên một trăm ba mươi ba phẩy năm chín đô.",
+    "anh": [
+     "electric car||tesla car"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "PHIÊN 27/11",
+     "dong": [
+      [
+       "TESLA +5,22% · 400 USD",
+       64,
+       "vang"
+      ],
+      [
+       "SPACEX +4,83% · 133,59 USD",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "859 TỶ ĐÔ",
+    "loi": "Tài sản ròng tăng 4,8% lên 859 tỷ đô. Hồi tháng 6, ông từng vượt 1 nghìn tỷ đô khi SpaceX lên sàn, rồi ngày 24/6 lùi về 957 tỷ.",
+    "loi_doc": "Tài sản ròng tăng bốn phẩy tám phần trăm lên tám trăm năm mươi chín tỷ đô. Hồi tháng sáu, ông từng vượt một nghìn tỷ đô khi SpaceX lên sàn, rồi ngày hai mươi bốn tháng sáu lùi về chín trăm năm mươi bảy tỷ.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "TÀI SẢN RÒNG · TỶ USD",
+     "hang": [
+      [
+       "24/6",
+       957
+      ],
+      [
+       "27/11",
+       859
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 1100,
+     "nd": 0,
+     "nguon": "CafeF 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "GIÀU THEO GIÁ CỔ PHIẾU",
+    "loi": "Tài sản tỷ phú phần lớn là cổ phiếu. Giá lên một phiên, tài sản tăng mấy chục tỷ; giá xuống, con số cũng đi theo.",
+    "loi_doc": "Tài sản tỷ phú phần lớn là cổ phiếu. Giá lên một phiên, tài sản tăng mấy chục tỷ; giá xuống, con số cũng đi theo.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "TÀI SẢN TỶ PHÚ",
+     "dong": [
+      [
+       "= SỐ CỔ PHIẾU",
+       72,
+       "vang"
+      ],
+      [
+       "× GIÁ MỖI PHIÊN",
+       72,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP3011BAC15",
+  "tieu_de": "Bạc tăng hơn 15% trong 7 ngày: sáng 30/11 bạc thỏi 1kg Phú Quý bán 42,586 triệu, trong nước đắt hơn thế giới khoảng 5,6 triệu mỗi kg",
+  "hook": [
+   "BẠC TĂNG 15%",
+   "7 NGÀY LÀ ĐỦ?"
+  ],
+  "nhan": "TIN NÓNG · 30/11/2026",
+  "short_caption": "Theo CafeF 30/11/2026, sáng 30/11 bạc thỏi 999 1kg tại Phú Quý mua vào 41,306 triệu, bán ra 42,586 triệu đồng; giá bạc tăng hơn 15% trong 7 ngày; giá thế giới trên 44 USD/ounce, khoảng 36,9 triệu đồng/kg, thấp hơn trong nước khoảng 5,6 triệu.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "HẤP DẪN HAY RỦI RO?",
+   "loi": "Bạc tăng 15% một tuần nhưng thế giới giảm 12,86% một tháng, anh chị thấy A: hấp dẫn, hay B: quá rủi ro?",
+   "loi_doc": "Bạc tăng mười lăm phần trăm một tuần nhưng thế giới giảm mười hai phẩy tám sáu phần trăm một tháng, anh chị thấy A: hấp dẫn, hay B: quá rủi ro?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "HẤP DẪN HAY RỦI RO?",
+    "dong": [
+     [
+      "A: HẤP DẪN",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: QUÁ RỦI RO",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "HƠN 15% MỘT TUẦN",
+    "loi": "Bạc tăng hơn 15% chỉ trong 7 ngày. Sáng 30/11, bạc thỏi 1 ký ở Phú Quý mua vào 41,306 triệu, bán ra 42,586 triệu.",
+    "loi_doc": "Bạc tăng hơn mười lăm phần trăm chỉ trong bảy ngày. Sáng ba mươi tháng mười một, bạc thỏi một ký ở Phú Quý mua vào bốn mươi mốt phẩy ba không sáu triệu, bán ra bốn mươi hai phẩy năm tám sáu triệu.",
+    "anh": [
+     "silver bars||silver bullion"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "BẠC THỎI 1KG · PHÚ QUÝ",
+     "dong": [
+      [
+       "BÁN 42,586 TRIỆU",
+       80,
+       "vang"
+      ],
+      [
+       "MUA 41,306 TRIỆU",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "MUA RỒI BÁN NGAY",
+    "loi": "Khoảng mua bán của thỏi 1 ký là 1,28 triệu. Sacombank SBJ niêm yết thỏi 1 ký 41,76 đến 43,04 triệu.",
+    "loi_doc": "Khoảng mua bán của thỏi một ký là một phẩy hai tám triệu. Sacombank SBJ niêm yết thỏi một ký bốn mươi mốt phẩy bảy sáu đến bốn mươi ba phẩy không bốn triệu.",
+    "anh": [
+     "silver coins||silver"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CHÊNH MUA – BÁN THỎI 1KG",
+     "dong": [
+      [
+       "PHÚ QUÝ: 1,28 TRIỆU",
+       64,
+       "do"
+      ],
+      [
+       "SBJ: 41,76 – 43,04 TRIỆU",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "ĐẮT HƠN THẾ GIỚI 5,6 TRIỆU",
+    "loi": "Giá thế giới trên 44 đô một ounce, quy ra khoảng 36,9 triệu một ký, thấp hơn trong nước khoảng 5,6 triệu.",
+    "loi_doc": "Giá thế giới trên bốn mươi tư đô một ounce, quy ra khoảng ba mươi sáu phẩy chín triệu một ký, thấp hơn trong nước khoảng năm phẩy sáu triệu.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "BẠC THẾ GIỚI QUY ĐỔI",
+     "dong": [
+      [
+       "KHOẢNG 36,9 TRIỆU/KG",
+       72,
+       "vang"
+      ],
+      [
+       "THẤP HƠN TRONG NƯỚC 5,6 TR",
+       52,
+       "do"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "THÁNG QUA VẪN −12,86%",
+    "loi": "Nhưng nhìn xa hơn: trong tháng qua, bạc thế giới vẫn giảm 12,86%, và thấp hơn cùng kỳ năm ngoái 23,84%.",
+    "loi_doc": "Nhưng nhìn xa hơn: trong tháng qua, bạc thế giới vẫn giảm mười hai phẩy tám sáu phần trăm, và thấp hơn cùng kỳ năm ngoái hai mươi ba phẩy tám tư phần trăm.",
+    "anh": [
+     "silver bars||silver bullion"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "BẠC THẾ GIỚI",
+     "dong": [
+      [
+       "1 THÁNG: −12,86%",
+       72,
+       "do"
+      ],
+      [
+       "SO CÙNG KỲ: −23,84%",
+       64,
+       "do"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP3011DAU90",
+  "tieu_de": "OPEC+ không đạt thỏa thuận then chốt ngày 29/11, Brent quanh 90,47 USD sáng 30/11: khoảng 4 triệu thùng dầu mỗi ngày vẫn chưa ra được khỏi vùng Vịnh",
+  "hook": [
+   "BRENT 90 ĐÔ",
+   "OPEC+ KHÔNG CHỐT?"
+  ],
+  "nhan": "TIN NÓNG · 30/11/2026",
+  "short_caption": "Theo Thanh Niên 30/11/2026, lúc 8 giờ sáng 30/11 dầu Brent giao dịch quanh 90,47 USD/thùng, WTI 83,9 USD; OPEC+ họp ngày 29/11 không đạt thỏa thuận về các vấn đề then chốt, giữ nguyên mục tiêu sản lượng; khoảng 4 triệu thùng dầu mỗi ngày từ vùng Vịnh vẫn chưa thể ra thị trường.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "AI CHỊU GIÁ DẦU?",
+   "loi": "Dầu quanh 90 đô, anh chị thấy túi tiền nhà mình A: đã thấm, hay B: chưa thấy gì?",
+   "loi_doc": "Dầu quanh 90 đô, anh chị thấy túi tiền nhà mình A: đã thấm, hay B: chưa thấy gì?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "AI CHỊU GIÁ DẦU?",
+    "dong": [
+     [
+      "A: ĐÃ THẤM",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHƯA THẤY",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "BRENT 90,47 ĐÔ",
+    "loi": "Sáng 30/11, lúc 8 giờ, dầu Brent giao dịch quanh 90,47 đô một thùng, dầu WTI của Mỹ 83,9 đô, theo Thanh Niên.",
+    "loi_doc": "Sáng ba mươi tháng mười một, lúc tám giờ, dầu Brent giao dịch quanh chín mươi phẩy bốn bảy đô một thùng, dầu WTI của Mỹ tám mươi ba phẩy chín đô, theo Thanh Niên.",
+    "anh": [
+     "oil pumpjack||oil well"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "8 GIỜ SÁNG 30/11 · USD/THÙNG",
+     "dong": [
+      [
+       "BRENT 90,47",
+       90,
+       "vang"
+      ],
+      [
+       "WTI 83,9",
+       80,
+       "trang"
+      ]
+     ],
+     "nguon": "Thanh Niên 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "OPEC+ KHÔNG CHỐT",
+    "loi": "OPEC+ họp ngày 29/11 nhưng không đạt thỏa thuận về các vấn đề then chốt, giữ nguyên mục tiêu sản lượng. Iraq và Kazakhstan phản đối kết quả đánh giá công suất.",
+    "loi_doc": "OPEC cộng họp ngày hai mươi chín tháng mười một nhưng không đạt thỏa thuận về các vấn đề then chốt, giữ nguyên mục tiêu sản lượng. Iraq và Kazakhstan phản đối kết quả đánh giá công suất.",
+    "anh": [
+     "oil refinery||refinery"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "OPEC+ HỌP 29/11",
+     "dong": [
+      [
+       "KHÔNG ĐẠT THỎA THUẬN",
+       64,
+       "do"
+      ],
+      [
+       "GIỮ NGUYÊN SẢN LƯỢNG",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "Thanh Niên 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "4 TRIỆU THÙNG MỖI NGÀY",
+    "loi": "Dòng dầu qua eo Hormuz gián đoạn từ cuối tháng 2 vẫn chưa bình thường. Khoảng 4 triệu thùng mỗi ngày chưa ra được thị trường, bằng khoảng 4% nhu cầu toàn cầu.",
+    "loi_doc": "Dòng dầu qua eo Hormuz gián đoạn từ cuối tháng hai vẫn chưa bình thường. Khoảng bốn triệu thùng mỗi ngày chưa ra được thị trường, bằng khoảng bốn phần trăm nhu cầu toàn cầu.",
+    "anh": [
+     "oil tanker ship||tanker"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÙNG VỊNH · MỖI NGÀY",
+     "dong": [
+      [
+       "KHOẢNG 4 TRIỆU THÙNG",
+       72,
+       "vang"
+      ],
+      [
+       "≈ 4% NHU CẦU THẾ GIỚI",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Thanh Niên 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "DẦU VÀO ĐÂU?",
+    "loi": "Giá dầu đi vào chi phí xăng, vận tải, vé máy bay. Trên sàn chứng khoán, nhóm dầu khí và hàng không cũng hay chạy theo giá dầu.",
+    "loi_doc": "Giá dầu đi vào chi phí xăng, vận tải, vé máy bay. Trên sàn chứng khoán, nhóm dầu khí và hàng không cũng hay chạy theo giá dầu.",
+    "anh": [
+     "petrol station||gas station"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "GIÁ DẦU CHẠM",
+     "dong": [
+      [
+       "XĂNG · VẬN TẢI",
+       64,
+       "vang"
+      ],
+      [
+       "VÉ MÁY BAY",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "Thanh Niên 30/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP3011SANBAY",
+  "tieu_de": "Sân bay Quảng Trị tổng mức đầu tư trên 5.800 tỷ đồng: nâng cấp 4E đón Boeing 787, A350, công suất 5 triệu khách mỗi năm",
+  "hook": [
+   "SÂN BAY 5.800 TỶ",
+   "5 TRIỆU KHÁCH?"
+  ],
+  "nhan": "TIN NÓNG · 30/11/2026",
+  "short_caption": "Theo CafeF 30/11/2026, Cảng hàng không Quảng Trị rộng hơn 316ha, tổng mức đầu tư trên 5.800 tỷ đồng, quy hoạch nâng lên cấp 4E từ tháng 7/2026, công suất khoảng 5 triệu lượt khách và 25.500 tấn hàng mỗi năm; gói thầu đường cất hạ cánh hơn 800 tỷ đã đạt trên 92% giá trị.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ĐÁNG HAY CHƯA?",
+   "loi": "Sân bay 5.800 tỷ cho một tỉnh, anh chị thấy A: đáng đầu tư, hay B: nên ưu tiên chỗ khác?",
+   "loi_doc": "Sân bay năm nghìn tám trăm tỷ cho một tỉnh, anh chị thấy A: đáng đầu tư, hay B: nên ưu tiên chỗ khác?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ĐÁNG HAY CHƯA?",
+    "dong": [
+     [
+      "A: ĐÁNG ĐẦU TƯ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: ƯU TIÊN CHỖ KHÁC",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "5.800 TỶ ĐỒNG",
+    "loi": "Một sân bay hơn 5.800 tỷ đồng đang vào những hạng mục cuối. CafeF ngày 30/11: Cảng hàng không Quảng Trị, rộng hơn 316 héc ta ở Gio Linh và Cửa Việt.",
+    "loi_doc": "Một sân bay hơn năm nghìn tám trăm tỷ đồng đang vào những hạng mục cuối. CafeF ngày ba mươi tháng mười một: Cảng hàng không Quảng Trị, rộng hơn ba trăm mười sáu héc ta ở Gio Linh và Cửa Việt.",
+    "anh": [
+     "airport runway construction||runway"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CẢNG HÀNG KHÔNG QUẢNG TRỊ",
+     "dong": [
+      [
+       "TRÊN 5.800 TỶ",
+       90,
+       "vang"
+      ],
+      [
+       "HƠN 316 HA",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "CẤP 4E",
+    "loi": "Tháng 7/2026 quy hoạch được nâng lên cấp 4E, đón được máy bay thân rộng như Boeing 777, Boeing 787 và Airbus A350.",
+    "loi_doc": "Tháng bảy năm hai nghìn không trăm hai mươi sáu quy hoạch được nâng lên cấp bốn E, đón được máy bay thân rộng như Boeing bảy bảy bảy, Boeing bảy tám bảy và Airbus A ba năm không.",
+    "anh": [
+     "airplane landing||airliner"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "NÂNG CẤP 4E · 7/2026",
+     "dong": [
+      [
+       "BOEING 777 · 787",
+       64,
+       "vang"
+      ],
+      [
+       "AIRBUS A350",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "5 TRIỆU KHÁCH MỖI NĂM",
+    "loi": "Công suất thiết kế khoảng 5 triệu lượt khách và 25.500 tấn hàng hóa mỗi năm.",
+    "loi_doc": "Công suất thiết kế khoảng năm triệu lượt khách và hai mươi lăm nghìn năm trăm tấn hàng hóa mỗi năm.",
+    "anh": [
+     "airport terminal passengers||airport"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CÔNG SUẤT THIẾT KẾ / NĂM",
+     "dong": [
+      [
+       "5 TRIỆU LƯỢT KHÁCH",
+       80,
+       "vang"
+      ],
+      [
+       "25.500 TẤN HÀNG",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "ĐƯỜNG BĂNG ĐẠT 92%",
+    "loi": "Gói đường cất hạ cánh hơn 800 tỷ, tính đến 22/10 đã làm gần 779 tỷ, trên 92% giá trị. Đầu tư công hạ tầng là mảng thị trường chứng khoán theo dõi sát với nhóm xây dựng.",
+    "loi_doc": "Gói đường cất hạ cánh hơn tám trăm tỷ, tính đến hai mươi hai tháng mười đã làm gần bảy trăm bảy mươi chín tỷ, trên chín mươi hai phần trăm giá trị. Đầu tư công hạ tầng là mảng thị trường chứng khoán theo dõi sát với nhóm xây dựng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "GÓI XL03 · TỶ ĐỒNG",
+     "hang": [
+      [
+       "GIÁ TRỊ GÓI",
+       800
+      ],
+      [
+       "ĐÃ LÀM (22/10)",
+       779
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 900,
+     "nd": 0,
+     "nguon": "CafeF 30/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ }
+]
