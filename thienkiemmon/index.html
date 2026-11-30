@@ -8670,6 +8670,10 @@ try{(function(){if(/nosea2/.test(location.search))return;
   const m2=m.clone();m2.uniforms=Object.assign(T.UniformsUtils.clone(T.UniformsLib.fog),{t:U.t,day:U.day,sky:U.sky});m2.fragmentShader=m.fragmentShader.replace('float a=vA*mix(.72,.97,d);','float a=vA*smoothstep(.55,.85,d)*.55;').replace('vec2 p=vW.xz*.0045;','vec2 p=vW.xz*.0028+vec2(40.,13.);');
   const me2=new T.Mesh(g,m2);me2.position.y=14;me2.renderOrder=-1;me2.frustumCulled=false;me2.userData.noBake=1;me2.userData.nomerge=1;__SC.add(me2);
   window.__sea2={me,me2,ED};
+  /* thác đổ từ mép đất xuống biển mây: 10 dải gộp 1 lần vẽ + sương chân thác */
+  try{const gs=[];const mists=[];for(let k=0;k<ND;k+=7){const e=ED[k];if(e>=5900)continue;const a=k/ND*6.2832,cx=Math.cos(a),cz=Math.sin(a);let r=e-40,top=0;for(let q=0;q<6;q++){const h=H(cx*r,cz*r);if(h>2){top=h;break}r-=25}if(top<3)continue;const w=26+top*.4,hh=top+30;const pg=new T.PlaneGeometry(w,hh,1,1);pg.translate(0,-hh/2+top,0);pg.rotateY(-a+Math.PI/2);pg.translate(cx*(r+6),0,cz*(r+6));gs.push(pg);mists.push([cx*(r+14),cz*(r+14),w])}
+   if(gs.length&&typeof islFall==="function"){const P=[],U=[];gs.forEach(g=>{const p=g.attributes.position,u=g.attributes.uv;for(const i of g.index.array){P.push(p.getX(i),p.getY(i),p.getZ(i));U.push(u.getX(i),u.getY(i))}});const mg=new T.BufferGeometry();mg.setAttribute("position",new T.Float32BufferAttribute(P,3));mg.setAttribute("uv",new T.Float32BufferAttribute(U,2));const wf=new T.Mesh(mg,islFall());wf.userData.noBake=1;wf.userData.nomerge=1;wf.frustumCulled=false;__SC.add(wf);
+    const mt=new T.SpriteMaterial({map:islMist(),transparent:true,depthWrite:false,opacity:.8});mists.forEach(([x,z,w])=>{const sp=new T.Sprite(mt);sp.scale.set(w*2.2,w*1.1,1);sp.position.set(x,4,z);sp.userData.noBake=1;__SC.add(sp)});window.__sea2.wf=gs.length}}catch(e){console.warn('sea2 wf',e)}
   const t0=performance.now();(function lp(){requestAnimationFrame(lp);U.t.value=(performance.now()-t0)/1000;U.day.value=window.__dnK==null?1:window.__dnK;try{if(__SC.fog)U.sky.value.copy(__SC.fog.color)}catch(_){}})()};
  setTimeout(build,5000);
 })()}catch(e){console.warn('sea2',e)}
