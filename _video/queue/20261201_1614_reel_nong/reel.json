@@ -1,0 +1,1996 @@
+[
+ {
+  "key": "SN0112KIMCUONG",
+  "tieu_de": "Từ 1/12/2026 PNJ thu đổi kim cương theo giá thị trường, cam kết mua lại tích lũy khoảng 21.000 tỷ đồng: kim cương mua hôm nay đổi lại còn bao nhiêu???",
+  "hook": [
+   "CAM KẾT 21.000 TỶ",
+   "NAY ĐỔI GIÁ CHỢ???"
+  ],
+  "nhan": "ĐIỀU TRA · 1/12/2026",
+  "short_caption": "Theo VnExpress 1/12/2026, PNJ chuyển sang thu đổi kim cương và trang sức gắn đá theo giá thị trường với hóa đơn từ ngày 1/12/2026; hóa đơn trước đó vẫn theo chính sách gốc. Tổng giá trị cam kết mua lại tích lũy khoảng 21.000 tỷ đồng.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "GIỮ GIÁ HAY ĐỂ ĐEO?",
+   "loi": "Mua kim cương, anh chị A: mua để giữ giá trị, hay B: chỉ mua để đeo?",
+   "loi_doc": "Mua kim cương, anh chị A: mua để giữ giá trị, hay B: chỉ mua để đeo?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "GIỮ GIÁ HAY ĐỂ ĐEO?",
+    "dong": [
+     [
+      "A: GIỮ GIÁ TRỊ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: ĐỂ ĐEO",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "ĐỔI LẠI BAO NHIÊU?",
+    "loi": "Mua trang sức kim cương rồi mang đi đổi, mình nhận lại bao nhiêu? Khoan, từ ngày 1/12/2026, PNJ chuyển sang thu đổi kim cương theo giá thị trường.",
+    "loi_doc": "Mua trang sức kim cương rồi mang đi đổi, mình nhận lại bao nhiêu? Khoan, từ ngày một tháng mười hai năm hai nghìn không trăm hai mươi sáu, PNJ chuyển sang thu đổi kim cương theo giá thị trường.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "TỪ 1/12/2026",
+     "dong": [
+      [
+       "THU ĐỔI KIM CƯƠNG",
+       64,
+       "vang"
+      ],
+      [
+       "THEO GIÁ THỊ TRƯỜNG",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "KIM CƯƠNG ĐỔI LẠI",
+      "ĐƯỢC BAO NHIÊU?"
+     ],
+     "lat": "THEO GIÁ THỊ TRƯỜNG",
+     "tu": "Khoan",
+     "phu": "VnExpress · 1/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "1/12"
+    ]
+   },
+   {
+    "chu_to": "HÓA ĐƠN TỪ 1/12",
+    "loi": "Quy định mới áp dụng với hóa đơn từ ngày 1/12. Hóa đơn mua trước đó vẫn theo chính sách ghi trên hóa đơn gốc.",
+    "loi_doc": "Quy định mới áp dụng với hóa đơn từ ngày một tháng mười hai. Hóa đơn mua trước đó vẫn theo chính sách ghi trên hóa đơn gốc.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "AI ÁP DỤNG GIÁ MỚI?",
+     "dong": [
+      [
+       "HÓA ĐƠN TỪ 1/12",
+       64,
+       "vang"
+      ],
+      [
+       "TRƯỚC 1/12: THEO",
+       52,
+       "trang"
+      ],
+      [
+       "HÓA ĐƠN GỐC",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "KHOẢNG 21.000 TỶ",
+    "loi": "Theo CEO PNJ, tổng giá trị tích lũy từ cam kết mua lại kim cương và trang sức kim cương khoảng 21.000 tỷ đồng.",
+    "loi_doc": "Theo CEO PNJ, tổng giá trị tích lũy từ cam kết mua lại kim cương và trang sức kim cương khoảng hai mươi mốt nghìn tỷ đồng.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CAM KẾT MUA LẠI TÍCH LŨY",
+     "dong": [
+      [
+       "KHOẢNG",
+       48,
+       "trang"
+      ],
+      [
+       "21.000 TỶ ĐỒNG",
+       96,
+       "vang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    },
+    "tu_khoa": [
+     "21.000"
+    ]
+   },
+   {
+    "chu_to": "ĐỔI CÙNG NHÓM",
+    "loi": "Bản gốc còn ghi: kim cương rời và đá màu rời chỉ được đổi trong cùng nhóm sản phẩm.",
+    "loi_doc": "Bản gốc còn ghi: kim cương rời và đá màu rời chỉ được đổi trong cùng nhóm sản phẩm.",
+    "anh": [],
+    "dt": {
+     "loai": "ban_goc",
+     "dong": [
+      [
+       "“Doanh nghiệp cũng quy định",
+       "dam"
+      ],
+      [
+       "kim cương rời và đá màu rời",
+       "dam"
+      ],
+      [
+       "chỉ được đổi trong cùng nhóm sản phẩm.”",
+       "dau"
+      ]
+     ],
+     "to": [
+      [
+       2,
+       "cùng nhóm"
+      ]
+     ],
+     "nhan": "BẢN GỐC",
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "CỔ PHIẾU −80,7%",
+    "loi": "Cổ phiếu PNJ đến hết phiên 30/11 giảm 80,7% so với cuối năm ngoái. Vàng, kim cương hay cổ phiếu: đọc kỹ điều kiện bán lại trước khi xuống tiền.",
+    "loi_doc": "Cổ phiếu PNJ đến hết phiên ba mươi tháng mười một giảm tám mươi phẩy bảy phần trăm so với cuối năm ngoái. Vàng, kim cương hay cổ phiếu: đọc kỹ điều kiện bán lại trước khi xuống tiền.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CỔ PHIẾU PNJ TỪ ĐẦU NĂM",
+     "dong": [
+      [
+       "−80,7%",
+       110,
+       "do"
+      ],
+      [
+       "ĐẾN HẾT 30/11/2026",
+       48,
+       "trang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "GIÁ CP PNJ · NGHÌN ĐỒNG",
+     "a": [
+      "ĐÓNG CỬA 31/12/2025",
+      64.05
+     ],
+     "b": [
+      "ĐÓNG CỬA 30/11/2026",
+      12.35
+     ],
+     "dv": "",
+     "tu_b": "80,7",
+     "max": 70,
+     "nguon": "Giá đóng cửa HoSE; VnExpress 1/12/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_crystallization_phenomenon_when_liquid_gold_solidifies_is_full_of_dendrites..webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wolframbarren_erkennen_-_how_to_detect_tungsten_filled_gold_bars.ogv",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "diamond jewelry"
+ },
+ {
+  "key": "SN0112THUETMDT",
+  "tieu_de": "Thu thuế từ thương mại điện tử 10 tháng 2026 đạt 241.000 tỷ đồng, tăng 42%: người bán online gánh 1,5 – 7% trên mỗi đơn???",
+  "hook": [
+   "THUẾ ONLINE +42%",
+   "241.000 TỶ???"
+  ],
+  "nhan": "ĐIỀU TRA · 1/12/2026",
+  "short_caption": "Theo VnExpress 1/12/2026 (Diễn đàn Thuế 2026, số liệu Bộ Tài chính), thu thuế từ thương mại điện tử 10 tháng đạt 241.000 tỷ đồng, tăng 42% so với cùng kỳ; bình quân từ 2022 tăng khoảng 20% mỗi năm; tỷ lệ khai thuế điện tử trên 90%.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "BÁN TIẾP HAY TĂNG GIÁ?",
+   "loi": "Thuế tính trên doanh thu mỗi đơn, anh chị A: vẫn bán giá cũ, hay B: tính lại giá bán?",
+   "loi_doc": "Thuế tính trên doanh thu mỗi đơn, anh chị A: vẫn bán giá cũ, hay B: tính lại giá bán?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "BÁN TIẾP HAY TĂNG GIÁ?",
+    "dong": [
+     [
+      "A: GIÁ CŨ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: TÍNH LẠI GIÁ",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "241.000 TỶ",
+    "loi": "Bán hàng online một năm đóng bao nhiêu thuế? Khoan, 10 tháng năm 2026, thu thuế từ thương mại điện tử đã đạt 241.000 tỷ đồng, tăng 42% so với cùng kỳ.",
+    "loi_doc": "Bán hàng online một năm đóng bao nhiêu thuế? Khoan, mười tháng năm hai nghìn không trăm hai mươi sáu, thu thuế từ thương mại điện tử đã đạt hai trăm bốn mươi mốt nghìn tỷ đồng, tăng bốn mươi hai phần trăm so với cùng kỳ.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "THUẾ TMĐT 10 THÁNG 2026",
+     "dong": [
+      [
+       "241.000 TỶ",
+       104,
+       "vang"
+      ],
+      [
+       "TĂNG 42%",
+       72,
+       "do"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "BÁN ONLINE",
+      "ĐÓNG BAO NHIÊU THUẾ?"
+     ],
+     "lat": "241.000 TỶ · +42%",
+     "tu": "Khoan",
+     "phu": "VnExpress · 1/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "241.000"
+    ]
+   },
+   {
+    "chu_to": "20% → 42%",
+    "loi": "Từ năm 2022, khoản thu này tăng bình quân khoảng 20% mỗi năm. Riêng 10 tháng năm nay tăng tới 42%.",
+    "loi_doc": "Từ năm hai nghìn không trăm hai mươi hai, khoản thu này tăng bình quân khoảng hai mươi phần trăm mỗi năm. Riêng mười tháng năm nay tăng tới bốn mươi hai phần trăm.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "MỨC TĂNG THU THUẾ TMĐT (%)",
+     "nguon": "VnExpress 1/12/2026",
+     "hang": [
+      [
+       "BÌNH QUÂN TỪ 2022",
+       20
+      ],
+      [
+       "10 THÁNG 2026",
+       42
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 50
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "MỨC TĂNG THU THUẾ TMĐT",
+     "a": [
+      "BÌNH QUÂN TỪ 2022",
+      20
+     ],
+     "b": [
+      "10 THÁNG 2026",
+      42
+     ],
+     "dv": "%",
+     "tu_b": "42",
+     "max": 50,
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "1,5 – 7% MỖI ĐƠN",
+    "loi": "Thuế tính từ 1,5 đến 7% trên doanh thu mỗi đơn hàng. Khoảng 96 ngân hàng và 105 doanh nghiệp giao vận đã được kết nối dữ liệu.",
+    "loi_doc": "Thuế tính từ một phẩy năm đến bảy phần trăm trên doanh thu mỗi đơn hàng. Khoảng chín mươi sáu ngân hàng và một trăm lẻ năm doanh nghiệp giao vận đã được kết nối dữ liệu.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "THUẾ TRÊN MỖI ĐƠN",
+     "dong": [
+      [
+       "1,5 – 7%",
+       104,
+       "vang"
+      ],
+      [
+       "DOANH THU MỖI ĐƠN",
+       52,
+       "trang"
+      ],
+      [
+       "96 NGÂN HÀNG · 105 GIAO VẬN",
+       44,
+       "do"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "TRÊN 90%",
+    "loi": "Bản gốc ghi: tỷ lệ doanh nghiệp, hộ kinh doanh khai thuế điện tử hiện trên 90%.",
+    "loi_doc": "Bản gốc ghi: tỷ lệ doanh nghiệp, hộ kinh doanh khai thuế điện tử hiện trên chín mươi phần trăm.",
+    "anh": [],
+    "dt": {
+     "loai": "ban_goc",
+     "dong": [
+      [
+       "“Tỷ lệ doanh nghiệp, hộ kinh doanh",
+       "dam"
+      ],
+      [
+       "khai thuế điện tử",
+       "dam"
+      ],
+      [
+       "hiện trên 90%.”",
+       "dau"
+      ]
+     ],
+     "to": [
+      [
+       2,
+       "90%"
+      ]
+     ],
+     "nhan": "BẢN GỐC",
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "TRỪ TRÊN DOANH THU",
+    "loi": "Bán cổ phiếu cũng vậy: thuế 0,1% trừ trên giá trị bán, lời hay lỗ đều trừ. Tính lãi thật thì nhớ trừ thuế, phí trước.",
+    "loi_doc": "Bán cổ phiếu cũng vậy: thuế không phẩy một phần trăm trừ trên giá trị bán, lời hay lỗ đều trừ. Tính lãi thật thì nhớ trừ thuế, phí trước.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "BÁN HÀNG HAY BÁN CỔ PHIẾU",
+     "dong": [
+      [
+       "THUẾ TRÊN DOANH THU",
+       60,
+       "vang"
+      ],
+      [
+       "LỜI HAY LỖ ĐỀU TRỪ",
+       60,
+       "do"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_ship.webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 8
+   }
+  ],
+  "broll_tim": "parcel delivery online shopping"
+ },
+ {
+  "key": "SN0112VAY17TY",
+  "tieu_de": "Giao 17,3 tỷ đồng cho người quen ở ngân hàng để đáo hạn khoản vay, tiền bị mang đi cá độ: ngày 1/12/2026 tòa tuyên 16 năm tù???",
+  "hook": [
+   "GIAO 17,3 TỶ",
+   "ĐỂ ĐÁO HẠN???"
+  ],
+  "nhan": "ĐIỀU TRA · 1/12/2026",
+  "short_caption": "Theo Dân trí 1/12/2026, TAND TP Hồ Chí Minh tuyên 16 năm tù một cựu giám đốc khối khách hàng cá nhân tại ngân hàng vì nhận 17,3 tỷ đồng của 4 khách vay với cam kết đáo hạn khoản vay nhưng không dùng đúng mục đích.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ĐƯA TIỀN HAY RA QUẦY?",
+   "loi": "Người quen ở ngân hàng nhờ đưa tiền để đáo hạn, anh chị A: tin và đưa, hay B: chỉ làm tại quầy?",
+   "loi_doc": "Người quen ở ngân hàng nhờ đưa tiền để đáo hạn, anh chị A: tin và đưa, hay B: chỉ làm tại quầy?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ĐƯA TIỀN HAY RA QUẦY?",
+    "dong": [
+     [
+      "A: TIN VÀ ĐƯA",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: LÀM TẠI QUẦY",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "NHỜ ĐÁO HẠN",
+    "loi": "Giao tiền cho người quen ở ngân hàng nhờ đáo hạn khoản vay, có an toàn không? Khoan, ngày 1/12/2026, tòa án TP Hồ Chí Minh vừa tuyên án một vụ như vậy.",
+    "loi_doc": "Giao tiền cho người quen ở ngân hàng nhờ đáo hạn khoản vay, có an toàn không? Khoan, ngày một tháng mười hai năm hai nghìn không trăm hai mươi sáu, tòa án thành phố Hồ Chí Minh vừa tuyên án một vụ như vậy.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "TAND TP HCM · 1/12/2026",
+     "dong": [
+      [
+       "16 NĂM TÙ",
+       104,
+       "do"
+      ],
+      [
+       "NHẬN 17,3 TỶ CỦA KHÁCH",
+       52,
+       "vang"
+      ]
+     ],
+     "nguon": "Dân trí 1/12/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "NHỜ NGƯỜI QUEN",
+      "ĐÁO HẠN KHOẢN VAY?"
+     ],
+     "lat": "16 NĂM TÙ",
+     "tu": "Khoan",
+     "phu": "Dân trí · 1/12/2026"
+    },
+    "tu_khoa": [
+     "khoan"
+    ]
+   },
+   {
+    "chu_to": "17,3 TỶ · 4 KHÁCH",
+    "loi": "Bị cáo từng là giám đốc khối khách hàng cá nhân tại một ngân hàng, nhận tổng cộng 17,3 tỷ đồng của 4 khách vay.",
+    "loi_doc": "Bị cáo từng là giám đốc khối khách hàng cá nhân tại một ngân hàng, nhận tổng cộng mười bảy phẩy ba tỷ đồng của bốn khách vay.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "TỔNG TIỀN NHẬN",
+     "dong": [
+      [
+       "17,3 TỶ",
+       110,
+       "vang"
+      ],
+      [
+       "CỦA 4 KHÁCH VAY",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "Dân trí 1/12/2026"
+    },
+    "tu_khoa": [
+     "17,3"
+    ]
+   },
+   {
+    "chu_to": "3 TỶ VÀ 5,65 TỶ",
+    "loi": "Hai khách mỗi người đưa 3 tỷ đồng, hai khách còn lại mỗi người 5,65 tỷ đồng.",
+    "loi_doc": "Hai khách mỗi người đưa ba tỷ đồng, hai khách còn lại mỗi người năm phẩy sáu mươi lăm tỷ đồng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "MỖI NGƯỜI ĐƯA (TỶ ĐỒNG)",
+     "nguon": "Dân trí 1/12/2026",
+     "hang": [
+      [
+       "2 KHÁCH ĐẦU",
+       3
+      ],
+      [
+       "2 KHÁCH SAU",
+       5.65
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 6.5
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "MỖI NGƯỜI ĐƯA (TỶ ĐỒNG)",
+     "a": [
+      "2 KHÁCH ĐẦU",
+      3
+     ],
+     "b": [
+      "2 KHÁCH SAU",
+      5.65
+     ],
+     "dv": "",
+     "tu_b": "5,65",
+     "max": 6.5,
+     "nguon": "Dân trí 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "KHÔNG ĐÚNG CAM KẾT",
+    "loi": "Bản án nêu: sau khi nhận tiền, bị cáo không dùng vào mục đích đáo hạn như đã cam kết.",
+    "loi_doc": "Bản án nêu: sau khi nhận tiền, bị cáo không dùng vào mục đích đáo hạn như đã cam kết.",
+    "anh": [],
+    "dt": {
+     "loai": "ban_goc",
+     "dong": [
+      [
+       "“Tuy nhiên, sau khi nhận tiền,",
+       "dam"
+      ],
+      [
+       "bị cáo Tuấn không sử dụng vào",
+       "dam"
+      ],
+      [
+       "mục đích đáo hạn như đã cam kết”",
+       "dau"
+      ]
+     ],
+     "to": [
+      [
+       2,
+       "như đã cam kết"
+      ]
+     ],
+     "nhan": "BẢN GỐC",
+     "nguon": "Dân trí 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "TÀI KHOẢN CHÍNH CHỦ",
+    "loi": "Tiền vay, tiền gửi hay tiền đầu tư chứng khoán: chỉ chuyển vào tài khoản đứng tên mình hoặc tài khoản chính thức của tổ chức, không giao tay cho cá nhân.",
+    "loi_doc": "Tiền vay, tiền gửi hay tiền đầu tư chứng khoán: chỉ chuyển vào tài khoản đứng tên mình hoặc tài khoản chính thức của tổ chức, không giao tay cho cá nhân.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "GIỮ TIỀN AN TOÀN",
+     "dong": [
+      [
+       "TÀI KHOẢN CHÍNH CHỦ",
+       60,
+       "vang"
+      ],
+      [
+       "KHÔNG GIAO TAY",
+       60,
+       "do"
+      ],
+      [
+       "CHO CÁ NHÂN",
+       60,
+       "do"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 8
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline_(time_lapse).webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "bank cash money counting"
+ },
+ {
+  "key": "SP0112CASINO",
+  "tieu_de": "Từ 15/1/2027 vé vào casino cho người Việt tăng từ 1 triệu lên 2,5 triệu đồng mỗi 24 giờ, vé tháng từ 25 lên 50 triệu: đủ để chặn???",
+  "hook": [
+   "VÉ CASINO 1 TRIỆU",
+   "LÊN 2,5 TRIỆU?"
+  ],
+  "nhan": "TIN NÓNG · 1/12/2026",
+  "short_caption": "Theo VnExpress 1/12/2026, Nghị định 428 ban hành ngày 30/11 nâng vé vào casino cho người Việt: vé 24 giờ từ 1 triệu lên 2,5 triệu đồng, vé tháng từ 25 triệu lên 50 triệu đồng, áp dụng từ 15/1/2027.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ĐỦ CHẶN CHƯA?",
+   "loi": "Vé 2,5 triệu một ngày, anh chị A: đủ để chặn, hay B: vẫn chưa đủ?",
+   "loi_doc": "Vé hai phẩy năm triệu một ngày, anh chị A: đủ để chặn, hay B: vẫn chưa đủ?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ĐỦ CHẶN CHƯA?",
+    "dong": [
+     [
+      "A: ĐỦ CHẶN",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHƯA ĐỦ",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "VÉ 2,5 TRIỆU",
+    "loi": "Vào casino chơi một ngày tốn bao nhiêu tiền vé? Theo Nghị định 428 ban hành ngày 30/11, vé 24 giờ cho người Việt tăng từ 1 triệu lên 2,5 triệu đồng.",
+    "loi_doc": "Vào casino chơi một ngày tốn bao nhiêu tiền vé? Theo Nghị định bốn trăm hai mươi tám ban hành ngày ba mươi tháng mười một, vé hai mươi bốn giờ cho người Việt tăng từ một triệu lên hai phẩy năm triệu đồng.",
+    "anh": [
+     "casino slot machines||casino"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÉ 24 GIỜ",
+     "dong": [
+      [
+       "1 TRIỆU",
+       72,
+       "trang"
+      ],
+      [
+       "→ 2,5 TRIỆU",
+       96,
+       "vang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "VÉ THÁNG 50 TRIỆU",
+    "loi": "Vé tháng tăng từ 25 triệu lên 50 triệu đồng, gấp đôi. Quy định áp dụng từ ngày 15/1/2027.",
+    "loi_doc": "Vé tháng tăng từ hai mươi lăm triệu lên năm mươi triệu đồng, gấp đôi. Quy định áp dụng từ ngày mười lăm tháng một năm hai nghìn không trăm hai mươi bảy.",
+    "anh": [
+     "casino roulette table||roulette"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "VÉ THÁNG (TRIỆU ĐỒNG)",
+     "nguon": "VnExpress 1/12/2026",
+     "hang": [
+      [
+       "HIỆN NAY",
+       25
+      ],
+      [
+       "TỪ 15/1/2027",
+       50
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 55
+    }
+   },
+   {
+    "chu_to": "TỪ ĐỦ 21 TUỔI",
+    "loi": "Người Việt từ đủ 21 tuổi được vào chơi tại các casino thí điểm hoặc được cấp phép chính thức. Cả nước có 9 dự án casino.",
+    "loi_doc": "Người Việt từ đủ hai mươi mốt tuổi được vào chơi tại các casino thí điểm hoặc được cấp phép chính thức. Cả nước có chín dự án casino.",
+    "anh": [
+     "casino resort building||casino resort"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "AI ĐƯỢC VÀO?",
+     "dong": [
+      [
+       "TỪ ĐỦ 21 TUỔI",
+       72,
+       "vang"
+      ],
+      [
+       "9 DỰ ÁN CASINO",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "18 HÀNH VI CẤM",
+    "loi": "Giá vé nhằm đánh giá năng lực tài chính của người chơi. Có 18 hành vi bị nghiêm cấm, hình ảnh giám sát lưu ít nhất 180 ngày.",
+    "loi_doc": "Giá vé nhằm đánh giá năng lực tài chính của người chơi. Có mười tám hành vi bị nghiêm cấm, hình ảnh giám sát lưu ít nhất một trăm tám mươi ngày.",
+    "anh": [
+     "security camera surveillance||cctv camera"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "QUY ĐỊNH MỚI",
+     "dong": [
+      [
+       "18 HÀNH VI CẤM",
+       64,
+       "do"
+      ],
+      [
+       "CAMERA LƯU 180 NGÀY",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "BIẾT MỨC CHỊU LỖ",
+    "loi": "Casino hay chứng khoán, tiền vào đâu cũng phải biết trước mình chịu lỗ được bao nhiêu. Đầu tư khác đánh bạc ở chỗ có số liệu doanh nghiệp để đọc.",
+    "loi_doc": "Casino hay chứng khoán, tiền vào đâu cũng phải biết trước mình chịu lỗ được bao nhiêu. Đầu tư khác đánh bạc ở chỗ có số liệu doanh nghiệp để đọc.",
+    "anh": [
+     "financial report reading||annual report"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐẦU TƯ ≠ ĐÁNH BẠC",
+     "dong": [
+      [
+       "BIẾT MỨC CHỊU LỖ",
+       60,
+       "vang"
+      ],
+      [
+       "ĐỌC SỐ LIỆU THẬT",
+       60,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP0112MATNUA",
+  "tieu_de": "Hết phiên 30/11/2026 có 91 cổ phiếu mất hơn nửa giá trị từ đầu năm, có mã giảm hơn 93%: VN-Index chỉ giảm 7,4% mà tài khoản vẫn đỏ???",
+  "hook": [
+   "91 MÃ MẤT NỬA GIÁ",
+   "VN-INDEX −7,4%?"
+  ],
+  "nhan": "TIN NÓNG · 1/12/2026",
+  "short_caption": "Theo VnExpress 1/12/2026, đến hết phiên 30/11 có 91 mã trên HoSE, HNX và UPCoM giảm trên 50% so với cuối năm ngoái, mã giảm mạnh nhất mất hơn 93%; VN-Index giảm 7,4% từ đầu năm.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "GIỮ HAY SOÁT LẠI?",
+   "loi": "Mã đã mất nửa giá, anh chị A: cứ giữ tiếp, hay B: soát lại lợi nhuận doanh nghiệp?",
+   "loi_doc": "Mã đã mất nửa giá, anh chị A: cứ giữ tiếp, hay B: soát lại lợi nhuận doanh nghiệp?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "GIỮ HAY SOÁT LẠI?",
+    "dong": [
+     [
+      "A: GIỮ TIẾP",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: SOÁT LẠI",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "91 MÃ −50%",
+    "loi": "VN-Index chỉ giảm 7,4% từ đầu năm, sao nhiều tài khoản đỏ hơn thế? Đến hết phiên 30/11, có 91 mã giảm trên 50% so với cuối năm ngoái.",
+    "loi_doc": "VN-Index chỉ giảm bảy phẩy bốn phần trăm từ đầu năm, sao nhiều tài khoản đỏ hơn thế? Đến hết phiên ba mươi tháng mười một, có chín mươi mốt mã giảm trên năm mươi phần trăm so với cuối năm ngoái.",
+    "anh": [
+     "stock market display board||stock ticker"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "HẾT PHIÊN 30/11/2026",
+     "dong": [
+      [
+       "91 MÃ",
+       110,
+       "do"
+      ],
+      [
+       "GIẢM TRÊN 50%",
+       64,
+       "vang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "UPCOM NHIỀU NHẤT",
+    "loi": "Trong đó 45 mã trên UPCoM, 28 mã HoSE và 18 mã HNX. Mã giảm mạnh nhất mất hơn 93%, chỉ còn 2.540 đồng.",
+    "loi_doc": "Trong đó bốn mươi lăm mã trên UPCoM, hai mươi tám mã HoSE và mười tám mã HNX. Mã giảm mạnh nhất mất hơn chín mươi ba phần trăm, chỉ còn hai nghìn năm trăm bốn mươi đồng.",
+    "anh": [
+     "stock chart screen falling||stock chart"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "SỐ MÃ GIẢM TRÊN 50%",
+     "nguon": "VnExpress 1/12/2026",
+     "hang": [
+      [
+       "UPCOM",
+       45
+      ],
+      [
+       "HOSE",
+       28
+      ],
+      [
+       "HNX",
+       18
+      ]
+     ],
+     "noi": [
+      0
+     ],
+     "dv": "",
+     "max": 50
+    }
+   },
+   {
+    "chu_to": "TRỪ VINGROUP −17%",
+    "loi": "Khoảng 65% cổ phiếu giảm sâu hơn VN-Index. Nếu không tính nhóm Vingroup, chỉ số đã giảm khoảng 17%, quanh 1.480 điểm.",
+    "loi_doc": "Khoảng sáu mươi lăm phần trăm cổ phiếu giảm sâu hơn VN-Index. Nếu không tính nhóm Vingroup, chỉ số đã giảm khoảng mười bảy phần trăm, quanh một nghìn bốn trăm tám mươi điểm.",
+    "anh": [
+     "trader looking at screens||stock exchange"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "NẾU KHÔNG TÍNH VINGROUP",
+     "dong": [
+      [
+       "KHOẢNG −17%",
+       96,
+       "do"
+      ],
+      [
+       "65% MÃ GIẢM SÂU HƠN",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "LỢI NHUẬN ÂM",
+    "loi": "Trong nhóm mất nửa giá, 37% doanh nghiệp có lợi nhuận trên mỗi cổ phiếu âm, 69% có lợi nhuận tăng trưởng âm.",
+    "loi_doc": "Trong nhóm mất nửa giá, ba mươi bảy phần trăm doanh nghiệp có lợi nhuận trên mỗi cổ phiếu âm, sáu mươi chín phần trăm có lợi nhuận tăng trưởng âm.",
+    "anh": [
+     "accounting financial statements||financial report"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "NHÓM MẤT NỬA GIÁ",
+     "dong": [
+      [
+       "37%: EPS ÂM",
+       64,
+       "do"
+      ],
+      [
+       "69%: LÃI GIẢM",
+       64,
+       "vang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "CHỈ SỐ ≠ TÀI KHOẢN",
+    "loi": "Chỉ số là trung bình, tài khoản là từng mã. Trước khi giữ một mã, xem lợi nhuận doanh nghiệp còn tăng hay đã âm.",
+    "loi_doc": "Chỉ số là trung bình, tài khoản là từng mã. Trước khi giữ một mã, xem lợi nhuận doanh nghiệp còn tăng hay đã âm.",
+    "anh": [
+     "notebook planning finance||planning"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CHỈ SỐ ≠ TÀI KHOẢN",
+     "dong": [
+      [
+       "XEM TỪNG MÃ",
+       64,
+       "vang"
+      ],
+      [
+       "LÃI TĂNG HAY ÂM?",
+       64,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP0112DAUTUCONG",
+  "tieu_de": "Đến 19/11 cả nước giải ngân đầu tư công hơn 748.800 tỷ đồng, đạt 77,3% kế hoạch, còn khoảng 189.300 tỷ phải giải ngân đến hết năm: kịp không???",
+  "hook": [
+   "CÒN 189.300 TỶ",
+   "KỊP TIÊU HẾT NĂM?"
+  ],
+  "nhan": "TIN NÓNG · 1/12/2026",
+  "short_caption": "Theo VnExpress 1/12/2026, lũy kế đến 19/11 cả nước giải ngân đầu tư công hơn 748.800 tỷ đồng, đạt 77,3% kế hoạch Thủ tướng giao; còn khoảng 189.300 tỷ đồng cần giải ngân đến hết năm; Bắc Ninh 109,5%, Cao Bằng 27,9%.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "KỊP HAY CHUYỂN NĂM?",
+   "loi": "Còn 189.300 tỷ, anh chị A: kịp giải ngân hết, hay B: lại chuyển sang năm sau?",
+   "loi_doc": "Còn một trăm tám mươi chín nghìn ba trăm tỷ, anh chị A: kịp giải ngân hết, hay B: lại chuyển sang năm sau?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "KỊP HAY CHUYỂN NĂM?",
+    "dong": [
+     [
+      "A: KỊP HẾT",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHUYỂN NĂM",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "748.800 TỶ",
+    "loi": "Tiền đầu tư công còn bao nhiêu chưa tiêu? Lũy kế đến 19/11, cả nước giải ngân hơn 748.800 tỷ đồng, đạt 77,3% kế hoạch Thủ tướng giao.",
+    "loi_doc": "Tiền đầu tư công còn bao nhiêu chưa tiêu? Lũy kế đến mười chín tháng mười một, cả nước giải ngân hơn bảy trăm bốn mươi tám nghìn tám trăm tỷ đồng, đạt bảy mươi bảy phẩy ba phần trăm kế hoạch Thủ tướng giao.",
+    "anh": [
+     "highway construction||road construction"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "GIẢI NGÂN ĐẾN 19/11/2026",
+     "dong": [
+      [
+       "748.800 TỶ",
+       96,
+       "vang"
+      ],
+      [
+       "77,3% KẾ HOẠCH",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "CÒN 189.300 TỶ",
+    "loi": "Còn khoảng 189.300 tỷ đồng cần giải ngân đến hết năm. Riêng tuần 12 đến 19/11, số giải ngân tăng 18.801 tỷ đồng.",
+    "loi_doc": "Còn khoảng một trăm tám mươi chín nghìn ba trăm tỷ đồng cần giải ngân đến hết năm. Riêng tuần mười hai đến mười chín tháng mười một, số giải ngân tăng mười tám nghìn tám trăm lẻ một tỷ đồng.",
+    "anh": [
+     "bridge construction crane||construction crane"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐẾN HẾT NĂM CÒN",
+     "dong": [
+      [
+       "189.300 TỶ",
+       96,
+       "do"
+      ],
+      [
+       "1 TUẦN: +18.801 TỶ",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "NHANH – CHẬM",
+    "loi": "Dẫn đầu là Bắc Ninh 109,5%, Hà Nội 108,8%, Hà Tĩnh 108,6%. Thấp nhất là Cao Bằng, mới đạt 27,9%.",
+    "loi_doc": "Dẫn đầu là Bắc Ninh một trăm lẻ chín phẩy năm phần trăm, Hà Nội một trăm lẻ tám phẩy tám phần trăm, Hà Tĩnh một trăm lẻ tám phẩy sáu phần trăm. Thấp nhất là Cao Bằng, mới đạt hai mươi bảy phẩy chín phần trăm.",
+    "anh": [
+     "expressway Vietnam||highway"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "GIẢI NGÂN SO KẾ HOẠCH (%)",
+     "nguon": "VnExpress 1/12/2026",
+     "hang": [
+      [
+       "BẮC NINH",
+       109.5
+      ],
+      [
+       "HÀ NỘI",
+       108.8
+      ],
+      [
+       "HÀ TĨNH",
+       108.6
+      ],
+      [
+       "CAO BẰNG",
+       27.9
+      ]
+     ],
+     "noi": [
+      3
+     ],
+     "dv": "",
+     "max": 120
+    }
+   },
+   {
+    "chu_to": "VƯỢT CHƯA CHẮC HẾT",
+    "loi": "Nhưng báo cũng lưu ý: vượt kế hoạch Thủ tướng giao không đồng nghĩa địa phương giải ngân hết tổng vốn bố trí trong năm.",
+    "loi_doc": "Nhưng báo cũng lưu ý: vượt kế hoạch Thủ tướng giao không đồng nghĩa địa phương giải ngân hết tổng vốn bố trí trong năm.",
+    "anh": [
+     "government budget documents||documents"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "LƯU Ý",
+     "dong": [
+      [
+       "VƯỢT KẾ HOẠCH GIAO",
+       56,
+       "vang"
+      ],
+      [
+       "CHƯA CHẮC TIÊU HẾT",
+       56,
+       "do"
+      ],
+      [
+       "TỔNG VỐN BỐ TRÍ",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "THEO DÕI GIẢI NGÂN",
+    "loi": "Tiền công trình đổ ra là đơn hàng cho xi măng, thép, nhựa đường, xây lắp. Muốn hiểu nhóm cổ phiếu này, theo dõi số giải ngân mỗi tuần và lợi nhuận thật của doanh nghiệp.",
+    "loi_doc": "Tiền công trình đổ ra là đơn hàng cho xi măng, thép, nhựa đường, xây lắp. Muốn hiểu nhóm cổ phiếu này, theo dõi số giải ngân mỗi tuần và lợi nhuận thật của doanh nghiệp.",
+    "anh": [
+     "steel bars construction||steel rebar"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐẦU TƯ CÔNG",
+     "dong": [
+      [
+       "XI MĂNG · THÉP",
+       60,
+       "vang"
+      ],
+      [
+       "NHỰA ĐƯỜNG · XÂY LẮP",
+       52,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP0112ROBOT",
+  "tieu_de": "Trung Quốc siết xuất khẩu robot hình người từ 80 kg, áp dụng từ 29/12, cổ phiếu Unitree giảm hơn 8%: cuộc đua robot sang hồi mới???",
+  "hook": [
+   "ROBOT TỪ 80 KG",
+   "BỊ SIẾT XUẤT KHẨU?"
+  ],
+  "nhan": "TIN NÓNG · 1/12/2026",
+  "short_caption": "Theo VnExpress 1/12/2026, cuối ngày 30/11 Bộ Thương mại và Tổng cục Hải quan Trung Quốc thông báo siết xuất khẩu robot hình người tiên tiến (từ 80 kg khi có pin, từ 65 kg khi không pin), áp dụng từ 29/12; cổ phiếu Unitree giảm hơn 8%.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "GIỮ CÔNG NGHỆ HAY TỰ TRÓI?",
+   "loi": "Siết xuất khẩu robot, anh chị A: Trung Quốc giữ công nghệ, hay B: tự làm khó doanh nghiệp mình?",
+   "loi_doc": "Siết xuất khẩu robot, anh chị A: Trung Quốc giữ công nghệ, hay B: tự làm khó doanh nghiệp mình?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "GIỮ CÔNG NGHỆ HAY TỰ TRÓI?",
+    "dong": [
+     [
+      "A: GIỮ CÔNG NGHỆ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: TỰ LÀM KHÓ",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "SIẾT TỪ 29/12",
+    "loi": "Robot hình người của Trung Quốc sắp khó ra nước ngoài? Cuối ngày 30/11, Trung Quốc thông báo siết xuất khẩu robot hình người tiên tiến, áp dụng từ 29/12.",
+    "loi_doc": "Robot hình người của Trung Quốc sắp khó ra nước ngoài? Cuối ngày ba mươi tháng mười một, Trung Quốc thông báo siết xuất khẩu robot hình người tiên tiến, áp dụng từ hai mươi chín tháng mười hai.",
+    "anh": [
+     "humanoid robot||robot"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "ÁP DỤNG TỪ 29/12",
+     "dong": [
+      [
+       "SIẾT XUẤT KHẨU",
+       64,
+       "do"
+      ],
+      [
+       "ROBOT HÌNH NGƯỜI",
+       64,
+       "vang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "TỪ 80 KG",
+    "loi": "Diện bị siết là robot nặng từ 80 kg trở lên khi có pin, hoặc từ 65 kg khi không pin, hoặc chạy được từ 55 độ C trở lên, từ âm 30 độ C trở xuống.",
+    "loi_doc": "Diện bị siết là robot nặng từ tám mươi ki lô gam trở lên khi có pin, hoặc từ sáu mươi lăm ki lô gam khi không pin, hoặc chạy được từ năm mươi lăm độ C trở lên, từ âm ba mươi độ C trở xuống.",
+    "anh": [
+     "industrial robot arm||robot arm"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "DIỆN BỊ SIẾT",
+     "dong": [
+      [
+       "TỪ 80 KG (CÓ PIN)",
+       60,
+       "vang"
+      ],
+      [
+       "TỪ 65 KG (KHÔNG PIN)",
+       52,
+       "trang"
+      ],
+      [
+       "55°C / −30°C",
+       52,
+       "do"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "UNITREE −8%",
+    "loi": "Cổ phiếu Unitree giảm hơn 8%, UBTech giảm hơn 3%. Với Unitree, thị trường nước ngoài đóng góp hơn 40% doanh thu.",
+    "loi_doc": "Cổ phiếu Unitree giảm hơn tám phần trăm, UBTech giảm hơn ba phần trăm. Với Unitree, thị trường nước ngoài đóng góp hơn bốn mươi phần trăm doanh thu.",
+    "anh": [
+     "stock chart screen falling||stock chart"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "CỔ PHIẾU GIẢM HƠN (%)",
+     "nguon": "VnExpress 1/12/2026",
+     "hang": [
+      [
+       "UNITREE",
+       8
+      ],
+      [
+       "UBTECH",
+       3
+      ]
+     ],
+     "noi": [
+      0
+     ],
+     "dv": "",
+     "max": 10
+    }
+   },
+   {
+    "chu_to": "R1 DƯỚI 30 KG",
+    "loi": "Nhưng robot R1 của Unitree nặng dưới 30 kg. Trung Quốc có hơn 150 doanh nghiệp tham gia ngành robot hình người.",
+    "loi_doc": "Nhưng robot R1 của Unitree nặng dưới ba mươi ki lô gam. Trung Quốc có hơn một trăm năm mươi doanh nghiệp tham gia ngành robot hình người.",
+    "anh": [
+     "robot factory||robot"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "KHÔNG PHẢI TẤT CẢ",
+     "dong": [
+      [
+       "R1: DƯỚI 30 KG",
+       64,
+       "vang"
+      ],
+      [
+       "HƠN 150 DOANH NGHIỆP",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "RỦI RO CHÍNH SÁCH",
+    "loi": "Một thông báo chính sách đủ làm cổ phiếu giảm 8%. Đầu tư theo chủ đề công nghệ, rủi ro chính sách luôn phải tính trước.",
+    "loi_doc": "Một thông báo chính sách đủ làm cổ phiếu giảm tám phần trăm. Đầu tư theo chủ đề công nghệ, rủi ro chính sách luôn phải tính trước.",
+    "anh": [
+     "government documents policy||documents"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CỔ PHIẾU CÔNG NGHỆ",
+     "dong": [
+      [
+       "TÍNH TRƯỚC",
+       64,
+       "vang"
+      ],
+      [
+       "RỦI RO CHÍNH SÁCH",
+       60,
+       "do"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP0112THIENLONG",
+  "tieu_de": "Tập đoàn Nhật Kokuyo gián tiếp sở hữu 46,82% Thiên Long, đề cử 5 người vào HĐQT 9 ghế, ngày 7/12 họp bất thường: bút bi Việt thành công ty con Nhật???",
+  "hook": [
+   "NHẬT NẮM 46,82%",
+   "BÚT THIÊN LONG?"
+  ],
+  "nhan": "TIN NÓNG · 1/12/2026",
+  "short_caption": "Theo VnExpress 1/12/2026, Kokuyo gián tiếp sở hữu 46,82% vốn Thiên Long (TLG), có thể nâng tối đa lên 65,01%; 5 người Nhật ứng cử bổ sung HĐQT tại đại hội bất thường dự kiến ngày 7/12; dự kiến hợp nhất Thiên Long từ năm 2027.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "TỐT HAY TIẾC?",
+   "loi": "Thương hiệu Việt về tay Nhật, anh chị A: tốt cho doanh nghiệp, hay B: tiếc thương hiệu?",
+   "loi_doc": "Thương hiệu Việt về tay Nhật, anh chị A: tốt cho doanh nghiệp, hay B: tiếc thương hiệu?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "TỐT HAY TIẾC?",
+    "dong": [
+     [
+      "A: TỐT",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: TIẾC",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "46,82%",
+    "loi": "Chiếc bút bi Thiên Long quen thuộc sắp do người Nhật điều hành? Tập đoàn Kokuyo đang gián tiếp sở hữu 46,82% vốn Thiên Long.",
+    "loi_doc": "Chiếc bút bi Thiên Long quen thuộc sắp do người Nhật điều hành? Tập đoàn Kokuyo đang gián tiếp sở hữu bốn mươi sáu phẩy tám mươi hai phần trăm vốn Thiên Long.",
+    "anh": [
+     "ballpoint pens||pens"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "KOKUYO SỞ HỮU GIÁN TIẾP",
+     "dong": [
+      [
+       "46,82%",
+       110,
+       "vang"
+      ],
+      [
+       "VỐN THIÊN LONG",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "5 NGƯỜI NHẬT",
+    "loi": "5 người Nhật được đề cử bổ sung hội đồng quản trị nhiệm kỳ 2025 đến 2028, thay 5 thành viên từ nhiệm. Đại hội bất thường dự kiến ngày 7/12.",
+    "loi_doc": "Năm người Nhật được đề cử bổ sung hội đồng quản trị nhiệm kỳ hai nghìn không trăm hai mươi lăm đến hai nghìn không trăm hai mươi tám, thay năm thành viên từ nhiệm. Đại hội bất thường dự kiến ngày bảy tháng mười hai.",
+    "anh": [
+     "shareholders meeting||business meeting"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐẠI HỘI 7/12",
+     "dong": [
+      [
+       "5 ỨNG VIÊN NHẬT",
+       64,
+       "vang"
+      ],
+      [
+       "THAY 5 NGƯỜI TỪ NHIỆM",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "5 TRÊN 9 GHẾ",
+    "loi": "Nếu cả 5 người trúng cử, phía Nhật nắm 5 trong 9 ghế. Kokuyo có thể nâng sở hữu tối đa lên 65,01%.",
+    "loi_doc": "Nếu cả năm người trúng cử, phía Nhật nắm năm trong chín ghế. Kokuyo có thể nâng sở hữu tối đa lên sáu mươi lăm phẩy không một phần trăm.",
+    "anh": [
+     "boardroom table||board room"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "SỞ HỮU CỦA KOKUYO (%)",
+     "nguon": "VnExpress 1/12/2026",
+     "hang": [
+      [
+       "HIỆN NAY",
+       46.82
+      ],
+      [
+       "TỐI ĐA",
+       65.01
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 70
+    }
+   },
+   {
+    "chu_to": "CÔNG TY CON 2027",
+    "loi": "Tập đoàn Nhật dự kiến đưa Thiên Long thành công ty con hợp nhất từ năm 2027.",
+    "loi_doc": "Tập đoàn Nhật dự kiến đưa Thiên Long thành công ty con hợp nhất từ năm hai nghìn không trăm hai mươi bảy.",
+    "anh": [
+     "stationery office supplies||stationery"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "DỰ KIẾN TỪ 2027",
+     "dong": [
+      [
+       "CÔNG TY CON",
+       72,
+       "vang"
+      ],
+      [
+       "HỢP NHẤT",
+       72,
+       "trang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "ĐỌC TÀI LIỆU ĐẠI HỘI",
+    "loi": "Khi cổ đông lớn thay đổi, người giữ cổ phiếu nhỏ nên đọc kỹ tài liệu đại hội: ai vào hội đồng quản trị, sở hữu lên bao nhiêu.",
+    "loi_doc": "Khi cổ đông lớn thay đổi, người giữ cổ phiếu nhỏ nên đọc kỹ tài liệu đại hội: ai vào hội đồng quản trị, sở hữu lên bao nhiêu.",
+    "anh": [
+     "reading documents||documents"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CỔ ĐÔNG NHỎ",
+     "dong": [
+      [
+       "ĐỌC TÀI LIỆU",
+       64,
+       "vang"
+      ],
+      [
+       "ĐẠI HỘI",
+       64,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP0112LAI9NH",
+  "tieu_de": "Tháng 11/2026 chỉ 9 ngân hàng giảm lãi tiết kiệm, tháng 10 là 29: BIDV kỳ hạn 13–15 tháng từ 6,8% xuống 6,6%, đà giảm đã chững???",
+  "hook": [
+   "29 NGÂN HÀNG",
+   "CÒN 9 GIẢM LÃI?"
+  ],
+  "nhan": "TIN NÓNG · 1/12/2026",
+  "short_caption": "Theo Đọc nhanh (nguồn VietNamNet) 1/12/2026, tháng 11 chỉ 9 ngân hàng giảm lãi suất huy động, so với 29 ngân hàng trong tháng 10; BIDV giảm kỳ hạn 13–15 tháng từ 6,8% xuống 6,6%/năm.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "GỬI NGAY HAY CHỜ?",
+   "loi": "Lãi giảm chậm lại, anh chị A: gửi dài hạn ngay, hay B: chờ thêm?",
+   "loi_doc": "Lãi giảm chậm lại, anh chị A: gửi dài hạn ngay, hay B: chờ thêm?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "GỬI NGAY HAY CHỜ?",
+    "dong": [
+     [
+      "A: GỬI NGAY",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHỜ THÊM",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "29 → 9",
+    "loi": "Lãi tiết kiệm còn giảm nữa không? Trong tháng 11 chỉ có 9 ngân hàng giảm lãi suất, trong khi tháng 10 có tới 29 ngân hàng.",
+    "loi_doc": "Lãi tiết kiệm còn giảm nữa không? Trong tháng mười một chỉ có chín ngân hàng giảm lãi suất, trong khi tháng mười có tới hai mươi chín ngân hàng.",
+    "anh": [
+     "bank counter savings||bank"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "SỐ NGÂN HÀNG GIẢM LÃI",
+     "nguon": "Đọc nhanh/VietNamNet 1/12/2026",
+     "hang": [
+      [
+       "THÁNG 10",
+       29
+      ],
+      [
+       "THÁNG 11",
+       9
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 32
+    }
+   },
+   {
+    "chu_to": "BIDV 6,6%",
+    "loi": "BIDV giảm lãi kỳ hạn 13 đến 15 tháng thêm 0,2 điểm phần trăm, từ 6,8% xuống 6,6% một năm.",
+    "loi_doc": "BIDV giảm lãi kỳ hạn mười ba đến mười lăm tháng thêm không phẩy hai điểm phần trăm, từ sáu phẩy tám phần trăm xuống sáu phẩy sáu phần trăm một năm.",
+    "anh": [
+     "savings passbook money||savings"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "BIDV · 13–15 THÁNG",
+     "dong": [
+      [
+       "6,8% → 6,6%",
+       96,
+       "vang"
+      ]
+     ],
+     "nguon": "Đọc nhanh/VietNamNet 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "AGRIBANK 2,6%",
+    "loi": "Mạnh nhất là Agribank: tiết kiệm online kỳ hạn 1 đến 2 tháng giảm từ 4,75% xuống 2,6%.",
+    "loi_doc": "Mạnh nhất là Agribank: tiết kiệm online kỳ hạn một đến hai tháng giảm từ bốn phẩy bảy mươi lăm phần trăm xuống hai phẩy sáu phần trăm.",
+    "anh": [
+     "online banking phone||mobile banking"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "AGRIBANK ONLINE 1–2 THÁNG (%)",
+     "nguon": "Đọc nhanh/VietNamNet 1/12/2026",
+     "hang": [
+      [
+       "TRƯỚC",
+       4.75
+      ],
+      [
+       "NAY",
+       2.6
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 5.5
+    }
+   },
+   {
+    "chu_to": "4,75% VÀ 8%",
+    "loi": "Hiện 18 ngân hàng niêm yết 4,75% cho kỳ hạn 3 tháng. ACB trả 8% một năm cho tiết kiệm 12 tháng.",
+    "loi_doc": "Hiện mười tám ngân hàng niêm yết bốn phẩy bảy mươi lăm phần trăm cho kỳ hạn ba tháng. ACB trả tám phần trăm một năm cho tiết kiệm mười hai tháng.",
+    "anh": [
+     "interest rate board bank||interest rate"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "MẶT BẰNG HIỆN NAY",
+     "dong": [
+      [
+       "18 NH: 4,75% (3 THÁNG)",
+       52,
+       "trang"
+      ],
+      [
+       "ACB 12 THÁNG: 8%",
+       64,
+       "vang"
+      ]
+     ],
+     "nguon": "Đọc nhanh/VietNamNet 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "MỐC ĐỂ SO",
+    "loi": "Lãi gửi là mốc để so mọi kênh khác: cổ phiếu, vàng, đất. Biết lãi gửi bao nhiêu mới biết kênh khác có đáng rủi ro không.",
+    "loi_doc": "Lãi gửi là mốc để so mọi kênh khác: cổ phiếu, vàng, đất. Biết lãi gửi bao nhiêu mới biết kênh khác có đáng rủi ro không.",
+    "anh": [
+     "notebook planning finance||planning"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "LÃI GỬI = MỐC",
+     "dong": [
+      [
+       "SO VỚI CỔ PHIẾU",
+       56,
+       "vang"
+      ],
+      [
+       "VÀNG · ĐẤT",
+       56,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ }
+]
