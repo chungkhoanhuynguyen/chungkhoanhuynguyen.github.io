@@ -269,7 +269,7 @@ def ve_ban_goc(im, sp, t, T, loi):
     pg, rect = giay(sp); to = sp.get("to", [])
     ts = [moc(loi, tu, T, 0.5 + j * 1.5) for j, (_, tu) in enumerate(to)]
     j = max([k for k, x in enumerate(ts) if t >= x] or [-1])
-    vh = P_Y1 - P_Y0 - 100   # chừa chỗ cho nhãn BẢN GỐC nằm TRÊN giấy (27/11: trước đè dòng đầu)
+    vh = min(P_Y1 - P_Y0 - 100, pg.height)   # chừa chỗ nhãn BẢN GỐC; 2/12: không cao hơn giấy (crop quá đáy = khối đen)
     def tam(k): r = rect[to[k][0]]; return (r[0] + r[1]) / 2
     if j < 0: cy, r_ = (tam(0) if to else vh / 2), None
     else:
@@ -279,6 +279,7 @@ def ve_ban_goc(im, sp, t, T, loi):
         cy = (tam(j - 1) if j > 0 else tam(0)) + (tam(j) - (tam(j - 1) if j > 0 else tam(0))) * u
     oy = int(min(max(0, cy - vh * 0.45), max(0, pg.height - vh)))
     view = pg.crop((0, oy, pg.width, oy + vh)).convert("RGBA")
+    assert oy + vh <= pg.height, "ban_goc: crop quá đáy giấy (khối đen)"
     if r_ is not None:
         hl = Image.new("RGBA", view.size, (0, 0, 0, 0)); ImageDraw.Draw(hl).rounded_rectangle([40, r_[0] - oy, view.width - 40, r_[1] - oy], 10, fill=(255, 214, 64, 120))
         view = Image.alpha_composite(view, hl)
