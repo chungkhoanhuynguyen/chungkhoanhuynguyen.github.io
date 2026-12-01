@@ -49,7 +49,8 @@ S = [
  dict(k='noti', ch='Mở đầu', cap=('NHÀ MẤY TỶ', 'THIẾU 200 TRIỆU???'), cols=CR, noti=dict(gio='22:05', ngay='Thứ Năm', items=[
         ('Zalo', 'Em gái', 'Bố phải mổ, cần khoảng 200 triệu trong 10 ngày', R_),
         ('Tin tức', 'Tóm tắt theo Tạp chí Kinh tế – Tài chính', 'Khoảng 70% tài sản người Việt nằm ở bất động sản', V_)]),
-      say=("Mười giờ tối, anh Cường nhận tin nhắn của em gái: bố phải mổ, viện cần khoảng hai trăm triệu trước ngày mổ, còn khoảng mười ngày nữa. "
+      say=("Nhà anh chị có tài sản mấy tỷ, nhưng nếu cần hai trăm triệu trong mười ngày, anh chị lấy tiền ở đâu? "
+           "Mười giờ tối, anh Cường nhận tin nhắn của em gái: bố phải mổ, viện cần khoảng hai trăm triệu trước ngày mổ, còn khoảng mười ngày nữa. "
            "Cường có một căn nhà phố và một mảnh đất ở quê, cộng lại hơn năm tỷ. Vậy mà sáng hôm sau, anh vẫn phải đi hỏi vay.")),
  dict(k='bignum', short=True, anh=HCM, cap=('10 ĐỒNG TÀI SẢN', '7 ĐỒNG LÀ NHÀ ĐẤT'), cols=CR,
       value=70, fmt='{:,.0f}', unit='%', top='TÀI SẢN NGƯỜI VIỆT NẰM Ở BẤT ĐỘNG SẢN · VINACAPITAL DẪN TECHCOM CAPITAL, TC KINH TẾ – TÀI CHÍNH 19/7/2026',
@@ -107,16 +108,12 @@ S = [
  dict(k='bars', ch='Chương 3 – Nước khác giữ tài sản thế nào', anh=HCM, cap=('HÀN QUỐC GẦN 65%', 'MỸ KHOẢNG 32%'), cols=CC, moc=True,
       top='TÀI SẢN PHI TÀI CHÍNH (CHỦ YẾU NHÀ ĐẤT) TRONG TÀI SẢN HỘ GIA ĐÌNH 2024 · FKI, TUỔI TRẺ 10/12/2025',
       bars=[('Hàn Quốc', 64.5, R_, '64,5%'), ('Nhật Bản', 36.4, V_, '36,4%'), ('Mỹ', 32, G_, '32%')],
-      say=("Thử nhìn ra nước ngoài. Theo Liên đoàn Công nghiệp Hàn Quốc, năm hai nghìn không trăm hai mươi tư, tài sản phi tài chính, chủ yếu là nhà đất, "
-           "chiếm gần sáu mươi lăm phần trăm tài sản hộ gia đình Hàn Quốc. Nhật khoảng ba mươi sáu phần trăm, Mỹ khoảng ba mươi hai phần trăm. "
-           "Hai nguồn đo hơi khác nhau, nhưng nhà mình nghiêng về nhóm nặng nhà đất như Hàn Quốc.")),
- dict(k='cards', anh=HN, cap=('HỘ GIA ĐÌNH MỸ', 'CỔ PHIẾU NHIỀU HƠN NHÀ ĐẤT'), cols=CC, moc=True,
-      cards=[('34%', 'Cổ phiếu', 'Fed, quý 2/2026 · em tự tính'), ('23%', 'Nhà đất', 'Fed, quý 2/2026 · em tự tính'), ('Ở VIỆT NAM', 'Bán cổ phiếu 2 ngày có tiền', 'Nhưng giá lên xuống mỗi ngày')],
-      say=("Riêng nhà đất của người Mỹ, em tự tính từ số của Ngân hàng Trung ương Mỹ quý hai năm nay, chỉ khoảng hai mươi ba phần trăm tổng tài sản hộ gia đình, còn cổ phiếu khoảng ba mươi tư phần trăm. Con số ba mươi hai lúc nãy tính rộng hơn, gồm cả tài sản phi tài chính khác. "
-           "Ở Việt Nam, cổ phiếu bán xong khoảng hai ngày làm việc là tiền về, nhưng giá thì lên xuống mỗi ngày. Kênh nào cũng có cái giá của nó.")),
+      say=("Thử nhìn ra nước ngoài, chỉ một con số thôi. Theo Liên đoàn Công nghiệp Hàn Quốc, năm hai nghìn không trăm hai mươi tư, nhà Hàn Quốc để gần sáu mươi lăm phần trăm tài sản vào những thứ không phải tiền, chủ yếu là nhà đất. "
+           "Nhà Mỹ chỉ khoảng ba mươi hai phần trăm. "
+           "Nghĩa là cứ mười đồng, người Mỹ có gần bảy đồng nằm ở tiền gửi, cổ phiếu, quỹ hưu, những thứ đổi ra tiền nhanh hơn nhà đất. Nhà Cường thì ngược lại.")),
  D3('cf', ('cuong', 'noi', 'worried'), ('hung', 'noi', 'grin'), 'QUÁN NƯỚC · HÙNG GỢI Ý', ('"THẾ DỒN HẾT VÀO CỔ PHIẾU', 'CHO DỄ BÁN?"'),
     ("Hùng bảo: thế thì dồn hết vào cổ phiếu như người Mỹ cho dễ bán. Cường lắc đầu. Năm hai nghìn không trăm hai mươi hai, anh đã thấy mấy người hàng xóm mất nhiều tiền vì cổ phiếu. "
-     "Dễ bán không có nghĩa là bán được đúng giá người bán muốn.")),
+     "Ở Việt Nam, cổ phiếu bán xong khoảng hai ngày làm việc là tiền về, nhưng giá thì lên xuống mỗi ngày. Dễ bán không có nghĩa là bán được đúng giá người bán muốn.")),
  # ---- Chương 4
  dict(k='call', ch='Chương 4 – Lần trước: năm 2013', cap=('"CHÚ RAO BÁN NHÀ', 'GẦN MỘT NĂM ĐẤY"'), cols=CC, moc=True, call=dict(ten='Chú Ba', phu='Đang gọi', mau=V_, loi=[
         'Năm 2012, 2013 chú rao bán nhà', 'Gần một năm, có tháng không ai hỏi', 'Chú bảo con cứ hỏi thêm người khác']),
@@ -134,7 +131,7 @@ S = [
            "Khác, không có nghĩa là không thể kẹt.")),
  # ---- Chương 5
  D3('vp', ('huy', 'chitay', 'smile'), ('cuong', 'noi', 'worried'), 'THỨ BẢY · CÒN 2 NGÀY', ('"NHÀ EM MẤY TỶ', 'MÀ EM SAI Ở ĐÂU?"'),
-    ("Cuối tuần, Cường ghé văn phòng em. Anh hỏi: nhà em mấy tỷ mà không lo nổi hai trăm triệu, em sai ở đâu? "
+    ("Sau ca mổ, Cường ghé văn phòng em. Anh hỏi: nhà em mấy tỷ mà không lo nổi hai trăm triệu, em sai ở đâu? "
      "Em bảo anh không sai khi mua nhà. Chỉ cần nhìn lại ba chi tiết, theo đúng thứ tự."), ch='Chương 5 – Huy Nguyễn ghép ba chi tiết'),
  D3('vp', ('huy', 'chitay', 'smile'), ('cuong', 'noi', 'worried'), 'THỨ BẢY · CÒN 2 NGÀY', ('CHI TIẾT 1', 'MẤY TỶ LÀ GIÁ TRÊN GIẤY'),
     ("Chi tiết một, câu nhà mình mấy tỷ cơ mà. Mấy tỷ ấy là giá ước trên giấy. Hơn năm tỷ tài sản, mà tiền dùng được ngay chỉ sáu mươi triệu, cứ một trăm đồng thì chưa tới hai đồng. "
@@ -144,7 +141,7 @@ S = [
      "Bán nhà đất luôn cần thời gian: tìm người mua, thương lượng giá, rồi làm giấy tờ sang tên. Muốn nhanh thì phải chịu bán rẻ.")),
  D3('vp', ('huy', 'chitay', 'smile'), ('cuong', 'noi', 'relief'), 'THỨ BẢY · CÒN 2 NGÀY', ('CHI TIẾT 3', 'CUỐN SỔ TRONG TỦ'),
     ("Chi tiết ba, cuốn sổ trong tủ của vợ Cường. Chính nó cứu ca mổ. Sổ một trăm năm mươi triệu chưa đến hạn. "
-     "Sáng thứ Bảy, vợ anh ra ngân hàng rút. Rút trước hạn thì chỉ được lãi không kỳ hạn, mất phần lãi có kỳ hạn, nhưng tiền gốc vẫn đủ và có ngay trong ngày.")),
+     "Sáng thứ Bảy, hai ngày trước ca mổ, vợ anh ra ngân hàng rút. Rút trước hạn thì chỉ được lãi không kỳ hạn, mất phần lãi có kỳ hạn, nhưng tiền gốc vẫn đủ và có ngay trong ngày.")),
  dict(k='chat', cap=('"RÚT SỔ ĐI ANH', 'MÌNH GỬI LẠI SAU"'), cols=CC, moc=True, chat=dict(ten='Vợ Cường', tv='Đang hoạt động', gio='19:30', mau=G_, msgs=[
         ('Vợ Cường', 'Rút sổ đi anh, bố mổ trước đã'), ('Vợ Cường', 'Con vào đại học còn ba năm'), ('me', 'Ừ, mình gửi lại dần')]),
       say=("Hôm ấy chính vợ Cường nhắn: rút sổ đi anh, bố mổ trước đã, con vào đại học còn ba năm, rồi gửi lại dần. "
@@ -172,7 +169,7 @@ S = [
  dict(k='cards', anh=HCM, cap=('QUỸ DỰ PHÒNG BAO NHIÊU?', 'EM TÍNH CÙNG ANH CHỊ'), cols=CC, moc=True,
       cards=[('Trên web', 'Lãi suất, tỷ giá', 'Cập nhật mỗi ngày'), ('Miễn phí', 'Xem không cần đăng ký', 'Chứng khoán Huy Nguyễn'), ('Tính chưa ra?', 'Zalo 0365.188.286', 'Em tính cùng anh chị')],
       say=("Lãi suất tiết kiệm cập nhật mỗi ngày em để trên web chứng khoán Huy Nguyễn chấm com. "
-           "Nếu anh chị muốn tính quỹ dự phòng nhà mình nên bao nhiêu, cứ nhắn Zalo cho em, em tính cùng, anh chị tự quyết.")),
+           "Nếu anh chị muốn tính quỹ dự phòng nhà mình nên bao nhiêu, cứ nhắn Zalo cho em, em tính cùng anh chị.")),
  dict(k='end', cap=('A, B HAY C?', 'NHÀ MÌNH LẤY TIỀN TỪ ĐÂU?'), cols=CC,
       say=("Bình luận một chữ thôi nhé: nếu cần sáu tháng chi tiêu trong bảy ngày, nhà anh chị chọn A, lấy từ tiền gửi, B, vay người thân, hay C, phải bán tài sản?")),
 ]
@@ -180,7 +177,7 @@ import ql_post; S = ql_post.tach(S, max_tu=50)
 for c in S: c['say'] = lib.doc(phat_am_doc(c['say']))
 
 TIEU = '70% Ở Nhà Đất: Vì Sao Nhà Mấy Tỷ Vẫn Thiếu 200 Triệu?'
-MT = ("Mười giờ tối, bố cần mổ, viện cần 200 triệu trong tuần – nhà anh Cường có hơn 5 tỷ tài sản mà vẫn phải đi vay. Khoảng 70% tài sản người Việt nằm ở bất động sản, "
+MT = ("Mười giờ tối, bố cần mổ, viện cần 200 triệu trong khoảng mười ngày – nhà anh Cường có hơn 5 tỷ tài sản mà vẫn phải đi vay. Khoảng 70% tài sản người Việt nằm ở bất động sản, "
       "tiền mặt và tiền gửi khoảng 20%, cổ phiếu khoảng 8% (VinaCapital dẫn Techcom Capital). Trong một khảo sát năm 2026, 85% tin rằng xoay được tiền khi khẩn cấp, "
       "nhưng chỉ 52% rút được trên 40% tài sản trong 30 ngày. Ba chi tiết giải bài toán của nhà Cường, và một phép thử 7 ngày cho nhà mình. "
       "Cường, vợ Cường, Hùng, chú Ba là nhân vật hư cấu; số liệu là thật. Video không khuyên mua hay bán tài sản nào.\n\n"
@@ -191,7 +188,6 @@ MT = ("Mười giờ tối, bố cần mổ, viện cần 200 triệu trong tu�
       "• VietnamPlus 16/10/2026 (NHNN): tiền gửi dân cư cuối tháng 8/2026 hơn 11,43 triệu tỷ đồng\n"
       "• Thời báo Tài chính Việt Nam 5/11/2026 (VSDC): 14.384.902 tài khoản chứng khoán đến 31/10/2026\n"
       "• Tuổi Trẻ 10/12/2025 (FKI Hàn Quốc, số 2024): tài sản phi tài chính trong tài sản hộ gia đình – Hàn Quốc 64,5%, Nhật 36,4%, Mỹ 32%\n"
-      "• Fed, Financial Accounts Z.1 11/9/2026 (quý 2/2026): hộ gia đình Mỹ – BĐS 49,8 nghìn tỷ USD, cổ phiếu 74,0 nghìn tỷ USD, tổng tài sản 217,8 nghìn tỷ USD\n"
       "• Tiền Phong 24/1/2013 (Bộ Xây dựng): tồn kho BĐS khoảng 111.963 tỷ đồng (báo cáo chưa đầy đủ), có dự án giảm giá tới 50%\n"
       "• VietNamNet 6/4/2013, Báo Đầu tư 16/7/2013: gói 30.000 tỷ hỗ trợ nhà ở, lãi 6%/năm\n"
       "• Em tự tính: Mỹ BĐS 49,8 ÷ 217,8 ≈ 23%, cổ phiếu 74,0 ÷ 217,8 ≈ 34%. Tài sản nhà Cường là ví dụ giả định: 4,5 tỷ + 800 triệu + 60 triệu = 5,36 tỷ; sổ 150 triệu + 60 triệu = 210 triệu. "

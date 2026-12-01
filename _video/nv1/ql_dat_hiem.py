@@ -43,10 +43,11 @@ def D3(t, a, b, label, cap, say, nguoc=False, **kw):
     return dict(k='3d', set=SET[t], light='day', cam=cam, label=label, cast=cast, cap=cap, cols=CC, say=say, **kw)
 
 S = [
- dict(k='noti', ch='Mở đầu', cap=('22 TRIỆU TẤN', 'CÒN 3,5 TRIỆU???'), cols=CR, noti=dict(gio='07:40', ngay='Thứ Ba 24/11', items=[
+ dict(k='noti', ch='Mở đầu', cap=('22 TRIỆU TẤN', 'CÒN 3,5 TRIỆU???'), cols=CC, noti=dict(gio='07:40', ngay='Thứ Ba 24/11', items=[
         ('Tin tức', 'Tóm tắt theo Tuổi Trẻ · 23/11/2026', 'Khởi công nhà máy chế biến sâu đất hiếm 1.580 tỷ ở Hải Phòng', V_),
         ('Zalo', 'Nhóm Đầu tư cùng nhau', 'Việt Nam trữ lượng đất hiếm thứ 2 thế giới! Vào ngay kẻo lỡ', R_)]),
-      say=("Sáng hôm sau lễ khởi công nhà máy đất hiếm ở Hải Phòng, nhóm chat của anh Hùng, một tài xế xe tải, nổ tin: Việt Nam trữ lượng đất hiếm thứ hai thế giới, vào ngay kẻo lỡ. "
+      say=("Anh chị đã bao giờ suýt rút tiền tiết kiệm chỉ vì một tin nhắn vào ngay kẻo lỡ chưa? "
+           "Sáng hôm sau lễ khởi công nhà máy đất hiếm ở Hải Phòng, nhóm chat của anh Hùng, một tài xế xe tải, nổ tin. Tin viết: Việt Nam trữ lượng đất hiếm thứ hai thế giới, vào ngay kẻo lỡ. "
            "Hùng định rút ba trăm triệu tiền tiết kiệm để dành cho con đi học, dồn vào mấy cổ phiếu mang chữ đất hiếm.")),
  dict(k='bignum', short=True, anh=HN, cap=('TỪ 22 TRIỆU TẤN', 'XUỐNG 3,5 TRIỆU TẤN'), cols=CR,
       value=3.5, fmt='{:,.1f}', unit=' TRIỆU TẤN', top='TRỮ LƯỢNG ĐẤT HIẾM VIỆT NAM TRONG CÁC BÁO CÁO CỦA USGS (MỸ)',
@@ -79,7 +80,7 @@ S = [
  dict(k='giay', ch='Chương 2 – Nhà máy 1.580 tỷ', short=True, cap=('NHÀ MÁY 1.580 TỶ', '10.000 TẤN MỖI NĂM'), cols=CC, moc=True, giay=dict(
         tieu_de='NHÀ MÁY ĐẤT HIẾM Ở HẢI PHÒNG', so='Tuổi Trẻ 23/11/2026 · CafeF 24/11/2026', dau='TIN THẬT', dieu=[
         ('Khởi công', '23/11/2026'), ('Vốn đầu tư', '1.580 TỶ ĐỒNG'), ('Công suất', '10.000 TẤN MỖI NĂM'), ('Chủ đầu tư', 'MỘT DOANH NGHIỆP TƯ NHÂN')]),
-      say=("Tin khởi công là thật. Theo báo Tuổi Trẻ, ngày hai mươi ba tháng mười một, một doanh nghiệp tư nhân khởi công nhà máy chế biến sâu đất hiếm ở Hải Phòng, tức tách lọc quặng thành sản phẩm tinh khiết, "
+      say=("Tin khởi công là thật. Theo báo Tuổi Trẻ, ngày hai mươi ba tháng mười một, một doanh nghiệp tư nhân khởi công nhà máy chế biến sâu đất hiếm ở Hải Phòng. Chế biến sâu tức là tách lọc quặng thành sản phẩm tinh khiết. Nhà máy có "
            "vốn một nghìn năm trăm tám mươi tỷ đồng, công suất mười nghìn tấn mỗi năm. "
            "Bài báo còn một dòng cuối, Hùng lướt qua mà chưa đọc.")),
  dict(k='noti', cap=('ĐẤT HIẾM LÀ KHOÁNG SẢN', 'CHIẾN LƯỢC, CẤM XUẤT THÔ'), cols=CC, moc=True, noti=dict(gio='12:15', ngay='Thứ Ba 24/11', items=[
@@ -94,11 +95,17 @@ S = [
       value=500, fmt='{:,.0f}', unit='%', top='MỘT CỔ PHIẾU QUẢN LÝ MỎ ĐẤT HIẾM, CUỐI 2024 ĐẾN ĐẦU 2025 · KINH TẾ CHỨNG KHOÁN 6/1/2026',
       sub='Sau đó giảm gần 70% từ đỉnh', col=R_,
       say=("Thị trường đã từng sốt vì đất hiếm. Theo báo Kinh tế Chứng khoán, cổ phiếu của doanh nghiệp quản lý mỏ đất hiếm lớn nhất cả nước "
-           "tăng hơn năm trăm phần trăm từ cuối năm hai nghìn không trăm hai mươi tư đến đầu năm sau, rồi giảm gần bảy mươi phần trăm từ đỉnh. Ai mua ở đỉnh thì mất gần bảy mươi phần trăm.")),
+           "tăng hơn năm trăm phần trăm. Đó là từ cuối năm hai nghìn không trăm hai mươi tư đến đầu năm sau. Rồi cổ phiếu ấy giảm gần bảy mươi phần trăm từ đỉnh. Ai mua ở đỉnh thì mất gần bảy mươi phần trăm.")),
+ dict(k='bars', short=True, cap=('LÃI THÀNH 600 TRIỆU', 'RỒI CÒN 180 TRIỆU'), cols=CR, moc=True,
+      top='GIẢ ĐỊNH 100 TRIỆU THEO ĐÚNG ĐƯỜNG ĐI CỦA CỔ PHIẾU ẤY · EM TỰ TÍNH TỪ +500% VÀ -70%',
+      bars=[('Trước cơn sốt', 100, V_, '100 triệu'), ('Lúc đỉnh', 600, G_, '600 triệu'), ('Giảm 70% từ đỉnh', 180, R_, '180 triệu')],
+      say=("Em tính thử cho dễ hình dung. Một trăm triệu mua từ trước cơn sốt, lúc đỉnh thành khoảng sáu trăm triệu. "
+           "Nếu cứ giữ đến khi giá giảm bảy mươi phần trăm từ đỉnh, sáu trăm triệu chỉ còn khoảng một trăm tám mươi triệu. "
+           "Còn ai nghe tin rồi mới mua đúng đỉnh, một trăm triệu chỉ còn khoảng ba mươi triệu. Người nghe tin muộn thường là người chịu lỗ.")),
  dict(k='cards', anh=HCM, cap=('CÚ LẬT: CÓ NƠI CÓ LÃI', 'CÓ NƠI CHỈ CÓ TIN'), cols=CC, moc=True,
       cards=[('2.426 TỶ', 'Lãi nửa đầu 2026', 'Gấp khoảng 3 lần cùng kỳ'), ('29/1/2026', 'Sau một quyết sách mới', 'Nhiều mã khai khoáng tăng trần'), ('CHƯA BIẾT', 'Mã nào có doanh thu đất hiếm', 'Phải đọc báo cáo')],
-      say=("Nhưng đây là cú lật. Cũng doanh nghiệp ấy, nửa đầu năm nay lãi sau thuế, tức tiền lãi sau khi trừ hết chi phí và thuế, hơn hai nghìn bốn trăm tỷ đồng, gấp khoảng ba lần nửa đầu năm ngoái, theo Vietstock. Lãi thật, nhưng lãi từ đất hiếm hay mảng khác thì phải mở báo cáo ra đọc. "
-           "Còn phiên hai mươi chín tháng một năm nay, sau một quyết sách mới về khoáng sản, hàng loạt cổ phiếu khai khoáng khác cùng tăng trần, tức tăng hết mức cho phép trong một phiên, dù chưa chắc mã nào có đồng doanh thu nào từ đất hiếm.")),
+      say=("Nhưng đây là cú lật. Cũng doanh nghiệp ấy, nửa đầu năm nay lãi sau thuế hơn hai nghìn tỷ đồng, gấp khoảng ba lần nửa đầu năm ngoái, theo Vietstock. Lãi sau thuế là tiền lãi sau khi trừ hết chi phí và thuế. Lãi thật, nhưng lãi từ đất hiếm hay mảng khác thì phải mở báo cáo ra đọc. "
+           "Còn phiên hai mươi chín tháng một năm nay, sau một quyết sách mới về khoáng sản, hàng loạt cổ phiếu khai khoáng khác cùng tăng trần. Tăng trần tức là tăng hết mức cho phép trong một phiên. Dù vậy, chưa chắc mã nào có đồng doanh thu nào từ đất hiếm.")),
  D3('pk', ('hung', 'dienthoai', 'worried'), None, 'TỐI THỨ BA · NHÀ HÙNG', ('"MÃ NÀY CÓ ĐẤT HIẾM', 'HAY CHỈ CÓ TÊN?"'),
     ("Tối ấy Hùng mở danh sách mấy mã trong nhóm chat, gõ tên từng công ty. Mã thì khai thác đá, mã thì làm khoáng sản khác. "
      "Anh tự hỏi: mã này có đất hiếm thật, hay chỉ có tên trong tin nhắn?")),
@@ -134,11 +141,11 @@ S = [
  dict(k='bars', anh=HN, cap=('GIÁ ĐẤT HIẾM LÀM NAM CHÂM', '124 XUỐNG 55 ĐÔ/KG'), cols=CC, moc=True,
       top='GIÁ ĐẤT HIẾM LÀM NAM CHÂM, ĐÔ LA/KG, BÌNH QUÂN NĂM · USGS 2026',
       bars=[('Năm 2022', 124, R_, '124'), ('Năm 2024', 55, V_, '55'), ('Năm 2025', 69, G_, '69')],
-      say=("Lấy loại đất hiếm dùng nhiều nhất cho nam châm làm ví dụ. Năm hai nghìn không trăm hai mươi hai, giá bình quân là một trăm hai mươi tư đô la một ký. "
-           "Hai năm sau chỉ còn năm mươi lăm đô la. Nhà máy bán hàng theo giá ấy, chứ không theo tin nhắn.")),
+      say=("Lấy loại đất hiếm dùng nhiều nhất cho nam châm làm ví dụ. Ba năm trước, giá bình quân cả năm hơn một trăm hai mươi đô la một ký. "
+           "Hai năm sau chỉ còn khoảng năm mươi lăm đô la, chưa bằng một nửa. Nhà máy bán hàng theo giá ấy, chứ không theo tin nhắn.")),
  D3('vp', ('huy', 'chitay', 'smile'), ('hung', 'noi', 'relief'), 'CHIỀU THỨ TƯ · VĂN PHÒNG', ('CHI TIẾT 3: LẦN TRƯỚC', 'MẤT KHOẢNG 92% TỪ ĐỈNH'),
     ("Chi tiết ba, câu ông Tư: năm hai nghìn không trăm mười một, ông cũng nghe y như thế. "
-     "Đến năm hai nghìn không trăm mười sáu, giá loại đất hiếm ấy mất khoảng chín mươi hai phần trăm so với đỉnh, em tự tính theo số của Mining.com. Công ty Mỹ kia phá sản năm hai nghìn không trăm mười lăm. "
+     "Đến năm hai nghìn không trăm mười sáu, giá loại đất hiếm ấy mất khoảng chín mươi hai phần trăm so với đỉnh, em tự tính theo số của Mining.com. Chưa đầy bốn năm sau đỉnh, công ty Mỹ kia phá sản. "
      "Ông Tư không bảo đất hiếm là xấu. Ông nhắc rằng giá lên nhanh vì tin thì cũng có thể xuống nhanh khi tin nguội."), nguoc=True),
  dict(k='checklist', anh=HCM, cap=('LỜI GIẢI', 'TIN THẬT, GIÁ CHƯA CHẮC'), cols=CC, moc=True,
       items=[('Số trong tin là của năm nào', V_), ('Bao giờ mới có doanh thu', V_), ('Lần trước giá đi thế nào', R_)],
@@ -163,7 +170,7 @@ S = [
  dict(k='cards', anh=HCM, cap=('NHẬN TIN "VÀO NGAY"?', 'EM XEM CÙNG ANH CHỊ'), cols=CC, moc=True,
       cards=[('Trên web', 'Tin, số liệu vĩ mô', 'Cập nhật mỗi ngày'), ('Miễn phí', 'Xem không cần đăng ký', 'Chứng khoán Huy Nguyễn'), ('Còn phân vân?', 'Zalo 0365.188.286', 'Em xem cùng anh chị')],
       say=("Tin vĩ mô và số liệu doanh nghiệp cập nhật mỗi ngày em để trên web chứng khoán Huy Nguyễn chấm com. "
-           "Nhận tin nhắn kiểu vào ngay kẻo lỡ mà còn phân vân, cứ nhắn Zalo cho em, em xem cùng, không khuyến nghị mua hay bán, anh chị tự quyết.")),
+           "Nhận tin nhắn kiểu vào ngay kẻo lỡ mà còn phân vân, cứ nhắn Zalo cho em, em đọc số liệu cùng anh chị.")),
  dict(k='end', cap=('TIN NÓNG GẦN NHẤT', 'NHÀ MÌNH ĐÃ SUÝT MUA?'), cols=CC,
       say=("Kể em nghe một dòng thôi nhé: tin nóng gần nhất làm anh chị suýt rút tiết kiệm là tin gì?")),
 ]
@@ -190,7 +197,7 @@ MT = ("Sau lễ khởi công nhà máy đất hiếm ở Hải Phòng (23/11/202
 META = {KEY: dict(kenh='@chungkhoanhuynguyen', seri='Vĩ mô chạm túi tiền', ngay='2026-12-04', gio_goi_y='17:00', gio='17:00', nhac='lofi', can_duyet='anh Huy duyệt trước khi hẹn',
     tieu_de=TIEU, title=TIEU, mo_ta=MT,
     tags=['đất hiếm Việt Nam', 'trữ lượng đất hiếm', 'nhà máy đất hiếm Hải Phòng', 'USGS đất hiếm', 'cổ phiếu đất hiếm', 'cơn sốt đất hiếm 2011', 'Trung Quốc đất hiếm', 'khoáng sản chiến lược', 'đầu tư theo tin nóng', 'vĩ mô Việt Nam'],
-    bia_hook=['22 TRIỆU TẤN', 'CÒN 3,5 TRIỆU?'], badge='ĐẤT HIẾM: SỐT HAY THẬT', bia_anh=HN,
+    bia_hook=['300 TRIỆU', 'THEO TIN NÓNG?'], badge='ĐẤT HIẾM: SỐT HAY THẬT', bia_anh=HN,
     bia_hook_b=['TĂNG 500%', 'RỒI GIẢM 70%'], badge_b='CỔ PHIẾU ĐẤT HIẾM',
     bia_hook_c=['THỨ 2 THẾ GIỚI', 'SỐ CŨ RỒI???'], badge_c='USGS ĐÃ SỬA TỪ 2025',
     reel_hook='22 TRIỆU TẤN|CÒN 3,5 TRIỆU???',
