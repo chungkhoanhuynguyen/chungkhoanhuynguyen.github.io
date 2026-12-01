@@ -199,5 +199,58 @@ def pheu(sp, t):
             d.ellipse([x - r, y - r, x + r, y + r], fill=MAU["do"] if ph_ > 0.6 else MAU["vang"])
     return im
 
+# ======= ODO (1/12 QL1 R&D kênh phụ, học Ý từ barvian/motion-number + binlabs/digit-spinner – không chạy mã lạ):
+# số tiền CUỘN TỪNG CHỮ SỐ như đồng hồ công tơ mét, chữ số trái dừng trước, phải dừng sau → mắt bám theo con số.
+#   odo: "a": 3300000 (số đầu, bỏ trống = cuộn từ 0), "b": 1750000, "dv": " Đ", "nhan": "LÃI 6 THÁNG", "phu": "...", "nd": 0
+#        "dau": "MẤT 1.550.000 Đ" (dấu đỏ hiện sau khi số dừng, tuỳ chọn)
+_BONG = {}
+def _bong(sz):   # mép trên/dưới ô mờ dần khi đang cuộn (giống mặt kính đồng hồ)
+    if sz not in _BONG:
+        m = Image.new("L", sz, 255); md = ImageDraw.Draw(m); h = sz[1]; k = int(h * 0.22)
+        for j in range(k): md.line([(0, j), (sz[0], j)], fill=int(255 * j / k)); md.line([(0, h - 1 - j), (sz[0], h - 1 - j)], fill=int(255 * j / k))
+        _BONG[sz] = m
+    return _BONG[sz]
+
+def odo(sp, t):
+    im, d = nen(sp, t); nd = sp.get("nd", 0); dv = sp.get("dv", "")
+    sb = so(sp["b"], "", nd); sa = so(sp.get("a", 0), "", nd)
+    if len(sa) != len(sb) or [c.isdigit() for c in sa] != [c.isdigit() for c in sb]:
+        sa = "".join("0" if c.isdigit() else c for c in sb)   # khác độ dài → cuộn từ 0 theo khuôn số đích
+    fz = 150; f = F("Black", fz); fd = F("Black", int(fz * 0.55))
+    def _rong():
+        return sum(d.textlength("0", font=f) + 6 if c.isdigit() else d.textlength(c, font=f) for c in sb) + (d.textlength(dv, font=fd) + 12 if dv else 0)
+    while fz > 60 and _rong() > W - 90: fz -= 6; f = F("Black", fz); fd = F("Black", int(fz * 0.55))
+    cw = d.textlength("0", font=f); ch = int(fz * 1.18); rong = _rong()
+    x = (W - rong) / 2; y = int(H / 2 - ch / 2 + 10)
+    if sp.get("nhan"): d.text((W / 2, y - 110), sp["nhan"], font=F("Black", 46), fill=MAU["trang"], anchor="ma")
+    xong = 0.4 + 0.12 * len(sb) + 1.3; mau = MAU["vang"] if sp["b"] >= sp.get("a", 0) else MAU["do"]
+    for i, (ca, cb) in enumerate(zip(sa, sb)):
+        if not cb.isdigit():
+            d.text((x, y), cb, font=f, fill=MAU["trang"]); x += d.textlength(cb, font=f); continue
+        p = ease((t - 0.4 - i * 0.12) / 1.3)
+        da, db = int(ca), int(cb); buoc = (db - da) % 10 + 10   # luôn quay ít nhất 1 vòng cho có chuyển động
+        r = da + buoc * p; lo = int(math.floor(r)); fr = r - lo
+        o = Image.new("RGB", (int(cw) + 2, ch), (36, 20, 66)); od = ImageDraw.Draw(o)   # ô cửa sổ công tơ mét: chữ số cắt mép trông như đang cuộn, không như lỗi
+        col = mau if p >= 1 else MAU["trang"]
+        od.text((1, -fr * ch + ch * 0.08), str(lo % 10), font=f, fill=col)
+        if fr > 0.001: od.text((1, (1 - fr) * ch + ch * 0.08), str((lo + 1) % 10), font=f, fill=col)
+        if p < 1: o = Image.composite(o, Image.new("RGB", o.size, (36, 20, 66)), _bong(o.size))
+        im.paste(o, (int(x), y)); x += cw + 6
+    if dv: d.text((x + 12, y + ch * 0.08 + fz * 0.98), dv, font=fd, fill=MAU["trang"], anchor="ls")
+    d.line([(W / 2 - rong / 2, y + ch + 8), (W / 2 + rong / 2, y + ch + 8)], fill=(70, 40, 110), width=4)
+    if sp.get("phu"):
+        a = ease((t - xong) / 0.5)
+        if a > 0: d.text((W / 2, y + ch + 40), sp["phu"], font=F("Bold", 38), fill=tuple(int(c * a + 24 * (1 - a)) for c in MAU["tim2"]), anchor="ma")
+    a = ease((t - xong - 0.3) / 0.4)
+    if a > 0 and sp.get("dau"):
+        txt = sp["dau"]; f2 = F("Black", 50); tw = d.textlength(txt, font=f2)
+        st = Image.new("RGBA", (int(tw + 60), 90), (0, 0, 0, 0)); sd = ImageDraw.Draw(st)
+        sd.rounded_rectangle([0, 0, st.width - 1, 89], 16, outline=MAU["do"] + (255,), width=6)
+        sd.text((30, 14), txt, font=f2, fill=MAU["do"] + (255,))
+        st = st.rotate(-5, expand=True, resample=Image.BICUBIC); k = (1.3 - 0.4 * a) * 0.85
+        st = st.resize((int(st.width * k), int(st.height * k)))
+        im.paste(st, (int(W / 2 - st.width / 2), min(H - 200, int(y + ch + 110))), st)
+    return im
+
 def ve(sp, t):
-    return {"cot": cot, "thang": thang, "lon": lon, "giam": giam, "dem": dem, "chuoi": chuoi, "dong_ho": dong_ho, "pheu": pheu}[sp.get("loai", "lon")](sp, t)
+    return {"cot": cot, "thang": thang, "lon": lon, "giam": giam, "dem": dem, "chuoi": chuoi, "dong_ho": dong_ho, "pheu": pheu, "odo": odo}[sp.get("loai", "lon")](sp, t)

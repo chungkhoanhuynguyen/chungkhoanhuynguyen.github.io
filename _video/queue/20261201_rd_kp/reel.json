@@ -1,0 +1,166 @@
+[
+ {
+  "key": "SP0112LAI100",
+  "kenh_phu": "chungkhoanhuynguyen5",
+  "ngach": "lãi suất, tỷ giá, xăng, NHNN",
+  "phu_de_tu": 1,
+  "tieu_de": "Gửi 100 triệu 6 tháng: tiền lãi từ 3,3 triệu còn 1,75 triệu – Agribank hạ lãi online 6,6% xuống 3,5%",
+  "hook": [
+   "LÃI 3,3 TRIỆU",
+   "CÒN 1,75 TRIỆU"
+  ],
+  "nhan": "LÃI SUẤT · 30/11/2026",
+  "short_caption": "Theo Dân trí 30/11/2026, tháng 11 có 9 ngân hàng giảm lãi huy động; Agribank hạ lãi online kỳ hạn 6–9 tháng từ 6,6% xuống 3,5%/năm. Gửi 100 triệu 6 tháng, tiền lãi từ khoảng 3,3 triệu còn 1,75 triệu đồng (tự tính, chưa trừ thuế phí). Video đầy đủ ở kênh chính @chungkhoanhuynguyen. Số liệu mỗi ngày: chungkhoanhuynguyen.com",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "CHUYỂN HAY Ở LẠI?",
+   "loi": "Lãi 6 tháng còn 3,5%, anh chị A: chuyển sang ngân hàng khác, hay B: vẫn gửi chỗ quen?",
+   "loi_doc": "Lãi sáu tháng còn ba phẩy năm phần trăm, anh chị A: chuyển sang ngân hàng khác, hay B: vẫn gửi chỗ quen?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUYỂN HAY Ở LẠI?",
+    "dong": [
+     [
+      "A: CHUYỂN",
+      80,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: Ở LẠI",
+      80,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "LÃI BỊ CẮT GẦN MỘT NỬA",
+    "loi": "Anh chị đang gửi 100 triệu kỳ hạn 6 tháng, có biết tiền lãi vừa bị cắt gần một nửa không? Tháng 11 vừa qua, 9 ngân hàng đã giảm lãi huy động.",
+    "loi_doc": "Anh chị đang gửi một trăm triệu kỳ hạn sáu tháng, có biết tiền lãi vừa bị cắt gần một nửa không? Tháng mười một vừa qua, chín ngân hàng đã giảm lãi huy động.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "GỬI 100 TRIỆU · 6 THÁNG",
+     "dong": [
+      [
+       "TIỀN LÃI",
+       80,
+       "trang"
+      ],
+      [
+       "BỊ CẮT",
+       64,
+       "vang"
+      ],
+      [
+       "GẦN MỘT NỬA",
+       110,
+       "do"
+      ]
+     ]
+    }
+   },
+   {
+    "chu_to": "AGRIBANK 6,6% CÒN 3,5%",
+    "loi": "Mạnh nhất là Agribank: lãi online kỳ hạn 6 đến 9 tháng vừa hạ từ 6,6% xuống còn 3,5% mỗi năm, theo Dân trí ngày 30/11.",
+    "loi_doc": "Mạnh nhất là Agribank: lãi online kỳ hạn sáu đến chín tháng vừa hạ từ sáu phẩy sáu phần trăm xuống còn ba phẩy năm phần trăm mỗi năm, theo Dân trí ngày ba mươi tháng mười một.",
+    "anh": [],
+    "the": {
+     "loai": "giam",
+     "tieu": "AGRIBANK ONLINE 6–9 THÁNG · %/NĂM",
+     "nguon": "Dân trí 30/11/2026",
+     "a": [
+      "TRƯỚC",
+      6.6
+     ],
+     "b": [
+      "NAY",
+      3.5
+     ],
+     "dv": "%",
+     "nd": 1,
+     "dau": "GIẢM 3,1 ĐIỂM"
+    }
+   },
+   {
+    "chu_to": "100 TRIỆU: LÃI CÒN 1,75 TRIỆU",
+    "loi": "Tính ra với 100 triệu gửi 6 tháng, tiền lãi từ khoảng 3.300.000 đồng chỉ còn 1.750.000 đồng. Anh chị hụt hơn một triệu rưỡi mỗi kỳ.",
+    "loi_doc": "Tính ra với một trăm triệu gửi sáu tháng, tiền lãi từ khoảng ba triệu ba trăm nghìn đồng chỉ còn một triệu bảy trăm năm mươi nghìn đồng. Anh chị hụt hơn một triệu rưỡi mỗi kỳ.",
+    "anh": [],
+    "the": {
+     "loai": "odo",
+     "tieu": "GỬI 100 TRIỆU · 6 THÁNG ONLINE",
+     "nhan": "TIỀN LÃI NHẬN ĐƯỢC",
+     "a": 3300000,
+     "b": 1750000,
+     "dv": "Đ",
+     "phu": "Lãi 6,6% còn 3,5%/năm",
+     "dau": "HỤT 1.550.000 Đ",
+     "nguon": "Dân trí 30/11/2026, tự tính"
+    }
+   },
+   {
+    "chu_to": "CÙNG 6 THÁNG, CHÊNH GẤP ĐÔI",
+    "loi": "Cùng kỳ hạn 6 tháng, Vietcombank đang ở 3%, trong khi BIDV và VietinBank vẫn niêm yết 6,6%. Cùng nhóm ngân hàng Nhà nước mà lãi chênh hơn gấp đôi.",
+    "loi_doc": "Cùng kỳ hạn sáu tháng, Vietcombank đang ở ba phần trăm, trong khi BIDV và VietinBank vẫn niêm yết sáu phẩy sáu phần trăm. Cùng nhóm ngân hàng Nhà nước mà lãi chênh hơn gấp đôi.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "KỲ HẠN 6 THÁNG · %/NĂM",
+     "hang": [
+      [
+       "VIETCOMBANK",
+       3
+      ],
+      [
+       "AGRIBANK",
+       3.5
+      ],
+      [
+       "BIDV, VIETINBANK",
+       6.6
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 8,
+     "nd": 1,
+     "nguon": "Dân trí 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "LÃI · XĂNG · TỶ GIÁ MỖI NGÀY",
+    "loi": "Lãi gửi giảm là tin chạm thẳng vào túi tiền nhiều gia đình. Tin lãi suất, xăng và tỷ giá mỗi ngày em cập nhật ở kênh chính Chứng Khoán Huy Nguyễn và trên chungkhoanhuynguyen.com.",
+    "loi_doc": "Lãi gửi giảm là tin chạm thẳng vào túi tiền nhiều gia đình. Tin lãi suất, xăng và tỷ giá mỗi ngày em cập nhật ở kênh chính Chứng Khoán Huy Nguyễn và trên chứng khoán Huy Nguyễn chấm com.",
+    "anh": [],
+    "the": {
+     "loai": "chuoi",
+     "tieu": "TIN CHẠM TÚI TIỀN",
+     "buoc": [
+      "LÃI GỬI GIẢM",
+      "TIỀN LÃI MỖI KỲ ÍT ĐI",
+      "XEM KỸ TRƯỚC KHI TÁI TỤC"
+     ],
+     "mau": [
+      "tim",
+      "vang",
+      "do"
+     ]
+    }
+   }
+  ]
+ }
+]
