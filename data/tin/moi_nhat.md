@@ -1,26 +1,32 @@
-# Tin nóng 2026-12-01 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-02 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
+- **[7] Hội nghị cấm vũ khí hạt nhân khai mạc: Tổng thư ký Liên hợp quốc đưa ra cảnh báo; Nhật Bản vắng mặt** – Tuổi Trẻ Thế giới · 12/1/2026 7:58:0
+  Ngày 30-11, Hội nghị rà soát lần thứ nhất của các bên tham gia Hiệp ước Cấm vũ khí hạt nhân (TPNW) đã khai mạc tại trụ sở Liên hợp quốc ở thành phố New York, Mỹ.
+  https://tuoitre.vn/hoi-nghi-cam-vu-khi-hat-nhan-khai-mac-tong-thu-ky-lien-hop-quoc-dua-ra-canh-bao-nhat-ban-vang-mat-100261201190931759.htm
 - **[6] Iran cảnh báo gây 'khủng hoảng kinh tế tồi tệ nhất' nếu Mỹ tái chiến** – VnExpress Thế giới · Tue, 01 Dec 2026
   Quan chức an ninh hàng đầu Iran Mohsen Rezaei tuyên bố sẽ gây ra "cuộc khủng hoảng kinh tế tồi tệ nhất thế kỷ" nếu Mỹ nối lại tấn công nước này.
   https://vnexpress.net/iran-canh-bao-gay-khung-hoang-kinh-te-toi-te-nhat-neu-my-tai-chien-5150772.html
 - **[6] Ngân hàng thứ 7 tại Mỹ đóng cửa trong năm nay** – VnExpress Kinh doanh · Sun, 29 Nov 2026
   United Fidelity Bank nắm giữ hơn 5,4 tỷ USD tiền gửi vừa bị đóng cửa, ghi nhận vụ đổ vỡ ngân hàng lớn nhất trong hai năm.
   https://vnexpress.net/ngan-hang-thu-7-tai-my-dong-cua-trong-nam-nay-5150201.html
+- **[6] Thẩm phán Mỹ cấm luật sư dùng AI tranh tụng tại tòa** – Thanh Niên Thế giới · Tue, 01 Dec 26 2
+  Hãng AFP ngày 1.12 đưa tin một thẩm phán liên bang Mỹ vừa ban hành lệnh cấm sử dụng trí tuệ nhân tạo (AI) để soạn câu trả lời ngay tại phòng xử án, sau khi luật sư liên tục đọc lập luận do chatbot soạn thảo.
+  https://thanhnien.vn/tham-phan-my-cam-luat-su-dung-ai-tranh-tung-tai-toa-18526120119503874.htm
 - **[6] Sóng ngầm trong chiến lược cạnh tranh chip AI của Mỹ trước Trung Quốc** – Thanh Niên Thế giới · Tue, 01 Dec 26 0
   Tuy đã được phục chức CEO của Tập đoàn NVIDIA, nhưng những gì tỉ phú Jensen Huang đang đối mặt báo hiệu thách thức không chỉ cho riêng ông mà cả ngành công nghệ của Mỹ trước cuộc cạnh tranh về chip phát triển trí tuệ nhâ
   https://thanhnien.vn/song-ngam-trong-chien-luoc-canh-tranh-chip-ai-cua-my-truoc-trung-quoc-185261130211708072.htm
-- **[6] Một ngân hàng lớn ở Mỹ phá sản** – Thanh Niên Thế giới · Sun, 29 Nov 26 0
-  Giới chức Mỹ đóng cửa ngân hàng United Fidelity với gần 6 tỉ USD tài sản do lo ngại khả năng đáp ứng nhu cầu rút tiền của khách hàng, đánh dấu vụ phá sản ngân hàng lớn nhất nước này kể từ năm 2024.
-  https://thanhnien.vn/mot-ngan-hang-lon-o-my-pha-san-185261129072621149.htm
 - **[5] Quân đội Iran chờ lệnh phá vòng phong tỏa của Mỹ** – VnExpress Thế giới · Mon, 30 Nov 2026
   Tướng Iran cho biết quân đội nước này đang "chờ lệnh", sẵn sàng triển khai phương án quân sự để phá vòng phong tỏa cảng biển của Mỹ.
   https://vnexpress.net/quan-doi-iran-cho-lenh-pha-vong-phong-toa-cua-my-5150421.html
-- **[5] 'Elon Musk nổi giận' vì Iran dùng Starlink để tập kích lực lượng Mỹ** – VnExpress Thế giới · Sun, 29 Nov 2026
-  Iran từng sử dụng dịch vụ Starlink để tập kích lực lượng của Mỹ sau khi xung đột Trung Đông bùng phát, khiến Elon Musk nổi giận.
-  https://vnexpress.net/elon-musk-noi-gian-vi-iran-dung-starlink-de-tap-kich-luc-luong-my-5150140.html
+- **[5] Người Venezuela giao dịch hơn 1 tỷ USD tiền số mỗi tháng** – VnExpress Kinh doanh · Wed, 02 Dec 2026
+  Từ bán hàng rong, mua cafe đến nhận kiều hối, người Venezuela đang tìm đến tiền số để bảo toàn sức mua trước lạm phát.
+  https://vnexpress.net/nguoi-venezuela-giao-dich-hon-1-ty-usd-tien-so-moi-thang-5151131.html
 - **[5] Người Mỹ chi kỷ lục mua sắm online dịp Black Friday** – VnExpress Kinh doanh · Sun, 29 Nov 2026
   Chi tiêu trực tuyến tại Mỹ trong ngày Black Friday đạt 13,1 tỷ USD, mức cao nhất từ trước đến nay, theo Adobe Analytics.
   https://vnexpress.net/nguoi-my-chi-ky-luc-mua-sam-online-dip-black-friday-5150125.html
+- **[5] Bóng ma ‘Đại khủng hoảng’ trở lại sau lời đe dọa của Iran** – Tuổi Trẻ Thế giới · 12/1/2026 7:50:0
+  Iran dọa khiến kinh tế Mỹ thậm chí còn tồi tệ hơn Đại khủng hoảng, nhưng liệu Tehran có đủ sức thực hiện?
+  https://tuoitre.vn/bong-ma-dai-khung-hoang-tro-lai-sau-loi-de-doa-cua-iran-100261201191139938.htm
 - **[5] Ngành thép suy sụp, Ukraine đối mặt nguy cơ xuất hiện loạt 'thành phố không có người'** – Tuổi Trẻ Thế giới · 12/1/2026 11:42:
   Sản lượng thép lao dốc, các nhà máy đóng cửa và hàng triệu lao động Ukraine đứng trước nguy cơ mất sinh kế.
   https://tuoitre.vn/nganh-thep-suy-sup-ukraine-doi-mat-nguy-co-xuat-hien-loat-thanh-pho-khong-co-nguoi-100261201101431526.htm
@@ -30,9 +36,9 @@
 - **[5] Ngành thuế sẽ chủ động cảnh báo sai sót cho người kinh doanh online** – Tuổi Trẻ Kinh doanh · 12/1/2026 4:10:0
   Với kho dữ liệu hơn 14 tỉ lượt giao dịch thương mại điện tử, ngành thuế sẽ đẩy mạnh ứng dụng công nghệ để chủ động nhắc nhở nghĩa vụ thuế, cảnh báo sai sót, hỗ trợ người kinh doanh online tự rà soát, điều chỉnh.
   https://tuoitre.vn/nganh-thue-se-chu-dong-canh-bao-sai-sot-cho-nguoi-kinh-doanh-online-100261201153001558.htm
-- **[5] Rộ tin Iran từng dùng Starlink của tỉ phú Elon Musk để tấn công lực lượng Mỹ** – Thanh Niên Thế giới · Sun, 29 Nov 26 0
-  Truyền thông Mỹ đưa tin Iran đã sử dụng dịch vụ internet vệ tinh Starlink của SpaceX để hỗ trợ các cuộc tấn công nhằm vào lực lượng Mỹ trong những ngày đầu xung đột giữa Mỹ - Israel với Iran.
-  https://thanhnien.vn/ro-tin-iran-tung-dung-starlink-cua-ti-phu-elon-musk-de-tan-cong-luc-luong-my-185261129090908873.htm
+- **[4] Hãng bay Mỹ bị tố 'phân biệt đối xử' với khách châu Á** – VnExpress Thế giới · Wed, 02 Dec 2026
+  Người phụ nữ Trung Quốc tố hãng bay American Airlines phân biệt đối xử khi yêu cầu cô và một khách Ấn Độ rời khoang hạng nhất với lý do "ghế hỏng".
+  https://vnexpress.net/hang-bay-my-bi-to-phan-biet-doi-xu-voi-khach-chau-a-5150909.html
 - **[4] Ukraine lo Mỹ 'dùng tên lửa Patriot làm con tin'** – VnExpress Thế giới · Tue, 01 Dec 2026
   Các quan chức Ukraine lo ngại Mỹ dùng tên lửa Patriot để gây sức ép, buộc nước này nhượng bộ Nga trong lúc kho đạn phòng không cạn kiệt.
   https://vnexpress.net/ukraine-lo-my-dung-ten-lua-patriot-lam-con-tin-5150864.html
@@ -60,18 +66,12 @@
 - **[4] Chứng khoán Mỹ sắp giao dịch 23 giờ mỗi ngày** – VnExpress Kinh doanh · Sun, 29 Nov 2026
   Từ tuần sau, Nasdaq và một số sở giao dịch lớn tại Mỹ sẽ kéo dài thời gian giao dịch lên 23 giờ mỗi ngày, 5 ngày mỗi tuần.
   https://vnexpress.net/chung-khoan-my-sap-giao-dich-23-gio-moi-ngay-5150207.html
-- **[4] Vì sao Chủ tịch Kim Jong Un thăm Trung Quốc lúc này?** – Tuổi Trẻ Thế giới · 12/1/2026 2:13:0
-  Trung Quốc vẫn là một trong những đồng minh quan trọng nhất của Triều Tiên, và Tổng Bí thư, Chủ tịch Trung Quốc Tập Cận Bình có thể đóng vai trò cầu nối cho nhà lãnh đạo Triều Tiên Kim Jong Un với Mỹ.
-  https://tuoitre.vn/vi-sao-chu-tich-kim-jong-un-tham-trung-quoc-luc-nay-100261201101340236.htm
-- **[4] Nga ngỏ lời 'sẵn sàng' giúp Mỹ và Iran tháo gỡ xung đột** – Tuổi Trẻ Thế giới · 12/1/2026 12:36:
-  Thư ký Hội đồng An ninh quốc gia Nga Sergey Shoigu kêu gọi Mỹ và Iran giải quyết vấn đề bằng các biện pháp chính trị và ngoại giao.
-  https://tuoitre.vn/nga-ngo-loi-san-sang-giup-my-va-iran-thao-go-xung-dot-100261201110542882.htm
-- **[4] Iran tuyên bố tấn công quyết liệt, đã vô hiệu hóa các căn cứ Mỹ khắp khu vực** – Tuổi Trẻ Thế giới · 12/1/2026 10:29:
-  IRGC thông báo những đòn tấn công quyết liệt của Iran đã khiến các căn cứ của Mỹ trên khắp khu vực bị vô hiệu.
-  https://tuoitre.vn/iran-tuyen-bo-tan-cong-quyet-liet-da-vo-hieu-hoa-cac-can-cu-my-khap-khu-vuc-100261201093254096.htm
-- **[4] Vì sao Nhật Bản quyết không dự hội nghị quốc tế về cấm vũ khí hạt nhân?** – Tuổi Trẻ Thế giới · 11/30/2026 6:12:
-  Nhật Bản cho biết họ quyết định không dự Hội nghị rà soát lần thứ nhất của các bên tham gia Hiệp ước Cấm vũ khí hạt nhân (TPNW), sau khi cân nhắc kỹ lưỡng đâu mới là cách thực sự hiệu quả để bảo đảm an ninh cho Tokyo.
-  https://tuoitre.vn/vi-sao-nhat-ban-quyet-khong-du-hoi-nghi-quoc-te-ve-cam-vu-khi-hat-nhan-100261130163841417.htm
-- **[4] Iran lên tiếng về cáo buộc dùng vệ tinh Starlink tấn công Mỹ** – Tuổi Trẻ Thế giới · 11/30/2026 5:33:
-  Iran cho biết các thiết bị Mỹ bị thu giữ là "chiến lợi phẩm hợp pháp", và Iran có quyền quyết định cách sử dụng.
-  https://tuoitre.vn/iran-len-tieng-ve-cao-buoc-dung-ve-tinh-starlink-tan-cong-my-100261130171443406.htm
+- **[4] Iran tung vũ khí ‘sát thủ’ có thể gieo ác mộng cho bộ binh Mỹ** – Tuổi Trẻ Thế giới · 12/1/2026 8:33:0
+  Iran trình làng loạt vũ khí "sát thủ" mới được cho là có khả năng săn bộ binh, diệt xe bọc thép, khiến chuyên gia Mỹ cảnh báo.
+  https://tuoitre.vn/iran-tung-vu-khi-sat-thu-co-the-gieo-ac-mong-cho-bo-binh-my-10026120120081351.htm
+- **[4] Đặc phái viên Mỹ hé lộ thông tin tích cực về đàm phán hòa bình Ukraine** – Tuổi Trẻ Thế giới · 12/1/2026 6:39:0
+  Đặc phái viên Mỹ cho biết Mỹ và Ukraine đang dần thu hẹp bất đồng về bảo đảm an ninh cho Ukraine hậu xung đột.
+  https://tuoitre.vn/dac-phai-vien-my-he-lo-thong-tin-tich-cuc-ve-dam-phan-hoa-binh-ukraine-100261201171605725.htm
+- **[4] Phi công Mỹ bị tịch thu máy bay vì chở bia đến làng cấm đồ uống có cồn** – Tuổi Trẻ Thế giới · 12/1/2026 6:06:0
+  Phi công cho rằng việc tịch thu máy bay là quá mức, trong khi bang Alaska khẳng định hình phạt là hợp lý.
+  https://tuoitre.vn/phi-cong-my-bi-tich-thu-may-bay-vi-cho-bia-den-lang-cam-do-uong-co-con-100261201155201429.htm
