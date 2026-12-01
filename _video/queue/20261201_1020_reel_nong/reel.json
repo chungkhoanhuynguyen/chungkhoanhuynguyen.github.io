@@ -1,0 +1,1828 @@
+[
+ {
+  "key": "SN0112VANG800",
+  "tieu_de": "Sáng 1/12 vàng SJC giảm 800.000 đồng còn 130,4 – 134,9 triệu, vàng thế giới tháng 11 mất khoảng 6%: mùa cưới mà tiệm vàng vẫn vắng???",
+  "hook": [
+   "VÀNG GIẢM 800K",
+   "TIỆM VẪN VẮNG???"
+  ],
+  "nhan": "ĐIỀU TRA · 1/12/2026",
+  "short_caption": "Theo Báo Tin tức 1/12/2026, sáng 1/12 SJC niêm yết vàng miếng 130,4 – 134,9 triệu đồng/lượng, giảm 800.000 đồng so với cuối ngày 30/11; vàng thế giới lúc 8h55 ở 3.595,1 USD/ounce, tháng 11 giảm khoảng 6%, tháng giảm thứ ba liên tiếp.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "RẺ RỒI HAY CHỜ TIẾP?",
+   "loi": "Vàng đã giảm ba tháng liền, anh chị A: thấy rẻ rồi, hay B: chờ thêm?",
+   "loi_doc": "Vàng đã giảm ba tháng liền, anh chị A: thấy rẻ rồi, hay B: chờ thêm?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "RẺ RỒI HAY CHỜ TIẾP?",
+    "dong": [
+     [
+      "A: RẺ RỒI",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHỜ THÊM",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "GIẢM 800 NGHÌN",
+    "loi": "Vàng rẻ đi 800 nghìn một lượng ngay đầu tháng, sao tiệm vàng vẫn vắng? Khoan, em xem bảng giá sáng 1/12: SJC mua vào 130,4 triệu, bán ra 134,9 triệu.",
+    "loi_doc": "Vàng rẻ đi tám trăm nghìn một lượng ngay đầu tháng, sao tiệm vàng vẫn vắng? Khoan, em xem bảng giá sáng một tháng mười hai: SJC mua vào một trăm ba mươi phẩy bốn triệu, bán ra một trăm ba mươi tư phẩy chín triệu.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG MIẾNG SJC · SÁNG 1/12/2026",
+     "dong": [
+      [
+       "130,4 – 134,9",
+       96,
+       "vang"
+      ],
+      [
+       "TRIỆU/LƯỢNG",
+       52,
+       "trang"
+      ],
+      [
+       "GIẢM 800.000 Đ",
+       64,
+       "do"
+      ]
+     ]
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "VÀNG GIẢM 800K",
+      "SAO TIỆM VẪN VẮNG?"
+     ],
+     "lat": "MÙA CƯỚI VẪN VẮNG",
+     "tu": "Khoan",
+     "phu": "Báo Tin tức · 1/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "800"
+    ]
+   },
+   {
+    "chu_to": "THẾ GIỚI 3.595 ĐÔ",
+    "loi": "Lúc 8 giờ 55, vàng thế giới ở 3.595,1 đô một ounce, giảm 30,1 đô. Cả tháng 11 vàng mất khoảng 6%, là tháng giảm thứ ba liên tiếp.",
+    "loi_doc": "Lúc tám giờ năm mươi lăm, vàng thế giới ở ba nghìn năm trăm chín mươi lăm phẩy một đô một ounce, giảm ba mươi phẩy một đô. Cả tháng mười một vàng mất khoảng sáu phần trăm, là tháng giảm thứ ba liên tiếp.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG THẾ GIỚI · 8H55 1/12",
+     "dong": [
+      [
+       "3.595,1 USD",
+       96,
+       "vang"
+      ],
+      [
+       "−30,1 USD/OUNCE",
+       60,
+       "do"
+      ],
+      [
+       "THÁNG 11: KHOẢNG −6%",
+       48,
+       "trang"
+      ]
+     ],
+     "nguon": "Báo Tin tức 1/12/2026"
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "VÀNG THẾ GIỚI · USD/OUNCE",
+     "a": [
+      "21H30 NGÀY 30/11",
+      3647
+     ],
+     "b": [
+      "8H55 SÁNG 1/12",
+      3595.1
+     ],
+     "dv": "",
+     "tu_b": "3.595",
+     "max": 3800,
+     "nguon": "Kitco, qua Báo Tin tức 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "CHÊNH 4,5 TRIỆU",
+    "loi": "Nhưng mua xong bán lại ngay là mất khoảng chênh. SJC chênh 4,5 triệu một lượng, Phú Quý mua 129,5 bán 135,2, chênh 5,7 triệu.",
+    "loi_doc": "Nhưng mua xong bán lại ngay là mất khoảng chênh. SJC chênh bốn phẩy năm triệu một lượng, Phú Quý mua một trăm hai mươi chín phẩy năm, bán một trăm ba mươi lăm phẩy hai, chênh năm phẩy bảy triệu.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CHÊNH MUA – BÁN · SÁNG 1/12",
+     "dong": [
+      [
+       "SJC: 4,5 TRIỆU",
+       72,
+       "vang"
+      ],
+      [
+       "PHÚ QUÝ: 5,7 TRIỆU",
+       72,
+       "do"
+      ]
+     ],
+     "nguon": "Báo Tin tức 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "VẮNG CHƯA TỪNG CÓ",
+    "loi": "Theo Chủ tịch Hội Mỹ nghệ Kim hoàn TP Hồ Chí Minh, cuối năm thường đông khách cưới hỏi, nhưng năm nay nhiều tiệm vắng khách chưa từng có.",
+    "loi_doc": "Theo Chủ tịch Hội Mỹ nghệ Kim hoàn thành phố Hồ Chí Minh, cuối năm thường đông khách cưới hỏi, nhưng năm nay nhiều tiệm vắng khách chưa từng có.",
+    "anh": [],
+    "dt": {
+     "loai": "ban_goc",
+     "dong": [
+      [
+       "“Tuy nhiên, tình hình năm nay",
+       "dam"
+      ],
+      [
+       "hoàn toàn ngược lại, nhiều tiệm vàng",
+       "dam"
+      ],
+      [
+       "rơi vào cảnh vắng khách chưa từng có.”",
+       "dau"
+      ]
+     ],
+     "to": [
+      [
+       2,
+       "chưa từng có"
+      ]
+     ],
+     "nhan": "BẢN GỐC",
+     "nguon": "Báo Tin tức 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "GIÁ MUA, GIÁ BÁN",
+    "loi": "Vàng hay cổ phiếu cũng vậy: giá giảm chưa chắc là rẻ với mình. Biết rõ giá mua, giá bán và khoảng chênh trước khi xuống tiền.",
+    "loi_doc": "Vàng hay cổ phiếu cũng vậy: giá giảm chưa chắc là rẻ với mình. Biết rõ giá mua, giá bán và khoảng chênh trước khi xuống tiền.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG HAY CỔ PHIẾU",
+     "dong": [
+      [
+       "BIẾT GIÁ MUA",
+       64,
+       "vang"
+      ],
+      [
+       "BIẾT GIÁ BÁN",
+       64,
+       "trang"
+      ],
+      [
+       "BIẾT KHOẢNG CHÊNH",
+       64,
+       "do"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wolframbarren_erkennen_-_how_to_detect_tungsten_filled_gold_bars.ogv",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_crystallization_phenomenon_when_liquid_gold_solidifies_is_full_of_dendrites..webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "gold bars"
+ },
+ {
+  "key": "SN0112QUYGIA",
+  "tieu_de": "Nạp 2 triệu, lãi 0,3% mỗi ngày, gói 1 tỷ thưởng 300 triệu: Cục Cảnh sát hình sự tìm bị hại vụ website giả mạo quỹ đầu tư VinFast – vì sao vẫn có người nạp tiền???",
+  "hook": [
+   "NẠP 2 TRIỆU",
+   "LÃI 0,3%/NGÀY???"
+  ],
+  "nhan": "ĐIỀU TRA · 30/11/2026",
+  "short_caption": "Theo Báo Tin tức 30/11/2026, Cục Cảnh sát hình sự (Bộ Công an) tìm bị hại vụ lừa đảo qua website giả mạo quỹ đầu tư VinFast do Công ty KO66 ở Campuchia tổ chức: mời nạp 2 triệu đồng, hứa lãi 0,3%/ngày, gói 1 tỷ đồng thưởng 300 triệu; khi nạn nhân đòi rút thì bị chặn liên lạc.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "HỎI KỸ HAY CHẶN LUÔN?",
+   "loi": "Có người lạ mời góp vốn, hứa lãi mỗi ngày, anh chị A: hỏi kỹ giấy tờ, hay B: chặn luôn?",
+   "loi_doc": "Có người lạ mời góp vốn, hứa lãi mỗi ngày, anh chị A: hỏi kỹ giấy tờ, hay B: chặn luôn?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "HỎI KỸ HAY CHẶN LUÔN?",
+    "dong": [
+     [
+      "A: HỎI KỸ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHẶN LUÔN",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "LÃI 0,3% MỖI NGÀY",
+    "loi": "Nạp 2 triệu, mỗi ngày rút được 6.000 đồng tiền lãi, anh chị có tin không? Khoan, đây là website giả mạo quỹ đầu tư VinFast mà Cục Cảnh sát hình sự đang tìm bị hại.",
+    "loi_doc": "Nạp hai triệu, mỗi ngày rút được sáu nghìn đồng tiền lãi, anh chị có tin không? Khoan, đây là website giả mạo quỹ đầu tư VinFast mà Cục Cảnh sát hình sự đang tìm bị hại.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "THÔNG BÁO TÌM BỊ HẠI · 30/11/2026",
+     "dong": [
+      [
+       "NẠP 2 TRIỆU",
+       84,
+       "vang"
+      ],
+      [
+       "LÃI 0,3%/NGÀY",
+       72,
+       "do"
+      ],
+      [
+       "WEBSITE GIẢ MẠO",
+       56,
+       "trang"
+      ]
+     ]
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "NẠP 2 TRIỆU",
+      "LÃI MỖI NGÀY?"
+     ],
+     "lat": "WEBSITE GIẢ MẠO",
+     "tu": "Khoan",
+     "phu": "Cục Cảnh sát hình sự · Báo Tin tức 30/11/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "giả mạo"
+    ]
+   },
+   {
+    "chu_to": "283 NGƯỜI LÀM SALE",
+    "loi": "Theo công an, Công ty KO66 ở Bavet, Campuchia, tuyển 283 người Việt Nam, dùng tài khoản Facebook dựng hình ảnh doanh nhân thành đạt để kết bạn, chủ yếu với phụ nữ trung niên.",
+    "loi_doc": "Theo công an, Công ty KO66 ở Ba Vét, Campuchia, tuyển hai trăm tám mươi ba người Việt Nam, dùng tài khoản Facebook dựng hình ảnh doanh nhân thành đạt để kết bạn, chủ yếu với phụ nữ trung niên.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CÔNG TY KO66 · BAVET",
+     "dong": [
+      [
+       "283 NGƯỜI VIỆT",
+       84,
+       "vang"
+      ],
+      [
+       "ĐÓNG VAI DOANH NHÂN",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Báo Tin tức 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "GÓI 1 TỶ",
+    "loi": "Gói càng lớn thưởng càng cao: nạp 50 triệu thưởng 4 triệu, nạp 1 tỷ thưởng tới 300 triệu. Tiền gốc phải 30 ngày sau mới được rút.",
+    "loi_doc": "Gói càng lớn thưởng càng cao: nạp năm mươi triệu thưởng bốn triệu, nạp một tỷ thưởng tới ba trăm triệu. Tiền gốc phải ba mươi ngày sau mới được rút.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "GÓI NẠP – THƯỞNG (TRIỆU ĐỒNG)",
+     "nguon": "Báo Tin tức 30/11/2026",
+     "hang": [
+      [
+       "NẠP 1 TỶ",
+       1000
+      ],
+      [
+       "THƯỞNG",
+       300
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 1100
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "GÓI 5 TRÊN WEBSITE GIẢ",
+     "a": [
+      "NẠP (TRIỆU ĐỒNG)",
+      1000
+     ],
+     "b": [
+      "THƯỞNG (TRIỆU ĐỒNG)",
+      300
+     ],
+     "dv": "",
+     "tu_b": "300",
+     "max": 1100,
+     "nguon": "Báo Tin tức 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "ĐÒI RÚT LÀ BỊ CHẶN",
+    "loi": "Em chép nguyên văn thông báo: khi nạn nhân hết tiền nạp và đòi rút, các đối tượng chặn liên lạc, chiếm đoạt toàn bộ. Tiền được chuyển vào 31 tài khoản ngân hàng.",
+    "loi_doc": "Em chép nguyên văn thông báo: khi nạn nhân hết tiền nạp và đòi rút, các đối tượng chặn liên lạc, chiếm đoạt toàn bộ. Tiền được chuyển vào ba mươi mốt tài khoản ngân hàng.",
+    "anh": [],
+    "dt": {
+     "loai": "ban_goc",
+     "dong": [
+      [
+       "“Khi khách hàng không còn khả năng nạp tiền",
+       "dam"
+      ],
+      [
+       "và yêu cầu rút số tiền đang hiển thị trên website,",
+       "dam"
+      ],
+      [
+       "các đối tượng sẽ chặn liên lạc,",
+       "dau"
+      ],
+      [
+       "chiếm đoạt toàn bộ số tiền.”",
+       "dau"
+      ]
+     ],
+     "to": [
+      [
+       2,
+       "chặn liên lạc"
+      ]
+     ],
+     "nhan": "BẢN GỐC",
+     "nguon": "Cục Cảnh sát hình sự, qua Báo Tin tức 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "109,5% MỘT NĂM?",
+    "loi": "0,3% mỗi ngày, cộng đơn giản cả năm là 109,5%. Đầu tư chứng khoán thật thì tiền nằm trong tài khoản đứng tên mình ở công ty chứng khoán được cấp phép, không chuyển vào tài khoản cá nhân lạ.",
+    "loi_doc": "Không phẩy ba phần trăm mỗi ngày, cộng đơn giản cả năm là một trăm lẻ chín phẩy năm phần trăm. Đầu tư chứng khoán thật thì tiền nằm trong tài khoản đứng tên mình ở công ty chứng khoán được cấp phép, không chuyển vào tài khoản cá nhân lạ.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "0,3%/NGÀY × 365",
+     "dong": [
+      [
+       "109,5%/NĂM",
+       110,
+       "do"
+      ],
+      [
+       "TIỀN ĐỨNG TÊN MÌNH",
+       56,
+       "vang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline_(time_lapse).webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "online scam smartphone"
+ },
+ {
+  "key": "SN0112NGHI13",
+  "tieu_de": "Tết Dương lịch 2027 nghỉ 3 ngày, từ năm 2027 người lao động có 13 ngày lễ, tết hưởng nguyên lương thay vì 11: doanh nghiệp xếp sai lịch nghỉ có thể bị phạt 10–20 triệu???",
+  "hook": [
+   "NGHỈ LỄ 13 NGÀY",
+   "HƯỞNG ĐỦ LƯƠNG???"
+  ],
+  "nhan": "ĐIỀU TRA · 1/12/2026",
+  "short_caption": "Theo Báo Tin tức 1/12/2026 dẫn thông báo Bộ Nội vụ, Tết Dương lịch 2027 người lao động nghỉ 3 ngày từ thứ Sáu 1/1 đến hết Chủ nhật 3/1/2027; từ năm 2027 số ngày nghỉ lễ, tết hưởng nguyên lương tăng từ 11 lên 13 ngày (thêm 27/7 và 24/11); vi phạm bố trí nghỉ lễ có thể bị phạt 10–20 triệu đồng với cá nhân, tổ chức gấp 2 lần.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "NGHỈ HAY ĐI LÀM?",
+   "loi": "Thêm 2 ngày nghỉ lễ, anh chị A: nghỉ cho khỏe, hay B: đi làm lấy lương làm thêm?",
+   "loi_doc": "Thêm hai ngày nghỉ lễ, anh chị A: nghỉ cho khỏe, hay B: đi làm lấy lương làm thêm?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "NGHỈ HAY ĐI LÀM?",
+    "dong": [
+     [
+      "A: NGHỈ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: ĐI LÀM",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "13 NGÀY NGHỈ LỄ",
+    "loi": "Mỗi năm nghỉ lễ hưởng nguyên lương sắp tăng thêm 2 ngày, anh chị biết chưa? Khoan, Tết Dương lịch 2027 trước: Bộ Nội vụ thông báo nghỉ 3 ngày liền.",
+    "loi_doc": "Mỗi năm nghỉ lễ hưởng nguyên lương sắp tăng thêm hai ngày, anh chị biết chưa? Khoan, Tết Dương lịch hai nghìn không trăm hai mươi bảy trước: Bộ Nội vụ thông báo nghỉ ba ngày liền.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "BỘ NỘI VỤ · TẾT DƯƠNG LỊCH 2027",
+     "dong": [
+      [
+       "NGHỈ 3 NGÀY",
+       96,
+       "vang"
+      ],
+      [
+       "1/1 – 3/1/2027",
+       64,
+       "trang"
+      ]
+     ]
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "NGHỈ LỄ CẢ NĂM",
+      "LÊN 13 NGÀY?"
+     ],
+     "lat": "TỪ NĂM 2027",
+     "tu": "Khoan",
+     "phu": "Bộ Nội vụ · Báo Tin tức 1/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "13"
+    ]
+   },
+   {
+    "chu_to": "THỨ SÁU 1/1",
+    "loi": "Ngày 1/1/2027 rơi vào thứ Sáu. Người nghỉ thứ Bảy, Chủ nhật được nghỉ từ 1/1 đến hết 3/1, gồm 1 ngày lễ hưởng nguyên lương và 2 ngày nghỉ hằng tuần.",
+    "loi_doc": "Ngày một tháng một năm hai nghìn không trăm hai mươi bảy rơi vào thứ Sáu. Người nghỉ thứ Bảy, Chủ nhật được nghỉ từ mùng một đến hết mùng ba, gồm một ngày lễ hưởng nguyên lương và hai ngày nghỉ hằng tuần.",
+    "anh": [],
+    "dt": {
+     "loai": "ban_goc",
+     "dong": [
+      [
+       "“Năm 2027, ngày 1/1 rơi vào Thứ Sáu,",
+       "dam"
+      ],
+      [
+       "… sẽ có kỳ nghỉ Tết Dương lịch kéo dài",
+       "dam"
+      ],
+      [
+       "3 ngày liên tục, từ Thứ Sáu (1/1/2027)",
+       "dau"
+      ],
+      [
+       "đến hết Chủ Nhật (3/1/2027).”",
+       "dau"
+      ]
+     ],
+     "to": [
+      [
+       0,
+       "1/1"
+      ]
+     ],
+     "nhan": "BẢN GỐC",
+     "nguon": "Báo Tin tức 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "11 LÊN 13 NGÀY",
+    "loi": "Theo luật sửa đổi, từ năm 2027 có thêm 2 ngày nghỉ là 27/7 và 24/11. Tổng ngày nghỉ lễ, tết hưởng nguyên lương tăng từ 11 lên 13 ngày.",
+    "loi_doc": "Theo luật sửa đổi, từ năm hai nghìn không trăm hai mươi bảy có thêm hai ngày nghỉ là hai mươi bảy tháng bảy và hai mươi tư tháng mười một. Tổng ngày nghỉ lễ, tết hưởng nguyên lương tăng từ mười một lên mười ba ngày.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "NGÀY NGHỈ LỄ, TẾT HƯỞNG NGUYÊN LƯƠNG",
+     "nguon": "Báo Tin tức 1/12/2026",
+     "hang": [
+      [
+       "ĐẾN NĂM 2026",
+       11
+      ],
+      [
+       "TỪ NĂM 2027",
+       13
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 15
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "NGÀY NGHỈ LỄ, TẾT HƯỞNG NGUYÊN LƯƠNG",
+     "a": [
+      "ĐẾN NĂM 2026",
+      11
+     ],
+     "b": [
+      "TỪ NĂM 2027",
+      13
+     ],
+     "dv": " NGÀY",
+     "tu_b": "13",
+     "max": 15,
+     "nguon": "Báo Tin tức 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "PHẠT 10–20 TRIỆU",
+    "loi": "Doanh nghiệp bố trí sai ngày nghỉ lễ có thể bị phạt từ 10 đến 20 triệu với cá nhân, tổ chức thì gấp 2 lần. Phải báo lịch nghỉ Tết trước ít nhất 30 ngày.",
+    "loi_doc": "Doanh nghiệp bố trí sai ngày nghỉ lễ có thể bị phạt từ mười đến hai mươi triệu với cá nhân, tổ chức thì gấp hai lần. Phải báo lịch nghỉ Tết trước ít nhất ba mươi ngày.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "NGHỊ ĐỊNH 283/2026/NĐ-CP",
+     "dong": [
+      [
+       "10 – 20 TRIỆU",
+       84,
+       "do"
+      ],
+      [
+       "TỔ CHỨC: GẤP 2 LẦN",
+       56,
+       "vang"
+      ]
+     ],
+     "nguon": "Báo Tin tức 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "NGHỈ DÀI, TIỀN NẰM IM",
+    "loi": "Nghỉ dài thì tiền trong tài khoản cũng nằm im theo. Trước kỳ nghỉ, nhiều người xem lại mình đang giữ tiền mặt, tiết kiệm hay cổ phiếu.",
+    "loi_doc": "Nghỉ dài thì tiền trong tài khoản cũng nằm im theo. Trước kỳ nghỉ, nhiều người xem lại mình đang giữ tiền mặt, tiết kiệm hay cổ phiếu.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "TRƯỚC KỲ NGHỈ DÀI",
+     "dong": [
+      [
+       "TIỀN MẶT?",
+       64,
+       "trang"
+      ],
+      [
+       "TIẾT KIỆM?",
+       64,
+       "vang"
+      ],
+      [
+       "CỔ PHIẾU?",
+       64,
+       "do"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline_(time_lapse).webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Krazy_George_leads_the_crowd_in_a_cheer_01.webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "new year fireworks celebration"
+ },
+ {
+  "key": "SP0112VNINDEX",
+  "tieu_de": "VN-Index tháng 11/2026 mất 88,98 điểm, tương đương 5,1%; phiên 30/11 có lúc rơi về 1.630 rồi hồi hơn 20 điểm: tháng 12 anh chị làm gì với danh mục???",
+  "hook": [
+   "VN-INDEX THÁNG 11",
+   "MẤT 88,98 ĐIỂM?"
+  ],
+  "nhan": "TIN NÓNG · 30/11/2026",
+  "short_caption": "Theo Đầu tư Chứng khoán 30/11/2026, kết thúc tháng 11/2026 VN-Index giảm 88,98 điểm (−5,1%); phiên 30/11 chỉ số có lúc về 1.630 điểm rồi hồi hơn 20 điểm, đóng cửa 1.652,64 điểm, giảm 1,26 điểm.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "GIỮ HAY CƠ CẤU?",
+   "loi": "Sau tháng giảm 5,1%, anh chị A: giữ nguyên danh mục, hay B: cơ cấu lại?",
+   "loi_doc": "Sau tháng giảm năm phẩy một phần trăm, anh chị A: giữ nguyên danh mục, hay B: cơ cấu lại?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "GIỮ HAY CƠ CẤU?",
+    "dong": [
+     [
+      "A: GIỮ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CƠ CẤU",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "MẤT 88,98 ĐIỂM",
+    "loi": "Tài khoản chứng khoán tháng 11 của anh chị thế nào? Hết tháng 11, VN-Index giảm 88,98 điểm, tương đương 5,1%.",
+    "loi_doc": "Tài khoản chứng khoán tháng mười một của anh chị thế nào? Hết tháng mười một, VN-Index giảm tám mươi tám phẩy chín mươi tám điểm, tương đương năm phẩy một phần trăm.",
+    "anh": [
+     "stock market display board||stock ticker"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VN-INDEX THÁNG 11/2026",
+     "dong": [
+      [
+       "−88,98 ĐIỂM",
+       96,
+       "do"
+      ],
+      [
+       "−5,1%",
+       84,
+       "vang"
+      ]
+     ],
+     "nguon": "ĐTCK 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "RƠI VỀ 1.630",
+    "loi": "Phiên 30/11 buổi chiều, chỉ số bất ngờ giảm mạnh về mốc 1.630 điểm, rồi bật hồi hơn 20 điểm khi lực cầu tăng.",
+    "loi_doc": "Phiên ba mươi tháng mười một buổi chiều, chỉ số bất ngờ giảm mạnh về mốc một nghìn sáu trăm ba mươi điểm, rồi bật hồi hơn hai mươi điểm khi lực cầu tăng.",
+    "anh": [
+     "stock chart screen falling||stock chart"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "PHIÊN 30/11/2026",
+     "dong": [
+      [
+       "CÓ LÚC VỀ 1.630",
+       72,
+       "do"
+      ],
+      [
+       "HỒI HƠN 20 ĐIỂM",
+       64,
+       "vang"
+      ]
+     ],
+     "nguon": "ĐTCK 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "ĐÓNG 1.652,64",
+    "loi": "Đóng cửa, VN-Index còn 1.652,64 điểm, chỉ giảm 1,26 điểm. HNX-Index giảm 1,81 điểm, UPCoM tăng 0,61 điểm.",
+    "loi_doc": "Đóng cửa, VN-Index còn một nghìn sáu trăm năm mươi hai phẩy sáu mươi tư điểm, chỉ giảm một phẩy hai mươi sáu điểm. HNX-Index giảm một phẩy tám mươi mốt điểm, UPCoM tăng không phẩy sáu mươi mốt điểm.",
+    "anh": [
+     "trader looking at screens||stock exchange"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐÓNG CỬA 30/11/2026",
+     "dong": [
+      [
+       "1.652,64",
+       104,
+       "vang"
+      ],
+      [
+       "−1,26 ĐIỂM",
+       60,
+       "do"
+      ]
+     ],
+     "nguon": "ĐTCK 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "THANH KHOẢN GIẢM",
+    "loi": "Tâm lý thận trọng bao phủ, thanh khoản tiếp tục giảm. Một tháng giảm 5% là lúc soát lại mình đang giữ gì và vì sao giữ.",
+    "loi_doc": "Tâm lý thận trọng bao phủ, thanh khoản tiếp tục giảm. Một tháng giảm năm phần trăm là lúc soát lại mình đang giữ gì và vì sao giữ.",
+    "anh": [
+     "notebook planning finance||planning"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "THÁNG 12",
+     "dong": [
+      [
+       "SOÁT LẠI DANH MỤC",
+       64,
+       "vang"
+      ],
+      [
+       "GIỮ GÌ? VÌ SAO?",
+       64,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP0112DONG13",
+  "tieu_de": "Giá đồng tháng 11/2026 giảm hơn 13%, mạnh nhất từ năm 2011: kim loại của dây điện, trung tâm dữ liệu AI vì sao rơi nhanh vậy???",
+  "hook": [
+   "GIÁ ĐỒNG -13%",
+   "TỆ NHẤT TỪ 2011?"
+  ],
+  "nhan": "TIN NÓNG · 30/11/2026",
+  "short_caption": "Theo Báo Tin tức 30/11/2026, phiên 30/11 giá đồng kỳ hạn trên sàn London tăng 0,31% lên 12.289 USD/tấn nhưng cả tháng 11/2026 giảm hơn 13%, mạnh nhất theo tháng kể từ năm 2011; trên sàn Thượng Hải đồng ở 92.550 NDT/tấn.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "CƠ HỘI HAY RỦI RO?",
+   "loi": "Đồng giảm mạnh nhất 15 năm, anh chị A: thấy là cơ hội, hay B: thấy là rủi ro?",
+   "loi_doc": "Đồng giảm mạnh nhất mười lăm năm, anh chị A: thấy là cơ hội, hay B: thấy là rủi ro?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CƠ HỘI HAY RỦI RO?",
+    "dong": [
+     [
+      "A: CƠ HỘI",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: RỦI RO",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "MẤT HƠN 13%",
+    "loi": "Kim loại trong dây điện nhà mình vừa có tháng giảm mạnh nhất hơn 15 năm. Tháng 11/2026, giá đồng mất hơn 13%, tệ nhất kể từ năm 2011.",
+    "loi_doc": "Kim loại trong dây điện nhà mình vừa có tháng giảm mạnh nhất hơn mười lăm năm. Tháng mười một năm nay, giá đồng mất hơn mười ba phần trăm, tệ nhất kể từ năm hai nghìn không trăm mười một.",
+    "anh": [
+     "copper wire coil||copper"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "GIÁ ĐỒNG THÁNG 11/2026",
+     "dong": [
+      [
+       "−13%+",
+       110,
+       "do"
+      ],
+      [
+       "MẠNH NHẤT TỪ 2011",
+       56,
+       "vang"
+      ]
+     ],
+     "nguon": "Báo Tin tức 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "12.289 ĐÔ MỘT TẤN",
+    "loi": "Phiên 30/11, đồng kỳ hạn trên sàn London tăng nhẹ 0,31%, lên 12.289 đô một tấn. Ở Thượng Hải là 92.550 nhân dân tệ một tấn.",
+    "loi_doc": "Phiên ba mươi tháng mười một, đồng kỳ hạn trên sàn London tăng nhẹ không phẩy ba mươi mốt phần trăm, lên mười hai nghìn hai trăm tám mươi chín đô một tấn. Ở Thượng Hải là chín mươi hai nghìn năm trăm năm mươi nhân dân tệ một tấn.",
+    "anh": [
+     "copper cathode warehouse||copper cathodes"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "SÀN LONDON · 30/11/2026",
+     "dong": [
+      [
+       "12.289 USD/TẤN",
+       84,
+       "vang"
+      ],
+      [
+       "+0,31% TRONG PHIÊN",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Báo Tin tức 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "VÌ SAO RƠI?",
+    "loi": "Theo Commonwealth Bank, đồng từng được đỡ bởi kỳ vọng xây hạ tầng cho AI. Đợt bán tháo cổ phiếu tháng 11 buộc nhiều nhà đầu tư bổ sung ký quỹ, phải đóng vị thế kim loại.",
+    "loi_doc": "Theo Commonwealth Bank, đồng từng được đỡ bởi kỳ vọng xây hạ tầng cho AI. Đợt bán tháo cổ phiếu tháng mười một buộc nhiều nhà đầu tư bổ sung ký quỹ, phải đóng vị thế kim loại.",
+    "anh": [
+     "data center server racks||server room"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÌ SAO ĐỒNG RƠI?",
+     "dong": [
+      [
+       "CỔ PHIẾU BỊ BÁN THÁO",
+       56,
+       "do"
+      ],
+      [
+       "→ BỔ SUNG KÝ QUỸ",
+       56,
+       "vang"
+      ]
+     ],
+     "nguon": "Báo Tin tức 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "DÂY CÁP TRONG NƯỚC",
+    "loi": "Đồng là nguyên liệu chính của dây cáp điện. Giá đầu vào giảm thì biên lợi nhuận các doanh nghiệp dây cáp là con số đáng theo dõi trong báo cáo quý tới.",
+    "loi_doc": "Đồng là nguyên liệu chính của dây cáp điện. Giá đầu vào giảm thì biên lợi nhuận các doanh nghiệp dây cáp là con số đáng theo dõi trong báo cáo quý tới.",
+    "anh": [
+     "electric cable factory||electric cables"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐỒNG = NGUYÊN LIỆU",
+     "dong": [
+      [
+       "DÂY CÁP ĐIỆN",
+       72,
+       "vang"
+      ],
+      [
+       "THEO DÕI BIÊN LÃI",
+       56,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP0112DETMAY",
+  "tieu_de": "Dệt may Việt Nam 10 tháng xuất khẩu 39,84 tỷ USD, giữ số 1 tại Mỹ với thị phần 22,6%, gần gấp đôi Trung Quốc: thuế Mỹ đề xuất 35% thì sao???",
+  "hook": [
+   "DỆT MAY SỐ 1 MỸ",
+   "THỊ PHẦN 22,6%?"
+  ],
+  "nhan": "TIN NÓNG · 30/11/2026",
+  "short_caption": "Theo Báo Tin tức 30/11/2026, Hiệp hội Dệt May Việt Nam cho biết 10 tháng năm 2026 xuất khẩu toàn ngành đạt 39,84 tỷ USD, cả năm dự kiến 48 tỷ USD; tại Mỹ, Việt Nam giữ vị trí nhà cung cấp hàng may mặc số 1 với thị phần 22,6%, gần gấp đôi Trung Quốc (11,9%).",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "LO HAY YÊN TÂM?",
+   "loi": "Với tin thuế Mỹ đề xuất, anh chị A: lo cho dệt may, hay B: vẫn yên tâm?",
+   "loi_doc": "Với tin thuế Mỹ đề xuất, anh chị A: lo cho dệt may, hay B: vẫn yên tâm?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "LO HAY YÊN TÂM?",
+    "dong": [
+     [
+      "A: LO",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: YÊN TÂM",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "39,84 TỶ ĐÔ",
+    "loi": "Áo quần may ở Việt Nam bán sang Mỹ nhiều nhất thế giới. Mười tháng 2026, dệt may xuất khẩu 39,84 tỷ đô, cả năm dự kiến 48 tỷ đô.",
+    "loi_doc": "Áo quần may ở Việt Nam bán sang Mỹ nhiều nhất thế giới. Mười tháng năm nay, dệt may xuất khẩu ba mươi chín phẩy tám mươi tư tỷ đô, cả năm dự kiến bốn mươi tám tỷ đô.",
+    "anh": [
+     "garment factory sewing||garment factory"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "XUẤT KHẨU DỆT MAY 10 THÁNG",
+     "dong": [
+      [
+       "39,84 TỶ USD",
+       96,
+       "vang"
+      ],
+      [
+       "CẢ NĂM DỰ KIẾN 48 TỶ",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "Báo Tin tức 30/11/2026 (họp báo VITAS)"
+    }
+   },
+   {
+    "chu_to": "22,6% THỊ PHẦN MỸ",
+    "loi": "Tại Mỹ, Việt Nam giữ vị trí số 1 hàng may mặc với thị phần 22,6%, gần gấp đôi Trung Quốc 11,9%. Ở châu Âu, Việt Nam từ thứ 6 lên thứ 4.",
+    "loi_doc": "Tại Mỹ, Việt Nam giữ vị trí số một hàng may mặc với thị phần hai mươi hai phẩy sáu phần trăm, gần gấp đôi Trung Quốc mười một phẩy chín phần trăm. Ở châu Âu, Việt Nam từ thứ sáu lên thứ tư.",
+    "anh": [
+     "clothing store racks||clothing racks"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "THỊ PHẦN MAY MẶC TẠI MỸ",
+     "nguon": "Báo Tin tức 30/11/2026 (họp báo VITAS)",
+     "hang": [
+      [
+       "TRUNG QUỐC",
+       11.9
+      ],
+      [
+       "VIỆT NAM",
+       22.6
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "%",
+     "max": 25
+    }
+   },
+   {
+    "chu_to": "GIỮ LẠI 50,5%",
+    "loi": "Ngành nhập khoảng 26,6 tỷ đô nguyên phụ liệu, tỷ lệ giá trị gia tăng đạt 50,5%. Tức là cứ 100 đồng xuất khẩu, khoảng một nửa ở lại trong nước.",
+    "loi_doc": "Ngành nhập khoảng hai mươi sáu phẩy sáu tỷ đô nguyên phụ liệu, tỷ lệ giá trị gia tăng đạt năm mươi phẩy năm phần trăm. Tức là cứ một trăm đồng xuất khẩu, khoảng một nửa ở lại trong nước.",
+    "anh": [
+     "fabric rolls textile||fabric rolls"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "NHẬP NGUYÊN PHỤ LIỆU",
+     "dong": [
+      [
+       "26,6 TỶ USD",
+       84,
+       "vang"
+      ],
+      [
+       "GIÁ TRỊ GIA TĂNG 50,5%",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "Báo Tin tức 30/11/2026 (họp báo VITAS)"
+    }
+   },
+   {
+    "chu_to": "THUẾ ĐỀ XUẤT 35%",
+    "loi": "Nhưng Mỹ đang đề xuất thuế tối đa 35% với hàng Việt Nam. Theo các đơn vị phân tích, đây mới là đề xuất, tác động trước mắt chủ yếu là tâm lý trên chứng khoán.",
+    "loi_doc": "Nhưng Mỹ đang đề xuất thuế tối đa ba mươi lăm phần trăm với hàng Việt Nam. Theo các đơn vị phân tích, đây mới là đề xuất, tác động trước mắt chủ yếu là tâm lý trên chứng khoán.",
+    "anh": [
+     "container port ship||container port"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "THUẾ MỤC 301",
+     "dong": [
+      [
+       "ĐỀ XUẤT TỐI ĐA 35%",
+       64,
+       "do"
+      ],
+      [
+       "MỚI LÀ ĐỀ XUẤT",
+       56,
+       "vang"
+      ]
+     ],
+     "nguon": "Báo Tin tức 30/11/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP0112HANGGIA",
+  "tieu_de": "Hà Nội 11 tháng xử lý 5.061 vụ buôn lậu, hàng giả, phạt hơn 71,1 tỷ đồng: cuối năm mua sắm Tết, làm sao tránh tiền mất hàng giả???",
+  "hook": [
+   "PHẠT 71,1 TỶ",
+   "HÀNG GIẢ CUỐI NĂM?"
+  ],
+  "nhan": "TIN NÓNG · 30/11/2026",
+  "short_caption": "Theo Báo Tin tức 30/11/2026, 11 tháng năm 2026 Quản lý thị trường Hà Nội xử lý 5.061 vụ vi phạm, phạt hành chính hơn 71,1 tỷ đồng, hàng tịch thu hơn 16,7 tỷ đồng, hàng buộc tiêu hủy hơn 47,15 tỷ đồng; riêng 16/10–15/11 xử lý 381 vụ.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "CHỢ HAY ONLINE?",
+   "loi": "Mua đồ Tết, anh chị A: ra cửa hàng xem tận mắt, hay B: đặt online cho nhanh?",
+   "loi_doc": "Mua đồ Tết, anh chị A: ra cửa hàng xem tận mắt, hay B: đặt online cho nhanh?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHỢ HAY ONLINE?",
+    "dong": [
+     [
+      "A: CỬA HÀNG",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: ONLINE",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "5.061 VỤ",
+    "loi": "Món hàng anh chị mua dịp Tết có chắc là hàng thật? Mười một tháng 2026, Quản lý thị trường Hà Nội xử lý 5.061 vụ vi phạm, phạt hơn 71,1 tỷ đồng.",
+    "loi_doc": "Món hàng anh chị mua dịp Tết có chắc là hàng thật? Mười một tháng năm nay, Quản lý thị trường Hà Nội xử lý năm nghìn không trăm sáu mươi mốt vụ vi phạm, phạt hơn bảy mươi mốt phẩy một tỷ đồng.",
+    "anh": [
+     "market inspection goods||market stall"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "QLTT HÀ NỘI · 11 THÁNG 2026",
+     "dong": [
+      [
+       "5.061 VỤ",
+       96,
+       "vang"
+      ],
+      [
+       "PHẠT HƠN 71,1 TỶ",
+       64,
+       "do"
+      ]
+     ],
+     "nguon": "Báo Tin tức 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "TIÊU HỦY 47,15 TỶ",
+    "loi": "Hàng tịch thu trị giá hơn 16,7 tỷ đồng, hàng buộc tiêu hủy, khắc phục hậu quả hơn 47,15 tỷ đồng. 85 vụ chuyển sang cơ quan điều tra.",
+    "loi_doc": "Hàng tịch thu trị giá hơn mười sáu phẩy bảy tỷ đồng, hàng buộc tiêu hủy, khắc phục hậu quả hơn bốn mươi bảy phẩy mười lăm tỷ đồng. Tám mươi lăm vụ chuyển sang cơ quan điều tra.",
+    "anh": [
+     "counterfeit goods destroyed||counterfeit goods"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "HÀNG HÓA VI PHẠM (TỶ ĐỒNG)",
+     "nguon": "Báo Tin tức 30/11/2026",
+     "hang": [
+      [
+       "TỊCH THU",
+       16.7
+      ],
+      [
+       "TIÊU HỦY",
+       47.15
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 50
+    }
+   },
+   {
+    "chu_to": "1 THÁNG 381 VỤ",
+    "loi": "Chỉ từ 16/10 đến 15/11, lực lượng này xử lý 381 vụ, phạt hơn 4,69 tỷ. Cuối năm và Tết Đinh Mùi 2027, nhu cầu mua sắm dự báo tăng cao.",
+    "loi_doc": "Chỉ từ mười sáu tháng mười đến mười lăm tháng mười một, lực lượng này xử lý ba trăm tám mươi mốt vụ, phạt hơn bốn phẩy sáu mươi chín tỷ. Cuối năm và Tết Đinh Mùi hai nghìn không trăm hai mươi bảy, nhu cầu mua sắm dự báo tăng cao.",
+    "anh": [
+     "Tet market shopping Vietnam||shopping market"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "16/10 – 15/11/2026",
+     "dong": [
+      [
+       "381 VỤ",
+       96,
+       "vang"
+      ],
+      [
+       "PHẠT HƠN 4,69 TỶ",
+       64,
+       "do"
+      ]
+     ],
+     "nguon": "Báo Tin tức 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "XEM NGUỒN GỐC",
+    "loi": "Mua hàng hay mua cổ phiếu cũng vậy: xem nguồn gốc trước khi trả tiền. Hàng có tem nhãn, cổ phiếu có báo cáo tài chính công bố.",
+    "loi_doc": "Mua hàng hay mua cổ phiếu cũng vậy: xem nguồn gốc trước khi trả tiền. Hàng có tem nhãn, cổ phiếu có báo cáo tài chính công bố.",
+    "anh": [
+     "checking product label||product label"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "TRƯỚC KHI TRẢ TIỀN",
+     "dong": [
+      [
+       "XEM NGUỒN GỐC",
+       72,
+       "vang"
+      ],
+      [
+       "HÀNG: TEM NHÃN",
+       52,
+       "trang"
+      ],
+      [
+       "CỔ PHIẾU: BCTC",
+       52,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP0112USD",
+  "tieu_de": "Sáng 1/12 Vietcombank bán USD 26.050 đồng, tăng 20 đồng; tỷ giá trung tâm 25.685: đổi 1.000 đô đi du lịch Tết cần bao nhiêu???",
+  "hook": [
+   "ĐỔI 1.000 ĐÔ",
+   "CẦN 26,05 TRIỆU?"
+  ],
+  "nhan": "TIN NÓNG · 1/12/2026",
+  "short_caption": "Theo Báo Tin tức 1/12/2026, lúc 8h10 sáng 1/12 Vietcombank niêm yết USD 25.670 – 26.050 đồng (mua – bán), tăng 20 đồng so với sáng 30/11; tỷ giá trung tâm 25.685 đồng/USD, tăng 3 đồng, biên độ cho phép 24.401 – 26.969 đồng.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ĐỔI SỚM HAY ĐỢI?",
+   "loi": "Cần đô đi du lịch Tết, anh chị A: đổi sớm cho chắc, hay B: đợi sát ngày?",
+   "loi_doc": "Cần đô đi du lịch Tết, anh chị A: đổi sớm cho chắc, hay B: đợi sát ngày?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ĐỔI SỚM HAY ĐỢI?",
+    "dong": [
+     [
+      "A: ĐỔI SỚM",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: ĐỢI",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "26.050 ĐỒNG",
+    "loi": "Đổi 1.000 đô sáng nay ở Vietcombank cần 26 triệu 50 nghìn. Lúc 8 giờ 10 ngày 1/12, ngân hàng bán USD 26.050 đồng, tăng 20 đồng.",
+    "loi_doc": "Đổi một nghìn đô ở Vietcombank sáng một tháng mười hai cần hai mươi sáu triệu không trăm năm mươi nghìn. Lúc tám giờ mười, ngân hàng bán USD hai mươi sáu nghìn không trăm năm mươi đồng, tăng hai mươi đồng.",
+    "anh": [
+     "US dollar banknotes||us dollar"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VIETCOMBANK · 8H10 1/12/2026",
+     "dong": [
+      [
+       "BÁN 26.050",
+       96,
+       "vang"
+      ],
+      [
+       "MUA 25.670",
+       64,
+       "trang"
+      ],
+      [
+       "+20 ĐỒNG",
+       56,
+       "do"
+      ]
+     ],
+     "nguon": "Báo Tin tức 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "CHÊNH 380 ĐỒNG",
+    "loi": "Ngân hàng mua vào 25.670 đồng. Mua rồi bán lại ngay, mỗi đô mất 380 đồng, 1.000 đô là 380 nghìn.",
+    "loi_doc": "Ngân hàng mua vào hai mươi lăm nghìn sáu trăm bảy mươi đồng. Mua rồi bán lại ngay, mỗi đô mất ba trăm tám mươi đồng, một nghìn đô là ba trăm tám mươi nghìn.",
+    "anh": [
+     "bank counter currency exchange||currency exchange"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "1.000 USD MUA RỒI BÁN LẠI",
+     "dong": [
+      [
+       "MẤT 380.000 Đ",
+       84,
+       "do"
+      ]
+     ],
+     "nguon": "Báo Tin tức 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "TRUNG TÂM 25.685",
+    "loi": "Ngân hàng Nhà nước niêm yết tỷ giá trung tâm 25.685 đồng, tăng 3 đồng. Biên độ 5% cho phép ngân hàng giao dịch từ 24.401 đến 26.969 đồng.",
+    "loi_doc": "Ngân hàng Nhà nước niêm yết tỷ giá trung tâm hai mươi lăm nghìn sáu trăm tám mươi lăm đồng, tăng ba đồng. Biên độ năm phần trăm cho phép ngân hàng giao dịch từ hai mươi tư nghìn bốn trăm lẻ một đến hai mươi sáu nghìn chín trăm sáu mươi chín đồng.",
+    "anh": [
+     "State Bank of Vietnam building||bank building"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "TỶ GIÁ TRUNG TÂM 1/12",
+     "dong": [
+      [
+       "25.685",
+       104,
+       "vang"
+      ],
+      [
+       "TRẦN 26.969",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Báo Tin tức 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "NHÂN DÂN TỆ CŨNG TĂNG",
+    "loi": "Nhân dân tệ cũng tăng: Vietcombank bán 3.949 đồng. Tỷ giá lên xuống ảnh hưởng chi phí nhập hàng của doanh nghiệp, và cả lợi nhuận trong báo cáo quý.",
+    "loi_doc": "Nhân dân tệ cũng tăng: Vietcombank bán ba nghìn chín trăm bốn mươi chín đồng. Tỷ giá lên xuống ảnh hưởng chi phí nhập hàng của doanh nghiệp, và cả lợi nhuận trong báo cáo quý.",
+    "anh": [
+     "Chinese yuan banknotes||yuan"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "NHÂN DÂN TỆ · VIETCOMBANK",
+     "dong": [
+      [
+       "BÁN 3.949 Đ",
+       84,
+       "vang"
+      ],
+      [
+       "MUA 3.827 Đ",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "Báo Tin tức 1/12/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP0112BLUEDIAMOND",
+  "tieu_de": "Góp 48,5 tỷ đồng 'hợp tác kinh doanh' nhà hàng, karaoke, cầm đồ: 69 người mất 37,2 tỷ, giám đốc Công ty Blue Diamond bị tuyên chung thân vắng mặt ngày 30/11",
+  "hook": [
+   "GÓP 48,5 TỶ",
+   "MẤT 37,2 TỶ???"
+  ],
+  "nhan": "TIN NÓNG · 30/11/2026",
+  "short_caption": "Theo Dân trí 30/11/2026, ngày 30/11 TAND TP Hồ Chí Minh xét xử vắng mặt, tuyên phạt tù chung thân giám đốc Công ty Blue Diamond về tội lừa đảo chiếm đoạt tài sản: huy động 48,5 tỷ đồng của 69 người qua hợp đồng hợp tác kinh doanh, lấy tiền người sau trả người trước 11,3 tỷ, chiếm đoạt 37,2 tỷ đồng rồi bỏ trốn.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "HỢP ĐỒNG CÓ ĐỦ?",
+   "loi": "Có hợp đồng ký đóng dấu, anh chị A: thấy đủ an toàn, hay B: vẫn chưa đủ?",
+   "loi_doc": "Có hợp đồng ký đóng dấu, anh chị A: thấy đủ an toàn, hay B: vẫn chưa đủ?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "HỢP ĐỒNG CÓ ĐỦ?",
+    "dong": [
+     [
+      "A: ĐỦ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHƯA ĐỦ",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "48,5 TỶ",
+    "loi": "Ký hợp đồng đàng hoàng có chắc là an toàn? 69 người góp tổng 48,5 tỷ đồng vào Công ty Blue Diamond để hợp tác làm nhà ở, du lịch, nhà hàng, karaoke, cầm đồ.",
+    "loi_doc": "Ký hợp đồng đàng hoàng có chắc là an toàn? Sáu mươi chín người góp tổng bốn mươi tám phẩy năm tỷ đồng vào Công ty Blue Diamond để hợp tác làm nhà ở, du lịch, nhà hàng, karaoke, cầm đồ.",
+    "anh": [
+     "signing contract pen||contract signing"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "HỢP TÁC KINH DOANH 2020–2021",
+     "dong": [
+      [
+       "69 NGƯỜI",
+       84,
+       "vang"
+      ],
+      [
+       "GÓP 48,5 TỶ",
+       84,
+       "trang"
+      ]
+     ],
+     "nguon": "Dân trí 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "TIỀN NGƯỜI SAU",
+    "loi": "Theo hồ sơ vụ án, tiền phần lớn chuyển vào tài khoản cá nhân. Để giữ lòng tin, giám đốc lấy tiền người sau trả người trước, tổng 11,3 tỷ đồng.",
+    "loi_doc": "Theo hồ sơ vụ án, tiền phần lớn chuyển vào tài khoản cá nhân. Để giữ lòng tin, giám đốc lấy tiền người sau trả người trước, tổng mười một phẩy ba tỷ đồng.",
+    "anh": [
+     "money transfer bank app||bank transfer"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "LẤY TIỀN NGƯỜI SAU",
+     "dong": [
+      [
+       "TRẢ NGƯỜI TRƯỚC",
+       64,
+       "trang"
+      ],
+      [
+       "11,3 TỶ",
+       96,
+       "do"
+      ]
+     ],
+     "nguon": "Dân trí 30/11/2026"
+    }
+   },
+   {
+    "chu_to": "MẤT 37,2 TỶ",
+    "loi": "Khi không còn người góp, ông này bỏ trốn. Ngày 30/11, tòa TP Hồ Chí Minh xử vắng mặt, tuyên tù chung thân, xác định chiếm đoạt 37,2 tỷ của 69 bị hại.",
+    "loi_doc": "Khi không còn người góp, ông này bỏ trốn. Ngày ba mươi tháng mười một, tòa thành phố Hồ Chí Minh xử vắng mặt, tuyên tù chung thân, xác định chiếm đoạt ba mươi bảy phẩy hai tỷ của sáu mươi chín bị hại.",
+    "anh": [
+     "courthouse exterior||courthouse"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "TỶ ĐỒNG",
+     "nguon": "Dân trí 30/11/2026",
+     "hang": [
+      [
+       "ĐÃ GÓP",
+       48.5
+      ],
+      [
+       "BỊ CHIẾM ĐOẠT",
+       37.2
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 55
+    }
+   },
+   {
+    "chu_to": "LÃI TRẢ ĐỀU?",
+    "loi": "Lãi trả đều chưa chắc là doanh nghiệp làm ăn có lời. Cổ phiếu niêm yết thì có báo cáo tài chính kiểm toán để soi dòng tiền thật.",
+    "loi_doc": "Lãi trả đều chưa chắc là doanh nghiệp làm ăn có lời. Cổ phiếu niêm yết thì có báo cáo tài chính kiểm toán để soi dòng tiền thật.",
+    "anh": [
+     "financial report reading||financial report"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "LÃI TRẢ ĐỀU ≠ CÓ LỜI",
+     "dong": [
+      [
+       "SOI DÒNG TIỀN THẬT",
+       64,
+       "vang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ }
+]

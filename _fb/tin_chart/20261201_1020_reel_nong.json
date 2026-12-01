@@ -1,0 +1,140 @@
+[
+ {
+  "ra": "_fb/tin_chart/out/SN0112VANG800.jpg",
+  "ten": "Vàng thế giới (XAU/USD)",
+  "sym": "USD/ounce · đóng cửa 30/11/2026",
+  "gia": "3.653,2",
+  "doi": "Tháng 11 giảm khoảng 6%",
+  "mau_doi": "do",
+  "st": [
+   [
+    "SJC sáng 1/12",
+    "130,4 – 134,9 tr"
+   ],
+   [
+    "Giảm so với 30/11",
+    "800.000 đ"
+   ],
+   [
+    "Thế giới 8h55 1/12",
+    "3.595,1 USD"
+   ]
+  ],
+  "hook1": "Vàng giảm 800 nghìn.",
+  "hook2": "Tiệm vẫn vắng khách???",
+  "loai": "nen",
+  "hh": "gold",
+  "den_ngay": "2026-11-30",
+  "n": 245,
+  "diem": [
+   {
+    "t": "2026-11-25",
+    "g": 3425.2,
+    "chu": "Đáy 3.425,2 (25/11)",
+    "dx": -90,
+    "dy": 20
+   }
+  ],
+  "muc": [
+   {
+    "g": 3653.2,
+    "chu": "3.653,2"
+   }
+  ],
+  "nguon": "Nến GC=F · MA20 cam, MA50 tím · SJC, Kitco: Báo Tin tức 1/12/2026",
+  "nhan": "GIÁ VÀNG · 1/12/2026",
+  "tin": "Sáng 1/12, giá vàng giảm 800.000 đồng/lượng, giao dịch ảm đạm",
+  "ma_ngan": "XAU/USD",
+  "ten_dai": "Vàng thế giới · USD/ounce · đóng cửa 30/11"
+ },
+ {
+  "ra": "_fb/tin_chart/out/SN0112QUYGIA.jpg",
+  "nhan": "ĐIỀU TRA · 30/11/2026",
+  "ten": "Gói 5 trên website giả mạo",
+  "sym": "Triệu đồng · Báo Tin tức 30/11/2026",
+  "gia": "0,3%",
+  "doi": "Lãi mỗi ngày (quảng cáo)",
+  "mau_doi": "do",
+  "st": [
+   [
+    "Nạp thử",
+    "2 triệu"
+   ],
+   [
+    "Lãi rút mỗi ngày",
+    "6.000 đ"
+   ],
+   [
+    "Tài khoản nhận tiền",
+    "31"
+   ]
+  ],
+  "hook1": "Nạp 1 tỷ, thưởng 300 triệu.",
+  "hook2": "Đòi rút là bị chặn???",
+  "tin": "Cục Cảnh sát hình sự tìm bị hại vụ lừa đảo qua website giả mạo quỹ đầu tư VinFast",
+  "loai": "cot",
+  "cot": [
+   [
+    "Nạp",
+    1000,
+    "1 tỷ"
+   ],
+   [
+    "Thưởng",
+    300,
+    "300 tr"
+   ]
+  ],
+  "noi": [
+   1
+  ],
+  "chenh": "Lãi quảng cáo 0,3% mỗi ngày",
+  "nguon": "Nguồn: Báo Tin tức 30/11/2026 (thông báo Cục Cảnh sát hình sự)",
+  "co1": 32
+ },
+ {
+  "ra": "_fb/tin_chart/out/SN0112NGHI13.jpg",
+  "nhan": "LAO ĐỘNG · 1/12/2026",
+  "ten": "Ngày nghỉ lễ, tết",
+  "sym": "Ngày/năm · Báo Tin tức 1/12/2026",
+  "gia": "13 ngày",
+  "doi": "Thêm 27/7 và 24/11",
+  "mau_doi": "xanh",
+  "st": [
+   [
+    "Tết Dương lịch 2027",
+    "nghỉ 3 ngày"
+   ],
+   [
+    "Phạt cá nhân",
+    "10–20 tr"
+   ],
+   [
+    "Tổ chức",
+    "gấp 2 lần"
+   ]
+  ],
+  "hook1": "Nghỉ lễ thêm 2 ngày.",
+  "hook2": "Vẫn hưởng nguyên lương???",
+  "tin": "Lịch nghỉ Tết Dương lịch 2027: người lao động nghỉ 3 ngày liên tiếp, từ 1/1 đến hết 3/1",
+  "loai": "cot",
+  "cot": [
+   [
+    "Đến năm 2026",
+    11,
+    "11"
+   ],
+   [
+    "Từ năm 2027",
+    13,
+    "13"
+   ]
+  ],
+  "noi": [
+   1
+  ],
+  "chenh": "+2 ngày",
+  "nguon": "Nguồn: Báo Tin tức 1/12/2026 (Bộ Nội vụ, Nghị định 283/2026/NĐ-CP)",
+  "co1": 32
+ }
+]
