@@ -3628,6 +3628,10 @@
 ]
 ],
 [
+"p",
+"Một ví dụ FOMO theo tin vĩ mô: tin \"đất hiếm Việt Nam thứ 2 thế giới\" dùng số đã bị sửa từ 22 xuống 3,5 triệu tấn – xem bài <a href=\"/f0/dat-hiem-viet-nam.html\">đất hiếm Việt Nam</a>."
+],
+[
 "h2",
 "5 cách giữ bình tĩnh"
 ],
@@ -3673,10 +3677,12 @@
 ]
 ],
 "rel": [
+"dat-hiem-viet-nam",
 "sai-lam-cua-f0",
 "khi-nao-nen-ban-co-phieu",
 "phan-bo-von-va-quan-tri-danh-muc"
-]
+],
+"mod": "2026-12-01"
 },
 {
 "grp": 5,
@@ -4918,6 +4924,47 @@
 ],
 [
 "h2",
+"Đầu tư trung bình giá xuống khác DCA thế nào?"
+],
+[
+"p",
+"Khác ở chỗ ai quyết định số tiền. DCA mua <b>số tiền cố định theo lịch</b>; trung bình giá xuống (bình quân giá) là thấy giá giảm thì mua thêm, thường mỗi lần nhiều hơn, để kéo giá vốn xuống."
+],
+[
+"table",
+[
+[
+"Ví dụ bình quân giá<br>(giả định)",
+"Giá · số CP · tiền"
+],
+[
+"Lần 1",
+"20.000 · 100 · 2 triệu"
+],
+[
+"Lần 2 (giảm 20%)",
+"16.000 · 200 · 3,2 triệu"
+],
+[
+"Lần 3 (giảm 40%)",
+"12.000 · 400 · 4,8 triệu"
+],
+[
+"Cộng",
+"700 CP · 10 triệu<br>giá vốn ≈14.286"
+]
+]
+],
+[
+"p",
+"Giá chỉ cần hồi khoảng <b>19%</b> từ 12.000 là hoà vốn, nghe rất hấp dẫn. Nhưng nếu giá giảm tiếp về 9.000, tài khoản còn 6,3 triệu, lỗ 3,7 triệu (−37%), trong khi chỉ mua lần đầu thì lỗ 1,1 triệu."
+],
+[
+"p",
+"Số tiền mất tính bằng đồng lớn hơn gấp ba, vì càng giảm càng bỏ thêm tiền. Đó là lý do bình quân giá xuống chỉ nên dùng khi doanh nghiệp vẫn khoẻ, còn DCA giữ số tiền mỗi kỳ không đổi."
+],
+[
+"h2",
 "Bẫy hay gặp khi mua trung bình giá"
 ],
 [
@@ -4967,7 +5014,7 @@
 "lai-kep-trong-dau-tu",
 "chon-co-phieu-tich-san"
 ],
-"mod": "2026-11-13"
+"mod": "2026-12-01"
 },
 {
 "slug": "lai-kep-trong-dau-tu",
@@ -19965,6 +20012,10 @@
 ]
 ],
 [
+"p",
+"Tin nóng không phải lúc nào cũng sai, mà hay dùng số cũ. Ví dụ \"trữ lượng đất hiếm thứ 2 thế giới\" là số USGS 2024: <a href=\"/f0/dat-hiem-viet-nam.html\">đất hiếm Việt Nam: 22 triệu tấn thành 3,5 triệu</a>."
+],
+[
 "h2",
 "Ví dụ: khi giá chạy trước lợi nhuận"
 ],
@@ -20018,12 +20069,14 @@
 ]
 ],
 "rel": [
+"dat-hiem-viet-nam",
 "dau-hieu-co-phieu-bi-lam-gia",
 "tam-ly-fomo-va-hoang-loan",
 "chung-khoan-co-phai-lua-dao-khong",
 "stop-loss-bao-nhieu-phan-tram"
 ],
-"add": []
+"add": [],
+"mod": "2026-12-01"
 },
 {
 "slug": "ngay-dang-ky-cuoi-cung-la-gi",
@@ -28563,6 +28616,10 @@
 ]
 ],
 [
+"p",
+"Ví dụ một gia đình tài sản hơn 5 tỷ vẫn thiếu 200 triệu lúc gấp, và cuốn sổ tiết kiệm nhỏ đã cứu thế nào: <a href=\"/f0/giau-nha-dat-thieu-tien-mat.html\">giàu nhà đất, thiếu tiền mặt</a>."
+],
+[
 "h2",
 "Cách tính quỹ dự phòng cho nhà mình"
 ],
@@ -28656,8 +28713,11 @@
 "Đủ quỹ dự phòng rồi, anh chị có thể xem cách em theo dõi danh mục tích sản dài hạn ở <a href=\"/bao-cao-2026.html#tichsan\">báo cáo tích sản 2026</a>."
 ],
 [
-"p",
-"Ví dụ thực tế về lý do giữ quỹ dự phòng trước mùa rủi ro: <a href=\"/f0/el-nino-2027-mua-kho-thieu-dien-han-man.html\">mùa khô 2027 và El Nino</a> (phép thử điện, nước, mùa màng) và <a href=\"/f0/xuat-khau-dien-tu-2026-bong-bong-ai.html\">thu nhập dựa vào đơn hàng điện tử</a>."
+"ul",
+[
+"Ví dụ vì sao cần quỹ trước mùa rủi ro: <a href=\"/f0/el-nino-2027-mua-kho-thieu-dien-han-man.html\">mùa khô 2027 và El Nino</a>.",
+"Thu nhập dựa vào đơn hàng điện tử: <a href=\"/f0/xuat-khau-dien-tu-2026-bong-bong-ai.html\">xuất khẩu điện tử 2026</a>."
+]
 ],
 [
 "p",
@@ -28679,6 +28739,7 @@
 ]
 ],
 "rel": [
+"giau-nha-dat-thieu-tien-mat",
 "el-nino-2027-mua-kho-thieu-dien-han-man",
 "doanh-nghiep-rut-lui-khoi-thi-truong-la-gi",
 "mua-vang-dinh-lo-bao-nhieu",
@@ -28686,7 +28747,7 @@
 "quan-tri-von-la-gi",
 "margin-va-tien-mat-khi-tich-san"
 ],
-"mod": "2026-11-22"
+"mod": "2026-12-01"
 },
 {
 "slug": "rui-ro-he-thong-va-phi-he-thong",
@@ -38596,6 +38657,10 @@
 ]
 ],
 [
+"p",
+"Nhà nhiều đất mà lúc gấp vẫn phải đi vay là chuyện không hiếm: 85% tin xoay được tiền, chỉ 52% rút nổi 40% tài sản trong 30 ngày. Phép thử 7 ngày ở bài <a href=\"/f0/giau-nha-dat-thieu-tien-mat.html\">giàu nhà đất, thiếu tiền mặt</a>."
+],
+[
 "h2",
 "Trung Quốc: doanh số bán nhà mất 60% so với năm 2021"
 ],
@@ -38624,7 +38689,15 @@
 ],
 [
 "p",
-"Diện tích khởi công mới giảm hơn 20% mỗi năm liên tục từ 2022 (năm 2022 giảm 39,4%). Giá nhà giảm 20–40% từ đỉnh 2021 tuỳ cách đo (Người Quan Sát 2/12/2025); giá nhà mới ở 70 thành phố giảm 35 tháng liên tiếp tính tới 5/2026. Tập đoàn Evergrande bị toà Hồng Kông ra lệnh thanh lý năm 2024 với khoảng 300 tỷ USD nợ và bị huỷ niêm yết ngày 25/8/2025. Số liệu doanh số và đầu tư lấy qua WiData; phần trăm thay đổi em tự tính."
+"Số liệu doanh số và đầu tư lấy qua WiData; phần trăm thay đổi em tự tính. Ngoài bảng, ba dấu hiệu khác:"
+],
+[
+"ul",
+[
+"Diện tích khởi công mới giảm hơn 20% mỗi năm liên tục từ 2022 (năm 2022 giảm 39,4%).",
+"Giá nhà giảm 20–40% từ đỉnh 2021 tuỳ cách đo (Người Quan Sát 2/12/2025); giá nhà mới ở 70 thành phố giảm 35 tháng liên tiếp tính tới 5/2026.",
+"Evergrande bị toà Hồng Kông ra lệnh thanh lý năm 2024 với khoảng 300 tỷ USD nợ, bị huỷ niêm yết ngày 25/8/2025."
+]
 ],
 [
 "h2",
@@ -38726,10 +38799,12 @@
 ]
 ],
 "rel": [
+"giau-nha-dat-thieu-tien-mat",
 "ba-lan-ranh-do-bat-dong-san-la-gi",
 "co-phieu-hay-bat-dong-san",
 "bat-dong-san-dau-tu-la-gi"
-]
+],
+"mod": "2026-12-01"
 },
 {
 "slug": "neo-gia-la-gi",
@@ -46317,5 +46392,723 @@
 ]
 ],
 "mod": "2026-11-30"
+},
+{
+"slug": "giau-nha-dat-thieu-tien-mat",
+"kw": "giàu nhà đất thiếu tiền mặt",
+"grp": 7,
+"date": "2026-12-01",
+"title": "Giàu nhà đất, thiếu tiền mặt: nhà 5 tỷ vẫn thiếu 200 triệu",
+"desc": "70% tài sản người Việt ở nhà đất; 85% tin xoay được tiền nhưng chỉ 52% rút nổi 40% tài sản trong 30 ngày. Phép thử 7 ngày cho quỹ dự phòng nhà mình.",
+"faq": [
+[
+"Tài sản người Việt nằm chủ yếu ở đâu?",
+"Khoảng 70% ở bất động sản, khoảng 20% là tiền mặt và tiền gửi, khoảng 8% cổ phiếu, khoảng 1% trái phiếu (VinaCapital dẫn Techcom Capital, Tạp chí Kinh tế – Tài chính 19/7/2026)."
+],
+[
+"Vì sao giàu nhà đất vẫn thiếu tiền mặt?",
+"Vì nhà đất cần thời gian để bán: tìm người mua, thương lượng, làm giấy tờ. Muốn nhanh thì phải bán rẻ. Khảo sát TVS 2026: 85% tin xoay được tiền khi khẩn cấp, nhưng chỉ 52% rút được trên 40% tài sản trong 30 ngày."
+],
+[
+"Quỹ dự phòng bao nhiêu là đủ?",
+"Mốc hay dùng là khoảng 6 tháng chi tiêu thiết yếu, để ở tiền gửi kỳ hạn ngắn và chia thành vài sổ nhỏ. Thu nhập càng bấp bênh thì giữ càng dày, người làm tự do thường cần 9–12 tháng."
+]
+],
+"rel": [
+"quy-du-phong-truoc-khi-dau-tu",
+"87-phan-tram-tai-san-nam-o-nha-dat",
+"bong-bong-bat-dong-san-nhat-ban",
+"co-phieu-hay-bat-dong-san",
+"lai-suat-tiet-kiem-qua-dinh-gui-ky-han-nao",
+"vay-mua-dat-nen-rui-ro"
+],
+"body": [
+[
+"p",
+"Mười giờ tối, anh Cường nhận tin em gái: bố phải mổ, viện cần khoảng <b>200 triệu</b> trong 10 ngày. Nhà anh có căn nhà phố và mảnh đất quê, cộng lại hơn 5 tỷ. Vậy mà sáng hôm sau, anh vẫn phải đi hỏi vay."
+],
+[
+"p",
+"Cường là nhân vật giả định như trong video, số liệu có nguồn, phép tính em tự làm. Đọc xong, anh chị biết vì sao tài sản lớn vẫn kẹt tiền, người nước khác giữ tài sản thế nào, và có một phép thử 7 ngày làm ngay tối nay."
+],
+[
+"ul",
+[
+"<b>Thanh khoản:</b> đổi tài sản ra tiền nhanh cỡ nào mà không phải bán rẻ.",
+"<b>Quỹ dự phòng:</b> khoản tiền để riêng cho lúc gấp, không đầu tư.",
+"<b>Rút trước hạn:</b> rút sổ tiết kiệm khi chưa tới ngày đáo hạn, chỉ được lãi không kỳ hạn."
+]
+],
+[
+"h2",
+"Tài sản người Việt nằm ở đâu?"
+],
+[
+"p",
+"Cứ 10 đồng tài sản thì khoảng <b>7 đồng</b> nằm ở nhà đất. Hai nguồn dưới đây hỏi hai nhóm người khác nhau, nên em để cạnh nhau chứ không ghép:"
+],
+[
+"table",
+[
+[
+"Kênh",
+"VinaCapital<br>(dẫn Techcom)",
+"Khảo sát<br>TVS 2026"
+],
+[
+"Nhà đất",
+"≈70%",
+"36%"
+],
+[
+"Tiền mặt,<br>tiền gửi",
+"≈20%",
+"37%"
+],
+[
+"Cổ phiếu",
+"≈8%",
+"–"
+],
+[
+"Vàng",
+"–",
+"14%"
+]
+]
+],
+[
+"p",
+"Khảo sát của Công ty Chứng khoán Thiên Việt (TVS) chỉ hỏi 1.000 người có từ 500 triệu tiết kiệm ở 5 thành phố lớn, nên tiền gửi cao hơn. Thu nhập càng cao càng nặng nhà đất: nhóm cao nhất để khoảng <b>44%</b> vào bất động sản."
+],
+[
+"h2",
+"Vì sao nhà 5 tỷ vẫn thiếu 200 triệu?"
+],
+[
+"p",
+"Vì lúc cần tiền, thứ quyết định là tiền rút ra được trong 7 ngày, không phải tổng tài sản. Bảng tài sản nhà Cường (giả định, em tự tính):"
+],
+[
+"table",
+[
+[
+"Khoản",
+"Giá trị · rút trong 7 ngày?"
+],
+[
+"Căn nhà đang ở",
+"4,5 tỷ · không"
+],
+[
+"Đất quê",
+"800 triệu · khó"
+],
+[
+"Tài khoản ngân hàng",
+"60 triệu · có"
+],
+[
+"Sổ tiết kiệm của vợ",
+"150 triệu · có<br>(mất phần lãi)"
+],
+[
+"Tổng",
+"5,51 tỷ · rút được 210 triệu"
+]
+]
+],
+[
+"p",
+"Không tính cuốn sổ, tiền dùng ngay chỉ 60 triệu, tức <b>1,1%</b> của 5,36 tỷ trên giấy. Cả cuốn sổ cũng mới 210 triệu, khoảng 3,8% tài sản."
+],
+[
+"h2",
+"Cần tiền gấp: 85% tự tin, chỉ 52% làm được"
+],
+[
+"p",
+"Đây là cú lật trong khảo sát TVS 2026 (Doanh nhân Pháp luật 11/7/2026). <b>85%</b> người được hỏi tin xoay được tiền khi khẩn cấp, nhưng chỉ 52% thật sự rút được trên 40% tài sản trong 30 ngày (có 1 tỷ thì rút được hơn 400 triệu)."
+],
+[
+"p",
+"Nghĩa là gần một nửa không rút nổi 40% tài sản trong một tháng. Mà một tháng còn dài hơn 10 ngày nhà Cường có."
+],
+[
+"h2",
+"Vì sao nhà đất khó bán nhanh?"
+],
+[
+"p",
+"Không phải vì đất xấu. Bán nhà đất luôn đi qua ba bước, bước nào cũng tốn thời gian:"
+],
+[
+"ol",
+[
+"Tìm người mua: tờ rao bán đất quê của Cường dán đầu ngõ hơn một tuần chưa ai gọi.",
+"Thương lượng giá: người mua biết mình cần gấp sẽ ép giá.",
+"Làm giấy tờ, công chứng, sang tên, nhận tiền."
+]
+],
+[
+"p",
+"Thị trường cũng chậm hơn. Theo OneHousing, nửa đầu 2026 căn hộ mới mở bán chỉ bán được <b>50–60%</b>, cùng kỳ năm trước trên 80%. Muốn nhanh thì phải chịu bán rẻ."
+],
+[
+"h2",
+"Người nước khác giữ tài sản thế nào?"
+],
+[
+"p",
+"Việt Nam nghiêng về nhóm nặng nhà đất như Hàn Quốc. Theo Liên đoàn Công nghiệp Hàn Quốc (FKI, Tuổi Trẻ 10/12/2025), năm 2024 phần tài sản không phải tiền hay giấy tờ có giá, chủ yếu là nhà đất, chiếm:"
+],
+[
+"table",
+[
+[
+"Nước",
+"Nhà đất và tài sản<br>khác (phi tài chính)"
+],
+[
+"Hàn Quốc",
+"64,5%"
+],
+[
+"Nhật",
+"36,4%"
+],
+[
+"Mỹ",
+"32%"
+]
+]
+],
+[
+"p",
+"Riêng Mỹ, em tự tính từ số Ngân hàng Trung ương Mỹ (Fed) quý 2/2026: nhà đất 49,8 nghìn tỷ USD trên tổng 217,8, khoảng <b>23%</b>; cổ phiếu 74,0 nghìn tỷ, khoảng 34%. Cách đo khác số VinaCapital, chỉ để so hướng."
+],
+[
+"p",
+"Dễ bán không có nghĩa là bán được đúng giá. Cổ phiếu ở Việt Nam bán xong khoảng 2 ngày làm việc là tiền về, nhưng giá lên xuống mỗi ngày."
+],
+[
+"h2",
+"Năm 2013 nhà đất ế thế nào?"
+],
+[
+"p",
+"Đầu 2013, theo Bộ Xây dựng (Tiền Phong 24/1/2013), tồn kho bất động sản khoảng <b>111.963 tỷ đồng</b>, mà báo cáo còn chưa đầy đủ. Có dự án giảm giá tới 50% vẫn ít người mua."
+],
+[
+"p",
+"Nhà nước phải tung gói 30.000 tỷ hỗ trợ nhà ở, lãi 6%/năm (VietNamNet 6/4/2013). So với hôm nay:"
+],
+[
+"ul",
+[
+"<b>Giống:</b> tiền các gia đình vẫn dồn vào nhà đất; thị trường rao nhiều mua ít.",
+"<b>Khác:</b> bây giờ chậm chứ chưa đóng băng; đã có 14.384.902 tài khoản chứng khoán (Tổng công ty Lưu ký VSDC, 31/10/2026), thêm một kênh dễ ra tiền hơn.",
+"Khác, không có nghĩa là không thể kẹt."
+]
+],
+[
+"h2",
+"Cuốn sổ nhỏ cứu ca mổ thế nào?"
+],
+[
+"p",
+"Cuốn sổ 150 triệu chưa đến hạn vợ Cường cất trong tủ. Rút trước hạn chỉ được lãi không kỳ hạn, nhưng gốc đủ và có ngay trong ngày. Cộng 60 triệu trong tài khoản là <b>210 triệu</b>, đủ cho viện."
+],
+[
+"table",
+[
+[
+"Rút sớm mất bao nhiêu?<br>(giả định)",
+"Số tiền"
+],
+[
+"Lãi 8 tháng nếu giữ kỳ hạn<br>(5,4%/năm)",
+"≈5,4 triệu"
+],
+[
+"Lãi không kỳ hạn<br>(0,2%/năm)",
+"≈0,2 triệu"
+],
+[
+"Mất vì rút sớm",
+"≈5,2 triệu"
+],
+[
+"Tiền gốc",
+"150 triệu, đủ"
+]
+]
+],
+[
+"p",
+"Mất khoảng 5 triệu tiền lãi để có 150 triệu trong ngày, nhẹ hơn nhiều so với bán vội mảnh đất bị ép giá. Lãi suất trong bảng là giả định để tính, lãi thật tuỳ ngân hàng."
+],
+[
+"h2",
+"Quỹ dự phòng bao nhiêu là đủ?"
+],
+[
+"p",
+"Mốc hay dùng là khoảng <b>6 tháng chi tiêu</b> thiết yếu, để ở tiền gửi kỳ hạn ngắn. Với nhà Cường, em giả định 200 triệu là khoảng 6 tháng chi tiêu, tức hơn 33 triệu mỗi tháng."
+],
+[
+"ol",
+[
+"Tách riêng một quỹ dự phòng khoảng 6 tháng chi tiêu, gửi kỳ hạn ngắn.",
+"Chia tiền tiết kiệm thành nhiều sổ nhỏ: cần bao nhiêu rút bấy nhiêu, phần còn lại vẫn giữ lãi.",
+"Hỏi trước ngân hàng căn nhà vay thế chấp được bao nhiêu, mất bao lâu, khi còn chưa cần."
+]
+],
+[
+"p",
+"Cường chọn cách 1 và 2: mỗi tháng để riêng 5 triệu, khoảng 30 tháng là gửi lại đủ sổ cho con, rồi mới dựng quỹ dự phòng. Mảnh đất quê để đó, không bán vội. Bảng số tháng theo từng hoàn cảnh ở bài <a href=\"/f0/quy-du-phong-truoc-khi-dau-tu.html\">quỹ dự phòng bao nhiêu tháng là đủ</a>."
+],
+[
+"h2",
+"Phép thử 7 ngày cho nhà mình"
+],
+[
+"p",
+"Nếu nhà anh chị cần một khoản bằng 6 tháng chi tiêu trong vòng 7 ngày, anh chị lấy từ đâu?"
+],
+[
+"table",
+[
+[
+"Lấy từ",
+"Nghĩa là"
+],
+[
+"A. Tiền gửi, tài khoản",
+"Đã có lớp đệm"
+],
+[
+"B. Vay người thân",
+"Lớp đệm còn mỏng"
+],
+[
+"C. Bán nhà đất, vàng",
+"Đang kẹt giống Cường"
+]
+]
+],
+[
+"p",
+"Đây là mốc em tự đặt để soi, không phải lời khuyên chung; anh chị điều chỉnh theo nhà mình."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Nhìn tổng tài sản</b> thay vì tiền rút được trong 7 ngày.",
+"<b>Tin \"cầm sổ đỏ vay là xong\"</b>: ngân hàng cần thẩm định nhà, giấy tờ thu nhập, chưa chắc kịp ngày cần.",
+"<b>Ghép số hai nguồn</b>: 70% của VinaCapital và 36% của TVS đo hai nhóm người khác nhau, đừng cộng trừ."
+]
+],
+[
+"h2",
+"Checklist tối nay"
+],
+[
+"ul",
+[
+"Cộng chi tiêu thiết yếu một tháng, nhân 6.",
+"Đếm tiền rút được trong 7 ngày: tài khoản + tiền gửi.",
+"Thiếu thì mỗi tháng để riêng một khoản cố định, như 5 triệu của Cường.",
+"Chia tiết kiệm thành vài sổ nhỏ.",
+"Hỏi trước ngân hàng hạn mức vay thế chấp, khi chưa cần."
+]
+],
+[
+"p",
+"Lãi suất tiết kiệm cập nhật mỗi ngày ở <a href=\"/\">trang chủ</a>. Muốn tính quỹ dự phòng cho nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Tạp chí Kinh tế – Tài chính 19/7/2026 (VinaCapital dẫn Techcom Capital 8/2025, Capgemini); VnEconomy 13/7/2026, 24HMoney 9/10/2026, Doanh nhân Pháp luật 11/7/2026 (khảo sát TVS 2026, OneHousing); VietnamPlus 16/10/2026 (NHNN: tiền gửi dân cư cuối 8/2026 hơn 11,43 triệu tỷ); Thời báo Tài chính Việt Nam 5/11/2026 (VSDC); Tuổi Trẻ 10/12/2025 (FKI); Fed Z.1 11/9/2026; Tiền Phong 24/1/2013; VietNamNet 6/4/2013. Nhà Cường và lãi suất trong bảng là giả định; tỷ lệ % em tự tính.</small>"
+]
+]
+},
+{
+"slug": "dat-hiem-viet-nam",
+"kw": "đất hiếm Việt Nam",
+"grp": 8,
+"date": "2026-12-01",
+"title": "Đất hiếm Việt Nam: 22 triệu tấn thành 3,5 triệu, sốt chạm túi ai?",
+"desc": "USGS hạ trữ lượng đất hiếm Việt Nam từ 22 triệu xuống 3,5 triệu tấn; nhà máy 1.580 tỷ ở Hải Phòng bán hàng từ quý 4/2028. Bài học cơn sốt 2011.",
+"faq": [
+[
+"Trữ lượng đất hiếm Việt Nam là bao nhiêu?",
+"Khoảng 3,5 triệu tấn theo báo cáo USGS 2025 và 2026, đứng sau Trung Quốc, Brazil, Úc và Nga. Con số 22 triệu tấn (thứ 2 thế giới) là của báo cáo USGS 2024, đã được hạ xuống khoảng 1/6."
+],
+[
+"Nhà máy đất hiếm Hải Phòng khi nào hoạt động?",
+"Nhà máy chế biến sâu khởi công ngày 23/11/2026, vốn 1.580 tỷ đồng, công suất 10.000 tấn/năm, dự kiến chạy thử quý 4/2027 và vận hành thương mại quý 4/2028 (Tuổi Trẻ, CafeF 24/11/2026)."
+],
+[
+"Có nên mua cổ phiếu đất hiếm theo tin nóng không?",
+"Bài không khuyến nghị mã nào. Trước khi mua theo bất cứ tin nóng nào, nên hỏi 3 câu: số trong tin của năm nào, bao giờ doanh nghiệp có doanh thu, và công ty có doanh thu từ đất hiếm thật hay chỉ có tên trong tin nhắn."
+]
+],
+"rel": [
+"cach-nhan-biet-tin-don-chung-khoan",
+"tam-ly-fomo-va-hoang-loan",
+"hieu-ung-bay-dan-la-gi",
+"bong-bong-tai-san-la-gi",
+"cach-doc-bao-cao-tai-chinh",
+"thien-kien-qua-tu-tin-la-gi"
+],
+"body": [
+[
+"p",
+"Sáng sau lễ khởi công nhà máy đất hiếm ở Hải Phòng, nhóm chat của anh Hùng, tài xế xe tải, nổ tin: \"Việt Nam trữ lượng thứ 2 thế giới, vào ngay kẻo lỡ\". Hùng định rút <b>300 triệu</b> tiền học của con để mua mấy cổ phiếu mang chữ đất hiếm."
+],
+[
+"p",
+"Hùng là nhân vật giả định như trong video, số liệu có nguồn, phép tính em tự làm. Đọc xong, anh chị biết chữ \"thứ 2 thế giới\" đến từ đâu, nhà máy bao giờ bán hàng, cơn sốt 2011 kết thúc thế nào, và 3 câu hỏi trước khi mua theo tin nóng."
+],
+[
+"ul",
+[
+"<b>Đất hiếm:</b> nhóm kim loại dùng làm nam châm trong xe điện, tua bin gió, điện thoại.",
+"<b>Trữ lượng:</b> lượng còn dưới đất ước tính khai thác được; khảo sát lại thì có thể sửa.",
+"<b>USGS:</b> Cơ quan Khảo sát Địa chất Mỹ, mỗi năm ra báo cáo khoáng sản thế giới (MCS)."
+]
+],
+[
+"h2",
+"Trữ lượng đất hiếm Việt Nam là bao nhiêu?"
+],
+[
+"p",
+"Theo báo cáo mới nhất của USGS, khoảng <b>3,5 triệu tấn</b>. Con số 22 triệu tấn, thứ 2 sau Trung Quốc, là của báo cáo 2024 và đã bị hạ từ báo cáo 2025."
+],
+[
+"table",
+[
+[
+"Báo cáo USGS",
+"Việt Nam"
+],
+[
+"MCS 2024",
+"22 triệu tấn<br>(thứ 2 thế giới)"
+],
+[
+"MCS 2025",
+"3,5 triệu tấn"
+],
+[
+"MCS 2026",
+"3,5 triệu tấn"
+]
+]
+],
+[
+"p",
+"3,5 ÷ 22 ≈ 16%, tức còn khoảng 1/6 con số cũ (em tự tính; The Investor 14/3/2025 cũng nêu khoảng 1/6). Đây là ước tính được sửa lại, không phải mỏ đã bị đào hết."
+],
+[
+"h2",
+"Việt Nam đứng thứ mấy về đất hiếm?"
+],
+[
+"p",
+"Về trữ lượng, Việt Nam đứng sau Trung Quốc, Brazil, Úc và Nga (USGS MCS 2026, triệu tấn oxit):"
+],
+[
+"table",
+[
+[
+"Nước",
+"Trữ lượng"
+],
+[
+"Trung Quốc",
+"44 triệu tấn"
+],
+[
+"Brazil",
+"21 triệu tấn"
+],
+[
+"Úc",
+"6,3 triệu tấn"
+],
+[
+"Nga",
+"3,8 triệu tấn"
+],
+[
+"Việt Nam",
+"3,5 triệu tấn"
+]
+]
+],
+[
+"p",
+"Về khai thác, khoảng cách còn xa hơn. Năm 2025 Trung Quốc chiếm khoảng <b>69%</b> sản lượng thế giới; Việt Nam chỉ bằng khoảng 1/1.800 Trung Quốc (em tự tính):"
+],
+[
+"table",
+[
+[
+"Sản lượng 2025",
+"Tấn"
+],
+[
+"Trung Quốc",
+"270.000"
+],
+[
+"Cả thế giới",
+"390.000"
+],
+[
+"Việt Nam (ước)",
+"khoảng 150"
+]
+]
+],
+[
+"h2",
+"Nhà máy đất hiếm Hải Phòng bao giờ bán hàng?"
+],
+[
+"p",
+"Theo kế hoạch, vận hành thương mại từ <b>quý 4/2028</b>, tức còn khoảng 2 năm. Nhà máy chế biến sâu, tức tách lọc quặng thành sản phẩm tinh khiết, khởi công ngày 23/11/2026 (Tuổi Trẻ, CafeF 24/11/2026)."
+],
+[
+"table",
+[
+[
+"Nhà máy",
+"Kế hoạch"
+],
+[
+"Vốn",
+"1.580 tỷ đồng"
+],
+[
+"Công suất",
+"10.000 tấn/năm"
+],
+[
+"Chạy thử",
+"Quý 4/2027"
+],
+[
+"Thương mại",
+"Quý 4/2028"
+]
+]
+],
+[
+"p",
+"Đi kèm là chính sách. Luật 147/2025/QH15, hiệu lực 1/1/2026, coi đất hiếm là khoáng sản chiến lược đặc biệt, không được xuất khẩu thô. Muốn bán ra thế giới phải chế biến trong nước, đúng việc nhà máy định làm."
+],
+[
+"h2",
+"Giá đất hiếm lên xuống thế nào?"
+],
+[
+"p",
+"Nhà máy bán hàng theo giá thế giới, không theo tin nhắn. Giá loại đất hiếm dùng nhiều nhất cho nam châm (NdPr oxide) (USGS 2026, bình quân năm):"
+],
+[
+"table",
+[
+[
+"Năm",
+"USD/kg"
+],
+[
+"2022",
+"124"
+],
+[
+"2024",
+"55"
+],
+[
+"2025",
+"69"
+]
+]
+],
+[
+"p",
+"Từ 2022 đến 2024 giá mất khoảng <b>56%</b> (em tự tính: (124 − 55) ÷ 124). Không ai biết trước giá năm 2028; chỉ biết giá từng mất hơn nửa chỉ trong 2 năm."
+],
+[
+"h2",
+"Cổ phiếu đất hiếm từng sốt ra sao?"
+],
+[
+"p",
+"Theo Kinh tế Chứng khoán (6/1/2026), cổ phiếu doanh nghiệp quản lý mỏ đất hiếm lớn nhất tăng hơn <b>500%</b> từ cuối 2024 đến đầu 2025, rồi giảm gần 70% từ đỉnh."
+],
+[
+"table",
+[
+[
+"Mua 100 triệu ở đỉnh<br>(theo % báo nêu)",
+"Số tiền"
+],
+[
+"Sau khi giảm 70%",
+"≈30 triệu"
+],
+[
+"Muốn về lại 100 triệu,<br>giá phải tăng",
+"≈233%"
+]
+]
+],
+[
+"p",
+"Cú lật: cũng doanh nghiệp ấy, nửa đầu 2026 lãi sau thuế 2.426 tỷ, gấp khoảng 3 lần cùng kỳ (Vietstock 8/10/2026). Lãi thật, nhưng lãi từ đất hiếm hay mảng khác thì phải mở báo cáo tài chính ra đọc."
+],
+[
+"p",
+"Phiên 29/1/2026, sau một quyết sách mới về khoáng sản, nhiều cổ phiếu khai khoáng cùng tăng trần, tức tăng hết mức cho phép trong một phiên, (Người Quan Sát 29/1/2026), dù chưa chắc mã nào có doanh thu từ đất hiếm."
+],
+[
+"h2",
+"Cơn sốt đất hiếm 2011 kết thúc thế nào?"
+],
+[
+"p",
+"Đầu câu chuyện giống hôm nay: tin siết xuất khẩu, giá vọt, cổ phiếu vọt. Đoạn sau thì tin nóng ít khi kể:"
+],
+[
+"table",
+[
+[
+"Mốc",
+"Chuyện gì xảy ra"
+],
+[
+"2010",
+"Trung Quốc cắt khoảng 72% lượng<br>được phép bán ra nước ngoài"
+],
+[
+"1/2009 → 8/2011",
+"Một loại đất hiếm (dysprosium)<br>91 → 2.377 USD/kg (×26)"
+],
+[
+"2016",
+"Còn khoảng 180 USD/kg<br>(−92% từ đỉnh)"
+],
+[
+"Một cổ phiếu Mỹ",
+"Niêm yết 14 USD, đỉnh >75 USD<br>(5/2011), phá sản 6/2015"
+]
+]
+],
+[
+"p",
+"Em tự tính: 2.377 ÷ 91 ≈ 26 lần; (2.377 − 180) ÷ 2.377 ≈ 92%. Nguồn: Mining.com 2025, IndustryWeek/Bloomberg 30/5/2019."
+],
+[
+"ul",
+[
+"<b>Giống 2011:</b> Trung Quốc lại siết xuất khẩu đất hiếm từ 2025; giá cổ phiếu chạy theo tin trước khi có kết quả kinh doanh.",
+"<b>Khác 2011:</b> Việt Nam đã có luật buộc chế biến trong nước, và có doanh nghiệp đã có lãi.",
+"Khác, không có nghĩa là giá chỉ có lên."
+]
+],
+[
+"h2",
+"3 câu hỏi trước khi mua theo tin nóng"
+],
+[
+"p",
+"Tin có thể thật, nhưng số trong tin có thể đã cũ và doanh thu có thể còn xa. Ba câu hỏi, áp cho mọi tin \"vào ngay kẻo lỡ\":"
+],
+[
+"ol",
+[
+"<b>Số này của năm nào?</b> \"Thứ 2 thế giới\" là số USGS 2024, đã được sửa.",
+"<b>Bao giờ có doanh thu?</b> Nhà máy Hải Phòng bán hàng đều từ quý 4/2028.",
+"<b>Công ty có đất hiếm thật không?</b> Mở báo cáo tài chính xem doanh thu theo mảng, hay chỉ có tên trong tin nhắn."
+]
+],
+[
+"h2",
+"Phép thử cho nhà mình"
+],
+[
+"p",
+"Lấy số tiền định bỏ vào một cổ phiếu theo tin nóng, chia cho tiền tiết kiệm và tiền nhàn rỗi cả nhà đang có:"
+],
+[
+"table",
+[
+[
+"Tỷ lệ",
+"Nghĩa là"
+],
+[
+"Dưới 5%",
+"Mất hết vẫn không<br>đổi cuộc sống"
+],
+[
+"5–20%",
+"Phải đọc kỹ báo cáo<br>tài chính trước"
+],
+[
+"Trên 20%<br>hoặc tiền vay",
+"Rủi ro vượt sức<br>chịu của gia đình"
+]
+]
+],
+[
+"p",
+"Đây là mốc em tự đặt để soi, không phải lời khuyên chung; anh chị điều chỉnh theo nhà mình."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Dùng số cũ:</b> tin nóng hay trích số nghe hấp dẫn hơn, như 22 triệu tấn.",
+"<b>Tin thật = giá hợp lý:</b> nhà máy thật, luật thật, nhưng giá cổ phiếu có thể đã tính trước cả những năm chưa có doanh thu.",
+"<b>Mua theo tên ngành:</b> mã khai thác đá, khoáng sản khác cũng được gắn mác đất hiếm trong nhóm chat."
+]
+],
+[
+"h2",
+"Checklist 5 phút trước khi bấm mua"
+],
+[
+"ul",
+[
+"Tìm nguồn gốc con số và năm của nó.",
+"Đọc tới dòng cuối bài báo: mốc thời gian có doanh thu.",
+"Mở báo cáo tài chính, tìm doanh thu theo mảng.",
+"Tính tỷ lệ số tiền định mua trên tiền nhàn rỗi.",
+"Không dùng tiền học, tiền dự phòng hay tiền vay."
+]
+],
+[
+"p",
+"Cách đọc doanh thu theo mảng có ở bài <a href=\"/f0/cach-doc-bao-cao-tai-chinh.html\">cách đọc báo cáo tài chính</a>; tin vĩ mô cập nhật mỗi ngày ở <a href=\"/\">trang chủ</a>. Nhận tin \"vào ngay kẻo lỡ\" mà còn phân vân, anh chị nhắn Zalo 0365.188.286, em xem cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: USGS Mineral Commodity Summaries 2024, 2025, 2026; The Investor 14/3/2025; Tuổi Trẻ 23/11/2026, CafeF 24/11/2026; VnEconomy 11/12/2025, LuatVietnam (Luật 147/2025/QH15); Kinh tế Chứng khoán 6/1/2026; Vietstock 8/10/2026; Người Quan Sát 29/1/2026; Mining.com 2025; IndustryWeek/Bloomberg 30/5/2019. Nhân vật Hùng và minh hoạ 100 triệu là giả định; tỷ lệ % em tự tính. Bài không khuyến nghị mua bán cổ phiếu nào.</small>"
+]
+]
 }
 ]
