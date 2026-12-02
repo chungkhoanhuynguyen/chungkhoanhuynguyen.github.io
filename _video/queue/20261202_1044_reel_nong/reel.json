@@ -1,0 +1,1755 @@
+[
+ {
+  "key": "SN0212USD",
+  "tieu_de": "Sáng 2/12/2026 Vietcombank bán USD 26.170 đồng, tỷ giá trung tâm 25.685: đổi 1.000 đô cho con đi học, đi du lịch giờ tốn bao nhiêu???",
+  "hook": [
+   "ĐỔI 1.000 ĐÔ",
+   "HẾT 26,17 TRIỆU???"
+  ],
+  "nhan": "ĐIỀU TRA · 2/12/2026",
+  "short_caption": "Theo index.vn sáng 2/12/2026, Vietcombank bán USD 26.170 đồng, tỷ giá trung tâm 25.685 đồng, chỉ số DXY vừa chạm 104,59 điểm, vùng cao nhất khoảng 20 tháng.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "GIỮ ĐÔ HAY GIỮ ĐỒNG?",
+   "loi": "Tỷ giá thế này, anh chị A: giữ đô, hay B: giữ tiền đồng?",
+   "loi_doc": "Tỷ giá thế này, anh chị A: giữ đô, hay B: giữ tiền đồng?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "GIỮ ĐÔ HAY GIỮ ĐỒNG?",
+    "dong": [
+     [
+      "A: GIỮ ĐÔ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: GIỮ TIỀN ĐỒNG",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "26,17 TRIỆU",
+    "loi": "Đổi một nghìn đô cho con đi học, giờ tốn bao nhiêu? Khoan, sáng 2/12, Vietcombank bán đô 26.170 đồng, tức 26,17 triệu cho một nghìn đô.",
+    "loi_doc": "Đổi một nghìn đô cho con đi học, giờ tốn bao nhiêu? Khoan, sáng hai tháng mười hai, Vietcombank bán đô hai mươi sáu nghìn một trăm bảy mươi đồng, tức hai mươi sáu phẩy mười bảy triệu cho một nghìn đô.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "VIETCOMBANK BÁN USD · SÁNG 2/12",
+     "dong": [
+      [
+       "26.170 ĐỒNG",
+       100,
+       "vang"
+      ],
+      [
+       "1.000 USD = 26,17 TRIỆU",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "index.vn 2/12/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "ĐỔI 1.000 ĐÔ",
+      "HẾT BAO NHIÊU?"
+     ],
+     "lat": "26,17 TRIỆU ĐỒNG",
+     "tu": "Khoan",
+     "phu": "index.vn · 2/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "26.170"
+    ]
+   },
+   {
+    "chu_to": "CHÊNH 485 NGHÌN",
+    "loi": "Tỷ giá trung tâm chỉ 25.685 đồng, tăng 3 đồng. Nhưng giá bán ở ngân hàng cao hơn 485 đồng mỗi đô.",
+    "loi_doc": "Tỷ giá trung tâm chỉ hai mươi lăm nghìn sáu trăm tám mươi lăm đồng, tăng ba đồng. Nhưng giá bán ở ngân hàng cao hơn bốn trăm tám mươi lăm đồng mỗi đô.",
+    "anh": [],
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "ĐỒNG/USD · SÁNG 2/12/2026",
+     "a": [
+      "TỶ GIÁ TRUNG TÂM",
+      25685
+     ],
+     "b": [
+      "VIETCOMBANK BÁN",
+      26170
+     ],
+     "dv": "",
+     "tu_b": "485",
+     "max": 26500,
+     "nguon": "index.vn 2/12/2026"
+    },
+    "tu_khoa": [
+     "485"
+    ]
+   },
+   {
+    "chu_to": "VƯỢT 26.100",
+    "loi": "Bài báo ghi giá bán USD tại nhiều ngân hàng đã vượt 26.100 đồng. BIDV bán 26.199 đồng.",
+    "loi_doc": "Bài báo ghi giá bán đô tại nhiều ngân hàng đã vượt hai mươi sáu nghìn một trăm đồng. BIDV bán hai mươi sáu nghìn một trăm chín mươi chín đồng.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "GIÁ BÁN USD SÁNG 2/12",
+     "dong": [
+      [
+       "VIETCOMBANK 26.170",
+       60,
+       "trang"
+      ],
+      [
+       "BIDV 26.199",
+       60,
+       "vang"
+      ]
+     ],
+     "nguon": "index.vn 2/12/2026"
+    },
+    "tu_khoa": [
+     "26.199"
+    ]
+   },
+   {
+    "chu_to": "ĐÔ ĐỈNH 20 THÁNG",
+    "loi": "Vì sao? Chỉ số đô la DXY vừa chạm 104,59 điểm, vùng cao nhất khoảng 20 tháng, khi thị trường chờ Fed họp ngày 9/12.",
+    "loi_doc": "Vì sao? Chỉ số đô la DXY vừa chạm một trăm linh bốn phẩy năm mươi chín điểm, vùng cao nhất khoảng hai mươi tháng, khi thị trường chờ Fed họp ngày chín tháng mười hai.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CHỈ SỐ DXY",
+     "dong": [
+      [
+       "104,59 ĐIỂM",
+       100,
+       "vang"
+      ],
+      [
+       "CAO NHẤT KHOẢNG 20 THÁNG",
+       48,
+       "trang"
+      ]
+     ],
+     "nguon": "index.vn 2/12/2026"
+    },
+    "tu_khoa": [
+     "104,59"
+    ]
+   },
+   {
+    "chu_to": "NHÀ ĐẦU TƯ ĐỂ Ý",
+    "loi": "Tỷ giá cũng là con số nhà đầu tư chứng khoán luôn theo dõi. Người cần đô thì tính trước, đừng đợi sát ngày.",
+    "loi_doc": "Tỷ giá cũng là con số nhà đầu tư chứng khoán luôn theo dõi. Người cần đô thì tính trước, đừng đợi sát ngày.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CẦN ĐÔ?",
+     "dong": [
+      [
+       "TÍNH TRƯỚC",
+       80,
+       "vang"
+      ],
+      [
+       "ĐỪNG ĐỢI SÁT NGÀY",
+       52,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%24100_Note_Unveiling_Video_2010.ogv",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 8
+   }
+  ],
+  "broll_tim": "us dollar banknotes"
+ },
+ {
+  "key": "SN0212LAI15TR",
+  "tieu_de": "Gửi 1 tỷ kỳ hạn 12 tháng: Big4 trả 5,4%/năm được 54 triệu, có ngân hàng trả 6,9% được 69 triệu – chênh 15 triệu, chọn yên tâm hay chọn lãi???",
+  "hook": [
+   "GỬI 1 TỶ",
+   "CHÊNH 15 TRIỆU???"
+  ],
+  "nhan": "ĐIỀU TRA · 2/12/2026",
+  "short_caption": "Theo bảng lãi suất index.vn cập nhật 1/12/2026, Big4 trả 5,4%/năm kỳ hạn 12 tháng tại quầy, VPBank 6,9%: gửi 1 tỷ một năm chênh 15 triệu đồng tiền lãi.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "YÊN TÂM HAY LÃI CAO?",
+   "loi": "Gửi một tỷ, anh chị A: chọn Big4 cho yên tâm, hay B: chọn nơi lãi cao hơn?",
+   "loi_doc": "Gửi một tỷ, anh chị A: chọn Big4 cho yên tâm, hay B: chọn nơi lãi cao hơn?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "YÊN TÂM HAY LÃI CAO?",
+    "dong": [
+     [
+      "A: BIG4 YÊN TÂM",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: LÃI CAO HƠN",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "15 TRIỆU MỖI NĂM",
+    "loi": "Cùng gửi một tỷ, cùng 12 tháng, sao tiền lãi chênh nhau 15 triệu? Khoan, bảng lãi suất cập nhật ngày 1/12 cho thấy điều đó.",
+    "loi_doc": "Cùng gửi một tỷ, cùng mười hai tháng, sao tiền lãi chênh nhau mười lăm triệu? Khoan, bảng lãi suất cập nhật ngày một tháng mười hai cho thấy điều đó.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "GỬI 1 TỶ · 12 THÁNG",
+     "dong": [
+      [
+       "CHÊNH 15 TRIỆU",
+       96,
+       "vang"
+      ],
+      [
+       "TIỀN LÃI MỖI NĂM",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "index.vn 2/12/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "GỬI 1 TỶ",
+      "LÃI CHÊNH BAO NHIÊU?"
+     ],
+     "lat": "15 TRIỆU MỖI NĂM",
+     "tu": "Khoan",
+     "phu": "index.vn · 2/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "15"
+    ]
+   },
+   {
+    "chu_to": "BIG4: 5,4%",
+    "loi": "Vietcombank, BIDV, VietinBank, Agribank trả 5,4% một năm cho kỳ hạn 12 tháng tại quầy. Một tỷ được 54 triệu.",
+    "loi_doc": "Vietcombank, BIDV, VietinBank, Agribank trả năm phẩy bốn phần trăm một năm cho kỳ hạn mười hai tháng tại quầy. Một tỷ được năm mươi tư triệu.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "BIG4 · 12 THÁNG TẠI QUẦY",
+     "dong": [
+      [
+       "5,4%/NĂM",
+       100,
+       "vang"
+      ],
+      [
+       "1 TỶ → 54 TRIỆU",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "index.vn 2/12/2026"
+    },
+    "tu_khoa": [
+     "5,4%"
+    ]
+   },
+   {
+    "chu_to": "VPBANK: 6,9%",
+    "loi": "VPBank trả 6,9% cho kỳ hạn 12 tháng. Một tỷ được 69 triệu, hơn 15 triệu.",
+    "loi_doc": "VPBank trả sáu phẩy chín phần trăm cho kỳ hạn mười hai tháng. Một tỷ được sáu mươi chín triệu, hơn mười lăm triệu.",
+    "anh": [],
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "LÃI 1 TỶ · 12 THÁNG · TRIỆU ĐỒNG",
+     "a": [
+      "BIG4 5,4%",
+      54
+     ],
+     "b": [
+      "VPBANK 6,9%",
+      69
+     ],
+     "dv": "",
+     "tu_b": "69",
+     "max": 75,
+     "nguon": "index.vn 2/12/2026"
+    },
+    "tu_khoa": [
+     "69"
+    ]
+   },
+   {
+    "chu_to": "ONLINE TỚI 7%",
+    "loi": "Gửi online còn có nơi trả 7%: VCBNeo ở một số kỳ hạn, PGBank kỳ hạn 12 tháng. Đà giảm lãi tháng 11 đã chững lại.",
+    "loi_doc": "Gửi online còn có nơi trả bảy phần trăm: VCBNeo ở một số kỳ hạn, PGBank kỳ hạn mười hai tháng. Đà giảm lãi tháng mười một đã chững lại.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "GỬI ONLINE",
+     "dong": [
+      [
+       "7%/NĂM",
+       100,
+       "vang"
+      ],
+      [
+       "VCBNEO · PGBANK",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "index.vn 2/12/2026"
+    },
+    "tu_khoa": [
+     "7%"
+    ]
+   },
+   {
+    "chu_to": "ĐỌC KỸ ĐIỀU KIỆN",
+    "loi": "Lãi cao thường đi kèm điều kiện: số tiền tối thiểu, gửi online, rút trước hạn mất lãi. Đọc kỹ trước khi chuyển tiền.",
+    "loi_doc": "Lãi cao thường đi kèm điều kiện: số tiền tối thiểu, gửi online, rút trước hạn mất lãi. Đọc kỹ trước khi chuyển tiền.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "TRƯỚC KHI GỬI",
+     "dong": [
+      [
+       "ĐỌC KỸ",
+       80,
+       "vang"
+      ],
+      [
+       "ĐIỀU KIỆN KÈM THEO",
+       52,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 8
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline_(time_lapse).webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "bank savings money"
+ },
+ {
+  "key": "SN0212CANHO",
+  "tieu_de": "Căn hộ 88 m² chủ chào tháng 7, nay chốt 9 tỷ – rẻ hơn 2,6 tỷ; căn Bình Chánh rao 4,9 tỷ năm ngoái giờ bán 4 tỷ: giá nhà TP.HCM đã đủ rẻ chưa???",
+  "hook": [
+   "RẺ HƠN 2,6 TỶ",
+   "ĐÃ ĐỦ RẺ CHƯA???"
+  ],
+  "nhan": "ĐIỀU TRA · 1/12/2026",
+  "short_caption": "Theo VnExpress và Vietstock 1/12/2026, một căn hộ 88 m² ở Thạnh Mỹ Tây được mua 9 tỷ, thấp hơn 2,6 tỷ so với giá chủ nhà chào tháng 7; Batdongsan và DKRA ghi giá nhà TP.HCM giảm 10–20% trong 9 tháng.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "MUA GIỜ HAY CHỜ?",
+   "loi": "Giá giảm thế này, anh chị A: mua được rồi, hay B: chờ giảm nữa?",
+   "loi_doc": "Giá giảm thế này, anh chị A: mua được rồi, hay B: chờ giảm nữa?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "MUA GIỜ HAY CHỜ?",
+    "dong": [
+     [
+      "A: MUA ĐƯỢC RỒI",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHỜ GIẢM NỮA",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "RẺ HƠN 2,6 TỶ",
+    "loi": "Một căn hộ ở TP.HCM được mua rẻ hơn giá chào 2,6 tỷ. Khoan, đây không phải nhà ở ngoại ô, mà là căn 88 mét vuông ở Thạnh Mỹ Tây.",
+    "loi_doc": "Một căn hộ ở thành phố Hồ Chí Minh được mua rẻ hơn giá chào hai phẩy sáu tỷ. Khoan, đây không phải nhà ở ngoại ô, mà là căn tám mươi tám mét vuông ở Thạnh Mỹ Tây.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CĂN 88 M² · THẠNH MỸ TÂY",
+     "dong": [
+      [
+       "RẺ HƠN 2,6 TỶ",
+       92,
+       "vang"
+      ],
+      [
+       "SO VỚI GIÁ CHÀO THÁNG 7",
+       48,
+       "trang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "MUA CĂN HỘ",
+      "RẺ HƠN 2,6 TỶ?"
+     ],
+     "lat": "88 M² · THẠNH MỸ TÂY",
+     "tu": "Khoan",
+     "phu": "VnExpress · 1/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "2,6"
+    ]
+   },
+   {
+    "chu_to": "CHỐT 9 TỶ",
+    "loi": "Chủ nhà chào giá từ tháng 7, người mua chốt 9 tỷ, tức chủ chào khoảng 11,6 tỷ.",
+    "loi_doc": "Chủ nhà chào giá từ tháng bảy, người mua chốt chín tỷ, tức chủ chào khoảng mười một phẩy sáu tỷ.",
+    "anh": [],
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "CĂN 88 M² · TỶ ĐỒNG",
+     "a": [
+      "CHỦ CHÀO THÁNG 7",
+      11.6
+     ],
+     "b": [
+      "GIÁ CHỐT",
+      9
+     ],
+     "dv": "",
+     "tu_b": "9 tỷ",
+     "max": 12,
+     "nguon": "VnExpress 1/12/2026; Vietstock"
+    },
+    "tu_khoa": [
+     "9"
+    ]
+   },
+   {
+    "chu_to": "BÌNH CHÁNH −900 TRIỆU",
+    "loi": "Ở Bình Chánh, căn 74 mét vuông được mua 4 tỷ. Năm ngoái, căn cùng tầng, cùng diện tích rao hơn 4,9 tỷ.",
+    "loi_doc": "Ở Bình Chánh, căn bảy mươi tư mét vuông được mua bốn tỷ. Năm ngoái, căn cùng tầng, cùng diện tích rao hơn bốn phẩy chín tỷ.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "CĂN 74 M² BÌNH CHÁNH · TỶ",
+     "nguon": "VnExpress 1/12/2026",
+     "hang": [
+      [
+       "RAO NĂM NGOÁI",
+       4.9
+      ],
+      [
+       "MUA NAY",
+       4.0
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 5.5
+    },
+    "tu_khoa": [
+     "4"
+    ]
+   },
+   {
+    "chu_to": "GIẢM 10–20%",
+    "loi": "Dữ liệu Batdongsan và DKRA: giá bất động sản TP.HCM giảm 10 đến 20% trong 9 tháng, tùy loại hình.",
+    "loi_doc": "Dữ liệu Batdongsan và DKRA: giá bất động sản thành phố Hồ Chí Minh giảm mười đến hai mươi phần trăm trong chín tháng, tùy loại hình.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "GIÁ BĐS TP.HCM · 9 THÁNG",
+     "dong": [
+      [
+       "GIẢM 10–20%",
+       100,
+       "do"
+      ],
+      [
+       "THEO BATDONGSAN, DKRA",
+       48,
+       "trang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    },
+    "tu_khoa": [
+     "10"
+    ]
+   },
+   {
+    "chu_to": "MỚI VS CŨ",
+    "loi": "Căn hộ mới bán 80 đến 140 triệu một mét vuông, căn thứ cấp chỉ 50 đến 65 triệu. Mua nhà hay mua cổ phiếu bất động sản, đều cần nhìn đúng giá.",
+    "loi_doc": "Căn hộ mới bán tám mươi đến một trăm bốn mươi triệu một mét vuông, căn thứ cấp chỉ năm mươi đến sáu mươi lăm triệu. Mua nhà hay mua cổ phiếu bất động sản, đều cần nhìn đúng giá.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "GIÁ CĂN HỘ TP.HCM · TRIỆU/M²",
+     "dong": [
+      [
+       "MỚI: 80–140",
+       68,
+       "vang"
+      ],
+      [
+       "THỨ CẤP: 50–65",
+       68,
+       "trang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline_(time_lapse).webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Studio_Ocho_Ocho_Construction_Timelapse.webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "apartment buildings city"
+ },
+ {
+  "key": "SP0212WLFI",
+  "tieu_de": "Token WLFI gắn với gia đình ông Trump mất khoảng 97% so với giá khởi điểm, nhà đầu tư lỗ khoảng 1,84 tỷ USD theo Reuters: tin người nổi tiếng có cứu được ví tiền???",
+  "hook": [
+   "TOKEN MẤT 97%",
+   "LỖ 1,84 TỶ ĐÔ"
+  ],
+  "nhan": "TIN NÓNG · 1/12/2026",
+  "short_caption": "Theo Vietstock 1/12/2026 dẫn Reuters, token WLFI giảm khoảng 97% so với mức khởi điểm 0,46 USD, giảm hơn 60% trong ba ngày cuối tuần, nhà đầu tư lỗ khoảng 1,84 tỷ USD.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "TIN AI KHI ĐẦU TƯ?",
+   "loi": "Đầu tư, anh chị A: tin người nổi tiếng, hay B: chỉ tin số liệu?",
+   "loi_doc": "Đầu tư, anh chị A: tin người nổi tiếng, hay B: chỉ tin số liệu?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "TIN AI KHI ĐẦU TƯ?",
+    "dong": [
+     [
+      "A: TIN NGƯỜI NỔI TIẾNG",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: TIN SỐ LIỆU",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "MẤT 97%",
+    "loi": "Mua một đồng tiền số gắn với gia đình tổng thống Mỹ, giờ còn bao nhiêu? Token WLFI mở bán khoảng 0,46 đô năm 2025, nay chỉ còn trên 0,01 đô.",
+    "loi_doc": "Mua một đồng tiền số gắn với gia đình tổng thống Mỹ, giờ còn bao nhiêu? Token WLFI mở bán khoảng không phẩy bốn mươi sáu đô năm hai nghìn không trăm hai mươi lăm, nay chỉ còn trên không phẩy không một đô.",
+    "anh": [
+     "cryptocurrency coins||bitcoin"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "TOKEN WLFI",
+     "dong": [
+      [
+       "−97%",
+       130,
+       "do"
+      ],
+      [
+       "0,46 USD → TRÊN 0,01 USD",
+       48,
+       "trang"
+      ]
+     ],
+     "nguon": "Vietstock 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "−60% TRONG 3 NGÀY",
+    "loi": "Chỉ trong ba ngày cuối tuần, token giảm hơn 60%. Riêng 27 đến 28/11 có lúc mất 43% trong vài giờ.",
+    "loi_doc": "Chỉ trong ba ngày cuối tuần, token giảm hơn sáu mươi phần trăm. Riêng hai mươi bảy đến hai mươi tám tháng mười một có lúc mất bốn mươi ba phần trăm trong vài giờ.",
+    "anh": [
+     "crypto trading chart screen||trading screen"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CUỐI TUẦN 28–30/11",
+     "dong": [
+      [
+       "GIẢM HƠN 60%",
+       96,
+       "do"
+      ],
+      [
+       "CÓ LÚC −43% TRONG VÀI GIỜ",
+       46,
+       "trang"
+      ]
+     ],
+     "nguon": "Vietstock 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "LỖ 1,84 TỶ ĐÔ",
+    "loi": "Reuters ước tính đến giữa ngày 30/11, nhà đầu tư lỗ khoảng 1,84 tỷ đô. Còn World Liberty mang về cho gia đình ông Trump hơn 1,6 tỷ đô.",
+    "loi_doc": "Reuters ước tính đến giữa ngày ba mươi tháng mười một, nhà đầu tư lỗ khoảng một phẩy tám mươi tư tỷ đô. Còn World Liberty mang về cho gia đình ông Trump hơn một phẩy sáu tỷ đô.",
+    "anh": [
+     "dollar banknotes||money"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "TỶ USD · THEO REUTERS",
+     "nguon": "Vietstock 1/12/2026",
+     "hang": [
+      [
+       "NHÀ TRUMP THU VỀ",
+       1.6
+      ],
+      [
+       "NHÀ ĐẦU TƯ LỖ",
+       1.84
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 2.2
+    }
+   },
+   {
+    "chu_to": "BÀI HỌC",
+    "loi": "Danh tiếng không thay được dòng tiền thật. Cổ phiếu hay tiền số, hãy nhìn doanh nghiệp làm ra bao nhiêu tiền.",
+    "loi_doc": "Danh tiếng không thay được dòng tiền thật. Cổ phiếu hay tiền số, hãy nhìn doanh nghiệp làm ra bao nhiêu tiền.",
+    "anh": [
+     "stock market board||stock exchange"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "BÀI HỌC",
+     "dong": [
+      [
+       "DANH TIẾNG",
+       72,
+       "trang"
+      ],
+      [
+       "≠ DÒNG TIỀN THẬT",
+       72,
+       "vang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP0212VINFAST",
+  "tieu_de": "VinFast chi 370 triệu USD mua nhà máy của Mercedes-Benz và Nissan tại Mexico, công suất thiết kế 200.000 xe mỗi năm: nước cờ để bán xe điện khắp Mỹ Latin???",
+  "hook": [
+   "370 TRIỆU ĐÔ",
+   "MUA NHÀ MÁY MỸ?"
+  ],
+  "nhan": "TIN NÓNG · 1/12/2026",
+  "short_caption": "Theo VnExpress 1/12/2026, VinFast mua toàn bộ cổ phần COMPAS, nhà máy của Mercedes-Benz và Nissan tại Aguascalientes, Mexico, giá 370 triệu USD, công suất thiết kế 200.000 xe mỗi năm.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "NƯỚC CỜ HAY LIỀU?",
+   "loi": "Mua nhà máy ở Mexico, anh chị A: nước cờ hay, hay B: quá liều?",
+   "loi_doc": "Mua nhà máy ở Mexico, anh chị A: nước cờ hay, hay B: quá liều?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "NƯỚC CỜ HAY LIỀU?",
+    "dong": [
+     [
+      "A: NƯỚC CỜ HAY",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: QUÁ LIỀU",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "370 TRIỆU ĐÔ",
+    "loi": "Một hãng xe Việt vừa mua lại nhà máy từng của Mercedes-Benz và Nissan. VinFast chi 370 triệu đô cho toàn bộ cổ phần nhà máy COMPAS ở Mexico.",
+    "loi_doc": "Một hãng xe Việt vừa mua lại nhà máy từng của Mercedes-Benz và Nissan. VinFast chi ba trăm bảy mươi triệu đô cho toàn bộ cổ phần nhà máy COMPAS ở Mexico.",
+    "anh": [
+     "car factory assembly line||automobile assembly"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VINFAST MUA COMPAS",
+     "dong": [
+      [
+       "370 TRIỆU USD",
+       96,
+       "vang"
+      ],
+      [
+       "TỪ MERCEDES-BENZ, NISSAN",
+       46,
+       "trang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "200.000 XE/NĂM",
+    "loi": "Nhà máy ở Aguascalientes, lập năm 2015, công suất thiết kế tối đa 200.000 xe mỗi năm.",
+    "loi_doc": "Nhà máy ở Aguascalientes, lập năm hai nghìn không trăm mười lăm, công suất thiết kế tối đa hai trăm nghìn xe mỗi năm.",
+    "anh": [
+     "car factory robots||car production"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CÔNG SUẤT THIẾT KẾ",
+     "dong": [
+      [
+       "200.000 XE",
+       100,
+       "vang"
+      ],
+      [
+       "MỖI NĂM",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "QUÝ 1 NĂM SAU",
+    "loi": "Thương vụ dự kiến hoàn tất trong quý 1 năm sau, cần cơ quan chống độc quyền Mexico chấp thuận. Sau đó sẽ làm xe điện cho Mexico và Mỹ Latin.",
+    "loi_doc": "Thương vụ dự kiến hoàn tất trong quý một năm sau, cần cơ quan chống độc quyền Mexico chấp thuận. Sau đó sẽ làm xe điện cho Mexico và Mỹ Latin.",
+    "anh": [
+     "electric car charging||electric vehicle"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "KẾ HOẠCH",
+     "dong": [
+      [
+       "QUÝ 1 NĂM SAU",
+       72,
+       "vang"
+      ],
+      [
+       "XE ĐIỆN CHO MỸ LATIN",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "VnExpress 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "VỐN LỚN",
+    "loi": "Mở rộng cần rất nhiều vốn. Với cổ phiếu, đừng chỉ nhìn tin lớn, hãy nhìn tiền làm ra và nợ phải trả.",
+    "loi_doc": "Mở rộng cần rất nhiều vốn. Với cổ phiếu, đừng chỉ nhìn tin lớn, hãy nhìn tiền làm ra và nợ phải trả.",
+    "anh": [
+     "stock market board||stock exchange"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "NHÌN GÌ?",
+     "dong": [
+      [
+       "TIỀN LÀM RA",
+       72,
+       "vang"
+      ],
+      [
+       "VÀ NỢ PHẢI TRẢ",
+       72,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP0212TRAIPHIEU",
+  "tieu_de": "20 doanh nghiệp bất động sản vay lớn nhất sàn nợ trái phiếu 210.768 tỷ đồng, 62.194 tỷ đến hạn trong 12 tháng: ai đang gánh nhiều nhất???",
+  "hook": [
+   "NỢ 210.768 TỶ",
+   "62.194 TỶ SẮP HẠN"
+  ],
+  "nhan": "TIN NÓNG · 1/12/2026",
+  "short_caption": "Theo Vietstock 1/12/2026, dư nợ trái phiếu của top 20 doanh nghiệp bất động sản trên sàn đến 30/9/2026 là 210.768 tỷ đồng, tăng 18,5% so với đầu năm, 62.194 tỷ đến hạn trong 12 tháng.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ĐÁNG LO KHÔNG?",
+   "loi": "Nợ trái phiếu địa ốc thế này, anh chị A: đáng lo, hay B: chưa đáng lo?",
+   "loi_doc": "Nợ trái phiếu địa ốc thế này, anh chị A: đáng lo, hay B: chưa đáng lo?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ĐÁNG LO KHÔNG?",
+    "dong": [
+     [
+      "A: ĐÁNG LO",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHƯA ĐÁNG LO",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "210.768 TỶ",
+    "loi": "Các ông lớn địa ốc trên sàn đang nợ trái phiếu bao nhiêu? Đến 30/9/2026, top 20 doanh nghiệp nợ 210.768 tỷ đồng.",
+    "loi_doc": "Các ông lớn địa ốc trên sàn đang nợ trái phiếu bao nhiêu? Đến ba mươi tháng chín năm hai nghìn không trăm hai mươi sáu, top hai mươi doanh nghiệp nợ hai trăm mười nghìn bảy trăm sáu mươi tám tỷ đồng.",
+    "anh": [
+     "apartment buildings skyline||high rise buildings"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "DƯ NỢ TRÁI PHIẾU TOP 20 BĐS",
+     "dong": [
+      [
+       "210.768 TỶ",
+       100,
+       "vang"
+      ],
+      [
+       "TĂNG 18,5% TỪ ĐẦU NĂM",
+       50,
+       "do"
+      ]
+     ],
+     "nguon": "Vietstock 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "62.194 TỶ ĐẾN HẠN",
+    "loi": "Trong 12 tháng tới, 62.194 tỷ đồng trái phiếu đến hạn phải trả.",
+    "loi_doc": "Trong mười hai tháng tới, sáu mươi hai nghìn một trăm chín mươi tư tỷ đồng trái phiếu đến hạn phải trả.",
+    "anh": [
+     "calendar deadline||calendar"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐẾN HẠN TRONG 12 THÁNG",
+     "dong": [
+      [
+       "62.194 TỶ",
+       100,
+       "do"
+      ],
+      [
+       "ĐỒNG",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "Vietstock 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "VINGROUP 166.117 TỶ",
+    "loi": "Lớn nhất là Vingroup hợp nhất với 166.117 tỷ, trong đó Vinhomes 115.402 tỷ, lãi suất 11 đến 12,5% một năm.",
+    "loi_doc": "Lớn nhất là Vingroup hợp nhất với một trăm sáu mươi sáu nghìn một trăm mười bảy tỷ, trong đó Vinhomes một trăm mười lăm nghìn bốn trăm linh hai tỷ, lãi suất mười một đến mười hai phẩy năm phần trăm một năm.",
+    "anh": [
+     "construction site cranes||construction"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "DƯ NỢ TRÁI PHIẾU · NGHÌN TỶ",
+     "nguon": "Vietstock 1/12/2026",
+     "hang": [
+      [
+       "VINHOMES",
+       115.4
+      ],
+      [
+       "VINGROUP HỢP NHẤT",
+       166.1
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 190
+    }
+   },
+   {
+    "chu_to": "ĐỌC NỢ",
+    "loi": "Mua cổ phiếu địa ốc, nhìn kỹ nợ trái phiếu đến hạn và lãi suất phải trả, không chỉ nhìn doanh số bán hàng.",
+    "loi_doc": "Mua cổ phiếu địa ốc, nhìn kỹ nợ trái phiếu đến hạn và lãi suất phải trả, không chỉ nhìn doanh số bán hàng.",
+    "anh": [
+     "stock market board||stock exchange"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CỔ PHIẾU ĐỊA ỐC",
+     "dong": [
+      [
+       "NHÌN NỢ ĐẾN HẠN",
+       64,
+       "vang"
+      ],
+      [
+       "VÀ LÃI PHẢI TRẢ",
+       64,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP0212NNC",
+  "tieu_de": "Đá Núi Nhỏ bị phạt và truy thu thuế hơn 18,1 tỷ đồng trong 10 ngày: khai thuế sai từ 2018 giờ mới trả???",
+  "hook": [
+   "18 TỶ TIỀN THUẾ",
+   "TRONG 10 NGÀY"
+  ],
+  "nhan": "TIN NÓNG · 1/12/2026",
+  "short_caption": "Theo Vietstock 1/12/2026, Đá Núi Nhỏ (NNC) nhận hai quyết định phạt và truy thu thuế ngày 20/11 và 30/11/2026, tổng hơn 18,1 tỷ đồng, do kê khai sai giai đoạn 2018–2024.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "CHUYỆN NHỎ HAY LỚN?",
+   "loi": "Bị truy thu thuế thế này, anh chị A: chuyện nhỏ, hay B: đáng lo?",
+   "loi_doc": "Bị truy thu thuế thế này, anh chị A: chuyện nhỏ, hay B: đáng lo?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUYỆN NHỎ HAY LỚN?",
+    "dong": [
+     [
+      "A: CHUYỆN NHỎ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: ĐÁNG LO",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "18,1 TỶ",
+    "loi": "Mười ngày, hai quyết định thuế, hơn 18,1 tỷ đồng. Đó là chuyện của công ty Đá Núi Nhỏ, mã NNC.",
+    "loi_doc": "Mười ngày, hai quyết định thuế, hơn mười tám phẩy một tỷ đồng. Đó là chuyện của công ty Đá Núi Nhỏ, mã NNC.",
+    "anh": [
+     "stone quarry||quarry"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "NNC · PHẠT VÀ TRUY THU",
+     "dong": [
+      [
+       "HƠN 18,1 TỶ",
+       100,
+       "do"
+      ],
+      [
+       "TRONG 10 NGÀY",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "Vietstock 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "CHI NHÁNH 12,5 TỶ",
+    "loi": "Ngày 30/11, chi nhánh Bình Phước bị truy thu gần 7,9 tỷ thuế tài nguyên, phạt gần 1,6 tỷ, chậm nộp hơn 3 tỷ: tổng gần 12,5 tỷ.",
+    "loi_doc": "Ngày ba mươi tháng mười một, chi nhánh Bình Phước bị truy thu gần bảy phẩy chín tỷ thuế tài nguyên, phạt gần một phẩy sáu tỷ, chậm nộp hơn ba tỷ: tổng gần mười hai phẩy năm tỷ.",
+    "anh": [
+     "stone quarry machinery||quarry"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CHI NHÁNH BÌNH PHƯỚC · 30/11",
+     "dong": [
+      [
+       "GẦN 12,5 TỶ",
+       96,
+       "vang"
+      ],
+      [
+       "THUẾ TÀI NGUYÊN 2018–2024",
+       46,
+       "trang"
+      ]
+     ],
+     "nguon": "Vietstock 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "CÔNG TY MẸ 5,7 TỶ",
+    "loi": "Trước đó ngày 20/11, công ty mẹ bị truy thu và phạt gần 5,7 tỷ vì khai sai thuế giá trị gia tăng và thu nhập doanh nghiệp 2019 đến 2023.",
+    "loi_doc": "Trước đó ngày hai mươi tháng mười một, công ty mẹ bị truy thu và phạt gần năm phẩy bảy tỷ vì khai sai thuế giá trị gia tăng và thu nhập doanh nghiệp hai nghìn không trăm mười chín đến hai nghìn không trăm hai mươi ba.",
+    "anh": [
+     "tax documents calculator||tax"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "TỶ ĐỒNG",
+     "nguon": "Vietstock 1/12/2026",
+     "hang": [
+      [
+       "CÔNG TY MẸ 20/11",
+       5.7
+      ],
+      [
+       "CHI NHÁNH 30/11",
+       12.5
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 14
+    }
+   },
+   {
+    "chu_to": "TIỀN CHẬM NỘP",
+    "loi": "Tiền chậm nộp ở hai quyết định: hơn 3 tỷ và gần 2,3 tỷ. Khai sai càng lâu, càng tốn. Nhà đầu tư nên đọc cả mục thuế trong báo cáo tài chính.",
+    "loi_doc": "Tiền chậm nộp ở hai quyết định: hơn ba tỷ và gần hai phẩy ba tỷ. Khai sai càng lâu, càng tốn. Nhà đầu tư nên đọc cả mục thuế trong báo cáo tài chính.",
+    "anh": [
+     "financial report reading||accounting"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "TIỀN CHẬM NỘP",
+     "dong": [
+      [
+       "HƠN 3 TỶ + GẦN 2,3 TỶ",
+       64,
+       "do"
+      ],
+      [
+       "KHAI SAI CÀNG LÂU CÀNG TỐN",
+       44,
+       "trang"
+      ]
+     ],
+     "nguon": "Vietstock 1/12/2026"
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP0212CRYPTO1000",
+  "tieu_de": "Giao dịch tài sản mã hóa từ 1.000 USD một ngày phải nhận biết khách hàng nếu chưa có ví hoặc ví ngủ 6 tháng: chơi tiền số giờ phải khai báo những gì???",
+  "hook": [
+   "TIỀN SỐ 1.000 ĐÔ",
+   "PHẢI KHAI BÁO?"
+  ],
+  "nhan": "TIN NÓNG · 1/12/2026",
+  "short_caption": "Theo VTV 1/12/2026, nghị định sửa đổi về phòng, chống rửa tiền yêu cầu nhận biết khách hàng khi giao dịch tài sản mã hóa từ 1.000 USD trở lên trong một ngày, nếu khách chưa có tài khoản, ví hoặc 6 tháng liên tục không giao dịch.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "NÊN SIẾT KHÔNG?",
+   "loi": "Quy định này, anh chị A: siết là đúng, hay B: quá phiền?",
+   "loi_doc": "Quy định này, anh chị A: siết là đúng, hay B: quá phiền?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "NÊN SIẾT KHÔNG?",
+    "dong": [
+     [
+      "A: SIẾT LÀ ĐÚNG",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: QUÁ PHIỀN",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "1.000 ĐÔ MỘT NGÀY",
+    "loi": "Mua bán tiền số bao nhiêu thì phải khai danh tính? Theo VTV ngày 1/12, mốc là từ 1.000 đô trở lên trong một ngày.",
+    "loi_doc": "Mua bán tiền số bao nhiêu thì phải khai danh tính? Theo VTV ngày một tháng mười hai, mốc là từ một nghìn đô trở lên trong một ngày.",
+    "anh": [
+     "bitcoin coins||cryptocurrency"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "GIAO DỊCH TÀI SẢN MÃ HÓA",
+     "dong": [
+      [
+       "TỪ 1.000 USD",
+       96,
+       "vang"
+      ],
+      [
+       "TRONG MỘT NGÀY",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "VTV 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "CHƯA CÓ VÍ",
+    "loi": "Áp dụng khi khách chưa có tài khoản, ví tài sản mã hóa, hoặc có nhưng 6 tháng liên tục không giao dịch.",
+    "loi_doc": "Áp dụng khi khách chưa có tài khoản, ví tài sản mã hóa, hoặc có nhưng sáu tháng liên tục không giao dịch.",
+    "anh": [
+     "smartphone crypto wallet app||smartphone"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "PHẢI NHẬN BIẾT KHÁCH HÀNG KHI",
+     "dong": [
+      [
+       "CHƯA CÓ VÍ",
+       64,
+       "vang"
+      ],
+      [
+       "HOẶC 6 THÁNG",
+       56,
+       "trang"
+      ],
+      [
+       "KHÔNG GIAO DỊCH",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "VTV 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "CHỐNG RỬA TIỀN",
+    "loi": "Đây là nghị định sửa đổi về phòng, chống rửa tiền. Tiền số giờ được soi như tiền gửi ngân hàng.",
+    "loi_doc": "Đây là nghị định sửa đổi về phòng, chống rửa tiền. Tiền số giờ được soi như tiền gửi ngân hàng.",
+    "anh": [
+     "bank security vault||bank"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "MỤC ĐÍCH",
+     "dong": [
+      [
+       "PHÒNG, CHỐNG",
+       64,
+       "trang"
+      ],
+      [
+       "RỬA TIỀN",
+       90,
+       "vang"
+      ]
+     ],
+     "nguon": "VTV 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "CHỌN SÀN PHÁP LÝ RÕ",
+    "loi": "Dù tiền số hay cổ phiếu, chọn nơi giao dịch có pháp lý rõ ràng, tài khoản đứng tên mình.",
+    "loi_doc": "Dù tiền số hay cổ phiếu, chọn nơi giao dịch có pháp lý rõ ràng, tài khoản đứng tên mình.",
+    "anh": [
+     "stock market board||stock exchange"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "NHỚ",
+     "dong": [
+      [
+       "PHÁP LÝ RÕ",
+       80,
+       "vang"
+      ],
+      [
+       "TÀI KHOẢN ĐỨNG TÊN MÌNH",
+       48,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP0212TQODI",
+  "tieu_de": "Từ 1/12/2026 Trung Quốc bỏ ngưỡng 300 triệu USD, mọi khoản đầu tư ra nước ngoài phải báo trước 10 ngày làm việc: dòng vốn vào Việt Nam có chậm lại???",
+  "hook": [
+   "BỎ NGƯỠNG 300TR ĐÔ",
+   "VỐN TQ BỊ SIẾT?"
+  ],
+  "nhan": "TIN NÓNG · 1/12/2026",
+  "short_caption": "Theo Vietstock 1/12/2026, quy định của NDRC hiệu lực từ 1/12/2026 bỏ ngưỡng 300 triệu USD, doanh nghiệp Trung Quốc phải báo cáo mọi khoản đầu tư ra nước ngoài ít nhất 10 ngày làm việc trước; ODI năm 2025 đạt kỷ lục 174,4 tỷ USD.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ẢNH HƯỞNG VIỆT NAM?",
+   "loi": "Trung Quốc siết vốn ra ngoài, anh chị A: Việt Nam có ảnh hưởng, hay B: không đáng kể?",
+   "loi_doc": "Trung Quốc siết vốn ra ngoài, anh chị A: Việt Nam có ảnh hưởng, hay B: không đáng kể?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ẢNH HƯỞNG VIỆT NAM?",
+    "dong": [
+     [
+      "A: CÓ ẢNH HƯỞNG",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: KHÔNG ĐÁNG KỂ",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "BỎ NGƯỠNG 300 TRIỆU",
+    "loi": "Từ ngày 1/12/2026, doanh nghiệp Trung Quốc đầu tư ra nước ngoài, dù nhỏ hay lớn, đều phải báo cáo. Ngưỡng 300 triệu đô trước đây bị bỏ.",
+    "loi_doc": "Từ ngày một tháng mười hai năm hai nghìn không trăm hai mươi sáu, doanh nghiệp Trung Quốc đầu tư ra nước ngoài, dù nhỏ hay lớn, đều phải báo cáo. Ngưỡng ba trăm triệu đô trước đây bị bỏ.",
+    "anh": [
+     "container port cranes||container terminal"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "TỪ 1/12/2026",
+     "dong": [
+      [
+       "BỎ NGƯỠNG",
+       64,
+       "trang"
+      ],
+      [
+       "300 TRIỆU USD",
+       90,
+       "vang"
+      ]
+     ],
+     "nguon": "Vietstock 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "BÁO TRƯỚC 10 NGÀY",
+    "loi": "Phải báo trước ít nhất 10 ngày làm việc, cơ quan chức năng xem xét trong khoảng 20 ngày làm việc, có thể kéo dài.",
+    "loi_doc": "Phải báo trước ít nhất mười ngày làm việc, cơ quan chức năng xem xét trong khoảng hai mươi ngày làm việc, có thể kéo dài.",
+    "anh": [
+     "office documents approval stamp||documents"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "THỦ TỤC MỚI",
+     "dong": [
+      [
+       "BÁO TRƯỚC 10 NGÀY",
+       64,
+       "vang"
+      ],
+      [
+       "XEM XÉT 20 NGÀY",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "Vietstock 1/12/2026"
+    }
+   },
+   {
+    "chu_to": "174,4 TỶ ĐÔ",
+    "loi": "Năm 2025, đầu tư ra nước ngoài của Trung Quốc đạt kỷ lục 174,4 tỷ đô. 8 tháng đầu 2026 đã 113,4 tỷ đô.",
+    "loi_doc": "Năm hai nghìn không trăm hai mươi lăm, đầu tư ra nước ngoài của Trung Quốc đạt kỷ lục một trăm bảy mươi tư phẩy bốn tỷ đô. Tám tháng đầu hai nghìn không trăm hai mươi sáu đã một trăm mười ba phẩy bốn tỷ đô.",
+    "anh": [
+     "container ship sea||container ship"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "ĐẦU TƯ RA NƯỚC NGOÀI · TỶ USD",
+     "nguon": "Vietstock 1/12/2026",
+     "hang": [
+      [
+       "8 THÁNG 2026",
+       113.4
+      ],
+      [
+       "NĂM 2025",
+       174.4
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 200
+    }
+   },
+   {
+    "chu_to": "NHÌN KHU CÔNG NGHIỆP",
+    "loi": "Vốn Trung Quốc là khách lớn của khu công nghiệp Việt Nam. Cổ phiếu khu công nghiệp sẽ chịu tác động ra sao, cần theo dõi số liệu thật.",
+    "loi_doc": "Vốn Trung Quốc là khách lớn của khu công nghiệp Việt Nam. Cổ phiếu khu công nghiệp sẽ chịu tác động ra sao, cần theo dõi số liệu thật.",
+    "anh": [
+     "industrial park factory aerial||industrial park"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "THEO DÕI",
+     "dong": [
+      [
+       "CỔ PHIẾU",
+       64,
+       "trang"
+      ],
+      [
+       "KHU CÔNG NGHIỆP",
+       80,
+       "vang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ }
+]
