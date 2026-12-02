@@ -8887,6 +8887,33 @@ try{(function(){
    h+='<div class="prc prt" style="--c:'+col+'"><div class="tb">'+(d?D.badge(d,1):q.n)+'</div><div class="tx"><small style="min-height:0;font-size:11.5px">+'+q.v+'% '+SN[q.s][EN()?1:0]+q.ex.map(([k,v])=>' · +'+v+'% '+SN[k][EN()?1:0]).join('')+'<br><span style="color:#ffd77a">'+t('Treo trên đầu — mọi người đều thấy','Shown above your head to everyone')+(q.lock?' · ◇ '+t('mua được bằng Ngọc Khóa (xem QC)','bound jade OK (ads)'):'')+(q.shopOnly?' · <b style="color:#ff9aff">'+t('chỉ bán ở đây','only sold here')+'</b>':'')+'</span></small></div><button data-x="shp" data-k="pbuy:'+q.id+'"'+(mine?' disabled':'')+'>'+(mine?t('Đã có ✓','Owned ✓'):(q.lock?'◇/':'')+'◆ '+fm(q.c))+'</button></div>'});
   return h+'</div></div>'};
 })()}catch(e){console.warn('prem',e)}
+/* ===== TỰ CHẠY NHIỆM VỤ v2 (2/12): (1) ngoài thành → ngoài thành mà đường thẳng cắt qua thành thì đi qua 2 cổng (trước đâm thẳng vào tường thành); (2) kẹt tường quá 2,5 giây thì tự tính lại đường, kẹt lâu thì lách sang bên; (3) chạm nhiệm vụ mới thì xóa đích cũ của hệ tự làm nhiệm vụ (trước chạy về chỗ cũ) ===== */
+try{(function(){
+ const C=CITY;
+ const cross=(ax,az,bx,bz)=>{const m=C+4;for(let k=0;k<=24;k++){const t=k/24,x=ax+(bx-ax)*t,z=az+(bz-az)*t;if(Math.abs(x)<m&&Math.abs(z)<m)return true}return false};
+ const near=(x,z)=>GATES.reduce((a,b)=>Math.hypot(b[0]-x,b[1]-z)<Math.hypot(a[0]-x,a[1]-z)?b:a);
+ const _rt=routeTo;routeTo=function(hp,tx,tz){const R=_rt.apply(this,arguments);try{
+   if(!inCity(hp)&&!inCity({x:tx,z:tz})&&cross(hp.x,hp.z,tx,tz)){const g1=near(hp.x,hp.z),g2=near(tx,tz);if(g1===g2)return R;
+    const mid=navPath(g1[2],g1[3],g2[2],g2[3])||[];const out=[[g1[0],g1[1]],[g1[2],g1[3]]].concat(mid,[[g2[2],g2[3]],[g2[0],g2[1]],[tx,tz]]);
+    /* góc thành: đi vòng ngoài nếu ngắn hơn */
+    const sx=Math.sign(hp.x+tx)||1,sz=Math.sign(hp.z+tz)||1,cn=[sx*(C+14),sz*(C+14)];
+    if(!cross(hp.x,hp.z,cn[0],cn[1])&&!cross(cn[0],cn[1],tx,tz)){const l1=Math.hypot(cn[0]-hp.x,cn[1]-hp.z)+Math.hypot(tx-cn[0],tz-cn[1]);let l2=0,px=hp.x,pz=hp.z;out.forEach(p=>{l2+=Math.hypot(p[0]-px,p[1]-pz);px=p[0];pz=p[1]});if(l1<l2)return [cn,[tx,tz]]}
+    return out}}catch(e){}return R};
+ /* kẹt tường */
+ let lx=0,lz=0,lt=performance.now(),tries=0,last=null;
+ setInterval(()=>{try{if(creating||!hero||hero.dead)return;const r=P.route;const hp=heroPos();
+  if(!r||!r.length){tries=0;last=null;lx=hp.x;lz=hp.z;lt=performance.now();return}
+  const end=r[r.length-1];if(last!==end){last=end;tries=0;lx=hp.x;lz=hp.z;lt=performance.now();return}
+  if(Math.hypot(hp.x-lx,hp.z-lz)>1.5){lx=hp.x;lz=hp.z;lt=performance.now();return}
+  if(performance.now()-lt<2500)return;lt=performance.now();tries++;
+  const nr=routeTo(hp,end[0],end[1]);
+  if(tries>=2){const a=Math.atan2(r[0][0]-hp.x,r[0][1]-hp.z)+(tries%2?1.57:-1.57);nr.unshift([hp.x+Math.sin(a)*4,hp.z+Math.cos(a)*4])}
+  if(tries>6){P.route=null;chat('Không tìm được đường — thử chạm lại nhiệm vụ.','s');tries=0;return}
+  P.route=nr;last=nr[nr.length-1]}catch(e){}},500);
+ /* chạm dòng nhiệm vụ/ hướng dẫn = lệnh mới → bỏ đích cũ */
+ document.addEventListener('pointerdown',e=>{try{const t=e.target&&e.target.closest&&e.target.closest('#gd,#quest');if(!t)return;const A=window.__aq;if(A){A.dst=null;A.cb=null;if(e.target.closest('#gd'))A.on=null}}catch(er){}},true);
+ window.__nav2={cross,routeTo:(a,b,c)=>routeTo(a,b,c)};
+})()}catch(e){console.warn('nav2',e)}
 window.__wp={renderer,T,WEAPONS,fabaoModel,TIERS,FBE,RT,VB:()=>VB,hero:()=>hero,TD:{tdKiem,tdXuan,tdBang,tdAn,swordRain,phoenix,tornado,maVortex,dQi:()=>dragonE('qi'),dTh:()=>dragonE('thunder'),dFi:()=>dragonE('fire'),dBl:()=>dragonE('blood'),vortex:()=>{const T0=performance.now();maVortex();return performance.now()-T0},ice:()=>{const t=TU.tong,r=TU.realm,l=TU.learned;TU.tong='thuy';TU.realm=4;TU.learned=['Huyền Băng Trảm','Băng Phong Vạn Lý'];hero.mp=100;P.cds[1]=0;try{_useSkill(1+'')}finally{TU.tong=t;TU.realm=r;TU.learned=l}}},TU:()=>TU};setTimeout(()=>{if(typeof TKACCT!=='undefined')TKACCT.boot()},0);
 window.__demo={closeInv:()=>closeInv(),castAt:(id,x,z)=>{const h=heroPos(),o=h.clone(),f=hero.face;h.x=x;h.z=z;hero.face=Math.random()*6.28;try{castCP(id,true)}catch(e){}h.copy(o);hero.face=f},BF,bfJoin,bfBuild,allEnts:()=>ents,ICL:()=>ICL,equipWeapon:(a,b)=>equipWeapon(a,b),wearBest,equip:i=>{equip.silent=1;try{equip(i)}finally{equip.silent=0}},heroPos,TRIB:()=>TRIB,addCorpse,deathDrop,ents:()=>ents,foe:e=>foe(e),castCP,CP,mkBook,learnBook,P2P,NET,itemCard,optHTML,onHunt,rankTick,RANK,WFALL,castFX,VILLC:()=>window.__vc,tribGo,tribReady,needXp,bankPanel,CG,titles,leaveBC,zoneStream,ZPOP,GANGS,PARTY,ptInvite,hit,NET,netUpd,CORPSE,goInt,toggleFly,updFabao,GARR,WFIX,spawnMon,EV,EVT,npcAct,openInv,SQUADS:()=>SQUADS,CIT:()=>CIT,MUS,PK,togglePK,callReinf,maAct,gainXp,realmText,updPK,INV,BC,mkItem,dropItem,enterBC,TU,refreshTL,bloom:()=>bloom,LOOK,buildAvatar,setSW:(a,b,c)=>{hero.vw&&hero.vw.rotation.set(a,b,c)},hero,P,useSkill,ents,setView:(y,p,d)=>{yaw=y;pitch=p;dist=d}};
 }
