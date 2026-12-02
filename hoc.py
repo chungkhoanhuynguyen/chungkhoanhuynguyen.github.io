@@ -4,6 +4,9 @@ import json, os, html, datetime
 B = "https://chungkhoanhuynguyen.com"
 YT = "https://www.youtube.com/@chungkhoanhuynguyen"
 ROOT = os.path.dirname(os.path.abspath(__file__))
+import re as _rw
+def _wp(h):  # E5: dùng ảnh .webp (nhẹ ~45%) khi đã có tệp cạnh .jpg (_kiem/webp.py tạo)
+    return _rw.sub(r'(<img\b[^>]*?\bsrc=")(/img/[^"]+?)\.jpg"', lambda m: m.group(1) + m.group(2) + ('.webp"' if os.path.exists(os.path.join(ROOT, m.group(2)[1:] + '.webp')) else '.jpg"'), h)
 V = json.load(open(os.path.join(ROOT, "_hoc/videos.json"), encoding="utf-8"))
 now = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(hours=7)
 def live(v):
@@ -160,7 +163,7 @@ for v in R:
         p.append('<div class="src">' + (f"<b>Nguồn số liệu:</b> {e(v['src'])}<br>" if v["src"] else "") + (f"<b>Ảnh trong video:</b> {e(v['img'])}" if v["img"] else "") + "</div>")
     p.append("</article></main>" + FOOT)
     fn = f"hoc/{v['slug']}.html"; keep.add(fn)
-    open(os.path.join(ROOT, fn), "w", encoding="utf-8").write("\n".join(p))
+    open(os.path.join(ROOT, fn), "w", encoding="utf-8").write(_wp("\n".join(p)))
 
 def anh(v):
     return f"/img/yt/{v['k']}.jpg" if os.path.exists(os.path.join(ROOT, 'img/yt', v['k'] + '.jpg')) else f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg"
@@ -185,7 +188,7 @@ for sn in _SO + sorted({v["series"] for v in R} - set(_SO)):
     p.append(f"<h2>{e(sn)}</h2><div class=\"grid\">" + "".join(
         f'<a class="card" href="/hoc/{v["slug"]}.html"><img src="{anh(v)}" alt="{e(v["h1"])}" width="480" height="270" loading="lazy"><span>{e(v["h1"])}</span></a>' for v in L) + "</div>")
 p.append(f'<div class="cta"><a class="btn b1" href="{YT}?sub_confirmation=1" rel="noopener">Đăng ký kênh để không lỡ bài mới</a></div></main>' + FOOT)
-open(os.path.join(ROOT, "hoc/index.html"), "w", encoding="utf-8").write("\n".join(p))
+open(os.path.join(ROOT, "hoc/index.html"), "w", encoding="utf-8").write(_wp("\n".join(p)))
 
 # Xóa trang không còn trong danh sách (đổi slug)
 for f in os.listdir(os.path.join(ROOT, "hoc")):
@@ -237,7 +240,7 @@ for x in F:
     _tr = os.path.join(ROOT, "_f0/trang/%s.html" % x["slug"])
     if os.path.exists(_tr):
         fn = FP(x)[1:]; fkeep.add(fn)
-        open(os.path.join(ROOT, fn), "w", encoding="utf-8").write(open(_tr, encoding="utf-8").read())
+        open(os.path.join(ROOT, fn), "w", encoding="utf-8").write(_wp(open(_tr, encoding="utf-8").read()))
         continue
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "BreadcrumbList", "itemListElement": [
@@ -287,7 +290,7 @@ for x in F:
     p.append(f'<div class="cta"><a class="btn b1" href="/mo-tai-khoan-chung-khoan.html">Mở tài khoản chứng khoán</a><a class="btn b2" href="https://zalo.me/0365188286" rel="noopener">Tư vấn 1:1 qua Zalo</a><a class="btn b2" href="https://zalo.me/g/jbnbiq994" rel="noopener">Nhóm Zalo hỏi đáp</a><a class="btn b2" href="{YT}?sub_confirmation=1" rel="noopener">Kênh YouTube</a></div>')
     p.append("</article></main>" + FOOT)
     fn = FP(x)[1:]; fkeep.add(fn)
-    open(os.path.join(ROOT, fn), "w", encoding="utf-8").write("\n".join(p))
+    open(os.path.join(ROOT, fn), "w", encoding="utf-8").write(_wp("\n".join(p)))
 HNAV = '<nav class="toc"><b>Chủ đề</b><ol>' + "".join(f'<li><a href="{HP(g)}">{GN[g]}</a></li>' for g in GN) + '<li><a href="/f0/tu-dien-thuat-ngu-chung-khoan.html">Từ điển thuật ngữ A–Z</a></li><li><a href="/chu-de/">Chủ đề: vàng, lãi suất, nhà đất, tin nóng</a></li></ol></nav>'
 for g in GN:
     L = [x for x in FV if x.get("grp", 1) == g]
@@ -306,7 +309,7 @@ for g in GN:
          '<ol class="f0l">' + "".join(f'<li><a href="{FP(x)}"><b>{e(x["title"])}</b></a><br><small>{e(x["desc"])}</small></li>' for x in L) + '</ol>',
          HNAV, '<div class="cta"><a class="btn b1" href="/f0/">Xem toàn bộ lộ trình</a><a class="btn b2" href="https://zalo.me/0365188286" rel="noopener">Tư vấn 1:1 qua Zalo</a></div></main>' + FOOT]
     fn = HP(g)[1:]; fkeep.add(fn)
-    open(os.path.join(ROOT, fn), "w", encoding="utf-8").write("\n".join(p))
+    open(os.path.join(ROOT, fn), "w", encoding="utf-8").write(_wp("\n".join(p)))
 _TD = json.load(open(os.path.join(ROOT, "_f0/tu_dien.json"), encoding="utf-8"))
 _TD = sorted([t for t in _TD if not t[2] or t[2] in FM], key=lambda t: t[0].lower())
 url = B + "/f0/tu-dien-thuat-ngu-chung-khoan.html"
@@ -326,7 +329,7 @@ for i, c in enumerate(_L):
     p.append(f'<h2 id="k{i}">{c}</h2><ul>' + "".join(f'<li><b>{e(t[0])}</b>: {e(t[1])}' + (f' <a href="/f0/{t[2]}.html">Xem chi tiết</a>' if t[2] else "") + "</li>" for t in _TD if t[0][0].upper() == c) + "</ul>")
 p.append(HNAV + '<div class="cta"><a class="btn b1" href="/f0/">Lộ trình cẩm nang F0</a></div></main>' + FOOT)
 fkeep.add("f0/tu-dien-thuat-ngu-chung-khoan.html")
-open(os.path.join(ROOT, "f0/tu-dien-thuat-ngu-chung-khoan.html"), "w", encoding="utf-8").write("\n".join(p))
+open(os.path.join(ROOT, "f0/tu-dien-thuat-ngu-chung-khoan.html"), "w", encoding="utf-8").write(_wp("\n".join(p)))
 url = B + "/f0/"
 ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Cẩm nang chứng khoán cho người mới (F0)", "url": url, "inLanguage": "vi",
       "hasPart": [{"@type": "Article", "headline": x["title"][:110], "url": B + FP(x)} for x in FV]}
@@ -340,7 +343,7 @@ p = [head("Chứng khoán cho người mới bắt đầu: cẩm nang F0 từ A 
      '<nav class="toc"><b>Lộ trình</b><ol>' + "".join(f'<li><a href="#b{g}">Bước {g}: {GN[g]}</a> <small>({sum(1 for x in FV if x.get("grp", 1) == g)} bài)</small></li>' for g in GN if any(x.get("grp", 1) == g for x in FV)) + '</ol></nav>' +
      HNAV + "".join(f'<section class="gp" id="b{g}"><h2><a href="{HP(g)}" style="color:inherit;text-decoration:none">Bước {g}: {GN[g]}</a></h2><p>{GD[g]}</p><ol class="f0l">' + "".join(f'<li><a href="{FP(x)}"><b>{e(x["title"])}</b></a><br><small>{e(x["desc"])}</small></li>' for x in FV if x.get("grp", 1) == g) + f'</ol><a class="gp-all" href="{HP(g)}">Xem đủ {sum(1 for x in FV if x.get("grp", 1) == g)} bài Bước {g} →</a></section>' for g in GN if any(x.get("grp", 1) == g for x in FV)),
      f'<div class="cta"><a class="btn b1" href="/hoc/">Thư viện bài học có video</a><a class="btn b2" href="{YT}?sub_confirmation=1" rel="noopener">Kênh YouTube</a></div></main>' + FOOT]
-open(os.path.join(ROOT, "f0/index.html"), "w", encoding="utf-8").write("\n".join(p))
+open(os.path.join(ROOT, "f0/index.html"), "w", encoding="utf-8").write(_wp("\n".join(p)))
 for f in os.listdir(os.path.join(ROOT, "f0")):
     if f != "index.html" and "f0/" + f not in fkeep: os.remove(os.path.join(ROOT, "f0", f))
 
@@ -369,7 +372,7 @@ for k, ten, tl, gt, rx, tools in CD:
     if LV: p.append("<h2>Bài có video</h2><div class=\"grid\">" + "".join(f'<a class="card" href="/hoc/{v["slug"]}.html"><img src="{anh(v)}" alt="{e(v["h1"])}" width="480" height="270" loading="lazy"><span>{e(v["h1"])}</span></a>' for v in LV) + "</div>")
     p += [CDNAV, '<div class="cta"><a class="btn b1" href="https://zalo.me/0365188286" rel="noopener">Hỏi Huy Nguyễn qua Zalo</a><a class="btn b2" href="/f0/">Cẩm nang F0</a><a class="btn b2" href="/hoc/">Thư viện bài học</a></div></main>' + FOOT]
     fn = f"chu-de/{k}.html"; ckeep.add(fn); CDU.append((url, ten, len(LF) + len(LV), gt))
-    open(os.path.join(ROOT, fn), "w", encoding="utf-8").write("\n".join(p))
+    open(os.path.join(ROOT, fn), "w", encoding="utf-8").write(_wp("\n".join(p)))
 url = B + "/chu-de/"
 ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Chủ đề tài chính cá nhân và chứng khoán", "url": url, "inLanguage": "vi",
       "hasPart": [{"@type": "CollectionPage", "name": n, "url": u} for u, n, _, _ in CDU]}
@@ -377,7 +380,7 @@ p = [head("Chủ đề: vàng, lãi suất, nhà đất, tin nóng tiền túi |
      '<div class="bc"><a href="/">Trang chủ</a> › Chủ đề</div><h1>Đọc theo chủ đề</h1><p>Chọn chủ đề anh chị đang quan tâm. Mỗi trang gom bài cẩm nang, bài có video và công cụ tính miễn phí.</p><ol class="f0l">']
 p.append("".join(f'<li><a href="{u}"><b>{e(n)}</b></a> <small>({c} bài)</small><br><small>{e(g)}</small></li>' for u, n, c, g in CDU) + "".join(f'<li><a href="{HP(g)}"><b>{t}</b></a><br><small>{e(HI[g])}</small></li>' for g, t in ((3, "Đọc báo cáo tài chính"), (1, "F0 nhập môn"))) + "</ol>")
 p.append('<div class="cta"><a class="btn b1" href="/f0/">Cẩm nang F0</a><a class="btn b2" href="/hoc/">Thư viện bài học</a></div></main>' + FOOT)
-ckeep.add("chu-de/index.html"); open(os.path.join(ROOT, "chu-de/index.html"), "w", encoding="utf-8").write("\n".join(p))
+ckeep.add("chu-de/index.html"); open(os.path.join(ROOT, "chu-de/index.html"), "w", encoding="utf-8").write(_wp("\n".join(p)))
 for f in os.listdir(os.path.join(ROOT, "chu-de")):
     if "chu-de/" + f not in ckeep: os.remove(os.path.join(ROOT, "chu-de", f))
 
@@ -402,4 +405,4 @@ if "<!--VIDEO_MOI-->" in _s:
             '<div class="wrap"><h2>Video mới nhất</h2><p class="sub">Mỗi video kèm bài viết, số liệu có nguồn. Tự cập nhật mỗi ngày.</p>'
             f'<div class="vm-g">{_c}</div><p class="sub" style="margin-top:10px"><a href="/hoc/">Xem toàn bộ thư viện bài học »</a></p></div></section><!--/VIDEO_MOI-->')
     _s = _re.sub(r"<!--VIDEO_MOI-->.*?<!--/VIDEO_MOI-->", lambda m: _blk, _s, flags=_re.S)
-    open(_ip, "w", encoding="utf-8").write(_s)
+    open(_ip, "w", encoding="utf-8").write(_wp(_s))
