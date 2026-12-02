@@ -313,8 +313,8 @@ def main():
     lo, key = sys.argv[1], sys.argv[2]; QD = os.path.join(HERE, "queue", lo)
     OUT = os.path.join(HERE, "out"); os.makedirs(OUT, exist_ok=True); WORK = "/tmp/reel_" + key; os.makedirs(WORK, exist_ok=True)
     R = next(r for r in json.load(open(os.path.join(QD, "reel.json"), encoding="utf-8")) if r["key"] == key)
-    if R.get("kieu") == "meme":   # Studio 26/11: Short "MEME ĐỐI LẬP" (chia đôi, clip thật, không lời đọc) – kiểu cũ không đổi
-        import meme; return meme.lam(R, QD, OUT, WORK, key)
+    if R.get("kieu") == "meme" or lo.endswith("_reel_meme"):   # QL1 2/12 (ql1_giao_viec_0212): MEME BỊ CẤM (PPC v46) – vi phạm lần 3 → chặn bằng code
+        sys.exit("LỖI: kiểu MEME đã bị cấm (PPC Sáng tạo v46, QL1 2/12) – %s/%s không dựng. Làm reel kể chuyện the_so/dieu_tra." % (lo, key))
     DT = R.get("kieu") == "dieu_tra"   # Studio 26/11: kiểu ĐIỀU TRA (nền video thật, bản gốc, bản đồ) – chỉ thay khung hình, kiểu cũ không đổi
     if DT: import dieu_tra
     KH = dieu_tra.khung if DT else khung

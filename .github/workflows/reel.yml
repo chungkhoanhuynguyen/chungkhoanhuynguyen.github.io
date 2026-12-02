@@ -31,11 +31,16 @@ jobs:
               ds = [p.split("/")[2] for p in ch if p.startswith("_video/queue/") and p.endswith("reel.json")]
               b = ds[-1] if ds else ""
           ks = [r["key"] for r in json.load(open(f"_video/queue/{b}/reel.json", encoding="utf-8"))] if b else []
+          # QL1 2/12: MEME BỊ CẤM – lô *_reel_meme hoặc key kieu=meme thì bỏ, không dựng
+          if b.endswith("_reel_meme"): print("LỖI: lô meme bị cấm (PPC v46)", b); ks = []
+          else:
+              bo = [r["key"] for r in json.load(open(f"_video/queue/{b}/reel.json", encoding="utf-8")) if r.get("kieu") == "meme"] if b else []
+              if bo: print("LỖI: bỏ key meme bị cấm", bo); ks = [k for k in ks if k not in bo]
           open(os.environ["GITHUB_OUTPUT"], "a").write(f"batch={b}\nkeys={json.dumps(ks)}\n"); print(b, ks)
           PY
   render:
     needs: plan
-    if: needs.plan.outputs.batch != ''
+    if: needs.plan.outputs.batch != '' && needs.plan.outputs.keys != '[]'
     runs-on: ubuntu-latest
     timeout-minutes: 40
     strategy:
