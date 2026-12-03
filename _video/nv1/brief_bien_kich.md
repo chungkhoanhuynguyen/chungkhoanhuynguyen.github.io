@@ -1,0 +1,33 @@
+# BRIEF BIÊN KỊCH VIDEO DÀI KÊNH CHÍNH – Chứng Khoán Huy Nguyễn (NV1 4/12/2026 03:50)
+
+Bạn là biên kịch + nhà nghiên cứu số liệu. Viết 1 kịch bản video dài kể chuyện cho kênh YouTube chính, dưới dạng script Python giống hệt mẫu.
+Repo đã clone sẵn ở /tmp/cw (KHÔNG git add/commit/push/pull – NV1 sẽ đẩy). Chỉ tạo/sửa ĐÚNG 1 file script `_video/nv1/<ten>.py` của bạn; script tự ghi lô `_video/queue/<LÔ>/`.
+
+## Mẫu bắt buộc đọc trước khi viết
+- `_video/nv1/ql_thuong_tet.py` (mẫu chính: cấu trúc S, hàm D3 cho cảnh 3D, noti/giay/chat/call/bignum/cards/bars/checklist, MT mô tả + nguồn, META, cuối file chạy _kiem_chung.py). Sao chép khung, đổi LO, KEY, nội dung.
+- `_video/nv1/ql_margin_sap.py`, `_video/nv1/ql_tien_mat.py` (mẫu thứ 2, 3).
+- Chạy: `cd /tmp/cw && CW=/tmp/cw python3 _video/nv1/<ten>.py` → in số chữ, số cảnh, badge, lỗi kiem_loi/kiem_goi/XUNG_HO/CAP DAI… Phải SẠCH (dòng 'câu cụt' bỏ qua). `SO=1` in mọi câu có số sau chuyển phụ đề – đọc hết, câu nào ra số sai (vd "2000 tám", "6.000.001", "9.000.000 tỷ") thì sửa lời. `KB=/tmp/cw_brief/<KEY>_kb.txt` xuất kịch bản cho người chấm.
+
+## Công thức (anh Huy 27/11 – hướng "vĩ mô CHẠM TÚI TIỀN")
+- 1.700–1.800 chữ (lib.dem) ≈ 7,5–8 phút. Dưới 1.450 là chưa đạt.
+- Tiêu đề ≤60 ký tự, mở bằng cụm nóng/2 CON SỐ THẬT đối lập, kết câu hỏi; không mở bằng mã CK; không "bạn".
+- Bìa: bia_hook A/B/C mỗi dòng ≤14 ký tự, badge ≤22 ký tự, không lặp tiêu đề; một bìa 2 con số đối nhau; số trên bìa là số THẬT. bia_anh = skyline. reel_hook 'DÒNG 1|DÒNG 2???'.
+- Mở bằng cảnh đắt nhất + cú lật trong 30s; mỗi 60–90s một móc mới; nhân vật hư cấu đời thường + số thật; ≥30% lời ở cảnh 3D (hàm D3), ≥1/3 cảnh điện thoại/giấy tờ (noti/chat/call/giay).
+- Khuôn manh mối: cảnh 3 checklist "NHỚ GIÚP EM 3 CHI TIẾT NÀY" (3 chi tiết đời thường có thật trong truyện); GIỮA PHIM KHÔNG giải sớm (cả lời nhân vật và chữ trên màn); chương "Huy Nguyễn ghép ba chi tiết" trả đúng thứ tự 1-2-3, mỗi chi tiết 1 số có nguồn.
+- Có 1 cảnh "lần trước" (lịch sử VN hoặc nước khác, SỐ CÓ NGUỒN) + checklist "giống 2, khác 2" (điểm khác phải thật khác) + cards "3 con đường" + PHÉP THỬ 5 phút A/B/C (mốc tự soi) + 3 điều nên theo dõi + tin nhắn cuối. Kết câu hỏi mở đúng phép thử. CHI_CTA_CUOI=True (engine tự thêm cảnh Zalo/web).
+- ĐỘ DỄ HIỂU (người 45 tuổi chưa từng đầu tư, chỉ gửi tiết kiệm): mỗi thuật ngữ giải thích 1 câu đời thường; mỗi cảnh 1 ý, đọc tối đa 1–2 số; số lớn quy đổi ra thứ dễ hình dung (mỗi người bao nhiêu, mấy tháng lương); sau đoạn số có câu "điều này nghĩa là gì với túi tiền anh chị".
+- Xưng "em", gọi "anh chị". Trung lập: không hô mua/bán, không dự đoán giá, không "môi giới"/"MBS", không logo/tên ngân hàng hay doanh nghiệp thật ở cảnh tiêu cực, vụ án chỉ tên tổ chức không tên bị can, ý kiến cơ quan chỉ chức danh.
+
+## Số liệu (QUAN TRỌNG NHẤT)
+- Mọi con số phải mở được trang gốc bằng WebSearch/WebFetch (báo chính thống, cơ quan nhà nước), ghi tên báo + NGÀY cho từng số trong MT (mô tả) và comment đầu script. Không bịa, không dùng số chỉ thấy ở tiêu đề tin liên quan mà chưa mở bài.
+- Số tự tính: ghi cách tính (comment + MT, "em tự tính"). Tự tính lại bằng python.
+- Hôm nay 4/12/2026; video đăng ngày ghi trong đề. Mốc thời gian trong truyện KHÔNG được sau ngày đăng, không đọc tin chưa ra.
+- Lỗi reviewer độc lập hay bắt (tránh trước): so 2 cách đo khác nhau; "lớn nhất/thấp nhất" sai khi còn nhóm khác; nối 2 tin liền nhau thành nhân quả khi nguồn không nói; ghép số khác kỳ/khác nguồn; phép tính giả định mâu thuẫn hành động nhân vật; luật đã thông qua ≠ đang hiệu lực; dùng bình quân nói về "người quanh bình quân".
+
+## Luật lời đọc → phụ đề (engine so_chu chuyển chữ→số)
+- Viết số bằng CHỮ trong 'say'. Không "X phần trăm một năm"; không nói tắt "một tỷ hai", "bốn triệu bảy" (nói đủ "một tỷ hai trăm triệu"); không "X triệu tỷ" (nói "X nghìn nghìn tỷ" cũng cấm – đổi cách diễn đạt/tỷ lệ); không "một phần …" (trừ "phẩy một phần trăm"); không "không" ngay sau số/đơn vị; số lẻ 2 chữ số sau dấu phẩy nói làm tròn ("gần ba phẩy năm"), số đủ để trên thẻ; số "một trăm lẻ X", "sáu trăm lẻ tám" dễ nghe nhầm → nói tròn ("hơn sáu trăm triệu"); không mở câu bằng "Mỗi năm,"; "X triệu mỗi tháng"; năm viết "năm hai nghìn không trăm hai mươi hai". Lời nhân vật "mình + động từ" bị đổi thành "em" → kể gián tiếp.
+- Chữ trên màn (cap/cards/items): không "~", "→", "−"; cap ≤32 ký tự, cards ≤30, checklist ≤32 & ≤4 dòng, bars ≤3 thanh nhãn ≤16; ô nào cũng có số/chữ, không rỗng.
+- Ảnh 'anh': chỉ skyline ('ov:Ho Chi Minh City skyline night||Ho Chi Minh City skyline', 'ov:Hanoi skyline night||Hanoi skyline', 'ov:Ho Chi Minh City Stock Exchange', 'Bitexco Financial Tower'); CẤM 'World map', 'Blue Marble', 'banknotes', 'grocery store', 'candlestick chart', 'bank vault', 'man looking', 'stock exchange board'.
+
+## Nộp
+Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D, % điện thoại/giấy, tiêu đề, 3 bìa + badge, danh sách nguồn (báo + ngày), cách tính số tự tính, đường dẫn kb.txt, chỗ còn nghi ngờ. KHÔNG tự chấm điểm. NV1 sẽ mở người chấm độc lập rồi gửi lỗi lại cho bạn sửa.
