@@ -88,7 +88,7 @@ let TGO=0;function tangGo(n){if(TGO)return;TGO=1;const pl=P0(),me=pl.fac,inSlot=
   if(!up)toast(`↩ ${I.ic} Trở lại <b>${n>=24?'Tiên Giới':'Tầng '+n+' · '+I.n}</b> — lãnh thổ cũ vẫn còn nguyên (bạn giữ ${Math.round(held(12)*100)}%).`,'#c9b8ff',1);else toast(`${I.ic} ${n>=24?'<b>TIÊN GIỚI</b> HIỆN RA!':(first?'⚡ PHI THĂNG! 23 TẦNG TRỜI MỞ RA<br>':'')+`<b>TẦNG ${n} · ${I.n.toUpperCase()}</b>`}<br>${I.r} cai quản. ${I.rm}<br><small>${n<24?`Chiếm 2/3 thành để lên tầng ${n+1}. Phía trên chỉ toàn mây mù… chiếm 1/2 để dò thám.`:'Chiếm 2/3 Tiên Giới để đăng cơ ĐẠI ĐẾ.'}${G.tdone?` · ${G.tdone} tầng đã bình định nộp cống ${fmt(tribute())} vàng/ngày`:''}</small>`,'#d8c8ff',1);
   addLog(`${I.ic} ${up?'':'Trở lại '}${n>=24?'Tiên Giới':'Tầng '+n+' · '+I.n}.`,'#d8c8ff');SFX.fan();setTimeout(()=>SFX.war(),900)}catch(e){console.error(e)}
   L.remove();paused=pp;TGO=0;save()},60)}
-function tkGo(n){const I=TINFO(n);thienKiep(n==1?9:n>=24?9:6,n==1?'⚡ CỬU CỬU LÔI KIẾP ⚡':n>=24?'⚡ TIÊN KIẾP GIÁNG LÂM ⚡':`⚡ THIÊN KIẾP TẦNG ${n} ⚡`,n==1?'PHI THĂNG!':n>=24?'TIẾN NHẬP TIÊN GIỚI!':`LÊN ${I.n.toUpperCase()}!`,()=>tangGo(n),1)}
+function tkGo(n){ADS.mid();const I=TINFO(n);thienKiep(n==1?9:n>=24?9:6,n==1?'⚡ CỬU CỬU LÔI KIẾP ⚡':n>=24?'⚡ TIÊN KIẾP GIÁNG LÂM ⚡':`⚡ THIÊN KIẾP TẦNG ${n} ⚡`,n==1?'PHI THĂNG!':n>=24?'TIẾN NHẬP TIÊN GIỚI!':`LÊN ${I.n.toUpperCase()}!`,()=>tangGo(n),1)}
 const tribute=()=>(G&&G.tdone||0)*800*LKM();
 const canUp=()=>G.lk&&(!G.tang?[9,10,11].filter(c=>held(c)>=.67).length>=2:G.tang<24&&(G.tang<(G.tmax||0)||held(12)>=2/3));
 function askUp(){const n=(G.tang||0)+1,I=TINFO(n);G.askD=G.day;G.askN=n;SFX.fan();

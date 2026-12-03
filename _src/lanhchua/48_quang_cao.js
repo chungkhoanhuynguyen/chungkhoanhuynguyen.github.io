@@ -38,3 +38,5 @@ function adMenu(){if(!G||!G.L)return;const c=ADS.cd(),pl=P0(),cap=rank(pl)[1],ad
  b.push(['Đóng',close]);menu('📺 Xem quảng cáo nhận thưởng',`<p>Xem hết một quảng cáo ngắn để chọn 1 phần thưởng.${c?` <b>Chờ ${c} giây</b> cho lần tiếp theo.`:''}</p>`,b)}
 function adLost(lost){if(!ADS.ok||lost<20)return null;return [`📺 Xem quảng cáo: lấy lại ${fmt(Math.round(lost/2))} quân đã mất`,()=>{close();ADS.reward(ok=>{if(!ok){toast('📺 Chưa xem hết quảng cáo — chưa nhận thưởng','#f99');return}const pl=P0(),a=Math.round(lost/2);pl.t.inf+=Math.round(a*.6);pl.t.arc+=Math.round(a*.25);pl.t.cav+=a-Math.round(a*.6)-Math.round(a*.25);toast(`📺 ${fmt(a)} tàn quân quay về!`,'#9f9');hud();save()})}]}
 {const b=$('#zAd');if(b)b.onclick=()=>adMenu()}
+/* Nhắc quà quảng cáo: nút 📺 nhấp nháy khi hết thời gian chờ; 6 phút nhắc 1 lần bằng thông báo nhỏ */
+let ADNT=Date.now();setInterval(()=>{const b=$('#zAd');if(!b||!ADS.ok)return;b.classList.toggle('adready',!ADS.cd());if(G&&G.L&&mode=='map'&&!paused&&!ADS.cd()&&Date.now()-ADNT>360000){ADNT=Date.now();toast('📺 Quà miễn phí đã sẵn sàng — bấm 📺 để nhận vàng / quân','#ffe9a8')}},3000);

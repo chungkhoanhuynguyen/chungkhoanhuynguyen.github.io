@@ -67,7 +67,7 @@ function tpMenu(){const pl=P0(),bo=[],bl=[];for(const z of tpZones()){const all=
   if(dist(pl,s)<400)continue;const k=tpCost(s);(ss.length?bo:bl).push([`${z.n} ${txt} · 💰${fmt(k.g)} · ⏳${k.d} ngày`,()=>tpGo(s),G.gold<k.g])}
  const btn=[...bo,...bl];if(!btn.length)btn.push(['Chưa có châu lục nào khác để dịch chuyển',close,1]);btn.push(['Đóng',close]);
  menu('🌐 Dịch chuyển',`<p style="font-size:12.5px">Dịch chuyển tới mọi châu lục đã mở. Về thành của bạn thì rẻ hơn; tới châu lục chưa có thành (đổ bộ viễn chinh) tốn thêm 50% vàng và lâu hơn. Tốn vàng và ngày theo khoảng cách; trong lúc đi thời gian vẫn trôi.</p><p>💰 Vàng hiện có: <b>${fmt(G.gold)}</b></p>`,btn)}
-function tpGo(s){const pl=P0(),k=tpCost(s);if(G.gold<k.g)return;G.gold-=k.g;close();stopPl();for(let i=0;i<k.d;i++){newDay();G.dayT=0}
+function tpGo(s){setTimeout(()=>ADS.mid(),300);const pl=P0(),k=tpCost(s);if(G.gold<k.g)return;G.gold-=k.g;close();stopPl();for(let i=0;i<k.d;i++){newDay();G.dayT=0}
  pl.x=s.x+(s.land?0:rnd(-30,30));pl.y=s.y+(s.land?0:40);pl.tx=pl.x;pl.ty=pl.y;pl.safe=5;MC.follow=1;
  if(G.call)for(const g of myGens()){g.x=pl.x+rnd(-90,90);g.y=pl.y+rnd(-60,60);g.tx=g.x;g.ty=g.y;g.goS=g.goP=null}
  SFX.fan();if(s.land)pl.safe=8;toast(`🌐 Đã ${s.land?'đổ bộ tới':'dịch chuyển tới'} ${s.name} (${RACE[s.race].n}) — tốn ${fmt(k.g)} vàng, ${k.d} ngày`,'#9ff0ff');addLog(`Dịch chuyển tới ${s.name} (-${fmt(k.g)} vàng, ${k.d} ngày).`,'#9cf');save()}
