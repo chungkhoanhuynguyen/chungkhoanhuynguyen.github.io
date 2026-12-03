@@ -49,7 +49,7 @@ S = [
  dict(k='bignum', anh=HCM, cap=('TIỀN MẶT NHIỀU HƠN', 'CẢ DANH MỤC CỔ PHIẾU'), cols=CC,
       value=357, fmt='{:,.0f}', unit=' TỶ USD', top='QUY ĐỔI RA TIỀN VIỆT · EM TỰ TÍNH, TỶ GIÁ 25.790',
       sub='Khoảng 9,2 triệu tỷ đồng, 80% tiền gửi dân cư', col=V_,
-      say=("Quy đổi ra tiền Việt là hơn chín triệu tỷ đồng, bằng khoảng tám mươi phần trăm tiền gửi của dân cả nước, em tự tính. "
+      say=("Quy đổi ra tiền Việt, số tiền ấy bằng khoảng tám mươi phần trăm tiền gửi của dân cả nước, em tự tính. "
            "Một tập đoàn đầu tư bậc nhất lại cất nhiều tiền mặt đến vậy. Vì sao?")),
  D3('pk', ('hung', 'dienthoai', 'smile'), ('trang', 'noi', 'worried'), 'TỐI THỨ HAI 23/11 · PHÒNG KHÁCH', ('DỒN HẾT 300 TRIỆU', 'VÀO MỘT CHỖ'),
     ("Em, Huy Nguyễn, kể chuyện vợ chồng anh Nam. Nhân vật hư cấu, số liệu thật. Nam là kỹ sư, vợ là chị Thảo, con gái bốn tuổi. "

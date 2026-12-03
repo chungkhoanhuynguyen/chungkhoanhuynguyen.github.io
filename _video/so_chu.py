@@ -17,6 +17,8 @@ def _num(ws):
         elif w in ("linh", "lẻ"): pass
         elif w in M: tot += (grp + cur) * M[w]; grp = 0; cur = 0; hd = False
     return tot + grp + cur if seen else None
+# NV1 4/12: dấu ":;?!" sau số làm phụ đề vỡ ("năm hai nghìn không trăm lẻ tám:" → "2000 tám:", CH0612TM V1) – coi như dấu "," "."
+_P = ",.:;?!"
 def _fmt(n): return "{:,}".format(n).replace(",", ".")
 def doi(s):
     return _ma_xang(_doi0(s))
@@ -35,19 +37,20 @@ def _doi0(s):
     toks = s.split(" "); out = []; i = 0
     while i < len(toks):
         j = i
-        while j < len(toks) and toks[j].lower().strip(",.") in W and not (j > i and toks[j-1][-1:] in ",."):
-            w = toks[j].lower().strip(",.")
+        while j < len(toks) and toks[j].lower().strip(_P) in W and not (j > i and toks[j-1][-1:] in _P):
+            w = toks[j].lower().strip(_P)
             if w == "năm":   # "năm" là số chỉ khi đứng sau từ số hoặc trước đơn vị số
-                prv = toks[j-1].lower().strip(",.") if j > i else ""
-                nxt = toks[j+1].lower().strip(",.") if j + 1 < len(toks) else ""
+                prv = toks[j-1].lower().strip(_P) if j > i else ""
+                nxt = toks[j+1].lower().strip(_P) if j + 1 < len(toks) else ""
                 # QL1 11/11: sau "mười/mươi" số 5 đọc là "lăm", nên "tháng mười năm hai nghìn…" / "hai mươi năm" là NĂM (thời gian), không phải 15/25
                 if not (prv in ("linh", "lẻ") or nxt in ("mươi", "trăm", "nghìn", "ngàn", "triệu", "tỷ", "tỉ", "phẩy", "phần")): break
-            if j > i and toks[j-1].lower().strip(",.") in D and w in D: break   # 2 chữ số liền nhau = 2 số khác nhau
+            if w == "không" and toks[j][-1:] in "?!": break   # "… 46% không?" là câu hỏi, không phải số 0
+            if j > i and toks[j-1].lower().strip(_P) in D and w in D: break   # 2 chữ số liền nhau = 2 số khác nhau
             # QL1 11/11: "sáu triệu một tháng" = 6 triệu MỖI tháng, không phải 6.000.001
-            if w == "một" and j > i and toks[j-1].lower().strip(",.") in M and j + 1 < len(toks) and (toks[j+1].lower().strip(",.") not in W or (toks[j+1].lower().strip(",.") == "năm" and (j + 2 >= len(toks) or toks[j+2].lower().strip(",.") not in ("trăm", "mươi", "nghìn", "ngàn", "triệu", "tỷ", "tỉ")))): break
+            if w == "một" and j > i and toks[j-1].lower().strip(_P) in M and j + 1 < len(toks) and (toks[j+1].lower().strip(_P) not in W or (toks[j+1].lower().strip(_P) == "năm" and (j + 2 >= len(toks) or toks[j+2].lower().strip(_P) not in ("trăm", "mươi", "nghìn", "ngàn", "triệu", "tỷ", "tỉ")))): break
             j += 1
         if j > i:
-            seg = [t.lower().strip(",.") for t in toks[i:j]]
+            seg = [t.lower().strip(_P) for t in toks[i:j]]
             # bỏ đơn vị lớn đứng cuối để giữ chữ (vd "hai trăm tỷ" -> "200 tỷ")
             unit = ""
             # QL1 11/11: "một tỷ một trăm triệu" -> "1 tỷ 100 triệu" (trước bị thành "1.000.000.100 triệu")
@@ -58,19 +61,19 @@ def _doi0(s):
                         v = _num(grp); parts.append(("%s %s" % (_fmt(v), w)) if v is not None else None); grp = []
                     else: grp.append(w)
                 if all(parts) and not grp:
-                    out.append(" ".join(parts) + (toks[j-1][-1] if toks[j-1][-1:] in ",." else "")); i = j; continue
+                    out.append(" ".join(parts) + (toks[j-1][-1] if toks[j-1][-1:] in _P else "")); i = j; continue
             # QL1 11/11: "sáu mươi nghìn tỷ" -> "60.000 tỷ" (trước mất chữ "tỷ" thành "60.000")
-            if len(seg) > 2 and seg[-1] in M and seg[-2] in M and M[seg[-2]] < M[seg[-1]]: unit = " " + toks[j-1].strip(",."); seg = seg[:-1]
-            elif len(seg) > 1 and seg[-1] in M and seg[-2] not in M: unit = " " + toks[j-1].strip(",."); seg = seg[:-1]
+            if len(seg) > 2 and seg[-1] in M and seg[-2] in M and M[seg[-2]] < M[seg[-1]]: unit = " " + toks[j-1].strip(_P); seg = seg[:-1]
+            elif len(seg) > 1 and seg[-1] in M and seg[-2] not in M: unit = " " + toks[j-1].strip(_P); seg = seg[:-1]
             n = _num(seg)
             nxt = toks[j].lower() if j < len(toks) else ""
             if n is not None and not (n < 10 and len(seg) == 1 and not unit and nxt not in ("phẩy", "phần")):
                 prv = toks[i-1].lower() if i else ""
-                txt = (str(n) if prv == "năm" and 1900 <= n <= 2100 else _fmt(n)) + unit; tail = toks[j-1][-1] if toks[j-1][-1:] in ",." else ""
+                txt = (str(n) if prv == "năm" and 1900 <= n <= 2100 else _fmt(n)) + unit; tail = toks[j-1][-1] if toks[j-1][-1:] in _P else ""
                 # phẩy + phần thập phân
                 if j + 1 < len(toks) and toks[j] == "phẩy":
                     k = j + 1; dec = ""
-                    while k < len(toks) and toks[k].lower().strip(",.") in D: dec += str(D[toks[k].lower().strip(",.")]); tail = toks[k][-1] if toks[k][-1:] in ",." else ""; k += 1
+                    while k < len(toks) and toks[k].lower().strip(_P) in D: dec += str(D[toks[k].lower().strip(_P)]); tail = toks[k][-1] if toks[k][-1:] in _P else ""; k += 1
                     if dec and not unit: txt = _fmt(n) + "," + dec; j = k
                 out.append(txt + tail); i = j; continue
         out.append(toks[i]); i += 1

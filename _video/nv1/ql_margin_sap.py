@@ -86,7 +86,7 @@ S = [
  dict(k='bars', ch='Chương 2 – Vì sao một phiên lại gọi nộp tiền', anh=HCM, cap=('800 TRIỆU CÒN 608 TRIỆU', 'TIỀN CỦA PHONG CÒN 208'), cols=CR, moc=True,
       top='GIÁ TRỊ CỔ PHIẾU CỦA PHONG, TRIỆU ĐỒNG · VÍ DỤ GIẢ ĐỊNH',
       bars=[('Lúc mua', 800, G_, '800 triệu'), ('Sáng 26/11', 640, V_, '640 triệu'), ('Chiều 26/11', 608, R_, '608 triệu')],
-      say=("Em giả định tiếp. Từ lúc mua, cổ phiếu của Phong đã giảm hai mươi phần trăm, còn sáu trăm bốn mươi triệu. Chiều hôm ấy, cổ phiếu của anh giảm thêm năm phần trăm, còn sáu trăm lẻ tám triệu. "
+      say=("Em giả định tiếp. Từ lúc mua, cổ phiếu của Phong đã giảm hai mươi phần trăm, còn sáu trăm bốn mươi triệu. Chiều hôm ấy, cổ phiếu của anh giảm thêm năm phần trăm, tài khoản còn hơn sáu trăm triệu. "
            "Khoản nợ thì vẫn đứng yên bốn trăm triệu, nên phần tiền thật sự của Phong chỉ còn hai trăm lẻ tám triệu.")),
  dict(k='giay', cap=('TIỀN MÌNH CHỈ CÒN 34%', 'DƯỚI MỨC 35%: BỊ GỌI'), cols=CR, moc=True, giay=dict(
         tieu_de='CÁCH TÍNH TỶ LỆ KÝ QUỸ (VÍ DỤ GIẢ ĐỊNH)', so='Mức duy trì 35% là em giả định · mỗi nơi một mức', dau='VÍ DỤ', dieu=[

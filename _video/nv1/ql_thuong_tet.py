@@ -63,7 +63,7 @@ S = [
  dict(k='noti', cap=('BÌNH QUÂN HƠN 10 TRIỆU', 'NHƯNG CÓ NGƯỜI 100 NGHÌN'), cols=CC, moc=True, noti=dict(gio='22:15', ngay='Thứ Năm 26/11', items=[
         ('Tin tức', 'Tóm tắt theo Tiền Phong · 26/11/2026', 'Tây Ninh: 720 doanh nghiệp dự kiến thưởng bình quân 10,43 triệu đồng/người', V_),
         ('Tin tức', 'Tóm tắt theo Tiền Phong · 28/11/2026', 'Bắc Ninh: cao nhất hơn 564 triệu, thấp nhất 100 nghìn đồng/người', R_)]),
-      say=("Ở Tây Ninh, thưởng bình quân dự kiến khoảng mười triệu bốn trăm nghìn đồng một người. "
+      say=("Ở Tây Ninh, thưởng bình quân dự kiến hơn mười triệu đồng một người. "
            "Hai hôm sau, Bắc Ninh công bố cũng chênh như thế: cao nhất hơn năm trăm sáu mươi tư triệu, thấp nhất một trăm nghìn đồng. "
            "Bình quân nghĩa là cộng hết lại rồi chia đều, nên vài người thưởng rất cao sẽ kéo con số này lên.")),
  D3('cf', ('cuong', 'noi', 'smile'), ('hung', 'noi', 'worried'), 'SÁNG THỨ BẢY · QUÁN NƯỚC', ('"THƯỞNG TẾT LÀ LỘC', 'CHƯA CẦM THÌ CHƯA TIÊU"'),
