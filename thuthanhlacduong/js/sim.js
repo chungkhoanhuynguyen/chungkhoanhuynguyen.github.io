@@ -13,47 +13,47 @@ var Sim = (function () {
 
   // ---- Nguyên mẫu chiến đấu (dùng để sinh tướng cho từng hệ phái) ----
   var ARCH = {
-    thienvuong: { name: 'Thiên Vương', role: 'Cận chiến chém lan', cost: 15, hp: 170, dmg: 13, cd: 1.0, range: 0.95, spd: 2.3, melee: true, dt: 'phys',
+    thienvuong: { name: (__EN?'Heavenly King':'Thiên Vương'), role: (__EN?'Melee cleave':'Cận chiến chém lan'), cost: 15, hp: 170, dmg: 13, cd: 1.0, range: 0.95, spd: 2.3, melee: true, dt: 'phys',
       col: '#d4a017', col2: '#7a4a12', weapon: 'hammer',
-      skill: { name: 'Thiên Vương Chiến', cd: 6, type: 'whirl', r: 1.5, mult: 1.6 },
-      up: { name: 'Thiên Vương Bá Thể', cost: 30, hp: 420, dmg: 31 } },
-    thieulam: { name: 'Thiếu Lâm', role: 'Đỡ đòn, choáng', cost: 20, hp: 330, dmg: 9, cd: 1.1, range: 0.95, spd: 2.0, melee: true, dt: 'phys', armor: 0.2,
+      skill: { name: (__EN?'Heavenly King\'s Wrath':'Thiên Vương Chiến'), cd: 6, type: 'whirl', r: 1.5, mult: 1.6 },
+      up: { name: (__EN?'Heavenly King Titan':'Thiên Vương Bá Thể'), cost: 30, hp: 420, dmg: 31 } },
+    thieulam: { name: (__EN?'Shaolin':'Thiếu Lâm'), role: (__EN?'Tank, stun':'Đỡ đòn, choáng'), cost: 20, hp: 330, dmg: 9, cd: 1.1, range: 0.95, spd: 2.0, melee: true, dt: 'phys', armor: 0.2,
       col: '#e8a33d', col2: '#8b3a0e', weapon: 'staff',
-      skill: { name: 'Kim Cương Chưởng', cd: 7, type: 'shock', r: 1.9, mult: 1.4, stun: 1.2 },
-      up: { name: 'La Hán Kim Thân', cost: 40, hp: 780, dmg: 21 } },
-    duongmon: { name: 'Đường Môn', role: 'Ám khí tầm xa', cost: 25, hp: 95, dmg: 15, cd: 0.85, range: 4.6, spd: 2.2, dt: 'phys', proj: 'dart',
+      skill: { name: (__EN?'Diamond Palm':'Kim Cương Chưởng'), cd: 7, type: 'shock', r: 1.9, mult: 1.4, stun: 1.2 },
+      up: { name: (__EN?'Golden Arhat Body':'La Hán Kim Thân'), cost: 40, hp: 780, dmg: 21 } },
+    duongmon: { name: (__EN?'Tang Clan':'Đường Môn'), role: (__EN?'Long-range darts':'Ám khí tầm xa'), cost: 25, hp: 95, dmg: 15, cd: 0.85, range: 4.6, spd: 2.2, dt: 'phys', proj: 'dart',
       col: '#2e7d5b', col2: '#123d2c', weapon: 'dart',
-      skill: { name: 'Bạo Vũ Lê Hoa', cd: 6, type: 'fan', n: 9, mult: 0.9 },
-      up: { name: 'Đường Môn Thần Châm', cost: 45, hp: 210, dmg: 34, range: 5.0 } },
-    ngudoc: { name: 'Ngũ Độc', role: 'Độc sát thương theo thời gian', cost: 30, hp: 110, dmg: 7, cd: 1.2, range: 4.2, spd: 2.1, dt: 'magic', proj: 'poison', dot: 7,
+      skill: { name: (__EN?'Storm of Pear Blossoms':'Bạo Vũ Lê Hoa'), cd: 6, type: 'fan', n: 9, mult: 0.9 },
+      up: { name: (__EN?'Tang Divine Needle':'Đường Môn Thần Châm'), cost: 45, hp: 210, dmg: 34, range: 5.0 } },
+    ngudoc: { name: (__EN?'Five Venoms':'Ngũ Độc'), role: (__EN?'Poison over time':'Độc sát thương theo thời gian'), cost: 30, hp: 110, dmg: 7, cd: 1.2, range: 4.2, spd: 2.1, dt: 'magic', proj: 'poison', dot: 7,
       col: '#6a3d9a', col2: '#2a1240', weapon: 'claw',
-      skill: { name: 'Vạn Độc Vụ', cd: 8, type: 'cloud', r: 1.7, dps: 16, dur: 4 },
-      up: { name: 'Ngũ Độc Giáo Chủ', cost: 55, hp: 240, dmg: 16, dot: 16 } },
-    ngamy: { name: 'Nga My', role: 'Hồi máu đồng đội', cost: 35, hp: 125, dmg: 7, cd: 1.2, range: 3.8, spd: 2.1, dt: 'magic', proj: 'petal', heal: 17,
+      skill: { name: (__EN?'Myriad Venom Mist':'Vạn Độc Vụ'), cd: 8, type: 'cloud', r: 1.7, dps: 16, dur: 4 },
+      up: { name: (__EN?'Five Venoms Patriarch':'Ngũ Độc Giáo Chủ'), cost: 55, hp: 240, dmg: 16, dot: 16 } },
+    ngamy: { name: 'Nga My', role: (__EN?'Heals allies':'Hồi máu đồng đội'), cost: 35, hp: 125, dmg: 7, cd: 1.2, range: 3.8, spd: 2.1, dt: 'magic', proj: 'petal', heal: 17,
       col: '#f06292', col2: '#7b1f45', weapon: 'fan',
-      skill: { name: 'Phổ Độ Chúng Sinh', cd: 9, type: 'massheal', r: 3.2, amt: 60 },
-      up: { name: 'Nga My Tiên Tử', cost: 60, hp: 270, dmg: 15, heal: 20, amt: 140 } },
-    vodang: { name: 'Võ Đang', role: 'Kiếm khí đánh lan', cost: 40, hp: 115, dmg: 24, cd: 1.5, range: 4.3, spd: 2.1, dt: 'magic', proj: 'sword', splash: 1.1,
+      skill: { name: (__EN?'Salvation of All Beings':'Phổ Độ Chúng Sinh'), cd: 9, type: 'massheal', r: 3.2, amt: 60 },
+      up: { name: (__EN?'Emei Celestial Maiden':'Nga My Tiên Tử'), cost: 60, hp: 270, dmg: 15, heal: 20, amt: 140 } },
+    vodang: { name: (__EN?'Wudang':'Võ Đang'), role: (__EN?'Splash sword qi':'Kiếm khí đánh lan'), cost: 40, hp: 115, dmg: 24, cd: 1.5, range: 4.3, spd: 2.1, dt: 'magic', proj: 'sword', splash: 1.1,
       col: '#4a90d9', col2: '#1b3a66', weapon: 'sword',
-      skill: { name: 'Vạn Kiếm Quy Tông', cd: 8, type: 'swordrain', r: 1.7, n: 9, mult: 0.85 },
-      up: { name: 'Thái Cực Kiếm Thánh', cost: 70, hp: 250, dmg: 52 } },
-    conlon: { name: 'Côn Lôn', role: 'Sét lan nhiều mục tiêu', cost: 45, hp: 115, dmg: 25, cd: 1.6, range: 4.3, spd: 2.1, dt: 'magic', proj: 'chain', chain: 3,
+      skill: { name: (__EN?'Ten Thousand Swords Return':'Vạn Kiếm Quy Tông'), cd: 8, type: 'swordrain', r: 1.7, n: 9, mult: 0.85 },
+      up: { name: (__EN?'Tai Chi Sword Saint':'Thái Cực Kiếm Thánh'), cost: 70, hp: 250, dmg: 52 } },
+    conlon: { name: (__EN?'Kunlun':'Côn Lôn'), role: (__EN?'Chain lightning':'Sét lan nhiều mục tiêu'), cost: 45, hp: 115, dmg: 25, cd: 1.6, range: 4.3, spd: 2.1, dt: 'magic', proj: 'chain', chain: 3,
       col: '#00bcd4', col2: '#0d4a57', weapon: 'talisman',
-      skill: { name: 'Lôi Động Cửu Thiên', cd: 9, type: 'thunder', r: 1.6, mult: 3.0 },
-      up: { name: 'Côn Lôn Lôi Thần', cost: 75, hp: 255, dmg: 54, chain: 4 } },
-    caibang: { name: 'Cái Bang', role: 'Chưởng rồng sát thương lớn', cost: 55, hp: 440, dmg: 36, cd: 1.2, range: 1.0, spd: 2.6, melee: true, dt: 'phys',
+      skill: { name: (__EN?'Nine Heavens Thunder':'Lôi Động Cửu Thiên'), cd: 9, type: 'thunder', r: 1.6, mult: 3.0 },
+      up: { name: (__EN?'Kunlun Thunder God':'Côn Lôn Lôi Thần'), cost: 75, hp: 255, dmg: 54, chain: 4 } },
+    caibang: { name: (__EN?'Beggars\' Sect':'Cái Bang'), role: (__EN?'Huge dragon palm damage':'Chưởng rồng sát thương lớn'), cost: 55, hp: 440, dmg: 36, cd: 1.2, range: 1.0, spd: 2.6, melee: true, dt: 'phys',
       col: '#a1887f', col2: '#4e342e', weapon: 'stick',
-      skill: { name: 'Giáng Long Thập Bát Chưởng', cd: 7, type: 'dragon', len: 4.5, w: 0.9, mult: 2.4 },
-      up: { name: 'Bang Chủ Cái Bang', cost: 95, hp: 1000, dmg: 82 } }
+      skill: { name: (__EN?'Eighteen Dragon-Subduing Palms':'Giáng Long Thập Bát Chưởng'), cd: 7, type: 'dragon', len: 4.5, w: 0.9, mult: 2.4 },
+      up: { name: (__EN?'Beggar King':'Bang Chủ Cái Bang'), cost: 95, hp: 1000, dmg: 82 } }
   };
   ARCH.summonR = { cost: 35, hp: 130, dmg: 12, cd: 1.2, range: 4.0, spd: 2.1, dt: 'magic', proj: 'petal', skill: { type: 'summon', n: 3, life: 16, smul: 0.6, cd: 99 } };
   ARCH.summonM = { cost: 40, hp: 340, dmg: 18, cd: 1.1, range: 0.95, spd: 2.2, melee: true, dt: 'phys', armor: 0.1, skill: { type: 'summon', n: 2, life: 16, smul: 0.55, cd: 99, tank: 1 } };
-  var ROLE = { thienvuong: 'Cận chiến chém lan', thieulam: 'Đỡ đòn, làm choáng', duongmon: 'Ám khí tầm xa', ngudoc: 'Độc sát thương theo thời gian', ngamy: 'Hồi máu đồng môn', vodang: 'Kiếm khí đánh lan', conlon: 'Sét lan nhiều mục tiêu', caibang: 'Chưởng xuyên hàng sát thương lớn', summonR: 'Tầm xa · dùng nội lực triệu hồi đệ tử cận chiến', summonM: 'Cận chiến · dùng nội lực triệu hồi đệ tử đỡ đòn' };
+  var ROLE = { thienvuong: (__EN?'Melee cleave':'Cận chiến chém lan'), thieulam: (__EN?'Tank, stuns':'Đỡ đòn, làm choáng'), duongmon: (__EN?'Long-range darts':'Ám khí tầm xa'), ngudoc: (__EN?'Poison over time':'Độc sát thương theo thời gian'), ngamy: (__EN?'Heals allies':'Hồi máu đồng môn'), vodang: (__EN?'Splash sword qi':'Kiếm khí đánh lan'), conlon: (__EN?'Chain lightning':'Sét lan nhiều mục tiêu'), caibang: (__EN?'Piercing palm, huge damage':'Chưởng xuyên hàng sát thương lớn'), summonR: (__EN?'Ranged · summons melee disciples with chi':'Tầm xa · dùng nội lực triệu hồi đệ tử cận chiến'), summonM: (__EN?'Melee · summons guardian disciples with chi':'Cận chiến · dùng nội lực triệu hồi đệ tử đỡ đòn') };
   // Tướng càng đắt càng "lời" sức mạnh trên mỗi lượng vàng => phải dùng tướng mạnh + nâng cấp mới qua được đợt cuối
   function eff(c) { return Math.pow(c / 15, 0.3); }
   var UNITS = {}, SECTS = {}, SECT_ORDER = [];
   var COST = [15, 20, 25, 30, 35, 45, 55, 70];
-  var SKN = { thienvuong: 'Toàn Phong Trảm', thieulam: 'Trấn Địa Chưởng', duongmon: 'Phi Châm Tán Hoa', ngudoc: 'Độc Vụ Mê Hồn', ngamy: 'Hồi Xuân Thuật', vodang: 'Kiếm Vũ Phi Tiên', conlon: 'Ngũ Lôi Chính Pháp', caibang: 'Kháng Long Hữu Hối', summonR: 'Triệu Đệ Tử', summonM: 'Triệu Hộ Vệ' };
+  var SKN = { thienvuong: (__EN?'Whirlwind Slash':'Toàn Phong Trảm'), thieulam: (__EN?'Earth-Shaking Palm':'Trấn Địa Chưởng'), duongmon: (__EN?'Scattering Needles':'Phi Châm Tán Hoa'), ngudoc: (__EN?'Bewitching Venom Mist':'Độc Vụ Mê Hồn'), ngamy: (__EN?'Spring Revival':'Hồi Xuân Thuật'), vodang: (__EN?'Flying Sword Dance':'Kiếm Vũ Phi Tiên'), conlon: (__EN?'Five Thunders Rite':'Ngũ Lôi Chính Pháp'), caibang: (__EN?'Proud Dragon Repents':'Kháng Long Hữu Hối'), summonR: (__EN?'Summon Disciples':'Triệu Đệ Tử'), summonM: (__EN?'Summon Guards':'Triệu Hộ Vệ') };
   var AW = { thieulam: 'staff', duongmon: 'dart', ngudoc: 'claw', ngamy: 'fan', vodang: 'sword', conlon: 'talisman', summonR: 'talisman' };
   function shadeHex(h, k) { var n = parseInt(h.slice(1), 16), r = n >> 16, g = n >> 8 & 255, b = n & 255; function f(v) { return Math.max(0, Math.min(255, Math.round(k > 0 ? v + (255 - v) * k : v * (1 + k)))); } return '#' + ((1 << 24) + (f(r) << 16) + (f(g) << 8) + f(b)).toString(16).slice(1); }
   // S: { k, name, ch, col, col2, pw (độ mạnh), motto, look:{skin,hair,hat,trim,female?,alt:[hat nữ]}, wp (vũ khí sở trường), fem:[slot nữ], u:[[tên, nguyên mẫu, (tuyệt chiêu), (ghi đè)] x8], ult:{...tuyệt kỹ chưởng môn} }
@@ -63,7 +63,7 @@ var Sim = (function () {
     if (SUMMON_OK.indexOf(S.k) < 0) S.u = S.u.map(function (a) { if (a[1] !== 'summonR' && a[1] !== 'summonM') return a;
       var na = a[1] === 'summonR' ? (S.wp === 'dart' || S.wp === 'fan' ? 'duongmon' : S.wp === 'talisman' || S.wp === 'staff' ? 'conlon' : 'vodang') : 'caibang';
       var o = a[3] ? Object.assign({}, a[3]) : null; if (o) { delete o.proj; delete o.dt; delete o.dot; }
-      return [a[0], na, /Triệu|Trận|Hiệu/.test(a[2] || '') ? null : a[2], o]; });
+      return [a[0], na, /Triệu|Trận|Hiệu|Summon|Rally|Formation|Call/.test(a[2] || '') ? null : a[2], o]; });
     S.u.forEach(function (a, i) {
       var k = S.k + '_' + i, b = ARCH[a[1]], cost = COST[i], m = (cost / b.cost) * eff(cost) / eff(b.cost) * S.pw, u = {};
       for (var f in b) u[f] = b[f];
@@ -72,7 +72,7 @@ var Sim = (function () {
       u.hp = Math.round(b.hp * m); u.dmg = Math.round(b.dmg * m * 10) / 10;
       if (b.heal) u.heal = Math.round(b.heal * m); if (b.dot) u.dot = Math.round(b.dot * m);
       if (b.skill.amt) u.skill.amt = Math.round(b.skill.amt * m); if (b.skill.dps) u.skill.dps = Math.round(b.skill.dps * m);
-      u.skill.name = a[2] || SKN[a[1]]; u.up = { name: a[0] + ' · Đại Thành' };
+      u.skill.name = a[2] || SKN[a[1]]; u.up = { name: a[0] + (__EN?' · Ascended':' · Đại Thành') };
       var fem = S.fem.indexOf(i) >= 0, L0 = S.look, C = COSTUME[S.k] || {};
       // TRANG PHỤC CHUẨN THEO PHÁI: mũ/tóc, màu áo, phụ kiện (cà sa, chuỗi hạt, hồ lô...), vũ khí sở trường
       var pal = C.robes || [S.col, shadeHex(S.col, -0.15), shadeHex(S.col, 0.12)], robe = pal[i % pal.length];
@@ -82,7 +82,7 @@ var Sim = (function () {
       u.look = { skin: fem ? '#f6d5bd' : skins[i], hair: i >= 6 && !fem ? '#d8d2c8' : (C.hair || L0.hair), hat: hat, robe: robe, robe2: C.robe2 || S.col2, trim: i >= 6 ? (C.trim7 || '#ffd54f') : (C.trim || L0.trim), female: fem,
         sash: C.sash || L0.sash, mask: !fem && (C.mask || L0.mask), armor: !fem && (C.armor === true || (C.armor === 'tank' && (a[1] === 'thieulam' || a[1] === 'summonM'))), patches: C.patches || L0.patches,
         kasaya: C.kasaya && !(fem && !C.fkasaya) ? C.kasaya : null, beads: C.beads && (i >= 2 || C.beadsAll) ? C.beads : null, gourd: C.gourd || null, collar: C.collar || null };
-      if (fem && /Ni Cô|Nữ Ni|Sư Thái/.test(a[0])) { u.look.hat = 'hood'; u.look.beads = '#6d4c41'; }
+      if (fem && /Ni Cô|Nữ Ni|Sư Thái|Nun|Abbess/.test(a[0])) { u.look.hat = 'hood'; u.look.beads = '#6d4c41'; }
       if (hat === 'bald') u.look.hair = null;
       u.cape = i >= 6 && C.cape !== false ? (C.cape || shadeHex(S.col, -0.3)) : null;
       var cw = C.wp || {};
@@ -121,141 +121,141 @@ var Sim = (function () {
     modung: { hat: 'topknot', fhat: 'longhair', robes: ['#3949ab', '#283593', '#5c6bc0'], robe2: '#0d1240', trim: '#c5cae9', w: 'sword' }
   };
   var LK = function (skin, hair, hat, trim, x) { var o = { skin: skin, hair: hair, hat: hat, trim: trim }; for (var k in x) o[k] = x[k]; return o; };
-  sect({ k: 'thieulam', name: 'Thiếu Lâm', ch: '少', col: '#e8a33d', col2: '#8b3a0e', pw: 1.02, wp: 'staff', fem: [], motto: 'Phật môn chính tông · đỡ đòn cứng, chưởng lực bao trùm',
+  sect({ k: 'thieulam', name: (__EN?'Shaolin':'Thiếu Lâm'), ch: '少', col: '#e8a33d', col2: '#8b3a0e', pw: 1.02, wp: 'staff', fem: [], motto: (__EN?'Orthodox Buddhist school · sturdy tanks, sweeping palm strikes':'Phật môn chính tông · đỡ đòn cứng, chưởng lực bao trùm'),
     look: LK('#f0c49a', null, 'bald', '#c0392b', { sash: '#c0392b' }), fxc: '#ffca28',
-    u: [['Tiểu Sa Di', 'thienvuong', 'La Hán Quyền', { weapon: 'stick' }], ['La Hán Đường', 'thieulam', 'Kim Cương Chưởng'], ['Hộ Tự Võ Tăng', 'summonM', 'Triệu Tập La Hán'], ['Giới Đao Tăng', 'thienvuong', 'Nhiên Mộc Đao Pháp', { weapon: 'saber' }],
-        ['Đạt Ma Viện Thủ Toạ', 'summonR', 'Bách Tăng Trận', { proj: 'dart', dt: 'phys' }], ['Dịch Cân Kinh Tăng', 'ngamy', 'Dịch Cân Hồi Xuân'], ['Kim Cương Hộ Pháp', 'thieulam', 'Sư Tử Hống', { weapon: 'hammer', armor: 0.3 }], ['Phương Trượng', 'thieulam']],
-    ult: { name: 'Giáng Long Thập Bát Chưởng', type: 'shock', r: 3.4, mult: 3.2, stun: 1.6, cd: 8, big: 1, title: 'Vạn Phật Triều Tông' } });
-  sect({ k: 'thienvuong', name: 'Thiên Vương', ch: '天', col: '#d4a017', col2: '#6b3f10', pw: 1.0, wp: 'hammer', fem: [4], motto: 'Bang hội thuỷ trại · cận chiến bạo lực, chém lan',
+    u: [[(__EN?'Novice Monk':'Tiểu Sa Di'), 'thienvuong', (__EN?'Arhat Fist':'La Hán Quyền'), { weapon: 'stick' }], [(__EN?'Arhat Hall Monk':'La Hán Đường'), 'thieulam', (__EN?'Diamond Palm':'Kim Cương Chưởng')], [(__EN?'Temple Warrior Monk':'Hộ Tự Võ Tăng'), 'summonM', (__EN?'Summon the Arhats':'Triệu Tập La Hán')], [(__EN?'Saber Monk':'Giới Đao Tăng'), 'thienvuong', (__EN?'Burning Wood Saber':'Nhiên Mộc Đao Pháp'), { weapon: 'saber' }],
+        [(__EN?'Bodhidharma Elder':'Đạt Ma Viện Thủ Toạ'), 'summonR', (__EN?'Hundred Monks Formation':'Bách Tăng Trận'), { proj: 'dart', dt: 'phys' }], [(__EN?'Sinew-Changing Monk':'Dịch Cân Kinh Tăng'), 'ngamy', (__EN?'Sinew-Changing Renewal':'Dịch Cân Hồi Xuân')], [(__EN?'Diamond Guardian':'Kim Cương Hộ Pháp'), 'thieulam', (__EN?'Lion\'s Roar':'Sư Tử Hống'), { weapon: 'hammer', armor: 0.3 }], [(__EN?'Grand Abbot':'Phương Trượng'), 'thieulam']],
+    ult: { name: (__EN?'Eighteen Dragon-Subduing Palms':'Giáng Long Thập Bát Chưởng'), type: 'shock', r: 3.4, mult: 3.2, stun: 1.6, cd: 8, big: 1, title: (__EN?'Ten Thousand Buddhas Ascend':'Vạn Phật Triều Tông') } });
+  sect({ k: 'thienvuong', name: (__EN?'Heavenly King':'Thiên Vương'), ch: '天', col: '#d4a017', col2: '#6b3f10', pw: 1.0, wp: 'hammer', fem: [4], motto: (__EN?'Water-fortress brotherhood · brutal melee, cleaving blows':'Bang hội thuỷ trại · cận chiến bạo lực, chém lan'),
     look: LK('#e8b890', '#2a1a10', 'helmet', '#ffe08a', { armor: true }), fxc: '#ffd740',
-    u: [['Thuỷ Binh', 'thienvuong', 'Phá Lãng Trảm', { weapon: 'saber' }], ['Thiết Thuẫn Vệ', 'thieulam', 'Kim Chung Tráo', { weapon: 'shield' }], ['Thương Kỵ', 'thienvuong', 'Đoạt Hồn Thương', { weapon: 'spear' }], ['Truy Tinh Cung Thủ', 'duongmon', 'Truy Tinh Tiễn', { weapon: 'bow' }],
-        ['Thuỷ Trại Đầu Lĩnh', 'summonM', 'Hiệu Triệu Thuỷ Binh'], ['Phá Thiên Chuỳ', 'thienvuong', 'Phá Thiên Trảm'], ['Bá Vương Thương', 'caibang', 'Bá Vương Thương Pháp', { weapon: 'spear' }], ['Thiên Vương Bang Chủ', 'thienvuong']],
-    ult: { name: 'Thiên Vương Chiến Ý', type: 'whirl', r: 3.0, mult: 3.4, cd: 6, big: 1, title: 'Bá Chủ Thiên Vương' } });
-  sect({ k: 'duongmon', name: 'Đường Môn', ch: '唐', col: '#2e7d5b', col2: '#0f3324', pw: 1.04, wp: 'dart', fem: [2, 5], motto: 'Thế gia Tứ Xuyên · ám khí tầm xa sát thương dồn dập',
+    u: [[(__EN?'Marine':'Thuỷ Binh'), 'thienvuong', (__EN?'Wave-Breaker Slash':'Phá Lãng Trảm'), { weapon: 'saber' }], [(__EN?'Iron Shield Guard':'Thiết Thuẫn Vệ'), 'thieulam', (__EN?'Golden Bell Shield':'Kim Chung Tráo'), { weapon: 'shield' }], [(__EN?'Spear Rider':'Thương Kỵ'), 'thienvuong', (__EN?'Soul-Taker Spear':'Đoạt Hồn Thương'), { weapon: 'spear' }], [(__EN?'Star-Chaser Archer':'Truy Tinh Cung Thủ'), 'duongmon', (__EN?'Star-Chaser Arrow':'Truy Tinh Tiễn'), { weapon: 'bow' }],
+        [(__EN?'Fortress Captain':'Thuỷ Trại Đầu Lĩnh'), 'summonM', (__EN?'Rally the Marines':'Hiệu Triệu Thuỷ Binh')], [(__EN?'Heaven-Splitter Hammer':'Phá Thiên Chuỳ'), 'thienvuong', (__EN?'Heaven-Splitter Smash':'Phá Thiên Trảm')], [(__EN?'Overlord Spearman':'Bá Vương Thương'), 'caibang', (__EN?'Overlord Spear Art':'Bá Vương Thương Pháp'), { weapon: 'spear' }], [(__EN?'Heavenly King Chief':'Thiên Vương Bang Chủ'), 'thienvuong']],
+    ult: { name: (__EN?'Heavenly King\'s Fury':'Thiên Vương Chiến Ý'), type: 'whirl', r: 3.0, mult: 3.4, cd: 6, big: 1, title: (__EN?'Overlord of the Heavenly Kings':'Bá Chủ Thiên Vương') } });
+  sect({ k: 'duongmon', name: (__EN?'Tang Clan':'Đường Môn'), ch: '唐', col: '#2e7d5b', col2: '#0f3324', pw: 1.04, wp: 'dart', fem: [2, 5], motto: (__EN?'Sichuan noble clan · long-range darts, relentless damage':'Thế gia Tứ Xuyên · ám khí tầm xa sát thương dồn dập'),
     look: LK('#eac39d', '#151515', 'hood', '#c9e6b0', { mask: true }), fxc: '#b2ff59',
-    u: [['Gia Đinh Đường Gia', 'thienvuong', 'Phi Đao Loạn Trảm', { weapon: 'saber' }], ['Thiết Giáp Thủ Vệ', 'thieulam', 'Cơ Quan Trấn'], ['Phi Đao Nữ Hiệp', 'duongmon', 'Liễu Diệp Phi Đao'], ['Cơ Quan Sư', 'conlon', 'Tích Lịch Đạn'],
-        ['Độc Châm Thích Khách', 'duongmon', 'Truy Hồn Châm'], ['Đường Gia Tiểu Thư', 'summonR', 'Triệu Gia Đinh', { proj: 'dart', dt: 'phys' }], ['Ám Khí Đại Sư', 'duongmon', 'Thiên La Địa Võng'], ['Đường Môn Môn Chủ', 'duongmon']],
-    ult: { name: 'Bạo Vũ Lê Hoa Châm', type: 'fan', n: 21, sp: 0.075, mult: 1.4, cd: 5, big: 1, title: 'Ám Khí Tông Sư' } });
-  sect({ k: 'ngudoc', name: 'Ngũ Độc', ch: '毒', col: '#6a3d9a', col2: '#24103a', pw: 1.08, wp: 'claw', fem: [1, 4, 7], motto: 'Giáo phái Miêu Cương · kịch độc, triệu hồi đệ tử trùng độc',
+    u: [[(__EN?'Tang House Retainer':'Gia Đinh Đường Gia'), 'thienvuong', (__EN?'Flying Knife Frenzy':'Phi Đao Loạn Trảm'), { weapon: 'saber' }], [(__EN?'Iron-Clad Warden':'Thiết Giáp Thủ Vệ'), 'thieulam', (__EN?'Trap Barrier':'Cơ Quan Trấn')], [(__EN?'Flying Knife Heroine':'Phi Đao Nữ Hiệp'), 'duongmon', (__EN?'Willow-Leaf Knives':'Liễu Diệp Phi Đao')], [(__EN?'Mechanist':'Cơ Quan Sư'), 'conlon', (__EN?'Thunderbolt Bomb':'Tích Lịch Đạn')],
+        [(__EN?'Needle Assassin':'Độc Châm Thích Khách'), 'duongmon', (__EN?'Soul-Chaser Needle':'Truy Hồn Châm')], [(__EN?'Tang Clan Young Lady':'Đường Gia Tiểu Thư'), 'summonR', (__EN?'Rally the Retainers':'Triệu Gia Đinh'), { proj: 'dart', dt: 'phys' }], [(__EN?'Hidden Weapon Master':'Ám Khí Đại Sư'), 'duongmon', (__EN?'Inescapable Net':'Thiên La Địa Võng')], [(__EN?'Tang Clan Grandmaster':'Đường Môn Môn Chủ'), 'duongmon']],
+    ult: { name: (__EN?'Pear Blossom Needle Storm':'Bạo Vũ Lê Hoa Châm'), type: 'fan', n: 21, sp: 0.075, mult: 1.4, cd: 5, big: 1, title: (__EN?'Grandmaster of Hidden Weapons':'Ám Khí Tông Sư') } });
+  sect({ k: 'ngudoc', name: (__EN?'Five Venoms':'Ngũ Độc'), ch: '毒', col: '#6a3d9a', col2: '#24103a', pw: 1.08, wp: 'claw', fem: [1, 4, 7], motto: (__EN?'Southern tribal cult · deadly poison, summons venom disciples':'Giáo phái Miêu Cương · kịch độc, triệu hồi đệ tử trùng độc'),
     look: LK('#e7c0a0', '#1a0f20', 'headdress', '#b3ff6a', { fhat: 'headdress' }), fxc: '#76ff03',
-    u: [['Độc Nhân', 'thienvuong', 'Độc Trảo'], ['Độc Nữ Hộ Giáo', 'thieulam', 'Thi Độc Chấn Địa'], ['Xà Cơ', 'summonR', 'Vạn Xà Triệu Hồi', { proj: 'poison', dot: 5 }], ['Ngũ Độc Độc Sư', 'ngudoc', 'Vạn Độc Vụ'],
-        ['Cổ Nữ', 'summonR', 'Thiên Cổ Triệu Đồ', { proj: 'poison', dot: 7 }], ['Thiết Thi Vương', 'summonM', 'Thi Vương Hiệu Triệu'], ['Độc Vương Hộ Pháp', 'ngudoc', 'Hủ Cốt Độc Vụ'], ['Ngũ Độc Giáo Chủ', 'summonR', null, { proj: 'poison', dot: 10 }]],
-    ult: { name: 'Vạn Độc Triệu Đệ Tử', type: 'summon', n: 5, life: 22, smul: 0.85, cd: 99, title: 'Độc Tôn Thiên Hạ' } });
-  sect({ k: 'ngamy', name: 'Nga My', ch: '峨', col: '#f06292', col2: '#7b1f45', pw: 0.97, wp: 'sword', fem: [0, 1, 2, 3, 4, 5, 6, 7], motto: 'Nữ hiệp Phật môn · hồi máu, bông sen, kiếm pháp nhu hoà',
+    u: [[(__EN?'Venom Thrall':'Độc Nhân'), 'thienvuong', (__EN?'Venom Claw':'Độc Trảo')], [(__EN?'Venom Priestess':'Độc Nữ Hộ Giáo'), 'thieulam', (__EN?'Corpse Poison Quake':'Thi Độc Chấn Địa')], [(__EN?'Serpent Maiden':'Xà Cơ'), 'summonR', (__EN?'Summon Ten Thousand Snakes':'Vạn Xà Triệu Hồi'), { proj: 'poison', dot: 5 }], [(__EN?'Venom Master':'Ngũ Độc Độc Sư'), 'ngudoc', (__EN?'Myriad Venom Mist':'Vạn Độc Vụ')],
+        [(__EN?'Gu Witch':'Cổ Nữ'), 'summonR', (__EN?'Summon Gu Swarm':'Thiên Cổ Triệu Đồ'), { proj: 'poison', dot: 7 }], [(__EN?'Iron Corpse King':'Thiết Thi Vương'), 'summonM', (__EN?'Corpse King\'s Call':'Thi Vương Hiệu Triệu')], [(__EN?'Venom Lord Guardian':'Độc Vương Hộ Pháp'), 'ngudoc', (__EN?'Bone-Rot Mist':'Hủ Cốt Độc Vụ')], [(__EN?'Five Venoms Patriarch':'Ngũ Độc Giáo Chủ'), 'summonR', null, { proj: 'poison', dot: 10 }]],
+    ult: { name: (__EN?'Summon Venom Disciples':'Vạn Độc Triệu Đệ Tử'), type: 'summon', n: 5, life: 22, smul: 0.85, cd: 99, title: (__EN?'Supreme Venom Sovereign':'Độc Tôn Thiên Hạ') } });
+  sect({ k: 'ngamy', name: 'Nga My', ch: '峨', col: '#f06292', col2: '#7b1f45', pw: 0.97, wp: 'sword', fem: [0, 1, 2, 3, 4, 5, 6, 7], motto: (__EN?'Buddhist heroines · healing, lotus blossoms, graceful swords':'Nữ hiệp Phật môn · hồi máu, bông sen, kiếm pháp nhu hoà'),
     look: LK('#f6d5bd', '#120c0c', 'longhair', '#ffd1e3'), fxc: '#ff80ab',
-    u: [['Tiểu Ni Cô', 'thienvuong', 'Phất Trần Quét'], ['Hộ Pháp Nữ Ni', 'thieulam', 'Kim Đỉnh Phật Quang', { weapon: 'staff' }], ['Nga My Kiếm Nữ', 'vodang', 'Phiêu Tuyết Xuyên Vân'], ['Nga My Y Nữ', 'ngamy', 'Phổ Độ Chúng Sinh'],
-        ['Cầm Tiên', 'summonR', 'Thiên Âm Triệu Đồ', { weapon: 'fan' }], ['Hoa Vũ Tiên Tử', 'duongmon', 'Hoa Vũ Mãn Thiên', { proj: 'petal', dt: 'magic', weapon: 'fan' }], ['Tuệ Tâm Sư Thái', 'ngamy', 'Đại Bi Quán Âm'], ['Chưởng Môn Nga My', 'ngamy']],
-    ult: { name: 'Liên Hoa Phổ Độ', type: 'massheal', r: 4.2, amt: 260, cd: 8, dmgmult: 2.6, big: 1, title: 'Nga My Thánh Nữ' } });
-  sect({ k: 'thuyyen', name: 'Thuý Yên', ch: '翠', col: '#26a69a', col2: '#004d40', pw: 1.0, wp: 'sword', fem: [0, 1, 2, 3, 4, 5, 6, 7], motto: 'Tiên nữ Đại Lý · băng tuyết làm chậm, song đao uyển chuyển',
+    u: [[(__EN?'Little Nun':'Tiểu Ni Cô'), 'thienvuong', (__EN?'Horsetail Whisk Sweep':'Phất Trần Quét')], [(__EN?'Guardian Nun':'Hộ Pháp Nữ Ni'), 'thieulam', (__EN?'Golden Summit Radiance':'Kim Đỉnh Phật Quang'), { weapon: 'staff' }], [(__EN?'Emei Swordswoman':'Nga My Kiếm Nữ'), 'vodang', (__EN?'Snow-Drifting Cloud Piercer':'Phiêu Tuyết Xuyên Vân')], [(__EN?'Emei Healer':'Nga My Y Nữ'), 'ngamy', (__EN?'Salvation of All Beings':'Phổ Độ Chúng Sinh')],
+        [(__EN?'Zither Fairy':'Cầm Tiên'), 'summonR', (__EN?'Heavenly Melody Summon':'Thiên Âm Triệu Đồ'), { weapon: 'fan' }], [(__EN?'Petal Rain Fairy':'Hoa Vũ Tiên Tử'), 'duongmon', (__EN?'Sky Full of Petals':'Hoa Vũ Mãn Thiên'), { proj: 'petal', dt: 'magic', weapon: 'fan' }], [(__EN?'Abbess of Wisdom':'Tuệ Tâm Sư Thái'), 'ngamy', (__EN?'Great Compassion':'Đại Bi Quán Âm')], [(__EN?'Emei Sect Leader':'Chưởng Môn Nga My'), 'ngamy']],
+    ult: { name: (__EN?'Lotus Salvation':'Liên Hoa Phổ Độ'), type: 'massheal', r: 4.2, amt: 260, cd: 8, dmgmult: 2.6, big: 1, title: (__EN?'Emei Holy Maiden':'Nga My Thánh Nữ') } });
+  sect({ k: 'thuyyen', name: (__EN?'Jade Mist':'Thuý Yên'), ch: '翠', col: '#26a69a', col2: '#004d40', pw: 1.0, wp: 'sword', fem: [0, 1, 2, 3, 4, 5, 6, 7], motto: (__EN?'Dali fairy maidens · ice that slows, graceful twin blades':'Tiên nữ Đại Lý · băng tuyết làm chậm, song đao uyển chuyển'),
     look: LK('#f6d5bd', '#0c1210', 'longhair', '#e0f2f1'), fxc: '#80deea',
-    u: [['Thuý Yên Môn Đồ', 'thienvuong', 'Song Đao Hồi Phong', { weapon: 'twin' }], ['Băng Tâm Hộ Vệ', 'thieulam', 'Băng Phong Trấn'], ['Phi Hoa Nữ Hiệp', 'duongmon', 'Phi Hoa Tống Ngọc', { proj: 'petal', dt: 'magic', weapon: 'fan' }], ['Tuyết Liên Y Nữ', 'ngamy', 'Tuyết Liên Hồi Xuân'],
-        ['Băng Kiếm Tiên Tử', 'vodang', 'Băng Tâm Kiếm Vũ'], ['Cầm Ca Tiên Nữ', 'summonR', 'Lăng Ba Triệu Muội', { weapon: 'fan' }], ['Hàn Băng Song Đao', 'caibang', 'Phong Hoa Tuyết Nguyệt', { weapon: 'twin' }], ['Thuý Yên Chưởng Môn', 'vodang']],
-    ult: { name: 'Tuyết Ảnh Phi Hoa', type: 'swordrain', r: 3.0, n: 18, mult: 1.0, cd: 7, slow: 1, big: 1, title: 'Băng Tâm Tiên Tử' } });
-  sect({ k: 'caibang', name: 'Cái Bang', ch: '丐', col: '#a1887f', col2: '#4e342e', pw: 1.03, wp: 'stick', fem: [3], motto: 'Thiên hạ đệ nhất bang · chưởng rồng xuyên hàng, máu trâu',
+    u: [[(__EN?'Jade Mist Disciple':'Thuý Yên Môn Đồ'), 'thienvuong', (__EN?'Twin Blade Whirl':'Song Đao Hồi Phong'), { weapon: 'twin' }], [(__EN?'Ice Heart Guard':'Băng Tâm Hộ Vệ'), 'thieulam', (__EN?'Frost Seal':'Băng Phong Trấn')], [(__EN?'Flying Petal Heroine':'Phi Hoa Nữ Hiệp'), 'duongmon', (__EN?'Petal Farewell':'Phi Hoa Tống Ngọc'), { proj: 'petal', dt: 'magic', weapon: 'fan' }], [(__EN?'Snow Lotus Healer':'Tuyết Liên Y Nữ'), 'ngamy', (__EN?'Snow Lotus Renewal':'Tuyết Liên Hồi Xuân')],
+        [(__EN?'Ice Sword Fairy':'Băng Kiếm Tiên Tử'), 'vodang', (__EN?'Ice Heart Sword Dance':'Băng Tâm Kiếm Vũ')], [(__EN?'Songstress Fairy':'Cầm Ca Tiên Nữ'), 'summonR', (__EN?'Summon the Sisters':'Lăng Ba Triệu Muội'), { weapon: 'fan' }], [(__EN?'Frost Twin Blades':'Hàn Băng Song Đao'), 'caibang', (__EN?'Wind, Flower, Snow, Moon':'Phong Hoa Tuyết Nguyệt'), { weapon: 'twin' }], [(__EN?'Jade Mist Mistress':'Thuý Yên Chưởng Môn'), 'vodang']],
+    ult: { name: (__EN?'Snow Shadow Petals':'Tuyết Ảnh Phi Hoa'), type: 'swordrain', r: 3.0, n: 18, mult: 1.0, cd: 7, slow: 1, big: 1, title: (__EN?'Ice Heart Fairy':'Băng Tâm Tiên Tử') } });
+  sect({ k: 'caibang', name: (__EN?'Beggars\' Sect':'Cái Bang'), ch: '丐', col: '#a1887f', col2: '#4e342e', pw: 1.03, wp: 'stick', fem: [3], motto: (__EN?'The greatest sect under heaven · piercing dragon palms, tough as an ox':'Thiên hạ đệ nhất bang · chưởng rồng xuyên hàng, máu trâu'),
     look: LK('#d9a77c', '#3a2612', 'messy', '#7cb342', { patches: true }), fxc: '#ffd740',
-    u: [['Tiểu Khất Cái', 'thienvuong', 'Đả Cẩu Bổng'], ['Ô Y Đệ Tử', 'thieulam', 'Bổng Trấn'], ['Bố Đại Trưởng Lão', 'summonM', 'Hiệu Triệu Khất Cái'], ['Nữ Khất Hiệp', 'duongmon', 'Liên Hoàn Phi Thạch'],
-        ['Chấp Pháp Trưởng Lão', 'caibang', 'Kiến Long Tại Điền'], ['Tửu Cái', 'thienvuong', 'Tuý Bát Tiên'], ['Cửu Đại Trưởng Lão', 'caibang', 'Phi Long Tại Thiên'], ['Cái Bang Bang Chủ', 'caibang']],
-    ult: { name: 'Cửu Long Xuất Hải', type: 'dragon', n: 9, spread: 1.25, len: 11, w: 1.0, mult: 2.8, cd: 9, big: 1, title: 'Thiên Hạ Đệ Nhất Bang Chủ' } });
-  sect({ k: 'thiennhan', name: 'Thiên Nhẫn', ch: '忍', col: '#c62828', col2: '#1a0000', pw: 1.02, wp: 'spear', fem: [2, 5], motto: 'Thần giáo Kim quốc · hoả công thiêu đốt diện rộng',
+    u: [[(__EN?'Little Beggar':'Tiểu Khất Cái'), 'thienvuong', (__EN?'Dog-Beating Staff':'Đả Cẩu Bổng')], [(__EN?'Black-Robed Disciple':'Ô Y Đệ Tử'), 'thieulam', (__EN?'Staff Ward':'Bổng Trấn')], [(__EN?'Sack-Bearing Elder':'Bố Đại Trưởng Lão'), 'summonM', (__EN?'Rally the Beggars':'Hiệu Triệu Khất Cái')], [(__EN?'Beggar Heroine':'Nữ Khất Hiệp'), 'duongmon', (__EN?'Chain Stone Throw':'Liên Hoàn Phi Thạch')],
+        [(__EN?'Enforcer Elder':'Chấp Pháp Trưởng Lão'), 'caibang', (__EN?'Dragon in the Field':'Kiến Long Tại Điền')], [(__EN?'Drunken Beggar':'Tửu Cái'), 'thienvuong', (__EN?'Eight Drunken Immortals':'Tuý Bát Tiên')], [(__EN?'Ninth-Pouch Elder':'Cửu Đại Trưởng Lão'), 'caibang', (__EN?'Flying Dragon in the Sky':'Phi Long Tại Thiên')], [(__EN?'Beggar Chief':'Cái Bang Bang Chủ'), 'caibang']],
+    ult: { name: (__EN?'Nine Dragons Rise from the Sea':'Cửu Long Xuất Hải'), type: 'dragon', n: 9, spread: 1.25, len: 11, w: 1.0, mult: 2.8, cd: 9, big: 1, title: (__EN?'Greatest Beggar Chief Under Heaven':'Thiên Hạ Đệ Nhất Bang Chủ') } });
+  sect({ k: 'thiennhan', name: (__EN?'Sky Blade':'Thiên Nhẫn'), ch: '忍', col: '#c62828', col2: '#1a0000', pw: 1.02, wp: 'spear', fem: [2, 5], motto: (__EN?'Northern Jin cult · fire attacks that scorch wide areas':'Thần giáo Kim quốc · hoả công thiêu đốt diện rộng'),
     look: LK('#e0b48c', '#111', 'hood', '#ff8a65', { mask: true }), fxc: '#ff6d00',
-    u: [['Thiên Nhẫn Giáo Đồ', 'thienvuong', 'Liệt Hoả Thương', { weapon: 'spear' }], ['Hắc Giáp Hộ Giáo', 'thieulam', 'Hắc Viêm Trấn'], ['Hoả Vũ Nữ', 'ngudoc', 'Hoả Vân Thiêu', { proj: 'poison' }], ['Ma Diễm Pháp Sư', 'conlon', 'Ma Diễm Liên Hoàn'],
-        ['Huyết Ảnh Sát Thủ', 'thienvuong', 'Huyết Ảnh Trảm', { weapon: 'saber' }], ['Hoả Tế Ti', 'summonR', 'Triệu Giáo Đồ'], ['Thiên Hoả Trưởng Lão', 'ngudoc', 'Liệt Diễm Phần Thiên'], ['Thiên Nhẫn Giáo Chủ', 'ngudoc']],
-    ult: { name: 'Thiên Hoả Liệu Nguyên', type: 'cloud', r: 3.2, dps: 70, dur: 5, cd: 8, fire: 1, big: 1, title: 'Hoả Thần Thiên Nhẫn' } });
-  sect({ k: 'vodang', name: 'Võ Đang', ch: '武', col: '#4a90d9', col2: '#1b3a66', pw: 1.03, wp: 'sword', fem: [2], motto: 'Đạo gia chính tông · kiếm khí gió trắng xanh, đánh lan',
+    u: [[(__EN?'Sky Blade Cultist':'Thiên Nhẫn Giáo Đồ'), 'thienvuong', (__EN?'Blazing Fire Spear':'Liệt Hoả Thương'), { weapon: 'spear' }], [(__EN?'Black Armor Guardian':'Hắc Giáp Hộ Giáo'), 'thieulam', (__EN?'Black Flame Ward':'Hắc Viêm Trấn')], [(__EN?'Fire Dancer':'Hoả Vũ Nữ'), 'ngudoc', (__EN?'Burning Fire Cloud':'Hoả Vân Thiêu'), { proj: 'poison' }], [(__EN?'Demon Flame Mage':'Ma Diễm Pháp Sư'), 'conlon', (__EN?'Demon Flame Chain':'Ma Diễm Liên Hoàn')],
+        [(__EN?'Blood Shadow Assassin':'Huyết Ảnh Sát Thủ'), 'thienvuong', (__EN?'Blood Shadow Slash':'Huyết Ảnh Trảm'), { weapon: 'saber' }], [(__EN?'Fire Priest':'Hoả Tế Ti'), 'summonR', (__EN?'Rally the Cultists':'Triệu Giáo Đồ')], [(__EN?'Heavenfire Elder':'Thiên Hoả Trưởng Lão'), 'ngudoc', (__EN?'Inferno Sky Burn':'Liệt Diễm Phần Thiên')], [(__EN?'Sky Blade Patriarch':'Thiên Nhẫn Giáo Chủ'), 'ngudoc']],
+    ult: { name: (__EN?'Prairie Wildfire':'Thiên Hoả Liệu Nguyên'), type: 'cloud', r: 3.2, dps: 70, dur: 5, cd: 8, fire: 1, big: 1, title: (__EN?'Fire God of Sky Blade':'Hoả Thần Thiên Nhẫn') } });
+  sect({ k: 'vodang', name: (__EN?'Wudang':'Võ Đang'), ch: '武', col: '#4a90d9', col2: '#1b3a66', pw: 1.03, wp: 'sword', fem: [2], motto: (__EN?'Orthodox Taoist school · white-blue sword qi, splash damage':'Đạo gia chính tông · kiếm khí gió trắng xanh, đánh lan'),
     look: LK('#efc8a2', '#161616', 'topknot', '#ffffff'), fxc: '#4fc3f7',
-    u: [['Đạo Đồng', 'thienvuong', 'Thái Cực Quyền'], ['Chân Vũ Thủ Vệ', 'thieulam', 'Chân Vũ Trấn Thế'], ['Kiếm Đồng', 'vodang', 'Kiếm Khí Tung Hoành'], ['Phù Lục Đạo Sĩ', 'conlon', 'Ngũ Lôi Phù'],
-        ['Thất Tiệt Trận Chủ', 'summonR', 'Chân Vũ Thất Tiệt Trận', { proj: 'sword', weapon: 'sword' }], ['Võ Đang Kiếm Khách', 'vodang', 'Thái Cực Kiếm Ý'], ['Thái Cực Đạo Trưởng', 'caibang', 'Thái Cực Âm Dương', { weapon: 'sword' }], ['Võ Đang Chưởng Môn', 'vodang']],
-    ult: { name: 'Vạn Kiếm Quy Tông', type: 'swordrain', r: 3.2, n: 22, mult: 1.05, cd: 7, wind: 1, big: 1, title: 'Đạo Tổ Tam Phong' } });
-  sect({ k: 'conlon', name: 'Côn Lôn', ch: '崑', col: '#00acc1', col2: '#08333b', pw: 1.02, wp: 'talisman', fem: [5], motto: 'Đạo phái Tây Vực · lôi pháp, sét lan nhiều mục tiêu',
+    u: [[(__EN?'Taoist Acolyte':'Đạo Đồng'), 'thienvuong', (__EN?'Tai Chi Fist':'Thái Cực Quyền')], [(__EN?'True Martial Guard':'Chân Vũ Thủ Vệ'), 'thieulam', (__EN?'True Martial Bastion':'Chân Vũ Trấn Thế')], [(__EN?'Sword Page':'Kiếm Đồng'), 'vodang', (__EN?'Sword Qi Torrent':'Kiếm Khí Tung Hoành')], [(__EN?'Talisman Priest':'Phù Lục Đạo Sĩ'), 'conlon', (__EN?'Five Thunders Talisman':'Ngũ Lôi Phù')],
+        [(__EN?'Seven Stars Formation Master':'Thất Tiệt Trận Chủ'), 'summonR', (__EN?'True Martial Seven Stars Formation':'Chân Vũ Thất Tiệt Trận'), { proj: 'sword', weapon: 'sword' }], [(__EN?'Wudang Swordsman':'Võ Đang Kiếm Khách'), 'vodang', (__EN?'Tai Chi Sword Intent':'Thái Cực Kiếm Ý')], [(__EN?'Tai Chi Elder':'Thái Cực Đạo Trưởng'), 'caibang', (__EN?'Yin-Yang Tai Chi':'Thái Cực Âm Dương'), { weapon: 'sword' }], [(__EN?'Wudang Grandmaster':'Võ Đang Chưởng Môn'), 'vodang']],
+    ult: { name: (__EN?'Ten Thousand Swords Return':'Vạn Kiếm Quy Tông'), type: 'swordrain', r: 3.2, n: 22, mult: 1.05, cd: 7, wind: 1, big: 1, title: (__EN?'Patriarch Zhang Sanfeng':'Đạo Tổ Tam Phong') } });
+  sect({ k: 'conlon', name: (__EN?'Kunlun':'Côn Lôn'), ch: '崑', col: '#00acc1', col2: '#08333b', pw: 1.02, wp: 'talisman', fem: [5], motto: (__EN?'Western-frontier Taoists · thunder magic, chain lightning':'Đạo phái Tây Vực · lôi pháp, sét lan nhiều mục tiêu'),
     look: LK('#eec5a0', '#202020', 'taoist', '#ffeb3b'), fxc: '#40c4ff',
-    u: [['Côn Lôn Đệ Tử', 'thienvuong', 'Lôi Quyền', { weapon: 'sword' }], ['Thiết Phù Hộ Pháp', 'thieulam', 'Trấn Sơn Phù'], ['Phong Lôi Đạo Đồng', 'conlon', 'Chưởng Tâm Lôi'], ['Ngự Phong Kiếm Khách', 'vodang', 'Ngự Phong Kiếm'],
-        ['Lôi Phù Đạo Trưởng', 'conlon', 'Ngũ Lôi Oanh Đỉnh'], ['Tiên Hạc Đạo Cô', 'summonR', 'Triệu Đạo Binh'], ['Lôi Đình Chân Nhân', 'conlon', 'Cửu Thiên Lôi Động'], ['Côn Lôn Chưởng Môn', 'conlon']],
-    ult: { name: 'Lôi Động Cửu Thiên', type: 'thunder', r: 2.0, n: 7, mult: 3.4, cd: 7, big: 1, title: 'Cửu Thiên Lôi Thần' } });
-  sect({ k: 'tinhtuc', name: 'Tinh Túc', ch: '星', col: '#7e57c2', col2: '#1a0f3a', pw: 0.96, wp: 'sword', fem: [3, 6], motto: 'Tà phái Tây Hạ · tinh kiếm từ trời, độc chưởng',
+    u: [[(__EN?'Kunlun Disciple':'Côn Lôn Đệ Tử'), 'thienvuong', (__EN?'Thunder Fist':'Lôi Quyền'), { weapon: 'sword' }], [(__EN?'Iron Talisman Guardian':'Thiết Phù Hộ Pháp'), 'thieulam', (__EN?'Mountain-Sealing Talisman':'Trấn Sơn Phù')], [(__EN?'Wind-Thunder Acolyte':'Phong Lôi Đạo Đồng'), 'conlon', (__EN?'Palm Thunder':'Chưởng Tâm Lôi')], [(__EN?'Wind-Riding Swordsman':'Ngự Phong Kiếm Khách'), 'vodang', (__EN?'Wind-Riding Sword':'Ngự Phong Kiếm')],
+        [(__EN?'Thunder Talisman Elder':'Lôi Phù Đạo Trưởng'), 'conlon', (__EN?'Five Thunders Strike':'Ngũ Lôi Oanh Đỉnh')], [(__EN?'Crane Priestess':'Tiên Hạc Đạo Cô'), 'summonR', (__EN?'Summon Taoist Soldiers':'Triệu Đạo Binh')], [(__EN?'Thunder Sage':'Lôi Đình Chân Nhân'), 'conlon', (__EN?'Nine Heavens Thunderclap':'Cửu Thiên Lôi Động')], [(__EN?'Kunlun Grandmaster':'Côn Lôn Chưởng Môn'), 'conlon']],
+    ult: { name: (__EN?'Nine Heavens Thunder':'Lôi Động Cửu Thiên'), type: 'thunder', r: 2.0, n: 7, mult: 3.4, cd: 7, big: 1, title: (__EN?'Thunder God of Nine Heavens':'Cửu Thiên Lôi Thần') } });
+  sect({ k: 'tinhtuc', name: (__EN?'Star Lodge':'Tinh Túc'), ch: '星', col: '#7e57c2', col2: '#1a0f3a', pw: 0.96, wp: 'sword', fem: [3, 6], motto: (__EN?'Western Xia dark sect · star swords from the sky, poison palms':'Tà phái Tây Hạ · tinh kiếm từ trời, độc chưởng'),
     look: LK('#e3c0a8', '#0c0814', 'messy', '#e1bee7'), fxc: '#b388ff',
-    u: [['Tinh Túc Đệ Tử', 'thienvuong', 'Hoá Công Chưởng'], ['Đại Lực Hộ Pháp', 'thieulam', 'Hấp Tinh Trấn'], ['Tinh Kiếm Đồ', 'vodang', 'Tinh Quang Kiếm'], ['Độc Chưởng Nữ', 'ngudoc', 'Hủ Thi Độc'],
-        ['Mê Hồn Sư', 'summonR', 'Triệu Tinh Đồ'], ['Tinh La Kiếm Khách', 'vodang', 'Tinh La Kiếm Trận'], ['Tinh Túc Thánh Nữ', 'conlon', 'Tinh Thần Lôi'], ['Tinh Túc Lão Tiên', 'vodang']],
-    ult: { name: 'Tinh Túc Kiếm Vũ', type: 'swordrain', r: 3.4, n: 26, mult: 1.0, cd: 7, big: 1, title: 'Tinh Túc Lão Quái' } });
-  sect({ k: 'hoason', name: 'Hoa Sơn', ch: '華', col: '#90a4ae', col2: '#263238', pw: 1.0, wp: 'sword', fem: [3], motto: 'Ngũ Nhạc kiếm phái · kiếm pháp cận chiến tinh xảo',
+    u: [[(__EN?'Star Lodge Disciple':'Tinh Túc Đệ Tử'), 'thienvuong', (__EN?'Chi-Dissolving Palm':'Hoá Công Chưởng')], [(__EN?'Mighty Guardian':'Đại Lực Hộ Pháp'), 'thieulam', (__EN?'Star-Absorbing Ward':'Hấp Tinh Trấn')], [(__EN?'Star Sword Acolyte':'Tinh Kiếm Đồ'), 'vodang', (__EN?'Starlight Sword':'Tinh Quang Kiếm')], [(__EN?'Poison Palm Maiden':'Độc Chưởng Nữ'), 'ngudoc', (__EN?'Corpse Rot Poison':'Hủ Thi Độc')],
+        [(__EN?'Mesmerist':'Mê Hồn Sư'), 'summonR', (__EN?'Summon Star Acolytes':'Triệu Tinh Đồ')], [(__EN?'Star Net Swordsman':'Tinh La Kiếm Khách'), 'vodang', (__EN?'Star Net Sword Formation':'Tinh La Kiếm Trận')], [(__EN?'Star Lodge Holy Maiden':'Tinh Túc Thánh Nữ'), 'conlon', (__EN?'Star Spirit Thunder':'Tinh Thần Lôi')], [(__EN?'Star Lodge Old Immortal':'Tinh Túc Lão Tiên'), 'vodang']],
+    ult: { name: (__EN?'Star Lodge Sword Rain':'Tinh Túc Kiếm Vũ'), type: 'swordrain', r: 3.4, n: 26, mult: 1.0, cd: 7, big: 1, title: (__EN?'Old Freak of Star Lodge':'Tinh Túc Lão Quái') } });
+  sect({ k: 'hoason', name: (__EN?'Mount Hua':'Hoa Sơn'), ch: '華', col: '#90a4ae', col2: '#263238', pw: 1.0, wp: 'sword', fem: [3], motto: (__EN?'Five Peaks sword school · precise close-range swordplay':'Ngũ Nhạc kiếm phái · kiếm pháp cận chiến tinh xảo'),
     look: LK('#efc8a2', '#141414', 'topknot', '#eceff1'), fxc: '#80d8ff',
-    u: [['Hoa Sơn Kiếm Đồ', 'thienvuong', 'Hữu Phượng Lai Nghi'], ['Kiếm Tông Thủ Vệ', 'thieulam', 'Kiếm Trận Thủ'], ['Khí Tông Đệ Tử', 'vodang', 'Tử Hà Kiếm Khí'], ['Ngọc Nữ Kiếm', 'duongmon', 'Ngọc Nữ Tố Tâm', { proj: 'sword', dt: 'magic' }],
-        ['Hoa Sơn Sư Huynh', 'summonM', 'Hiệu Triệu Sư Đệ'], ['Cuồng Phong Kiếm', 'thienvuong', 'Cuồng Phong Khoái Kiếm'], ['Tử Hà Kiếm Khách', 'caibang', 'Tử Hà Thần Công', { weapon: 'sword' }], ['Phong Thanh Dương', 'thienvuong']],
-    ult: { name: 'Độc Cô Cửu Kiếm', type: 'whirl', r: 3.2, mult: 4.4, cd: 5, sword: 1, big: 1, title: 'Kiếm Thánh Hoa Sơn' } });
-  sect({ k: 'minhgiao', name: 'Minh Giáo', ch: '明', col: '#ef6c00', col2: '#3e1200', pw: 1.04, wp: 'saber', fem: [5], motto: 'Thánh hoả giáo phái · lửa thiêng, cột lửa nện xuống',
+    u: [[(__EN?'Mount Hua Sword Pupil':'Hoa Sơn Kiếm Đồ'), 'thienvuong', (__EN?'Phoenix Arrives':'Hữu Phượng Lai Nghi')], [(__EN?'Sword School Warden':'Kiếm Tông Thủ Vệ'), 'thieulam', (__EN?'Sword Array Guard':'Kiếm Trận Thủ')], [(__EN?'Qi School Disciple':'Khí Tông Đệ Tử'), 'vodang', (__EN?'Purple Mist Sword Qi':'Tử Hà Kiếm Khí')], [(__EN?'Jade Maiden Sword':'Ngọc Nữ Kiếm'), 'duongmon', (__EN?'Jade Maiden Pure Heart':'Ngọc Nữ Tố Tâm'), { proj: 'sword', dt: 'magic' }],
+        [(__EN?'Mount Hua Senior Brother':'Hoa Sơn Sư Huynh'), 'summonM', (__EN?'Rally the Juniors':'Hiệu Triệu Sư Đệ')], [(__EN?'Gale Sword':'Cuồng Phong Kiếm'), 'thienvuong', (__EN?'Gale Lightning Blade':'Cuồng Phong Khoái Kiếm')], [(__EN?'Purple Mist Swordsman':'Tử Hà Kiếm Khách'), 'caibang', (__EN?'Purple Mist Divine Art':'Tử Hà Thần Công'), { weapon: 'sword' }], [(__EN?'Feng Qingyang':'Phong Thanh Dương'), 'thienvuong']],
+    ult: { name: (__EN?'Nine Swords of Dugu':'Độc Cô Cửu Kiếm'), type: 'whirl', r: 3.2, mult: 4.4, cd: 5, sword: 1, big: 1, title: (__EN?'Sword Saint of Mount Hua':'Kiếm Thánh Hoa Sơn') } });
+  sect({ k: 'minhgiao', name: (__EN?'Ming Cult':'Minh Giáo'), ch: '明', col: '#ef6c00', col2: '#3e1200', pw: 1.04, wp: 'saber', fem: [5], motto: (__EN?'Holy-fire cult · sacred flames, pillars of fire from above':'Thánh hoả giáo phái · lửa thiêng, cột lửa nện xuống'),
     look: LK('#d9a77c', '#1a0a00', 'nonla', '#ffd54f'), fxc: '#ff9100',
-    u: [['Minh Giáo Giáo Đồ', 'thienvuong', 'Thánh Hoả Đao'], ['Hộ Giáo Pháp Vương', 'thieulam', 'Hoả Diễm Thuẫn'], ['Ngũ Hành Kỳ Sứ', 'conlon', 'Ngũ Hành Hoả Phù'], ['Thánh Hoả Cung Thủ', 'duongmon', 'Hoả Tiễn', { weapon: 'bow' }],
-        ['Tán Nhân', 'summonM', 'Hiệu Triệu Giáo Đồ'], ['Ba Tư Thánh Nữ', 'ngudoc', 'Thánh Hoả Liệu Nguyên', { proj: 'poison' }], ['Quang Minh Hữu Sứ', 'caibang', 'Càn Khôn Đại Na Di', { weapon: 'saber' }], ['Minh Giáo Giáo Chủ', 'conlon']],
-    ult: { name: 'Thánh Hoả Lệnh', type: 'thunder', r: 2.2, n: 6, mult: 3.6, cd: 7, fire: 1, big: 1, title: 'Quang Minh Giáo Chủ' } });
-  sect({ k: 'tieudao', name: 'Tiêu Dao', ch: '逍', col: '#66bb6a', col2: '#1b3d1e', pw: 1.03, wp: 'fan', fem: [1, 4, 6], motto: 'Ẩn môn thần bí · chưởng khí lan, khống chế, triệu hồi',
+    u: [[(__EN?'Ming Cult Believer':'Minh Giáo Giáo Đồ'), 'thienvuong', (__EN?'Holy Fire Saber':'Thánh Hoả Đao')], [(__EN?'Dharma King Guardian':'Hộ Giáo Pháp Vương'), 'thieulam', (__EN?'Flame Shield':'Hoả Diễm Thuẫn')], [(__EN?'Five Elements Banner Envoy':'Ngũ Hành Kỳ Sứ'), 'conlon', (__EN?'Five Elements Fire Talisman':'Ngũ Hành Hoả Phù')], [(__EN?'Holy Fire Archer':'Thánh Hoả Cung Thủ'), 'duongmon', (__EN?'Fire Arrow':'Hoả Tiễn'), { weapon: 'bow' }],
+        [(__EN?'Wandering Sage':'Tán Nhân'), 'summonM', (__EN?'Rally the Believers':'Hiệu Triệu Giáo Đồ')], [(__EN?'Persian Holy Maiden':'Ba Tư Thánh Nữ'), 'ngudoc', (__EN?'Holy Fire Wildfire':'Thánh Hoả Liệu Nguyên'), { proj: 'poison' }], [(__EN?'Envoy of Light':'Quang Minh Hữu Sứ'), 'caibang', (__EN?'Heaven-Earth Great Shift':'Càn Khôn Đại Na Di'), { weapon: 'saber' }], [(__EN?'Ming Cult Leader':'Minh Giáo Giáo Chủ'), 'conlon']],
+    ult: { name: (__EN?'Holy Fire Decree':'Thánh Hoả Lệnh'), type: 'thunder', r: 2.2, n: 6, mult: 3.6, cd: 7, fire: 1, big: 1, title: (__EN?'Lord of Light':'Quang Minh Giáo Chủ') } });
+  sect({ k: 'tieudao', name: (__EN?'Carefree':'Tiêu Dao'), ch: '逍', col: '#66bb6a', col2: '#1b3d1e', pw: 1.03, wp: 'fan', fem: [1, 4, 6], motto: (__EN?'Hidden mystic school · spreading palm qi, control, summons':'Ẩn môn thần bí · chưởng khí lan, khống chế, triệu hồi'),
     look: LK('#f0cba8', '#ececec', 'topknot', '#fff59d'), fxc: '#b2ff59',
-    u: [['Tiêu Dao Đồng Tử', 'thienvuong', 'Thiên Sơn Chiết Mai Thủ'], ['Lăng Ba Thị Nữ', 'thieulam', 'Lăng Ba Vi Bộ'], ['Bắc Minh Đệ Tử', 'conlon', 'Bắc Minh Thần Công'], ['Cầm Kỳ Thư Sĩ', 'summonR', 'Triệu Đồng Tử'],
-        ['Thiên Sơn Đồng Lão', 'ngudoc', 'Sinh Tử Phù', { proj: 'petal' }], ['Họa Tiên', 'duongmon', 'Thần Bút Điểm Huyệt', { proj: 'petal', dt: 'magic' }], ['Lý Thu Thuỷ', 'conlon', 'Bạch Hồng Chưởng'], ['Tiêu Dao Tử', 'conlon']],
-    ult: { name: 'Thiên Sơn Lục Dương Chưởng', type: 'thunder', r: 2.4, n: 6, mult: 2.6, stun: 1.4, cd: 7, jade: 1, big: 1, title: 'Tiêu Dao Thần Tiên' } });
-  sect({ k: 'doanthi', name: 'Đoàn Thị', ch: '段', col: '#fbc02d', col2: '#5d4037', pw: 1.01, wp: 'sword', fem: [4], motto: 'Hoàng tộc Đại Lý · chỉ lực kiếm khí bắn xuyên',
+    u: [[(__EN?'Carefree Page':'Tiêu Dao Đồng Tử'), 'thienvuong', (__EN?'Plum-Plucking Hand':'Thiên Sơn Chiết Mai Thủ')], [(__EN?'Wave-Treading Maid':'Lăng Ba Thị Nữ'), 'thieulam', (__EN?'Wave-Treading Steps':'Lăng Ba Vi Bộ')], [(__EN?'Northern Abyss Disciple':'Bắc Minh Đệ Tử'), 'conlon', (__EN?'Northern Abyss Art':'Bắc Minh Thần Công')], [(__EN?'Zither-and-Chess Scholar':'Cầm Kỳ Thư Sĩ'), 'summonR', (__EN?'Summon the Pages':'Triệu Đồng Tử')],
+        [(__EN?'Mountain Matriarch':'Thiên Sơn Đồng Lão'), 'ngudoc', (__EN?'Life-and-Death Talisman':'Sinh Tử Phù'), { proj: 'petal' }], [(__EN?'Painting Fairy':'Họa Tiên'), 'duongmon', (__EN?'Divine Brush Strike':'Thần Bút Điểm Huyệt'), { proj: 'petal', dt: 'magic' }], [(__EN?'Li Qiushui':'Lý Thu Thuỷ'), 'conlon', (__EN?'White Rainbow Palm':'Bạch Hồng Chưởng')], [(__EN?'Carefree Master':'Tiêu Dao Tử'), 'conlon']],
+    ult: { name: (__EN?'Six Yang Palms of Tianshan':'Thiên Sơn Lục Dương Chưởng'), type: 'thunder', r: 2.4, n: 6, mult: 2.6, stun: 1.4, cd: 7, jade: 1, big: 1, title: (__EN?'Carefree Immortal':'Tiêu Dao Thần Tiên') } });
+  sect({ k: 'doanthi', name: (__EN?'Duan Clan':'Đoàn Thị'), ch: '段', col: '#fbc02d', col2: '#5d4037', pw: 1.01, wp: 'sword', fem: [4], motto: (__EN?'Dali royal family · piercing finger-sword qi':'Hoàng tộc Đại Lý · chỉ lực kiếm khí bắn xuyên'),
     look: LK('#f0c8a0', '#141010', 'topknot', '#ffffff'), fxc: '#ffd740',
-    u: [['Đại Lý Thị Vệ', 'thienvuong', 'Ngự Tiền Đao', { weapon: 'saber' }], ['Thiên Long Tự Tăng', 'thieulam', 'Thiên Long Trấn', { weapon: 'staff' }], ['Nhất Dương Chỉ Đệ Tử', 'duongmon', 'Nhất Dương Chỉ', { proj: 'sword', dt: 'magic' }], ['Hoàng Gia Ngự Y', 'ngamy', 'Hoàng Gia Linh Dược'],
-        ['Quận Chúa Đại Lý', 'summonR', 'Triệu Thị Vệ'], ['Thiên Long Kiếm Khách', 'vodang', 'Thiên Long Kiếm'], ['Nhất Đăng Đại Sư', 'conlon', 'Tiên Thiên Công'], ['Đoàn Dự', 'duongmon', null, { proj: 'sword', dt: 'magic' }]],
-    ult: { name: 'Lục Mạch Thần Kiếm', type: 'fan', n: 6, sp: 0.16, mult: 4.0, cd: 4, sword: 1, big: 1, title: 'Thiên Long Hoàng Đế' } });
+    u: [[(__EN?'Dali Royal Guard':'Đại Lý Thị Vệ'), 'thienvuong', (__EN?'Imperial Saber':'Ngự Tiền Đao'), { weapon: 'saber' }], [(__EN?'Heavenly Dragon Monk':'Thiên Long Tự Tăng'), 'thieulam', (__EN?'Heavenly Dragon Ward':'Thiên Long Trấn'), { weapon: 'staff' }], [(__EN?'One Yang Finger Disciple':'Nhất Dương Chỉ Đệ Tử'), 'duongmon', (__EN?'One Yang Finger':'Nhất Dương Chỉ'), { proj: 'sword', dt: 'magic' }], [(__EN?'Royal Physician':'Hoàng Gia Ngự Y'), 'ngamy', (__EN?'Royal Elixir':'Hoàng Gia Linh Dược')],
+        [(__EN?'Dali Princess':'Quận Chúa Đại Lý'), 'summonR', (__EN?'Summon the Guards':'Triệu Thị Vệ')], [(__EN?'Heavenly Dragon Swordsman':'Thiên Long Kiếm Khách'), 'vodang', (__EN?'Heavenly Dragon Sword':'Thiên Long Kiếm')], [(__EN?'Master Yideng':'Nhất Đăng Đại Sư'), 'conlon', (__EN?'Innate Qi Art':'Tiên Thiên Công')], [(__EN?'Duan Yu':'Đoàn Dự'), 'duongmon', null, { proj: 'sword', dt: 'magic' }]],
+    ult: { name: (__EN?'Six Meridians Divine Sword':'Lục Mạch Thần Kiếm'), type: 'fan', n: 6, sp: 0.16, mult: 4.0, cd: 4, sword: 1, big: 1, title: (__EN?'Heavenly Dragon Emperor':'Thiên Long Hoàng Đế') } });
   // ---- Các phái nhỏ (kiếm hiệp Kim Dung) ----
-  sect({ k: 'comoo', name: 'Cổ Mộ', ch: '墓', col: '#eceff1', col2: '#37474f', pw: 0.97, wp: 'sword', fem: [0, 2, 4, 5, 7], motto: 'Mộ cổ Chung Nam · Ngọc Nữ Tâm Kinh, ong ngọc độc châm',
+  sect({ k: 'comoo', name: (__EN?'Ancient Tomb':'Cổ Mộ'), ch: '墓', col: '#eceff1', col2: '#37474f', pw: 0.97, wp: 'sword', fem: [0, 2, 4, 5, 7], motto: (__EN?'Tomb of Zhongnan · Jade Maiden Scripture, venom-needle jade bees':'Mộ cổ Chung Nam · Ngọc Nữ Tâm Kinh, ong ngọc độc châm'),
     look: LK('#f0d0b8', '#0a0a0a', 'longhair', '#b0bec5'), fxc: '#ffe57f',
-    u: [['Cổ Mộ Thị Nữ', 'thienvuong', 'Thiên La Địa Võng Thủ'], ['Thủ Mộ Nhân', 'thieulam', 'Huyền Thiết Trấn', { weapon: 'sword' }], ['Ngọc Phong Nữ', 'summonR', 'Triệu Thị Nữ', { proj: 'petal' }], ['Huyền Thiết Kiếm Khách', 'caibang', 'Huyền Thiết Trọng Kiếm', { weapon: 'sword' }],
-        ['Ngọc Nữ Kiếm Tiên', 'vodang', 'Ngọc Nữ Tố Tâm Kiếm'], ['Băng Phách Ngân Châm', 'duongmon', 'Băng Phách Ngân Châm', { proj: 'dart' }], ['Thần Điêu Hiệp', 'thienvuong', 'Ảm Nhiên Tiêu Hồn Chưởng'], ['Tiểu Long Nữ', 'duongmon', null, { proj: 'petal', dt: 'magic' }]],
-    ult: { name: 'Ngọc Phong Vạn Châm', type: 'fan', n: 24, sp: 0.07, mult: 1.3, cd: 5, bee: 1, big: 1, title: 'Cổ Mộ Tiên Tử' } });
-  sect({ k: 'nhatnguyet', name: 'Nhật Nguyệt Thần Giáo', ch: '月', col: '#ad1457', col2: '#1a0010', pw: 1.05, wp: 'saber', fem: [4], motto: 'Ma giáo Hắc Mộc Nhai · Hấp Tinh Đại Pháp hút máu địch',
+    u: [[(__EN?'Tomb Maid':'Cổ Mộ Thị Nữ'), 'thienvuong', (__EN?'Heaven-and-Earth Net Hand':'Thiên La Địa Võng Thủ')], [(__EN?'Tomb Keeper':'Thủ Mộ Nhân'), 'thieulam', (__EN?'Dark Iron Ward':'Huyền Thiết Trấn'), { weapon: 'sword' }], [(__EN?'Jade Bee Maiden':'Ngọc Phong Nữ'), 'summonR', (__EN?'Summon the Maids':'Triệu Thị Nữ'), { proj: 'petal' }], [(__EN?'Dark Iron Swordsman':'Huyền Thiết Kiếm Khách'), 'caibang', (__EN?'Dark Iron Greatsword':'Huyền Thiết Trọng Kiếm'), { weapon: 'sword' }],
+        [(__EN?'Jade Maiden Sword Fairy':'Ngọc Nữ Kiếm Tiên'), 'vodang', (__EN?'Jade Maiden Pure Heart Sword':'Ngọc Nữ Tố Tâm Kiếm')], [(__EN?'Ice Soul Silver Needle':'Băng Phách Ngân Châm'), 'duongmon', (__EN?'Ice Soul Silver Needle':'Băng Phách Ngân Châm'), { proj: 'dart' }], [(__EN?'Condor Hero':'Thần Điêu Hiệp'), 'thienvuong', (__EN?'Soul-Shattering Palm':'Ảm Nhiên Tiêu Hồn Chưởng')], [(__EN?'Little Dragon Maiden':'Tiểu Long Nữ'), 'duongmon', null, { proj: 'petal', dt: 'magic' }]],
+    ult: { name: (__EN?'Ten Thousand Jade Bee Stings':'Ngọc Phong Vạn Châm'), type: 'fan', n: 24, sp: 0.07, mult: 1.3, cd: 5, bee: 1, big: 1, title: (__EN?'Ancient Tomb Fairy':'Cổ Mộ Tiên Tử') } });
+  sect({ k: 'nhatnguyet', name: (__EN?'Sun Moon Cult':'Nhật Nguyệt Thần Giáo'), ch: '月', col: '#ad1457', col2: '#1a0010', pw: 1.05, wp: 'saber', fem: [4], motto: (__EN?'Blackwood Cliff demon cult · Star-Absorbing Art drains enemies':'Ma giáo Hắc Mộc Nhai · Hấp Tinh Đại Pháp hút máu địch'),
     look: LK('#e0b090', '#0a0005', 'hood', '#ffd54f'), fxc: '#ff4081',
-    u: [['Ma Giáo Giáo Đồ', 'thienvuong', 'Hắc Mộc Đao'], ['Hắc Mộc Hộ Vệ', 'thieulam', 'Hắc Mộc Trấn'], ['Thần Giáo Trưởng Lão', 'summonM', 'Hiệu Triệu Giáo Đồ'], ['Tam Thi Não Thần Đan Sứ', 'ngudoc', 'Tam Thi Độc'],
-        ['Thánh Cô', 'summonR', 'Triệu Thần Giáo Binh', { weapon: 'fan' }], ['Quỳ Hoa Sát Thủ', 'duongmon', 'Quỳ Hoa Châm', { proj: 'dart' }], ['Hướng Hữu Sứ', 'caibang', 'Phá Thiên Chưởng', { weapon: 'saber' }], ['Nhậm Ngã Hành', 'thienvuong']],
-    ult: { name: 'Hấp Tinh Đại Pháp', type: 'drain', r: 3.2, mult: 2.6, heal: 0.6, cd: 6, big: 1, title: 'Nhật Nguyệt Giáo Chủ' } });
-  sect({ k: 'toanchan', name: 'Toàn Chân', ch: '全', col: '#5c6bc0', col2: '#1a237e', pw: 1.08, wp: 'sword', fem: [5], motto: 'Đạo môn Chung Nam · Thiên Cương Bắc Đẩu trận, triệu hồi đạo sĩ',
+    u: [[(__EN?'Sun Moon Cultist':'Ma Giáo Giáo Đồ'), 'thienvuong', (__EN?'Blackwood Saber':'Hắc Mộc Đao')], [(__EN?'Blackwood Guard':'Hắc Mộc Hộ Vệ'), 'thieulam', (__EN?'Blackwood Ward':'Hắc Mộc Trấn')], [(__EN?'Cult Elder':'Thần Giáo Trưởng Lão'), 'summonM', (__EN?'Rally the Believers':'Hiệu Triệu Giáo Đồ')], [(__EN?'Three-Worm Pill Envoy':'Tam Thi Não Thần Đan Sứ'), 'ngudoc', (__EN?'Three-Worm Poison':'Tam Thi Độc')],
+        [(__EN?'Holy Aunt':'Thánh Cô'), 'summonR', (__EN?'Summon Cult Soldiers':'Triệu Thần Giáo Binh'), { weapon: 'fan' }], [(__EN?'Sunflower Assassin':'Quỳ Hoa Sát Thủ'), 'duongmon', (__EN?'Sunflower Needle':'Quỳ Hoa Châm'), { proj: 'dart' }], [(__EN?'Right Envoy Xiang':'Hướng Hữu Sứ'), 'caibang', (__EN?'Sky-Breaking Palm':'Phá Thiên Chưởng'), { weapon: 'saber' }], [(__EN?'Ren Woxing':'Nhậm Ngã Hành'), 'thienvuong']],
+    ult: { name: (__EN?'Star-Absorbing Art':'Hấp Tinh Đại Pháp'), type: 'drain', r: 3.2, mult: 2.6, heal: 0.6, cd: 6, big: 1, title: (__EN?'Sun Moon Cult Leader':'Nhật Nguyệt Giáo Chủ') } });
+  sect({ k: 'toanchan', name: (__EN?'Quanzhen':'Toàn Chân'), ch: '全', col: '#5c6bc0', col2: '#1a237e', pw: 1.08, wp: 'sword', fem: [5], motto: (__EN?'Taoists of Zhongnan · Big Dipper array, summons Taoists':'Đạo môn Chung Nam · Thiên Cương Bắc Đẩu trận, triệu hồi đạo sĩ'),
     look: LK('#efc8a2', '#1a1a1a', 'taoist', '#ffffff'), fxc: '#8c9eff',
-    u: [['Toàn Chân Đạo Đồng', 'thienvuong', 'Toàn Chân Kiếm Pháp'], ['Bắc Đẩu Thủ Vệ', 'thieulam', 'Bắc Đẩu Trấn'], ['Thiên Cương Trận Chủ', 'summonR', 'Thiên Cương Bắc Đẩu Trận', { proj: 'sword' }], ['Đồng Tử Công Đạo Sĩ', 'conlon', 'Đồng Tử Công'],
-        ['Thất Tử Đạo Trưởng', 'summonM', 'Thất Tử Hiệu Triệu'], ['Ngọc Thanh Đạo Cô', 'ngamy', 'Ngọc Thanh Đan'], ['Kim Nhạn Kiếm Khách', 'vodang', 'Kim Nhạn Công'], ['Vương Trùng Dương', 'conlon']],
-    ult: { name: 'Tiên Thiên Công', type: 'thunder', r: 2.3, n: 7, mult: 3.0, cd: 7, jade: 1, big: 1, title: 'Trung Thần Thông' } });
-  sect({ k: 'bachda', name: 'Bạch Đà Sơn', ch: '駝', col: '#8d6e63', col2: '#1f1410', pw: 0.98, wp: 'stick', fem: [3], motto: 'Tây Độc Âu Dương · Cáp Mô Công chấn địa, rắn độc',
+    u: [[(__EN?'Quanzhen Acolyte':'Toàn Chân Đạo Đồng'), 'thienvuong', (__EN?'Quanzhen Swordplay':'Toàn Chân Kiếm Pháp')], [(__EN?'Big Dipper Warden':'Bắc Đẩu Thủ Vệ'), 'thieulam', (__EN?'Big Dipper Ward':'Bắc Đẩu Trấn')], [(__EN?'Big Dipper Array Master':'Thiên Cương Trận Chủ'), 'summonR', (__EN?'Big Dipper Formation':'Thiên Cương Bắc Đẩu Trận'), { proj: 'sword' }], [(__EN?'Youthful Qi Taoist':'Đồng Tử Công Đạo Sĩ'), 'conlon', (__EN?'Youthful Qi Art':'Đồng Tử Công')],
+        [(__EN?'Seven Masters Elder':'Thất Tử Đạo Trưởng'), 'summonM', (__EN?'Call of the Seven Masters':'Thất Tử Hiệu Triệu')], [(__EN?'Jade Purity Priestess':'Ngọc Thanh Đạo Cô'), 'ngamy', (__EN?'Jade Purity Pill':'Ngọc Thanh Đan')], [(__EN?'Golden Goose Swordsman':'Kim Nhạn Kiếm Khách'), 'vodang', (__EN?'Golden Goose Art':'Kim Nhạn Công')], [(__EN?'Wang Chongyang':'Vương Trùng Dương'), 'conlon']],
+    ult: { name: (__EN?'Innate Qi Art':'Tiên Thiên Công'), type: 'thunder', r: 2.3, n: 7, mult: 3.0, cd: 7, jade: 1, big: 1, title: (__EN?'Central Divinity':'Trung Thần Thông') } });
+  sect({ k: 'bachda', name: (__EN?'White Camel Mountain':'Bạch Đà Sơn'), ch: '駝', col: '#8d6e63', col2: '#1f1410', pw: 0.98, wp: 'stick', fem: [3], motto: (__EN?'Western Venom Ouyang · Toad Stance quakes, venomous snakes':'Tây Độc Âu Dương · Cáp Mô Công chấn địa, rắn độc'),
     look: LK('#d7a77c', '#0a0a0a', 'nonla', '#a5d6a7'), fxc: '#aeea00',
-    u: [['Bạch Đà Đệ Tử', 'thienvuong', 'Linh Xà Quyền'], ['Xà Trận Hộ Vệ', 'thieulam', 'Xà Trận Trấn'], ['Xà Phu', 'summonR', 'Triệu Xà Đồ', { proj: 'poison', dot: 6 }], ['Độc Xà Nữ', 'ngudoc', 'Xà Độc Vụ'],
-        ['Linh Xà Trượng Khách', 'thienvuong', 'Linh Xà Trượng Pháp'], ['Bạch Đà Thiếu Chủ', 'summonM', 'Hiệu Triệu Xà Nô'], ['Âu Dương Trưởng Lão', 'ngudoc', 'Thông Tý Độc'], ['Âu Dương Phong', 'thieulam']],
-    ult: { name: 'Cáp Mô Công', type: 'shock', r: 3.6, mult: 3.4, stun: 1.2, cd: 7, toad: 1, big: 1, title: 'Tây Độc' } });
-  sect({ k: 'daohoa', name: 'Đào Hoa Đảo', ch: '桃', col: '#ec407a', col2: '#3a0a1e', pw: 1.01, wp: 'fan', fem: [1, 4, 6], motto: 'Đông Tà Hoàng Dược Sư · Lạc Anh Thần Kiếm, Đạn Chỉ Thần Thông',
+    u: [[(__EN?'White Camel Disciple':'Bạch Đà Đệ Tử'), 'thienvuong', (__EN?'Spirit Snake Fist':'Linh Xà Quyền')], [(__EN?'Snake Pit Guard':'Xà Trận Hộ Vệ'), 'thieulam', (__EN?'Snake Pit Ward':'Xà Trận Trấn')], [(__EN?'Snake Charmer':'Xà Phu'), 'summonR', (__EN?'Summon Snake Pupils':'Triệu Xà Đồ'), { proj: 'poison', dot: 6 }], [(__EN?'Viper Maiden':'Độc Xà Nữ'), 'ngudoc', (__EN?'Snake Venom Mist':'Xà Độc Vụ')],
+        [(__EN?'Snake Staff Wielder':'Linh Xà Trượng Khách'), 'thienvuong', (__EN?'Snake Staff Art':'Linh Xà Trượng Pháp')], [(__EN?'White Camel Young Master':'Bạch Đà Thiếu Chủ'), 'summonM', (__EN?'Call the Snake Thralls':'Hiệu Triệu Xà Nô')], [(__EN?'Elder Ouyang':'Âu Dương Trưởng Lão'), 'ngudoc', (__EN?'Long-Arm Venom':'Thông Tý Độc')], [(__EN?'Ouyang Feng':'Âu Dương Phong'), 'thieulam']],
+    ult: { name: (__EN?'Toad Stance':'Cáp Mô Công'), type: 'shock', r: 3.6, mult: 3.4, stun: 1.2, cd: 7, toad: 1, big: 1, title: (__EN?'Western Venom':'Tây Độc') } });
+  sect({ k: 'daohoa', name: (__EN?'Peach Blossom Isle':'Đào Hoa Đảo'), ch: '桃', col: '#ec407a', col2: '#3a0a1e', pw: 1.01, wp: 'fan', fem: [1, 4, 6], motto: (__EN?'Eastern Heretic Huang Yaoshi · Falling Petal Sword, Flicking Finger':'Đông Tà Hoàng Dược Sư · Lạc Anh Thần Kiếm, Đạn Chỉ Thần Thông'),
     look: LK('#f0c8a8', '#0c0808', 'topknot', '#ffd1e3'), fxc: '#ff80ab',
-    u: [['Đào Hoa Đồng Tử', 'thienvuong', 'Lạc Anh Chưởng'], ['Á Bộc', 'thieulam', 'Đào Hoa Trận'], ['Ngọc Tiêu Thị Nữ', 'summonR', 'Triệu Đồng Tử', { weapon: 'fan' }], ['Đạn Chỉ Đệ Tử', 'duongmon', 'Đạn Chỉ Thần Thông', { proj: 'dart' }],
-        ['Bích Hải Cầm Nữ', 'conlon', 'Bích Hải Triều Sinh Khúc'], ['Lạc Anh Kiếm Khách', 'vodang', 'Lạc Anh Thần Kiếm'], ['Hoàng Dung', 'ngamy', 'Cửu Hoa Ngọc Lộ Hoàn'], ['Hoàng Dược Sư', 'vodang']],
-    ult: { name: 'Lạc Anh Thần Kiếm Vũ', type: 'swordrain', r: 3.4, n: 24, mult: 1.05, cd: 7, petal: 1, big: 1, title: 'Đông Tà' } });
-  sect({ k: 'modung', name: 'Mộ Dung', ch: '慕', col: '#3949ab', col2: '#0d1240', pw: 1.03, wp: 'sword', fem: [2, 5], motto: 'Cô Tô thế gia · Đấu Chuyển Tinh Di, lấy đạo người trả lại người',
+    u: [[(__EN?'Peach Blossom Page':'Đào Hoa Đồng Tử'), 'thienvuong', (__EN?'Falling Petal Palm':'Lạc Anh Chưởng')], [(__EN?'Mute Servant':'Á Bộc'), 'thieulam', (__EN?'Peach Blossom Formation':'Đào Hoa Trận')], [(__EN?'Jade Flute Maid':'Ngọc Tiêu Thị Nữ'), 'summonR', (__EN?'Summon the Pages':'Triệu Đồng Tử'), { weapon: 'fan' }], [(__EN?'Flicking Finger Disciple':'Đạn Chỉ Đệ Tử'), 'duongmon', (__EN?'Divine Flicking Finger':'Đạn Chỉ Thần Thông'), { proj: 'dart' }],
+        [(__EN?'Sea-Blue Zither Maiden':'Bích Hải Cầm Nữ'), 'conlon', (__EN?'Tide-Rising Melody':'Bích Hải Triều Sinh Khúc')], [(__EN?'Falling Petal Swordsman':'Lạc Anh Kiếm Khách'), 'vodang', (__EN?'Falling Petal Divine Sword':'Lạc Anh Thần Kiếm')], [(__EN?'Huang Rong':'Hoàng Dung'), 'ngamy', (__EN?'Nine-Flower Jade Dew Pill':'Cửu Hoa Ngọc Lộ Hoàn')], [(__EN?'Huang Yaoshi':'Hoàng Dược Sư'), 'vodang']],
+    ult: { name: (__EN?'Falling Petal Sword Dance':'Lạc Anh Thần Kiếm Vũ'), type: 'swordrain', r: 3.4, n: 24, mult: 1.05, cd: 7, petal: 1, big: 1, title: (__EN?'Eastern Heretic':'Đông Tà') } });
+  sect({ k: 'modung', name: (__EN?'Murong':'Mộ Dung'), ch: '慕', col: '#3949ab', col2: '#0d1240', pw: 1.03, wp: 'sword', fem: [2, 5], motto: (__EN?'Gusu noble clan · Star Shift, turning foes\' moves against them':'Cô Tô thế gia · Đấu Chuyển Tinh Di, lấy đạo người trả lại người'),
     look: LK('#efc8a2', '#101010', 'topknot', '#c5cae9'), fxc: '#82b1ff',
-    u: [['Yến Tử Ổ Gia Nhân', 'thienvuong', 'Cô Tô Quyền'], ['Tứ Đại Gia Tướng', 'thieulam', 'Gia Tướng Trận', { weapon: 'spear' }], ['Vương Cô Nương', 'summonR', 'Triệu Gia Nhân'], ['Bao Bất Đồng', 'thienvuong', 'Phi Cáp Trảm'],
-        ['Phong Ba Ác', 'caibang', 'Phong Ba Đao', { weapon: 'saber' }], ['A Châu', 'ngamy', 'Dịch Dung Hồi Phục'], ['Mộ Dung Bác', 'conlon', 'Tham Hợp Chỉ'], ['Mộ Dung Phục', 'vodang']],
-    ult: { name: 'Đấu Chuyển Tinh Di', type: 'drain', r: 3.0, mult: 2.8, heal: 0.4, reflect: 1, cd: 6, big: 1, title: 'Cô Tô Mộ Dung' } });
+    u: [[(__EN?'Swallow Dock Servant':'Yến Tử Ổ Gia Nhân'), 'thienvuong', (__EN?'Gusu Fist':'Cô Tô Quyền')], [(__EN?'Four Great Retainers':'Tứ Đại Gia Tướng'), 'thieulam', (__EN?'Retainer Formation':'Gia Tướng Trận'), { weapon: 'spear' }], [(__EN?'Lady Wang':'Vương Cô Nương'), 'summonR', (__EN?'Summon the Servants':'Triệu Gia Nhân')], [(__EN?'Bao Butong':'Bao Bất Đồng'), 'thienvuong', (__EN?'Flying Pigeon Slash':'Phi Cáp Trảm')],
+        [(__EN?'Feng Bo\'e':'Phong Ba Ác'), 'caibang', (__EN?'Storm Saber':'Phong Ba Đao'), { weapon: 'saber' }], [(__EN?'A\'Zhu':'A Châu'), 'ngamy', (__EN?'Disguise Recovery':'Dịch Dung Hồi Phục')], [(__EN?'Murong Bo':'Mộ Dung Bác'), 'conlon', (__EN?'Merging Finger':'Tham Hợp Chỉ')], [(__EN?'Murong Fu':'Mộ Dung Phục'), 'vodang']],
+    ult: { name: (__EN?'Star Shift':'Đấu Chuyển Tinh Di'), type: 'drain', r: 3.0, mult: 2.8, heal: 0.4, reflect: 1, cd: 6, big: 1, title: (__EN?'Gusu Murong':'Cô Tô Mộ Dung') } });
   // ---- NHÂN VẬT CHÍNH: linh vật ra trận, mạnh dần theo đợt, nâng được 5 cấp ----
   var HEROES = {
-    bachy: { name: 'Bạch Y Tiên Nữ', arch: 'ngamy', hp: 360, dmg: 15, cd: 1.0, range: 4.2, spd: 2.6, dt: 'magic', proj: 'petal', heal: 38, fxc: '#9fd3ff',
-      skill: { name: 'Băng Liên Phổ Độ', type: 'massheal', r: 4.0, amt: 90, cd: 7, dmgmult: 2, big: 1 } },
-    honglien: { name: 'Hồng Liên Kiếm Cơ', arch: 'thienvuong', hp: 620, dmg: 21, cd: 0.8, range: 1.0, spd: 3.0, melee: true, dt: 'phys', fxc: '#ff5252',
-      skill: { name: 'Hồng Liên Song Kiếm Vũ', type: 'whirl', r: 2.6, mult: 3.0, cd: 5, sword: 1, big: 1 } },
-    thanhlong: { name: 'Thanh Long Kiếm Khách', arch: 'vodang', hp: 400, dmg: 24, cd: 1.2, range: 4.4, spd: 2.6, dt: 'magic', proj: 'sword', splash: 1.0, fxc: '#64ffda',
-      skill: { name: 'Thanh Long Kiếm Trận', type: 'swordrain', r: 3.0, n: 16, mult: 1.1, cd: 6, wind: 1, big: 1 } },
-    kimgiap: { name: 'Kim Giáp Thiên Tướng', arch: 'thieulam', hp: 820, dmg: 18, cd: 1.0, range: 1.1, spd: 2.4, melee: true, dt: 'phys', armor: 0.25, fxc: '#ffd740',
-      skill: { name: 'Thiên Tướng Phá Quân', type: 'shock', r: 3.0, mult: 2.8, stun: 1.4, cd: 6, big: 1 } }
+    bachy: { name: (__EN?'White-Robed Fairy':'Bạch Y Tiên Nữ'), arch: 'ngamy', hp: 360, dmg: 15, cd: 1.0, range: 4.2, spd: 2.6, dt: 'magic', proj: 'petal', heal: 38, fxc: '#9fd3ff',
+      skill: { name: (__EN?'Ice Lotus Salvation':'Băng Liên Phổ Độ'), type: 'massheal', r: 4.0, amt: 90, cd: 7, dmgmult: 2, big: 1 } },
+    honglien: { name: (__EN?'Red Lotus Sword Maiden':'Hồng Liên Kiếm Cơ'), arch: 'thienvuong', hp: 620, dmg: 21, cd: 0.8, range: 1.0, spd: 3.0, melee: true, dt: 'phys', fxc: '#ff5252',
+      skill: { name: (__EN?'Red Lotus Twin Sword Dance':'Hồng Liên Song Kiếm Vũ'), type: 'whirl', r: 2.6, mult: 3.0, cd: 5, sword: 1, big: 1 } },
+    thanhlong: { name: (__EN?'Azure Dragon Swordsman':'Thanh Long Kiếm Khách'), arch: 'vodang', hp: 400, dmg: 24, cd: 1.2, range: 4.4, spd: 2.6, dt: 'magic', proj: 'sword', splash: 1.0, fxc: '#64ffda',
+      skill: { name: (__EN?'Azure Dragon Sword Formation':'Thanh Long Kiếm Trận'), type: 'swordrain', r: 3.0, n: 16, mult: 1.1, cd: 6, wind: 1, big: 1 } },
+    kimgiap: { name: (__EN?'Golden-Armored General':'Kim Giáp Thiên Tướng'), arch: 'thieulam', hp: 820, dmg: 18, cd: 1.0, range: 1.1, spd: 2.4, melee: true, dt: 'phys', armor: 0.25, fxc: '#ffd740',
+      skill: { name: (__EN?'Celestial General\'s Rout':'Thiên Tướng Phá Quân'), type: 'shock', r: 3.0, mult: 2.8, stun: 1.4, cd: 6, big: 1 } }
   };
-  for (var hk in HEROES) { var H = HEROES[hk]; H.cost = 60; H.hero = true; H.sect = 'hero'; H.col = H.fxc; H.col2 = '#2a1a10'; H.ch = '主'; H.role = 'Nhân vật chính · mạnh dần mỗi đợt'; H.up = { name: H.name + ' · Tuyệt Thế' }; H.ult = true; UNITS['hero_' + hk] = H; }
+  for (var hk in HEROES) { var H = HEROES[hk]; H.cost = 60; H.hero = true; H.sect = 'hero'; H.col = H.fxc; H.col2 = '#2a1a10'; H.ch = '主'; H.role = (__EN?'Hero · grows stronger every wave':'Nhân vật chính · mạnh dần mỗi đợt'); H.up = { name: H.name + (__EN?' · Peerless':' · Tuyệt Thế') }; H.ult = true; UNITS['hero_' + hk] = H; }
   var UNIT_ORDER = Object.keys(UNITS).filter(function (k) { return !UNITS[k].hero; });
 
   // ---- Giặc (quái theo đợt) ----
   var CREEPS = {
-    sontac:  { name: 'Giặc Khăn Vàng', hp: 70, dmg: 7, cd: 1.0, range: 0.9, spd: 1.4, bounty: 2, leak: 1, col: '#8d6e63', size: 1 },
-    soi:     { name: 'Chiến Khuyển Mông Nguyên', hp: 45, dmg: 5, cd: 0.8, range: 0.8, spd: 2.5, bounty: 1, leak: 1, col: '#9e9e9e', size: 0.9, beast: true },
-    cungtac: { name: 'Cung Thủ Khăn Vàng', hp: 52, dmg: 8, cd: 1.3, range: 3.4, spd: 1.3, bounty: 2, leak: 1, col: '#6d4c41', size: 1, ranged: true },
-    thietgiap:{ name: 'Thiết Kỵ Mông Nguyên', hp: 135, dmg: 9, cd: 1.2, range: 0.9, spd: 1.0, bounty: 3, leak: 2, col: '#607d8b', size: 1.15, armor: 0.45 },
-    yeuho:   { name: 'Yêu Hồ', hp: 85, dmg: 10, cd: 0.9, range: 0.9, spd: 1.9, bounty: 3, leak: 1, col: '#ff7043', size: 0.95, mres: 0.45, beast: true },
-    hovuong: { name: 'Hổ Vương', hp: 1300, dmg: 38, cd: 1.4, range: 1.2, spd: 1.1, bounty: 30, leak: 5, col: '#ff9800', size: 2.0, boss: true, beast: true },
-    trai_chu:{ name: 'Hoàng Cân Đại Soái', hp: 1500, dmg: 42, cd: 1.3, range: 1.2, spd: 1.0, bounty: 40, leak: 6, col: '#37474f', size: 2.0, boss: true, armor: 0.3 },
-    huyetma: { name: 'Phiến Tướng Biện Kinh', hp: 1600, dmg: 46, cd: 1.2, range: 1.2, spd: 1.2, bounty: 50, leak: 7, col: '#c62828', size: 2.1, boss: true, mres: 0.3 },
-    mavuong: { name: 'Mông Nguyên Đại Hãn', hp: 2000, dmg: 55, cd: 1.2, range: 1.3, spd: 1.0, bounty: 80, leak: 10, col: '#4a148c', size: 2.4, boss: true, armor: 0.25, mres: 0.25 },
+    sontac:  { name: (__EN?'Yellow Turban Rebel':'Giặc Khăn Vàng'), hp: 70, dmg: 7, cd: 1.0, range: 0.9, spd: 1.4, bounty: 2, leak: 1, col: '#8d6e63', size: 1 },
+    soi:     { name: (__EN?'Mongol War Hound':'Chiến Khuyển Mông Nguyên'), hp: 45, dmg: 5, cd: 0.8, range: 0.8, spd: 2.5, bounty: 1, leak: 1, col: '#9e9e9e', size: 0.9, beast: true },
+    cungtac: { name: (__EN?'Yellow Turban Archer':'Cung Thủ Khăn Vàng'), hp: 52, dmg: 8, cd: 1.3, range: 3.4, spd: 1.3, bounty: 2, leak: 1, col: '#6d4c41', size: 1, ranged: true },
+    thietgiap:{ name: (__EN?'Mongol Iron Cavalry':'Thiết Kỵ Mông Nguyên'), hp: 135, dmg: 9, cd: 1.2, range: 0.9, spd: 1.0, bounty: 3, leak: 2, col: '#607d8b', size: 1.15, armor: 0.45 },
+    yeuho:   { name: (__EN?'Demon Fox':'Yêu Hồ'), hp: 85, dmg: 10, cd: 0.9, range: 0.9, spd: 1.9, bounty: 3, leak: 1, col: '#ff7043', size: 0.95, mres: 0.45, beast: true },
+    hovuong: { name: (__EN?'Tiger King':'Hổ Vương'), hp: 1300, dmg: 38, cd: 1.4, range: 1.2, spd: 1.1, bounty: 30, leak: 5, col: '#ff9800', size: 2.0, boss: true, beast: true },
+    trai_chu:{ name: (__EN?'Yellow Turban Warlord':'Hoàng Cân Đại Soái'), hp: 1500, dmg: 42, cd: 1.3, range: 1.2, spd: 1.0, bounty: 40, leak: 6, col: '#37474f', size: 2.0, boss: true, armor: 0.3 },
+    huyetma: { name: (__EN?'Bianjing Rebel General':'Phiến Tướng Biện Kinh'), hp: 1600, dmg: 46, cd: 1.2, range: 1.2, spd: 1.2, bounty: 50, leak: 7, col: '#c62828', size: 2.1, boss: true, mres: 0.3 },
+    mavuong: { name: (__EN?'Great Khan of the Mongols':'Mông Nguyên Đại Hãn'), hp: 2000, dmg: 55, cd: 1.2, range: 1.3, spd: 1.0, bounty: 80, leak: 10, col: '#4a148c', size: 2.4, boss: true, armor: 0.25, mres: 0.25 },
     // quân phái đi (sends)
-    hacy:    { name: 'Thích Khách Biện Kinh', hp: 150, dmg: 14, cd: 0.8, range: 0.9, spd: 2.2, bounty: 0, leak: 2, col: '#212121', size: 1, send: true },
-    langvuong:{ name: 'Lang Vương', hp: 360, dmg: 22, cd: 0.9, range: 1.0, spd: 2.3, bounty: 0, leak: 3, col: '#cfd8dc', size: 1.4, send: true, beast: true },
-    matang:  { name: 'Ma Tăng Tây Vực', hp: 800, dmg: 34, cd: 1.3, range: 1.1, spd: 1.2, bounty: 0, leak: 5, col: '#880e4f', size: 1.7, send: true, armor: 0.2 }
+    hacy:    { name: (__EN?'Bianjing Assassin':'Thích Khách Biện Kinh'), hp: 150, dmg: 14, cd: 0.8, range: 0.9, spd: 2.2, bounty: 0, leak: 2, col: '#212121', size: 1, send: true },
+    langvuong:{ name: (__EN?'Wolf King':'Lang Vương'), hp: 360, dmg: 22, cd: 0.9, range: 1.0, spd: 2.3, bounty: 0, leak: 3, col: '#cfd8dc', size: 1.4, send: true, beast: true },
+    matang:  { name: (__EN?'Western Demon Monk':'Ma Tăng Tây Vực'), hp: 800, dmg: 34, cd: 1.3, range: 1.1, spd: 1.2, bounty: 0, leak: 5, col: '#880e4f', size: 1.7, send: true, armor: 0.2 }
   };
   var SENDS = {
     hacy: { cost: 20, inc: 2 },

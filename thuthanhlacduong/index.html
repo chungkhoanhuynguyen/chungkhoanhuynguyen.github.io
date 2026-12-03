@@ -1,10 +1,12 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-SZC87T98J3"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-SZC87T98J3");</script>
 
 <meta charset="utf-8">
+<script>window.__EN=(function(){try{return localStorage.getItem("ttld_lang")!=="vi"}catch(e){return true}})();document.documentElement.lang=__EN?"en":"vi";if(__EN)document.documentElement.className+=" i18w";</script>
+<style>.i18w body{visibility:hidden}</style>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Thủ Thành Lạc Dương</title>
 <link rel="canonical" href="https://chungkhoanhuynguyen.com/thuthanhlacduong/">
@@ -158,7 +160,7 @@ body.menu #top,body.menu #res,body.menu #bottom,body.menu #tools,body.menu #chat
 @media (prefers-reduced-motion:reduce){#announce .t{animation:none}}
 
 /* ===== Giao diện tinh gọn kiểu MMO Hàn (Lineage W) ===== */
-.lacq{background:linear-gradient(180deg,rgba(10,10,14,.62),rgba(10,10,14,.48));border:1px solid rgba(214,186,120,.38);box-shadow:0 2px 10px rgba(0,0,0,.35);border-radius:6px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.lacq{background:linear-gradient(180deg,rgba(14,12,16,.8),rgba(12,10,14,.7));border:1px solid rgba(214,186,120,.38);box-shadow:0 2px 10px rgba(0,0,0,.35);border-radius:6px} /* bỏ backdrop-filter: làm mờ nền 3D mỗi khung hình rất nặng trên điện thoại */
 #top{padding-top:4px}
 .side{padding:3px 8px 3px 3px;gap:6px;max-width:260px}
 .side.r{padding:3px 3px 3px 8px}
@@ -282,6 +284,30 @@ body.menu #top,body.menu #res,body.menu #bottom,body.menu #tools,body.menu #chat
 .stars span.on{color:#ffd740;text-shadow:0 0 18px #ffb300,0 2px 0 #7a4a00}@keyframes stpop{to{transform:scale(1)}}
 .rew{margin:6px 0;font-size:14px;color:#ffe9b0}
 #end .res{animation:respop .6s cubic-bezier(.2,1.5,.4,1)}@keyframes respop{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}
+
+/* ===== ngôn ngữ, ngọc, mở khoá, quảng cáo có thưởng, hướng dẫn ===== */
+.mini #btnSnd{flex:0 0 52px;font-size:18px;padding:0}
+.langb{position:fixed;top:calc(6px + env(safe-area-inset-top));right:6px;z-index:60;font:600 12px 'Be Vietnam Pro',sans-serif;color:#f6e7c8;background:rgba(0,0,0,.45);border:1px solid rgba(232,194,106,.5);border-radius:14px;padding:5px 10px;cursor:pointer}
+#start .box{position:relative}
+.jbar{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;font-size:13px;margin:-4px 0 8px;color:#f6e7c8}
+.jd{color:#69f0ae;font-weight:800}.jd b{color:#b9f6ca}
+.sc.lk{opacity:.62;filter:saturate(.55)}
+.unl{margin-top:10px;padding:10px;border-radius:10px;background:rgba(0,0,0,.35);border:1px dashed rgba(232,194,106,.55);text-align:center}
+.unl .ur{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:8px 0 4px}.unl small{opacity:.8}
+.noad{color:#ffcc80}
+.wc{margin-top:8px;text-align:center;color:#b9f6ca;font-weight:700}.wc .cdn{opacity:.75;font-weight:600}
+.lv.fr{opacity:.85;border-style:dashed;cursor:pointer}
+.rwrow{justify-content:center;margin:8px 0 4px}
+.big.rwd{background:linear-gradient(180deg,#43a047,#1b5e20);color:#fff;border-color:#a5d6a7;display:flex;flex-direction:column;align-items:center;line-height:1.15}
+.big.rwd small{font-size:11px;font-weight:600;opacity:.9}
+.rew.jd{font-size:15px}
+.aitag{display:inline-block;font:800 9px/1 'Be Vietnam Pro',sans-serif;padding:2px 4px;border-radius:4px;background:#455a64;color:#cfd8dc;vertical-align:middle;letter-spacing:.5px}
+#adov{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;color:#fff;font-size:28px}
+#adov[hidden]{display:none}
+.tut{position:fixed;z-index:30;left:50%;transform:translateX(-50%);max-width:min(88vw,420px);padding:10px 14px;border-radius:12px;background:rgba(20,8,4,.9);border:2px solid #ffd740;color:#fff8e1;font:700 15px/1.3 'Be Vietnam Pro',sans-serif;text-align:center;box-shadow:0 0 18px rgba(255,215,64,.45);pointer-events:none;animation:tutb 1.2s ease-in-out infinite}
+.tut[hidden]{display:none}
+.tut.cards{bottom:calc(var(--cardsH,120px) + 14px)}.tut.field{top:38%}.tut.ready{bottom:calc(var(--cardsH,120px) + 14px)}
+@keyframes tutb{50%{box-shadow:0 0 30px rgba(255,215,64,.8)}}
 .rkbar{height:10px;border-radius:6px;background:rgba(255,255,255,.12);overflow:hidden;margin:6px auto 2px;max-width:260px}.rkbar i{display:block;height:100%;transition:width 1.2s ease;box-shadow:0 0 10px currentColor}
 </style>
 <!--pwa--><link rel="manifest" href="/thuthanhlacduong/app.webmanifest?v=3"><link rel="icon" type="image/png" href="/thuthanhlacduong/app-icon-192.png?v=3"><link rel="apple-touch-icon" href="/thuthanhlacduong/app-apple-touch-icon.png?v=3"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Thủ Thành"><!--/pwa-->
@@ -289,7 +315,7 @@ body.menu #top,body.menu #res,body.menu #bottom,body.menu #tools,body.menu #chat
 <script src="/ph.js" defer></script>
 </head>
 <body class="menu loading">
-<script>(function(){var V="1795487159";try{fetch("version.txt?"+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){t=t.trim();if(t&&t!==V&&location.search.indexOf("v="+t)<0)location.replace(location.pathname+"?v="+t)}).catch(function(){})}catch(e){}})()</script>
+<script>(function(){var V="1796309611";try{fetch("version.txt?"+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){t=t.trim();if(t&&t!==V&&location.search.indexOf("v="+t)<0)location.replace(location.pathname+"?v="+t)}).catch(function(){})}catch(e){}})()</script>
 <div id="loading"><div class="lbox"><div class="ltitle">Thủ Thành Lạc Dương</div><div class="lbar"><i id="lbarI"></i></div><div class="ltxt" id="ltxt">Đang tải trò chơi… 0%</div><div class="ltip" id="ltip">Mẹo: nâng cấp tướng mạnh quan trọng hơn rải nhiều lính rẻ</div></div></div>
 <canvas id="c3d"></canvas><canvas id="ov"></canvas>
 <div id="vig"></div>
@@ -302,6 +328,8 @@ body.menu #top,body.menu #res,body.menu #bottom,body.menu #tools,body.menu #chat
 <div id="bossbar"><div class="n" id="bossN"></div><div class="b"><i id="bossB"></i></div></div>
 <div id="toast"></div>
 <div id="announce"></div>
+<div id="tut" class="tut" hidden></div>
+<div id="adov" hidden><div>…</div></div>
 <div id="chat"></div>
 <div id="tools">
   <button class="tb" id="tView">Xem<br>địch</button>
@@ -325,8 +353,10 @@ body.menu #top,body.menu #res,body.menu #bottom,body.menu #tools,body.menu #chat
 
 <div id="story" class="screen" hidden><div class="box sb"><div id="stPic"></div><p id="stTxt"></p><div class="row"><button class="big ob2" id="stSkip">Bỏ qua</button><button class="big" id="stNext" style="background:linear-gradient(180deg,#ffdf8a,#c48a22);color:#2a0f0a">Tiếp</button></div></div></div>
 <div id="start" class="screen">
+  <button id="langBtn" class="langb"></button>
   <div class="box">
     <h1 class="title">Thủ Thành Lạc Dương</h1>
+    <div class="jbar"><span class="jd">◆ <b class="jadeN">0</b> Ngọc</span><span id="rankBox3"></span></div>
     <!-- TRANG CHÍNH -->
     <section class="pg" data-pg="home">
       <div class="acard lacq" id="acctCard">
@@ -340,7 +370,7 @@ body.menu #top,body.menu #res,body.menu #bottom,body.menu #tools,body.menu #chat
       <button id="btnPlay">⚔ Đấu rank</button>
       <button class="mbtn ob2" data-go="camp" style="background:linear-gradient(180deg,#8e2a12,#4a1206);border-color:#ffb74d">🏯 Vượt Ải · 15 ải × 4 độ khó</button>
       <button class="mbtn ob" data-go="online">🌐 Chơi online với người thật</button>
-      <div class="mini"><button class="sbtn" id="btnQ"></button><button class="sbtn" data-go="how">Cách chơi</button></div>
+      <div class="mini"><button class="sbtn" id="btnSnd">🔊</button><button class="sbtn" id="btnQ"></button><button class="sbtn" data-go="how">Cách chơi</button></div>
       <div class="seg" id="diff" hidden><button data-d="easy">Dễ</button><button data-d="normal">Thường</button><button data-d="hard">Khó</button></div>
     </section>
     <!-- TÀI KHOẢN -->
@@ -412,31 +442,32 @@ body.menu #top,body.menu #res,body.menu #bottom,body.menu #tools,body.menu #chat
     <div class="row"><button class="big bSell" id="btnMenu">Về sảnh</button><button class="big" id="btnAgain" style="background:linear-gradient(180deg,#ffdf8a,#c48a22);color:#2a0f0a">⚔ Tìm trận tiếp</button></div>
   </div>
 </div>
-<script src="js/three.min.js?v=1795487159"></script>
-<script src="js/CopyShader.js?v=1795487159"></script>
-<script src="js/LuminosityHighPassShader.js?v=1795487159"></script>
-<script src="js/EffectComposer.js?v=1795487159"></script>
-<script src="js/ShaderPass.js?v=1795487159"></script>
-<script src="js/RenderPass.js?v=1795487159"></script>
-<script src="js/UnrealBloomPass.js?v=1795487159"></script>
-<script src="js/Water.js?v=1795487159"></script>
-<script src="js/GLTFLoader.js?v=1795487159"></script>
-<script src="js/SkeletonUtils.js?v=1795487159"></script>
-<script src="js/peerjs.min.js?v=1795487159"></script>
-<script src="js/fb-app.js?v=1795487159"></script>
-<script src="js/fb-auth.js?v=1795487159"></script>
-<script src="js/fb-firestore.js?v=1795487159"></script>
-<script src="js/tex.js?v=1795487159"></script>
-<script src="js/vrmbones.js?v=1795487159"></script>
-<script src="js/sim.js?v=1795487159"></script>
-<script src="js/audio.js?v=1795487159"></script>
-<script src="js/render.js?v=1795487159"></script>
-<script src="js/r3d.js?v=1795487159"></script>
-<script src="js/anime3d.js?v=1795487159"></script>
-<script src="js/net.js?v=1795487159"></script>
-
-<script src="js/acct.js?v=1795487159"></script>
-<script src="js/game.js?v=1795487159"></script>
+<script>(function(){if(!window.__EN)return;var D={"Thủ Thành Lạc Dương": "Luoyang Defense", "Đang tải trò chơi… 0%": "Loading game… 0%", "Mẹo: nâng cấp tướng mạnh quan trọng hơn rải nhiều lính rẻ": "Tip: upgrading strong heroes beats spamming cheap ones", "Bạn": "You", "Đợt 1/20": "Wave 1/20", "Xây dựng": "Build", "Đối thủ": "Opponent", "+0/đợt": "+0/wave", "địch": "enemy", "🔊 Âm thanh": "🔊 Sound", "🎵 Nhạc nền": "🎵 Music", "🖥 Đồ hoạ": "🖥 Graphics", "🏳 Đầu hàng": "🏳 Surrender", "Phái quân": "Send troops", "Sẵn sàng": "Ready", "Bỏ qua": "Skip", "Tiếp": "Next", "Ngọc": "Jade", "Đang chơi khách — rank chỉ lưu trên máy này": "Playing as guest — rank is saved on this device only", "Đăng nhập / Tạo tài khoản": "Sign in / Create account", "Xếp hạng": "Leaderboard", "Đăng xuất": "Sign out", "Nhân vật chính": "Hero", "Hệ phái": "Sect", "Đổi ›": "Change ›", "⚔ Đấu rank": "⚔ Ranked Match", "🏯 Vượt Ải · 15 ải × 4 độ khó": "🏯 Campaign · 15 stages × 4 difficulties", "🌐 Chơi online với người thật": "🌐 Play online with real players", "Cách chơi": "How to play", "Dễ": "Easy", "Thường": "Normal", "Khó": "Hard", "‹ Quay lại": "‹ Back", "Tài khoản": "Account", "Đăng nhập": "Sign in", "Tạo tài khoản mới": "Create new account", "ID tài khoản": "Account ID", "(3–16 chữ/số, không dấu — cũng là tên thành của bạn)": "(3–16 letters/numbers — also your castle's name)", "Mật khẩu": "Password", "(ít nhất 6 ký tự)": "(at least 6 characters)", "Nhập lại mật khẩu": "Confirm password", "Tạo tài khoản": "Create account", "Đã có tài khoản thì đăng nhập — rank và danh hiệu theo bạn sang mọi máy.": "Already have an account? Sign in — your rank and title follow you to every device.", "Nhân vật & hệ phái": "Hero & Sect", "1. Nhân vật chính": "1. Hero", "— linh vật triệu hồi tướng, mỗi người một lợi thế": "— your summoner, each with their own bonus", "2. Gia nhập hệ phái": "2. Join a sect", "— 8 tướng, nâng 5 cấp, tuyệt kỹ riêng": "— 8 heroes, 5 upgrade levels, a signature ultimate", "Vượt Ải": "Campaign", "⚔ Vào ải": "⚔ Start stage", "Chơi online": "Play online", "Ghép trận nhanh": "Quick match", "Tự tìm người đang chờ. Không có ai thì máy vào thay.": "Finds a waiting player. If nobody is around, an AI joins instead.", "🛡 Thủ thành cùng nhau (2 người)": "🛡 Co-op defense (2 players)", "⚔ Đấu 1 đấu 1": "⚔ 1 vs 1 duel", "Chơi với bạn bè": "Play with friends", "Một người bấm": "One player taps", "Tạo phòng": "Create room", "rồi gửi mã 4 số cho bạn. Người kia nhập mã và bấm": "and sends the 4-digit code to a friend. The other enters the code and taps", "Vào phòng": "Join room", "➕ Tạo phòng mới": "➕ Create new room", "Sao chép mã": "Copy code", "Huỷ": "Cancel", "Mỗi đợt có thời gian xây: chạm thẻ tướng ở dưới rồi chạm ô trên sân của bạn để đặt.": "Each wave starts with build time: tap a hero card below, then tap a tile on your field to place it.", "Hết giờ (hoặc bấm Sẵn sàng), giặc tràn ra từ trận pháp; tướng tự đánh. Giặc lọt tới cổng thành sẽ trừ máu thành.": "When time runs out (or you press Ready), enemies pour out of the portal and your heroes fight on their own. Enemies reaching the castle gate damage your castle.", "Chạm tướng để nâng cấp (5 cấp) hoặc bán.": "Tap a hero to upgrade it (5 levels) or sell it.", "Quân số có giới hạn, mỗi đợt +1 — phải dùng tướng mạnh và nâng cấp mới qua được đợt cuối.": "Your army size is limited and grows by 1 each wave — you need strong, upgraded heroes to survive the final waves.", "Mua trùng một loại tướng đắt thêm 20% mỗi con. Đủ 4 / 6 / 8 loại tướng khác nhau của phái được": "Each duplicate hero costs 20% more. Field 4 / 6 / 8 different heroes of your sect to get", "Đồng môn hợp sức": "Sect Synergy", "+10% / +20% / +30% máu và sát thương.": "+10% / +20% / +30% HP and damage.", "Nâng cấp tướng luôn lời hơn mua thêm tướng rẻ — tướng cấp cao vũ khí to, sáng và áo phát quang.": "Upgrading is always better value than buying more cheap heroes — high-level heroes get bigger, glowing weapons and shining robes.", "Phái quân: tốn vàng gửi giặc sang đánh đối thủ, tăng thu nhập. Vàng tích luỹ đủ mốc được cộng lãi.": "Send troops: spend gold to send enemies at your opponent and raise your income. Banked gold above each threshold earns interest.", "Rank có 12 bậc (Sắt → Cửu Ngũ Chí Tôn), mỗi bậc 10 mốc.": "Rank has 12 tiers (Iron → Supreme Sovereign), each with 10 divisions.", "Đang tìm đối thủ…": "Finding an opponent…", "Huỷ tìm trận": "Cancel search", "Chiến thắng": "Victory", "Về sảnh": "Lobby", "⚔ Tìm trận tiếp": "⚔ Find next match", "Cài đặt": "Settings", "Đổi nhân vật chính và hệ phái": "Change hero and sect", "Ví dụ: huynguyen99": "e.g. dragon99", "Nhập mật khẩu": "Enter password", "Nhập lại cho chắc": "Re-enter to confirm", "Nhập mã 4 số": "Enter 4-digit code", "Xem": "View", "‹ Xong": "‹ Done", "Xong": "Done"};var w=document.createTreeWalker(document.body,4),n;while(n=w.nextNode()){var t=n.nodeValue,k=t.trim();if(k&&D[k]!=null)n.nodeValue=t.replace(k,D[k]);}document.querySelectorAll("[placeholder],[aria-label],[title],[alt]").forEach(function(e){["placeholder","aria-label","title","alt"].forEach(function(a){var v=e.getAttribute(a);if(v&&D[v]!=null)e.setAttribute(a,D[v]);});});if(D[document.title])document.title=D[document.title];document.documentElement.classList.remove("i18w");})();</script>
+<script src="js/three.min.js?v=1796309611"></script>
+<script src="js/CopyShader.js?v=1796309611"></script>
+<script src="js/LuminosityHighPassShader.js?v=1796309611"></script>
+<script src="js/EffectComposer.js?v=1796309611"></script>
+<script src="js/ShaderPass.js?v=1796309611"></script>
+<script src="js/RenderPass.js?v=1796309611"></script>
+<script src="js/UnrealBloomPass.js?v=1796309611"></script>
+<script src="js/Water.js?v=1796309611"></script>
+<script src="js/GLTFLoader.js?v=1796309611"></script>
+<script src="js/SkeletonUtils.js?v=1796309611"></script>
+<script src="js/peerjs.min.js?v=1796309611"></script>
+<script src="js/fb-app.js?v=1796309611"></script>
+<script src="js/fb-auth.js?v=1796309611"></script>
+<script src="js/fb-firestore.js?v=1796309611"></script>
+<script src="js/plat.js?v=1796309611"></script>
+<script src="js/tex.js?v=1796309611"></script>
+<script src="js/vrmbones.js?v=1796309611"></script>
+<script src="js/sim.js?v=1796309611"></script>
+<script src="js/audio.js?v=1796309611"></script>
+<script src="js/render.js?v=1796309611"></script>
+<script src="js/r3d.js?v=1796309611"></script>
+<script src="js/anime3d.js?v=1796309611"></script>
+<script src="js/net.js?v=1796309611"></script>
+<script src="js/acct.js?v=1796309611"></script>
+<script src="js/game.js?v=1796309611"></script>
 
 <script>/* giữ màn hình sáng khi đang chơi */(function(){var l=null;function on(){if(!('wakeLock' in navigator)||document.visibilityState!=='visible'||l)return;navigator.wakeLock.request('screen').then(function(x){l=x;x.addEventListener('release',function(){l=null;});}).catch(function(){});}document.addEventListener('visibilitychange',on);['pointerdown','touchstart','keydown'].forEach(function(e){addEventListener(e,on,{passive:true});});on();setInterval(on,15000);})();</script>
 </body>

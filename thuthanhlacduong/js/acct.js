@@ -11,9 +11,9 @@ var ACCT = (function () {
   }
   function emit() { listeners.forEach(function (f) { try { f(user, prof); } catch (e) {} }); }
   function mail(id) { return id.toLowerCase().replace(/[^a-z0-9_.]/g, '') + '@ttld.game'; }
-  function viErr(e) { var c = (e && e.code) || ''; return { 'auth/email-already-in-use': 'ID này đã có người dùng', 'auth/weak-password': 'Mật khẩu cần ít nhất 6 ký tự', 'auth/invalid-credential': 'Sai ID hoặc mật khẩu', 'auth/wrong-password': 'Sai mật khẩu', 'auth/user-not-found': 'Chưa có tài khoản này', 'auth/too-many-requests': 'Thử lại sau ít phút', 'auth/network-request-failed': 'Mất mạng', 'permission-denied': 'Máy chủ chưa mở quyền lưu dữ liệu game' }[c] || ('Lỗi: ' + (e && e.message || c)); }
+  function viErr(e) { var c = (e && e.code) || ''; return { 'auth/email-already-in-use': (__EN?'This ID is already taken':'ID này đã có người dùng'), 'auth/weak-password': (__EN?'Password needs at least 6 characters':'Mật khẩu cần ít nhất 6 ký tự'), 'auth/invalid-credential': (__EN?'Wrong ID or password':'Sai ID hoặc mật khẩu'), 'auth/wrong-password': (__EN?'Wrong password':'Sai mật khẩu'), 'auth/user-not-found': (__EN?'No account with this ID':'Chưa có tài khoản này'), 'auth/too-many-requests': (__EN?'Try again in a few minutes':'Thử lại sau ít phút'), 'auth/network-request-failed': (__EN?'No connection':'Mất mạng'), 'permission-denied': (__EN?'Server hasn\'t allowed saving game data yet':'Máy chủ chưa mở quyền lưu dữ liệu game') }[c] || ((__EN?'Error: ':'Lỗi: ') + (e && e.message || c)); }
   function register(id, pw, mascot) {
-    init(); if (!/^[a-zA-Z0-9_.]{3,16}$/.test(id)) return Promise.reject({ message: 'ID 3–16 ký tự, chỉ chữ không dấu, số, _ hoặc .' });
+    init(); if (!/^[a-zA-Z0-9_.]{3,16}$/.test(id)) return Promise.reject({ message: (__EN?'ID must be 3–16 characters: letters, numbers, _ or .':'ID 3–16 ký tự, chỉ chữ không dấu, số, _ hoặc .') });
     return auth.createUserWithEmailAndPassword(mail(id), pw).then(function (r) {
       prof = { name: id, pts: 0, win: 0, lose: 0, mascot: mascot || 'honglien', updated: Date.now() };
       return db.collection('ttld_players').doc(r.user.uid).set(prof).then(function () { emit(); return prof; });

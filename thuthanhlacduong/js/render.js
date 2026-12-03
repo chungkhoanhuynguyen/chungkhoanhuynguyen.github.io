@@ -161,7 +161,7 @@ var R = (function () {
     // biển hiệu
     var Pz = iso(x0 + 3.9, y0 + 1.25);
     g.fillStyle = '#1b2a4a'; g.fillRect(Pz.x - 22, Pz.y - 64, 44, 14); g.strokeStyle = '#e8b04a'; g.lineWidth = 1.5; g.strokeRect(Pz.x - 22, Pz.y - 64, 44, 14);
-    g.fillStyle = '#f3d27a'; g.font = 'bold 9px "Playfair Display", serif'; g.textAlign = 'center'; g.fillText(lane === 0 ? 'LẠC DƯƠNG' : 'BIỆN KINH', Pz.x, Pz.y - 54);
+    g.fillStyle = '#f3d27a'; g.font = 'bold 9px "Playfair Display", serif'; g.textAlign = 'center'; g.fillText(lane === 0 ? (__EN?'LUOYANG':'LẠC DƯƠNG') : (__EN?'BIANJING':'BIỆN KINH'), Pz.x, Pz.y - 54);
     // cờ
     [iso(x0 - 0.4, y0 + 1.3), iso(x0 + 8.2, y0 + 1.3)].forEach(function (F) {
       g.strokeStyle = '#3a2a1a'; g.lineWidth = 2; g.beginPath(); g.moveTo(F.x, F.y - wallH); g.lineTo(F.x, F.y - wallH - 40); g.stroke();
@@ -370,10 +370,10 @@ var R = (function () {
 
   // LINH VẬT — tướng chủ đạo cực đẹp
   var MASCOTS = {
-    bachy: { name: 'Bạch Y Tiên Nữ', bonus: '+25 vàng khởi đầu', look: { skin: '#fbe3d2', hair: '#0e0a0a', hat: 'crown', robe: '#f7f9ff', robe2: '#9fd3ff', trim: '#7ec8ff', female: true, sash: '#ff8fb1' }, weapon: 'fan', ribbon: '#ff8fb1', aura: '#9fd3ff', cape: 'rgba(200,230,255,0.75)' },
-    honglien: { name: 'Hồng Liên Kiếm Cơ', bonus: '+8 máu thành', look: { skin: '#f8d8c2', hair: '#1a0806', hat: 'ponytail', robe: '#d32f2f', robe2: '#ffcc80', trim: '#ffd54f', female: true, sash: '#ffd54f' }, weapon: 'twin', ribbon: '#ffd54f', aura: '#ff5252', cape: 'rgba(183,28,28,0.85)', wglow: '#ff8a65' },
-    thanhlong: { name: 'Thanh Long Kiếm Khách', bonus: '+2 thu nhập mỗi đợt', look: { skin: '#f1cba6', hair: '#0d0d0d', hat: 'topknot', robe: '#00897b', robe2: '#e0f2f1', trim: '#80cbc4', sash: '#004d40' }, weapon: 'sword', ribbon: '#64ffda', aura: '#1de9b6', cape: 'rgba(0,77,64,0.85)', wglow: '#64ffda' },
-    kimgiap: { name: 'Kim Giáp Thiên Tướng', bonus: 'Tướng +10% máu', look: { skin: '#eec39e', hair: '#111', hat: 'plume', robe: '#d4a017', robe2: '#7a4a12', trim: '#fff3b0', armor: true, sash: '#b71c1c' }, weapon: 'spear', ribbon: '#ff5252', aura: '#ffd740', cape: 'rgba(183,28,28,0.9)' }
+    bachy: { name: (__EN?'White-Robed Fairy':'Bạch Y Tiên Nữ'), bonus: (__EN?'+25 starting gold':'+25 vàng khởi đầu'), look: { skin: '#fbe3d2', hair: '#0e0a0a', hat: 'crown', robe: '#f7f9ff', robe2: '#9fd3ff', trim: '#7ec8ff', female: true, sash: '#ff8fb1' }, weapon: 'fan', ribbon: '#ff8fb1', aura: '#9fd3ff', cape: 'rgba(200,230,255,0.75)' },
+    honglien: { name: (__EN?'Red Lotus Sword Maiden':'Hồng Liên Kiếm Cơ'), bonus: (__EN?'+8 castle HP':'+8 máu thành'), look: { skin: '#f8d8c2', hair: '#1a0806', hat: 'ponytail', robe: '#d32f2f', robe2: '#ffcc80', trim: '#ffd54f', female: true, sash: '#ffd54f' }, weapon: 'twin', ribbon: '#ffd54f', aura: '#ff5252', cape: 'rgba(183,28,28,0.85)', wglow: '#ff8a65' },
+    thanhlong: { name: (__EN?'Azure Dragon Swordsman':'Thanh Long Kiếm Khách'), bonus: (__EN?'+2 income per wave':'+2 thu nhập mỗi đợt'), look: { skin: '#f1cba6', hair: '#0d0d0d', hat: 'topknot', robe: '#00897b', robe2: '#e0f2f1', trim: '#80cbc4', sash: '#004d40' }, weapon: 'sword', ribbon: '#64ffda', aura: '#1de9b6', cape: 'rgba(0,77,64,0.85)', wglow: '#64ffda' },
+    kimgiap: { name: (__EN?'Golden-Armored General':'Kim Giáp Thiên Tướng'), bonus: (__EN?'Heroes +10% HP':'Tướng +10% máu'), look: { skin: '#eec39e', hair: '#111', hat: 'plume', robe: '#d4a017', robe2: '#7a4a12', trim: '#fff3b0', armor: true, sash: '#b71c1c' }, weapon: 'spear', ribbon: '#ff5252', aura: '#ffd740', cape: 'rgba(183,28,28,0.9)' }
   };
   var MASCOT_ORDER = ['bachy', 'honglien', 'thanhlong', 'kimgiap'];
   function mascot(ctx, x, y, sc, key, o) {

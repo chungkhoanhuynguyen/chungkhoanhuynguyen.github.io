@@ -9,7 +9,7 @@ var Sfx = (function () {
     var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
     ac = new AC();
     comp = ac.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 5; comp.connect(ac.destination);
-    master = ac.createGain(); master.gain.value = on ? 0.9 : 0; master.connect(comp);
+    master = ac.createGain(); master.gain.value = on && !adM && !exM ? 0.9 : 0; master.connect(comp);
     sfxGain = ac.createGain(); sfxGain.gain.value = 0.8; sfxGain.connect(master);
     musicGain = ac.createGain(); musicGain.gain.value = musicOn ? 0.32 : 0; musicGain.connect(master);
     var len = ac.sampleRate * 1.5; noiseBuf = ac.createBuffer(1, len, ac.sampleRate);
@@ -137,6 +137,8 @@ var Sfx = (function () {
     try { var vs = speechSynthesis.getVoices(); viVoice = vs.filter(function (v) { return /^vi/i.test(v.lang); })[0] || null; } catch (e) {}
   }
   try { findVoice(); speechSynthesis.onvoiceschanged = findVoice; } catch (e) {}
+  var adM = false, exM = false;
+  function gainUpd() { if (master) master.gain.value = on && !adM && !exM ? 0.9 : 0; }
   function say(text) {
     if (!on || !viVoice) return;
     try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(text); u.voice = viVoice; u.lang = viVoice.lang; u.rate = 1.05; u.pitch = 0.7; u.volume = 1; speechSynthesis.speak(u); } catch (e) {}
@@ -145,8 +147,9 @@ var Sfx = (function () {
   return {
     init: init, play: function (n, a) { if (P[n]) try { P[n](a); } catch (e) {} }, say: say,
     setFight: function (f) { fightMode = f; },
-    toggle: function () { on = !on; if (master) master.gain.value = on ? 0.9 : 0; try { localStorage.setItem('ttld_sound', on ? '1' : '0'); } catch (e) {} return on; },
+    toggle: function () { on = !on; gainUpd(); try { localStorage.setItem('ttld_sound', on ? '1' : '0'); } catch (e) {} return on; },
     toggleMusic: function () { musicOn = !musicOn; if (musicGain) musicGain.gain.value = musicOn ? 0.32 : 0; try { localStorage.setItem('ttld_music', musicOn ? '1' : '0'); } catch (e) {} return musicOn; },
+    adMute: function (m) { adM = m; gainUpd(); }, extMute: function (m) { exM = m; gainUpd(); },
     dbg: function () { return { st: ac && ac.state, n: ends.length }; }, isOn: function () { return on; }, isMusic: function () { return musicOn; }
   };
 })();
