@@ -39,6 +39,7 @@ PLAT.ready.then(() => {
   cardsEl.addEventListener('click', (e) => {
     const b = e.target.closest('.card'); if (!b) return; Sfx.init(); Sfx.play('click');
     const k = b.dataset.u; selCard = selCard === k ? null : k; selUnitId = null; hidePanels(); showUnitInfo(k); refreshCards(); if (selCard) tutEv('card');
+    if (pcell && selCard) { hoverCell = Object.assign({}, pcell); } else if (!selCard) clearPend();
     if (!selCard) $('pUnit').hidden = true;
   });
   function refreshCards() {
@@ -60,9 +61,13 @@ PLAT.ready.then(() => {
   function showUnitInfo(k) {
     const d = S.UNITS[k], p = $('pUnit');
     p.innerHTML = (__EN?`<button class="x" data-x>×</button><h3>${d.name}</h3><div class="sub">${d.role} · ${G ? S.placeCost(G, ME, k) : d.cost} gold${G && S.placeCost(G, ME, k) > d.cost ? (__EN?' (+20% per duplicate)':' (mua trùng +20%/con)') : ''} · Tap a tile on your field to place</div>${statBlock(d)}${skillDesc(d)}`:`<button class="x" data-x>×</button><h3>${d.name}</h3><div class="sub">${d.role} · ${G ? S.placeCost(G, ME, k) : d.cost} vàng${G && S.placeCost(G, ME, k) > d.cost ? (__EN?' (+20% per duplicate)':' (mua trùng +20%/con)') : ''} · Chạm ô trên sân của bạn để đặt</div>${statBlock(d)}${skillDesc(d)}`);
-    p.hidden = false;
+    p.hidden = false; p.classList.add('ci'); botH();
   }
+  // panel tướng luôn nằm trên thanh thẻ, không che thẻ (đỡ bấm nhầm)
+  function botH() { const b = $('bottom'); if (!b) return; const r = b.getBoundingClientRect(); document.documentElement.style.setProperty('--botH', Math.round(innerHeight - r.top) + 'px'); }
+  addEventListener('resize', () => setTimeout(botH, 100));
   function showUnit(u) {
+    $('pUnit').classList.remove('ci'); botH();
     const d = S.UNITS[u.type], p = $('pUnit'), mine = u.owner === ME, P = G.players[ME];
     const canUp = mine && u.tier < S.MAX_TIER && (G.phase === 'build' || !u.active), uc = S.upCost(u), refund = u.fresh ? u.spent : Math.floor(u.spent * 0.6);
     p.innerHTML = (__EN?`<button class="x" data-x>×</button><h3>${u.tier >= S.MAX_TIER ? d.up.name : d.name} <span style="color:#ffd740">${'★'.repeat(u.tier + 1)}${'☆'.repeat(S.MAX_TIER - u.tier)}</span></h3><div class="sub">Level ${u.tier + 1}/5 · ${d.role}${mine ? '' : (__EN?' · opponent\'s':' · của đối thủ')}</div>${statBlock(d, u)}${skillDesc(d)}`:`<button class="x" data-x>×</button><h3>${u.tier >= S.MAX_TIER ? d.up.name : d.name} <span style="color:#ffd740">${'★'.repeat(u.tier + 1)}${'☆'.repeat(S.MAX_TIER - u.tier)}</span></h3><div class="sub">Cấp ${u.tier + 1}/5 · ${d.role}${mine ? '' : (__EN?' · opponent\'s':' · của đối thủ')}</div>${statBlock(d, u)}${skillDesc(d)}`) +
@@ -73,8 +78,11 @@ PLAT.ready.then(() => {
   $('pUnit').addEventListener('click', (e) => {
     if (e.target.closest('[data-x]')) { hidePanels(); selCard = null; selUnitId = null; refreshCards(); return; }
     const id = +$('pUnit').dataset.id;
+    const nowT = performance.now(); if (nowT - (window.__lastPB || 0) < 280) return; window.__lastPB = nowT;
     if (e.target.closest('[data-up]')) { if (doCmd({ t: 'upgrade', id })) { const u = S.findUnit(G, id); flushEvents(); if (u) showUnit(u); } else Sfx.play('deny'); }
-    if (e.target.closest('[data-sell]')) { if (doCmd({ t: 'sell', id })) { flushEvents(); hidePanels(); selUnitId = null; } else Sfx.play('deny'); }
+    const sb = e.target.closest('[data-sell]');
+    if (sb && !sb.classList.contains('cf')) { sb.classList.add('cf'); sb.dataset.t0 = sb.innerHTML; sb.innerHTML = (__EN?'Sell it?<small>tap again</small>':'Bán thật?<small>chạm lần nữa</small>'); setTimeout(() => { if (sb.isConnected && sb.classList.contains('cf')) { sb.classList.remove('cf'); sb.innerHTML = sb.dataset.t0; } }, 2500); Sfx.play('click'); return; }
+    if (sb) { if (doCmd({ t: 'sell', id })) { flushEvents(); hidePanels(); selUnitId = null; } else Sfx.play('deny'); }
   });
   function hidePanels() { $('pUnit').hidden = true; $('pSend').hidden = true; $('quick').hidden = true; V.setSelected(null); }
 
@@ -126,26 +134,34 @@ PLAT.ready.then(() => {
     if (!p) { if (e.pointerType === 'mouse' && selCard && G) { const h = V.pick(e.clientX, e.clientY); hoverCell = h && h.lane === ME ? h : null; } return; }
     const dx = e.clientX - p.x, dy = e.clientY - p.y; p.x = e.clientX; p.y = e.clientY;
     if (ptrs.size === 2) { const [a, b] = [...ptrs.values()]; const d = Math.hypot(a.x - b.x, a.y - b.y); V.cam.zoom = Math.max(0.55, Math.min(1.6, zoom0 * pinch0 / d)); V.cam.tdist = V.fitDist() * V.cam.zoom; return; }
-    if (drag !== 'pan' && Math.hypot(p.x - p.x0, p.y - p.y0) > 9) drag = 'pan';
-    if (drag === 'pan') { const k = V.cam.dist / 520; V.cam.tx -= dx * k; V.cam.tz -= dy * k * 1.4; V.cam.x = V.cam.tx; V.cam.z = V.cam.tz; V.cam.tx = Math.max(-10, Math.min(V.LCX[1] + 10, V.cam.tx)); V.cam.tz = Math.max(-8, Math.min(14, V.cam.tz)); }
+    if (drag !== 'pan' && drag !== 'pinch' && Math.hypot(p.x - p.x0, p.y - p.y0) > (e.pointerType === 'mouse' ? 8 : 16)) drag = 'pan';
+    if (drag === 'pan') { placeHint(null); const k = V.cam.dist / 520; V.cam.tx -= dx * k; V.cam.tz -= dy * k * 1.4; V.cam.x = V.cam.tx; V.cam.z = V.cam.tz; V.cam.tx = Math.max(-10, Math.min(V.LCX[1] + 10, V.cam.tx)); V.cam.tz = Math.max(-8, Math.min(14, V.cam.tz)); }
     if (e.pointerType === 'mouse' && selCard) { const h = V.pick(e.clientX, e.clientY); hoverCell = h && h.lane === ME ? h : null; }
   });
-  const up = (e) => { const p = ptrs.get(e.pointerId); ptrs.delete(e.pointerId); if (!p) return; if (!drag && performance.now() - p.t < 600) tap(e.clientX, e.clientY); if (ptrs.size === 0) drag = null; };
+  const up = (e) => { const p = ptrs.get(e.pointerId); ptrs.delete(e.pointerId); if (!p) return; if (!drag && performance.now() - p.t < 450 && Math.hypot(e.clientX - p.x0, e.clientY - p.y0) < (e.pointerType === 'mouse' ? 8 : 16)) tap(e.clientX, e.clientY, e.pointerType); if (ptrs.size === 0) drag = null; };
   cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', (e) => { ptrs.delete(e.pointerId); drag = null; });
   cv.addEventListener('wheel', (e) => { V.cam.zoom = Math.max(0.55, Math.min(1.6, V.cam.zoom * (e.deltaY > 0 ? 1.08 : 0.93))); V.cam.tdist = V.fitDist() * V.cam.zoom; }, { passive: true });
-  function tap(x, y) {
+  let pcell = null; // ô đang xem trước (cảm ứng)
+  function placeHint(x, y) { const b = $('placeOk'); if (!b) return; if (x == null) { b.hidden = true; return; } b.hidden = false; b.style.left = Math.max(40, Math.min(innerWidth - 40, x)) + 'px'; b.style.top = Math.max(70, y - 64) + 'px'; }
+  function clearPend() { pcell = null; hoverCell = null; placeHint(null); }
+  $('placeOk').addEventListener('click', (e) => { e.stopPropagation(); if (!pcell || !selCard || !G || !running) { clearPend(); return; } const h = pcell; clearPend(); placeAt(h); });
+  function placeAt(h) {
+    if (G.players[ME].gold < S.placeCost(G, ME, selCard)) { toast((__EN?'Not enough gold':'Không đủ vàng')); Sfx.play('deny'); return; }
+    if (S.popOf(G, ME) >= S.popCap(G)) { toast((__EN?'Army full ':'Đủ quân số ') + S.popCap(G) + (__EN?' — upgrade your heroes instead (+1 army slot each wave)':' — hãy nâng cấp tướng (mỗi đợt +1 quân số)')); Sfx.play('deny'); return; }
+    if (doCmd({ t: 'place', u: selCard, cx: h.cx, cy: h.cy })) { flushEvents(); if (G.phase === 'fight') toast((__EN?'New disciples join the fight next wave':'Đệ tử mới sẽ vào trận từ đợt sau')); }
+  }
+  function tap(x, y, pt) {
     if (!G || !running) return;
-    const h = V.pick(x, y); if (!h) return;
+    const h = V.pick(x, y); if (!h) { clearPend(); return; }
     $('quick').hidden = true; $('pSend').hidden = true;
     if (selCard && h.lane === ME) {
-      if (h.cy < S.BUILD_Y0 || h.cy > S.BUILD_Y1 || h.cx < 0 || h.cx > S.LANE_W - 1) { toast((__EN?'You can only place in the build zone (lit tiles)':'Chỉ đặt được trong khu xây (ô sáng)')); Sfx.play('deny'); return; }
+      if (h.cy < S.BUILD_Y0 || h.cy > S.BUILD_Y1 || h.cx < 0 || h.cx > S.LANE_W - 1) { clearPend(); toast((__EN?'You can only place in the build zone (lit tiles)':'Chỉ đặt được trong khu xây (ô sáng)')); Sfx.play('deny'); return; }
       const ex = G.units.find((u) => u.owner === ME && u.cx === h.cx && u.cy === h.cy);
-      if (ex) { selectUnit(ex); return; }
-      if (G.players[ME].gold < S.placeCost(G, ME, selCard)) { toast((__EN?'Not enough gold':'Không đủ vàng')); Sfx.play('deny'); return; }
-      if (S.popOf(G, ME) >= S.popCap(G)) { toast((__EN?'Army full ':'Đủ quân số ') + S.popCap(G) + (__EN?' — upgrade your heroes instead (+1 army slot each wave)':' — hãy nâng cấp tướng (mỗi đợt +1 quân số)')); Sfx.play('deny'); return; }
-      if (doCmd({ t: 'place', u: selCard, cx: h.cx, cy: h.cy })) { flushEvents(); if (G.phase === 'fight') toast((__EN?'New disciples join the fight next wave':'Đệ tử mới sẽ vào trận từ đợt sau')); }
-      return;
+      if (ex) { clearPend(); selectUnit(ex); return; }
+      if (pt !== 'mouse' && !(pcell && pcell.cx === h.cx && pcell.cy === h.cy)) { pcell = { cx: h.cx, cy: h.cy, lane: h.lane }; hoverCell = h; placeHint(x, y); Sfx.play('click'); tutEv('preview'); return; }
+      clearPend(); placeAt(h); return;
     }
+    clearPend();
     // chọn đệ tử gần điểm chạm
     if (h.lane >= 0) {
       let best = null, bd = 0.85;
@@ -452,7 +468,7 @@ PLAT.ready.then(() => {
       : lastJade >= 10 ? (__EN?`<button class="big rwd" data-rw="x2">${adTxt((__EN?'Double Jade':'Nhân đôi Ngọc'), (__EN?'Double Jade':'Nhân đôi Ngọc'))}<small>+${lastJade} ◆ more</small></button>`:`<button class="big rwd" data-rw="x2">${adTxt((__EN?'Double Jade':'Nhân đôi Ngọc'), (__EN?'Double Jade':'Nhân đôi Ngọc'))}<small>+${lastJade} ◆ nữa</small></button>`) : '';
     reviveOffered = G.pve && w === 1 && !revived && adOK();
     $('endStats').insertAdjacentHTML('afterend', (__EN?`<div class="rew jd">+${lastJade} ◆ Jade <small>(total ◆ <span class="jadeN">${JADE}</span>)</small></div>${offer && adOK() ? '<div class="row rwrow">' + offer + '</div>' : ''}`:`<div class="rew jd">+${lastJade} ◆ Ngọc <small>(có ◆ <span class="jadeN">${JADE}</span>)</small></div>${offer && adOK() ? '<div class="row rwrow">' + offer + '</div>' : ''}`));
-    $('end').hidden = false; Sfx.play(won ? 'win' : 'lose'); Sfx.setFight(false); if (won) celebrate();
+    $('end').hidden = false; $('end').classList.add('nolk'); setTimeout(() => $('end').classList.remove('nolk'), 900); clearPend(); Sfx.play(won ? 'win' : 'lose'); Sfx.setFight(false); if (won) celebrate();
     botForce(w === 1 ? 'win' : 'lose');
   }
   document.addEventListener('click', (e) => {
@@ -698,7 +714,7 @@ PLAT.ready.then(() => {
   // ===== HƯỚNG DẪN NGƯỜI MỚI: chọn nhân vật → chọn phái → Ải 1 có chỉ dẫn từng bước → phá Ải 3 mới mở Rank =====
   let TUT = 0, tutStep = 0, tutPlaced = 0, tutTO = 0; try { TUT = localStorage.getItem('ttld_tut') ? 0 : 1; } catch (e) {}
   const tutHi = (sel) => { document.querySelectorAll('.tutHi').forEach((x) => x.classList.remove('tutHi')); if (sel) document.querySelectorAll(sel).forEach((x) => x.classList.add('tutHi')); };
-  function tutShow(txt, where, hi) { const t = $('tut'); if (!t) return; tutHi(hi || null); if (!txt) { t.hidden = true; return; } t.hidden = false; t.className = 'tut ' + where; t.innerHTML = txt + (tutStep ? `<i class="tstep">${Math.min(tutStep, 9)}/9</i>` : ''); }
+  function tutShow(txt, where, hi) { const t = $('tut'); if (!t) return; botH(); tutHi(hi || null); if (!txt) { t.hidden = true; return; } t.hidden = false; t.className = 'tut ' + where; t.innerHTML = txt + (tutStep ? `<i class="tstep">${Math.min(tutStep, 9)}/9</i>` : ''); }
   const tutHold = () => TUT && G && G.pve && camp && camp.L === 1 && [1, 2, 3, 4, 6, 7].includes(tutStep) && !G.players[ME].ready;
   function tutStart() {
     clearTimeout(tutTO); tutHi(null);
@@ -712,7 +728,7 @@ PLAT.ready.then(() => {
   }
   function tutEv(ev) {
     if (!TUT || !tutStep || !G || !G.pve) return;
-    if (ev === 'card' && tutStep === 1) { tutStep = 2; tutShow((__EN?'Now <b>tap a glowing tile</b> on your side of the field to place the hero there.':'Giờ <b>chạm một ô sáng</b> trên sân (khu vực của bạn) để đặt tướng vào đó.'), 'field'); }
+    if (ev === 'card' && tutStep === 1) { tutStep = 2; tutShow((__EN?'Now <b>tap a glowing tile</b> to preview the spot, then press <b>✓ Place</b> (or tap the same tile again) to place the hero.':'Giờ <b>chạm một ô sáng</b> trên sân để xem trước chỗ đặt, rồi bấm <b>✓ Đặt</b> (hoặc chạm lại ô đó) để đặt tướng.'), 'field'); }
     else if (ev === 'place' && tutStep <= 3) { tutPlaced++; if (tutPlaced < 3) { tutStep = 3; tutShow((__EN?`Great! Place <b>${3 - tutPlaced} more hero(es)</b>. Your gold is shown just above the hero cards.`:`Tốt lắm! Đặt thêm <b>${3 - tutPlaced} tướng</b> nữa. Vàng của bạn hiện ở giữa phía trên thẻ tướng.`), 'cards', '#cards'); } else { tutStep = 4; tutShow((__EN?'Army ready! Press <b>Ready</b> to bring the enemies 👇 (the wave also starts when build time runs out)':'Đủ quân rồi! Bấm <b>Sẵn sàng</b> để giặc kéo tới 👇 (hết giờ xây cũng tự bắt đầu)'), 'ready', '#btnReady'); } }
     else if (ev === 'fight' && tutStep <= 5) { tutStep = 5; tutShow((__EN?'Enemies pour out of the <b>portal</b> and march on your gate. Heroes <b>fight on their own</b> and <b>cast skills</b> when their chi is full.':'Giặc ra từ <b>cổng dịch chuyển</b> và đánh vào cửa thành. Tướng <b>tự đánh</b>, đầy nội lực sẽ <b>tự ra chiêu</b>.'), 'field'); }
     else if (ev === 'build' && tutStep === 5) { tutStep = 6; tutShow((__EN?'Wave 1 done! Now <b>tap one of your heroes</b> on the field to open its panel.':'Hết đợt 1! Giờ <b>chạm vào một tướng</b> của bạn trên sân để mở bảng tướng.'), 'field'); }
