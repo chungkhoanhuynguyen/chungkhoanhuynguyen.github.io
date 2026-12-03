@@ -21,6 +21,9 @@
 - **[5] Mỹ nói Trung Quốc thử nghiệm vũ khí trong không gian, Bắc Kinh phản ứng sao?** – Thanh Niên Thế giới · Wed, 02 Dec 26 1
   Bộ Chiến tranh Mỹ cho rằng Trung Quốc vừa thử nghiệm vũ khí trong không gian, trong khi Bắc Kinh khẳng định quan điểm 'ủng hộ việc sử dụng không gian vào mục đích hòa bình'.
   https://thanhnien.vn/my-noi-trung-quoc-thu-nghiem-vu-khi-trong-khong-gian-bac-kinh-phan-ung-sao-185261202144806886.htm
+- **[4] Báo Mỹ nói Nga đang giúp Iran 'chế tạo tên lửa xuyên lục địa'** – VnExpress Thế giới · Fri, 04 Dec 2026
+  Nga dường như đang hỗ trợ Iran chế tạo linh kiện quan trọng cho tên lửa có thể vươn tới Mỹ và bao trùm châu Âu, theo Wall Street Journal.
+  https://vnexpress.net/bao-my-noi-nga-dang-giup-iran-che-tao-ten-lua-xuyen-luc-dia-5151717.html
 - **[4] Tòa phúc thẩm khôi phục kế hoạch xử bắn cựu thiếu tá lục quân Mỹ** – VnExpress Thế giới · Thu, 03 Dec 2026
   Tòa phúc thẩm liên bang Mỹ cho phép quân đội tiếp tục kế hoạch xử bắn đối với Nidal Hasan, người bị kết án tử hình vì xả súng giết đồng đội.
   https://vnexpress.net/toa-phuc-tham-khoi-phuc-ke-hoach-xu-ban-cuu-thieu-ta-luc-quan-my-5151672.html
@@ -72,6 +75,3 @@
 - **[3] Chuẩn tướng Ukraine vạch lằn ranh đỏ về Donbass** – VnExpress Thế giới · Wed, 02 Dec 2026
   Tướng Andriy Biletsky, chỉ huy chiến dịch phản công Vivaldi, tuyên bố việc rút quân khỏi những vùng đang kiểm soát ở Donbass là "không thể chấp nhận".
   https://vnexpress.net/chuan-tuong-ukraine-vach-lan-ranh-do-ve-donbass-5150354.html
-- **[3] Bổ sung gần 50.000 tỷ đồng hỗ trợ thanh khoản ngân hàng cuối năm** – VnExpress Kinh doanh · Wed, 02 Dec 2026
-  Ngân hàng Nhà nước thông báo hoán đổi thêm 2 tỷ USD kỳ hạn 6 tháng, tương ứng đưa gần 50.000 tỷ đồng ra thị trường để hỗ trợ các ngân hàng cân đối vốn dịp cuối năm.
-  https://vnexpress.net/bo-sung-gan-50-000-ty-dong-ho-tro-thanh-khoan-ngan-hang-cuoi-nam-5151637.html
