@@ -1,0 +1,256 @@
+TIÊU ĐỀ: 357 Tỷ Đô Tiền Mặt, 59% Người Được Hỏi Đủ 3 Tháng: Nhà Mình?
+3 BÌA: ['TIỀN MẶT', 'LÊN NGÔI?'] / ['NGƯỜI GIỎI', 'ÔM TIỀN MẶT'] / ['QUỸ DỰ PHÒNG', 'MẤY THÁNG?']
+
+--- CẢNH 1 [noti] Mở đầu
+CHỮ TRÊN MÀN: {"cap": ["357 TỶ ĐÔ TIỀN MẶT", "NHÀ MÌNH ĐỦ MẤY THÁNG?"], "noti": {"gio": "21:10", "ngay": "Thứ Hai 23/11", "items": [["Tin tức", "Tóm tắt theo Reuters · 9/11/2026", "Tập đoàn do nhà đầu tư huyền thoại người Mỹ gây dựng giữ gần 357 tỷ USD tiền mặt", [255, 196, 0]], ["Tin tức", "Khảo sát UOB · 17/11/2026", "59% người được hỏi nói đủ chi tiêu ít nhất 3 đến 6 tháng", [34, 197, 94]]]}}
+LỜI ĐỌC: Tiền dự phòng nhà anh chị đủ mấy tháng? Một tập đoàn Mỹ ôm gần ba trăm năm mươi bảy tỷ đô tiền mặt, còn chỉ năm mươi chín phần trăm người được hỏi ở Việt Nam đủ ít nhất ba tháng.
+
+--- CẢNH 2 [noti] 
+CHỮ TRÊN MÀN: {"cap": ["357 TỶ ĐÔ TIỀN MẶT", "NHÀ MÌNH ĐỦ MẤY THÁNG?"], "noti": {"gio": "21:10", "ngay": "Thứ Hai 23/11", "items": [["Tin tức", "Tóm tắt theo Reuters · 9/11/2026", "Tập đoàn do nhà đầu tư huyền thoại người Mỹ gây dựng giữ gần 357 tỷ USD tiền mặt", [255, 196, 0]], ["Tin tức", "Khảo sát UOB · 17/11/2026", "59% người được hỏi nói đủ chi tiêu ít nhất 3 đến 6 tháng", [34, 197, 94]]], "co_san": 2}}
+LỜI ĐỌC: Cuối phim em gửi anh chị một phép thử năm phút, để tự biết quỹ dự phòng nhà mình đang ở mức nào. Tập đoàn ấy do một nhà đầu tư huyền thoại người Mỹ gây dựng.
+
+--- CẢNH 3 [bignum] 
+CHỮ TRÊN MÀN: {"cap": ["TIỀN MẶT NHIỀU HƠN", "CẢ DANH MỤC CỔ PHIẾU"], "value": 357, "unit": " TỶ USD", "top": "TIỀN MẶT VÀ TƯƠNG ĐƯƠNG CUỐI THÁNG 9/2026 · REUTERS 9/11/2026", "sub": "Cổ phiếu đang nắm cùng ngày: 335,5 tỷ USD"}
+LỜI ĐỌC: Tiền mặt và tương đương, tức tiền gửi cùng giấy nợ ngắn hạn của chính phủ Mỹ, rút ra gần như lúc nào cũng được. Khoản đó của tập đoàn còn nhiều hơn cả số cổ phiếu họ đang nắm, ba trăm ba mươi lăm phẩy năm tỷ đô.
+
+--- CẢNH 4 [bignum] 
+CHỮ TRÊN MÀN: {"cap": ["TIỀN MẶT NHIỀU HƠN", "CẢ DANH MỤC CỔ PHIẾU"], "value": 357, "unit": " TỶ USD", "top": "QUY ĐỔI RA TIỀN VIỆT · EM TỰ TÍNH, TỶ GIÁ 25.790", "sub": "Khoảng 9,2 triệu tỷ đồng, 80% tiền gửi dân cư"}
+LỜI ĐỌC: Quy đổi ra tiền Việt là hơn chín triệu tỷ đồng, bằng khoảng tám mươi phần trăm tiền gửi của dân cả nước, em tự tính. Một tập đoàn đầu tư bậc nhất lại cất nhiều tiền mặt đến vậy. Vì sao?
+
+--- CẢNH 5 [3d] 
+CHỮ TRÊN MÀN: {"label": "TỐI THỨ HAI 23/11 · PHÒNG KHÁCH", "cap": ["DỒN HẾT 300 TRIỆU", "VÀO MỘT CHỖ"]}
+LỜI ĐỌC: Em, Huy Nguyễn, kể chuyện vợ chồng anh Nam. Nhân vật hư cấu, số liệu thật. Nam là kỹ sư, vợ là chị Thảo, con gái bốn tuổi.
+
+--- CẢNH 6 [3d] 
+CHỮ TRÊN MÀN: {"label": "TỐI THỨ HAI 23/11 · PHÒNG KHÁCH", "cap": ["DỒN HẾT 300 TRIỆU", "VÀO MỘT CHỖ"]}
+LỜI ĐỌC: Đầu năm nay, hai vợ chồng dồn hết ba trăm triệu tiết kiệm vào cổ phiếu, kể cả xấp tiền trong chiếc phong bì ghi chữ dự phòng.
+
+--- CẢNH 7 [checklist] 
+CHỮ TRÊN MÀN: {"cap": ["NHỚ GIÚP EM", "3 CHI TIẾT NÀY"], "items": [["1. Chiếc phong bì dự phòng", [255, 196, 0]], ["2. Câu \"tiền nằm im là chết\"", [255, 196, 0]], ["3. Tin 9,6 tỷ đô mua lại", [255, 196, 0]]]}
+LỜI ĐỌC: Anh chị nhớ giúp em ba chi tiết, cuối phim sẽ cần đến. Một, chiếc phong bì ghi chữ dự phòng. Hai, câu chú Tư hay nói: tiền nằm im là tiền chết.
+
+--- CẢNH 8 [checklist] 
+CHỮ TRÊN MÀN: {"cap": ["NHỚ GIÚP EM", "3 CHI TIẾT NÀY"], "items": [["1. Chiếc phong bì dự phòng", [255, 196, 0]], ["2. Câu \"tiền nằm im là chết\"", [255, 196, 0]], ["3. Tin 9,6 tỷ đô mua lại", [255, 196, 0]]]}
+LỜI ĐỌC: Ba, một dòng tin Nam lướt qua: tập đoàn kia vừa chi chín phẩy sáu tỷ đô mua lại cổ phiếu của chính mình. Tức là dùng tiền mua bớt chính cổ phiếu của tập đoàn đang có trên thị trường.
+
+--- CẢNH 9 [giay] Chương 1 – Chiếc phong bì và cuộc gọi lúc nửa đêm
+CHỮ TRÊN MÀN: {"cap": ["300 TRIỆU VÀO CỔ PHIẾU", "QUỸ DỰ PHÒNG: 0 ĐỒNG"], "giay": {"tieu_de": "SỔ TAY NHÀ NAM (VÍ DỤ GIẢ ĐỊNH)", "so": "Em giả định để tính", "dau": "VÍ DỤ", "dieu": [["Tiết kiệm dồn vào cổ phiếu", "300 TRIỆU"], ["Chi tiêu cả nhà mỗi tháng", "15 TRIỆU"], ["Tiền mặt còn trong tài khoản", "10 TRIỆU"], ["Phong bì dự phòng", "0 ĐỒNG"]]}}
+LỜI ĐỌC: Em giả định sổ tay nhà Nam thế này. Ba trăm triệu nằm trong cổ phiếu. Chi tiêu cả nhà khoảng mười lăm triệu mỗi tháng. Tiền mặt còn lại trong tài khoản chỉ khoảng mười triệu, chưa đủ một tháng chi tiêu.
+
+--- CẢNH 10 [giay] 
+CHỮ TRÊN MÀN: {"cap": ["300 TRIỆU VÀO CỔ PHIẾU", "QUỸ DỰ PHÒNG: 0 ĐỒNG"], "giay": {"tieu_de": "SỔ TAY NHÀ NAM (VÍ DỤ GIẢ ĐỊNH)", "so": "Em giả định để tính", "dau": "VÍ DỤ", "dieu": [["Tiết kiệm dồn vào cổ phiếu", "300 TRIỆU"], ["Chi tiêu cả nhà mỗi tháng", "15 TRIỆU"], ["Tiền mặt còn trong tài khoản", "10 TRIỆU"], ["Phong bì dự phòng", "0 ĐỒNG"]]}}
+LỜI ĐỌC: Còn chiếc phong bì dự phòng thì trống.
+
+--- CẢNH 11 [3d] 
+CHỮ TRÊN MÀN: {"label": "ĐẦU NĂM · QUÁN NƯỚC", "cap": ["\"TIỀN NẰM IM", "LÀ TIỀN CHẾT\""]}
+LỜI ĐỌC: Đầu năm, ở quán nước, chú Tư, chú ruột của Nam, nghe cháu còn để tiền trong phong bì thì lắc đầu: tiền nằm im là tiền chết, cháu ạ. Nam về nhà, gom nốt xấp tiền ấy vào tài khoản chứng khoán.
+
+--- CẢNH 12 [call] 
+CHỮ TRÊN MÀN: {"cap": ["BỐ VỢ PHẢI MỔ GẤP", "CẦN 50 TRIỆU TRONG TUẦN"], "call": {"ten": "Mẹ", "phu": "Đang gọi", "mau": [239, 68, 68], "loi": ["Bố con bị ngã, bác sĩ bảo phải mổ", "Cần khoảng 50 triệu trong tuần này", "Nhà mình còn bao nhiêu hả con?"]}}
+LỜI ĐỌC: Tối thứ Hai, hai mươi ba tháng mười một, gần mười một giờ đêm, điện thoại Thảo đổ chuông. Mẹ chị gọi: bố bị ngã, bác sĩ bảo phải mổ, cần khoảng năm mươi triệu đồng trong tuần.
+
+--- CẢNH 13 [chat] 
+CHỮ TRÊN MÀN: {"cap": ["\"PHONG BÌ", "CÒN KHÔNG ANH?\""], "chat": {"ten": "Thảo", "tv": "Đang hoạt động", "gio": "23:20", "mau": [255, 196, 0], "msgs": [["Thảo", "Phong bì dự phòng còn không anh?"], ["me", "Anh cho vào cổ phiếu hết rồi"], ["Thảo", "Tài khoản đang lỗ mà anh"]]}}
+LỜI ĐỌC: Thảo nhắn cho chồng đang trên đường về: phong bì dự phòng còn không anh? Nam trả lời: anh cho vào cổ phiếu hết rồi. Thảo nhắn lại một câu ngắn: tài khoản đang lỗ mà anh.
+
+--- CẢNH 14 [giay] 
+CHỮ TRÊN MÀN: {"cap": ["CẦN 50 TRIỆU GẤP", "CHỐT LỖ GẦN 9 TRIỆU"], "giay": {"tieu_de": "PHÉP TÍNH KHI PHẢI BÁN GẤP (VÍ DỤ GIẢ ĐỊNH)", "so": "Em giả định tài khoản đang lỗ 15%", "dau": "VÍ DỤ", "dieu": [["Tài khoản đang", "LỖ 15%"], ["Cần rút ra", "50 TRIỆU"], ["Phần đó lúc mua là", "GẦN 59 TRIỆU"], ["Khoản lỗ phải chốt", "GẦN 9 TRIỆU"]]}}
+LỜI ĐỌC: Em giả định lúc đó tài khoản nhà Nam đang lỗ mười lăm phần trăm. Muốn rút năm mươi triệu, Nam phải bán phần cổ phiếu lúc mua mất gần năm mươi chín triệu.
+
+--- CẢNH 15 [giay] 
+CHỮ TRÊN MÀN: {"cap": ["CẦN 50 TRIỆU GẤP", "CHỐT LỖ GẦN 9 TRIỆU"], "giay": {"tieu_de": "PHÉP TÍNH KHI PHẢI BÁN GẤP (VÍ DỤ GIẢ ĐỊNH)", "so": "Em giả định tài khoản đang lỗ 15%", "dau": "VÍ DỤ", "dieu": [["Tài khoản đang", "LỖ 15%"], ["Cần rút ra", "50 TRIỆU"], ["Phần đó lúc mua là", "GẦN 59 TRIỆU"], ["Khoản lỗ phải chốt", "GẦN 9 TRIỆU"]]}}
+LỜI ĐỌC: Khoản lỗ trên giấy, tức chưa bán thì chưa mất thật, giờ thành khoản lỗ thật gần chín triệu đồng.
+
+--- CẢNH 16 [3d] 
+CHỮ TRÊN MÀN: {"label": "NỬA ĐÊM · PHÒNG KHÁCH", "cap": ["BẤM NÚT BÁN", "ĐÚNG LÚC ĐANG LỖ"]}
+LỜI ĐỌC: Nửa đêm, Nam bấm lệnh bán. Thảo cầm chiếc phong bì trống nhìn rất lâu. Nam lướt điện thoại cho đỡ rối, và một dòng tin hiện lên: tập đoàn đầu tư lừng danh nước Mỹ đang ôm tiền mặt.
+
+--- CẢNH 17 [noti] Chương 2 – Người giỏi đầu tư cũng cất tiền
+CHỮ TRÊN MÀN: {"cap": ["ĐỈNH 381,7 TỶ ĐÔ", "12 QUÝ LIÊN TIẾP BÁN RÒNG"], "noti": {"gio": "00:15", "ngay": "Thứ Ba 24/11", "items": [["Tin tức", "Tóm tắt theo Reuters · 3/11/2025", "Tiền mặt của tập đoàn lập kỷ lục 381,7 tỷ USD", [255, 196, 0]], ["Tin tức", "Tóm tắt theo Reuters · 3/11/2025", "Quý thứ 12 liên tiếp bán cổ phiếu nhiều hơn mua vào", [239, 68, 68]]]}}
+LỜI ĐỌC: Nam đọc lại tin cũ. Theo Reuters, quý ba năm ngoái, tiền mặt của tập đoàn lên mức kỷ lục ba trăm tám mươi mốt phẩy bảy tỷ đô. Đó cũng là quý thứ mười hai liên tiếp họ bán ròng cổ phiếu.
+
+--- CẢNH 18 [noti] 
+CHỮ TRÊN MÀN: {"cap": ["ĐỈNH 381,7 TỶ ĐÔ", "12 QUÝ LIÊN TIẾP BÁN RÒNG"], "noti": {"gio": "00:15", "ngay": "Thứ Ba 24/11", "items": [["Tin tức", "Tóm tắt theo Reuters · 3/11/2025", "Tiền mặt của tập đoàn lập kỷ lục 381,7 tỷ USD", [255, 196, 0]], ["Tin tức", "Tóm tắt theo Reuters · 3/11/2025", "Quý thứ 12 liên tiếp bán cổ phiếu nhiều hơn mua vào", [239, 68, 68]]], "co_san": 2}}
+LỜI ĐỌC: Bán ròng nghĩa là tổng tiền bán ra lớn hơn tổng tiền mua vào.
+
+--- CẢNH 19 [bignum] 
+CHỮ TRÊN MÀN: {"cap": ["14 TRÊN 15 QUÝ", "BÁN RA NHIỀU HƠN MUA VÀO"], "value": 14, "unit": "/15 QUÝ", "top": "SỐ QUÝ BÁN CỔ PHIẾU NHIỀU HƠN MUA, 15 QUÝ GẦN NHẤT · KIPLINGER 16/11/2026", "sub": "Quý III/2026 lại bán ròng 426 triệu USD"}
+LỜI ĐỌC: Năm nay, tiền mặt có giảm bớt, nhưng vẫn ở quanh mức ba trăm năm mươi bảy tỷ đô. Quý ba vừa rồi, tập đoàn lại bán ròng khoảng bốn trăm hai mươi sáu triệu đô cổ phiếu.
+
+--- CẢNH 20 [bignum] 
+CHỮ TRÊN MÀN: {"cap": ["14 TRÊN 15 QUÝ", "BÁN RA NHIỀU HƠN MUA VÀO"], "value": 14, "unit": "/15 QUÝ", "top": "SỐ QUÝ BÁN CỔ PHIẾU NHIỀU HƠN MUA, 15 QUÝ GẦN NHẤT · KIPLINGER 16/11/2026", "sub": "Quý III/2026 lại bán ròng 426 triệu USD"}
+LỜI ĐỌC: Tính ra, mười lăm quý gần nhất thì có mười bốn quý họ bán nhiều hơn mua.
+
+--- CẢNH 21 [3d] 
+CHỮ TRÊN MÀN: {"label": "SÁNG THỨ BA 24/11 · PHÒNG KHÁCH", "cap": ["\"NGƯỜI GIÀU ÔM TIỀN", "LÀ SẮP CÓ BIẾN?\""]}
+LỜI ĐỌC: Sáng hôm sau, Nam rút ra điều nhiều người vẫn tin: người giàu ôm tiền thì chắc thị trường sắp có biến. Anh tính bán sạch, ngồi chờ. Thảo hỏi: lần trước họ ôm tiền rồi làm gì?
+
+--- CẢNH 22 [noti] 
+CHỮ TRÊN MÀN: {"cap": ["NGƯỜI VIỆT CŨNG GỬI", "HƠN 11,4 TRIỆU TỶ ĐỒNG"], "noti": {"gio": "08:30", "ngay": "Thứ Ba 24/11", "items": [["Tin tức", "Tóm tắt theo VietnamPlus · 16/10/2026", "Tiền gửi dân cư cuối tháng 8 đạt hơn 11,43 triệu tỷ đồng", [255, 196, 0]], ["Tin tức", "Tóm tắt theo VietnamPlus · 16/10/2026", "Tăng 10,6% so với đầu năm 2026, theo Ngân hàng Nhà nước", [34, 197, 94]]]}}
+LỜI ĐỌC: Không phải chỉ tập đoàn bên Mỹ thích giữ tiền. Theo số của Ngân hàng Nhà nước, tiền gửi của người dân tại ngân hàng cuối tháng tám đã hơn mười một phẩy bốn triệu tỷ đồng. Con số ấy tăng hơn mười phần trăm chỉ sau tám tháng.
+
+--- CẢNH 23 [giay] 
+CHỮ TRÊN MÀN: {"cap": ["92% NÓI CÓ QUỸ DỰ PHÒNG", "NHƯNG MẤY THÁNG?"], "giay": {"tieu_de": "KHẢO SÁT NGƯỜI TIÊU DÙNG ASEAN 2026 · UOB", "so": "1.000 người Việt, khảo sát tháng 6/2026 · UOB 17/11/2026", "dau": "TIN THẬT", "dieu": [["Nói có quỹ dự phòng", "92%"], ["Đủ chi tiêu 3 đến 6 tháng trở lên", "59%"], ["Chưa nói được như vậy (em tự tính)", "KHOẢNG 41%"]]}}
+LỜI ĐỌC: Còn quỹ dự phòng, tức khoản tiền để riêng cho việc gấp, thì sao? Một khảo sát của ngân hàng UOB với một nghìn người Việt cho thấy chín mươi hai phần trăm nói đã có quỹ dự phòng.
+
+--- CẢNH 24 [giay] 
+CHỮ TRÊN MÀN: {"cap": ["92% NÓI CÓ QUỸ DỰ PHÒNG", "NHƯNG MẤY THÁNG?"], "giay": {"tieu_de": "KHẢO SÁT NGƯỜI TIÊU DÙNG ASEAN 2026 · UOB", "so": "1.000 người Việt, khảo sát tháng 6/2026 · UOB 17/11/2026", "dau": "TIN THẬT", "dieu": [["Nói có quỹ dự phòng", "92%"], ["Đủ chi tiêu 3 đến 6 tháng trở lên", "59%"], ["Chưa nói được như vậy (em tự tính)", "KHOẢNG 41%"]]}}
+LỜI ĐỌC: Nhưng chỉ năm mươi chín phần trăm nói đủ chi tiêu từ ba đến sáu tháng trở lên. Điều này nghĩa là gì với túi tiền? Cứ mười người được hỏi, khoảng bốn người chưa nói được là đủ ba tháng.
+
+--- CẢNH 25 [3d] 
+CHỮ TRÊN MÀN: {"label": "TRƯA THỨ BA 24/11 · PHÒNG KHÁCH", "cap": ["\"NHÀ MÌNH CÒN CHƯA", "ĐỦ MỘT THÁNG\""]}
+LỜI ĐỌC: Thảo thở dài: nhà mình còn chưa đủ một tháng chi tiêu. Nam hẹn chiều qua văn phòng em.
+
+--- CẢNH 26 [giay] Chương 3 – Lần trước: năm 2008
+CHỮ TRÊN MÀN: {"cap": ["ÔM 44 TỶ ĐÔ TRƯỚC CƠN BÃO", "TUNG 14,5 TỶ KHI SẬP"], "giay": {"tieu_de": "NHỮNG CON SỐ LẦN TRƯỚC (2007 ĐẾN 2011)", "so": "Reuters 29/2/2008 · Thư cổ đông 2008 · Goldman Sachs 23/9/2008 · Bloomberg 18/3/2011", "dau": "LẦN TRƯỚC", "dieu": [["Tiền mặt cuối năm 2007", "44,33 TỶ USD"], ["Rót vào 3 công ty năm 2008", "14,5 TỶ USD"], ["Riêng 1 ngân hàng đầu tư", "5 TỶ, CỔ TỨC 10%/NĂM"], ["Năm 2011 được mua lại", "5,65 TỶ USD"]]}}
+LỜI ĐỌC: Lần trước là năm hai nghìn không trăm lẻ tám. Cuối năm trước đó, tập đoàn đang giữ hơn bốn mươi bốn tỷ đô tiền mặt.
+
+--- CẢNH 27 [giay] 
+CHỮ TRÊN MÀN: {"cap": ["ÔM 44 TỶ ĐÔ TRƯỚC CƠN BÃO", "TUNG 14,5 TỶ KHI SẬP"], "giay": {"tieu_de": "NHỮNG CON SỐ LẦN TRƯỚC (2007 ĐẾN 2011)", "so": "Reuters 29/2/2008 · Thư cổ đông 2008 · Goldman Sachs 23/9/2008 · Bloomberg 18/3/2011", "dau": "LẦN TRƯỚC", "dieu": [["Tiền mặt cuối năm 2007", "44,33 TỶ USD"], ["Rót vào 3 công ty năm 2008", "14,5 TỶ USD"], ["Riêng 1 ngân hàng đầu tư", "5 TỶ, CỔ TỨC 10%/NĂM"], ["Năm 2011 được mua lại", "5,65 TỶ USD"]]}}
+LỜI ĐỌC: Năm ấy, tập đoàn bỏ mười bốn phẩy năm tỷ đô mua trái phiếu và cổ phần ưu đãi của ba công ty, trong đó hai tên tuổi lớn đang cần tiền giữa khủng hoảng.
+
+--- CẢNH 28 [giay] 
+CHỮ TRÊN MÀN: {"cap": ["ÔM 44 TỶ ĐÔ TRƯỚC CƠN BÃO", "TUNG 14,5 TỶ KHI SẬP"], "giay": {"tieu_de": "NHỮNG CON SỐ LẦN TRƯỚC (2007 ĐẾN 2011)", "so": "Reuters 29/2/2008 · Thư cổ đông 2008 · Goldman Sachs 23/9/2008 · Bloomberg 18/3/2011", "dau": "LẦN TRƯỚC", "dieu": [["Tiền mặt cuối năm 2007", "44,33 TỶ USD"], ["Rót vào 3 công ty năm 2008", "14,5 TỶ USD"], ["Riêng 1 ngân hàng đầu tư", "5 TỶ, CỔ TỨC 10%/NĂM"], ["Năm 2011 được mua lại", "5,65 TỶ USD"]]}}
+LỜI ĐỌC: Riêng một ngân hàng đầu tư lớn ở phố Wall nhận năm tỷ đô dưới dạng cổ phần ưu đãi, gần giống một khoản cho vay đặc biệt, và phải trả mười phần trăm mỗi năm.
+
+--- CẢNH 29 [giay] 
+CHỮ TRÊN MÀN: {"cap": ["ÔM 44 TỶ ĐÔ TRƯỚC CƠN BÃO", "TUNG 14,5 TỶ KHI SẬP"], "giay": {"tieu_de": "NHỮNG CON SỐ LẦN TRƯỚC (2007 ĐẾN 2011)", "so": "Reuters 29/2/2008 · Thư cổ đông 2008 · Goldman Sachs 23/9/2008 · Bloomberg 18/3/2011", "dau": "LẦN TRƯỚC", "dieu": [["Tiền mặt cuối năm 2007", "44,33 TỶ USD"], ["Rót vào 3 công ty năm 2008", "14,5 TỶ USD"], ["Riêng 1 ngân hàng đầu tư", "5 TỶ, CỔ TỨC 10%/NĂM"], ["Năm 2011 được mua lại", "5,65 TỶ USD"]]}}
+LỜI ĐỌC: Ba năm sau, ngân hàng ấy trả lại hơn năm tỷ rưỡi đô để lấy lại phần cổ phần đó.
+
+--- CẢNH 30 [3d] 
+CHỮ TRÊN MÀN: {"label": "CHIỀU THỨ BA · VĂN PHÒNG", "cap": ["NĂM 2008: TIỀN MẶT", "LÀ TẤM VÉ VÀO CỬA"]}
+LỜI ĐỌC: Chiều đó, em kể Nam nghe chuyện năm hai nghìn không trăm lẻ tám: lúc ai cũng khát tiền, người đang có tiền mặt được đặt điều kiện. Nam hỏi ngay: vậy lần này họ ôm tiền là vì biết trước sắp sập à?
+
+--- CẢNH 31 [checklist] 
+CHỮ TRÊN MÀN: {"cap": ["SO VỚI LẦN TRƯỚC", "GIỐNG 2, KHÁC 2"], "items": [["Giống: giữ rất nhiều tiền mặt", [255, 196, 0]], ["Giống: bán nhiều hơn mua", [255, 196, 0]], ["Khác: chưa có cú sập nào", [34, 197, 94]], ["Khác: người điều hành đã đổi", [34, 197, 94]]]}
+LỜI ĐỌC: So với lần trước, hai điểm giống: tập đoàn giữ rất nhiều tiền mặt, và bán cổ phiếu nhiều hơn mua. Hai điểm khác: năm hai nghìn không trăm lẻ tám, khủng hoảng đã nổ ra, ai khát tiền đã rõ, còn bây giờ chưa có cú sập nào cả.
+
+--- CẢNH 32 [checklist] 
+CHỮ TRÊN MÀN: {"cap": ["SO VỚI LẦN TRƯỚC", "GIỐNG 2, KHÁC 2"], "items": [["Giống: giữ rất nhiều tiền mặt", [255, 196, 0]], ["Giống: bán nhiều hơn mua", [255, 196, 0]], ["Khác: chưa có cú sập nào", [34, 197, 94]], ["Khác: người điều hành đã đổi", [34, 197, 94]]]}
+LỜI ĐỌC: Và người trực tiếp điều hành tập đoàn đã đổi, một người kế nhiệm đã thay nhà đầu tư huyền thoại. Không ai báo trước được lần này sẽ thế nào.
+
+--- CẢNH 33 [bignum] Chương 4 – Tiền mặt cũng có giá của nó
+CHỮ TRÊN MÀN: {"cap": ["TIỀN MẶT", "CŨNG CÓ GIÁ CỦA NÓ"], "value": 4.57, "unit": "%", "top": "CPI BÌNH QUÂN 10 THÁNG 2026 SO CÙNG KỲ · CỤC THỐNG KÊ, NHÂN DÂN 3/11/2026", "sub": "Giỏ hàng 100 triệu cùng kỳ năm ngoái, nay khoảng 104,6 triệu (em tự tính)"}
+LỜI ĐỌC: Nhưng tiền mặt không miễn phí. Mười tháng năm nay, giá tiêu dùng bình quân tăng gần bốn phẩy sáu phần trăm so với cùng kỳ năm ngoái. Nghĩa là một giỏ hàng năm ngoái hết một trăm triệu, nay cần khoảng một trăm lẻ bốn triệu sáu trăm nghìn.
+
+--- CẢNH 34 [bignum] 
+CHỮ TRÊN MÀN: {"cap": ["TIỀN MẶT", "CŨNG CÓ GIÁ CỦA NÓ"], "value": 4.57, "unit": "%", "top": "CPI BÌNH QUÂN 10 THÁNG 2026 SO CÙNG KỲ · CỤC THỐNG KÊ, NHÂN DÂN 3/11/2026", "sub": "Giỏ hàng 100 triệu cùng kỳ năm ngoái, nay khoảng 104,6 triệu (em tự tính)"}
+LỜI ĐỌC: Với túi tiền anh chị: tiền để két, để tài khoản không kỳ hạn quá nhiều, mỗi năm cũng bị bớt sức mua.
+
+--- CẢNH 35 [3d] 
+CHỮ TRÊN MÀN: {"label": "CHIỀU THỨ BA · VĂN PHÒNG", "cap": ["GIỮ TIỀN HAY ĐẦU TƯ?", "HỎI SAI CÂU RỒI"]}
+LỜI ĐỌC: Nam gãi đầu: giữ tiền thì mất giá, dồn hết đi đầu tư thì gặp việc gấp phải bán lỗ. Rốt cuộc chọn bên nào? Em bảo anh, câu hỏi chưa đúng. Ta nhìn lại ba chi tiết, theo đúng thứ tự.
+
+--- CẢNH 36 [3d] Chương 5 – Huy Nguyễn ghép ba chi tiết
+CHỮ TRÊN MÀN: {"label": "CHI TIẾT 1 · CHIẾC PHONG BÌ", "cap": ["CHI TIẾT 1: PHONG BÌ", "KHÔNG ĐỂ SINH LỜI"]}
+LỜI ĐỌC: Chi tiết một, chiếc phong bì dự phòng. Khoản tiền ấy không có nhiệm vụ sinh lời. Nhiệm vụ của nó là để anh khỏi phải bán cổ phiếu đúng lúc đang lỗ. Đêm đó, thiếu phong bì, lỗ trên giấy đã thành gần chín triệu lỗ thật.
+
+--- CẢNH 37 [3d] 
+CHỮ TRÊN MÀN: {"label": "CHI TIẾT 2 · CÂU CỦA CHÚ TƯ", "cap": ["CHI TIẾT 2: CÂU CHÚ TƯ", "ĐÚNG MỘT NỬA"]}
+LỜI ĐỌC: Chi tiết hai, câu của chú Tư: tiền nằm im là tiền chết. Câu ấy đúng một nửa. Để quá nhiều thì đúng là bị giá cả ăn mòn. Nhưng phần đủ vài tháng chi tiêu không nằm im.
+
+--- CẢNH 38 [3d] 
+CHỮ TRÊN MÀN: {"label": "CHI TIẾT 2 · CÂU CỦA CHÚ TƯ", "cap": ["CHI TIẾT 2: CÂU CHÚ TƯ", "ĐÚNG MỘT NỬA"]}
+LỜI ĐỌC: Nó canh cho phần tiền còn lại được đầu tư yên ổn.
+
+--- CẢNH 39 [3d] 
+CHỮ TRÊN MÀN: {"label": "CHI TIẾT 3 · DÒNG TIN 9,6 TỶ ĐÔ", "cap": ["CHI TIẾT 3: ÔM TIỀN", "NHƯNG VẪN TIÊU"]}
+LỜI ĐỌC: Chi tiết ba, dòng tin chín phẩy sáu tỷ đô. Theo Reuters, ngay quý ba, tập đoàn đang ôm tiền vẫn chi chừng ấy mua bớt chính cổ phiếu của tập đoàn đang có trên thị trường. Họ không ngồi chờ đoán ngày sập.
+
+--- CẢNH 40 [3d] 
+CHỮ TRÊN MÀN: {"label": "CHI TIẾT 3 · DÒNG TIN 9,6 TỶ ĐÔ", "cap": ["CHI TIẾT 3: ÔM TIỀN", "NHƯNG VẪN TIÊU"]}
+LỜI ĐỌC: Có tiền mặt là được tự chọn lúc nào tiêu, tiêu vào đâu.
+
+--- CẢNH 41 [checklist] 
+CHỮ TRÊN MÀN: {"cap": ["LỜI GIẢI", "TIỀN MẶT LÀ QUYỀN LỰA CHỌN"], "items": [["Phong bì: để khỏi bán lúc lỗ", [255, 196, 0]], ["Câu chú Tư: đúng một nửa", [255, 196, 0]], ["Ôm tiền mà vẫn tiêu đúng lúc", [255, 196, 0]]]}
+LỜI ĐỌC: Ghép lại, giữ tiền mặt không phải để đoán đỉnh, đoán đáy. Giữ tiền mặt là để giữ quyền lựa chọn, kể cả quyền không phải bán khi chưa muốn bán.
+
+--- CẢNH 42 [cards] Chương 6 – Ba con đường cho nhà Nam
+CHỮ TRÊN MÀN: {"cap": ["3 CON ĐƯỜNG", "CHO NHÀ NAM"], "cards": [["45 TRIỆU", "Dùng khoản thưởng lớn", "Lập ngay đủ 3 tháng"], ["5 TRIỆU MỖI THÁNG", "Xây dần từ lương", "9 tháng đủ 45 triệu"], ["THẺ, VAY NÓNG", "Khi gấp mới tính", "Lãi cao, dễ trượt dài"]]}
+LỜI ĐỌC: Nhà Nam có ba con đường. Một, dùng một khoản thưởng lớn lập ngay bốn mươi lăm triệu, đủ ba tháng chi tiêu. Hai, xây dần: mỗi tháng để riêng năm triệu từ lương, chín tháng thì đủ.
+
+--- CẢNH 43 [cards] 
+CHỮ TRÊN MÀN: {"cap": ["3 CON ĐƯỜNG", "CHO NHÀ NAM"], "cards": [["45 TRIỆU", "Dùng khoản thưởng lớn", "Lập ngay đủ 3 tháng"], ["5 TRIỆU MỖI THÁNG", "Xây dần từ lương", "9 tháng đủ 45 triệu"], ["THẺ, VAY NÓNG", "Khi gấp mới tính", "Lãi cao, dễ trượt dài"]]}
+LỜI ĐỌC: Ba, không giữ gì, khi gấp thì quẹt thẻ tín dụng hoặc vay nóng, lãi cao và dễ trượt dài.
+
+--- CẢNH 44 [3d] 
+CHỮ TRÊN MÀN: {"label": "MỘT TUẦN SAU · PHÒNG KHÁCH", "cap": ["20 TRIỆU NGAY,", "MỖI THÁNG THÊM 5 TRIỆU"]}
+LỜI ĐỌC: Hai vợ chồng chọn kết hợp: lấy hai mươi triệu tiền thưởng cuối năm, rồi mỗi tháng để riêng năm triệu, năm tháng nữa đủ bốn mươi lăm triệu, tức ba tháng chi tiêu. Thảo ghi lên chiếc phong bì: dự phòng, không đụng vào.
+
+--- CẢNH 45 [checklist] Phép thử cho nhà mình
+CHỮ TRÊN MÀN: {"cap": ["PHÉP THỬ 5 PHÚT", "QUỸ DỰ PHÒNG MẤY THÁNG?"], "items": [["A. Dưới 3 tháng chi tiêu", [239, 68, 68]], ["B. Từ 3 đến 6 tháng", [255, 196, 0]], ["C. Trên 6 tháng", [34, 197, 94]]]}
+LỜI ĐỌC: Phép thử cho nhà mình. Anh chị cộng tiền có thể rút ra trong vài ngày mà không phải bán lỗ, rồi chia cho chi tiêu một tháng của cả nhà. A, dưới ba tháng, một việc gấp là có thể phải bán đúng lúc xấu.
+
+--- CẢNH 46 [checklist] 
+CHỮ TRÊN MÀN: {"cap": ["PHÉP THỬ 5 PHÚT", "QUỸ DỰ PHÒNG MẤY THÁNG?"], "items": [["A. Dưới 3 tháng chi tiêu", [239, 68, 68]], ["B. Từ 3 đến 6 tháng", [255, 196, 0]], ["C. Trên 6 tháng", [34, 197, 94]]]}
+LỜI ĐỌC: B, từ ba đến sáu tháng, đã có chỗ dựa. C, trên sáu tháng, khá vững, phần dư nên tính xem có đang bị giá cả ăn mòn không. Đây là mốc em tự đặt để soi, anh chị điều chỉnh theo nhà mình.
+
+--- CẢNH 47 [checklist] 
+CHỮ TRÊN MÀN: {"cap": ["3 ĐIỀU NÊN THEO DÕI", "CHO QUỸ DỰ PHÒNG"], "items": [["Giá tiêu dùng mỗi tháng", [255, 196, 0]], ["Lãi tiền gửi kỳ hạn ngắn", [255, 196, 0]], ["Chi tiêu thật của nhà mình", [255, 196, 0]]]}
+LỜI ĐỌC: Ba điều nên theo dõi. Một, chỉ số giá tiêu dùng Cục Thống kê công bố đầu tháng sau, để biết tiền mặt đang mất giá nhanh hay chậm. Hai, lãi tiền gửi kỳ hạn ngắn, nơi quỹ dự phòng vừa rút nhanh vừa có chút lãi.
+
+--- CẢNH 48 [checklist] 
+CHỮ TRÊN MÀN: {"cap": ["3 ĐIỀU NÊN THEO DÕI", "CHO QUỸ DỰ PHÒNG"], "items": [["Giá tiêu dùng mỗi tháng", [255, 196, 0]], ["Lãi tiền gửi kỳ hạn ngắn", [255, 196, 0]], ["Chi tiêu thật của nhà mình", [255, 196, 0]]]}
+LỜI ĐỌC: Ba, chi tiêu thật của nhà mình, vì con lớn thì mốc ba tháng cũng lớn theo.
+
+--- CẢNH 49 [3d] Kết
+CHỮ TRÊN MÀN: {"label": "KẾT · QUÁN NƯỚC", "cap": ["TIỀN DỰ PHÒNG", "KHÔNG NẰM IM"]}
+LỜI ĐỌC: Cuối tuần, ở quán nước, chú Tư lại nói câu cũ: tiền nằm im là tiền chết. Lần này Nam cười, rót trà cho chú và đáp: tiền dự phòng không nằm im đâu chú, nó đang canh nhà cháu.
+
+--- CẢNH 50 [cards] 
+CHỮ TRÊN MÀN: {"cap": ["GIÁ CẢ, LÃI SUẤT", "EM CẬP NHẬT MỖI NGÀY"], "cards": [["Trên web", "Lãi suất, tin vĩ mô", "Cập nhật mỗi ngày"], ["Miễn phí", "Xem không cần đăng ký", "Chứng khoán Huy Nguyễn"], ["Cần tính cùng?", "Zalo 0365.188.286", "Em tính cùng anh chị"]]}
+LỜI ĐỌC: Giá cả, lãi suất và tin vĩ mô cập nhật mỗi ngày em để trên web chứng khoán Huy Nguyễn chấm com. Muốn tính quỹ dự phòng nhà mình nên bao nhiêu, cứ nhắn Zalo cho em.
+
+--- CẢNH 51 [end] 
+CHỮ TRÊN MÀN: {"cap": ["A, B HAY C?", "QUỸ DỰ PHÒNG MẤY THÁNG?"]}
+LỜI ĐỌC: Bình luận một chữ thôi nhé: quỹ dự phòng nhà anh chị đang ở mức A, dưới ba tháng chi tiêu, B, từ ba đến sáu tháng, hay C, trên sáu tháng? Nhà nào chọn C thì kể thêm anh chị để quỹ ấy ở đâu nhé.
+
+MÔ TẢ + NGUỒN:
+Tập đoàn của một nhà đầu tư huyền thoại người Mỹ đang giữ gần 357 tỷ USD tiền mặt và tương đương, nhiều hơn cả số cổ phiếu họ nắm. Còn ở Việt Nam, chỉ 59% người được hỏi nói đủ tiền chi tiêu từ 3 đến 6 tháng trở lên. Vợ chồng anh Nam dồn hết 300 triệu vào cổ phiếu, rồi một đêm bố vợ phải mổ gấp. Người giàu ôm tiền có phải vì đoán thị trường sắp sập? Ba chi tiết, một lần trước (năm 2008) và một phép thử 5 phút cho quỹ dự phòng nhà mình. Nam, Thảo, chú Tư là nhân vật hư cấu; số liệu là thật. Video không dự báo thị trường.
+
+Nguồn số liệu:
+• Reuters (qua The Star, 9/11/2026) và The Standard 8/11/2026: Berkshire Hathaway cuối 9/2026 có 356,9 tỷ USD tiền mặt và tương đương (cuối 3/2026: 380,2 tỷ); cổ phiếu nắm giữ 335,5 tỷ USD; quý III/2026 mua lại 9,6 tỷ USD cổ phiếu của chính mình; Greg Abel kế nhiệm vị trí CEO
+• Báo Pháp luật Việt Nam (Doanh nhân) 8/11/2026: tính cả khoản mua tín phiếu Kho bạc Mỹ chưa thanh toán, tiền mặt cuối quý III/2026 là 377,4 tỷ USD
+• BBW.vn 9/11/2026, Kiplinger 16/11/2026: quý III/2026 bán ròng 426 triệu USD cổ phiếu; 14 trong 15 quý gần nhất bán nhiều hơn mua (trừ quý II/2026)
+• Reuters (qua RTE, 3/11/2025); 24hMoney 15/11/2025: tiền mặt kỷ lục 381,7 tỷ USD quý III/2025, quý thứ 12 liên tiếp bán ròng cổ phiếu
+• VietnamPlus 16/10/2026 (số liệu NHNN): tiền gửi dân cư tại ngân hàng cuối tháng 8/2026 hơn 11,43 triệu tỷ đồng, tăng 10,6% so với đầu năm
+• UOB 17/11/2026 – Nghiên cứu Tâm lý Người tiêu dùng ASEAN 2026 (1.000 người Việt, khảo sát tháng 6/2026); VnBusiness, Thị trường Tài chính Tiền tệ 19/11/2026: 92% nói có quỹ dự phòng; 59% đủ tiết kiệm chi tiêu ít nhất 3 đến 6 tháng. 41% = 100% - 59% (em tự tính)
+• Quy đổi (em tự tính): tỷ giá bán USD tại Vietcombank cuối phiên 10/11/2026 là 25.790 đồng (Việt Báo 11/11/2026); 357 tỷ USD × 25.790 ≈ 9,2 triệu tỷ đồng ≈ 80% của 11,43 triệu tỷ tiền gửi dân cư
+• Nhân Dân 3/11/2026 (Cục Thống kê): CPI bình quân 10 tháng 2026 tăng 4,57% so với cùng kỳ; 100 triệu × 1,0457 ≈ 104,6 triệu (em tự tính)
+• Lần trước: Reuters (qua Insurance Journal, 29/2/2008) – Berkshire kết thúc 2007 với 44,33 tỷ USD tiền mặt; Thư gửi cổ đông 2008 (SEC) – năm 2008 mua tổng 14,5 tỷ USD chứng khoán thu nhập cố định của Wrigley, Goldman Sachs và General Electric; Goldman Sachs 23/9/2008 – Berkshire mua 5 tỷ USD cổ phần ưu đãi, cổ tức 10%; Bloomberg 18/3/2011 – Goldman trả 5,65 tỷ USD để mua lại
+• Ví dụ giả định, em tự tính: nhà Nam chi tiêu 15 triệu/tháng; 3 tháng = 45 triệu, 6 tháng = 90 triệu; tài khoản lỗ giả định 15%: bán 50 triệu thì giá vốn phần đó 50/0,85 ≈ 58,8 triệu, lỗ thật ≈ 8,8 triệu; 20 triệu tiền thưởng cuối năm + 5 triệu × 5 tháng = 45 triệu. Mốc A/B/C (dưới 3 / 3 đến 6 / trên 6 tháng chi tiêu) là mốc tự đặt để soi.
+
+Lãi suất, tin vĩ mô cập nhật mỗi ngày: https://chungkhoanhuynguyen.com
+Muốn tính quỹ dự phòng nhà mình nên bao nhiêu: Zalo 0365.188.286
+
+GHI CHÚ NGUỒN ĐẦU SCRIPT:
+# -*- coding: utf-8 -*-
+# NV1 4/12/2026 01:04 – VIDEO DÀI kênh chính "TIỀN MẶT LÊN NGÔI": tập đoàn của nhà đầu tư huyền thoại người Mỹ ôm gần 357 tỷ USD tiền mặt, còn quỹ dự phòng nhà mình mấy tháng?
+# Lý do chọn: QL giao đề (xu_huong: "Tiền mặt lên ngôi" ~209 nghìn view tuần tới 1/12); BCTC quý III/2026 của Berkshire Hathaway (công bố 7/11/2026) + khảo sát UOB ACSS 2026 (17/11/2026). Không trùng 7 ngày.
+# Nguồn (đã mở trang gốc 4/12/2026, xem MT): Reuters qua The Star 9/11/2026 & The Standard 8/11/2026 (356,9 tỷ USD tiền mặt và tương đương cuối 9/2026; danh mục CP 335,5 tỷ; mua lại CP 9,6 tỷ USD quý III; CEO mới kế nhiệm); Báo Pháp luật (Doanh nhân) 8/11/2026
+#   (377,4 tỷ USD gồm khoản mua tín phiếu chưa thanh toán); BBW.vn 9/11/2026 & Kiplinger 16/11/2026 (bán ròng 426 triệu USD quý III/2026; 14/15 quý bán nhiều hơn mua); Reuters qua RTE 3/11/2025 (đỉnh 381,7 tỷ USD, quý thứ 12 liên tiếp bán ròng);
+#   VietnamPlus 16/10/2026 (tiền gửi dân cư cuối 8/2026 hơn 11,43 triệu tỷ, +10,6% so đầu năm); UOB 17/11/2026 (ACSS 2026, 1.000 người VN, khảo sát 6/2026: 92% có quỹ dự phòng, 59% đủ 3 đến 6 tháng trở lên);
+#   Nhân Dân 3/11/2026 theo Cục Thống kê (CPI bình quân 10 tháng 2026 +4,57%); Reuters qua Insurance Journal 29/2/2008 (cuối 2007 tiền mặt 44,33 tỷ USD); thư cổ đông Berkshire 2008 trên SEC (2008 mua 14,5 tỷ USD chứng khoán nợ/ưu đãi của Wrigley, Goldman Sachs, GE);
+#   Goldman Sachs 23/9/2008 (5 tỷ USD cổ phần ưu đãi cổ tức 10%); Bloomberg 18/3/2011 (Goldman mua lại với 5,65 tỷ USD, lãi khoảng 3,7 tỷ).
+# Cách tính: 100% - 59% = 41% (em tự tính); 100 triệu x 1,0457 = 104,6 triệu; phần CP bán 50 triệu khi lỗ 15%: giá vốn 50/0,85 = 58,8 triệu, lỗ 8,8 triệu; 15 triệu x 3 = 45 triệu, x 6 = 90 triệu; 20 + 5 x 5 = 45 triệu.
+# Nam, Thảo, chú Tư là nhân vật hư cấu; mọi số nhà Nam là giả định (giấy ghi "VÍ DỤ GIẢ ĐỊNH"). Không dùng ảnh/tên người nổi tiếng trong lời; không trích dẫn lời ông. Không dự báo thị trường, không hô mua bán.
+import os, sys, json
+sys.path.insert(0, os.path.dirname(__file__)); import lib
+CW = os.environ.get('CW', '/tmp/cw')
+sys.path.insert(0, CW + '/_video'); from phat_am import doc as phat_am_doc
+from lib import GOLD, RED, GREEN, BLUE, WHITE
+LO = CW + '/_video/queue/20261204_0104'
+KEY = 'CH0612TM'; CC = (WHITE, GOLD); CR = (WHITE, RED)
+R_, V_, X_, G_ = (239, 68, 68), (255, 196, 0), (56, 189, 248), (34, 197, 94)
+HCM = 'ov:Ho Chi Minh City skyline night||Ho Chi Minh City skyline'
+HN = 'ov:Hanoi skyline night||Hanoi skyline'
+CAM = {'pk': {'from': [[1.0, 1.3, 2.6], [1.0, 0.9, -1.8], 38], 'to': [[1.0, 1.25, 2.0], [1.0, 0.9, -1.8], 33]},
+       'vp': {'from': [[0.9, 1.5, 4.4], [0.3, 1.3, -1.0], 44], 'to': [[0.6, 1.45, 3.4], [0.2, 1.35, -1.2], 39]},
+       'cf': {'from': [[-27.4, 1.5, 2.3], [-27.7, 0.8, 5.2], 42], 'to': [[-27.6, 1.42, 3.0], [-27.7, 0.8, 5.2], 38]}}
+SET = {'pk': 'phongkhach', 'vp': 'vanphong', 'cf': 'cafevh'}
+POS = {'pk': ([0.35, 0, -1.85], [1.65, 0, -1.85]), 'vp': ([-0.7, 0, 0.5], [0.9, 0, 0.7]), 'cf': ([-28.25, 0.15, 5.2], [-27.15, 0.15, 5.2])}
+def D3(t, a, b, label, cap, say, nguoc=False, **kw):
+    cam = CAM[t] if not nguoc else {'from': CAM[t]['to'], 'to': CAM[t]['from']}
+    cast = []
+    for p, x in zip(POS[t], (a, b)):
+        if not x: continue
