@@ -422,9 +422,9 @@ PLAT.ready.then(() => {
     if (!confirm(G.pve ? (__EN?'Abandon this stage? It will count as a loss.':'Bỏ ải này? Sẽ tính là thua ải.') : (__EN?'Surrendering counts as a LOSS and costs rank points. Are you sure?':'Đầu hàng sẽ tính THUA và bị trừ điểm rank. Bạn chắc chắn?'))) return;
     G.players[ME].hp = 0; G.over = true; G.winner = OP; G.phase = 'over'; clearMatch(); if (NET) { try { NET.send({ t: 'chat', s: (__EN?'(surrendered)':'(đã đầu hàng)') }); NET.close(); } catch (e) {} } endGame();
   });
-  let revived = false, reviveOffered = false, lastJade = 0;
+  let revived = false, reviveOffered = false, lastJade = 0, rkD = 0;
   function endGame() {
-    if (G && !G.over) return;
+    if (G && !G.over) return; rkD = 0;
     clearMatch(); PLAT.stop(); tutEnd();
     running = false; const w = G.winner === -1 ? -1 : (G.winner === ME ? 0 : 1), P = G.players[ME];
     const coop = NET && NET.mode === 'coop', okc = coop && G.players[0].hp > 0 && G.players[1].hp > 0; $('endT').textContent = coop ? (okc ? (__EN?'Castles Defended':'Thủ Thành Thành Công') : (__EN?'Castle Fallen':'Thất Thủ')) : w === 0 ? (__EN?'Victory':'Chiến Thắng') : w === 1 ? (__EN?'Castle Fallen':'Thất Thủ') : (__EN?'Draw':'Hoà');
@@ -442,9 +442,11 @@ PLAT.ready.then(() => {
       $('endStats').insertAdjacentHTML('afterend', `<div class="rew">${w === 0 ? (first ? (__EN?'🎉 First clear! ':'🎉 Lần đầu phá ải! ') : '') + (nx && camp.L < 15 ? (__EN?'Unlocked <b>Stage ':'Đã mở <b>Ải ') + (camp.L + 1) + ': ' + campName(camp.L + 1) + '</b>' : camp.L === 15 ? (__EN?'You\'ve brought peace to the realm!':'Bạn đã dẹp yên thiên hạ!') : '') + (camp.d < 3 ? (__EN?' · Unlocked difficulty <b>':' · Mở độ khó <b>') + DIFFS[camp.d + 1][0] + '</b>' : '') : (__EN?'3 stars requires keeping ≥ 80% castle HP. Try upgrading stronger heroes!':'3 sao cần giữ ≥ 80% máu thành. Thử nâng cấp tướng mạnh hơn!')}</div>`);
       $('btnAgain').textContent = w === 0 && camp.L < 15 ? (__EN?'⚔ Next stage':'⚔ Ải tiếp theo') : (__EN?'↻ Retry stage':'↻ Đánh lại ải');
       lastJade = w === 0 ? 15 + 3 * camp.L + 10 * st + (first ? 25 : 0) : 5; if (first && camp.L >= 1) PLAT.happy();
-    } else { $('btnAgain').textContent = (__EN?'⚔ Find next match':'⚔ Tìm trận tiếp'); rankResult(coop ? (okc ? 0 : 1) : w); lastJade = NET ? 20 : w === 0 ? 30 : w === 1 ? 10 : 15; }
+    } else { $('btnAgain').textContent = (__EN?'⚔ Find next match':'⚔ Tìm trận tiếp'); rkD = rankResult(coop ? (okc ? 0 : 1) : w) || 0; lastJade = NET ? 20 : w === 0 ? 30 : w === 1 ? 10 : 15; }
     addJade(lastJade);
-    const offer = G.pve && w === 1 && !revived ? (__EN?`<button class="big rwd" data-rw="rv">${adTxt((__EN?'Second chance':'Cơ hội thứ hai'), (__EN?'Second chance':'Cơ hội thứ hai'))}<small>Restore 50% castle HP and keep fighting</small></button>`:`<button class="big rwd" data-rw="rv">${adTxt((__EN?'Second chance':'Cơ hội thứ hai'), (__EN?'Second chance':'Cơ hội thứ hai'))}<small>Hồi 50% máu thành rồi đánh tiếp</small></button>`)
+    const shield = !G.pve && !NET && rkD < 0 && !cdLeft('rk');
+    const offer = shield ? (__EN?`<button class="big rwd" data-rw="rk">${adTxt((__EN?'Keep my rank':'Giữ nguyên rank'), (__EN?'Keep my rank':'Giữ nguyên rank'))}<small>Don't lose ${-rkD} pts</small></button>`:`<button class="big rwd" data-rw="rk">${adTxt((__EN?'Keep my rank':'Giữ nguyên rank'), (__EN?'Keep my rank':'Giữ nguyên rank'))}<small>Không bị trừ ${-rkD} điểm</small></button>`)
+      : G.pve && w === 1 && !revived ? (__EN?`<button class="big rwd" data-rw="rv">${adTxt((__EN?'Second chance':'Cơ hội thứ hai'), (__EN?'Second chance':'Cơ hội thứ hai'))}<small>Restore 50% castle HP and keep fighting</small></button>`:`<button class="big rwd" data-rw="rv">${adTxt((__EN?'Second chance':'Cơ hội thứ hai'), (__EN?'Second chance':'Cơ hội thứ hai'))}<small>Hồi 50% máu thành rồi đánh tiếp</small></button>`)
       : lastJade >= 10 ? (__EN?`<button class="big rwd" data-rw="x2">${adTxt((__EN?'Double Jade':'Nhân đôi Ngọc'), (__EN?'Double Jade':'Nhân đôi Ngọc'))}<small>+${lastJade} ◆ more</small></button>`:`<button class="big rwd" data-rw="x2">${adTxt((__EN?'Double Jade':'Nhân đôi Ngọc'), (__EN?'Double Jade':'Nhân đôi Ngọc'))}<small>+${lastJade} ◆ nữa</small></button>`) : '';
     reviveOffered = G.pve && w === 1 && !revived && adOK();
     $('endStats').insertAdjacentHTML('afterend', (__EN?`<div class="rew jd">+${lastJade} ◆ Jade <small>(total ◆ <span class="jadeN">${JADE}</span>)</small></div>${offer && adOK() ? '<div class="row rwrow">' + offer + '</div>' : ''}`:`<div class="rew jd">+${lastJade} ◆ Ngọc <small>(có ◆ <span class="jadeN">${JADE}</span>)</small></div>${offer && adOK() ? '<div class="row rwrow">' + offer + '</div>' : ''}`));
@@ -453,6 +455,7 @@ PLAT.ready.then(() => {
   }
   document.addEventListener('click', (e) => {
     const b = e.target.closest('[data-rw]'); if (!b || b.disabled) return;
+    if (b.dataset.rw === 'rk') { rewarded('rk', 600, () => { const d = -rkD; rkD = 0; RANK.add(d); if (window.ACCT && ACCT.user) ACCT.saveResult(RANK.pts, -1).catch(() => {}); showRank(); const r = RANK.info(RANK.pts), tg = document.querySelector('#end .rk'); if (tg) tg.innerHTML = (__EN?`Rank: <b style="color:${r.col}">${r.name}</b> (±0 pts) · 🛡 rank protected`:`Rank: <b style="color:${r.col}">${r.name}</b> (±0 điểm) · 🛡 đã giữ nguyên rank`); b.disabled = true; b.innerHTML = (__EN?'✓ Rank protected':'✓ Đã giữ nguyên rank'); toast((__EN?'Your rank is safe!':'Rank được giữ nguyên!')); }); return; }
     if (b.dataset.rw === 'x2') rewarded('x2', 0, () => { addJade(lastJade); b.disabled = true; b.innerHTML = '✓ +' + lastJade + ' ◆'; });
     else rewarded('rv', 0, () => {
       revived = true; const P = G.players[ME]; P.hp = Math.ceil(G.maxHp[ME] * 0.5); G.over = false; G.winner = -1; if (G.wave < G.maxWave) G.wave++; G.phase = 'build'; G.phaseT = 25; G.players[0].ready = G.players[1].ready = false;
@@ -621,7 +624,7 @@ PLAT.ready.then(() => {
     const pr0 = (RANK.pts - d) % 100, pr1 = RANK.pts % 100;
     $('endStats').insertAdjacentHTML('afterend', (__EN?`<div class="tag rk">Rank: <b style="color:${after.col}">${after.name}</b> (${d >= 0 ? '+' : ''}${d} pts)${up}<div class="rkbar"><i style="width:${pr0}%;background:${after.col}"></i></div><small>${pr1}/100 pts to next division</small></div>`:`<div class="tag rk">Rank: <b style="color:${after.col}">${after.name}</b> (${d >= 0 ? '+' : ''}${d} điểm)${up}<div class="rkbar"><i style="width:${pr0}%;background:${after.col}"></i></div><small>${pr1}/100 điểm tới mốc kế tiếp</small></div>`));
     setTimeout(() => { const i = document.querySelector('#end .rkbar i'); if (i) i.style.width = (after.t > before.t || after.m !== before.m ? 100 : pr1) + '%'; }, 400);
-    showRank();
+    showRank(); return d;
   }
   function showRank() { const r = RANK.info(RANK.pts); const h = (__EN?`Rank: <b style="color:${r.col}">${r.name}</b> · Title: <b>${r.hero}</b>`:`Rank: <b style="color:${r.col}">${r.name}</b> · Danh hiệu: <b>${r.hero}</b>`); ['rankBox', 'rankBox2', 'rankBox3'].forEach((id) => { const el = $(id); if (el) el.innerHTML = h; }); }
 
@@ -718,7 +721,8 @@ PLAT.ready.then(() => {
       const G = S.create({ seed: 3, mascots: [myMascot, R.MASCOT_ORDER.find((k) => k !== myMascot)], sects: ['thieulam', 'vodang'] });
       G.wave = 14; G.players[0].gold = G.players[1].gold = 1e7; const cnt = [0, 0];
       const put = (p, k) => { G.sects[p] = S.UNITS[k].sect; const i = cnt[p]++; S.apply(G, { t: 'place', p, u: k, cx: i % 11, cy: 3 + Math.floor(i / 11) * 3 }); };
-      S.SECT_ORDER.forEach((sk, i) => { const U = S.SECTS[sk].units; put(0, U[7]); put(1, U[1 + (i % 6)]); });
+      const L = S.SECT_ORDER.map((sk) => S.SECTS[sk].units[7]); ['thieulam', 'vodang', 'ngudoc', 'conlon', 'caibang', 'duongmon', 'ngamy', 'tinhtuc'].forEach((sk, i) => L.push(S.SECTS[sk].units[1 + (i % 6)]));
+      L.forEach((k, i) => put(i % 2, k));
       G.units.forEach((u, i) => { if (i % 3 === 0) for (let t = 0; t < 4; t++) S.apply(G, { t: 'upgrade', p: u.owner, id: u.id }); });
       S.apply(G, { t: 'ready', p: 0 }); S.apply(G, { t: 'ready', p: 1 });
       const vw = { lane: 0 };
