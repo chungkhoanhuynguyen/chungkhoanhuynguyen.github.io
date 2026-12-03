@@ -1395,7 +1395,7 @@ function botKcTick(dt){BKC.t-=dt;const cp=camera.position;
  if(BKC.t<=0)BKC.t=1.2;
  BKC.em-=dt;if(BKC.em>0)return;BKC.em=2.5+Math.random()*3;const hp=heroPos();const near=ents.filter(e=>e.team==='bot'&&!e.dead&&e.c.g.visible&&e.c.g.position.distanceTo(hp)<45);if(!near.length)return;const b=pick(near);
  const low=b.hp<b.max*.3,fight=!!b.target,town=inCity(b.c.g.position);
- const L=low?['cứu với 😱','sắp chết rồi ae ơi 😭','máu ít quá chạy thôi 🏃','huhu ai buff máu với 🥺']:fight?['ez 😎','con này trâu thế 😤','rơi đồ đi nào 🙏','đánh mãi không chết 😩','combo đẹp chưa 😏','ăn đòn này 💥']:town?['vừa lên cấp 🎉','hôm nay đen quá 😞','đi gửi bảo khố cái đã 💰','đẹp trai thế 😍','chuẩn bị ra cổng săn quái thôi 🗡️','vừa cường hóa thành công 🔥','hồi máu xong ra bãi tiếp 💪']:['farm mỏi tay 😮‍💨','bãi này đông vl 😅','vừa rớt đồ tím 🤩','gió mát ghê 🍃','đi đâu đó ae 🤔'];
+ const L=low?['cứu với 😱','sắp chết rồi ae ơi 😭','máu ít quá chạy thôi 🏃','huhu ai buff máu với 🥺']:fight?['ez 😎','con này trâu thế 😤','rơi đồ đi nào 🙏','đánh mãi không chết 😩','combo đẹp chưa 😏','ăn đòn này 💥']:town?['vừa lên cấp 🎉','hôm nay đen quá 😞','đi gửi bảo khố cái đã 💰','đẹp trai thế 😍','chuẩn bị ra cổng săn quái thôi 🗡️','vừa cường hóa thành công 🔥','hồi máu xong ra bãi tiếp 💪','đập +5 xịt tụt sao rồi 😭','ai bán bùa bảo hộ ko','hợp hoàng kim lên xích khó vl','có ai đổi đá cường hóa ko','vũ khí +6 rồi, mai lên +7','ép ngọc vào lỗ khảm chưa ae','bạch ngân rớt ở boss địa tiên à']:['farm mỏi tay 😮‍💨','bãi này đông vl 😅','vừa rớt đồ tím 🤩','gió mát ghê 🍃','đi đâu đó ae 🤔','canh boss rơi đá cường hóa','săn đủ 3 món tím để hợp','boss sắp ra kìa ae','nay đen thế, toàn đồ trắng','gom đá về đập vũ khí','đồ hoàng kim hiếm thật sự','cày nốt túi này rồi về rèn'];
  const extra=P.fly&&b.c.g.position.distanceTo(hp)<25?['ngự kiếm đẹp vãi 😍','pháp bảo xịn thế 🤩','cho xin phi kiếm với 🥺']:hero.dead&&b.c.g.position.distanceTo(hp)<30?['haha chết rồi 🤣','RIP 🪦','ai bảo ra một mình 😂']:null;
  const m=pick(extra||L);bubble(b,m);if(Math.random()<.45)chat('<span class="n">'+esc(b.name)+'</span>: '+esc(m),'')}
 
@@ -1416,8 +1416,8 @@ var FFL=null;function fireflyTick(dt,time){const hp=heroPos();if(!FFL){const N=L
 /* ---------- Tổ đội (pt) + băng cướp chặn ngoài cổng thành ---------- */
 let INSP=null;const PARTY=[];
 function ptInvite(e){$('npcp').style.display='none';if(!e||e.dead)return;if(PARTY.length>=4){chat('Tổ đội tối đa 5 người.','k');return}
- const lv=lvOf(TU.realm,TU.realm?TU.tang:TU.lv),bl=botL(e),ok=Math.random()<(PK.red?.85:.7)&&Math.abs(bl-lv)<80;
- setTimeout(()=>{if(!ok){chat('<span class="n">'+esc(e.name)+'</span>: '+pick(['bận rồi huynh đài','để lúc khác nhé','ta đang đi buôn, không rảnh']),'');return}
+ const lv=lvOf(TU.realm,TU.realm?TU.tang:TU.lv),bl=botL(e),ok=false;/* 3/12: tu sĩ ảo không nhận lời mời tổ đội (anh Huy) — phó bản vẫn tự gọi đồng đội */
+ setTimeout(()=>{if(!ok){chat('<span class="n">'+esc(e.name)+'</span>: '+pick(['bận rồi huynh đài','để lúc khác nhé','ta đang đi buôn, không rảnh','đang cày đồ 1 mình','thôi t solo quen rồi','đang canh boss, sorry','đang đập đồ, để sau']),'');return}
   e.pt=1;e.pk=1;e.hostile=0;e.gank=0;e.target=null;e.route=null;PARTY.push(e);updPtBar();sfx('pickup');chat('<span class="n">'+esc(e.name)+'</span> đã vào tổ đội! '+pick(['Đi săn thôi!','Có đồ chia đều nhé','Gặp ai ngon thì xử luôn']),'s')},900)}
 function ptLeave(e){const i=PARTY.indexOf(e);if(i<0)return;PARTY.splice(i,1);e.pt=0;e.pk=0;e.st=null;updPtBar();chat('<span class="n">'+esc(e.name)+'</span> đã rời tổ đội.','')}
 function updPtBar(){let b=$('ptbar');if(!b){b=document.createElement('div');b.id='ptbar';document.body.appendChild(b);const st=document.createElement('style');st.textContent='#ptbar{position:fixed;left:8px;top:232px;z-index:6;font:700 11px sans-serif;color:#fff;pointer-events:none}#ptbar div{background:rgba(0,0,0,.45);border-left:3px solid #5fffd0;border-radius:4px;padding:2px 6px;margin:2px 0;width:120px}#ptbar i{display:block;height:3px;background:#3fd06a;margin-top:2px}body.creating #ptbar{display:none}';document.head.appendChild(st)}
@@ -5320,12 +5320,12 @@ try{(function(){const st=document.createElement('style');st.textContent='#soct{p
  setInterval(()=>{try{if(creating||hero.dead||document.hidden||cur||(typeof BF!=='undefined'&&BF.in)||window.__DGin)return;const hp=heroPos(),lv=ML(),so=SO();
   const near=ents.filter(e=>ok(e)&&e.c.g.position.distanceTo(hp)<30&&Math.abs(botL(e)-lv)<=15);if(!near.length)return;const e=near[Math.floor(Math.random()*near.length)];const r=Math.random();
   if(!so.fr.includes(e.name)&&r<.45){say(e,pick(['kết bạn ko đạo hữu','add fr đi','làm quen cái']));ask('<b>'+esc(e.name)+'</b> ('+(REALMS[e.realm]||'')+') muốn <b>kết bạn</b> với bạn',()=>{if(!so.fr.includes(e.name)&&so.fr.length<50){so.fr.push(e.name);sv()}chat('Đã kết bạn với <b>'+esc(e.name)+'</b>.','s');say(e,pick(['ok hehe','có gì nhắn nhé','đi farm chung đi']))},()=>say(e,pick(['ok thôi','tiếc ghê'])))}
-  else if(!e.pt&&PARTY.length<4&&!inCity(hp)&&r<.85){say(e,pick(['đi chung cho vui ko','pt ko bạn','đồng hành nhé']));ask('<b>'+esc(e.name)+'</b> rủ bạn <b>đồng hành</b> (vào tổ đội cùng săn)',()=>join(e),()=>say(e,pick(['ok để lúc khác','ừ thôi'])))}
+  else if(false&&/* 3/12: tu sĩ ảo không tự rủ vào tổ đội (anh Huy) */!e.pt&&PARTY.length<4&&!inCity(hp)&&r<.85){say(e,pick(['đi chung cho vui ko','pt ko bạn','đồng hành nhé']));ask('<b>'+esc(e.name)+'</b> rủ bạn <b>đồng hành</b> (vào tổ đội cùng săn)',()=>join(e),()=>say(e,pick(['ok để lúc khác','ừ thôi'])))}
  }catch(er){}},LITE?150000:110000);
  /* bạn bè ảo nhắn riêng và tới đồng hành */
  setInterval(()=>{try{if(creating||document.hidden)return;const so=SO();const on=so.fr.map(n=>ents.find(e=>e.name===n&&ok(e))).filter(Boolean);if(!on.length||Math.random()<.5)return;const e=on[Math.floor(Math.random()*on.length)];
   if(window.__pmPush)window.__pmPush(e.name,false,pick(PM));
-  if(Math.random()<.35&&!e.pt&&PARTY.length<4&&!inCity(heroPos())&&!cur){ask('Bạn bè <b>'+esc(e.name)+'</b> muốn tới <b>đồng hành</b> cùng bạn',()=>{const hp=heroPos(),p=e.c.g.position;if(p.distanceTo(hp)>60){p.set(hp.x+R2(4),0,hp.z+R2(4));p.y=H(p.x,p.z);try{ring(p,0x7fd8ff,2.5,.5)}catch(er){}}e.route=null;e.navP=null;join(e)})}}catch(er){}},LITE?240000:180000);
+  if(Math.random()<.35&&false&&!e.pt&&PARTY.length<4&&!inCity(heroPos())&&!cur){ask('Bạn bè <b>'+esc(e.name)+'</b> muốn tới <b>đồng hành</b> cùng bạn',()=>{const hp=heroPos(),p=e.c.g.position;if(p.distanceTo(hp)>60){p.set(hp.x+R2(4),0,hp.z+R2(4));p.y=H(p.x,p.z);try{ring(p,0x7fd8ff,2.5,.5)}catch(er){}}e.route=null;e.navP=null;join(e)})}}catch(er){}},LITE?240000:180000);
  window.__socAsk=ask;
 })()}catch(e){console.warn('botsoc+',e)}
 /* ===== LINH VẬT (26/11): 6 loài (Sói, Linh Hồ, Gấu Trúc, Gấu Béo, Tinh Linh, Tiểu Long), 7 phẩm (Trắng→Đỏ), 1→15 sao, 5–20 dòng thuộc tính, cùng đánh quái + nhặt đồ, tiến hóa đẹp dần (vòng sáng 5★, hào quang 10★, cánh 15★). Mua/nâng ở Linh Thú Sư ===== */
