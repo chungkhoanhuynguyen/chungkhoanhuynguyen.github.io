@@ -15,6 +15,9 @@
 - **[5] Tin tức thế giới 3-12: Ukraine bị tập kích kinh hoàng, Kiev ‘chìm trong biển lửa’; Mỹ viện trợ cho Syria** – Tuổi Trẻ Thế giới · 12/3/2026 6:21:0
   Kiev ‘chìm trong biển lửa’, Đại sứ quán Đức bị hư hại; Bộ trưởng Thương mại Mỹ sẽ điều trần về chip Nvidia nghi bị tuồn sang Trung Quốc.
   https://tuoitre.vn/tin-tuc-the-gioi-3-12-ukraine-bi-tap-kich-kinh-hoang-kiev-chim-trong-bien-lua-my-vien-tro-cho-syria-100261203053716766.htm
+- **[5] Thương mại Việt - Mỹ: Giữ sức cạnh tranh trước những biến động thuế quan** – Tuổi Trẻ Kinh doanh · 12/3/2026 5:26:0
+  Thương mại Việt - Mỹ tiếp tục tăng trưởng mạnh, đặt ra yêu cầu củng cố lợi thế cạnh tranh, nâng cao chất lượng tăng trưởng và mở rộng cơ hội hợp tác giữa doanh nghiệp hai nước trong bối cảnh chính sách thương mại có nhiề
+  https://tuoitre.vn/thuong-mai-viet-my-giu-suc-canh-tranh-truoc-nhung-bien-dong-thue-quan-100261203163703206.htm
 - **[5] Mỹ nói Trung Quốc thử nghiệm vũ khí trong không gian, Bắc Kinh phản ứng sao?** – Thanh Niên Thế giới · Wed, 02 Dec 26 1
   Bộ Chiến tranh Mỹ cho rằng Trung Quốc vừa thử nghiệm vũ khí trong không gian, trong khi Bắc Kinh khẳng định quan điểm 'ủng hộ việc sử dụng không gian vào mục đích hòa bình'.
   https://thanhnien.vn/my-noi-trung-quoc-thu-nghiem-vu-khi-trong-khong-gian-bac-kinh-phan-ung-sao-185261202144806886.htm
@@ -27,6 +30,9 @@
 - **[4] Hãng bay Mỹ bị tố 'phân biệt đối xử' với khách châu Á** – VnExpress Thế giới · Wed, 02 Dec 2026
   Người phụ nữ Trung Quốc tố hãng bay American Airlines phân biệt đối xử khi yêu cầu cô và một khách Ấn Độ rời khoang hạng nhất với lý do "ghế hỏng".
   https://vnexpress.net/hang-bay-my-bi-to-phan-biet-doi-xu-voi-khach-chau-a-5150909.html
+- **[4] Bitcoin lao dốc xuống đáy hai năm** – VnExpress Kinh doanh · Thu, 03 Dec 2026
+  Bitcoin có lúc về sát 52.100 USD trước lo ngại máy tính lượng tử phá vỡ hệ thống mã hóa và dòng vốn tiếp tục rút khỏi thị trường.
+  https://vnexpress.net/bitcoin-lao-doc-xuong-day-hai-nam-5152072.html
 - **[4] Giá USD ngân hàng cao kỷ lục** – VnExpress Kinh doanh · Thu, 03 Dec 2026
   Nhiều ngân hàng sáng 3/12 tăng mạnh giá bán USD, có nơi lên 26.555 đồng, mức cao nhất từ trước đến nay.
   https://vnexpress.net/gia-usd-ngan-hang-cao-ky-luc-5151817.html
@@ -36,24 +42,15 @@
 - **[4] Xuất khẩu sầu riêng cao kỷ lục, tăng gấp 9 lần sau 4 năm** – VnExpress Kinh doanh · Tue, 01 Dec 2026
   10 tháng, xuất khẩu sầu riêng đạt gần 4 tỷ USD - cao kỷ lục, mức này tăng hơn 9 lần so với năm 2022, chủ yếu nhờ sức mua lớn từ Trung Quốc.
   https://vnexpress.net/xuat-khau-sau-rieng-cao-ky-luc-tang-gap-9-lan-sau-4-nam-5151016.html
+- **[4] Quan hệ với Mỹ rạn nứt, Đan Mạch hợp tác với Pháp về răn đe hạt nhân** – Tuổi Trẻ Thế giới · 12/3/2026 5:33:0
+  Đan Mạch và Pháp sẽ ký tuyên bố về ý định răn đe hạt nhân, khi châu Âu tăng cường năng lực tự chủ quốc phòng và an ninh.
+  https://tuoitre.vn/quan-he-voi-my-ran-nut-dan-mach-hop-tac-voi-phap-ve-ran-de-hat-nhan-100261203161728933.htm
+- **[4] Ngoại trưởng Rubio: Xung đột Ukraine kéo dài hơn dự kiến, Mỹ sẽ tiếp tục cố gắng** – Tuổi Trẻ Thế giới · 12/3/2026 4:43:0
+  Thừa nhận cuộc chiến kéo dài hơn dự kiến, ông Rubio khẳng định Mỹ không từ bỏ nỗ lực tìm kiếm giải pháp hòa bình.
+  https://tuoitre.vn/ngoai-truong-rubio-xung-dot-ukraine-keo-dai-hon-du-kien-my-se-tiep-tuc-co-gang-100261203151335038.htm
 - **[4] Ngoại trưởng Mỹ yêu cầu quy trách nhiệm vụ chip Nvidia lọt sang Trung Quốc** – Tuổi Trẻ Thế giới · 12/2/2026 10:34:
   Ngoại trưởng Mỹ tuyên bố cần phải có biện pháp quy trách nhiệm nếu phát hiện chip Nvidia lọt sang Trung Quốc.
   https://tuoitre.vn/ngoai-truong-my-yeu-cau-quy-trach-nhiem-vu-chip-nvidia-lot-sang-trung-quoc-10026120222154805.htm
-- **[4] Nữ tử tù Mỹ bị tiêm thuốc độc hai liều không chết giờ thế nào?** – Tuổi Trẻ Thế giới · 12/2/2026 10:12:
-  Giới chức bang Tennessee (Mỹ) đã đồng ý chuyển nữ tử tù Christa Pike ra khỏi khu bệnh xá của nhà tù, nơi mà các luật sư cho rằng đang khiến bà bị cô lập bất công.
-  https://tuoitre.vn/nu-tu-tu-my-bi-tiem-thuoc-doc-hai-lan-khong-chet-gio-the-nao-100261202095336752.htm
-- **[4] Mỹ khuyến cáo công dân rời Afghanistan ngay lập tức, ai muốn đến thì lập sẵn 'di chúc'** – Tuổi Trẻ Thế giới · 12/2/2026 9:57:0
-  Đối với những người Mỹ vẫn quyết định đến Afghanistan bất chấp cảnh báo, Bộ Ngoại giao Mỹ khuyến cáo lập sẵn di chúc và gửi mẫu ADN cho bác sĩ lưu giữ.
-  https://tuoitre.vn/my-khuyen-cao-cong-dan-roi-afghanistan-ngay-lap-tuc-ai-muon-den-thi-lap-san-di-chuc-100261202092812343.htm
-- **[4] Bão lớn càn quét gây ngập lụt nghiêm trọng tại bang đông người Việt ở Mỹ** – Tuổi Trẻ Thế giới · 12/2/2026 7:15:0
-  Mưa lớn gây ngập lụt nghiêm trọng tại miền nam California, đặt 16 triệu người dưới nguy cơ lũ quét.
-  https://tuoitre.vn/bao-lon-can-quet-gay-ngap-lut-nghiem-trong-tai-bang-dong-nguoi-viet-o-my-100261202071332023.htm
-- **[4] Giá vàng ‘giằng co’ trước áp lực lãi suất** – Tuổi Trẻ Kinh doanh · 12/2/2026 8:35:0
-  Sau khi rơi khỏi ngưỡng 3.600 USD/ounce, cuối ngày hôm nay, 2-12, giá vàng thế giới tăng lên mức 3.639,4 USD/ounce. So với mức thấp nhất sáng nay, giá vàng đã tăng đến 69,4 USD/ounce.
-  https://tuoitre.vn/gia-vang-giang-co-truoc-ap-luc-lai-suat-100261202195518506.htm
-- **[4] Chủ tịch, Tổng giám đốc Bao bì Mỹ Châu cùng xin từ nhiệm sau đúng hai năm giữ chức** – Tuổi Trẻ Kinh doanh · 12/2/2026 5:34:0
-  Chủ tịch hội đồng quản trị và Tổng giám đốc Bao bì Mỹ Châu cùng xin từ nhiệm sau đúng hai năm giữ chức.
-  https://tuoitre.vn/chu-tich-tong-giam-doc-bao-bi-my-chau-cung-xin-tu-nhiem-sau-dung-hai-nam-giu-chuc-100261202161804553.htm
 - **[4] Tin tức quốc tế ngày 3.12: Mỹ cảnh báo về Ukraine, Israel có diễn biến nóng** – Thanh Niên Thế giới · Thu, 03 Dec 26 0
   Ngoại trưởng Mỹ Marco Rubio cảnh báo nguy cơ xung đột tại Ukraine lan rộng trong khi cuộc đàm phán lập chính phủ mới tại Israel có diễn biến bất ngờ.
   https://thanhnien.vn/tin-tuc-quoc-te-ngay-312-my-canh-bao-ve-ukraine-israel-co-dien-bien-nong-185261203062819234.htm
@@ -72,6 +69,9 @@
 - **[3] Chuẩn tướng Ukraine vạch lằn ranh đỏ về Donbass** – VnExpress Thế giới · Wed, 02 Dec 2026
   Tướng Andriy Biletsky, chỉ huy chiến dịch phản công Vivaldi, tuyên bố việc rút quân khỏi những vùng đang kiểm soát ở Donbass là "không thể chấp nhận".
   https://vnexpress.net/chuan-tuong-ukraine-vach-lan-ranh-do-ve-donbass-5150354.html
-- **[3] Ông Trump có thể cắt quan hệ với ông Netanyahu nếu Israel tấn công Iran** – VnExpress Thế giới · Tue, 01 Dec 2026
-  Truyền thông Israel dẫn lời quan chức Mỹ cảnh báo quan hệ giữa Thủ tướng Netanyahu và Tổng thống Trump sẽ kết thúc nếu Israel đơn phương tập kích Iran.
-  https://vnexpress.net/ong-trump-co-the-cat-quan-he-voi-ong-netanyahu-neu-israel-tan-cong-iran-5150873.html
+- **[3] Bổ sung gần 50.000 tỷ đồng hỗ trợ thanh khoản ngân hàng cuối năm** – VnExpress Kinh doanh · Wed, 02 Dec 2026
+  Ngân hàng Nhà nước thông báo hoán đổi thêm 2 tỷ USD kỳ hạn 6 tháng, tương ứng đưa gần 50.000 tỷ đồng ra thị trường để hỗ trợ các ngân hàng cân đối vốn dịp cuối năm.
+  https://vnexpress.net/bo-sung-gan-50-000-ty-dong-ho-tro-thanh-khoan-ngan-hang-cuoi-nam-5151637.html
+- **[3] Canada tính cấm nhà ngoại giao hẹn hò với người Nga, Ngoại trưởng Lavrov phản hồi hóm hỉnh** – Tuổi Trẻ Thế giới · 12/3/2026 6:04:0
+  "Không ai có thể ra lệnh cho trái tim", ông Lavrov bình luận trước tin Canada tính cấm các nhà ngoại giao nước này hẹn hò với người Nga.
+  https://tuoitre.vn/canada-tinh-cam-nha-ngoai-giao-hen-ho-voi-nguoi-nga-ngoai-truong-lavrov-phan-hoi-hom-hinh-100261203110803749.htm
