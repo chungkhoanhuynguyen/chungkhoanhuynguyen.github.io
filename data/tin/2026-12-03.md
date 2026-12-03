@@ -51,6 +51,9 @@
 - **[4] Ngoại trưởng Mỹ yêu cầu quy trách nhiệm vụ chip Nvidia lọt sang Trung Quốc** – Tuổi Trẻ Thế giới · 12/2/2026 10:34:
   Ngoại trưởng Mỹ tuyên bố cần phải có biện pháp quy trách nhiệm nếu phát hiện chip Nvidia lọt sang Trung Quốc.
   https://tuoitre.vn/ngoai-truong-my-yeu-cau-quy-trach-nhiem-vu-chip-nvidia-lot-sang-trung-quoc-10026120222154805.htm
+- **[4] Giá USD ngân hàng cao kỷ lục, vượt USD tự do** – Tuổi Trẻ Kinh doanh · 12/3/2026 9:03:0
+  Giá USD ngân hàng liên tục tăng, mức cao nhất từng đạt được trong ngày hôm nay, 3-12, là 26.555 đồng/USD. Đến cuối ngày giá USD ngân hàng dịu lại nhưng vẫn cao hơn giá USD tự do.
+  https://tuoitre.vn/gia-usd-ngan-hang-cao-ky-luc-vuot-usd-tu-do-100261203205257754.htm
 - **[4] Tin tức quốc tế ngày 3.12: Mỹ cảnh báo về Ukraine, Israel có diễn biến nóng** – Thanh Niên Thế giới · Thu, 03 Dec 26 0
   Ngoại trưởng Mỹ Marco Rubio cảnh báo nguy cơ xung đột tại Ukraine lan rộng trong khi cuộc đàm phán lập chính phủ mới tại Israel có diễn biến bất ngờ.
   https://thanhnien.vn/tin-tuc-quoc-te-ngay-312-my-canh-bao-ve-ukraine-israel-co-dien-bien-nong-185261203062819234.htm
@@ -72,6 +75,3 @@
 - **[3] Bổ sung gần 50.000 tỷ đồng hỗ trợ thanh khoản ngân hàng cuối năm** – VnExpress Kinh doanh · Wed, 02 Dec 2026
   Ngân hàng Nhà nước thông báo hoán đổi thêm 2 tỷ USD kỳ hạn 6 tháng, tương ứng đưa gần 50.000 tỷ đồng ra thị trường để hỗ trợ các ngân hàng cân đối vốn dịp cuối năm.
   https://vnexpress.net/bo-sung-gan-50-000-ty-dong-ho-tro-thanh-khoan-ngan-hang-cuoi-nam-5151637.html
-- **[3] Canada tính cấm nhà ngoại giao hẹn hò với người Nga, Ngoại trưởng Lavrov phản hồi hóm hỉnh** – Tuổi Trẻ Thế giới · 12/3/2026 6:04:0
-  "Không ai có thể ra lệnh cho trái tim", ông Lavrov bình luận trước tin Canada tính cấm các nhà ngoại giao nước này hẹn hò với người Nga.
-  https://tuoitre.vn/canada-tinh-cam-nha-ngoai-giao-hen-ho-voi-nguoi-nga-ngoai-truong-lavrov-phan-hoi-hom-hinh-100261203110803749.htm
