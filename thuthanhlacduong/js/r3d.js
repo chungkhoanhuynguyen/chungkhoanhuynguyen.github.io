@@ -816,7 +816,7 @@ var V = (function () {
     if (lk.beads) { var bm2 = M(lk.beads); for (var bi = 0; bi < 11; bi++) { var ba = -0.4 + bi / 10 * Math.PI * 0.75 - Math.PI * 0.0; var bx = Math.sin((bi / 10 - 0.5) * 2.4) * 0.13, by = 1.37 - Math.cos((bi / 10 - 0.5) * 2.4) * 0.15 + 0.1; body.add(mesh(sph(bi === 5 ? 0.03 : 0.022, 6, 4), bm2, bx, by, 0.17, false)); } }
     if (lk.collar) { var cm = M(lk.collar); for (var cq = -1; cq <= 1; cq += 2) { var cl = mesh(box(0.05, 0.3, 0.02), cm, cq * 0.06, 1.3, 0.165, false); cl.rotation.z = cq * 0.45; body.add(cl); } }
     if (lk.gourd) { var gm = M(lk.gourd); var gg = new T.Group(); gg.position.set(-0.22, 0.86, 0.05); gg.add(mesh(sph(0.075, 8, 6), gm, 0, 0, 0, false), mesh(sph(0.05, 8, 6), gm, 0, 0.1, 0, false), mesh(cyl(0.012, 0.012, 0.05, 5), M('#5d4037'), 0, 0.16, 0, false)); body.add(gg); }
-    var heavy = lk.armor || o.pads;
+    var heavy = lk.armor || o.pads || lk.pads;
     for (var sd = -1; sd <= 1; sd += 2) {
       var pad = mesh(G(heavy ? 'padH' : 'padL', function () { var g = new T.SphereGeometry(heavy ? 0.13 : 0.095, 10, 6, 0, Math.PI * 2, 0, Math.PI * 0.55); g.scale(1.1, 0.75, 1); return g; }), heavy ? M(lk.trim, { em: shade(lk.trim, -0.6), ei: 0.2 }) : robe, sd * 0.23, 1.37, 0);
       pad.rotation.z = -sd * 0.35; body.add(pad);
@@ -835,7 +835,9 @@ var V = (function () {
     b1.rotation.z = fem ? 0.08 : -0.15; b2.rotation.z = fem ? -0.08 : 0.15; head.add(b1, b2);
     head.add(mesh(box(0.05, 0.012, 0.02), M(fem ? '#c2185b' : '#8d4a3a'), 0, -0.11, 0.19, false));
     if (fem) { var bl = M('#ff8a80', { op: 0.45 }); head.add(mesh(sph(0.035, 6, 4), bl, -0.12, -0.04, 0.17, false)); head.add(mesh(sph(0.035, 6, 4), bl, 0.12, -0.04, 0.17, false)); }
-    if (!fem && (lk.hat === 'topknot' || lk.hat === 'taoist' || lk.hat === 'messy' || lk.hat === 'helmet' || lk.hat === 'plume' || lk.hat === 'horns')) { var bd = mesh(G('beard', function () { var g = new T.ConeGeometry(0.07, 0.2, 6); g.rotateX(Math.PI); return g; }), M(lk.hair || '#222'), 0, -0.24, 0.12, false); bd.rotation.x = -0.35; head.add(bd); }
+    if (!fem && lk.beard) { var lb = mesh(G('beardL', function () { var g = new T.ConeGeometry(0.11, 0.42, 7); g.rotateX(Math.PI); return g; }), M(lk.beard), 0, -0.33, 0.12, false); lb.rotation.x = -0.28; head.add(lb);
+      var mu = M(lk.beard); for (var ms = -1; ms <= 1; ms += 2) { var mo = mesh(box(0.1, 0.02, 0.02), mu, ms * 0.06, -0.08, 0.2, false); mo.rotation.z = ms * -0.5; head.add(mo); } }
+    else if (!fem && (lk.hat === 'topknot' || lk.hat === 'taoist' || lk.hat === 'messy' || lk.hat === 'helmet' || lk.hat === 'plume' || lk.hat === 'horns')) { var bd = mesh(G('beard', function () { var g = new T.ConeGeometry(0.07, 0.2, 6); g.rotateX(Math.PI); return g; }), M(lk.hair || '#222'), 0, -0.24, 0.12, false); bd.rotation.x = -0.35; head.add(bd); }
     hat3(head, lk, o);
     if (lk.mask) { var mk = mesh(box(0.36, 0.12, 0.1), M(shade(lk.robe, -0.3)), 0, -0.09, 0.15, false); head.add(mk); }
     // tay + tay áo loe
@@ -854,6 +856,15 @@ var V = (function () {
     armL.rotation.z = 0.16; armR.rotation.z = -0.16;
     if (o.cape) { var cpe = mesh(G('capeR', function () { var g = new T.PlaneGeometry(0.56, 1.25, 4, 8); g.translate(0, -0.62, 0); return g; }), M(o.cape, { side: T.DoubleSide }), 0, 1.42, -0.17); cpe.rotation.x = 0.12; body.add(cpe); root.userData.cape = cpe; }
     if (lk.patches) { body.add(mesh(box(0.1, 0.1, 0.02), M('#5d4037'), -0.12, 0.72, 0.25, false)); body.add(mesh(box(0.08, 0.1, 0.02), M('#827717'), 0.12, 1.15, 0.16, false)); }
+    // đồ đeo lưng: ống tên, cuộn trục, cờ hiệu, kiếm đeo lưng — giúp từng tướng khác dáng nhau
+    if (lk.back) { var bk = new T.Group(); bk.position.set(0, 1.12, -0.2); body.add(bk); var bc = M(lk.trim), bw = M(shade(lk.robe2, 0.15));
+      if (lk.back === 'quiver') { var q = mesh(cyl(0.07, 0.06, 0.5, 8), M('#5d4037'), 0, 0, 0, false); q.rotation.z = 0.4; bk.add(q); for (var qa = 0; qa < 4; qa++) { var ar = mesh(cyl(0.008, 0.008, 0.2, 4), M('#eeeeee'), -0.1 + qa * 0.02, 0.3, 0, false); ar.rotation.z = 0.4; bk.add(ar); } }
+      else if (lk.back === 'scroll') { var sc2 = mesh(cyl(0.06, 0.06, 0.46, 10), M('#efe3c2'), 0, 0, 0, false); sc2.rotation.z = 1.2; bk.add(sc2); bk.add(mesh(cyl(0.07, 0.07, 0.04, 10), bc, 0, 0, 0, false)); }
+      else if (lk.back === 'banner') { bk.add(mesh(cyl(0.012, 0.012, 1.3, 5), M('#4e342e'), 0.12, 0.35, 0, false)); var fl = mesh(box(0.02, 0.42, 0.26), M(lk.robe, { side: T.DoubleSide }), 0.12, 0.78, -0.14, false); bk.add(fl); bk.add(mesh(box(0.025, 0.42, 0.03), bc, 0.12, 0.78, -0.01, false)); }
+      else if (lk.back === 'sword') { var sw = mesh(box(0.03, 0.75, 0.05), M('#cfd8dc', { em: '#455a64', ei: 0.2 }), 0, 0.05, 0, false); sw.rotation.z = 0.6; bk.add(sw); var hd = mesh(box(0.14, 0.03, 0.06), bc, -0.2, 0.33, 0, false); hd.rotation.z = 0.6; bk.add(hd); }
+      else if (lk.back === 'gong') { var gg2 = mesh(cyl(0.2, 0.2, 0.04, 14), bc, 0, 0.1, 0, false); gg2.rotation.x = Math.PI / 2; bk.add(gg2); } }
+    if (lk.build === 'heavy') body.scale.set(1.17, 1, 1.12); else if (lk.build === 'slim') body.scale.set(0.88, 1.03, 0.9);
+    if (lk.h) body.scale.y *= lk.h;
     root.userData = Object.assign(root.userData, { body: body, head: head, armL: armL, armR: armR, legL: legL, legR: legR, tall: true, wps: root.userData.wps });
     return root;
   }
@@ -1109,6 +1120,19 @@ var V = (function () {
     if (U.motes) U.motes.forEach(function (s2, i) { var a = t * 1.7 + i * 1.256; s2.position.set(Math.cos(a) * 0.55, 0.6 + ((t * 0.6 + i * 0.2) % 1) * 1.6, Math.sin(a) * 0.55); s2.material.opacity = 0.9 * (1 - ((t * 0.6 + i * 0.2) % 1)); });
   }
   var CPOOL = {};
+  // giặc cùng loại không còn giống hệt nhau: đổi sắc áo, vóc người, chiều cao, râu, mũ, đồ đeo lưng
+  var HATV = { sontac: ['yellowband', 'yellowband', 'bandana', 'messy', 'nonla'], cungtac: ['yellowband', 'hood', 'bandana', 'nonla'], trai_chu: ['yellowband', 'helmet', 'ironhelm'], hacy: ['hood', 'hood', 'bandana'], thietgiap: ['mongol', 'mongol', 'helmet'] };
+  var BACKV = { cungtac: ['quiver'], trai_chu: ['banner', null], thietgiap: [null, 'banner'], sontac: [null, null, 'sword', null] };
+  function varyLook(b, type, id) {
+    var r = function (k) { var x = Math.sin(id * 12.9898 + k * 78.233) * 43758.5453; return x - Math.floor(x); }, l = Object.assign({}, b);
+    l.robe = shade(b.robe, (r(1) - 0.5) * 0.36); l.robe2 = shade(b.robe2, (r(2) - 0.5) * 0.3);
+    l.build = r(3) < 0.3 ? 'slim' : r(3) > 0.72 ? 'heavy' : null; l.h = 0.92 + r(4) * 0.16;
+    if (r(5) < 0.3 && b.hat !== 'bald') l.beard = r(6) < 0.5 ? '#2a1a10' : '#5d4037';
+    if (HATV[type]) l.hat = HATV[type][Math.floor(r(7) * HATV[type].length)];
+    if (BACKV[type]) l.back = BACKV[type][Math.floor(r(8) * BACKV[type].length)];
+    l.skin = shade(b.skin, (r(9) - 0.5) * 0.16); if (r(10) < 0.25) l.pads = true;
+    return l;
+  }
   function visualCreep(c) {
     var v = VC[c.id];
     if (!v) {
@@ -1123,7 +1147,7 @@ var V = (function () {
         v = new T.Group(); var hz = compact(makeBeast(c.type, R.CLOOK[c.type].mount), null, false, true); hz.scale.set(1.15, 1.25, 1.35); v.add(hz);
         var rd = compact(makeHuman(R.CLOOK[c.type], { weapon: R.CLOOK[c.type].weapon }), null, false, true); rd.position.set(0, 0.42, -0.05); rd.scale.setScalar(0.82); v.add(rd);
         rd.userData.legL.rotation.z = 0.9; rd.userData.legR.rotation.z = -0.9; v.userData.horse = hz; v.userData.rider = rd;
-      } else v = compact(d.beast ? makeBeast(c.type) : makeHuman(R.CLOOK[c.type], { weapon: R.CLOOK[c.type].weapon }), null, false, true);
+      } else v = compact(d.beast ? makeBeast(c.type) : makeHuman(varyLook(R.CLOOK[c.type], c.type, c.id), { weapon: R.CLOOK[c.type].weapon }), null, false, true);
       v.userData.size = d.size; v.traverse(function (o2) { if (o2.isMesh) { o2.castShadow = !LOW && !!d.boss; } });
       if (R.CLOOK[c.type] && R.CLOOK[c.type].aura) { var a = glowSprite(R.CLOOK[c.type].aura, 2.2, 0.5); a.position.y = 0.6; v.add(a); }
       if (d.boss) { var br = new T.Mesh(new T.RingGeometry(0.5, 0.62, 32), new T.MeshBasicMaterial({ color: '#ff1744', transparent: true, opacity: 0.8, side: T.DoubleSide, depthWrite: false, blending: T.AdditiveBlending })); br.rotation.x = -Math.PI / 2; br.position.y = 0.04; v.add(br); }
@@ -1270,6 +1294,11 @@ var V = (function () {
           
           ringFX(p3, tcl, 0.3, e.r * 1.3, 0.6); burst(W(e.lane, e.x, e.y, 0.2), tcl, 10, 5, 0.22, 0.5, 8);
           flashLight(p3, tcl, 0.25);
+        } else if (e.fx === 'meteor') { // thiên thạch nổ: cột lửa, sóng xung kích, đá vụn, than hồng
+          pillar(p3, '#ff3d00', 5, 0.6, e.r * 0.6); pillar(p3, '#ffe0b2', 3.5, 0.4, e.r * 0.3);
+          ringFX(p3, '#ff9100', 0.3, e.r * 1.8, 0.7); ringFX(p3, '#ffd180', 0.2, e.r * 1.2, 0.5); ringFX(p3, '#ff6d00', e.r * 1.2, e.r * 1.2, 1.2, runeTex, 0.7);
+          burst(W(e.lane, e.x, e.y, 0.3), '#5d4037', 14, 6, 0.28, 0.9, 14); burst(W(e.lane, e.x, e.y, 0.4), '#ff9100', 22, 6, 0.3, 0.9, -2); burst(W(e.lane, e.x, e.y, 0.2), '#ffffff', 8, 7, 0.22, 0.3, 0);
+          flashLight(p3, '#ff6d00', 0.35); shakeCam(0.28);
         } else if (e.fx === 'fire') { // Thánh Hoả: cột lửa nện xuống + than hồng bay lên
           var fc = e.c || '#ff6d00'; pillar(p3, '#ff3d00', e.big ? 6 : 4, 0.7, e.r * 0.45); pillar(p3, '#ffd180', e.big ? 5 : 3.5, 0.5, e.r * 0.22);
           ringFX(p3, fc, 0.2, e.r * 1.25, 0.6, runeTex, 0.8); burst(W(e.lane, e.x, e.y, 0.3), '#ff9100', 14, 3, 0.26, 0.9, -3); burst(W(e.lane, e.x, e.y, 0.2), '#ffe0b2', 6, 4, 0.18, 0.4, 4);
@@ -1380,6 +1409,12 @@ var V = (function () {
         if (e.sw) for (var wk = 0; wk < 8; wk++) { var swk = swordMesh(ec, 0.9); var wa = wk / 8 * 6.28; swk.position.copy(p).setY(0.8); swk.rotation.z = Math.PI / 2; (function (swk, wa) { addFX({ obj: swk, t: 0, life: 0.6, up: function (f, dt, k) { var rr = e.r * k; f.obj.position.set(p.x + Math.cos(wa + k * 3) * rr, 0.8, p.z + Math.sin(wa + k * 3) * rr); f.obj.rotation.y = -(wa + k * 3); }, disposeGroup: true }); })(swk, wa); }
         break;
       case 'shock':
+        if (e.ice) { // băng chấn: gai băng mọc vòng quanh
+          for (var ii = 0; ii < (LOW ? 8 : 14); ii++) { var ia = ii / (LOW ? 8 : 14) * 6.283, ir = e.r * (0.55 + (ii % 3) * 0.18), sp2 = new T.Mesh(G2('icesp', function () { return new T.ConeGeometry(0.16, 1, 5); }), new T.MeshBasicMaterial({ color: ii % 2 ? '#e1f5fe' : '#80d8ff', transparent: true, opacity: 0.9 }));
+            sp2.position.copy(p).add(new T.Vector3(Math.cos(ia) * ir, 0, Math.sin(ia) * ir)); sp2.rotation.set((Math.random() - 0.5) * 0.5, 0, (Math.random() - 0.5) * 0.5); var ih = 0.6 + Math.random() * 0.7;
+            addFX({ obj: sp2, t: -ii * 0.015, life: 1.1, up: function (f, dt, k) { var g2 = Math.min(1, Math.max(0, f.t) * 8); f.obj.scale.set(1, (k < 0.75 ? g2 : (1 - k) * 4) * f.ih, 1); f.obj.position.y = f.obj.scale.y * 0.5; f.obj.material.opacity = k < 0.75 ? 0.9 : (1 - k) * 3.6; }, ih: ih, dispose: true }); }
+          ringFX(p, '#e1f5fe', 0.2, e.r * 1.3, 0.7); ringFX(p, '#80d8ff', e.r, e.r, 1.0, runeTex, 0.8); burst(p.clone().setY(0.4), '#ffffff', 18, 4, 0.2, 0.8, 3); flashLight(p, '#80d8ff', 0.25); break;
+        }
         ringFX(p, e.toad ? '#aeea00' : ec, 0.2, e.r * 1.2, 0.6); ringFX(p, '#fff59d', 0.1, e.r * 0.8, 0.45);
         pillar(p, ec, 3.5 * bk, 0.5 * bk, 0.7);
         ringFX(p.clone().setY(0.15), ec, 0.3, e.r * 1.7, 0.75); ringFX(p, ec, e.r * 1.1, e.r * 1.1, 0.8, runeTex, 0.9);
@@ -1390,6 +1425,28 @@ var V = (function () {
         burst(p.clone().setY(0.2), '#ffe082', 20, 5, 0.22, 0.5, 6); shakeCam(0.2);
         break;
       case 'fan': burst(p.clone().setY(0.7), '#ffe082', 10, 2, 0.2, 0.3, 0); break;
+      case 'dash': { // vệt xung phong + bóng mờ + tia lửa dọc đường
+        var dl = e.len, ex = e.x + Math.cos(e.a) * dl, ey = e.y + Math.sin(e.a) * dl, p0 = W(e.lane, e.x, e.y, 0.7), p1 = W(e.lane, ex, ey, 0.7), mid = p0.clone().lerp(p1, 0.5), dvec = p1.clone().sub(p0);
+        var st = new T.Mesh(G2('plane1', function () { return new T.PlaneGeometry(1, 1); }), new T.MeshBasicMaterial({ map: glowTex, color: e.palm ? '#ffd740' : ec, transparent: true, blending: T.AdditiveBlending, depthWrite: false, side: T.DoubleSide }));
+        st.position.copy(mid); st.rotation.x = -Math.PI / 2; st.rotation.z = -Math.atan2(dvec.z, dvec.x);
+        addFX({ obj: st, t: 0, life: 0.55, up: function (f, dt, k) { f.obj.scale.set(dl * (0.4 + Math.min(1, k * 4) * 0.8), e.w * 2.2 * (1 - k * 0.6), 1); f.obj.material.opacity = 1 - k; }, dispose: true });
+        var st2 = st.clone(); st2.material = st.material.clone(); st2.rotation.set(0, -Math.atan2(dvec.z, dvec.x), 0); addFX({ obj: st2, t: 0, life: 0.45, up: function (f, dt, k) { f.obj.scale.set(dl * 1.1, 0.8 * (1 - k), 1); f.obj.material.opacity = 0.9 * (1 - k); }, dispose: true });
+        for (var di = 0; di <= 5; di++) { var dp2 = p0.clone().lerp(p1, di / 5); if (di % 2 === 0 || !LOW) { var gh = glowSprite(e.palm ? '#ffe082' : ec, 1.1 - di * 0.08, 0.8); gh.position.copy(dp2); addFX({ obj: gh, t: -di * 0.03, life: 0.5, up: function (f, dt, k) { f.obj.material.opacity = 0.8 * (1 - k); f.obj.visible = f.t >= 0; } }); }
+          burst(dp2, e.palm ? '#ffd740' : ec, 5, 3, 0.2, 0.5, 4); }
+        if (e.palm) for (var pi2 = 1; pi2 <= 3; pi2++) { var pp = p0.clone().lerp(p1, pi2 / 3.2); var pm = new T.Mesh(G2('plane1', null), new T.MeshBasicMaterial({ map: palmTex(), color: '#ffd740', transparent: true, blending: T.AdditiveBlending, depthWrite: false, side: T.DoubleSide })); pm.position.copy(pp); pm.lookAt(pp.clone().add(dvec)); addFX({ obj: pm, t: -pi2 * 0.06, life: 0.6, up: function (f, dt, k) { var s3 = (1 + k) * 1.3; f.obj.scale.set(s3, s3, 1); f.obj.material.opacity = f.t < 0 ? 0 : 1 - k; }, dispose: true }); }
+        ringFX(W(e.lane, ex, ey), e.palm ? '#ffd740' : ec, 0.2, 1.4, 0.45); shakeCam(0.12); break; }
+      case 'shield': { // vòng phù văn vàng + vòm khiên bật lên trên từng đồng đội
+        ringFX(p, '#ffe082', 0.3, e.r * 1.1, 0.8, runeTex, 0.9); ringFX(p, ec, e.r * 0.2, e.r, 0.6);
+        (e.ids || []).forEach(function (id) { var vv = VU[id]; if (!vv) return; burst(vv.position.clone().setY(1.0), '#fff59d', 6, 2, 0.18, 0.5, -1); });
+        burst(p.clone().setY(0.6), '#ffffff', 12, 3, 0.2, 0.6, -2); break; }
+      case 'vortex': ringFX(p, '#b388ff', e.r * 2.2, 0.2, 0.7, runeTex, 0.9); burst(p.clone().setY(0.4), '#d1c4e9', 14, 3, 0.2, 0.7, -1); break;
+      case 'orbit': ringFX(p, ec, 0.2, e.r * 1.3, 0.5, runeTex, 0.9); burst(p.clone().setY(0.8), ec, 12, 3, 0.18, 0.5, 0); break;
+      case 'meteor': { // thiên thạch lửa rơi chéo từ trời
+        var mt = W(e.lane, e.x, e.y, 0.2), ms = W(e.lane, e.x - 3, e.y + 2, 12), mg = new T.Group();
+        mg.add(new T.Mesh(G2('meteorR', function () { return new T.IcosahedronGeometry(0.38, 0); }), new T.MeshBasicMaterial({ color: '#4e342e' })));
+        var mg1 = glowSprite('#ff6d00', 2.6, 0.95), mg2 = glowSprite('#ffd180', 1.3, 1); mg.add(mg1, mg2); mg.position.copy(ms);
+        addFX({ obj: mg, t: 0, life: 0.85, up: function (f, dt, k) { f.obj.position.lerpVectors(ms, mt, k * k); f.obj.rotation.x += dt * 6; f.obj.rotation.y += dt * 4; pEmit(f.obj.position.x, f.obj.position.y, f.obj.position.z, Math.random() < 0.5 ? '#ff9100' : '#ffd180', 0.55, 0.5, 0, 0.3, 0, 0, 1); }, disposeGroup: true });
+        ringFX(mt, '#ff6d00', e.r * 1.4, e.r * 0.9, 0.85, runeTex, 0.6); break; }
       case 'cloud': ringFX(p, e.fire ? '#ff6d00' : '#76ff03', 0.4, (e.r || 2) * 1.3, 0.8, runeTex, 0.9); burst(p.clone().setY(0.3), e.fire ? '#ffab40' : '#b2ff59', 20, 2, 0.25, 1.2, -2); burst(p.clone().setY(0.2), e.fire ? '#ff3d00' : '#64dd17', 10, 4, 0.3, 0.6, 3); break;
       case 'massheal':
         var lot = new T.Mesh(G2('plane1', function () { return new T.PlaneGeometry(1, 1); }), new T.MeshBasicMaterial({ map: lotusTex, color: ec, transparent: true, blending: T.AdditiveBlending, depthWrite: false }));
@@ -1400,8 +1457,8 @@ var V = (function () {
       case 'swordrain':
         G.strikes.forEach(function (s) {
           if (s._v || s.fx !== 'sword' || s.lane !== e.lane) return; s._v = 1;
-          var sw = swordMesh(s.col || '#7ab8ff', e.big ? 1.8 : 1.4); var target = W(s.lane, s.x, s.y, 0.15), tt = s.t;
-          sw.rotation.set(Math.PI, 0, 0); sw.position.copy(target).setY(9);
+          var sw = e.arrow ? arrowMesh() : swordMesh(s.col || '#7ab8ff', e.big ? 1.8 : 1.4); var target = W(s.lane, s.x, s.y, 0.15), tt = s.t;
+          sw.rotation.set(Math.PI, 0, e.arrow ? 0.35 : 0); sw.position.copy(target).setY(9);
           var gs = glowSprite(s.col || '#448aff', e.big ? 1.6 : 1.2, 0.9); sw.add(gs); if (e.wind) { var gs2 = glowSprite('#b2ebf2', 2.4, 0.5); gs2.position.y = 0.8; sw.add(gs2); }
           addFX({ obj: sw, t: 0, life: tt + 0.15, up: function (f, dt, k) { var kk = Math.min(1, f.t / tt); f.obj.position.y = 9 - 8.85 * kk * kk; f.obj.visible = true; }, disposeGroup: true });
         });
@@ -1416,6 +1473,11 @@ var V = (function () {
     }
   }
   function G2(k, f) { return G(k, f); }
+  function arrowMesh() {
+    var g = new T.Group(), sh = new T.Mesh(G2('arrS', function () { return new T.CylinderGeometry(0.025, 0.025, 1.1, 5); }), M('#6d4c41')); sh.position.y = 0.55; g.add(sh);
+    var hd = new T.Mesh(G2('arrH', function () { return new T.ConeGeometry(0.07, 0.22, 6); }), M('#cfd8dc')); hd.rotation.x = Math.PI; hd.position.y = -0.05; g.add(hd);
+    var fe = new T.Mesh(G2('arrF', function () { return new T.BoxGeometry(0.16, 0.2, 0.01); }), M('#eceff1')); fe.position.y = 1.05; g.add(fe); g.scale.setScalar(1.3); return g;
+  }
   function swordMesh(col, s) {
     var g = new T.Group();
     var bl = mesh(G('swb', function () { var g = new T.ConeGeometry(0.06, 1, 4); g.translate(0, 0.5, 0); g.scale(1, 1, 0.3); return g; }), new T.MeshBasicMaterial({ color: '#e3f2fd' }), 0, 0.08, 0, false);
@@ -1637,6 +1699,9 @@ var V = (function () {
     for (var i = 0; i < G.units.length; i++) {
       var u = G.units[i], v = visualUnit(u); seen[u.id] = 1;
       var pr = lerpPos(u, alpha), pos = W(u.owner, pr[0], pr[1]);
+      if (u.shield > 0 && !u.dead) { if (!v.userData.shv) { var shv = new T.Mesh(G2('shieldB', function () { return new T.SphereGeometry(0.75, 16, 10); }), new T.MeshBasicMaterial({ color: '#ffe082', transparent: true, opacity: 0.22, blending: T.AdditiveBlending, depthWrite: false })); shv.position.y = 0.85; v.add(shv); v.userData.shv = shv; }
+        v.userData.shv.visible = true; v.userData.shv.material.opacity = 0.16 + Math.sin(t * 6) * 0.06; v.userData.shv.rotation.y = t; }
+      else if (v.userData.shv) v.userData.shv.visible = false;
       if (v.userData.hidden > 0) { v.userData.hidden -= dt; v.visible = v.userData.hidden <= 0; if (v.visible) v.userData.pop = 0.0001; }
       v.position.copy(pos);
       if (v.userData.heroPH) { v.scale.setScalar(1); v.visible = !u.dead; v.children[0].rotation.z = t; continue; }
@@ -1701,13 +1766,20 @@ var V = (function () {
         zv = new T.Group();
         var d1 = new T.Mesh(G2('plane1', null), new T.MeshBasicMaterial({ map: smokeTex, color: z.col || '#76ff03', transparent: true, opacity: 0.8, blending: T.AdditiveBlending, depthWrite: false })); d1.rotation.x = -Math.PI / 2; d1.position.y = 0.08; zv.add(d1);
         var d2 = new T.Mesh(G2('plane1', null), new T.MeshBasicMaterial({ map: runeTex, color: z.col ? '#ffab00' : '#aa00ff', transparent: true, opacity: 0.6, blending: T.AdditiveBlending, depthWrite: false })); d2.rotation.x = -Math.PI / 2; d2.position.y = 0.07; zv.add(d2);
+        if (z.kind === 'vortex') { d1.material.color.set('#7c4dff'); d2.material.color.set('#e040fb'); }
+        if (z.kind === 'orbit') { d1.visible = false; d2.material.color.set(z.c || '#80d8ff'); d2.material.opacity = 0.3; zv.userData.bl = [];
+          for (var ob = 0; ob < 3; ob++) { var bl = swordMesh(z.c || '#80d8ff', 0.9); bl.rotation.z = Math.PI / 2; var bh = new T.Group(); bh.add(bl); zv.add(bh); zv.userData.bl.push(bh); } }
         zv.position.copy(W(z.lane, z.x, z.y)); scene.add(zv); VZ.set(z, zv);
       }
+      if (z.follow) zv.position.copy(W(z.lane, z.x, z.y));
+      if (z.kind === 'orbit') { zv.userData.bl.forEach(function (bh, bi) { var oa = t * 5 + bi * 2.094; bh.position.set(Math.cos(oa) * z.r * 0.9, 0.85, Math.sin(oa) * z.r * 0.9); bh.rotation.y = -oa; });
+        var oz = W(z.lane, z.x, z.y, 0.9); if (Math.random() < 0.6) { var oa2 = t * 5 + Math.floor(Math.random() * 3) * 2.094; pEmit(oz.x + Math.cos(oa2) * z.r * 0.9, 0.85, oz.z + Math.sin(oa2) * z.r * 0.9, z.c || '#80d8ff', 0.25, 0.4, 0, 0, 0, 0, 1); } }
+      if (z.kind === 'vortex' && Math.random() < 0.7) { var va = Math.random() * 6.28, vr = z.r * 1.5, vc = W(z.lane, z.x, z.y); pEmit(vc.x + Math.cos(va) * vr, 0.3 + Math.random() * 0.6, vc.z + Math.sin(va) * vr, Math.random() < 0.5 ? '#b388ff' : '#ea80fc', 0.22, 0.8, -Math.cos(va) * vr * 1.2, 0.4, -Math.sin(va) * vr * 1.2, 0, 1); }
       var s = z.r * 2.2, f = Math.min(1, (z.dur - z.t) * 4) * Math.min(1, z.t * 2);
-      zv.children[0].scale.set(s, s, 1); zv.children[0].rotation.z = t * 0.7; zv.children[0].material.opacity = 0.8 * f;
-      zv.children[1].scale.set(s * 0.95, s * 0.95, 1); zv.children[1].rotation.z = -t * 0.5; zv.children[1].material.opacity = 0.55 * f;
+      zv.children[0].scale.set(s, s, 1); zv.children[0].rotation.z = t * (z.kind === 'vortex' ? 4 : 0.7); zv.children[0].material.opacity = 0.8 * f;
+      zv.children[1].scale.set(s * 0.95, s * 0.95, 1); zv.children[1].rotation.z = -t * (z.kind === 'vortex' ? 2.5 : 0.5); zv.children[1].material.opacity = (z.kind === 'orbit' ? 0.3 : 0.55) * f;
       if (z.col && Math.random() < 0.35) pillar(W(z.lane, z.x + (Math.random() - 0.5) * z.r * 1.4, z.y + (Math.random() - 0.5) * z.r * 1.4), Math.random() < 0.5 ? '#ff6d00' : '#ffab40', 1.6 + Math.random() * 1.4, 0.5, 0.18);
-      if (Math.random() < 0.5) { var a = Math.random() * 6.28, r = Math.random() * z.r, bp = W(z.lane, z.x + Math.cos(a) * r, z.y + Math.sin(a) * r, 0.1); pEmit(bp.x, bp.y, bp.z, z.col ? '#ffab40' : '#b2ff59', 0.18, 0.9, 0, 0.9, 0, 0, 1); }
+      if (!z.kind && Math.random() < 0.5) { var a = Math.random() * 6.28, r = Math.random() * z.r, bp = W(z.lane, z.x + Math.cos(a) * r, z.y + Math.sin(a) * r, 0.1); pEmit(bp.x, bp.y, bp.z, z.col ? '#ffab40' : '#b2ff59', 0.18, 0.9, 0, 0.9, 0, 0, 1); }
     });
     VZ.forEach(function (v, z) { if (!liveZ.has(z)) { disposeObj(v); VZ.delete(z); } });
     // linh vật
@@ -1821,7 +1893,7 @@ var V = (function () {
     });
   }
   function stepTitles(t) { mascots.forEach(function (m) { if (!m || !m.v.userData.title) return; var g = m.v.userData.title; g.position.y = (m.v.userData.a3 ? 3.5 : 3.2) + Math.sin(t * 2) * 0.06; if (g.userData.ring) g.userData.ring.rotation.z = t * 2; if (g.userData.sp) g.userData.sp.forEach(function (s2, i) { var a = t * 1.8 + i * 0.9; s2.position.set(Math.cos(a) * 1.4, Math.sin(a * 1.7) * 0.3, Math.sin(a) * 0.4); }); }); }
-  return { _scene: null, warm: function () { try { renderer.compile(scene, camera); } catch (e) {} }, fxN: function () { return FX.length + PA.length; }, info: function () { return renderer.info.render; }, Q: Q, setQ: function (q) { try { localStorage.setItem('ttld_q', String(q)); } catch (e) {} location.reload(); }, setTitles: setTitles, animHuman: animHuman, setCastleNames: function (a) { window.CASTLE_NAMES = a; PLAQUES.forEach(function (f) { if (f) f(); }); }, spawnNPCs: spawnNPCs, weapon3: weapon3, glowSprite: glowSprite, loadModels: loadModels, modelsReady: function () { return modelsReady; }, makeModel: makeModel, UNIT_MODEL: UNIT_MODEL, CREEP_MODEL: CREEP_MODEL, MASCOT_MODEL: MASCOT_MODEL, LW: LW, HL: HL, MX: MX, _VU: VU, init: init, resize: resize, frame: frame, onEvent: onEvent, setView: setView, cam: cam, pick: pick, setGhost: setGhost, setSelected: setSelected, initMascots: initMascots, mascots: mascots,
+  return { _scene: null, warm: function () { try { renderer.compile(scene, camera); } catch (e) {} }, clearTxt: function () { TXT.length = 0; }, fxN: function () { return FX.length + PA.length; }, info: function () { return renderer.info.render; }, Q: Q, setQ: function (q) { try { localStorage.setItem('ttld_q', String(q)); } catch (e) {} location.reload(); }, setTitles: setTitles, animHuman: animHuman, setCastleNames: function (a) { window.CASTLE_NAMES = a; PLAQUES.forEach(function (f) { if (f) f(); }); }, spawnNPCs: spawnNPCs, weapon3: weapon3, glowSprite: glowSprite, loadModels: loadModels, modelsReady: function () { return modelsReady; }, makeModel: makeModel, UNIT_MODEL: UNIT_MODEL, CREEP_MODEL: CREEP_MODEL, MASCOT_MODEL: MASCOT_MODEL, LW: LW, HL: HL, MX: MX, _VU: VU, init: init, resize: resize, frame: frame, onEvent: onEvent, setView: setView, cam: cam, pick: pick, setGhost: setGhost, setSelected: setSelected, initMascots: initMascots, mascots: mascots,
     screenOf: screenOf, fitDist: fitDist, W: W, LCX: LCX, renderIcon: null, cheer: function (p) { if (mascots[p]) mascots[p].cheer = 0.8; },
-    makeHuman: makeHuman, makeBeast: makeBeast, makeMascot: makeMascot, getRenderer: function () { return renderer; }, getScene: function () { return scene; }, getCamera: function () { return camera; }, M: M, T: T };
+    makeHuman: makeHuman, varyLook: varyLook, makeBeast: makeBeast, makeMascot: makeMascot, getRenderer: function () { return renderer; }, getScene: function () { return scene; }, getCamera: function () { return camera; }, M: M, T: T };
 })();

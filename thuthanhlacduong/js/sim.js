@@ -83,11 +83,28 @@ var Sim = (function () {
         sash: C.sash || L0.sash, mask: !fem && (C.mask || L0.mask), armor: !fem && (C.armor === true || (C.armor === 'tank' && (a[1] === 'thieulam' || a[1] === 'summonM'))), patches: C.patches || L0.patches,
         kasaya: C.kasaya && !(fem && !C.fkasaya) ? C.kasaya : null, beads: C.beads && (i >= 2 || C.beadsAll) ? C.beads : null, gourd: C.gourd || null, collar: C.collar || null };
       if (fem && /Ni Cô|Nữ Ni|Sư Thái|Nun|Abbess/.test(a[0])) { u.look.hat = 'hood'; u.look.beads = '#6d4c41'; }
+      // MỖI TƯỚNG MỘT DÁNG: vóc người, chiều cao, sắc áo, râu, giáp vai, đồ đeo lưng khác nhau theo vị trí và lối đánh
+      var L = u.look, ar = a[1];
+      L.robe = shadeHex(robe, [0, -0.1, 0.08, -0.16, 0.14, -0.24, 0.04, 0][i]);
+      if (ar === 'ngamy') L.robe = shadeHex(robe, 0.3);
+      if (i === 3 || i === 5) L.robe2 = shadeHex(L.robe2 || S.col2, 0.22);
+      if (i === 2 && ar !== 'ngamy') L.robe = shadeHex(S.col2, 0.35); if (i === 5) L.robe = shadeHex(robe, -0.38);
+      if (!fem && i === 2 && ['hood', 'headdress', 'ironhelm', 'helmet'].indexOf(L.hat) < 0) { L.hat = 'nonla'; }
+      if (!fem && i === 5 && ['topknot', 'taoist', 'ponytail'].indexOf(L.hat) >= 0) L.hat = 'messy';
+      L.build = ar === 'thieulam' || ar === 'caibang' ? 'heavy' : ar === 'duongmon' || ar === 'ngamy' ? 'slim' : null;
+      L.h = [0.95, 1.03, 0.97, 1.0, 0.98, 1.01, 1.06, 1.12][i];
+      if (i === 1 || i >= 6) L.pads = true;
+      if (!fem && i === 1 && ['topknot', 'taoist', 'messy', 'bandana', 'ponytail', 'yellowband'].indexOf(L.hat) >= 0) L.hat = 'helmet';
+      if (!fem && i === 6) L.beard = '#8d8d8d'; if (!fem && i === 7) L.beard = '#eeeeee';
+      L.back = ar === 'duongmon' ? 'quiver' : ar === 'ngamy' ? 'scroll' : ar === 'conlon' ? 'banner' : i === 3 ? 'sword' : (i === 5 && L.kasaya ? 'gong' : null);
       if (hat === 'bald') u.look.hair = null;
       u.cape = i >= 6 && C.cape !== false ? (C.cape || shadeHex(S.col, -0.3)) : null;
       var cw = C.wp || {};
       u.weapon = (a[3] && a[3].weapon) || (i === 7 && C.wp7) || cw[a[1]] || C.w || (a[1] === 'thieulam' ? (S.wp === 'staff' || S.wp === 'stick' ? S.wp : 'shield') : AW[a[1]]) || S.wp;
       u.col = S.col; u.col2 = S.col2; u.ch = S.ch; u.fxc = S.fxc || S.col;
+      var alt = ALT[a[1]];
+      if (i < 7 && alt && (SECT_ORDER.length + i) % 2 === 1) { var nm0 = u.skill.name; u.skill = {}; for (var f5 in alt) u.skill[f5] = alt[f5]; u.skill.name = nm0;
+        if (alt.amt) u.skill.amt = Math.round(alt.amt * m); if (alt.dps) u.skill.dps = Math.round(alt.dps * m); }
       if (i === 7 && S.ult) { for (var f4 in S.ult) u.skill[f4] = S.ult[f4]; u.ult = true; u.wglow = S.fxc || S.col; u.up = { name: S.ult.title || a[0] }; }
       if (a[3]) for (var f3 in a[3]) if (f3 !== 'weapon') u[f3] = a[3][f3];
       UNITS[k] = u; keys.push(k);
@@ -97,6 +114,17 @@ var Sim = (function () {
   }
   // Trang phục theo phái (tham khảo hình tượng kiếm hiệp quen thuộc)
   var SUMMON_OK = ['ngudoc', 'bachda', 'toanchan'];
+  // CHIÊU THAY THẾ: nửa số tướng mỗi phái dùng chiêu khác lối đánh gốc → đa dạng (xung phong, khiên, mưa tên, xoáy hút, kiếm vệ thân, thiên thạch, băng chấn)
+  var ALT = {
+    thienvuong: { type: 'dash', cd: 6, len: 3.4, w: 0.75, mult: 2.2 },
+    thieulam: { type: 'shock', cd: 7, r: 2.1, mult: 1.2, stun: 1.7, ice: 1 },
+    duongmon: { type: 'swordrain', cd: 7, r: 1.8, n: 11, mult: 0.8, arrow: 1 },
+    ngudoc: { type: 'vortex', cd: 9, r: 1.9, dps: 14, dur: 3.5, pull: 1.6 },
+    ngamy: { type: 'shield', cd: 9, r: 3.0, amt: 75, dur: 5 },
+    vodang: { type: 'orbit', cd: 8, r: 1.35, dps: 30, dur: 4.5 },
+    conlon: { type: 'meteor', cd: 8, r: 1.7, mult: 3.3 },
+    caibang: { type: 'dash', cd: 7, len: 4.2, w: 1.0, mult: 2.8, palm: 1 }
+  };
   var COSTUME = {
     thieulam: { hat: 'bald', robes: ['#e3a046', '#d68a2e', '#e9b05a'], robe2: '#7a3a10', trim: '#ffd54f', sash: '#b71c1c', kasaya: '#b71c1c', beads: '#4e342e', beadsAll: true, w: 'staff', wp: { thienvuong: 'stick', summonR: 'ringstaff', ngamy: 'ringstaff' }, wp7: 'ringstaff', cape: false, trim7: '#ffd54f' },
     thienvuong: { hat: 'ironhelm', hat7: 'helmet', robes: ['#b8860b', '#8d6e1a', '#c9a23a'], robe2: '#4a3410', trim: '#ffe08a', armor: true, w: 'hammer', wp: { thienvuong: 'axe', duongmon: 'bow', caibang: 'spear', thieulam: 'shield' } },
@@ -557,6 +585,7 @@ var Sim = (function () {
   function damageUnit(G, u, amt) {
     if (u.dead) return;
     var a = stat(u, 'armor'); if (a) amt *= 1 - a;
+    if (u.shield > 0) { var ab = Math.min(u.shield, amt); u.shield -= ab; amt -= ab; }
     u.hp -= amt;
     if (u.hp <= 0) { u.hp = 0; u.dead = true; G.ev.push({ e: 'unitDie', p: u.owner, x: u.x, y: u.y, type: u.type }); }
   }
@@ -594,8 +623,33 @@ var Sim = (function () {
         G.ev.push({ e: 'skill', k: 'whirl', lane: lane, x: u.x, y: u.y, r: s.r, id: u.id, c: col, big: big, sw: !!s.sword });
         break;
       case 'shock':
-        aoeCreeps(G, lane, u.x, u.y, s.r, dmg * s.mult, 'phys', u.owner, s.stun, 'shock');
-        G.ev.push({ e: 'skill', k: 'shock', lane: lane, x: u.x, y: u.y, r: s.r, id: u.id, c: col, big: big, toad: !!s.toad });
+        aoeCreeps(G, lane, u.x, u.y, s.r, dmg * s.mult, s.ice ? 'magic' : 'phys', u.owner, s.stun, 'shock');
+        G.ev.push({ e: 'skill', k: 'shock', lane: lane, x: u.x, y: u.y, r: s.r, id: u.id, c: s.ice ? '#80d8ff' : col, big: big, toad: !!s.toad, ice: !!s.ice });
+        break;
+      case 'dash': // xung phong / chưởng thẳng: chém mọi giặc trên một đường
+        var da = datan2(tgt.y - u.y, tgt.x - u.x), ddx = dcos(da), ddy = dsin(da);
+        for (var di = 0; di < G.creeps.length; di++) { var dc = G.creeps[di]; if (dc.lane !== lane || dc.hp <= 0 || dc.leaked) continue;
+          var rx = dc.x - u.x, ry = dc.y - u.y, tt2 = rx * ddx + ry * ddy, pd = Math.abs(rx * ddy - ry * ddx);
+          if (tt2 >= -0.3 && tt2 <= s.len && pd <= s.w) { damageCreep(G, dc, dmg * s.mult, 'phys', u.owner, 'slash'); dc.stun = Math.max(dc.stun, 0.3); } }
+        G.ev.push({ e: 'skill', k: 'dash', lane: lane, x: u.x, y: u.y, a: da, len: s.len, w: s.w, id: u.id, c: col, big: big, palm: !!s.palm });
+        break;
+      case 'shield': // khiên hộ thể cho đồng đội
+        var sa = stat(u, 'amt') || s.amt, ids = [];
+        for (var si = 0; si < G.units.length; si++) { var sw2 = G.units[si]; if (sw2.owner !== u.owner || sw2.dead || !sw2.active) continue;
+          if (dist2(sw2, u) <= s.r * s.r) { sw2.shield = Math.max(sw2.shield || 0, sa); sw2.shieldT = s.dur; ids.push(sw2.id); } }
+        G.ev.push({ e: 'skill', k: 'shield', lane: lane, x: u.x, y: u.y, r: s.r, id: u.id, ids: ids, c: col, big: big });
+        break;
+      case 'vortex': // xoáy hút giặc vào giữa, độc ăn mòn
+        G.zones.push({ lane: lane, x: tgt.x, y: tgt.y, r: s.r, dps: TIER_MUL[u.tier] * s.dps, t: s.dur, dur: s.dur, owner: u.owner, col: null, pull: s.pull, kind: 'vortex' });
+        G.ev.push({ e: 'skill', k: 'vortex', lane: lane, x: tgt.x, y: tgt.y, r: s.r, id: u.id, c: col, big: big });
+        break;
+      case 'orbit': // kiếm vệ thân xoay quanh người
+        G.zones.push({ lane: lane, x: u.x, y: u.y, r: s.r, dps: TIER_MUL[u.tier] * s.dps, t: s.dur, dur: s.dur, owner: u.owner, col: null, follow: u.id, kind: 'orbit', c: col });
+        G.ev.push({ e: 'skill', k: 'orbit', lane: lane, x: u.x, y: u.y, r: s.r, id: u.id, c: col, big: big });
+        break;
+      case 'meteor': // thiên thạch rơi
+        G.strikes.push({ lane: lane, x: tgt.x, y: tgt.y, t: 0.85, r: s.r, dmg: dmg * s.mult, dt: 'magic', owner: u.owner, fx: 'meteor', stun: 0.6, col: '#ff6d00', big: big });
+        G.ev.push({ e: 'skill', k: 'meteor', lane: lane, x: tgt.x, y: tgt.y, r: s.r, id: u.id, c: col, big: big });
         break;
       case 'drain':
         var hitN = aoeCreeps(G, lane, u.x, u.y, s.r, dmg * s.mult, 'magic', u.owner, 0.5, 'drain');
@@ -628,12 +682,12 @@ var Sim = (function () {
         G.ev.push({ e: 'skill', k: 'massheal', lane: lane, x: u.x, y: u.y, r: s.r, id: u.id, c: col, big: big });
         break;
       case 'swordrain':
-        var scol = s.wind ? '#e0f7fa' : s.petal ? '#ff80ab' : col, sty = s.wind ? 'wind' : s.petal ? 'petal' : s.slow ? 'ice' : d.sect === 'tinhtuc' ? 'star' : '';
+        var scol = s.wind ? '#e0f7fa' : s.petal ? '#ff80ab' : col, sty = s.arrow ? 'arrow' : s.wind ? 'wind' : s.petal ? 'petal' : s.slow ? 'ice' : d.sect === 'tinhtuc' ? 'star' : '';
         for (var m = 0; m < s.n; m++) {
           var rr = Math.sqrt(G.rng()) * s.r, aa = G.rng() * 6.283;
           G.strikes.push({ lane: lane, x: tgt.x + dcos(aa) * rr, y: tgt.y + dsin(aa) * rr, t: 0.25 + m * (big ? 0.045 : 0.07), r: 0.75, dmg: dmg * s.mult, dt: 'magic', owner: u.owner, fx: 'sword', col: scol, sty: sty, big: big, stun: s.slow ? 0.35 : 0 });
         }
-        G.ev.push({ e: 'skill', k: 'swordrain', lane: lane, x: tgt.x, y: tgt.y, r: s.r, id: u.id, n: s.n, c: scol, big: big, wind: !!s.wind });
+        G.ev.push({ e: 'skill', k: 'swordrain', lane: lane, x: tgt.x, y: tgt.y, r: s.r, id: u.id, n: s.n, c: scol, big: big, wind: !!s.wind, arrow: !!s.arrow });
         break;
       case 'thunder':
         var tcol = s.fire ? '#ff6d00' : s.jade ? '#b9f6ca' : col, nb = s.n || 1, used = [];
@@ -695,6 +749,7 @@ var Sim = (function () {
       var u = G.units[i];
       if (!u.active || u.dead) continue;
       if (u.atkAnim > 0) u.atkAnim -= DT;
+      if (u.shieldT > 0) { u.shieldT -= DT; if (u.shieldT <= 0) u.shield = 0; }
       var d = UNITS[u.type], lane = u.owner;
       u.cd -= DT; u.scd -= DT;
       if (u.summon) { u.life -= DT; if (u.life <= 0) { u.dead = true; u.gone = true; G.ev.push({ e: 'unsummon', p: u.owner, x: u.x, y: u.y }); continue; } }
@@ -863,7 +918,10 @@ var Sim = (function () {
     }
     for (var z = G.zones.length - 1; z >= 0; z--) {
       var Z = G.zones[z]; Z.t -= DT;
-      aoeCreeps(G, Z.lane, Z.x, Z.y, Z.r, Z.dps * DT, 'magic', Z.owner, 0, 'poison');
+      if (Z.follow) { var fu = null; for (var fz = 0; fz < G.units.length; fz++) if (G.units[fz].id === Z.follow) { fu = G.units[fz]; break; } if (!fu || fu.dead) { G.zones.splice(z, 1); continue; } Z.x = fu.x; Z.y = fu.y; }
+      if (Z.pull) for (var pz = 0; pz < G.creeps.length; pz++) { var pc = G.creeps[pz]; if (pc.lane !== Z.lane || pc.hp <= 0 || pc.leaked || CREEPS[pc.type].boss) continue;
+        var px = Z.x - pc.x, py = Z.y - pc.y, pd2 = px * px + py * py; if (pd2 > 0.04 && pd2 < Z.r * Z.r * 2.6) { var pdd = Math.sqrt(pd2), pm = Math.min(pdd, Z.pull * DT); pc.x += px / pdd * pm; pc.y += py / pdd * pm; } }
+      aoeCreeps(G, Z.lane, Z.x, Z.y, Z.r, Z.dps * DT, 'magic', Z.owner, 0, Z.kind === 'orbit' ? 'slash' : 'poison');
       if (Z.t <= 0) G.zones.splice(z, 1);
     }
     for (var s = G.strikes.length - 1; s >= 0; s--) {

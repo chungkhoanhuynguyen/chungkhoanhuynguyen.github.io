@@ -55,7 +55,8 @@ PLAT.ready.then(() => {
   }
   function skillDesc(d) {
     const s = d.skill;
-    const m = { summon: (__EN?'When chi is full, summons ':'Tích đủ nội lực thì triệu hồi ') + (s.unit ? S.UNITS[s.unit].name : (__EN?'disciples':'đệ tử')) + (__EN?' to fight alongside':' ra đánh cùng'), drain: (__EN?'Drains chi from nearby foes and heals allies':'Hút nội lực giặc quanh mình, hồi máu cho đồng môn'), whirl: (__EN?'Spins its weapon, slashing every nearby enemy':'Xoay vũ khí chém mọi kẻ địch xung quanh'), shock: (__EN?'Golden palm that stuns nearby foes':'Chưởng vàng làm choáng giặc quanh mình'), fan: (__EN?'Fires a fan of piercing hidden weapons':'Phóng một quạt ám khí xuyên hàng'), cloud: (__EN?'Releases a poison cloud that deals damage over time':'Thả mây độc gây sát thương liên tục'), massheal: (__EN?'Big heal for nearby allies':'Hồi máu lớn cho đồng môn quanh mình'), swordrain: (__EN?'Calls down a rain of swords from the sky':'Gọi mưa kiếm từ trời giáng xuống'), thunder: (__EN?'Strikes with giant lightning that stuns':'Giáng sét khổng lồ, làm choáng'), dragon: (__EN?'A golden dragon charges through enemy ranks':'Rồng vàng lao xuyên qua hàng giặc') };
+    const m = { summon: (__EN?'When chi is full, summons ':'Tích đủ nội lực thì triệu hồi ') + (s.unit ? S.UNITS[s.unit].name : (__EN?'disciples':'đệ tử')) + (__EN?' to fight alongside':' ra đánh cùng'), drain: (__EN?'Drains chi from nearby foes and heals allies':'Hút nội lực giặc quanh mình, hồi máu cho đồng môn'), whirl: (__EN?'Spins its weapon, slashing every nearby enemy':'Xoay vũ khí chém mọi kẻ địch xung quanh'), shock: (__EN?'Golden palm that stuns nearby foes':'Chưởng vàng làm choáng giặc quanh mình'), fan: (__EN?'Fires a fan of piercing hidden weapons':'Phóng một quạt ám khí xuyên hàng'), cloud: (__EN?'Releases a poison cloud that deals damage over time':'Thả mây độc gây sát thương liên tục'), massheal: (__EN?'Big heal for nearby allies':'Hồi máu lớn cho đồng môn quanh mình'), swordrain: (__EN?'Calls down a rain of swords from the sky':'Gọi mưa kiếm từ trời giáng xuống'), thunder: (__EN?'Strikes with giant lightning that stuns':'Giáng sét khổng lồ, làm choáng'), dragon: (__EN?'A golden dragon charges through enemy ranks':'Rồng vàng lao xuyên qua hàng giặc'), dash: (__EN?'Dashes in a line, striking every enemy in the path':'Lao thẳng một đường, chém mọi giặc trên đường đi'), shield: (__EN?'Shields nearby allies, absorbing incoming damage':'Tạo khiên hộ thể chặn sát thương cho đồng môn quanh mình'), vortex: (__EN?'Creates a venom vortex that pulls enemies to its center':'Tạo xoáy độc hút giặc vào giữa'), orbit: (__EN?'Spinning sword qi orbits the hero, cutting enemies that come close':'Kiếm khí xoay quanh người, chém giặc lại gần'), meteor: (__EN?'Calls down a meteor that explodes over a wide area':'Gọi thiên thạch rơi xuống nổ diện rộng') };
+    if (s.ice) m.shock = (__EN?'A frost quake that freezes nearby enemies':'Băng chấn đóng băng giặc quanh mình'); if (s.arrow) m.swordrain = (__EN?'Looses a rain of arrows over an area':'Bắn mưa tên trút xuống một vùng');
     return `<div class="skill">${d.ult ? (__EN?'Signature Ultimate':'Tuyệt kỹ trấn phái') : (__EN?'Skill':'Tuyệt chiêu')}: <b>${s.name}</b> — ${m[s.type]}${s.type === 'summon' ? (__EN?' (full chi after ~10s)':' (nội lực đầy sau ~10s)') : (__EN?' (cooldown ':' (hồi ') + s.cd + 's)'}</div>`;
   }
   function showUnitInfo(k) {
@@ -291,7 +292,7 @@ PLAT.ready.then(() => {
       case 'chain': if (vis(e.lane)) Sfx.play('zap'); break;
       case 'chit': if (vis(e.lane)) Sfx.play(e.boss ? 'boom' : 'thud'); break;
       case 'skill': if (vis(e.lane)) { if (e.big) Sfx.play('ult');
-        Sfx.play(e.k === 'shock' ? (e.toad ? 'toad' : e.big ? 'palm' : 'boom') : e.k === 'fan' ? (e.big ? 'needles' : 'dart') : e.k === 'cloud' ? (e.fire ? 'fire' : 'poison') : e.k === 'swordrain' ? (e.wind ? 'windsword' : e.big && e.c === '#80deea' ? 'ice' : 'swordrain') : e.k === 'dragon' ? (e.n > 1 ? 'roar' : 'dragon') : e.k === 'thunder' ? (e.fx === 'fire' ? 'fire' : e.fx === 'palm' ? 'palm' : 'thunder') : e.k === 'whirl' ? (e.sw ? 'windsword' : 'whirl') : e.k === 'massheal' ? 'heal' : e.k); } break;
+        Sfx.play(e.k === 'dash' ? (e.palm ? 'palm' : 'windsword') : e.k === 'shield' ? 'lotus' : e.k === 'vortex' ? 'poison' : e.k === 'orbit' ? 'windsword' : e.k === 'meteor' ? 'fire' : e.k === 'shock' ? (e.ice ? 'ice' : e.toad ? 'toad' : e.big ? 'palm' : 'boom') : e.k === 'fan' ? (e.big ? 'needles' : 'dart') : e.k === 'cloud' ? (e.fire ? 'fire' : 'poison') : e.k === 'swordrain' ? (e.wind ? 'windsword' : e.big && e.c === '#80deea' ? 'ice' : 'swordrain') : e.k === 'dragon' ? (e.n > 1 ? 'roar' : 'dragon') : e.k === 'thunder' ? (e.fx === 'fire' ? 'fire' : e.fx === 'palm' ? 'palm' : 'thunder') : e.k === 'whirl' ? (e.sw ? 'windsword' : 'whirl') : e.k === 'massheal' ? 'heal' : e.k); } break;
       case 'strike': if (vis(e.lane)) Sfx.play(e.fx === 'thunder' ? 'thunder' : e.fx === 'fire' ? 'fire' : e.fx === 'palm' ? 'boom' : e.sty === 'ice' ? 'ice' : 'sword'); break;
       case 'gateHit':
         if (e.lane === ME) { Sfx.play('gateHit'); $('vig').style.opacity = 1; setTimeout(() => { $('vig').style.opacity = 0; }, 350); botEv('pLeak', 0.3); }
@@ -424,7 +425,7 @@ PLAT.ready.then(() => {
     $('chat').innerHTML = ''; streak = 0; totalKills = 0; selCard = null; selUnitId = null; hidePanels();
     running = true; acc = 0; flushEvents();
     toast((__EN?'Tap a ':'Chạm thẻ tướng ') + S.SECTS[mySect].name + (__EN?' hero card, then tap a tile to place it':', rồi chạm ô trên sân để đặt'));
-    revived = false; reviveOffered = false; PLAT.play(); tutStart();
+    revived = false; reviveOffered = false; PLAT.play(); tutStart(); Sfx.setFight(false);
     if (G.pve && warChest) { G.players[ME].gold += warChest; toast((__EN?'War chest: +':'Rương chiến: +') + warChest + (__EN?' gold':' vàng')); warChest = 0; }
     if (G.pve) { matchBn = ''; $('nmOp').innerHTML = (__EN?'Imperial Army <small>ally · AI</small>':'Quân triều đình <small>đồng minh · máy</small>'); V.setCastleNames([(__EN?'Castle ':'Thành ') + PNAME, (__EN?'Imperial Outpost':'Đồn triều đình')]); announce((__EN?'Stage ':'Ải ') + camp.L + ': ' + campName(camp.L), DIFFS[camp.d][0] + (__EN?' · survive ':' · trụ vững ') + G.maxWave + (__EN?' waves':' đợt giặc')); }
   }
@@ -497,7 +498,7 @@ PLAT.ready.then(() => {
 
   // màn hình chọn linh vật
   function showStart(keepPage) {
-    $('start').hidden = false; running = false; PLAT.stop(); tutEnd(); updJade(); updRankBtn(); document.body.classList.add('menu'); $('pname').value = /^(hiepkhach|Hero)\d+$/.test(PNAME) ? '' : PNAME; showRank(); document.querySelectorAll('.rk').forEach((x) => x.remove());
+    $('start').hidden = false; running = false; PLAT.stop(); tutEnd(); updJade(); updRankBtn(); Sfx.setMenu(); document.body.classList.add('menu'); $('pname').value = /^(hiepkhach|Hero)\d+$/.test(PNAME) ? '' : PNAME; showRank(); document.querySelectorAll('.rk').forEach((x) => x.remove());
     $('mrow').innerHTML = R.MASCOT_ORDER.map((k) => `<button class="mc${k === myMascot ? ' sel' : ''}" data-m="${k}"><img src="${ICON['m_' + k]}" alt=""><div class="nm">${R.MASCOTS[k].name}</div><div class="bn">${R.MASCOTS[k].bonus}</div></button>`).join('');
     renderSects(); updPick(); if (!keepPage) goPage('home');
     document.querySelectorAll('#diff button').forEach((b) => b.classList.toggle('on', b.dataset.d === diff));
@@ -776,7 +777,7 @@ PLAT.ready.then(() => {
       }
       const E = S.create({ seed: 4, mascots: G.mascots }); for (let i = 0; i < 40 && V.fxN(); i++) V.frame(E, 1, 0.25, vw);
     } catch (e) { console.warn('warmup', e); }
-    if (R0) __R.render = R0;
+    if (R0) __R.render = R0; V.clearTxt();
   }
   V.loadModels(() => A3.load(() => { setLoad(1, (__EN?'Building the castle':'Đang dựng thành')); V.spawnNPCs(); makeIcons(); { const t0 = performance.now(); warmUp(); window.__warmMs = Math.round(performance.now() - t0); } showStart(); setTimeout(() => document.body.classList.remove('loading'), 200); const rs = loadMatch(); if (rs) { if (rs.name) PNAME = rs.name; $('start').hidden = true; document.body.classList.remove('menu'); V.cam.zoom = 1; newGame(rs); announce((__EN?'Resuming match':'Tiếp tục trận'), (__EN?'Ranked match in progress — to leave you must surrender':'Trận rank đang dở — muốn thoát phải đầu hàng')); catchUp((Date.now() - rs.t) / 1000); }
     else if (TUT && !PLAT.inviteCode()) onboard();

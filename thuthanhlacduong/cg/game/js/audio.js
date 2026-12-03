@@ -11,7 +11,7 @@ var Sfx = (function () {
     comp = ac.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 5; comp.connect(ac.destination);
     master = ac.createGain(); master.gain.value = on && !adM && !exM ? 0.9 : 0; master.connect(comp);
     sfxGain = ac.createGain(); sfxGain.gain.value = 0.8; sfxGain.connect(master);
-    musicGain = ac.createGain(); musicGain.gain.value = musicOn ? 0.32 : 0; musicGain.connect(master);
+    musicGain = ac.createGain(); musicGain.gain.value = musicOn ? 0.5 : 0; musicGain.connect(master);
     var len = ac.sampleRate * 1.5; noiseBuf = ac.createBuffer(1, len, ac.sampleRate);
     var d = noiseBuf.getChannelData(0); for (var i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
     startMusic();
@@ -111,7 +111,24 @@ var Sfx = (function () {
     g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(v, t + 0.005); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.4);
     o.connect(g); g.connect(musicGain); o.start(t); o.stop(t + 0.45);
   }
-  function startMusic() {
+  // ---- Nhạc nền Huyền Kiếm Tiên Đồ: sảnh = login, giờ xây = city, giao chiến = battle (chuyển êm 1,2s) ----
+  var TR = {}, curT = null, wantT = 'login';
+  function track(n) {
+    if (TR[n]) return TR[n];
+    var a = new Audio('audio/' + n + '.mp3'); a.loop = true; a.preload = 'auto';
+    var g = ac.createGain(); g.gain.value = 0; try { ac.createMediaElementSource(a).connect(g); } catch (e) {} g.connect(musicGain);
+    return (TR[n] = { a: a, g: g });
+  }
+  function playTrack(n) {
+    wantT = n; if (!ac || curT === n) return;
+    var t = ac.currentTime;
+    Object.keys(TR).forEach(function (k) { if (k === n) return; var o = TR[k]; o.g.gain.cancelScheduledValues(t); o.g.gain.setValueAtTime(o.g.gain.value, t); o.g.gain.linearRampToValueAtTime(0, t + 1.2); setTimeout(function () { if (curT !== k) o.a.pause(); }, 1400); });
+    var x = track(n); if (!document.hidden) { var pr = x.a.play(); if (pr && pr.catch) pr.catch(function () {}); }
+    x.g.gain.cancelScheduledValues(t); x.g.gain.setValueAtTime(x.g.gain.value, t); x.g.gain.linearRampToValueAtTime(n === 'battle' ? 0.9 : 1, t + 1.2); curT = n;
+  }
+  document.addEventListener('visibilitychange', function () { if (!ac || !curT || !TR[curT]) return; if (document.hidden) TR[curT].a.pause(); else { var pr = TR[curT].a.play(); if (pr && pr.catch) pr.catch(function () {}); } });
+  function startMusic() { playTrack(wantT); }
+  function startMusicOld() {
     nextNote = ac.currentTime + 0.2;
     musicTimer = setInterval(function () {
       if (!ac) return;
@@ -146,9 +163,9 @@ var Sfx = (function () {
 
   return {
     init: init, play: function (n, a) { if (P[n]) try { P[n](a); } catch (e) {} }, say: say,
-    setFight: function (f) { fightMode = f; },
+    setFight: function (f) { fightMode = f; playTrack(f ? 'battle' : 'city'); }, setMenu: function () { playTrack('login'); },
     toggle: function () { on = !on; gainUpd(); try { localStorage.setItem('ttld_sound', on ? '1' : '0'); } catch (e) {} return on; },
-    toggleMusic: function () { musicOn = !musicOn; if (musicGain) musicGain.gain.value = musicOn ? 0.32 : 0; try { localStorage.setItem('ttld_music', musicOn ? '1' : '0'); } catch (e) {} return musicOn; },
+    toggleMusic: function () { musicOn = !musicOn; if (musicGain) musicGain.gain.value = musicOn ? 0.5 : 0; try { localStorage.setItem('ttld_music', musicOn ? '1' : '0'); } catch (e) {} return musicOn; },
     adMute: function (m) { adM = m; gainUpd(); }, extMute: function (m) { exM = m; gainUpd(); },
     dbg: function () { return { st: ac && ac.state, n: ends.length }; }, isOn: function () { return on; }, isMusic: function () { return musicOn; }
   };
