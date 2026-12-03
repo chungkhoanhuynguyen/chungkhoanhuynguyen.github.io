@@ -1,4 +1,4 @@
-# Tin nóng 2026-12-03 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-04 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[6] Thẩm phán Mỹ cấm luật sư dùng AI tranh tụng tại tòa** – Thanh Niên Thế giới · Tue, 01 Dec 26 2
   Hãng AFP ngày 1.12 đưa tin một thẩm phán liên bang Mỹ vừa ban hành lệnh cấm sử dụng trí tuệ nhân tạo (AI) để soạn câu trả lời ngay tại phòng xử án, sau khi luật sư liên tục đọc lập luận do chatbot soạn thảo.
