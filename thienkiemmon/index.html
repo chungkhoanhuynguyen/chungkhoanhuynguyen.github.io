@@ -7686,7 +7686,7 @@ try{(function(){
  /* SỰ KIỆN ALPHA TEST: mọi gói nạp nhận ×2 ngọc (không cộng dồn với ×2 lần đầu); tắt bằng window.__ALPHA2=false */
  const EVX=()=>window.__ALPHA2===false?1:2;
  const fm=n=>n.toLocaleString(EN()?'en-US':'vi-VN');
- /* 2/12: ủng hộ tính bằng USD cho mọi ngôn ngữ */const price=p=>'$'+p.usd;
+ /* 2/12: ủng hộ tính bằng USD cho mọi ngôn ngữ *//* 3/12: chưa có cổng thanh toán → ủng hộ bằng lượt xem quảng cáo (anh Huy: 'ủng hộ quy ra số lượt xem quảng cáo hết') */const ADN={p1:10,p2:20,p3:40,p4:80,p5:160,p6:300,mc:40};const adMode=()=>typeof window.__PAY!=='function';const price=p=>adMode()?'📺 '+((SH.adp||{})[p.id]||0)+'/'+ADN[p.id]+' '+t('lượt QC','ads'):'$'+p.usd;
  let tab='gacha',last=null;
  function head(){return '<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap"><b style="font-size:16px;color:#ffd77a">🏮 '+t('Thương Thành','Jade Market')+'</b><span style="font-size:13px"><b style="color:#7fffd4">◆ '+fm(SH.ng)+'</b> '+t('Tiên Ngọc','Jade')+' · <b style="color:#9fe0ff">◇ '+fm(SH.ngk)+'</b> '+t('Khóa','Bound')+'</span></div>'+
   '<div style="display:flex;gap:4px;margin:6px 0">'+[['d7',t('Quà 7 ngày','7-Day')],['gacha',t('Bảo Hạp','Chest')],['shop',t('Cửa hàng','Shop')],['nap',t('Ủng hộ','Support us')],['card',t('Thẻ tháng','Monthly')],['ad','📺 '+t('Xem QC','Ads')],['vip','👑 VIP']].map(([k,n])=>'<button data-x="shp" data-k="tab:'+k+'" style="flex:1;min-height:34px;'+(tab===k?'background:linear-gradient(#f2c75c,#b8862a);color:#2a1606':'')+'">'+n+'</button>').join('')+'</div>'}
@@ -7802,7 +7802,10 @@ const FL=['lk10','bh10','da20','x2d3','tl3','bua10','da5'];
   b.innerHTML='<div class="hd">'+ib(k,1)+'<b style="font-size:14px;color:#ffd77a">'+name+'</b><button class="x" data-infx="1">✕</button></div><div style="margin-top:4px">'+d+'</div>'+extra+smp;b.style.display='block';b.scrollIntoView({block:'nearest'})}
  function startPay(id){const p=id==='mc'?CARD:PK.find(x=>x.id===id);if(!p)return;
   if(typeof window.__PAY==='function'){window.__PAY({id:p.id,vnd:p.vnd,usd:p.usd,ng:p.ng,name:LOOK.name,cur:EN()?'USD':'VND'},ok=>{if(!ok)return;SH.vnd=(SH.vnd||0)+p.vnd;try{vipCheck()}catch(e){}if(id==='mc'){SH.mc=Math.max(SH.mc,Date.now())+30*864e5;SH.mcDay='';window.__addJade(300*EVX(),'mc')}else{window.__addJade(p.ng*Math.max(SH.first[id]?1:2,EVX()),id);SH.first[id]=1;sv()}panel()});return}
-  try{banner(t('Cổng ủng hộ sắp mở','Support coming soon'),t('Tạm thời nhận Ngọc Khóa miễn phí qua đăng nhập và online mỗi ngày','Earn free bound jade by logging in and playing daily'))}catch(e){}}
+  if(!window.__adShow){try{banner(t('Quảng cáo chưa sẵn sàng','Ad not ready'),t('Thử lại sau ít phút','Try again in a minute'))}catch(e){}return}
+  window.__adShow(ok=>{if(!ok){try{banner(t('Chưa xem hết quảng cáo','Ad not finished'),t('Xem hết để được tính lượt','Watch to the end to count'))}catch(e){}return}SH.adp=SH.adp||{};SH.adp[id]=(SH.adp[id]||0)+1;
+   if(SH.adp[id]>=ADN[id]){SH.adp[id]=0;SH.vnd=(SH.vnd||0)+p.vnd;try{vipCheck()}catch(e){}if(id==='mc'){SH.mc=Math.max(SH.mc,Date.now())+30*864e5;SH.mcDay='';window.__addJade(300*EVX(),'mc')}else{window.__addJade(p.ng*Math.max(SH.first[id]?1:2,EVX()),id);SH.first[id]=1}try{banner(t('Ủng hộ thành công!','Support complete!'),t('Cảm ơn đạo hữu đã ủng hộ game ❤','Thank you for supporting the game ❤'))}catch(e){}}
+   else{try{banner('📺 '+SH.adp[id]+'/'+ADN[id],t('Xem đủ lượt để nhận gói','Watch all to get the pack'))}catch(e){}}sv();panel()})}
  const _na=npcAct;npcAct=function(x,k){if(x!=='shp')return _na.apply(this,arguments);try{
   if(k.startsWith('tab:')){tab=k.slice(4);last=null;return panel()}
   if(k==='r1'||k==='r10'){const n=k==='r1'?1:10,c=n===1?15:135;if(!pay(c,1)){try{banner(t('Không đủ ngọc','Not enough jade'),'')}catch(e){}tab=SH.ngk+SH.ng<c?tab:tab;return panel()}last=[];for(let i=0;i<n;i++)last.push(roll());last.sort((a,b)=>b[0].r-a[0].r);sv();try{saveTL()}catch(e){}panel();try{window.__gxReveal&&__gxReveal(last.map(([q,m])=>({k:q.k,r:q.r,m:(nm(q)+' — '+String(m).replace(/<[^>]*>/g,'')).replace(/^(.*) — \1$/,'$1')})),ib,POOL)}catch(e){}return}
