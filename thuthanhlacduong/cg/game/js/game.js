@@ -154,7 +154,7 @@ PLAT.ready.then(() => {
     }
     selUnitId = null; hidePanels();
   }
-  function selectUnit(u) { selUnitId = u.id; selCard = null; refreshCards(); hidePanels(); showUnit(u); Sfx.play('click'); }
+  function selectUnit(u) { selUnitId = u.id; selCard = null; refreshCards(); hidePanels(); showUnit(u); Sfx.play('click'); if (u.owner === ME) tutEv('unit'); }
 
   // ---------- thông báo ----------
   function toast(s, warn) { const d = document.createElement('div'); d.textContent = s; if (warn) d.className = 'warn'; $('toast').appendChild(d); setTimeout(() => d.remove(), 2600); while ($('toast').children.length > 3) $('toast').firstChild.remove(); }
@@ -295,7 +295,7 @@ PLAT.ready.then(() => {
         if (e.lane === OP && e.perfect) botEv('bPerfect', 0.25);
         break;
       case 'income': if (e.p === ME) { toast('+' + e.g + (__EN?' gold income':' vàng thu nhập')); Sfx.play('coin'); } break;
-      case 'waveEnd': {
+      case 'waveEnd': { tutEv('build');
         Sfx.setFight(false);
         const d = G.players[OP].hp - G.players[ME].hp;
         if (d >= 8) botEv('bAhead', 0.4); else if (d <= -8) botEv('bBehind', 0.45);
@@ -306,7 +306,7 @@ PLAT.ready.then(() => {
         else { toast((__EN?'Sent ':'Đã phái ') + S.CREEPS[e.k].name + (__EN?' — arriving next wave':' — tới đợt sau')); Sfx.play('send'); botEv('pSend', 0.7); }
         break;
       case 'place': if (e.p === ME) { Sfx.play('place'); tutEv('place'); } break;
-      case 'upgrade': if (e.p === ME) Sfx.play('upgrade'); break;
+      case 'upgrade': if (e.p === ME) { Sfx.play('upgrade'); tutEv('upgrade'); } break;
       case 'sell': if (e.p === ME) Sfx.play('sell'); break;
       case 'unitDie': if (vis(e.p)) Sfx.play('thud'); break;
       case 'over': setTimeout(endGame, 1200); break;
@@ -380,7 +380,7 @@ PLAT.ready.then(() => {
         if (NET && NET.role === 'guest') { const f = NET.frames.shift(); if (!f) { acc = 0; break; } f.c.forEach((c) => S.apply(G, c)); }
         else if (NET && NET.role === 'host') { const cs = NET.q.splice(0); cs.forEach((c) => S.apply(G, c)); NET.send({ t: 'f', k: G.tick, c: cs }); if (NET.lost) S.aiThink(G, OP, 'normal'); }
         else S.aiThink(G, OP, diff);
-        S.step(G);
+        if (G.phase === 'build' && tutHold()) G.phaseT = Math.max(G.phaseT, 8); S.step(G);
         flushEvents();
       }
     } else if (G && G.over) { acc = 0; if (running && G.ev.length) flushEvents(); }
@@ -425,7 +425,7 @@ PLAT.ready.then(() => {
   let revived = false, reviveOffered = false, lastJade = 0, rkD = 0;
   function endGame() {
     if (G && !G.over) return; rkD = 0;
-    clearMatch(); PLAT.stop(); tutEnd();
+    clearMatch(); PLAT.stop(); if (tutStep < 9) tutEnd(); else tutEnd(true);
     running = false; const w = G.winner === -1 ? -1 : (G.winner === ME ? 0 : 1), P = G.players[ME];
     const coop = NET && NET.mode === 'coop', okc = coop && G.players[0].hp > 0 && G.players[1].hp > 0; $('endT').textContent = coop ? (okc ? (__EN?'Castles Defended':'Thủ Thành Thành Công') : (__EN?'Castle Fallen':'Thất Thủ')) : w === 0 ? (__EN?'Victory':'Chiến Thắng') : w === 1 ? (__EN?'Castle Fallen':'Thất Thủ') : (__EN?'Draw':'Hoà');
     $('endT').style.color = (coop ? okc : w === 0) ? '#ffdf8a' : '#ff7a6a';
@@ -442,6 +442,8 @@ PLAT.ready.then(() => {
       $('endStats').insertAdjacentHTML('afterend', `<div class="rew">${w === 0 ? (first ? (__EN?'🎉 First clear! ':'🎉 Lần đầu phá ải! ') : '') + (nx && camp.L < 15 ? (__EN?'Unlocked <b>Stage ':'Đã mở <b>Ải ') + (camp.L + 1) + ': ' + campName(camp.L + 1) + '</b>' : camp.L === 15 ? (__EN?'You\'ve brought peace to the realm!':'Bạn đã dẹp yên thiên hạ!') : '') + (camp.d < 3 ? (__EN?' · Unlocked difficulty <b>':' · Mở độ khó <b>') + DIFFS[camp.d + 1][0] + '</b>' : '') : (__EN?'3 stars requires keeping ≥ 80% castle HP. Try upgrading stronger heroes!':'3 sao cần giữ ≥ 80% máu thành. Thử nâng cấp tướng mạnh hơn!')}</div>`);
       $('btnAgain').textContent = w === 0 && camp.L < 15 ? (__EN?'⚔ Next stage':'⚔ Ải tiếp theo') : (__EN?'↻ Retry stage':'↻ Đánh lại ải');
       lastJade = w === 0 ? 15 + 3 * camp.L + 10 * st + (first ? 25 : 0) : 5; if (first && camp.L >= 1) PLAT.happy();
+      if (w === 0 && camp.L === 1) tutEnd(true);
+      if (w === 0 && camp.L >= 3) { let was = false; try { was = !!localStorage.getItem('ttld_rkopen'); localStorage.setItem('ttld_rkopen', '1'); } catch (x) {} if (!was) setTimeout(() => announce((__EN?'Ranked Unlocked!':'Đã mở Đấu Rank!'), (__EN?'Head to the lobby to fight masters from everywhere':'Về sảnh để đấu với cao thủ khắp nơi')), 600); }
     } else { $('btnAgain').textContent = (__EN?'⚔ Find next match':'⚔ Tìm trận tiếp'); rkD = rankResult(coop ? (okc ? 0 : 1) : w) || 0; lastJade = NET ? 20 : w === 0 ? 30 : w === 1 ? 10 : 15; }
     addJade(lastJade);
     const shield = !G.pve && !NET && rkD < 0 && !cdLeft('rk');
@@ -479,7 +481,7 @@ PLAT.ready.then(() => {
 
   // màn hình chọn linh vật
   function showStart(keepPage) {
-    $('start').hidden = false; running = false; PLAT.stop(); tutEnd(); updJade(); document.body.classList.add('menu'); $('pname').value = /^(hiepkhach|Hero)\d+$/.test(PNAME) ? '' : PNAME; showRank(); document.querySelectorAll('.rk').forEach((x) => x.remove());
+    $('start').hidden = false; running = false; PLAT.stop(); tutEnd(); updJade(); updRankBtn(); document.body.classList.add('menu'); $('pname').value = /^(hiepkhach|Hero)\d+$/.test(PNAME) ? '' : PNAME; showRank(); document.querySelectorAll('.rk').forEach((x) => x.remove());
     $('mrow').innerHTML = R.MASCOT_ORDER.map((k) => `<button class="mc${k === myMascot ? ' sel' : ''}" data-m="${k}"><img src="${ICON['m_' + k]}" alt=""><div class="nm">${R.MASCOTS[k].name}</div><div class="bn">${R.MASCOTS[k].bonus}</div></button>`).join('');
     renderSects(); updPick(); if (!keepPage) goPage('home');
     document.querySelectorAll('#diff button').forEach((b) => b.classList.toggle('on', b.dataset.d === diff));
@@ -516,7 +518,7 @@ PLAT.ready.then(() => {
     }, 250);
   }
   $('mmCancel').addEventListener('click', () => { clearInterval(mmTimer); $('mm').hidden = true; Sfx.play('click'); if ($('start').hidden) showStart(); });
-  $('btnPlay').addEventListener('click', findMatch);
+  $('btnPlay').addEventListener('click', () => { if (!rankOpen()) { Sfx.play('deny'); toast((__EN?'Clear Stage 3 in Campaign to unlock Ranked':'Phá Ải 3 trong Vượt Ải để mở Đấu Rank'), true); renderCamp(); goPage('camp'); return; } findMatch(); });
   // ---------- TÀI KHOẢN ----------
   function acctUI(u, pf) {
     $('acctOut').hidden = !!(u && pf); $('acctIn').hidden = !(u && pf);
@@ -693,17 +695,41 @@ PLAT.ready.then(() => {
   let hiddenAt = 0;
   document.addEventListener('visibilitychange', () => { last = performance.now(); if (document.hidden) hiddenAt = Date.now(); else if (hiddenAt) { const sec = (Date.now() - hiddenAt) / 1000; hiddenAt = 0; catchUp(sec); } });
 
-  // ===== HƯỚNG DẪN NHANH lần đầu (vào thẳng trận) =====
-  let TUT = 0, tutStep = 0; try { TUT = localStorage.getItem('ttld_tut') ? 0 : 1; } catch (e) {}
-  function tutShow(txt, where) { const t = $('tut'); if (!t) return; if (!txt) { t.hidden = true; return; } t.hidden = false; t.className = 'tut ' + where; t.innerHTML = txt; }
-  function tutStart() { if (!TUT || !G || !G.pve) { tutShow(''); return; } tutStep = 1; tutShow((__EN?'👇 Tap a hero card below':'👇 Chạm một thẻ tướng bên dưới'), 'cards'); }
-  function tutEv(ev) {
-    if (!TUT || !tutStep) return;
-    if (ev === 'card' && tutStep === 1) { tutStep = 2; tutShow((__EN?'Tap a glowing tile on the field to place your hero':'Chạm ô sáng trên sân để đặt tướng'), 'field'); }
-    else if (ev === 'place' && tutStep <= 2) { tutStep = 3; tutShow((__EN?'Place a few more heroes, then press <b>Ready</b> 👇':'Đặt thêm vài tướng, rồi bấm <b>Sẵn sàng</b> 👇'), 'ready'); }
-    else if (ev === 'fight') { tutStep = 4; tutShow((__EN?'Heroes fight on their own! Between waves, tap a hero to <b>upgrade</b>':'Tướng tự đánh! Giữa các đợt, chạm tướng để <b>nâng cấp</b>'), 'field'); setTimeout(() => { if (tutStep === 4) tutEnd(); }, 7000); }
+  // ===== HƯỚNG DẪN NGƯỜI MỚI: chọn nhân vật → chọn phái → Ải 1 có chỉ dẫn từng bước → phá Ải 3 mới mở Rank =====
+  let TUT = 0, tutStep = 0, tutPlaced = 0, tutTO = 0; try { TUT = localStorage.getItem('ttld_tut') ? 0 : 1; } catch (e) {}
+  const tutHi = (sel) => { document.querySelectorAll('.tutHi').forEach((x) => x.classList.remove('tutHi')); if (sel) document.querySelectorAll(sel).forEach((x) => x.classList.add('tutHi')); };
+  function tutShow(txt, where, hi) { const t = $('tut'); if (!t) return; tutHi(hi || null); if (!txt) { t.hidden = true; return; } t.hidden = false; t.className = 'tut ' + where; t.innerHTML = txt + (tutStep ? `<i class="tstep">${Math.min(tutStep, 9)}/9</i>` : ''); }
+  const tutHold = () => TUT && G && G.pve && camp && camp.L === 1 && [1, 2, 3, 4, 6, 7].includes(tutStep) && !G.players[ME].ready;
+  function tutStart() {
+    clearTimeout(tutTO); tutHi(null);
+    if (!G || !G.pve || !camp) { tutShow(''); return; }
+    if (TUT && camp.L === 1) { tutStep = 1; tutPlaced = 0; tutShow((__EN?'👇 These are your sect\'s <b>hero cards</b>. The gold number is the price. <b>Tap a card</b> to pick a hero.':'👇 Đây là <b>thẻ tướng</b> của phái bạn. Số vàng trên thẻ là giá. <b>Chạm một thẻ</b> để chọn tướng.'), 'cards', '#cards'); return; }
+    tutStep = 0; tutShow('');
+    if (!campStars(camp.L, 0)) {
+      const tip = { 2: (__EN?'Tip: field many <b>different heroes</b> of your sect for Synergy: +10/20/30% HP and damage':'Mẹo: đặt nhiều <b>loại tướng khác nhau</b> của phái để có Đồng môn +10/20/30% máu và sát thương'), 3: (__EN?'Clear <b>Stage 3</b> to unlock <b>Ranked</b>! Pricier heroes carry the sect\'s strongest ultimates':'Phá <b>Ải 3</b> để mở <b>Đấu Rank</b>! Tướng giá cao giữ tuyệt kỹ mạnh nhất phái'), 4: (__EN?'Tip: bank gold past the thresholds to earn <b>interest</b> each wave — but don\'t let the castle fall!':'Mẹo: giữ vàng vượt mốc để được <b>lãi</b> mỗi đợt — nhưng đừng để thành vỡ!') }[camp.L];
+      if (tip) { tutShow(tip, 'field'); tutTO = setTimeout(() => tutShow(''), 9000); }
+    }
   }
-  function tutEnd() { if (tutStep >= 4) { TUT = 0; try { localStorage.setItem('ttld_tut', '1'); } catch (e) {} } tutStep = 0; const t = $('tut'); if (t) t.hidden = true; }
+  function tutEv(ev) {
+    if (!TUT || !tutStep || !G || !G.pve) return;
+    if (ev === 'card' && tutStep === 1) { tutStep = 2; tutShow((__EN?'Now <b>tap a glowing tile</b> on your side of the field to place the hero there.':'Giờ <b>chạm một ô sáng</b> trên sân (khu vực của bạn) để đặt tướng vào đó.'), 'field'); }
+    else if (ev === 'place' && tutStep <= 3) { tutPlaced++; if (tutPlaced < 3) { tutStep = 3; tutShow((__EN?`Great! Place <b>${3 - tutPlaced} more hero(es)</b>. Your gold is shown just above the hero cards.`:`Tốt lắm! Đặt thêm <b>${3 - tutPlaced} tướng</b> nữa. Vàng của bạn hiện ở giữa phía trên thẻ tướng.`), 'cards', '#cards'); } else { tutStep = 4; tutShow((__EN?'Army ready! Press <b>Ready</b> to bring the enemies 👇 (the wave also starts when build time runs out)':'Đủ quân rồi! Bấm <b>Sẵn sàng</b> để giặc kéo tới 👇 (hết giờ xây cũng tự bắt đầu)'), 'ready', '#btnReady'); } }
+    else if (ev === 'fight' && tutStep <= 5) { tutStep = 5; tutShow((__EN?'Enemies pour out of the <b>portal</b> and march on your gate. Heroes <b>fight on their own</b> and <b>cast skills</b> when their chi is full.':'Giặc ra từ <b>cổng dịch chuyển</b> và đánh vào cửa thành. Tướng <b>tự đánh</b>, đầy nội lực sẽ <b>tự ra chiêu</b>.'), 'field'); }
+    else if (ev === 'build' && tutStep === 5) { tutStep = 6; tutShow((__EN?'Wave 1 done! Now <b>tap one of your heroes</b> on the field to open its panel.':'Hết đợt 1! Giờ <b>chạm vào một tướng</b> của bạn trên sân để mở bảng tướng.'), 'field'); }
+    else if (ev === 'unit' && tutStep === 6) { tutStep = 7; tutShow((__EN?'Press <b>Upgrade</b>: an upgraded hero is far stronger than extra cheap heroes (up to level 5).':'Bấm <b>Lên cấp</b>: tướng nâng cấp mạnh hơn rất nhiều so với mua thêm tướng rẻ (tối đa 5 cấp).'), 'field', '[data-up]'); }
+    else if (ev === 'upgrade' && tutStep === 7) { tutStep = 8; tutShow((__EN?'Awesome! Field <b>4/6/8 different heroes</b> for <b>Synergy</b> +10/20/30%. Bank gold past thresholds to earn <b>interest</b> each wave (see the line above the cards).':'Tuyệt! Đặt <b>4/6/8 loại tướng khác nhau</b> để có <b>Đồng môn</b> +10/20/30%. Giữ vàng vượt mốc để có <b>lãi</b> mỗi đợt (xem dòng chữ phía trên thẻ).'), 'field');
+      tutTO = setTimeout(() => { tutStep = 9; tutShow((__EN?'Enemies that slip through damage your <b>castle</b>. Survive every wave to <b>clear the stage</b>. Good luck!':'Giặc lọt qua sẽ trừ <b>máu thành</b>. Giữ thành qua hết các đợt để <b>phá ải</b>. Chúc may mắn!'), 'field'); tutTO = setTimeout(() => tutEnd(true), 7000); }, 9000); }
+  }
+  function tutEnd(done) { clearTimeout(tutTO); if (done) { TUT = 0; try { localStorage.setItem('ttld_tut', '1'); } catch (e) {} } tutStep = 0; tutHi(null); const t = $('tut'); if (t) t.hidden = true; }
+  // Đấu Rank chỉ mở sau khi phá Ải 3 (người chơi cũ đã có điểm rank thì giữ nguyên)
+  try { if (localStorage.getItem('ttld_rank') !== null && !TUT) localStorage.setItem('ttld_rkopen', '1'); } catch (e) {}
+  const rankOpen = () => { try { return !!localStorage.getItem('ttld_rkopen') || campStars(3, 0) > 0; } catch (e) { return true; } };
+  function updRankBtn() { const b = $('btnPlay'); if (!b) return; const op = rankOpen(); b.classList.toggle('lk', !op); b.textContent = op ? (__EN?'⚔ Ranked Match':'⚔ Đấu Rank') : (__EN?'🔒 Ranked — clear Stage 3 to unlock':'🔒 Đấu Rank — phá Ải 3 để mở'); }
+  function onboard() {
+    showStart(); goPage('pick'); pickS = mySect; renderSects(); document.querySelector('[data-pg=pick]').classList.add('onb');
+    $('pickGuide').hidden = false; $('btnOnbGo').hidden = false;
+  }
+  $('btnOnbGo').addEventListener('click', () => { Sfx.init(); Sfx.play('click'); document.querySelector('[data-pg=pick]').classList.remove('onb'); $('pickGuide').hidden = true; $('btnOnbGo').hidden = true; campSel = { L: 1, d: 0 }; startCamp(1, 0); });
   if (PLAT.cg) { const ac = $('acctCard'); if (ac) ac.hidden = true; if (PLAT.user && PLAT.user.username) PNAME = String(PLAT.user.username).slice(0, 16); }
   function chatApply() { const off = PLAT.chatOff; $('tChat').hidden = off; $('chat').style.display = off ? 'none' : ''; }
   PLAT.onSettings = chatApply; chatApply();
@@ -737,7 +763,7 @@ PLAT.ready.then(() => {
     if (R0) __R.render = R0;
   }
   V.loadModels(() => A3.load(() => { setLoad(1, (__EN?'Building the castle':'Đang dựng thành')); V.spawnNPCs(); makeIcons(); { const t0 = performance.now(); warmUp(); window.__warmMs = Math.round(performance.now() - t0); } showStart(); setTimeout(() => document.body.classList.remove('loading'), 200); const rs = loadMatch(); if (rs) { if (rs.name) PNAME = rs.name; $('start').hidden = true; document.body.classList.remove('menu'); V.cam.zoom = 1; newGame(rs); announce((__EN?'Resuming match':'Tiếp tục trận'), (__EN?'Ranked match in progress — to leave you must surrender':'Trận rank đang dở — muốn thoát phải đầu hàng')); catchUp((Date.now() - rs.t) / 1000); }
-    else if (TUT && !PLAT.inviteCode()) startCamp(1, 0);
+    else if (TUT && !PLAT.inviteCode()) onboard();
     PLAT.loaded(); { const ic = PLAT.inviteCode(); if (ic && /^\d{4}$/.test(ic) && !rs) { $('start').hidden = false; goPage('online'); $('roomCode').value = ic; $('btnJoin').click(); } } requestAnimationFrame(loop); }, (f) => setLoad(f * 0.9)));
-  window.__game = { dbgSave: () => { const o = {}; for (const k in G) if (k !== 'rng' && k !== 'ev') o[k] = G[k]; return [running, !!NET, G.over, matchBn, JSON.stringify(o).length]; }, get G() { return G; }, newGame, tap, setSpeed: (s) => { speed = s; } };
+  window.__game = { dbgSave: () => { const o = {}; for (const k in G) if (k !== 'rng' && k !== 'ev') o[k] = G[k]; return [running, !!NET, G.over, matchBn, JSON.stringify(o).length]; }, get G() { return G; }, newGame, tap, selectUnit, setSpeed: (s) => { speed = s; } };
 });
