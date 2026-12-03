@@ -51,8 +51,8 @@ function qTick(){const e=$('#cQ');if(!e||!G)return;if(mode!='map'){e.style.displ
 setInterval(qTick,1200);
 
 /* ❓ chú thích các nút */
-const ZLBL={zIn:'Phóng to',zOut:'Thu nhỏ',zMe:'Về chỗ bạn',zTp:'Dịch chuyển',zAc:'Tự chinh phạt (AI)',zTs:'Tốc độ thời gian',zTl:'Thiên Lộ · tầng trời',zSv:'Lưu ván',zCg:'Cảnh giới · linh thạch',zKg:'Vua của bạn',zCo:'La bàn chỉ hướng',zMu:'Âm thanh',zMap:'Màu bản đồ',zQ:'Đồ họa (máy giật chọn ⚡)',zFs:'Toàn màn hình',zMore:'Thêm nút',zHelp:'Tắt chú thích'};
-for(const k in ZLBL){const e=document.getElementById(k);if(e)e.dataset.l=ZLBL[k]}
+const ZLBL={zIn:'Phóng to',zOut:'Thu nhỏ',zMe:'Về chỗ bạn',zTp:'Dịch chuyển',zAc:'Tự chinh phạt (AI)',zTs:'Tốc độ thời gian',zTl:'Thiên Lộ · tầng trời',zSv:'Lưu ván',zCg:'Cảnh giới · linh thạch',zKg:'Vua của bạn',zCo:'La bàn chỉ hướng',zMu:'Âm thanh',zMap:'Màu bản đồ',zQ:'Đồ họa (máy giật chọn ⚡)',zFs:'Toàn màn hình',zAd:'Xem quảng cáo nhận thưởng',zMore:'Thêm nút',zHelp:'Tắt chú thích'};
+for(const k in ZLBL){const e=document.getElementById(k);if(e)e.dataset.l=tr(ZLBL[k])}
 function lblSet(on,quiet){document.body.classList.toggle('lbl',!!on);if(G)G.lbl=on?1:2;if(on&&!quiet)toast('🏷 Đã hiện tên các nút. Bấm <b>❓</b> lần nữa để ẩn.<br><small>Chạm vào các ô số trên cùng (ngày, vàng, quân, tước) để xem giải thích.</small>','#ffe9a8')}
 $('#zHelp').onclick=()=>{if(!G)return;lblSet(!document.body.classList.contains('lbl'))};
 $('#cQ').onclick=()=>qMenu();
@@ -67,5 +67,5 @@ const INTRO=`<p>Bạn là một <b>hiệp sĩ vô danh</b>. Hành trình: đánh
 const GUIDE_X=`<p><b>💎 Linh thạch & ☯ Cảnh giới:</b> từ Cửu Thiên, vàng đổi thành linh thạch (1 triệu vàng = 1 hạ phẩm). Bấm ☯ để đột phá cảnh giới: tốn linh thạch, cần quân ≥30% giới hạn, thành công 50% (mỗi lần xịt +10%), xịt thì mất linh thạch và 20–40% quân. Cảnh giới càng cao càng dẫn được nhiều quân.</p>
 <p><b>🏅 Danh hiệu:</b> đạt mốc (chiếm châu lục, số thành, danh vọng…) được danh hiệu, mỗi cái cộng thêm chút % quân. Bấm ô tước trên cùng để xem tất cả; chạm vào chồng danh hiệu trên đầu nhân vật để ẩn/hiện.</p>
 <p><b>🌌 Tầng Trời:</b> chiếm 2/3 mỗi tầng thì được hỏi có muốn lên tầng tiếp. Tầng cũ đã chiếm vẫn giữ, quay về qua 🌌 Thiên Lộ. Tướng tự chinh phạt, tự lên tước.</p>
-<p><b>💾 Lưu ván:</b> game tự lưu trên máy. Nút 💾 có 5 ô lưu, xuất file save để chơi tiếp trên máy khác.</p>`;
+<p><b>💾 Lưu ván:</b> game tự lưu trên máy và lên tài khoản khi bạn đăng nhập (nút 💾 → 👤). Nút 💾 có 5 ô lưu.</p>`;
 function GUIDE_D(){return`<details><summary>🚀 Bắt đầu nhanh</summary>${INTRO}</details>`+(GUIDE+GUIDE_X).split('</p>').filter(x=>x.trim()).map(x=>{const m=x.match(/<p><b>(.*?)<\/b>\s*([\s\S]*)/);return m?`<details><summary>${m[1].replace(/:\s*$/,'')}</summary><p>${m[2]}</p></details>`:x+'</p>'}).join('')}

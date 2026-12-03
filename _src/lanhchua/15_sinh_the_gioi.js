@@ -63,17 +63,22 @@ const tAt=(x,y)=>TER[cl(y/T|0,0,GH-1)*GW+cl(x/T|0,0,GW-1)];
 const MMW=[0,1,2].map(w=>{const c=document.createElement('canvas');c.width=300;c.height=w?Math.round(300*CH/(3*CW+2*GAP)):Math.round(300*(2*CH+GAP)/WW);return c}),MM=MMW[0];MM.height=Math.round(240*WH/WW);
 let TD=0,tdT=0;function terr(){TD=1}
 const CRGB=new Map(),CCX=document.createElement('canvas').getContext('2d');function rgbOf(c){let v=CRGB.get(c);if(!v){CCX.fillStyle='#000';CCX.fillStyle=c;const h=CCX.fillStyle;if(h[0]=='#')v=[parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)];else{const m=h.match(/[\d.]+/g)||[0,0,0];v=[+m[0],+m[1],+m[2]]}CRGB.set(c,v)}return v}
-function terrNow(){TD=0;const g=TC.getContext('2d'),w=TC.width,h=TC.height,own=NEAR;
- const FF=G?G.F:F0,me=G&&G.L?P0().fac:-9,rm=G&&G.L&&G.mm!='fac',im=g.createImageData(w,h),d=im.data;
+/* 3/12: tô lãnh thổ chia nhỏ theo hàng (terrBeg/terrRun) để vòng lặp không khựng 20–60ms mỗi lần đổi chủ thành; terrNow() vẫn vẽ hết một lần khi cần ngay */
+let TJ=null,TIM=null;function terrBeg(){TD=0;const g=TC.getContext('2d'),w=TC.width,h=TC.height;if(!TIM||TIM.width!=w||TIM.height!=h)TIM=g.createImageData(w,h);
+ const FF=G?G.F:F0,me=G&&G.L?P0().fac:-9,rm=G&&G.L&&G.mm!='fac';
  const SF=new Int32Array(S.length),SO=new Array(S.length),COL=[],MN=new Uint8Array(S.length);for(let k=0;k<S.length;k++){SF[k]=S[k].fac;SO[k]=S[k].own;MN[k]=G&&G.L&&S[k].own===0?1:0}
- const colOf=f=>{let c=COL[f];if(!c){c=COL[f]=rgbOf(rm?(f==me?'#36d65a':atWar(me,f)?'#ff2d2d':'#c9c9c9'):FF[f].c)}return c},GOLD=[255,210,58],WHT=[255,255,255];
- for(let j=0;j<h;j++)for(let i=0;i<w;i++){const q=j*w+i,o=own[q];if(o<0)continue;const f=SF[o];if(!FF[f])continue;
+ const colOf=f=>{let c=COL[f];if(!c){c=COL[f]=rgbOf(rm?(f==me?'#36d65a':atWar(me,f)?'#ff2d2d':'#c9c9c9'):FF[f].c)}return c};
+ return{g,w,h,j:0,FF,rm,SF,SO,MN,colOf,d:TIM.data}}
+function terrRun(T,ms){const{w,h,FF,rm,SF,SO,MN,colOf,d}=T,own=NEAR,GOLD=[255,210,58],WHT=[255,255,255],t0=performance.now();
+ for(;T.j<h;T.j++){const j=T.j;if(ms&&(j&15)==0&&j&&performance.now()-t0>ms)return 0;
+  for(let i=0;i<w;i++){const q=j*w+i,o=own[q],p=q*4;if(o<0){d[p+3]=0;continue}const f=SF[o];if(!FF[f]){d[p+3]=0;continue}
   const a=i>0?own[q-1]:-1,b=i<w-1?own[q+1]:-1,c=j>0?own[q-w]:-1,e=j<h-1?own[q+w]:-1;
   const fb=(a>=0&&SF[a]!=f)||(b>=0&&SF[b]!=f)||(c>=0&&SF[c]!=f)||(e>=0&&SF[e]!=f),so=SO[o],ob=(a>=0&&a!=o&&SO[a]!=so)||(b>=0&&b!=o&&SO[b]!=so)||(c>=0&&c!=o&&SO[c]!=so)||(e>=0&&e!=o&&SO[e]!=so),mine=MN[o];
-  let col,al;if(fb){col=colOf(f);al=.68}else if(ob){col=WHT;al=.22}else{al=mine?.3:rm?.15:.13;col=mine?GOLD:colOf(f)}
-  const p=q*4;d[p]=col[0];d[p+1]=col[1];d[p+2]=col[2];d[p+3]=al*255|0}
- g.putImageData(im,0,0);
- g.globalAlpha=1;for(let w=0;w<3;w++){const b=WB[w],cv=MMW[w];if(w==2&&!(G&&G.tang))continue;const m=cv.getContext('2d');m.clearRect(0,0,cv.width,cv.height);m.drawImage(LOW,b.x0/40,b.y0/40,b.w/40,b.h/40,0,0,cv.width,cv.height);m.globalAlpha=.8;m.drawImage(TC,b.x0/40,b.y0/40,b.w/40,b.h/40,0,0,cv.width,cv.height);m.globalAlpha=1}}
+  let col,al;if(fb){col=colOf(f);al=173}else if(ob){col=WHT;al=56}else{al=mine?76:rm?38:33;col=mine?GOLD:colOf(f)}
+  d[p]=col[0];d[p+1]=col[1];d[p+2]=col[2];d[p+3]=al}}
+ T.g.putImageData(TIM,0,0);mmUpd();return 1}
+function terrNow(){TJ=null;const T=terrBeg();terrRun(T,0)}
+function mmUpd(){for(let w=0;w<3;w++){const b=WB[w],cv=MMW[w];if(w==2&&!(G&&G.tang))continue;const m=cv.getContext('2d');m.clearRect(0,0,cv.width,cv.height);m.drawImage(LOW,b.x0/40,b.y0/40,b.w/40,b.h/40,0,0,cv.width,cv.height);m.globalAlpha=.8;m.drawImage(TC,b.x0/40,b.y0/40,b.w/40,b.h/40,0,0,cv.width,cv.height);m.globalAlpha=1}}
 const clouds=Array.from({length:70},()=>({x:Math.random()*WW,y:Math.random()*WH,r:rnd(110,230),v:rnd(8,16)}));
 
 /* ================= TRẠNG THÁI ================= */

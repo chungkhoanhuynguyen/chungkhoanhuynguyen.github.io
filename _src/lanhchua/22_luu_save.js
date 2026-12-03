@@ -40,7 +40,7 @@ function slMenu(){const cur=curSlot(),inG=G&&G.L&&mode!='title';if(inG)slNote();
  for(let k=1;k<=SLN;k++){if(k==cur)b.push([`▶ <b>Ô ${k} — đang chơi</b><br><small>${slDesc(k)}</small>`,()=>{if(inG)close();else if(load()){close();startMap()}else{close();titleMenu()}}]);
   else b.push([`💾 Ô ${k}<br><small>${slDesc(k)}</small>`,()=>menu(`Chuyển sang ô ${k}?`,`<p>${slDesc(k)}</p><p style="font-size:12.5px;color:#cdb">Ván ở ô ${cur} được lưu lại an toàn, lúc nào cũng quay về được.</p>`,[[slHas(k)?'▶ Chơi ô này':'🆕 Bắt đầu ván mới ở ô này',()=>slSwitch(k)],['Hủy',()=>slMenu()]])])}
  if(localStorage.getItem('ltlc-bak')){let bm={};try{bm=JSON.parse(localStorage.getItem('ltlc-bak-m')||'{}')}catch(e){}b.push([`♻ Khôi phục ván vừa xóa${bm.d?` (Ngày ${bm.d} · ${bm.r||''})`:''}`,slRestoreBak])}
- b.push(['📤 Xuất save ra file (mang sang máy khác)',slExport],['📥 Nhập save từ file',slImport]);
+ if(!__ONCG)b.push([LTA.user?`👤 Tài khoản: <b>${LTA.user.id}</b> · ☁️ đang lưu lên mây`:'👤 Đăng nhập để lưu ván lên tài khoản',()=>acctMenu(()=>slMenu())]);
  const del=[];for(let k=1;k<=SLN;k++)if(k!=cur&&slHas(k))del.push(k);if(del.length)b.push([`🗑 Xóa ô lưu khác (${del.join(', ')})`,()=>menu('🗑 Chọn ô để xóa','',del.map(k=>[`Ô ${k} — ${slDesc(k)}`,()=>slDel(k)]).concat([['Hủy',()=>slMenu()]]))]);
  b.push([inG?'Đóng':'⬅ Quay lại',()=>{if(inG)close();else{close();titleMenu()}}]);
- menu('💾 Mục lưu',`<p style="font-size:12.5px">Có ${SLN} ô lưu riêng trên máy này. Game tự lưu vào ô đang chơi. Muốn chơi trên máy khác: <b>📤 Xuất save</b> → gửi file sang máy kia (Zalo, Drive…) → mở game → <b>📥 Nhập save</b>.</p>`,b)}
+ menu('💾 Mục lưu',`<p style="font-size:12.5px">${__ONCG?`Có ${SLN} ô lưu. Game tự lưu vào ô đang chơi (đăng nhập CrazyGames để lưu lên mây).`:`Có ${SLN} ô lưu. Game tự lưu vào ô đang chơi${LTA.user?' và lên tài khoản của bạn':''}. ${LTA.user?'':'Đăng nhập để chơi tiếp trên mọi máy.'}`}</p>`,b)}

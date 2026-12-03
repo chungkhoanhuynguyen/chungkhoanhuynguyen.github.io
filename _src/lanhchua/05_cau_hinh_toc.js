@@ -9,7 +9,7 @@ let sd=7771;const R=()=>(sd=sd*16807%2147483647)/2147483647;
 const rnd=(a,b)=>a+Math.random()*(b-a),ri=(a,b)=>Math.floor(rnd(a,b+1)),dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y),cl=(v,a,b)=>v<a?a:v>b?b:v;
 const E=(g,x,y,rx,ry)=>{g.beginPath();g.ellipse(x,y,rx,ry,0,0,7);g.fill()},CI=(g,x,y,r)=>{g.beginPath();g.arc(x,y,r,0,7);g.fill()};
 const TRI=(g,a,b,c,d,e,f)=>{g.beginPath();g.moveTo(a,b);g.lineTo(c,d);g.lineTo(e,f);g.closePath();g.fill()};
-const fmt=n=>{n=Math.round(n)||0;const a=n<0?'-':'',v=''+Math.abs(n);return v.length<4?a+v:a+v.replace(/\B(?=(\d{3})+(?!\d))/g,'.')};
+const fmt=n=>{n=Math.round(n)||0;const a=n<0?'-':'',v=''+Math.abs(n);return v.length<4?a+v:a+v.replace(/\B(?=(\d{3})+(?!\d))/g,EN?',':'.')};
 const KS=['inf','arc','cav'],tot=t=>t.inf+t.arc+t.cav,str=t=>t.inf+t.arc*1.15+t.cav*1.7;
 const Z3=()=>({inf:0,arc:0,cav:0}),add=(a,b)=>KS.forEach(k=>a[k]+=Math.max(0,Math.floor(b[k])||0));
 function take(t,n){const o=Z3(),T=tot(t);n=Math.min(Math.round(n),T);if(!T||!(n>0))return o;let rem=n;
@@ -17,7 +17,7 @@ function take(t,n){const o=Z3(),T=tot(t);n=Math.min(Math.round(n),T);if(!T||!(n>
  for(const k of KS){const c=Math.min(t[k],rem);t[k]-=c;o[k]+=c;rem-=c}return o}
 const kill=(t,n)=>{take(t,n)};
 const mix=n=>{n=Math.max(0,Math.round(n)||0);const a=Math.round(n*.55),b=Math.round(n*.3);return{inf:a,arc:b,cav:n-a-b}};
-const fk=n=>{n=Math.round(n)||0;const a=Math.abs(n),s=n<0?'-':'';return a>=1e9?s+(a/1e9).toFixed(a>=1e10?0:1)+'tỷ':a>=1e6?s+(a/1e6).toFixed(a>=1e7?0:1)+'tr':a>=1e4?s+Math.round(a/1e3)+'k':fmt(n)};
+const fk=n=>{n=Math.round(n)||0;const a=Math.abs(n),s=n<0?'-':'';return a>=1e9?s+(a/1e9).toFixed(a>=1e10?0:1)+(EN?'B':'tỷ'):a>=1e6?s+(a/1e6).toFixed(a>=1e7?0:1)+(EN?'M':'tr'):a>=1e4?s+Math.round(a/1e3)+'k':fmt(n)};
 const tt=t=>`🗡${fmt(t.inf)} 🏹${fmt(t.arc)} 🐎${fmt(t.cav)} <b>(${fmt(tot(t))})</b>`;
 function auto(a,b,bb){for(let r=0;r<120&&tot(a)&&tot(b);r++){const sa=str(a),sb=str(b)*bb;kill(b,Math.max(1,Math.round(sa*rnd(.03,.06)/bb)));kill(a,Math.max(1,Math.round(sb*rnd(.03,.06))))}
  if(!tot(b))return 1;if(!tot(a))return 0;return str(a)>str(b)*bb?1:0}

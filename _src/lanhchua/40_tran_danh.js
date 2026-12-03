@@ -1,18 +1,32 @@
+/* 3/12/2026: TRẬN ĐÁNH THEO ĐỘI HÌNH (thay kiểu cả đám lao vào nhau).
+ Mỗi bên dàn 4 khối: bộ binh hàng đầu, cung thủ phía sau, kỵ binh 2 cánh. Mỗi khối có "mốc" (AX) tiến dần như một bức tường,
+ lính giữ chỗ trong hàng, chỉ lao vào đánh khi địch ở sát. Cung thủ bắn theo loạt. Kỵ binh vòng 2 cánh rồi đánh vào sườn/hậu quân.
+ Chủ tướng 2 bên đứng sau hàng quân, định kỳ tung tuyệt kỹ (thời tu tiên/thần linh mạnh hơn). */
 function startBattle(cfg){const pl=P0();close();mode='battle';stopPl();
  const la=srcs(cfg,'A'),ld=srcs(cfg,'D'),A=comb(la),D=comb(ld),s=cfg.wall?cfg.s:null,e=null,n0=tot(A),n1=tot(D);
  const rc=[raceOf(pl),cfg.D.length?raceOf(cfg.D[0]):(G.F[cfg.s.fac]&&G.F[cfg.s.fac].race)||0];
- const dvb=rc[0]>=5||rc[1]>=5||!!G.divine,wOf=n=>Math.max(1,Math.ceil(n/(G.divine?(ULQ?70:LOWQ?160:300):(ULQ?280:LOWQ?700:1500)*(dvb?.5:1)))),w0=wOf(n0),w1=wOf(n1),nu=(t,w)=>KS.reduce((a,k)=>a+Math.ceil(t[k]/w),0),u0=nu(A,w0),u1=nu(D,w1),N=u0+u1;
- const sp0=SP*Math.sqrt(w0),sp1=SP*Math.sqrt(w1),rows=n=>cl(Math.ceil(Math.sqrt(n*1.6)),10,200),R0=rows(u0),R1=rows(u1);
- const d0=Math.ceil(u0/R0)*sp0,d1=Math.ceil(u1/R1)*sp1,gap=s?560:440,FH=Math.max(440,Math.max(R0*sp0,R1*sp1)+220),f0=170+d0,f1=f0+gap,FW=f1+d1+170;
- B={cfg,e,s,FW,FH,N,rc,t:0,acc:0,tick:0,spd:1,order:'hold',done:0,x:new Float32Array(N),y:new Float32Array(N),hp:new Float32Array(N),uh:new Float32Array(N),sz:new Float32Array(N),wt:new Uint16Array(N),cd:new Float32Array(N),an:new Float32Array(N),
-  ty:new Uint8Array(N),sd:new Uint8Array(N),al:new Uint8Array(N),tg:new Int32Array(N).fill(-1),fc:new Int8Array(N),cnt:[[0,0,0],[0,0,0]],ac:[[0,0,0],[0,0,0]],ar:[],w:[w0,w1],
-  wall:s?{x:f1-34,hp:2500*Math.max(1,w1),mh:2500*Math.max(1,w1)}:null,src:[la,ld],init:[{...A},{...D}],lost0:tot(pl.t),d0:n1,hc:0,sc:0,snd:0,dr:0,gx:Math.ceil(FW/20)+1,gy:Math.ceil(FH/20)+1,lst:[[],[]],cols:['#4aa3ff','#ff5040']};
+ const dvb=rc[0]>=5||rc[1]>=5||!!G.divine,wOf=n=>Math.max(1,Math.ceil(n/(G.divine?(ULQ?70:LOWQ?160:300):(ULQ?280:LOWQ?700:1500)*(dvb?.5:1)))),w0=wOf(n0),w1=wOf(n1);
+ const sp0=SP*Math.sqrt(w0),sp1=SP*Math.sqrt(w1);
+ const plan=(t,w,sp)=>{const n=KS.map(k=>Math.ceil(t[k]/w)),R=[cl(Math.ceil(Math.sqrt(Math.max(n[0],1)*2.6)),4,240),cl(Math.ceil(Math.sqrt(Math.max(n[1],1)*2.6)),4,240),cl(Math.ceil(Math.sqrt(Math.max(n[2]/2,1)*1.4)),2,140)];
+  const C=[Math.ceil(n[0]/R[0])||0,Math.ceil(n[1]/R[1])||0,Math.ceil(n[2]/2/R[2])||0];return{n,R,C,sp,dI:C[0]*sp,dA:C[1]*sp,h:Math.max(R[0],R[1])*sp+2*(R[2]*sp+60)}};
+ const P0p=plan(A,w0,sp0),P1p=plan(D,w1,sp1),gap=s?560:460,FH=Math.max(460,Math.max(P0p.h,P1p.h)+160);
+ const back=p=>p.dI+(p.C[1]?p.dA+40:0)+140,f0=back(P0p)+60,f1=f0+gap,FW=f1+back(P1p)+60;
+ let N=0;for(const p of[P0p,P1p])N+=p.n[0]+p.n[1]+p.n[2];
+ B={cfg,e,s,FW,FH,N,rc,dvb,t:0,acc:0,tick:0,spd:1,order:'hold',done:0,x:new Float32Array(N),y:new Float32Array(N),hp:new Float32Array(N),uh:new Float32Array(N),sz:new Float32Array(N),wt:new Uint16Array(N),cd:new Float32Array(N),an:new Float32Array(N),
+  hb:new Float32Array(N),hy:new Float32Array(N),ty:new Uint8Array(N),sd:new Uint8Array(N),al:new Uint8Array(N),tg:new Int32Array(N).fill(-1),fc:new Int8Array(N),cnt:[[0,0,0],[0,0,0]],ac:[[0,0,0],[0,0,0]],ar:[],w:[w0,w1],
+  wall:s?{x:f1-34,hp:2500*Math.max(1,w1),mh:2500*Math.max(1,w1)}:null,src:[la,ld],init:[{...A},{...D}],lost0:tot(pl.t),d0:n1,hc:0,sc:0,snd:0,dr:0,gx:Math.ceil(FW/20)+1,gy:Math.ceil(FH/20)+1,lst:[[],[]],cols:['#4aa3ff','#ff5040'],
+  AX:new Float32Array(6),ef:[FW,0],vt:[1.2,1.6],cv:[0,0],u0:[0,0],fx:[],sk:[3.5,4.5],skn:[0,0],ban:null,pl:[P0p,P1p],hero:[{x:0,y:FH/2,c:0},{x:0,y:FH/2,c:0}],sp:[sp0,sp1]};
  B.head=new Int32Array(B.gx*B.gy);B.nx=new Int32Array(N);
  B.cp=document.createElement('canvas');B.cp.width=Math.ceil(FW/2);B.cp.height=Math.ceil(FH/2);B.cpx=B.cp.getContext('2d');
- let i=0;const place=(t,side,front,dir,Rr,w,sp)=>{let k=0;const st=RACE[rc[side]].st;for(let ty=0;ty<3;ty++){const c=t[KS[ty]];B.cnt[side][ty]=c;const nn=Math.ceil(c/w);
-  for(let j=0;j<nn;j++,k++,i++){const wt=Math.floor(c/nn)+(j<c%nn?1:0),col=k/Rr|0,row=k%Rr;B.x[i]=front-dir*col*sp+rnd(-1.5,1.5);B.y[i]=FH/2+(row-(Rr-1)/2)*sp+rnd(-1.5,1.5);
-   B.ty[i]=ty;B.sd[i]=side;B.uh[i]=UT[ty].hp*st.hp;B.hp[i]=B.uh[i]*wt;B.wt[i]=wt;B.sz[i]=Math.min(G.divine?14:dvb?7:4.5,G.divine?Math.sqrt(wt)*.9:Math.sqrt(wt));B.al[i]=1;B.cd[i]=Math.random();B.fc[i]=dir;B.an[i]=Math.random()*6}}};
- place(A,0,f0,1,R0,w0,sp0);place(D,1,f1,-1,R1,w1,sp1);{let mx=1;for(let q=0;q<N;q++)if(B.sz[q]>mx)mx=B.sz[q];B.mxs=mx}
+ let i=0;const place=(t,side,front,dir,P,w,sp)=>{const st=RACE[rc[side]].st,cy=FH/2;
+  B.AX[side*3]=front;B.AX[side*3+1]=front-dir*(P.dI+40);B.AX[side*3+2]=front-dir*sp;
+  for(let ty=0;ty<3;ty++){const c=t[KS[ty]];B.cnt[side][ty]=c;const nn=Math.ceil(c/w),R=P.R[ty];
+   for(let j=0;j<nn;j++,i++){const wt=Math.floor(c/nn)+(j<c%nn?1:0);let col,row,yc;
+    if(ty<2){col=j/R|0;row=j%R;yc=cy}else{const half=j%2,jj=j>>1;col=jj/R|0;row=jj%R;const off=Math.max(P.R[0],P.R[1])*sp/2+40+R*sp/2;yc=cy+(half?off:-off)}
+    const yy=yc+(row-(R-1)/2)*sp;B.hb[i]=col*sp;B.hy[i]=yy;B.x[i]=B.AX[side*3+ty]-dir*col*sp+rnd(-1.5,1.5);B.y[i]=yy+rnd(-1.5,1.5);
+    B.ty[i]=ty;B.sd[i]=side;B.uh[i]=UT[ty].hp*st.hp;B.hp[i]=B.uh[i]*wt;B.wt[i]=wt;B.sz[i]=Math.min(G.divine?14:dvb?7:4.5,G.divine?Math.sqrt(wt)*.9:Math.sqrt(wt));B.al[i]=1;B.cd[i]=Math.random();B.fc[i]=dir;B.an[i]=Math.random()*6}}};
+ place(A,0,f0,1,P0p,w0,sp0);place(D,1,f1,-1,P1p,w1,sp1);{let mx=1;for(let q=0;q<N;q++)if(B.sz[q]>mx)mx=B.sz[q];B.mxs=mx}
+ B.u0=[P0p.n[0]+P0p.n[1]+P0p.n[2],P1p.n[0]+P1p.n[1]+P1p.n[2]];
  BC.z=Math.min(W/FW,(H-100)/FH);BC.x=FW/2;BC.y=FH/2;B.zf=BC.z;
  $('#top').style.display='none';$('#log').style.display='none';$('#bbar').style.display='flex';$('#binfo').style.display='block';B.spd=BSPD;setOrder(BAUTO?'charge':'hold');$('#bSpd').textContent='⏩ x'+B.spd;$('#bAuto').classList.toggle('on',BAUTO);SFX.horn();
  if(w0>1||w1>1)toast(`⚔ Quân quá đông: mỗi lính khổng lồ = nhiều lính (ta ×${w0}, địch ×${w1}) — số quân vẫn tính đủ`,'#ffd77a',0)}
@@ -23,28 +37,53 @@ function gnear(px,py,s,r){const b=B,gx=b.gx,gy=b.gy,ci=px/20|0,cj=py/20|0;let be
 function samp(i){const L=B.lst[1-B.sd[i]];if(!L.length)return -1;let best=-1,bd=1e12;for(let k=0;k<10;k++){const u=L[Math.random()*L.length|0];if(!B.al[u])continue;const dd=(B.x[u]-B.x[i])**2+(B.y[u]-B.y[i])**2;if(dd<bd){bd=dd;best=u}}return best}
 function hitU(t,dmg){const b=B;if(b.wall&&b.wall.hp>0&&b.sd[t]==1)dmg*=.6;b.hp[t]-=dmg*rnd(.8,1.2);b.hc++;
  if(b.hp[t]<=0&&b.al[t]){b.al[t]=0;const z=b.sz[t];b.cpx.fillStyle=b.sd[t]?'rgba(90,30,30,.55)':'rgba(60,40,30,.55)';b.cpx.fillRect(b.x[t]/2-1.2*z,b.y[t]/2-.5*z,2.4*z,1.1*z)}}
-function tickB(dt){const b=B,N=b.N,{x,y,hp,uh,sz,cd,ty,sd,al,tg,fc,an,head,nx}=b,gx=b.gx;b.t+=dt;b.tick++;
+const SKN=[['⚡ Thiên Lôi Giáng Thế','⚡'],['🗡 Vạn Kiếm Quy Tông','🗡'],['🔥 Liệt Hỏa Phần Thiên','🔥'],['❄ Băng Phong Vạn Lý','❄']],SKM=[['🔥 Hỏa Tiễn Liên Châu','🔥'],['🪨 Lăn Đá Phá Trận','🪨']];
+function skill(s){const b=B,L=b.lst[1-s];if(L.length<2)return;let c=-1,bn=-1;for(let k=0;k<8;k++){const u=L[Math.random()*L.length|0];if(!b.al[u])continue;let n=0;for(let q=0;q<10;q++){const v=L[Math.random()*L.length|0];if(b.al[v]&&(b.x[v]-b.x[u])**2+(b.y[v]-b.y[u])**2<9e3)n++}if(n>bn){bn=n;c=u}}if(c<0)return;
+ const big=b.dvb,lst=big?SKN:SKM,k=b.skn[s]++%lst.length,cx=b.x[c],cy=b.y[c],R=(big?95:70)+8*b.mxs,f=big?(G.tang||G.xian?.3:.24):.12;
+ for(const u of L){if(!b.al[u])continue;const dd=(b.x[u]-cx)**2+(b.y[u]-cy)**2;if(dd<R*R)hitU(u,b.hp[u]*f*(1-.5*Math.sqrt(dd)/R)+b.uh[u])}
+ b.fx.push({k:big?k:k+10,x:cx,y:cy,R,t:0,d:1.15,s,hx:b.hero[s].x,hy:b.hero[s].y,r:Array.from({length:18},Math.random)});b.hero[s].c=.8;b.ban={t:lst[k][0],s,a:2.2};if(typeof SFX!='undefined'&&SFX.horn&&s==0&&b.spd<4)SFX.clash()}
+function tickB(dt){const b=B,N=b.N,{x,y,hp,uh,sz,cd,ty,sd,al,tg,fc,an,head,nx,hb,hy,AX}=b,gx=b.gx;b.t+=dt;b.tick++;
  head.fill(-1);const ac=[[0,0,0],[0,0,0]];
  for(let i=0;i<N;i++){if(!al[i])continue;const c=(y[i]/20|0)*gx+(x[i]/20|0);nx[i]=head[c];head[c]=i;ac[sd[i]][ty[i]]+=Math.ceil(hp[i]/uh[i])}
  b.ac=ac;const a0=ac[0][0]+ac[0][1]+ac[0][2],a1=ac[1][0]+ac[1][1]+ac[1][2];
  if(!a0||!a1||b.t>900){endBattle(a0>0&&(!a1||a0>a1*(b.s?1.5:1)),0);return}
  if(b.tick%10==1){b.lst=[[],[]];for(let i=0;i<N;i++)if(al[i])b.lst[sd[i]].push(i)}
  const wu=b.wall&&b.wall.hp>0,wx=wu?b.wall.x:0,ST=[RACE[b.rc[0]].st,RACE[b.rc[1]].st];
- for(let i=0;i<N;i++){if(!al[i])continue;const s=sd[i],U=UT[ty[i]],st=ST[s],na=Math.ceil(hp[i]/uh[i]);cd[i]-=dt;
-  if((b.tick+i)%6==0){const n=gnear(x[i],y[i],s,2);if(n>=0)tg[i]=n;else if(tg[i]<0||!al[tg[i]]||(b.tick+i)%30==0)tg[i]=samp(i)}
-  let t=tg[i];if(t>=0&&!al[t])t=tg[i]=samp(i);if(t<0)continue;
-  const dx=x[t]-x[i],dy=y[t]-y[i],d=Math.hypot(dx,dy)||1,rg=U.rng*st.rng;fc[i]=dx>0?1:-1;
-  const hold=s==0&&b.order=='hold'&&d>(ty[i]==1?rg:150);let mv=0;
-  if(ty[i]==1){if(d<=rg){if(cd[i]<=0&&b.ar.length<8000){b.sc++;b.ar.push(x[i],y[i]-8*sz[i],x[t]+rnd(-10,10),y[t]+rnd(-7,7),0,.3+d/450,s,U.atk*st.atk*na);cd[i]=U.cd*rnd(.8,1.3)}}else if(!hold)mv=1}
-  else if(d<=U.rng+3*(sz[i]+sz[t])+(wu?9:0)){if(cd[i]<=0){hitU(t,U.atk*st.atk*na);cd[i]=U.cd*rnd(.8,1.2)}}
-  else if(wu&&s==0&&x[i]>=wx-11-3*sz[i]&&x[t]>wx){if(cd[i]<=0){b.wall.hp-=U.atk*na;cd[i]=U.cd}}
-  else if(!hold)mv=1;
-  if(mv){const m=U.sp*st.sp*dt;x[i]+=dx/d*m;y[i]+=dy/d*m;an[i]+=dt*9/Math.sqrt(sz[i])}}
+ if(b.tick%5==1){let m0=b.FW,m1=0;for(let i=0;i<N;i++){if(!al[i]||ty[i]==2)continue;if(sd[i]==1){if(x[i]<m0)m0=x[i]}else if(x[i]>m1)m1=x[i]}b.ef=[m0,m1]}
+ // mốc các khối
+ for(let s=0;s<2;s++){const dir=s?-1:1,st=ST[s],adv=s==0?b.order=='charge':!(b.wall&&wu),ef=b.ef[s],P=b.pl[s];
+  const vI=UT[0].sp*st.sp*.75*dt,gI=(ef-AX[s*3])*dir;
+  if(adv){if(gI>26)AX[s*3]+=dir*Math.min(gI-26,vI);else AX[s*3]+=dir*vI*.2}
+  if(s==0&&b.wall&&wu)AX[0]=Math.min(AX[0],wx-12);
+  const rgA=UT[1].rng*st.rng,wantA=s==0?Math.min(AX[0]-P.dI-40,ef-rgA*.8):Math.max(AX[3]+P.dI+40,ef+rgA*.8),dA=wantA-AX[s*3+1];
+  if(adv||(dA*dir<0))AX[s*3+1]+=Math.sign(dA)*Math.min(Math.abs(dA),UT[1].sp*st.sp*.8*dt);
+  if(b.wall&&s==1)AX[4]=Math.max(AX[4],wx+14);
+  if(adv&&!b.cv[s]&&b.t>1.2){AX[s*3+2]+=dir*UT[2].sp*st.sp*.85*dt;if((AX[s*3+2]-ef)*dir>-10)b.cv[s]=1}
+  const H=b.hero[s];H.x=AX[s*3+1]-dir*(P.dA+70);if(H.c>0)H.c-=dt;
+  b.sk[s]-=dt;if(b.sk[s]<=0){b.sk[s]=(b.dvb?6.5:9)*rnd(.85,1.15);skill(s)}
+  b.vt[s]-=dt}
+ const vol=[b.vt[0]<=0,b.vt[1]<=0];if(vol[0])b.vt[0]=2.1;if(vol[1])b.vt[1]=2.3;
+ const late=[a1<b.u0[1]*.12||b.t>75,a0<b.u0[0]*.12||b.t>75];
+ for(let i=0;i<N;i++){if(!al[i])continue;const s=sd[i],U=UT[ty[i]],st=ST[s],na=Math.ceil(hp[i]/uh[i]),dir=s?-1:1;cd[i]-=dt;
+  const free=late[s]||(ty[i]==2&&b.cv[s]);
+  if((b.tick+i)%6==0){if(ty[i]==1){const t2=tg[i]>=0&&al[tg[i]]&&(b.tick+i)%30?tg[i]:samp(i);tg[i]=t2>=0&&Math.hypot(x[t2]-x[i],y[t2]-y[i])<=U.rng*st.rng?t2:-1}
+   else{const n=gnear(x[i],y[i],s,free?3:2);if(n>=0)tg[i]=n;else tg[i]=free?((tg[i]<0||!al[tg[i]]||(b.tick+i)%30==0)?samp(i):tg[i]):-1}}
+  let t=tg[i];if(t>=0&&!al[t])t=tg[i]=-1;
+  if(ty[i]==1){if(t>=0&&vol[s]&&b.ar.length<8000){const d=Math.hypot(x[t]-x[i],y[t]-y[i]);b.sc++;b.ar.push(x[i],y[i]-8*sz[i],x[t]+rnd(-12,12),y[t]+rnd(-8,8),-rnd(0,.35),.35+d/430,s,U.atk*st.atk*na*1.9);fc[i]=x[t]>x[i]?1:-1}}
+  let mvx=0,mvy=0,sp=U.sp*st.sp;
+  if(t>=0&&ty[i]!=1){const dx=x[t]-x[i],dy=y[t]-y[i],d=Math.hypot(dx,dy)||1;fc[i]=dx>0?1:-1;
+   if(d<=U.rng+3*(sz[i]+sz[t])+(wu?9:0)){if(cd[i]<=0){hitU(t,U.atk*st.atk*na*(ty[i]==2&&free?1.25:1));cd[i]=U.cd*rnd(.8,1.2)}}
+   else if(wu&&s==0&&x[i]>=wx-11-3*sz[i]&&x[t]>wx){if(cd[i]<=0){b.wall.hp-=U.atk*na;cd[i]=U.cd}}
+   else{mvx=dx/d;mvy=dy/d}}
+  else if(!(free&&ty[i]!=1&&t<0)){const tx=AX[s*3+ty[i]]-dir*hb[i],tyy=hy[i],dx=tx-x[i],dy=tyy-y[i],d=Math.hypot(dx,dy);
+   if(d>2){const k=Math.min(1,d/(sp*dt+1e-3));mvx=dx/d*k;mvy=dy/d*k;if(d<14)sp*=.6;fc[i]=dir}}
+  if(mvx||mvy){const m=sp*dt;x[i]+=mvx*m;y[i]+=mvy*m;an[i]+=dt*9/Math.sqrt(sz[i])}}
  for(let i=0;i<N;i++){if(!al[i])continue;const ci=x[i]/20|0,cj=y[i]/20|0;
   for(let j=Math.max(0,cj-1);j<=Math.min(b.gy-1,cj+1);j++)for(let k=Math.max(0,ci-1);k<=Math.min(gx-1,ci+1);k++){let u=head[j*gx+k];
    while(u>=0){if(u>i&&al[u]){const ddx=x[u]-x[i],ddy=y[u]-y[i],q=ddx*ddx+ddy*ddy,rr=3*(sz[i]+sz[u]);if(q<rr*rr&&q>1e-4){const dd=Math.sqrt(q),p=(rr-dd)/2/dd*.8;x[i]-=ddx*p;y[i]-=ddy*p;x[u]+=ddx*p;y[u]+=ddy*p}}u=nx[u]}}}
  for(let i=0;i<N;i++){if(!al[i])continue;x[i]=cl(x[i],6,b.FW-6);y[i]=cl(y[i],14,b.FH-6);if(wu)x[i]=sd[i]==0?Math.min(x[i],wx-9-2*sz[i]):Math.max(x[i],wx+9+2*sz[i])}
- const A=b.ar;let w=0;for(let k=0;k<A.length;k+=8){A[k+4]+=dt;if(A[k+4]>=A[k+5]){const u=gnear(A[k+2],A[k+3],A[k+6],1);if(u>=0){const r=10+6*b.sz[u];if((b.x[u]-A[k+2])**2+(b.y[u]-A[k+3])**2<r*r)hitU(u,A[k+7])}}else{for(let q=0;q<8;q++)A[w+q]=A[k+q];w+=8}}A.length=w}
+ const Ar=b.ar;let w=0;for(let k=0;k<Ar.length;k+=8){Ar[k+4]+=dt;if(Ar[k+4]>=Ar[k+5]){const u=gnear(Ar[k+2],Ar[k+3],Ar[k+6],1);if(u>=0){const r=10+6*b.sz[u];if((b.x[u]-Ar[k+2])**2+(b.y[u]-Ar[k+3])**2<r*r)hitU(u,Ar[k+7])}}else{for(let q=0;q<8;q++)Ar[w+q]=Ar[k+q];w+=8}}Ar.length=w;
+ for(let k=b.fx.length-1;k>=0;k--){b.fx[k].t+=dt;if(b.fx[k].t>b.fx[k].d)b.fx.splice(k,1)}if(b.ban&&(b.ban.a-=dt)<=0)b.ban=null}
 function upBattle(dt){if(!B||B.done)return;B.acc+=dt;let n=0;while(B&&!B.done&&B.acc>=.05&&n<5){B.acc-=.05;tickB(.05);n++}if(B&&n==5)B.acc=0;
  if(!B)return;B.snd-=dt;if(B.snd<=0){B.snd=.14;if(B.hc)SFX.clash();if(B.sc&&Math.random()<.6)SFX.arrow();B.hc=B.sc=0}B.dr-=dt;if(B.dr<=0){B.dr=.85;SFX.drum()}
  const ac=B.ac,s=a=>a[0]+a[1]+a[2];
@@ -123,10 +162,12 @@ function drawBattle(t){const b=B,z=BC.z;X.setTransform(DPR,0,0,DPR,0,0);X.fillSt
    P((i,px,py,k,v,f)=>{const hy=HY(i,py,k,v);X.moveTo(px-f*3*k,hy-5*k);X.lineTo(px+f*6*k,hy-7*k)});X.strokeStyle=rc==11?'#d06cff':rc==10?'#ffd23a':'#7fe3ff';X.lineWidth=1.3*LS;X.stroke()}
   // dải màu phe trên đầu
   P((i,px,py,k,v)=>{const hy=(ty[i]==2?py-5*k:py)-9.2*v;X.rect(px-1.9*k,hy-.2*k,3.8*k,.9*k)});X.fillStyle=col;X.fill()}
+ for(let s2=0;s2<2;s2++)bHero(s2,t,z);bFx(t,z);
  const A=b.ar;X.beginPath();for(let k=0;k<A.length;k+=8){
-const p=A[k+4]/A[k+5],hh=Math.min(70,A[k+5]*55),px=A[k]+(A[k+2]-A[k])*p,py=A[k+1]+(A[k+3]-A[k+1])*p-Math.sin(p*Math.PI)*hh;
+const p=A[k+4]/A[k+5];if(p<0)continue;const hh=Math.min(70,A[k+5]*55),px=A[k]+(A[k+2]-A[k])*p,py=A[k+1]+(A[k+3]-A[k+1])*p-Math.sin(p*Math.PI)*hh;
   if(px<vx0||px>vx1||py<vy0||py>vy1)continue;const dir=A[k+2]>A[k]?1:-1,sl=Math.cos(p*Math.PI)*hh/40;X.moveTo(px,py);X.lineTo(px-dir*6,py+sl*6)}
- X.strokeStyle='rgba(245,235,210,.85)';X.lineWidth=lo?1/z:1;X.stroke();X.setTransform(DPR,0,0,DPR,0,0)}
+ X.strokeStyle='rgba(245,235,210,.85)';X.lineWidth=lo?1/z:1;X.stroke();X.setTransform(DPR,0,0,DPR,0,0);
+ if(b.ban){const a=Math.max(0,Math.min(1,b.ban.a*2,(2.2-b.ban.a)*4)),fs=SMALL()?17:24;X.globalAlpha=a;X.textAlign='center';X.font=`900 ${fs}px system-ui,sans-serif`;const ty=58;X.lineWidth=5;X.strokeStyle='rgba(0,0,0,.75)';X.strokeText(b.ban.t,W/2,ty);const g=X.createLinearGradient(0,ty-fs,0,ty);g.addColorStop(0,'#fff');g.addColorStop(1,b.ban.s?'#ff8a6a':'#7fd0ff');X.fillStyle=g;X.fillText(b.ban.t,W/2,ty);X.globalAlpha=1}}
 
 /* ================= VẼ BẢN ĐỒ ================= */
 function soldier(x,y,k,c,f,t,rc=0){const b=Math.abs(Math.sin(t*10))*1.5;X.fillStyle='rgba(0,0,0,.28)';E(X,x+1,y+1,k=='cav'?12:6,3);let by=y-b;
@@ -176,4 +217,4 @@ function keep(s,c,t){const r=s.race,fl=Math.sin(t*6+s.id)*.5+.5;
   X.fillStyle=`rgba(255,255,255,${.55+fl*.25})`;E(X,-22,-8,14,4);E(X,20,-14,12,3.5);E(X,0,-30,10,3);X.strokeStyle=r==11?'#d06cff':r==10?'#ffd23a':'#7fe3ff';X.lineWidth=1.5;X.beginPath();X.moveTo(-26,-60-fl*3);X.lineTo(-12,-64-fl*3);X.stroke();flag(c,t,s,-72);return}
  if(r==8){for(let i=0;i<3;i++){const w=30-i*8,y0=-i*14;X.fillStyle='#5a2a1a';X.fillRect(-w*.6,y0-12,w*1.2,12);X.fillStyle=i==0?c:'#b03020';X.beginPath();X.moveTo(-w-6,y0-12);X.quadraticCurveTo(0,y0-20,w+6,y0-12);X.lineTo(w*.6,y0-16);X.lineTo(-w*.6,y0-16);X.fill()}
   X.fillStyle='#ffd23a';TRI(X,-3,-44,3,-44,0,-56);X.fillStyle=`rgba(255,80,40,${.6+fl*.4})`;CI(X,-22,-8,2.5);CI(X,22,-8,2.5);X.fillStyle='#3a8a3a';for(const bx of[-34,-30,32,36]){X.fillRect(bx,-26,2,26)}flag(c,t,s,-74);return}}
-const SPC=new Map();function SPR(key,w,h,ox,oy,fn){let cv=SPC.get(key);if(cv)return cv;cv=document.createElement('canvas');const R2=2;cv.width=w*R2;cv.height=h*R2;const g=cv.getContext('2d');const ox0=X;X=g;g.setTransform(R2,0,0,R2,ox*R2,oy*R2);try{fn()}finally{X=ox0}SPC.set(key,cv);if(SPC.size>400)SPC.delete(SPC.keys().next().value);return cv}
+const SPC=new Map();function SPR(key,w,h,ox,oy,fn){let cv=SPC.get(key);if(cv)return cv;if(mode=='map'&&FBUSY())return EMC;cv=document.createElement('canvas');const R2=2;cv.width=w*R2;cv.height=h*R2;const g=cv.getContext('2d');const ox0=X;X=g;g.setTransform(R2,0,0,R2,ox*R2,oy*R2);try{fn()}finally{X=ox0}SPC.set(key,cv);if(SPC.size>400)SPC.delete(SPC.keys().next().value);return cv}
