@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: "17 23 * * *"   # 06:17 giờ VN
     - cron: "17 5 * * *"    # 12:17 giờ VN
+    - cron: "37 1,8,12 * * *"   # QL1 3/12: 08:37, 15:37, 19:37 VN du phong
+  workflow_run:
+    workflows: ["Cap nhat tin va lich su kien"]
+    types: [completed]
   workflow_dispatch:
 permissions:
   contents: write

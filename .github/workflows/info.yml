@@ -4,6 +4,10 @@ on:
     - cron: "47 0,4,9,13 * * 1-5"
     - cron: "47 2 * * 6"
     - cron: "23 19 * * 3"
+    - cron: "13 2,6,11 * * 1-5"   # QL1 3/12: GitHub hay bo lich, them luot du phong
+  workflow_run:   # QL1 3/12: chay theo sau cac lich du lieu (it bi bo hon)
+    workflows: ["Cap nhat du lieu bieu do", "Cap nhat danh gia BCTC va vi mo"]
+    types: [completed]
   workflow_dispatch:
 permissions:
   contents: write
