@@ -44,6 +44,8 @@ var TKACCT = (function () {
   function writeProf() { return fsReq('PATCH', '/tkm_players/' + user.uid, { fields: { j: { stringValue: JSON.stringify(prof) }, t: { integerValue: String(Date.now()) } } }).catch(function () { }); }
   function snapshot() { var o = {}; KEYS.forEach(function (k) { var v = ls(k); if (v != null) o[k] = v; }); return JSON.stringify(o); }
   /* 30/11: Bảo Khố dùng chung cả tài khoản (lưu ở prof.bank, không theo nhân vật); lần đầu gộp bảo khố cũ của mọi nhân vật */
+  /* 3/12: Thương Thành (ngọc, VIP, mã quà, thẻ) theo TÀI KHOẢN, lưu đám mây — trước chỉ nằm trong máy, đổi máy là mất */
+  function acctShop() { try { if (prof && prof.shop != null) ls('tkm_shop', prof.shop); } catch (e) { } }
   function acctBank() { try { if (!prof) return; if (prof.bank == null) { var st = 0, its = [];(prof.chars || []).forEach(function (c) { if (!c || !c.save) return; try { var b = JSON.parse(JSON.parse(c.save).tkm_bank || 'null'); if (b) { st += +b.stone || 0; (b.items || []).forEach(function (x) { if (x) its.push(x) }) } } catch (e) { } }); prof.bank = JSON.stringify({ stone: st, items: its, bal: 1 }) } ls('tkm_bank', prof.bank) } catch (e) { } }
   function restore(save) { KEYS.forEach(function (k) { ls(k, null); }); if (!save) return; try { var o = JSON.parse(save); Object.keys(o).forEach(function (k) { if (KEYS.indexOf(k) >= 0) ls(k, o[k]); }); } catch (e) { } }
   /* 26/11: đổi/tạo nhân vật — trang cũ lúc đóng vẫn ghi dữ liệu nhân vật cũ vào máy, nên phải nạp lại dữ liệu đúng nhân vật NGAY khi trang mới mở, trước khi game đọc (trước đây tạo mới bị lẫn dữ liệu nhân vật cũ rồi ghi đè lên) */
@@ -52,7 +54,7 @@ var TKACCT = (function () {
   function save(force) {
     if (!user || !prof || slot < 0 || denied) return Promise.resolve();
     var now = Date.now(); if (!force && now - lastSave < 20000) return Promise.resolve(); lastSave = now;
-    var g = window.TKGAME || {}; prof.chars[slot] = { name: g.name ? g.name() : 'Đại hiệp', lv: g.lv ? g.lv() : '', save: snapshot(), updated: now }; { var bk = ls('tkm_bank'); if (bk != null) prof.bank = bk; } prof.updated = now;
+    var g = window.TKGAME || {}; prof.chars[slot] = { name: g.name ? g.name() : 'Đại hiệp', lv: g.lv ? g.lv() : '', save: snapshot(), updated: now }; { var bk = ls('tkm_bank'); if (bk != null) prof.bank = bk; } { var sh = ls('tkm_shop'); if (sh != null) prof.shop = sh; } prof.updated = now;
     return writeProf();
   }
   // ---------- trực tuyến: vị trí + chat thế giới (thăm dò định kỳ) ----------
@@ -136,10 +138,10 @@ var TKACCT = (function () {
     var b = show(h);
     b.querySelectorAll('.ch').forEach(function (el) { el.onclick = function (ev) { if (ev.target.dataset.del) return; pick(+el.dataset.i); }; });
     b.querySelectorAll('[data-del]').forEach(function (el) { el.onclick = function () { var i = +el.dataset.del; if (!confirm('Xóa vĩnh viễn nhân vật "' + (cs[i].name || '') + '"?')) return; cs[i] = null; while (cs.length && !cs[cs.length - 1]) cs.pop(); writeProf(); charView(); }; });
-    var nb = b.querySelector('#anew'); if (nb) nb.onclick = function () { var i = cs.findIndex(function (c) { return !c; }); if (i < 0) i = cs.length; ss('tkm_slot', user.uid + ':' + i); ss('tkm_new', '1'); ss('tkm_auto', '1'); ss('tkm_pend', 'wipe'); restore(null); acctBank(); location.reload(); };
+    var nb = b.querySelector('#anew'); if (nb) nb.onclick = function () { var i = cs.findIndex(function (c) { return !c; }); if (i < 0) i = cs.length; ss('tkm_slot', user.uid + ':' + i); ss('tkm_new', '1'); ss('tkm_auto', '1'); ss('tkm_pend', 'wipe'); restore(null); acctBank(); acctShop(); location.reload(); };
     b.querySelector('#aout').onclick = function () { ls('tkm_auth', null); user = null; prof = null; tok = null; ss('tkm_slot', null); loginView(); };
   }
-  function pick(i) { ss('tkm_slot', user.uid + ':' + i); ss('tkm_new', null); ss('tkm_auto', '1'); ss('tkm_pend', 'L' + (prof.chars[i].save || '')); restore(prof.chars[i].save); acctBank(); location.reload(); }
+  function pick(i) { ss('tkm_slot', user.uid + ':' + i); ss('tkm_new', null); ss('tkm_auto', '1'); ss('tkm_pend', 'L' + (prof.chars[i].save || '')); restore(prof.chars[i].save); acctBank(); acctShop(); location.reload(); }
   function resume() { var a; try { a = JSON.parse(ls('tkm_auth') || 'null'); } catch (e) { } if (!a) return Promise.reject(err('NO_SESSION')); user = { uid: a.u, email: a.e }; return token(); }
   function boot() {
     if (/noacct/.test(location.search) || window.__ONCG || /crazygames/.test(location.hostname)) return; /* 1/12: trên CrazyGames không dùng đăng nhập riêng (CrazyGames cấm đăng nhập ngoài) — chơi lưu trên máy */
