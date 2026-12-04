@@ -1708,7 +1708,28 @@
 ],
 [
 "p",
-"Có 100 triệu, vay thêm 100 triệu để mua 200 triệu cổ phiếu. Giả định lãi vay 12%/năm, giữ 3 tháng thì lãi vay khoảng 100 × 12% × 3/12 = 3 triệu. Nếu cổ phiếu tăng 20%, bạn lãi 40 triệu trừ 3 triệu lãi vay còn 37 triệu, tức 37% vốn. Nếu cổ phiếu giảm 20%, bạn lỗ 40 triệu cộng 3 triệu lãi vay, mất 43% vốn. Cùng một biến động giá, phần lỗ đau hơn vì lãi vay luôn phải trả."
+"Có 100 triệu, vay thêm 100 triệu để mua 200 triệu cổ phiếu. Giả định lãi vay 12%/năm, giữ 3 tháng thì lãi vay khoảng 100 × 12% × 3/12 = 3 triệu."
+],
+[
+"table",
+[
+[
+"Cổ phiếu",
+"Lãi/lỗ trên<br>100 triệu vốn"
+],
+[
+"Tăng 20%",
+"+40 − 3 = +37 triệu<br>(+37%)"
+],
+[
+"Giảm 20%",
+"−40 − 3 = −43 triệu<br>(−43%)"
+]
+]
+],
+[
+"p",
+"Cùng một biến động giá, phần lỗ đau hơn vì lãi vay luôn phải trả."
 ],
 [
 "h2",
@@ -1716,7 +1737,11 @@
 ],
 [
 "p",
-"Khi giá giảm làm tỷ lệ tài sản đảm bảo xuống dưới mức duy trì, công ty chứng khoán yêu cầu nộp thêm tiền hoặc bán bớt (<a href='/f0/call-margin-la-gi.html'>call margin</a>). Không bổ sung kịp, cổ phiếu bị bán ra (<a href='/f0/ban-giai-chap-la-gi.html'>bán giải chấp</a>), thường ở giá rất xấu. Khi nhiều tài khoản cùng bị giải chấp một mã, áp lực bán dồn dập có thể tạo chuỗi giảm sàn, và người vay mất phần lớn vốn chỉ trong vài phiên."
+"Khi giá giảm làm tỷ lệ tài sản đảm bảo xuống dưới mức duy trì, công ty chứng khoán yêu cầu nộp thêm tiền hoặc bán bớt (<a href='/f0/call-margin-la-gi.html'>call margin</a>). Không bổ sung kịp, cổ phiếu bị bán ra (<a href='/f0/ban-giai-chap-la-gi.html'>bán giải chấp</a>), thường ở giá rất xấu."
+],
+[
+"p",
+"Khi nhiều tài khoản cùng bị giải chấp một mã, áp lực bán dồn dập có thể tạo chuỗi giảm sàn, và người vay mất phần lớn vốn chỉ trong vài phiên."
 ],
 [
 "h2",
@@ -1730,6 +1755,10 @@
 "Lãi vay chạy mỗi ngày kể cả khi cổ phiếu đi ngang, tạo áp lực phải giao dịch liên tục.",
 "Tâm lý bị kéo căng: lo bị gọi ký quỹ khiến quyết định dễ sai."
 ]
+],
+[
+"p",
+"Dư nợ margin cuối quý III/2026 lập kỷ lục hơn 457.500 tỷ. Bảng tra vay bao nhiêu thì giảm bao nhiêu bị gọi nộp tiền ở bài <a href=\"/f0/du-no-margin-ky-luc.html\">margin kỷ lục 457.500 tỷ</a>."
 ],
 [
 "h2",
@@ -1765,13 +1794,15 @@
 ]
 ],
 "rel": [
+"du-no-margin-ky-luc",
 "cat-lo-la-gi",
 "dau-tu-chung-khoan-voi-10-trieu",
 "sai-lam-cua-f0",
 "rui-ro-thanh-khoan-co-phieu",
 "quan-tri-rui-ro-khi-thi-truong-giam-manh"
 ],
-"add": []
+"add": [],
+"mod": "2026-12-04"
 },
 {
 "slug": "t-2-la-gi",
@@ -9619,6 +9650,10 @@
 ]
 ],
 [
+"p",
+"Ví dụ có số phiên 26/11/2026 (VN-Index −57,77 điểm) ở bài <a href=\"/f0/du-no-margin-ky-luc.html\">margin kỷ lục: giảm bao nhiêu thì bị gọi nộp tiền</a>."
+],
+[
 "h2",
 "3. Cách tránh bị call margin"
 ],
@@ -9648,11 +9683,13 @@
 ]
 ],
 "rel": [
+"du-no-margin-ky-luc",
 "margin-la-gi",
 "lai-suat-margin",
 "margin-va-tien-mat-khi-tich-san",
 "cat-lo-la-gi"
-]
+],
+"mod": "2026-12-04"
 },
 {
 "slug": "chung-quyen-la-gi",
@@ -14420,6 +14457,10 @@
 ]
 ],
 [
+"p",
+"Vàng rơi gần 30% từ đỉnh, giá rao nhà đất giảm 15% mà CPI vẫn tăng: em giải thích bằng cuốn sổ chi tiêu ở bài <a href=\"/f0/vang-nha-giam-sao-chi-tieu-van-tang.html\">vàng, nhà giảm mà chi tiêu vẫn tăng</a>."
+],
+[
 "h2",
 "3. Nhóm có thể ít bị ảnh hưởng hoặc hưởng lợi"
 ],
@@ -14463,13 +14504,14 @@
 ]
 ],
 "rel": [
+"vang-nha-giam-sao-chi-tieu-van-tang",
 "lai-suat-thuc-la-gi",
 "lai-suat-tang-anh-huong-chung-khoan",
 "fed-tang-giam-lai-suat-tac-dong",
 "ty-gia-tang-anh-huong-co-phieu",
 "co-phieu-phong-thu-la-gi"
 ],
-"mod": "2026-11-16"
+"mod": "2026-12-04"
 },
 {
 "slug": "khi-nao-ban-co-phieu-tich-san",
@@ -28695,6 +28737,10 @@
 ]
 ],
 [
+"p",
+"Một tập đoàn đầu tư lớn của Mỹ đang giữ 356,9 tỷ USD tiền mặt, còn ở Việt Nam chỉ 59% người được hỏi đủ 3 tháng chi tiêu. Vì sao, ở bài <a href=\"/f0/giu-tien-mat-bao-nhieu.html\">nhà mình nên giữ tiền mặt bao nhiêu</a>."
+],
+[
 "h2",
 "Checklist 10 phút"
 ],
@@ -28739,15 +28785,14 @@
 ]
 ],
 "rel": [
+"giu-tien-mat-bao-nhieu",
 "giau-nha-dat-thieu-tien-mat",
 "el-nino-2027-mua-kho-thieu-dien-han-man",
 "doanh-nghiep-rut-lui-khoi-thi-truong-la-gi",
 "mua-vang-dinh-lo-bao-nhieu",
-"rui-ro-khi-tich-san",
-"quan-tri-von-la-gi",
-"margin-va-tien-mat-khi-tich-san"
+"rui-ro-khi-tich-san"
 ],
-"mod": "2026-12-01"
+"mod": "2026-12-04"
 },
 {
 "slug": "rui-ro-he-thong-va-phi-he-thong",
@@ -37548,8 +37593,10 @@
 "<b>Lương thực tế</b> là lương sau khi trừ phần giá tăng, đo xem cùng số tiền đó mua được nhiều hơn hay ít hơn năm ngoái. Công thức đúng là chia, không phải trừ:"
 ],
 [
-"p",
+"ul",
+[
 "<b>Tăng thực = (1 + tăng lương danh nghĩa) ÷ (1 + lạm phát) − 1</b><br>= 1,0985 ÷ 1,0508 − 1 ≈ <b>+4,5%</b>"
+]
 ],
 [
 "p",
@@ -37682,8 +37729,11 @@
 "GDP danh nghĩa tăng 12,9% trong khi thu nhập lao động tăng 9,85%. Phần chênh nằm ở lợi nhuận doanh nghiệp, thuế và tài sản (đất, cổ phiếu, tiền gửi). Người chỉ sống bằng lương nhận phần tăng trưởng qua tiền công; người sở hữu một phần doanh nghiệp nhận thêm qua lợi nhuận."
 ],
 [
-"p",
-"Còn tiền để dành thì sao? Lãi tiết kiệm 12 tháng của nhóm ngân hàng thương mại Nhà nước khoảng <b>5,4%/năm</b>, CPI 5,09%: lãi thật chỉ khoảng 0,3%. Gửi tiết kiệm giữ được giá trị, nhưng gần như không lớn thêm. Ai muốn xem góp đều cổ phiếu ngân hàng qua nhiều năm khác gửi tiết kiệm ra sao có thể tham khảo <a href=\"/bao-cao-2026.html#tichsan\">bảng tích sản cổ phiếu ngân hàng 2018–2026</a>."
+"ul",
+[
+"Còn tiền để dành: lãi tiết kiệm 12 tháng nhóm ngân hàng thương mại Nhà nước khoảng <b>5,4%/năm</b>, CPI 5,09%, lãi thật chỉ khoảng 0,3%. Gửi tiết kiệm giữ được giá trị, nhưng gần như không lớn thêm.",
+"Muốn xem góp đều cổ phiếu ngân hàng qua nhiều năm khác gửi tiết kiệm ra sao: <a href=\"/bao-cao-2026.html#tichsan\">bảng tích sản cổ phiếu ngân hàng 2018–2026</a>."
+]
 ],
 [
 "p",
@@ -37700,6 +37750,10 @@
 "<b>Trừ thay vì chia</b>: lạm phát càng cao, phép trừ càng lệch. Dùng công thức (1 + lương) ÷ (1 + lạm phát) − 1.",
 "<b>Dùng CPI chung cho nhà mình</b>: nhà chi nhiều cho xăng, nhà ở thì lạm phát riêng có thể 6–7%, cao hơn hẳn 5,09%."
 ]
+],
+[
+"p",
+"Thưởng Tết cũng chênh như lương: Tết 2027 ở Tây Ninh cao nhất 600 triệu, thấp nhất 100 nghìn. Số các tỉnh ở bài <a href=\"/f0/thuong-tet-2027.html\">thưởng Tết 2027</a>."
 ],
 [
 "h2",
@@ -37743,13 +37797,14 @@
 ]
 ],
 "rel": [
+"thuong-tet-2027",
 "cach-tinh-thue-thu-nhap-ca-nhan-2026",
 "lam-phat-va-chung-khoan",
 "viet-nam-dang-no-bao-nhieu",
 "tich-san-co-phieu-hay-gui-tiet-kiem",
-"lai-kep-trong-dau-tu",
-"tich-san-cho-nguoi-luong-10-trieu"
-]
+"lai-kep-trong-dau-tu"
+],
+"mod": "2026-12-04"
 },
 {
 "slug": "ty-le-tra-no-tren-thu-nhap-la-gi",
@@ -38257,6 +38312,10 @@
 ]
 ],
 [
+"p",
+"Từ 1/7/2027 đất bỏ hoang chịu thuế 0,2% mỗi năm. Em tính thử cho lô 1,5 tỷ vay 600 triệu ở bài <a href=\"/f0/thue-dat-bo-hoang-0-2-phan-tram.html\">thuế đất bỏ hoang 0,2%: đất để không tốn bao nhiêu</a>."
+],
+[
 "h2",
 "Ví dụ có số thật"
 ],
@@ -38276,15 +38335,14 @@
 ]
 ],
 "rel": [
+"thue-dat-bo-hoang-0-2-phan-tram",
 "dau-gia-dat-tien-dat-truoc-bo-coc",
 "apec-2027-phu-quoc-dat-co-sot-lai",
 "duong-sat-toc-do-cao-bac-nam-ai-tra-tien",
 "quy-du-phong-truoc-khi-dau-tu",
-"tinh-tien-tra-gop-vay-mua-nha",
-"bong-bong-tai-san-la-gi",
-"quan-tri-von-la-gi"
+"tinh-tien-tra-gop-vay-mua-nha"
 ],
-"mod": "2026-11-29"
+"mod": "2026-12-04"
 },
 {
 "slug": "ly-thuyet-tro-choi-la-gi",
@@ -44843,6 +44901,10 @@
 ]
 ],
 [
+"p",
+"Chiều ngược lại, 10 tháng 2026 Việt Nam nhập 212,46 tỷ USD từ Trung Quốc. Hàng gì, lợi hay hại ai: bài <a href=\"/f0/nhap-khau-tu-trung-quoc-2026.html\">nhập khẩu từ Trung Quốc 2026</a>."
+],
+[
 "h2",
 "Checklist cho nhà có người làm hàng xuất đi Mỹ"
 ],
@@ -44880,13 +44942,14 @@
 ]
 ],
 "rel": [
+"nhap-khau-tu-trung-quoc-2026",
 "thang-du-thuong-mai-viet-nam-my",
 "thue-doi-ung-la-gi",
 "xuat-khau-dien-tu-2026-bong-bong-ai",
 "ke-hoach-tai-chinh-gia-dinh-khi-co-bien",
-"quy-du-phong-truoc-khi-dau-tu",
-"ty-gia-trung-tam-la-gi"
-]
+"quy-du-phong-truoc-khi-dau-tu"
+],
+"mod": "2026-12-04"
 },
 {
 "slug": "de-danh-bao-nhieu-cho-tuoi-gia",
@@ -47108,6 +47171,1600 @@
 [
 "p",
 "<small>Nguồn: USGS Mineral Commodity Summaries 2024, 2025, 2026; The Investor 14/3/2025; Tuổi Trẻ 23/11/2026, CafeF 24/11/2026; VnEconomy 11/12/2025, LuatVietnam (Luật 147/2025/QH15); Kinh tế Chứng khoán 6/1/2026; Vietstock 8/10/2026; Người Quan Sát 29/1/2026; Mining.com 2025; IndustryWeek/Bloomberg 30/5/2019. Nhân vật Hùng và minh hoạ 100 triệu là giả định; tỷ lệ % em tự tính. Bài không khuyến nghị mua bán cổ phiếu nào.</small>"
+]
+]
+},
+{
+"slug": "thue-dat-bo-hoang-0-2-phan-tram",
+"kw": "thuế đất bỏ hoang 0,2%",
+"grp": 7,
+"date": "2026-12-04",
+"title": "Thuế đất bỏ hoang 0,2%: đất để không tốn bao nhiêu mỗi năm?",
+"desc": "Quý III/2026 phía Nam 8.350 nền rao, 116 nền bán được. Thuế đất bỏ hoang 0,2% từ 1/7/2027 tính thế nào, và vì sao lãi vay mới là khoản tốn tiền thật.",
+"faq": [
+[
+"Thuế đất bỏ hoang 0,2% áp dụng từ khi nào?",
+"Luật sửa đổi Luật Thuế sử dụng đất phi nông nghiệp thông qua ngày 20/11/2026, hiệu lực 1/1/2027; riêng thuế suất 0,2% với đất bỏ hoang, không đưa vào sử dụng hoặc chậm đưa vào sử dụng áp dụng từ 1/7/2027, không chia hạn mức."
+],
+[
+"Đất ở hộ gia đình để trống có bị tính là đất bỏ hoang không?",
+"Luật ghi việc xác định đất bỏ hoang theo pháp luật đất đai. Đến 4/12/2026 em chưa thấy văn bản nói đất ở của hộ gia đình để trống chắc chắn thuộc diện này; anh chị nên hỏi UBND phường, xã khi có hướng dẫn."
+],
+[
+"Bán đất đang lỗ có phải nộp thuế không?",
+"Có. Theo Luật Thuế thu nhập cá nhân 109/2025/QH15, chuyển nhượng bất động sản nộp 2% trên giá bán, không phải trên tiền lời; giá hợp đồng thấp hơn bảng giá đất thì tính theo bảng giá."
+]
+],
+"rel": [
+"vay-mua-dat-nen-rui-ro",
+"giau-nha-dat-thieu-tien-mat",
+"dau-gia-dat-tien-dat-truoc-bo-coc",
+"ty-le-tra-no-tren-thu-nhap-la-gi",
+"het-uu-dai-lai-suat-vay-mua-nha",
+"cach-tinh-thue-thu-nhap-ca-nhan-2026"
+],
+"body": [
+[
+"p",
+"Tấm biển \"chính chủ cần bán gấp\" cắm trên lô đất của anh Tâm đã 8 tháng mà chưa ai gọi. Tối thứ Sáu, anh đọc tin Quốc hội thông qua <b>thuế 0,2%</b> với đất bỏ hoang, và nghĩ ngay tới chuyện hạ giá thêm 100 triệu."
+],
+[
+"p",
+"Tâm là nhân vật giả định như trong video, số liệu có nguồn, phép tính em tự làm. Đọc xong, anh chị biết thuế mới bắt đầu khi nào, một lô đất để không tốn bao nhiêu mỗi năm, và khoản nào mới thật sự ăn vào bữa cơm."
+],
+[
+"ul",
+[
+"<b>Thuế sử dụng đất phi nông nghiệp:</b> thuế nộp hằng năm với đất ở và đất phi nông nghiệp khác.",
+"<b>Bảng giá đất:</b> giá nhà nước công bố cho từng con đường để tính thuế, thường thấp hơn giá mua bán ngoài chợ.",
+"<b>Đất bỏ hoang:</b> đất không đưa vào sử dụng hoặc chậm đưa vào sử dụng, xác định theo pháp luật đất đai."
+]
+],
+[
+"h2",
+"Đất nền đang khó bán tới mức nào?"
+],
+[
+"p",
+"Rất khó: cứ 100 nền chào bán thì chưa tới 2 nền có người mua. Theo DKRA (công ty nghiên cứu thị trường bất động sản) dẫn trên VnExpress 8/11/2026:"
+],
+[
+"table",
+[
+[
+"Quý III/2026 · phía Nam",
+"Số liệu"
+],
+[
+"Nền chào bán",
+"8.350 nền<br>(99 dự án)"
+],
+[
+"Nền bán được",
+"116 nền<br>(≈1,4%)"
+],
+[
+"Giao dịch đất nền<br>(Batdongsan)",
+"−81% so<br>quý trước"
+]
+]
+],
+[
+"p",
+"Một chủ đất ở vùng Long An cũ chịu lỗ 300 triệu với lô mua năm 2019 giá 1,3 tỷ mà vẫn chưa bán được. Chuyên gia về giá đất nói với Thanh Niên (29/11/2026) giá giao dịch thực tế đã giảm <b>25–27%</b>."
+],
+[
+"h2",
+"Thuế đất bỏ hoang 0,2% bắt đầu khi nào?"
+],
+[
+"p",
+"Từ ngày 1/7/2027, không phải ngay bây giờ. Các mốc anh chị cần nhớ:"
+],
+[
+"table",
+[
+[
+"Ngày",
+"Việc gì"
+],
+[
+"20/11/2026",
+"Quốc hội sửa 3 luật thuế<br>(475/477 tán thành)"
+],
+[
+"21/11/2026",
+"Thông qua Luật Đất đai<br>sửa đổi"
+],
+[
+"1/1/2027",
+"Luật thuế sửa đổi<br>có hiệu lực"
+],
+[
+"1/7/2027",
+"Đất bỏ hoang chịu 0,2%/năm;<br>Luật Đất đai mới hiệu lực"
+],
+[
+"1/1/2028",
+"Bảng giá đất mới<br>(ổn định 3 năm)"
+]
+]
+],
+[
+"p",
+"Thuế 0,2% tính trên cả mảnh đất, không chia phần trong hạn mức (diện tích được tính thuế thấp) với phần vượt hạn mức. Nhưng luật ghi việc xác định đất bỏ hoang làm theo pháp luật đất đai, và em <b>chưa thấy văn bản</b> nói đất ở hộ gia đình để trống chắc chắn thuộc diện này."
+],
+[
+"h2",
+"Lô đất 1,5 tỷ để không tốn bao nhiêu mỗi năm?"
+],
+[
+"p",
+"Khoảng 62 triệu, nhưng thuế chỉ chiếm 2 triệu trong đó. Lô đất của Tâm (giả định, em tự tính): mua năm 2021 giá 1,5 tỷ, vay 600 triệu; vợ anh, chị Hạnh, dạy tiểu học, lãi giả định 10%/năm, bảng giá giả định 10 triệu/m² × 100 m²."
+],
+[
+"table",
+[
+[
+"Khoản",
+"Mỗi năm"
+],
+[
+"Thuế 0,2% (nếu bị tính<br>là đất bỏ hoang)",
+"2 triệu"
+],
+[
+"Lãi khoản vay<br>600 triệu",
+"60 triệu"
+],
+[
+"Lãi 5 năm<br>(2021–2026)",
+"≈300 triệu<br>≈20 tháng lương<br>vợ (15 tr/tháng)"
+]
+]
+],
+[
+"p",
+"Tiền lãi gấp <b>30 lần</b> tiền thuế, và chạy đều 5 triệu mỗi tháng dù đất có ai hỏi hay không. Đó là lý do bài này đặt câu hỏi \"đất tốn bao nhiêu\" chứ không chỉ \"có bị đánh thuế không\"."
+],
+[
+"h2",
+"Bán đất đang lỗ có phải nộp thuế không?"
+],
+[
+"p",
+"Có: 2% trên giá bán, kể cả khi bán lỗ. Luật Thuế thu nhập cá nhân 109/2025/QH15 tính trên giá bán ghi trong hợp đồng, giá hợp đồng thấp hơn bảng giá đất thì lấy bảng giá."
+],
+[
+"ul",
+[
+"Tâm hạ giá bán còn 1,2 tỷ, thấp hơn giá mua 300 triệu.",
+"Thuế phải nộp vẫn khoảng <b>24 triệu</b> (1,2 tỷ × 2%).",
+"Hạ giá vì hoảng chưa chắc có người mua, khi cả thị trường đang chậm."
+]
+],
+[
+"h2",
+"Lần trước bảng giá đất đổi, chuyện gì đã xảy ra?"
+],
+[
+"p",
+"Người giữ đất phải tính lại chi phí, nhiều người rút hồ sơ. Cuối tháng 10/2024, TP.HCM áp dụng bảng giá đất mới (Tuổi Trẻ 22/10/2024, Thanh Niên 25/4/2025):"
+],
+[
+"table",
+[
+[
+"Chỉ số",
+"Trước → sau"
+],
+[
+"Giá cao nhất<br>trung tâm",
+"162 → 687 triệu/m²<br>(≈4,2 lần)"
+],
+[
+"Hồ sơ đổi đất vườn<br>lên đất ở, Củ Chi",
+"hơn 800, gần 400<br>hồ sơ rút"
+],
+[
+"Thửa 91 m²<br>tiền sử dụng đất",
+"91 triệu →<br>hơn 1,1 tỷ"
+]
+]
+],
+[
+"p",
+"Lần này giống ở chỗ bảng giá đất lại sắp đổi. Khác ở chỗ còn khoảng 7 tháng trước mốc thuế đất bỏ hoang và hơn một năm trước bảng giá mới, đủ thời gian để tính kỹ từng khoản trước khi quyết."
+],
+[
+"h2",
+"Phép thử 5 phút: mảnh đất đang ăn bao nhiêu?"
+],
+[
+"p",
+"Lấy tiền lãi vay mua đất cả năm, chia cho thu nhập cả năm của gia đình:"
+],
+[
+"table",
+[
+[
+"Kết quả",
+"Nghĩa là"
+],
+[
+"A. Không vay",
+"Đất chưa ăn vào<br>bữa cơm nhà mình"
+],
+[
+"B. Lãi dưới 30%<br>thu nhập",
+"Còn gánh được,<br>nên tính trả bớt gốc"
+],
+[
+"C. Lãi trên 30%<br>thu nhập",
+"Mảnh đất đang ăn<br>vào bữa cơm"
+]
+]
+],
+[
+"p",
+"Đây là mốc em tự đặt để soi, không phải lời khuyên chung. Nhà Tâm chọn trả bớt 100 triệu gốc (lãi giảm khoảng 10 triệu mỗi năm) và lên phường hỏi về đất bỏ hoang, được dặn chờ văn bản hướng dẫn."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Đọc tít \"đánh thuế đất bỏ hoang\"</b> rồi bán tháo, trong khi thuế mới bắt đầu 1/7/2027 và chưa rõ đất ở hộ gia đình có thuộc diện hay không.",
+"<b>Chỉ nhìn thuế, quên lãi vay:</b> 2 triệu thuế so với 60 triệu lãi mỗi năm trong ví dụ.",
+"<b>Quên 2% thuế khi bán</b>, kể cả khi bán lỗ."
+]
+],
+[
+"h2",
+"Checklist cho người đang giữ đất để không"
+],
+[
+"ol",
+[
+"Cộng tiền lãi vay mua đất 12 tháng qua.",
+"So với thu nhập cả năm theo phép thử A/B/C.",
+"Hỏi UBND phường, xã khi có hướng dẫn về đất bỏ hoang.",
+"Nếu bán, rao sát giá giao dịch thật và trừ trước 2% thuế.",
+"Theo dõi bảng giá đất mới từ 1/1/2028."
+]
+],
+[
+"p",
+"Lãi suất và tin vĩ mô cập nhật mỗi ngày ở <a href=\"/\">trang chủ</a>. Muốn tính mảnh đất nhà mình mỗi tháng tốn bao nhiêu, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: VnExpress 8/11/2026 (DKRA, Batdongsan); Đại biểu Nhân dân, Báo Lâm Đồng 20/11/2026; LuatVietnam, CafeF 21/11/2026; Thanh Niên 21/5/2026, 29/11/2026, 25/4/2025; Tuổi Trẻ 22/10/2024. Nhà Tâm, lãi suất và bảng giá trong ví dụ là giả định; phép tính em tự làm.</small>"
+]
+]
+},
+{
+"slug": "thuong-tet-2027",
+"kw": "thưởng Tết 2027",
+"grp": 7,
+"date": "2026-12-04",
+"title": "Thưởng Tết 2027: cao 600 triệu, thấp 100 nghìn, nhà mình ở đâu?",
+"desc": "Thưởng Tết Đinh Mùi 2027 Tây Ninh, Bắc Ninh, Cần Thơ: bình quân 8,9–10,4 triệu, chênh tới 6.000 lần. Thưởng có bắt buộc không, và cách chia tiền thưởng.",
+"faq": [
+[
+"Thưởng Tết 2027 bình quân bao nhiêu?",
+"Theo Sở Nội vụ dẫn trên Tiền Phong cuối tháng 11/2026: Tây Ninh dự kiến bình quân 10,43 triệu đồng/người, Bắc Ninh hơn 8,9 triệu, Cần Thơ gần 9,7 triệu. Đây là số dự kiến doanh nghiệp báo lên, chưa phải tiền đã trả."
+],
+[
+"Doanh nghiệp có bắt buộc thưởng Tết không?",
+"Không. Theo Điều 104 Bộ luật Lao động 2019, thưởng do người sử dụng lao động quyết định theo kết quả kinh doanh và mức độ hoàn thành công việc, trừ khi hợp đồng, thỏa ước hay quy chế đã cam kết. Quy chế thưởng phải công khai tại nơi làm việc."
+],
+[
+"Thưởng Tết bình quân có bằng một tháng lương không?",
+"Chưa tới. Tết Bính Ngọ 2026 thưởng bình quân cả nước 8,69 triệu đồng/người, trong khi lương bình quân 2025 là 9,76 triệu đồng/tháng, tức khoảng 0,9 tháng lương (Bộ Nội vụ, em tự chia)."
+]
+],
+"rel": [
+"quy-du-phong-truoc-khi-dau-tu",
+"luong-thuc-te-la-gi",
+"luong-cao-van-het-tien",
+"cach-tinh-thue-thu-nhap-ca-nhan-2026",
+"mua-truoc-tra-sau-va-vay-qua-ung-dung",
+"tich-san-cho-nguoi-luong-10-trieu"
+],
+"body": [
+[
+"p",
+"Tiền thưởng chưa về, vợ chồng anh Phúc đã chia xong <b>15 triệu</b> trên tờ giấy dán tủ lạnh: 5 triệu trả nợ thẻ, 4 triệu biếu bố mẹ, 4 triệu sắm Tết, 2 triệu gửi tiết kiệm. Rồi giám đốc công ty vợ nhắn: năm nay mỗi người một hộp quà và 1 triệu."
+],
+[
+"p",
+"Phúc là nhân vật giả định như trong video, số liệu có nguồn. Đọc xong, anh chị biết thưởng Tết 2027 các tỉnh đang ở đâu, vì sao con số bình quân dễ làm mình hiểu lầm, và có một phép thử 5 phút trước khi chia tiền thưởng."
+],
+[
+"h2",
+"Thưởng Tết 2027 các tỉnh bao nhiêu?"
+],
+[
+"p",
+"Bình quân khoảng 9–10 triệu một người, nhưng cao thấp chênh rất xa. Số dự kiến do Sở Nội vụ công bố cuối tháng 11/2026 (Tiền Phong):"
+],
+[
+"table",
+[
+[
+"Nơi · Tết",
+"Bình quân<br>(tr = triệu đ)",
+"Cao nhất<br>· thấp nhất"
+],
+[
+"Tây Ninh · 2027",
+"10,43 tr",
+"600 tr<br>· 100 nghìn"
+],
+[
+"Bắc Ninh · 2027",
+"hơn 8,9 tr",
+"hơn 564 tr<br>· 100 nghìn"
+],
+[
+"Cần Thơ · 2027",
+"gần 9,7 tr",
+"94,6 tr<br>· 500 nghìn"
+],
+[
+"TP.HCM · 2026",
+"≈12,02 tr",
+"1,841 tỷ<br>· ≈880 nghìn"
+]
+]
+],
+[
+"p",
+"Ở Tây Ninh, người cao nhất nhận gấp <b>6.000 lần</b> người thấp nhất, em tự chia. Số Tết 2027 của TP.HCM em chưa thấy công bố, nên dòng cuối là Tết Bính Ngọ 2026 (Tuổi Trẻ 26/12/2025)."
+],
+[
+"h2",
+"Vì sao con số bình quân dễ gây hiểu lầm?"
+],
+[
+"p",
+"Vì bình quân là cộng hết rồi chia đều, nên vài người thưởng rất cao kéo con số lên. Tết Bính Ngọ 2026, thưởng bình quân cả nước 8,69 triệu, còn lương bình quân 2025 là 9,76 triệu một tháng."
+],
+[
+"ul",
+[
+"Thưởng bình quân chỉ khoảng <b>0,9 tháng lương</b> (8,69 ÷ 9,76).",
+"\"Một tháng lương\" vì vậy là mức khá, không phải mức chắc chắn.",
+"Con số trên báo là của cả tỉnh, không phải của công ty anh chị."
+]
+],
+[
+"h2",
+"Doanh nghiệp FDI có luôn thưởng cao nhất?"
+],
+[
+"p",
+"Không hẳn: mức kỷ lục thường ở doanh nghiệp vốn nước ngoài (FDI), nhưng bình quân thì chưa chắc. Ở Cần Thơ, bình quân dự kiến theo loại doanh nghiệp (Tiền Phong 29/11/2026):"
+],
+[
+"table",
+[
+[
+"Loại doanh nghiệp",
+"Bình quân"
+],
+[
+"Nhà nước nắm<br>phần lớn vốn",
+"11,3 triệu"
+],
+[
+"Dân doanh",
+"10,47 triệu"
+],
+[
+"Vốn nước ngoài<br>(FDI)",
+"8,4 triệu"
+],
+[
+"TNHH MTV<br>100% vốn Nhà nước",
+"2 triệu"
+]
+]
+],
+[
+"h2",
+"Doanh nghiệp có bắt buộc thưởng Tết không?"
+],
+[
+"p",
+"Không bắt buộc, trừ khi hợp đồng, thỏa ước hay quy chế đã cam kết. Theo Điều 104 Bộ luật Lao động 2019, thưởng do người sử dụng lao động quyết định dựa trên kết quả kinh doanh (Báo Văn hóa 3/11/2026)."
+],
+[
+"p",
+"Phương án thưởng Tết thì phải thông báo công khai tại nơi làm việc. Nghĩa là tiền thưởng không tự động đến như tiền lương, và anh chị có quyền hỏi phòng nhân sự hoặc công đoàn trước khi chia."
+],
+[
+"h2",
+"Lần trước thưởng Tết mỏng là khi nào?"
+],
+[
+"p",
+"Tết Quý Mão 2023, sau một năm nhiều xưởng mất đơn hàng. Số liệu Bộ LĐTBXH (Tuổi Trẻ 21/1/2023) và VnExpress 15/1/2023:"
+],
+[
+"ul",
+[
+"Năm 2022: <b>637.491 lao động</b> bị ảnh hưởng vì 528 doanh nghiệp bị cắt đơn hàng.",
+"Có nơi chỉ thưởng 50.000 đồng một người (Thanh Hóa, Bắc Giang).",
+"Vậy mà bình quân cả nước vẫn tăng, lên 6,86 triệu."
+]
+],
+[
+"p",
+"Tết vừa rồi bình quân cao hơn năm ấy khoảng 1,8 triệu, em tự trừ. Bình quân tăng không có nghĩa là phong bì nhà mình tăng."
+],
+[
+"h2",
+"Phép thử 5 phút trước khi chia tiền thưởng"
+],
+[
+"p",
+"Cộng tiền thưởng đã được thông báo của cả nhà, so với tiền chi tiêu một tháng:"
+],
+[
+"table",
+[
+[
+"Kết quả",
+"Nghĩa là"
+],
+[
+"A. Từ 1 tháng chi tiêu<br>trở lên, đã có kế hoạch",
+"Yên tâm chia"
+],
+[
+"B. Dưới 1 tháng,<br>đã chia khoản cần nhất",
+"Đang giữ được"
+],
+[
+"C. Chưa thông báo<br>mà đã chia, đã tiêu",
+"Giống tờ giấy<br>của nhà Phúc"
+]
+]
+],
+[
+"p",
+"Đây là mốc em tự đặt để soi, không phải lời khuyên chung. Công đoàn công ty Phúc dán thông báo thưởng 1 tháng lương (9 triệu, giả định), cộng 1 triệu của vợ: nhà Phúc chỉ chia <b>10 triệu</b> đã chắc chắn, trả hết 5 triệu nợ thẻ trước vì lãi thẻ vẫn chạy qua Tết."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Chia tiền chưa có:</b> lỗi không nằm ở việc chia, mà ở chia số tiền chưa được thông báo.",
+"<b>Lấy bình quân tỉnh làm số của mình:</b> 10,43 triệu là của cả tỉnh, cả mức 600 triệu lẫn 100 nghìn.",
+"<b>Gạch khoản trả nợ thẻ trước:</b> để nợ qua Tết thì tiền lãi vẫn chạy."
+]
+],
+[
+"h2",
+"Checklist trước Tết"
+],
+[
+"ol",
+[
+"Hỏi phòng nhân sự hoặc công đoàn: phương án thưởng đã công khai chưa.",
+"Chỉ chia số đã được thông báo.",
+"Trả khoản nợ lãi cao trước.",
+"Để riêng một khoản cho tháng sau Tết: tiền nhà, tiền học không nghỉ Tết.",
+"Ghi lại thưởng năm nay để so năm sau."
+]
+],
+[
+"p",
+"Tin lương thưởng và vĩ mô cập nhật mỗi ngày ở <a href=\"/\">trang chủ</a>. Muốn chia tiền thưởng nhà mình cho hợp lý, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Tiền Phong 26/11, 28/11, 29/11/2026 (Sở Nội vụ Tây Ninh, Bắc Ninh, Cần Thơ); Tuổi Trẻ 26/12/2025 (Sở Nội vụ TP.HCM); Thời báo Tài chính Việt Nam 4/2/2026 (Bộ Nội vụ); Báo Văn hóa 3/11/2026 (Điều 104 BLLĐ 2019); Tuổi Trẻ 21/1/2023, VnExpress 15/1/2023. Nhà Phúc là giả định; phép chia em tự tính.</small>"
+]
+]
+},
+{
+"slug": "du-no-margin-ky-luc",
+"kw": "dư nợ margin kỷ lục 457.500 tỷ",
+"grp": 5,
+"date": "2026-12-04",
+"title": "Margin kỷ lục 457.500 tỷ: giảm bao nhiêu thì bị gọi nộp tiền?",
+"desc": "VN-Index rơi 57,77 điểm ngày 26/11/2026 khi nợ vay ký quỹ lập kỷ lục 457.500 tỷ. Bảng tra: vay bao nhiêu % tài khoản thì giảm bao nhiêu sẽ bị gọi nộp tiền.",
+"faq": [
+[
+"Dư nợ margin hiện là bao nhiêu?",
+"Cuối quý III/2026, dư nợ cho vay ký quỹ tại 78 công ty chứng khoán hơn 457.500 tỷ đồng, cao nhất lịch sử, tăng 14,1% so với cuối 2025 (FiinTrade, VietnamFinance 25/10/2026) và gấp khoảng 2,5 lần quý I/2022 (SGI Capital)."
+],
+[
+"Cổ phiếu giảm bao nhiêu thì bị call margin (gọi nộp thêm tiền)?",
+"Tuỳ tỷ lệ vay và mức duy trì của công ty chứng khoán. Với mức duy trì giả định 35%: vay 50% tài khoản thì giảm khoảng 23% là bị gọi; vay 30% thì phải giảm khoảng 54%. Mức duy trì thực tế mỗi nơi khác nhau."
+],
+[
+"Không nộp thêm tiền khi bị gọi thì sao?",
+"Công ty chứng khoán sẽ tự bán bớt cổ phiếu để thu nợ, gọi là bán giải chấp, theo giá lúc bán; người vay không được chọn thời điểm."
+]
+],
+"rel": [
+"margin-la-gi",
+"ty-le-ky-quy-la-gi",
+"call-margin-la-gi",
+"ban-giai-chap-la-gi",
+"lai-suat-margin",
+"phien-giam-manh-nhat-vn-index-nen-lam-gi"
+],
+"body": [
+[
+"p",
+"Gần 10 giờ tối 26/11/2026, điện thoại anh Phong hiện tin nhắn: nộp thêm tiền, hoặc bán bớt cổ phiếu, trước 2 giờ chiều thứ Hai. Cùng chiều hôm ấy, VN-Index rơi <b>57,77 điểm</b>, còn bố vợ anh, người không vay đồng nào, vẫn uống trà bình thản."
+],
+[
+"p",
+"Phong là nhân vật giả định như trong video, số liệu thị trường là thật. Đọc xong, anh chị biết vì sao cùng một phiên giảm mà chỉ người vay bị gọi, và tự tra được tài khoản nhà mình giảm bao nhiêu thì điện thoại reo."
+],
+[
+"ul",
+[
+"<b>Margin (vay ký quỹ):</b> vay công ty chứng khoán để mua thêm cổ phiếu, lấy chính cổ phiếu đó làm vật cầm cố.",
+"<b>Tỷ lệ ký quỹ:</b> phần tiền của chính mình trên tổng giá trị tài khoản.",
+"<b>Bán giải chấp:</b> công ty tự bán cổ phiếu để thu nợ khi tỷ lệ ký quỹ xuống dưới mức duy trì."
+]
+],
+[
+"h2",
+"Phiên 26/11/2026 giảm bao nhiêu?"
+],
+[
+"p",
+"VN-Index, chỉ số chung của sàn chứng khoán TP.HCM (HoSE), giảm 57,77 điểm, tức 3,42%, đóng cửa 1.629,68 điểm. Báo chí ghi nhận cú giảm sau thông tin Mỹ đề xuất áp thêm thuế tối đa 35% với hàng Việt Nam; Bộ Công Thương cho biết đây mới là đề xuất, chưa có hiệu lực."
+],
+[
+"table",
+[
+[
+"Phiên",
+"VN-Index"
+],
+[
+"25/11/2026",
+"1.687,45"
+],
+[
+"26/11/2026",
+"1.629,68<br>(−3,42%)"
+],
+[
+"27/11/2026",
+"1.653,90"
+]
+]
+],
+[
+"p",
+"Trên HoSE có 273 mã giảm, gần <b>79%</b> số mã (VnExpress 26/11/2026). Giá đóng cửa từ dữ liệu web chứng khoán Huy Nguyễn; quá khứ không bảo đảm tương lai."
+],
+[
+"h2",
+"Nợ vay ký quỹ đang lớn cỡ nào?"
+],
+[
+"p",
+"Lớn nhất từ trước tới nay. Số liệu FiinTrade, SGI Capital dẫn trên VietnamFinance, Pháp luật Việt Nam (10–11/2026):"
+],
+[
+"table",
+[
+[
+"Chỉ số",
+"Số liệu"
+],
+[
+"Dư nợ margin<br>cuối quý III/2026",
+"hơn 457.500 tỷ"
+],
+[
+"So quý I/2022",
+"≈2,5 lần"
+],
+[
+"Tiền mặt nhà đầu tư<br>chờ mua",
+"≈71.500 tỷ"
+],
+[
+"Lãi nhà đầu tư trả",
+"≈13.000 tỷ/quý<br>≈143 tỷ/ngày"
+]
+]
+],
+[
+"p",
+"Hai số khác thời điểm, em chỉ chia để hình dung: cứ 1 đồng tiền mặt đang chờ mua thì có hơn <b>6 đồng</b> tiền vay. Tiền lãi thì trả đều cả những ngày thị trường giảm."
+],
+[
+"h2",
+"Vì sao Phong bị gọi còn bố vợ thì không?"
+],
+[
+"p",
+"Vì tin nhắn đến do tỷ lệ tiền vay trong tài khoản, không phải do 58 điểm. Tài khoản của Phong (giả định, em tự tính, mức duy trì giả định 35%):"
+],
+[
+"ol",
+[
+"Mua 800 triệu cổ phiếu: 400 triệu tiền mình + 400 triệu vay.",
+"Cổ phiếu lặng lẽ giảm 20%, còn 640 triệu.",
+"Phiên 26/11 cổ phiếu của anh giảm thêm 5% (chỉ số chung −3,42%), còn 608 triệu.",
+"Nợ vẫn 400 triệu, tiền của Phong còn 208 triệu, tỷ lệ ký quỹ ≈34%: dưới 35%, tin nhắn được gửi."
+]
+],
+[
+"p",
+"Ông bố vợ mua bằng tiền nhàn rỗi, không có khoản nợ nào, nên không có mức duy trì nào để chạm."
+],
+[
+"h2",
+"Vay bao nhiêu thì giảm bao nhiêu sẽ bị gọi?"
+],
+[
+"p",
+"Vay càng nhiều, khoảng đệm càng mỏng. Bảng tra với tài khoản 800 triệu, mức duy trì giả định 35% (em tự tính; mức thực tế mỗi công ty khác nhau):"
+],
+[
+"table",
+[
+[
+"Tiền vay / tài khoản",
+"Giảm bao nhiêu<br>thì bị gọi"
+],
+[
+"50% (vay bằng số<br>tiền mình có)",
+"≈23%"
+],
+[
+"40%",
+"≈38%"
+],
+[
+"30%",
+"≈54%"
+],
+[
+"20%",
+"≈69%"
+],
+[
+"Không vay",
+"không bị gọi"
+]
+]
+],
+[
+"p",
+"Năm 2022, VN-Index từ 1.524 điểm (4/4) xuống 911,9 điểm (15/11), mất hơn <b>40%</b> trong 7 tháng (Người Quan Sát 16/11/2022). Giảm như vậy thì người vay 50% đã bị gọi từ lâu, còn người vay 30% thì chưa."
+],
+[
+"h2",
+"Cùng giảm 40%, người vay mất bao nhiêu?"
+],
+[
+"p",
+"Mất gấp đôi người không vay, chưa kể lãi. Em tính thử nếu cổ phiếu giảm 40% như năm 2022:"
+],
+[
+"table",
+[
+[
+"Người",
+"Tiền túi còn lại"
+],
+[
+"Không vay<br>(400 triệu)",
+"240 triệu<br>(−40%)"
+],
+[
+"Vay 50%<br>(800 triệu, nợ 400)",
+"80 triệu<br>(−80%)"
+]
+]
+],
+[
+"p",
+"Đó là khi chưa bị bán giải chấp giữa đường. Người bị bán sạch thì lúc giá hồi lại không còn cổ phiếu nào để chờ \"về bờ\"."
+],
+[
+"h2",
+"Bị gọi nộp tiền thì có những đường nào?"
+],
+[
+"p",
+"Có ba đường, mỗi đường một cái giá. Em liệt kê để anh chị hiểu, không phải chỉ đường nào đúng:"
+],
+[
+"ul",
+[
+"<b>Nộp thêm tiền:</b> giữ được cổ phiếu, nhưng khoản nợ và tiền lãi vẫn còn.",
+"<b>Tự bán bớt trả nợ:</b> chấp nhận khoản lỗ, nhưng tự chọn lúc bán.",
+"<b>Không làm gì:</b> công ty bán giải chấp theo giá lúc đó."
+]
+],
+[
+"h2",
+"Phép thử 5 phút cho tài khoản nhà mình"
+],
+[
+"p",
+"Lấy số tiền đang vay chia cho tổng giá trị tài khoản. A: không vay, không có tin nhắn gọi nộp tiền. B: dưới 30%, còn khoảng đệm khá dày. C: trên 30%, một đợt giảm như 2022 có thể gọi tới điện thoại anh chị."
+],
+[
+"p",
+"Đây là mốc em tự đặt để soi, không phải lời khuyên chung. Mức duy trì và lãi suất thật thì hỏi đúng nơi anh chị đang vay."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>\"Vay bằng vốn là an toàn\":</b> với mức duy trì 35%, chỉ cần giảm khoảng 23% là bị gọi.",
+"<b>Nhìn chỉ số, quên cổ phiếu mình:</b> tin nhắn đến vì danh mục đã giảm 20% từ trước, phiên 58 điểm chỉ là giọt nước cuối.",
+"<b>\"Cứ giữ là về bờ\":</b> đúng với người không vay; người bị giải chấp không còn cổ phiếu để giữ."
+]
+],
+[
+"h2",
+"Checklist cho người đang dùng margin"
+],
+[
+"ol",
+[
+"Tính tỷ lệ tiền vay trên tài khoản mỗi tuần.",
+"Hỏi mức duy trì, mức bị bán của công ty chứng khoán.",
+"Cộng tiền lãi vay mỗi tháng.",
+"Đặt trước mức giảm mình chịu được, đừng để tin nhắn quyết thay.",
+"Theo dõi số dư nợ margin quý IV khi các công ty công bố báo cáo tài chính."
+]
+],
+[
+"p",
+"Chỉ số và tin vĩ mô cập nhật mỗi ngày ở <a href=\"/\">trang chủ</a>. Muốn tính tài khoản nhà mình giảm bao nhiêu thì bị gọi, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: VnExpress, VTC News, Sài Gòn Giải Phóng 26/11/2026; VietnamFinance, Pháp luật Việt Nam 25/10/2026 (FiinTrade); VietTimes 13/11/2026, Pháp luật Việt Nam 11/11/2026 (SGI Capital); Người Quan Sát 16/11/2022; giá đóng cửa VN-Index từ dữ liệu web. Tài khoản Phong và mức duy trì 35% là giả định; phép tính em tự làm.</small>"
+]
+]
+},
+{
+"slug": "nhap-khau-tu-trung-quoc-2026",
+"kw": "nhập khẩu từ Trung Quốc 2026",
+"grp": 8,
+"date": "2026-12-04",
+"title": "Nhập 212 tỷ USD hàng Trung Quốc: hàng rẻ lợi hay hại nhà mình?",
+"desc": "10 tháng 2026 Việt Nam nhập 212,46 tỷ USD từ Trung Quốc, hơn nửa là linh kiện, máy móc. Giá xuất xưởng Trung Quốc tháng 10 tăng 5,7%: hàng rẻ có rẻ mãi?",
+"faq": [
+[
+"Việt Nam nhập bao nhiêu hàng từ Trung Quốc năm 2026?",
+"10 tháng 2026 nhập 212,46 tỷ USD, tăng 40,5% (Cục Hải quan, Tạp chí Thuế Hải quan 11/11/2026), chiếm 41,56% tổng nhập khẩu cả nước; nhập siêu với Trung Quốc 134,94 tỷ USD."
+],
+[
+"Nhập gì nhiều nhất từ Trung Quốc?",
+"Máy tính, sản phẩm điện tử và linh kiện 81,25 tỷ USD; máy móc, thiết bị 38,78 tỷ USD. Hai nhóm này chiếm khoảng 56,5% kim ngạch nhập từ Trung Quốc, phần lớn phục vụ nhà máy."
+],
+[
+"Hàng nhập giá trị nhỏ còn được miễn thuế không?",
+"Không. Từ 18/2/2025 hàng nhập trị giá thấp qua chuyển phát nhanh hết miễn thuế GTGT (Quyết định 01/2025/QĐ-TTg); từ 1/8/2025 thuế GTGT hàng dưới 1 triệu đồng được thu tự động."
+]
+],
+"rel": [
+"viet-nam-nhap-khau-gi-tu-my",
+"thang-du-thuong-mai-viet-nam-my",
+"co-phieu-det-may",
+"thue-doi-ung-la-gi",
+"xuat-khau-dien-tu-2026-bong-bong-ai",
+"lam-phat-va-chung-khoan"
+],
+"body": [
+[
+"p",
+"Tối nào trước cửa nhà anh Lộc cũng có vài gói hàng con gái đặt trên mạng: áo thun <b>49.000 đồng</b>, giao 5 ngày. Áo xưởng may 6 máy của anh bán sỉ 65.000 đồng, và sổ đơn tháng này trống một nửa."
+],
+[
+"p",
+"Lộc là nhân vật giả định như trong video, số liệu có nguồn. Đọc xong, anh chị biết 212 tỷ USD hàng Trung Quốc thật ra là những gì, vì sao hàng rẻ lâu nay, và vì sao \"rẻ mãi\" chưa chắc đúng."
+],
+[
+"h2",
+"Việt Nam nhập bao nhiêu hàng từ Trung Quốc?"
+],
+[
+"p",
+"10 tháng 2026: 212,46 tỷ USD, cứ 10 đô la hàng nhập thì hơn 4 đô đến từ Trung Quốc. Số liệu Cục Hải quan, Cục Thống kê:"
+],
+[
+"table",
+[
+[
+"10 tháng 2026",
+"Tỷ USD · so<br>cùng kỳ"
+],
+[
+"Nhập từ Trung Quốc",
+"212,46 · +40,5%"
+],
+[
+"Xuất sang Trung Quốc",
+"77,52 · +36,2%"
+],
+[
+"Nhập siêu (mua<br>nhiều hơn bán)",
+"134,94 · +43,2%"
+],
+[
+"Tỷ trọng trong<br>tổng nhập khẩu",
+"41,56%"
+]
+]
+],
+[
+"p",
+"Đổi ra tiền Việt theo giá bán USD Vietcombank 1/12/2026 (26.100 đồng), số hàng ấy bằng khoảng <b>54 triệu đồng</b> mỗi người dân, em tự tính với 102,3 triệu dân."
+],
+[
+"h2",
+"212 tỷ USD đó là hàng gì?"
+],
+[
+"p",
+"Hơn một nửa là linh kiện, máy móc cho nhà máy, không phải đồ trong giỏ hàng online:"
+],
+[
+"table",
+[
+[
+"Nhóm hàng",
+"Tỷ USD"
+],
+[
+"Máy tính, điện tử,<br>linh kiện",
+"81,25<br>(+88,6%)"
+],
+[
+"Máy móc, thiết bị",
+"38,78<br>(+23,4%)"
+],
+[
+"Vải các loại",
+"9,07<br>(≈70% vải<br>cả nước nhập)"
+]
+]
+],
+[
+"p",
+"Hai nhóm đầu cộng lại khoảng <b>56,5%</b>, em tự tính. Dòng vải đáng để ý: xưởng của Lộc bị áo rẻ ép, nhưng cuộn vải trong góc xưởng cũng nhập từ Trung Quốc."
+],
+[
+"h2",
+"Còn những gói hàng nhỏ trên sàn thì sao?"
+],
+[
+"p",
+"Rất nhiều: cuối 2024 Bộ Tài chính nêu khoảng 4–5 triệu đơn hàng giá trị nhỏ từ Trung Quốc về Việt Nam mỗi ngày (VnEconomy 2/12/2024)."
+],
+[
+"ul",
+[
+"Từ 18/2/2025, hàng dưới 1 triệu đồng qua chuyển phát nhanh hết miễn thuế GTGT.",
+"Sau hơn 1 năm, khoản thuế này thu khoảng <b>1.720 tỷ đồng</b>, chừng 16.800 đồng mỗi người dân (VCCI 8/4/2026).",
+"Nửa đầu 2025 hơn 80.000 gian hàng rời sàn so với cùng kỳ (Metric, Tuổi Trẻ 25/7/2025)."
+]
+],
+[
+"p",
+"Nghĩa là gói hàng nhỏ không còn được ưu đãi thuế hơn hàng trong nước ở khoản này, nhưng vẫn rẻ. Một lý do nằm ở giá tại cổng nhà máy bên kia biên giới."
+],
+[
+"h2",
+"Vì sao hàng Trung Quốc rẻ lâu như vậy?"
+],
+[
+"p",
+"Một lý do: giá xuất xưởng ở đó, tức giá bán tại cổng nhà máy (chỉ số PPI), đã giảm liên tục 41 tháng. Diễn biến theo China Daily và Reuters:"
+],
+[
+"table",
+[
+[
+"Thời điểm",
+"Giá xuất xưởng<br>Trung Quốc"
+],
+[
+"10/2022 → 2/2026",
+"giảm 41 tháng liền"
+],
+[
+"3/2026",
+"+0,5%, hết chuỗi giảm"
+],
+[
+"10/2026",
+"+5,7%, cao nhất<br>từ 6/2022"
+]
+]
+],
+[
+"p",
+"Reuters dẫn nguyên nhân từ giá năng lượng tăng vì chiến sự Trung Đông, và Capital Economics cho rằng giá có thể giảm lại khi cú sốc qua đi. Nên \"rẻ mãi\" không chắc, mà \"sắp đắt\" cũng chưa chắc."
+],
+[
+"h2",
+"Lần trước hàng rẻ ép hàng trong nước là khi nào?"
+],
+[
+"p",
+"Thép cán nóng 2024–2025, và kết quả là có thuế chống bán phá giá. Thuế này đánh thêm vào hàng nước ngoài bị cho là bán thấp hơn giá bình thường (VCCI 28/2/2025, Bộ Công Thương 7/7/2025):"
+],
+[
+"ul",
+[
+"Năm 2024 nhập 12,6 triệu tấn, trong khi năng lực trong nước khoảng 8,5 triệu tấn.",
+"Thuế tạm thời từ 8/3/2025, chính thức 23,10–27,83% theo Quyết định 1959/QĐ-BCT.",
+"Thép nhập từng rẻ hơn thép trong nước 15–45 USD/tấn, nên người mua thép phải trả cao hơn."
+]
+],
+[
+"p",
+"Ngành thép đủ lớn để đề nghị điều tra. Xưởng 6 máy như của Lộc thì không, nên phải tìm chỗ đứng khác ngoài giá."
+],
+[
+"h2",
+"Nhà mình đang được hay đang mất?"
+],
+[
+"p",
+"Thường là cả hai, chỉ khác nhiều ít. Sổ tay nhà Lộc (giả định, em tự tính):"
+],
+[
+"table",
+[
+[
+"Bên",
+"Mỗi tháng"
+],
+[
+"Xưởng mất 1.200 áo<br>× lãi 15.000 đ",
+"−18 triệu"
+],
+[
+"Cả nhà mua hàng rẻ<br>trên mạng",
+"+600 nghìn"
+],
+[
+"Nhận 2 đơn đồng phục<br>(con đường Lộc chọn)",
+"gỡ ≈8 triệu"
+]
+]
+],
+[
+"p",
+"Phép thử: tính phần trăm thu nhập gia đình đến từ bán hàng phổ thông mà người mua có thể đặt bản rẻ hơn từ nước ngoài. A dưới 20%: chủ yếu là người mua, đang được lợi. B 20–50%: nên có thêm nguồn thu không đua giá. C trên 50%: cần tìm lợi thế ngoài giá rẻ ngay."
+],
+[
+"p",
+"Đây là mốc em tự đặt để soi, không phải lời khuyên chung. Hàng dưới 200.000 đồng cũng đã giảm từ 50,1% xuống 42,2% doanh số sàn trong quý III/2026 (Metric), người mua đang chuộng món đắt hơn."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Nghĩ 212 tỷ USD toàn là hàng tiêu dùng:</b> hơn một nửa là linh kiện, máy móc.",
+"<b>Tin \"hàng rẻ thì rẻ mãi\":</b> chuỗi 41 tháng giảm giá xuất xưởng đã dừng.",
+"<b>Quên mình đứng cả hai bên:</b> vừa bị hàng rẻ ép, vừa được vải rẻ đỡ."
+]
+],
+[
+"h2",
+"Checklist theo dõi"
+],
+[
+"ol",
+[
+"Giá xuất xưởng Trung Quốc mỗi tháng.",
+"Số nhập khẩu 11, 12 tháng, nhất là nhóm vải.",
+"Quy định thuế với hàng nhập giá trị nhỏ.",
+"Tỷ lệ thu nhập nhà mình đến từ hàng phổ thông."
+]
+],
+[
+"p",
+"Giá cả và tin vĩ mô cập nhật mỗi ngày ở <a href=\"/\">trang chủ</a>. Muốn tính hàng rẻ đang lợi hay hại nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Tạp chí Thuế Hải quan 11/11/2026 (Cục Hải quan); Báo Đấu thầu 3/11/2026, Báo Văn Hóa 12/11/2026 (Cục Thống kê); China Daily 13/4/2026; Reuters qua New Straits Times 9/11/2026; VnEconomy 2/12/2024; Đại biểu Nhân dân 15/2/2025; VCCI 28/2/2025, 14/7/2025, 8/4/2026; Tuổi Trẻ 25/7/2025; Pháp luật 28/10/2026 (Metric); Bộ Công Thương 7/7/2025; tygiausd.org 1/12/2026; Doanh nghiệp Hội nhập 23/1/2026. Nhà Lộc là giả định; quy đổi em tự tính.</small>"
+]
+]
+},
+{
+"slug": "giu-tien-mat-bao-nhieu",
+"kw": "giữ tiền mặt bao nhiêu, tiền mặt hay đầu tư",
+"grp": 7,
+"date": "2026-12-04",
+"title": "Tập đoàn Mỹ ôm 357 tỷ USD tiền mặt: nhà mình nên giữ bao nhiêu?",
+"desc": "Tập đoàn đầu tư lớn của Mỹ giữ 356,9 tỷ USD tiền mặt; ở Việt Nam chỉ 59% người được hỏi đủ chi tiêu 3–6 tháng. Giữ tiền mặt để làm gì, bao nhiêu là đủ.",
+"faq": [
+[
+"Người giàu giữ nhiều tiền mặt có phải vì đoán thị trường sắp sập?",
+"Không ai biết trước. Tập đoàn giữ 356,9 tỷ USD tiền mặt vẫn chi 9,6 tỷ USD mua lại cổ phiếu của chính mình trong quý III/2026 (Reuters). Tiền mặt giúp giữ quyền lựa chọn, không phải công cụ đoán đỉnh đáy."
+],
+[
+"Bao nhiêu phần trăm người Việt đủ quỹ dự phòng 3 tháng?",
+"Theo khảo sát UOB 2026 với 1.000 người Việt: 92% nói có quỹ dự phòng, nhưng chỉ 59% đủ tiết kiệm chi tiêu ít nhất 3–6 tháng."
+],
+[
+"Giữ tiền mặt nhiều có thiệt không?",
+"Có, nếu để quá nhiều. CPI (chỉ số giá tiêu dùng) bình quân 11 tháng 2026 tăng 4,44% so với cùng kỳ (Cục Thống kê), nghĩa là giỏ hàng 100 triệu năm ngoái nay cần khoảng 104,4 triệu."
+]
+],
+"rel": [
+"quy-du-phong-truoc-khi-dau-tu",
+"giau-nha-dat-thieu-tien-mat",
+"ty-trong-tien-mat-trong-danh-muc",
+"lai-suat-thuc-la-gi",
+"lai-suat-tiet-kiem-qua-dinh-gui-ky-han-nao",
+"tien-va-tuong-duong-tien-la-gi"
+],
+"body": [
+[
+"p",
+"Gần 11 giờ đêm, mẹ chị Thảo, vợ anh Nam, gọi: bố bị ngã, phải mổ, cần khoảng <b>50 triệu</b> trong tuần. Chiếc phong bì ghi chữ \"dự phòng\" trong tủ thì trống, vì đầu năm anh Nam đã dồn hết 300 triệu vào cổ phiếu."
+],
+[
+"p",
+"Nam là nhân vật giả định như trong video, số liệu có nguồn. Đọc xong, anh chị biết vì sao một tập đoàn đầu tư lớn của Mỹ lại ôm tiền mặt, người Việt đang giữ bao nhiêu, và có phép thử 5 phút cho quỹ dự phòng nhà mình."
+],
+[
+"h2",
+"Tập đoàn Mỹ đang giữ bao nhiêu tiền mặt?"
+],
+[
+"p",
+"Khoảng 357 tỷ USD, nhiều hơn cả số cổ phiếu họ đang nắm. Tiền mặt và tương đương ở đây là tiền gửi cùng giấy nợ ngắn hạn của chính phủ Mỹ, rút ra gần như lúc nào cũng được (Reuters, 9/11/2026):"
+],
+[
+"table",
+[
+[
+"Chỉ số",
+"Tỷ USD"
+],
+[
+"Tiền mặt, tương đương<br>cuối 9/2026",
+"356,9"
+],
+[
+"Cuối 3/2026",
+"380,2"
+],
+[
+"Kỷ lục quý III/2025",
+"381,7"
+],
+[
+"Cổ phiếu đang nắm<br>cuối 9/2026",
+"335,5"
+]
+]
+],
+[
+"p",
+"Quy đổi theo giá bán USD Vietcombank 10/11/2026 (25.790 đồng), số tiền ấy khoảng 9,2 triệu tỷ đồng, bằng khoảng <b>80%</b> tiền gửi của dân cả nước, em tự tính."
+],
+[
+"h2",
+"Ôm tiền mặt có phải là đoán sắp sập?"
+],
+[
+"p",
+"Không có bằng chứng như vậy, và chính họ vẫn đang tiêu tiền. Ba dòng trong cùng một quý III/2026:"
+],
+[
+"ul",
+[
+"Bán ròng khoảng 426 triệu USD cổ phiếu, tức bán nhiều hơn mua (BBW.vn, Kiplinger).",
+"14 trong 15 quý gần nhất bán nhiều hơn mua.",
+"Nhưng vẫn chi <b>9,6 tỷ USD</b> mua lại cổ phiếu của chính tập đoàn (Reuters)."
+]
+],
+[
+"p",
+"Họ không ngồi chờ đoán ngày sập. Có tiền mặt là được tự chọn lúc nào tiêu, tiêu vào đâu."
+],
+[
+"h2",
+"Lần trước họ dùng đống tiền mặt ra sao?"
+],
+[
+"p",
+"Năm 2008, giữa khủng hoảng, họ dùng tiền mặt để đặt điều kiện cho người đang khát tiền. Cuối 2007 tập đoàn giữ 44,33 tỷ USD tiền mặt, rồi trong năm 2008:"
+],
+[
+"table",
+[
+[
+"Việc",
+"Số liệu"
+],
+[
+"Mua trái phiếu, cổ phần<br>ưu đãi của 3 công ty",
+"14,5 tỷ USD"
+],
+[
+"Riêng 1 ngân hàng<br>đầu tư phố Wall",
+"5 tỷ USD,<br>trả 10%/năm"
+],
+[
+"Ngân hàng ấy mua lại<br>năm 2011",
+"5,65 tỷ USD"
+]
+]
+],
+[
+"p",
+"Khác với 2008, bây giờ chưa có cú sập nào, và người điều hành tập đoàn đã đổi. Không ai báo trước được lần này sẽ thế nào."
+],
+[
+"h2",
+"Người Việt đang giữ tiền mặt bao nhiêu?"
+],
+[
+"p",
+"Tiền gửi thì nhiều, nhưng quỹ dự phòng của từng nhà thì mỏng hơn ta nghĩ:"
+],
+[
+"table",
+[
+[
+"Chỉ số",
+"Số liệu"
+],
+[
+"Tiền gửi dân cư<br>cuối 8/2026 (NHNN)",
+"hơn 11,43<br>triệu tỷ đồng"
+],
+[
+"Tăng so đầu năm",
+"10,6%"
+],
+[
+"Nói có quỹ dự phòng<br>(UOB 2026)",
+"92%"
+],
+[
+"Đủ chi tiêu 3–6 tháng<br>trở lên",
+"59%"
+]
+]
+],
+[
+"p",
+"Cứ 10 người được hỏi thì khoảng <b>4 người</b> chưa nói được là đủ 3 tháng chi tiêu. Khảo sát UOB hỏi 1.000 người Việt vào tháng 6/2026."
+],
+[
+"h2",
+"Thiếu quỹ dự phòng thì mất gì?"
+],
+[
+"p",
+"Mất cái quyền không phải bán đúng lúc đang lỗ. Đêm đó tài khoản nhà Nam đang lỗ 15% (giả định, em tự tính):"
+],
+[
+"ol",
+[
+"Cần rút 50 triệu cho bố mổ.",
+"Phải bán phần cổ phiếu lúc mua mất ≈58,8 triệu.",
+"Khoản lỗ trên giấy thành lỗ thật <b>≈8,8 triệu</b>."
+]
+],
+[
+"p",
+"Câu \"tiền nằm im là tiền chết\" chỉ đúng một nửa. Phần đủ vài tháng chi tiêu không nằm im, nó canh cho phần còn lại được đầu tư yên ổn."
+],
+[
+"h2",
+"Nhưng giữ tiền mặt quá nhiều thì sao?"
+],
+[
+"p",
+"Thì bị giá cả ăn mòn. Theo Cục Thống kê (Nhà Đầu Tư 3/12/2026), CPI (chỉ số giá tiêu dùng) bình quân 11 tháng 2026 tăng 4,44% so với cùng kỳ: giỏ hàng 100 triệu năm ngoái nay cần khoảng 104,4 triệu."
+],
+[
+"p",
+"Vì vậy mốc hay dùng là đủ vài tháng chi tiêu, để ở chỗ rút nhanh mà vẫn có chút lãi như tiền gửi kỳ hạn ngắn. Phần dư mới tính chuyện đầu tư. Cách tính chi tiết em để ở bài <a href=\"/f0/quy-du-phong-truoc-khi-dau-tu.html\">quỹ dự phòng bao nhiêu tháng là đủ</a>."
+],
+[
+"h2",
+"Phép thử 5 phút cho quỹ dự phòng nhà mình"
+],
+[
+"p",
+"Cộng tiền có thể rút trong vài ngày mà không phải bán lỗ, chia cho chi tiêu một tháng của cả nhà:"
+],
+[
+"table",
+[
+[
+"Kết quả",
+"Nghĩa là"
+],
+[
+"A. Dưới 3 tháng",
+"Một việc gấp là có thể<br>phải bán lúc xấu"
+],
+[
+"B. 3–6 tháng",
+"Đã có chỗ dựa"
+],
+[
+"C. Trên 6 tháng",
+"Khá vững, xem phần dư<br>có bị giá cả ăn mòn"
+]
+]
+],
+[
+"p",
+"Đây là mốc em tự đặt để soi, không phải lời khuyên chung. Nhà Nam chi 15 triệu/tháng nên mốc 3 tháng là 45 triệu: lấy 20 triệu thưởng cuối năm, mỗi tháng để riêng 5 triệu, 5 tháng là đủ."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Đọc tin người giàu ôm tiền rồi bán sạch chờ sập:</b> chính họ vẫn mua lại cổ phiếu.",
+"<b>Dồn cả phong bì dự phòng vào đầu tư</b> vì sợ tiền nằm im.",
+"<b>Giữ tiền mặt quá dày</b> mà quên CPI mỗi năm bớt sức mua."
+]
+],
+[
+"h2",
+"Checklist tối nay"
+],
+[
+"ol",
+[
+"Cộng chi tiêu thật một tháng của cả nhà.",
+"Nhân 3 và nhân 6 để ra hai mốc.",
+"Đếm tiền rút được trong vài ngày, không tính cổ phiếu.",
+"Thiếu thì để riêng một khoản cố định mỗi tháng.",
+"Ghi lên phong bì hoặc sổ riêng: dự phòng, không đụng vào."
+]
+],
+[
+"p",
+"Lãi suất và tin vĩ mô cập nhật mỗi ngày ở <a href=\"/\">trang chủ</a>. Muốn tính quỹ dự phòng nhà mình nên bao nhiêu, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Reuters qua The Star 9/11/2026, The Standard 8/11/2026, Pháp luật Việt Nam 8/11/2026, BBW.vn 9/11/2026, Kiplinger 16/11/2026 (Berkshire Hathaway); Reuters qua RTE 3/11/2025; VietnamPlus 16/10/2026 (NHNN); UOB 17/11/2026, VnBusiness 19/11/2026; Việt Báo 11/11/2026 (tỷ giá); Nhà Đầu Tư 3/12/2026 (Cục Thống kê); Reuters qua Insurance Journal 29/2/2008, Thư gửi cổ đông 2008, Bloomberg 18/3/2011. Nhà Nam là giả định; quy đổi em tự tính.</small>"
+]
+]
+},
+{
+"slug": "vang-nha-giam-sao-chi-tieu-van-tang",
+"kw": "vàng giảm nhà giảm giá cả vẫn tăng, CPI 2026",
+"grp": 8,
+"date": "2026-12-04",
+"title": "Vàng, nhà giảm giá mà sao chi tiêu nhà mình vẫn tăng?",
+"desc": "Vàng SJC rơi 29% từ đỉnh, giá rao nhà đất giảm 15%, nhưng CPI tháng 10/2026 vẫn +5,09%, tháng 11 +3,14%. Vì sao nhiều nhà vẫn hụt và phép thử thu – chi.",
+"faq": [
+[
+"CPI tháng 11/2026 tăng bao nhiêu?",
+"Theo Cục Thống kê (Nhà Đầu Tư 3/12/2026): CPI tháng 11/2026 giảm 1,41% so với tháng trước, chủ yếu do giá xăng dầu; tăng 3,14% so với cùng kỳ; bình quân 11 tháng tăng 4,44%."
+],
+[
+"Vàng, nhà giảm giá sao chi tiêu không giảm?",
+"Vì vàng và nhà là tài sản, không nằm trong giỏ đi chợ hằng ngày. Những khoản trả mỗi tháng như ăn ngoài, nhà ở, điện, gas, học phí vẫn tăng: tháng 10/2026 ăn uống ngoài gia đình +6,91%, nhóm nhà ở – điện nước – chất đốt +6,50% so cùng kỳ."
+],
+[
+"Thu nhập bình quân 2026 tăng bao nhiêu?",
+"Quý III/2026 thu nhập bình quân người lao động 9,2 triệu đồng/tháng, tăng 9,9% so cùng kỳ (Cục Thống kê, Đại biểu Nhân dân 8/10/2026). Đó là số bình quân; thu nhập từng nhà có thể tăng chậm hơn."
+]
+],
+"rel": [
+"lam-phat-va-chung-khoan",
+"luong-thuc-te-la-gi",
+"mua-vang-dinh-lo-bao-nhieu",
+"co-nen-bat-day-vang",
+"luong-cao-van-het-tien",
+"het-uu-dai-lai-suat-vay-mua-nha"
+],
+"body": [
+[
+"p",
+"Mười năm nay, tối nào chị Thu cũng ghi sổ chi tiêu. Tối nay chị lật sổ năm ngoái ra so: cùng chừng ấy thứ, tháng vừa rồi chi thêm <b>800 nghìn</b>. Trong khi báo nói vàng rơi gần 30%, nhà đất hạ giá."
+],
+[
+"p",
+"Thu là nhân vật giả định như trong video, số liệu có nguồn. Đọc xong, anh chị hiểu vì sao tài sản rẻ đi mà ví vẫn hụt, ai được lợi khi vàng, nhà giảm, và tự soi thu – chi nhà mình trong 5 phút."
+],
+[
+"ul",
+[
+"<b>CPI (chỉ số giá tiêu dùng):</b> giá một giỏ hàng gia đình hay mua, từ gạo, thịt, điện tới học phí, so với cùng kỳ.",
+"<b>Lạm phát:</b> giá cả tăng dần, đồng tiền mua được ít đồ hơn trước.",
+"<b>Giá rao:</b> giá người bán đưa ra, chưa chắc là giá mua bán thật."
+]
+],
+[
+"h2",
+"Vàng và nhà đã giảm bao nhiêu?"
+],
+[
+"p",
+"Vàng miếng gần 30% từ đỉnh, giá rao nhà đất khoảng 15%. Số liệu và phép tính:"
+],
+[
+"table",
+[
+[
+"Tài sản",
+"Trước → sau"
+],
+[
+"Vàng SJC (giá bán)",
+"≈190,8 tr (29/1)<br>→ 134,9 tr (1/12)"
+],
+[
+"Mức giảm từ đỉnh",
+"≈29,3%"
+],
+[
+"Giá rao nhà đất<br>bình quân/m²",
+"101 tr (cuối 2025)<br>→ 86 tr (quý III)"
+],
+[
+"Giao dịch nhà đất<br>quý III/2026",
+"92.004,<br>bằng 92% quý II"
+]
+]
+],
+[
+"p",
+"Giá vàng hôm nay em để ở trang <a href=\"/gia-vang-sjc-hom-nay.html\">giá vàng SJC</a>, tự cập nhật. Quá khứ không bảo đảm tương lai."
+],
+[
+"h2",
+"Vậy giá cả đi chợ tăng bao nhiêu?"
+],
+[
+"p",
+"Tháng 10/2026 vẫn cao hơn cùng kỳ 5,09%, và những khoản không hoãn được tăng nhanh hơn mức chung. Số Cục Thống kê:"
+],
+[
+"table",
+[
+[
+"Nhóm · tháng 10/2026",
+"So cùng kỳ"
+],
+[
+"CPI chung",
+"+5,09%"
+],
+[
+"Ăn uống ngoài<br>gia đình",
+"+6,91%"
+],
+[
+"Nhà ở, điện nước,<br>chất đốt, vật liệu<br>xây dựng",
+"+6,50%"
+],
+[
+"Thuê nhà",
+"+4,88%"
+],
+[
+"Giáo dục",
+"+2,74%"
+]
+]
+],
+[
+"p",
+"Ngày 3/12, Cục Thống kê công bố CPI tháng 11: <b>giảm 1,41%</b> so với tháng trước nhờ xăng dầu (nhóm giao thông −10,51%), nhưng vẫn tăng 3,14% so với cùng kỳ, bình quân 11 tháng +4,44% (Nhà Đầu Tư 3/12/2026)."
+],
+[
+"h2",
+"Vì sao nhà chị Thu thấy đắt hơn số trên báo?"
+],
+[
+"p",
+"Vì giỏ hàng của từng nhà khác giỏ hàng bình quân. Cuốn sổ nhà Thu (giả định, em tự tính, triệu đồng/tháng):"
+],
+[
+"table",
+[
+[
+"Khoản",
+"11/2025 → 11/2026"
+],
+[
+"Đi chợ",
+"5 → 5,2"
+],
+[
+"Ăn sáng, cơm trưa<br>bên ngoài",
+"3 → 3,3<br>(+10%)"
+],
+[
+"Học phí",
+"3 → 3,2"
+],
+[
+"Điện, gas, nước",
+"1,5 → 1,6"
+],
+[
+"Tổng chi",
+"12,5 → 13,3<br>(+6,4%)"
+]
+]
+],
+[
+"p",
+"Dòng chị gạch chân hai lần là ăn ngoài, tăng 10%. Thứ nhà Thu mua mỗi ngày tăng nhanh hơn mức chung, nên chị thấy đắt hơn con số trên báo."
+],
+[
+"h2",
+"Thu nhập bình quân tăng 9,9%, sao nhà mình vẫn hụt?"
+],
+[
+"p",
+"Vì bình quân cả nước không phải thu nhập nhà mình. Quý III/2026, thu nhập bình quân người lao động 9,2 triệu/tháng, tăng <b>9,9%</b> (Cục Thống kê), cao hơn hẳn mức tăng giá."
+],
+[
+"ul",
+[
+"Thu nhập nhà Thu (giả định): 20 → 20,6 triệu, chỉ +3%.",
+"Chi tiêu: +6,4%, tức thêm 800 nghìn mỗi tháng.",
+"Thu thêm 600 nghìn, chi thêm 800 nghìn: <b>hụt thêm khoảng 200 nghìn</b> mỗi tháng."
+]
+],
+[
+"h2",
+"Vàng, nhà rẻ đi thì ai lợi, ai thiệt?"
+],
+[
+"p",
+"Người cầm sẵn tiền mặt và đang định mua thì lợi; người vay mua lúc giá cao thì thiệt. Bình, em họ nhà chị Thu (giả định, em tự tính), mua căn hộ 3 tỷ cuối 2025, vay 1,5 tỷ:"
+],
+[
+"ul",
+[
+"Nếu giảm đúng 15% như bình quân giá rao: còn 2,55 tỷ, trên giấy mất khoảng 450 triệu.",
+"Lãi giả định 9%/năm vẫn khoảng <b>11,25 triệu</b> mỗi tháng, đều như cũ.",
+"Nhà Thu không vay, không định mua: tấm biển hạ giá đầu ngõ không bớt đồng tiền chợ nào."
+]
+],
+[
+"h2",
+"Lần trước tài sản giảm mà giá cả vẫn tăng là khi nào?"
+],
+[
+"p",
+"Năm 2023: đất nền mua bán lại giảm 20–30% (Đất Xanh, Batdongsan 8/1/2024), nhưng giá cả vẫn tăng (Tuổi Trẻ 23/1/2024):"
+],
+[
+"table",
+[
+[
+"Năm 2023",
+"So năm trước"
+],
+[
+"CPI bình quân",
+"+3,25%"
+],
+[
+"Giáo dục",
+"+7,44%"
+],
+[
+"Nhà ở, vật liệu<br>xây dựng",
+"+6,58%"
+],
+[
+"Chỉ số giá vàng<br>bình quân",
+"+4,16%"
+]
+]
+],
+[
+"p",
+"Khác lần ấy: năm nay giá cả tăng nhanh hơn (bình quân 11 tháng 4,44% so với 3,25% cả năm 2023), và vàng đã lên đỉnh rồi rơi gần 30%."
+],
+[
+"h2",
+"Phép thử 5 phút: nhà mình đang dư hay đang hụt?"
+],
+[
+"p",
+"So thu nhập và chi tiêu tháng vừa rồi với cùng tháng năm ngoái, xem mỗi bên tăng bao nhiêu phần trăm:"
+],
+[
+"table",
+[
+[
+"Kết quả",
+"Nghĩa là"
+],
+[
+"A. Thu tăng nhanh hơn chi<br>từ 2 điểm % trở lên",
+"Đang dư ra"
+],
+[
+"B. Chênh dưới 2 điểm %",
+"Đang giữ được"
+],
+[
+"C. Chi tăng nhanh hơn thu<br>từ 2 điểm % trở lên",
+"Đang hụt,<br>như nhà Thu"
+]
+]
+],
+[
+"p",
+"Đây là mốc em tự đặt để soi, không phải lời khuyên chung. Nhà Thu thu +3%, chi +6,4%, chênh hơn 3 điểm: chồng chị mang cơm đi làm 3 ngày một tuần, bớt khoảng 200 nghìn, vừa bằng phần hụt."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Nghĩ vàng, nhà rẻ thì cái gì cũng rẻ:</b> tài sản không nằm trong giỏ đi chợ.",
+"<b>Lấy thu nhập bình quân cả nước làm của mình:</b> +9,9% cả nước, nhà Thu chỉ +3%.",
+"<b>Thấy CPI tháng 11 giảm 1,41% là yên tâm:</b> phần giảm chủ yếu nhờ xăng, so cùng kỳ vẫn tăng."
+]
+],
+[
+"h2",
+"Checklist cho cuốn sổ nhà mình"
+],
+[
+"ol",
+[
+"Kẻ thêm cột thu nhập cạnh cột chi.",
+"So đúng 12 tháng, cùng tháng năm ngoái.",
+"Tìm dòng tăng nhanh nhất, bớt ở đó trước.",
+"Giữ quỹ dự phòng đủ vài tháng trước khi nghĩ vàng hay nhà đang rẻ.",
+"Theo dõi CPI tháng 12, giá gas, điện, học phí."
+]
+],
+[
+"p",
+"Chỉ số giá và tin vĩ mô cập nhật mỗi ngày ở <a href=\"/\">trang chủ</a>. Muốn so thu với chi nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Cục Thống kê qua Nhân Dân 3/11/2026, nso.gov.vn (CPI tháng 10/2026), Nhà Đầu Tư 3/12/2026 (CPI tháng 11/2026), Đại biểu Nhân dân 8/10/2026 (thu nhập quý III); Lao Động, Pháp luật 18/6/2026 (WiGroup, đỉnh SJC); Người Quan Sát 1/12/2026; Znews 15/10/2026 (Batdongsan); CafeF 18/10/2026 (HoREA, Bộ Xây dựng); Batdongsan 8/1/2024; Tuổi Trẻ 23/1/2024; SGGP 29/12/2023. Nhà Thu, nhà Bình là giả định; phép tính em tự làm.</small>"
 ]
 ]
 }
