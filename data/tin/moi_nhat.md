@@ -1,8 +1,5 @@
 # Tin nóng 2026-12-04 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
-- **[6] Thẩm phán Mỹ cấm luật sư dùng AI tranh tụng tại tòa** – Thanh Niên Thế giới · Tue, 01 Dec 26 2
-  Hãng AFP ngày 1.12 đưa tin một thẩm phán liên bang Mỹ vừa ban hành lệnh cấm sử dụng trí tuệ nhân tạo (AI) để soạn câu trả lời ngay tại phòng xử án, sau khi luật sư liên tục đọc lập luận do chatbot soạn thảo.
-  https://thanhnien.vn/tham-phan-my-cam-luat-su-dung-ai-tranh-tung-tai-toa-18526120119503874.htm
 - **[5] UAV Iran 'từng qua mặt mọi biện pháp cảnh giới' của Mỹ ở Trung Đông** – VnExpress Thế giới · Thu, 03 Dec 2026
   Lưới cảnh giới của Mỹ không phát hiện được UAV Iran trước khi nó lao xuống trung tâm chỉ huy ở Kuwait, khiến 6 người thiệt mạng hồi tháng 3.
   https://vnexpress.net/uav-iran-tung-qua-mat-moi-bien-phap-canh-gioi-cua-my-o-trung-dong-5151573.html
@@ -33,6 +30,9 @@
 - **[4] Hãng bay Mỹ bị tố 'phân biệt đối xử' với khách châu Á** – VnExpress Thế giới · Wed, 02 Dec 2026
   Người phụ nữ Trung Quốc tố hãng bay American Airlines phân biệt đối xử khi yêu cầu cô và một khách Ấn Độ rời khoang hạng nhất với lý do "ghế hỏng".
   https://vnexpress.net/hang-bay-my-bi-to-phan-biet-doi-xu-voi-khach-chau-a-5150909.html
+- **[4] Giá vàng thế giới lên cao nhất hai tuần** – VnExpress Kinh doanh · Fri, 04 Dec 2026
+  Giá vàng lần đầu quay lại mốc 3.700 USD kể từ giữa tháng 11, một phần do tiền số toàn cầu bị bán tháo
+  https://vnexpress.net/gia-vang-the-gioi-len-cao-nhat-hai-tuan-5152151.html
 - **[4] Bitcoin lao dốc xuống đáy hai năm** – VnExpress Kinh doanh · Thu, 03 Dec 2026
   Bitcoin có lúc về sát 52.100 USD trước lo ngại máy tính lượng tử phá vỡ hệ thống mã hóa và dòng vốn tiếp tục rút khỏi thị trường.
   https://vnexpress.net/bitcoin-lao-doc-xuong-day-hai-nam-5152072.html
@@ -45,6 +45,9 @@
 - **[4] Xuất khẩu sầu riêng cao kỷ lục, tăng gấp 9 lần sau 4 năm** – VnExpress Kinh doanh · Tue, 01 Dec 2026
   10 tháng, xuất khẩu sầu riêng đạt gần 4 tỷ USD - cao kỷ lục, mức này tăng hơn 9 lần so với năm 2022, chủ yếu nhờ sức mua lớn từ Trung Quốc.
   https://vnexpress.net/xuat-khau-sau-rieng-cao-ky-luc-tang-gap-9-lan-sau-4-nam-5151016.html
+- **[4] Tin tức thế giới 4-12: Chip Nvidia bị buôn lậu qua Trung Quốc; Đức gửi thêm tên lửa cho Ukraine** – Tuổi Trẻ Thế giới · 12/4/2026 6:27:0
+  CEO Jensen Huang cho rằng máy tính gắn chip Nvidia bị đưa sang Trung Quốc; 500 binh sĩ quốc tế sắp được triển khai tới Gaza.
+  https://tuoitre.vn/tin-tuc-the-gioi-4-12-chip-nvidia-bi-buon-lau-qua-trung-quoc-duc-gui-them-ten-lua-cho-ukraine-10026120406071633.htm
 - **[4] Quan hệ với Mỹ rạn nứt, Đan Mạch hợp tác với Pháp về răn đe hạt nhân** – Tuổi Trẻ Thế giới · 12/3/2026 5:33:0
   Đan Mạch và Pháp sẽ ký tuyên bố về ý định răn đe hạt nhân, khi châu Âu tăng cường năng lực tự chủ quốc phòng và an ninh.
   https://tuoitre.vn/quan-he-voi-my-ran-nut-dan-mach-hop-tac-voi-phap-ve-ran-de-hat-nhan-100261203161728933.htm
@@ -60,9 +63,9 @@
 - **[4] Tin tức quốc tế ngày 3.12: Mỹ cảnh báo về Ukraine, Israel có diễn biến nóng** – Thanh Niên Thế giới · Thu, 03 Dec 26 0
   Ngoại trưởng Mỹ Marco Rubio cảnh báo nguy cơ xung đột tại Ukraine lan rộng trong khi cuộc đàm phán lập chính phủ mới tại Israel có diễn biến bất ngờ.
   https://thanhnien.vn/tin-tuc-quoc-te-ngay-312-my-canh-bao-ve-ukraine-israel-co-dien-bien-nong-185261203062819234.htm
-- **[4] Phiên tòa định đoạt số phận lệnh cấm súng AR-15 tại Mỹ** – Thanh Niên Thế giới · Wed, 02 Dec 26 0
-  Dự kiến hôm nay (2.12), Tòa án Tối cao Mỹ mở phiên tranh tụng về tính hợp hiến của lệnh cấm súng trường bán tự động như AR-15, nơi cách diễn giải trong án lệ cũ có thể định hình lại luật kiểm soát súng đạn tại nước này.
-  https://thanhnien.vn/phien-toa-dinh-doat-so-phan-lenh-cam-sung-ar-15-tai-my-185261201222844921.htm
+- **[3] Jesen Huang lần đầu công khai thừa nhận quan hệ với Alice Huang** – VnExpress Thế giới · Fri, 04 Dec 2026
+  CEO Nvidia công khai xác nhận quan hệ tình ái với Alice Huang khi điều trần tại Thượng viện Mỹ, khẳng định không cung cấp thông tin nhạy cảm nào.
+  https://vnexpress.net/jesen-huang-lan-dau-cong-khai-thua-nhan-quan-he-voi-alice-huang-5152144.html
 - **[3] Ông Trump ca ngợi quà từ Tổng thống Azerbaijan là 'kiệt tác'** – VnExpress Thế giới · Wed, 02 Dec 2026
   Tổng thống Azerbaijan Ilham Aliyev tặng ông Donald Trump tấm thảm kiểu Ba Tư dệt chân dung, được lãnh đạo Mỹ ca ngợi là "kiệt tác".
   https://vnexpress.net/ong-trump-ca-ngoi-qua-tu-tong-thong-azerbaijan-la-kiet-tac-5151478.html
@@ -72,6 +75,3 @@
 - **[3] Jensen Huang bị chỉ trích 'quá ngây thơ' sau phiên điều trần 11 tiếng** – VnExpress Thế giới · Wed, 02 Dec 2026
   CEO Nvidia trải qua phiên điều trần dài 11 tiếng, bị nghị sĩ Mỹ chỉ trích quá ngây thơ trước những tính toán của Trung Quốc về công nghệ AI.
   https://vnexpress.net/jensen-huang-bi-chi-trich-qua-ngay-tho-sau-phien-dieu-tran-11-tieng-5151309.html
-- **[3] Chuẩn tướng Ukraine vạch lằn ranh đỏ về Donbass** – VnExpress Thế giới · Wed, 02 Dec 2026
-  Tướng Andriy Biletsky, chỉ huy chiến dịch phản công Vivaldi, tuyên bố việc rút quân khỏi những vùng đang kiểm soát ở Donbass là "không thể chấp nhận".
-  https://vnexpress.net/chuan-tuong-ukraine-vach-lan-ranh-do-ve-donbass-5150354.html
