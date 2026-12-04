@@ -577,8 +577,8 @@ PLAT.ready.then(() => {
   function updJade() { document.querySelectorAll('.jadeN').forEach((e) => { e.textContent = JADE; }); }
   function addJade(n) { JADE += n; saveEco(); updJade(); }
   const adOK = () => !(PLAT.cg && (PLAT.adblock || PLAT.noAds));
-  const AD = PLAT.cg ? '🎬' : '🎁';
-  const adTxt = (cg, free) => AD + ' ' + (PLAT.cg ? cg : free);
+  const AD = (PLAT.cg || PLAT.y8) ? '🎬' : '🎁';
+  const adTxt = (cg, free) => AD + ' ' + ((PLAT.cg || PLAT.y8) ? cg : free);
   const CD = {}, cdLeft = (k) => Math.max(0, Math.ceil(((CD[k] || 0) - Date.now()) / 1000));
   const noAdNote = () => (__EN?'<small class="noad">Ad blocker is on — use Jade to unlock</small>':'<small class="noad">Trình chặn quảng cáo đang bật — dùng Ngọc để mở</small>');
   function rewarded(key, cdSec, cb) {

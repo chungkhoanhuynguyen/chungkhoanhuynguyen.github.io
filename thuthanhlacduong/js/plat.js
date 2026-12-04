@@ -16,6 +16,13 @@ window.PLAT = (function () {
   P.ready = new Promise(function (res) {
     var done = false, fin = function () { if (!done) { done = true; res(P); } };
     setTimeout(fin, 6000); // SDK treo/bị chặn thì vẫn vào game
+    var Y = window.Y8CFG;
+    if (Y && Y.force && Y.appId) { // Y8: SDK quảng cáo của Y8
+      P.y8 = true; var to = setTimeout(fin, 4000);
+      window.addEventListener('y8sdk.ready', function () { try { window.y8Sdk = y8.sdk(); y8Sdk.init({ appId: Y.appId, autoLogin: false }, { gameId: Y.gameId, preloadAdBreaks: 'on', sound: 'on', onReady: function () {} }); } catch (e) {} clearTimeout(to); fin(); }, { once: true });
+      var sc = document.createElement('script'); sc.src = 'https://cdn.y8.com/minimal-sdk/2-0/y8.min.js';
+      sc.onload = function () { try { if (window.y8 && y8.emitReadyEvent) y8.emitReadyEvent(); } catch (e) {} };
+      sc.onerror = function () { P.y8 = false; fin(); }; document.head.appendChild(sc); return; }
     if (!window.__CG) { fin(); return; }
     var go = function () {
       sdk = window.CrazyGames && window.CrazyGames.SDK; if (!sdk) { fin(); return; }
@@ -45,6 +52,13 @@ window.PLAT = (function () {
   var adBusy = false;
   P.ad = function (type) {
     return new Promise(function (res) {
+      if (P.y8 && window.y8Sdk && !adBusy) { // Y8: reward / next
+        adBusy = true; var gv = false, ov8 = document.getElementById('adov'), fin8 = function () { adBusy = false; if (ov8) ov8.hidden = true; if (window.Sfx && Sfx.adMute) Sfx.adMute(false); res(type === 'rewarded' ? gv : true); };
+        try { if (window.Sfx && Sfx.adMute) Sfx.adMute(true);
+          if (type === 'rewarded') y8Sdk.showAd({ type: 'reward', name: 'reward', beforeAd: function () { if (ov8) ov8.hidden = false; }, beforeReward: function (f) { f(); }, adViewed: function () { gv = true; }, adDismissed: function () {}, adBreakDone: fin8 });
+          else y8Sdk.showAd({ type: 'next', name: 'next', beforeAd: function () { if (ov8) ov8.hidden = false; }, adBreakDone: fin8 });
+        } catch (e) { fin8(); }
+        return; }
       if (!P.cg) { res(type === 'rewarded'); return; }
       if (adBusy) { res(false); return; }
       adBusy = true; var ov = document.getElementById('adov'), wasPlay = playing, ended = false;
