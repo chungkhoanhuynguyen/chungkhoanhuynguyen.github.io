@@ -59,7 +59,7 @@ for _x in raw:
     if isinstance(_x.get("cap"), (list, tuple)): _x["cap"] = tuple(_LP(c) for c in _x["cap"])
     elif isinstance(_x.get("cap"), str): _x["cap"] = _LP(_x["cap"])
 try:
-    import kiem_loi; _QCV = [q for q in kiem_loi.kiem([{"loi": x.get("say", "")} for x in raw if not x.get("cta")], None, False) if not (g.get("XH_BAN") and "'bạn'" in q)]
+    import kiem_loi; _QCV = [q for q in kiem_loi.kiem([{"loi": x.get("say", "")} for x in raw if not x.get("cta")], None, False, dai=True) if not (g.get("XH_BAN") and "'bạn'" in q)]
 except Exception as _e: _QCV = []
 
 def conv(sc):

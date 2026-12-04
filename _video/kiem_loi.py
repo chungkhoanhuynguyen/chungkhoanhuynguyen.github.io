@@ -12,7 +12,7 @@ CAM = [(r"\btôi\b|(?<!\d )(?<!người )\bbạn\b(?!\s*(bè|nào|học|đồng 
        (r"\bmột phần\b(?! trăm)", "'một phần …' ra phụ đề '1 phần' (CH2011VON, CH2211VANG, CH2311DN V1) – nói 'khoảng X phần trăm' hoặc 'có nguyên nhân từ'"),
        (r"\b(OK|ok|wow|(?<!nhập )(?<!xuất )siêu(?! thị)(?! âm)(?! xe)|cực kỳ khủng|bùng nổ|x\d+ tài khoản)\b", "từ giật gân/thiếu chuẩn mực")]
 CHU_NGU = r"\b(em|anh chị|ngân hàng|nhà nước|NHNN|thị trường|cổ phiếu|doanh nghiệp|công ty|giá|lãi suất|đây|điều|số tiền|khoản|kỳ hạn|tin|mốc|hợp đồng|hai bên|nhà đầu tư|dòng tiền|lợi nhuận|vốn|họ|nó|các|mỗi|như vậy|vì vậy|tuy nhiên|theo|nếu|khi|trong|sau|từ|với|hạn mức|quy mô|chênh|đợt|cơ chế|hoán đổi|[A-Z]{3}\b)"
-def kiem(canh, cau_hoi=None, tin_nong=True):
+def kiem(canh, cau_hoi=None, tin_nong=True, dai=False):
     loi = []
     for i, c in enumerate(canh):
         t = c.get("loi", "")
@@ -33,6 +33,14 @@ def kiem(canh, cau_hoi=None, tin_nong=True):
         tin = " ".join(c.get("loi", "") for c in canh[:4])   # dẫn chuyện kiểu TBCK: hỏi → niềm tin → chuyện trước/sau → tin
         if len(tin.split()) < 25 or not re.search(r"\bvừa\b|\bhôm nay\b|\bsáng nay\b|\bchiều nay\b|\btối qua\b|\bphiên\b", tin, re.I):
             loi.append("LỖI cảnh 1–4: chưa nói rõ TIN GÌ (ai – vừa làm gì – bao nhiêu – khi nào)")
+    if dai and canh:
+        # (4/12 QL1: 4/9 video dài CH0712NS/TS/TG, CH0812DA mở thẳng bằng tin, lọt máy soát vì trước đây chỉ kiểm tin_nong) →
+        # video dài: 2 cảnh đầu (~30 giây) phải có câu hỏi/câu chuyện chạm anh chị, câu đầu KHÔNG được là câu đưa tin.
+        t2 = " ".join(c.get("loi", "") for c in canh[:2]); c0 = re.split(r"(?<=[.!?])\s+", canh[0].get("loi", "").strip())[0]
+        if "?" not in t2 or not re.search(r"anh chị|nhà mình|mình|ai trong", t2, re.I):
+            loi.append("LỖI mở bài video dài: 2 cảnh đầu phải có câu hỏi hoặc câu chuyện chạm anh chị (có dấu ?), chưa vào tin vội")
+        if re.match(r"\s*(theo |ngày \d|sáng |chiều |tối |hôm qua|vừa |tổng cục|cục thống kê|ngân hàng nhà nước|bộ |chính phủ|quốc hội|tháng \d+ vừa|quý \w+ vừa)", c0, re.I) or re.match(r"\s*(NHNN|[A-Z]{3}\b)", c0):
+            loi.append("LỖI mở bài video dài: câu đầu là câu đưa tin (\"%s…\") – mở bằng câu hỏi/tình huống người thật trước" % c0[:50])
     if cau_hoi is not None:
         q = cau_hoi.get("loi", "")
         if not q.strip().endswith("?"): loi.append("LỖI câu kết: phải là câu hỏi mở, kết bằng dấu ?")
