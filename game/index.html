@@ -55,7 +55,7 @@ footer{margin-top:56px;padding:24px 0 100px;border-top:1px solid var(--ln);font-
 <style>
 #intro{position:fixed;inset:0;z-index:9999;background:#070403;overflow:hidden;perspective:900px;display:flex;align-items:center;justify-content:center;transition:opacity .7s ease,visibility .7s}
 #intro.off{opacity:0;visibility:hidden}
-#intro video{position:absolute;left:0;top:0;width:100%;height:118%;object-fit:cover;object-position:center top;transform-origin:center top;transform:scale(1.15);animation:inzoom 14s ease-out forwards;filter:saturate(1.1) brightness(.75)}
+#intro video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.15);animation:inzoom 14s ease-out forwards;filter:saturate(1.1) brightness(.75)}
 @keyframes inzoom{to{transform:scale(1)}}
 #intro .vg{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 35%,rgba(5,3,2,.85) 100%)}
 #intro .cl{position:absolute;left:-30%;width:160%;height:40%;background:radial-gradient(ellipse at center,rgba(255,236,200,.16),rgba(255,236,200,0) 60%);filter:blur(8px);animation:cld 26s linear infinite}
@@ -75,7 +75,7 @@ footer{margin-top:56px;padding:24px 0 100px;border-top:1px solid var(--ln);font-
 #mus{position:fixed;right:14px;bottom:14px;z-index:9000;width:44px;height:44px;border-radius:50%;border:1px solid #e0b55a;background:rgba(20,12,6,.85);color:#f3d48a;font-size:19px;cursor:pointer;display:none}
 @media (prefers-reduced-motion:reduce){#intro *{animation:none!important}}
 </style>
-<div id="intro"><video muted autoplay loop playsinline preload="auto" poster="hktd-hero.jpg?v=2"><source src="../thienkiemmon/login_bg.mp4?v=2" type="video/mp4"></video>
+<div id="intro"><video muted autoplay loop playsinline preload="auto" poster="hktd-trailer.jpg?v=1"><source src="hktd-trailer.mp4?v=1" type="video/mp4"></video>
 <div class="cl b"></div><div class="cl a"></div><canvas id="inp"></canvas><div class="vg"></div>
 <div class="st"><div class="em"></div><h2>Huyền Kiếm Tiên Đồ</h2><div class="sb">Ngự kiếm biển mây · Đột phá thành tiên</div><button class="go" id="ingo">⚔ Chạm để nhập thế</button></div>
 <button class="sk" id="insk">Bỏ qua ›</button></div>
@@ -104,6 +104,7 @@ footer{margin-top:56px;padding:24px 0 100px;border-top:1px solid var(--ln);font-
 <a href="/game/huong-dan-huyen-kiem-tien-do.html">📜 Cẩm nang<small>Tân thủ đọc trước</small></a>
 </div></div></div>
 <main class="w">
+<section id="video" style="max-width:1100px;margin:28px auto;padding:0 16px"><h2 class="t">Video giới thiệu</h2><video controls playsinline preload="none" poster="hktd-trailer.jpg?v=1" style="width:100%;border-radius:14px;border:1px solid rgba(232,192,106,.45);background:#000" aria-label="Video giới thiệu Huyền Kiếm Tiên Đồ"><source src="hktd-trailer.mp4?v=1" type="video/mp4"></video><p style="font-size:14px;opacity:.8;margin-top:8px">Cảnh quay thật trong game: săn thần thú, tuyệt kỹ thánh địa, đột phá cảnh giới và Tiên Thành. Nhạc: bài hát chủ đề Huyền Kiếm Tiên Đồ.</p></section>
 <section id="tin-tuc"><h2 class="t">Tin tức & sự kiện</h2><div class="news">
 <a class="feat" href="#su-kien"><div><b>Bí Cảnh Huyết Nguyệt mở mỗi 2 giờ</b><span>Giờ chẵn giờ Việt Nam. Tu vi và đồ rơi cao hơn nhiều, tranh rương với tu sĩ khác.</span></div></a>
 <div class="tabs"><div class="tb"><button class="on" data-t="t1">Tin nóng</button><button data-t="t2">Sự kiện</button><button data-t="t3">Hướng dẫn</button></div>
