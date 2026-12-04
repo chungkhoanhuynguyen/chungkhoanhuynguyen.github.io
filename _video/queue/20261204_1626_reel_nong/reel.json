@@ -1,0 +1,1806 @@
+[
+ {
+  "key": "SN0412SODO",
+  "tieu_de": "Cho mượn sổ đỏ để lấy lãi 500 triệu mỗi năm, giờ thành người ở nhờ trong chính nhà mình???",
+  "hook": [
+   "LÃI 500 TRIỆU/NĂM",
+   "THÀNH Ở NHỜ?"
+  ],
+  "nhan": "ĐỌC HỒ SƠ TÒA · 4/12/2026",
+  "short_caption": "Tại phiên xử vụ Shark Thủy, một cặp vợ chồng hưu trí ở Hà Nội kể cho mượn sổ đỏ để nhận khoảng 500 triệu mỗi năm, nhưng hồ sơ ghi họ đã ký chuyển nhượng nhà giá 1 tỷ. Nguồn: Tuổi Trẻ 4/12/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "NHÀ ANH CHỊ THÌ SAO?",
+   "loi": "Người quen rủ cho mượn sổ đỏ lấy lãi, anh chị A: từ chối luôn, hay B: hỏi luật sư rồi mới tính?",
+   "loi_doc": "Người quen rủ cho mượn sổ đỏ lấy lãi, anh chị A: từ chối luôn, hay B: hỏi luật sư rồi mới tính?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "NHÀ ANH CHỊ THÌ SAO?",
+    "dong": [
+     [
+      "A: TỪ CHỐI LUÔN",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: HỎI LUẬT SƯ",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline_(time_lapse).webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "house keys property documents",
+  "canh": [
+   {
+    "chu_to": "Ở NHỜ NHÀ MÌNH?",
+    "loi": "Đang ở nhà mình, bỗng có người báo: ông đang ở nhờ nhà ngân hàng. Khoan, chuyện có thật, được kể tại phiên xử vụ Shark Thủy, báo đăng ngày 4/12.",
+    "loi_doc": "Đang ở nhà mình, bỗng có người báo: ông đang ở nhờ nhà ngân hàng. Khoan, chuyện có thật, được kể tại phiên xử vụ Shark Thủy, báo đăng ngày bốn tháng mười hai.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "PHIÊN XỬ VỤ SHARK THỦY",
+     "dong": [
+      [
+       "Ở NHỜ",
+       120,
+       "do"
+      ],
+      [
+       "TRONG CHÍNH NHÀ MÌNH",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 4/12/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "NHÀ ĐANG Ở",
+      "THÀNH NHÀ NGƯỜI KHÁC?"
+     ],
+     "lat": "CHUYỆN CÓ THẬT",
+     "tu": "Khoan",
+     "phu": "Tuổi Trẻ 4/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "ở nhờ"
+    ]
+   },
+   {
+    "chu_to": "500 TRIỆU MỖI NĂM",
+    "loi": "Vợ chồng ông Q. ở Hà Nội sống bằng lương hưu. Qua người quen, ông đưa sổ đỏ cho Shark Thủy mượn, được hứa khoảng 500 triệu mỗi năm, vài năm sau trả nhà.",
+    "loi_doc": "Vợ chồng ông Q. ở Hà Nội sống bằng lương hưu. Qua người quen, ông đưa sổ đỏ cho Shark Thủy mượn, được hứa khoảng năm trăm triệu mỗi năm, vài năm sau trả nhà.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "LỜI HỨA KHI MƯỢN SỔ ĐỎ",
+     "dong": [
+      [
+       "500 TRIỆU/NĂM",
+       100,
+       "vang"
+      ],
+      [
+       "VÀI NĂM SAU TRẢ NHÀ",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 4/12/2026"
+    },
+    "tu_khoa": [
+     "500"
+    ]
+   },
+   {
+    "chu_to": "1 TỶ HAY 5 TỶ?",
+    "loi": "Nhưng hồ sơ tòa ghi: ngày 23/2/2018, hai ông bà ký hợp đồng chuyển nhượng nhà đất giá 1 tỷ, trong khi thỏa thuận hợp tác lại định giá căn nhà 5 tỷ.",
+    "loi_doc": "Nhưng hồ sơ tòa ghi: ngày hai mươi ba tháng hai năm hai nghìn không trăm mười tám, hai ông bà ký hợp đồng chuyển nhượng nhà đất giá một tỷ, trong khi thỏa thuận hợp tác lại định giá căn nhà năm tỷ.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "CÙNG MỘT CĂN NHÀ (TỶ ĐỒNG)",
+     "nguon": "Tuổi Trẻ 4/12/2026",
+     "hang": [
+      [
+       "HỢP ĐỒNG CHUYỂN NHƯỢNG",
+       1
+      ],
+      [
+       "THỎA THUẬN HỢP TÁC",
+       5
+      ]
+     ],
+     "noi": [
+      0
+     ],
+     "dv": " TỶ",
+     "max": 6
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "CÙNG MỘT CĂN NHÀ · TỶ ĐỒNG",
+     "a": [
+      "THỎA THUẬN HỢP TÁC",
+      5
+     ],
+     "b": [
+      "HỢP ĐỒNG CHUYỂN NHƯỢNG",
+      1
+     ],
+     "dv": "",
+     "tu_b": "1 tỷ",
+     "max": 6,
+     "nguon": "Tuổi Trẻ 4/12/2026 (hồ sơ tòa)"
+    },
+    "tu_khoa": [
+     "1 tỷ"
+    ]
+   },
+   {
+    "chu_to": "NGÂN HÀNG GÕ CỬA",
+    "loi": "Ngày 19/6/2024, nhân viên ngân hàng đến báo ông đang ở nhờ. Tại tòa, ông hỏi: nếu ngân hàng xiết nhà thì chúng tôi ở đâu?",
+    "loi_doc": "Ngày mười chín tháng sáu năm hai nghìn không trăm hai mươi bốn, nhân viên ngân hàng đến báo ông đang ở nhờ. Tại tòa, ông hỏi: nếu ngân hàng xiết nhà thì chúng tôi ở đâu?",
+    "anh": [],
+    "the": {
+     "loai": "chuoi",
+     "tieu": "TỪ SỔ ĐỎ ĐẾN Ở NHỜ",
+     "nguon": "Tuổi Trẻ 4/12/2026",
+     "buoc": [
+      "2018: KÝ GIẤY GIÁ 1 TỶ",
+      "19/6/2024: BÁO Ở NHỜ",
+      "12/2026: HỎI TẠI TÒA"
+     ],
+     "mau": [
+      "tim",
+      "tim",
+      "do"
+     ]
+    },
+    "tu_khoa": [
+     "ở nhờ"
+    ]
+   },
+   {
+    "chu_to": "ĐỌC KỸ TRƯỚC KHI KÝ",
+    "loi": "Bài học cho cả nhà: lãi hứa càng cao, càng phải đọc kỹ từng tờ mình ký. Đừng ký chỉ vì tin người quen.",
+    "loi_doc": "Bài học cho cả nhà: lãi hứa càng cao, càng phải đọc kỹ từng tờ mình ký. Đừng ký chỉ vì tin người quen.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "GIỮ NHÀ CHO GIA ĐÌNH",
+     "dong": [
+      [
+       "ĐỌC KỸ TỪNG TỜ",
+       80,
+       "vang"
+      ],
+      [
+       "TRƯỚC KHI KÝ",
+       64,
+       "trang"
+      ]
+     ]
+    },
+    "tu_khoa": [
+     "đọc kỹ"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "SN0412SHIPPER",
+  "tieu_de": "Shipper gọi báo có đơn 50 nghìn, chuyển khoản xong lại bị dọa trừ tiền hội viên: cả nhà đã biết chiêu này???",
+  "hook": [
+   "ĐƠN 50 NGHÌN",
+   "MẤT CẢ TÀI KHOẢN?"
+  ],
+  "nhan": "CÔNG AN CẢNH BÁO · 4/12/2026",
+  "short_caption": "Công an Đồng Nai cảnh báo chiêu giả shipper báo đơn thu hộ 50 – 250 nghìn, rồi dọa phí hội viên, gửi link giả để lấy mật khẩu và mã OTP ngân hàng. Nguồn: Kênh14 4/12/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "NHÀ MÌNH GẶP CHƯA?",
+   "loi": "Nhà anh chị đã ai nhận cuộc gọi kiểu này chưa, A: gặp rồi, hay B: chưa gặp?",
+   "loi_doc": "Nhà anh chị đã ai nhận cuộc gọi kiểu này chưa, A: gặp rồi, hay B: chưa gặp?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "NHÀ MÌNH GẶP CHƯA?",
+    "dong": [
+     [
+      "A: GẶP RỒI",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHƯA GẶP",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline_(time_lapse).webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "delivery parcel smartphone",
+  "canh": [
+   {
+    "chu_to": "CHUYỂN TRƯỚC NHÉ?",
+    "loi": "Shipper gọi: chị có đơn 50 nghìn, không ở nhà thì chuyển khoản trước nhé. Khoan, đây là chiêu lừa vừa được công an cảnh báo ngày 4/12.",
+    "loi_doc": "Shipper gọi: chị có đơn năm mươi nghìn, không ở nhà thì chuyển khoản trước nhé. Khoan, đây là chiêu lừa vừa được công an cảnh báo ngày bốn tháng mười hai.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "GIẢ SHIPPER · 4/12/2026",
+     "dong": [
+      [
+       "CHUYỂN TRƯỚC?",
+       100,
+       "do"
+      ],
+      [
+       "CHIÊU LỪA MỚI",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Kênh14 4/12/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "SHIPPER GỌI",
+      "CHUYỂN TRƯỚC NHÉ?"
+     ],
+     "lat": "CHIÊU LỪA MỚI",
+     "tu": "Khoan",
+     "phu": "Công an Đồng Nai · Kênh14 4/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "50"
+    ]
+   },
+   {
+    "chu_to": "ĐƠN THU HỘ GIẢ",
+    "loi": "Công an Đồng Nai nói chiêu giả shipper đang biến tướng. Bước một: báo đơn thu hộ nhỏ, từ 50 đến 250 nghìn, xin anh chị chuyển khoản trước.",
+    "loi_doc": "Công an Đồng Nai nói chiêu giả shipper đang biến tướng. Bước một: báo đơn thu hộ nhỏ, từ năm mươi đến hai trăm năm mươi nghìn, xin anh chị chuyển khoản trước.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "BƯỚC 1",
+     "dong": [
+      [
+       "50.000 – 250.000 Đ",
+       80,
+       "vang"
+      ],
+      [
+       "ĐƠN THU HỘ GIẢ",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Kênh14 4/12/2026"
+    },
+    "dt": {
+     "loai": "ban_goc",
+     "dong": [
+      [
+       "Theo Công an Đồng Nai, chiêu mạo danh",
+       "dam"
+      ],
+      [
+       "nhân viên giao hàng tiếp tục biến tướng.",
+       "dam"
+      ]
+     ],
+     "to": [
+      [
+       1,
+       "biến tướng"
+      ]
+     ],
+     "nhan": "BẢN GỐC",
+     "nguon": "Kênh14 4/12/2026"
+    },
+    "tu_khoa": [
+     "biến tướng"
+    ]
+   },
+   {
+    "chu_to": "DỌA PHÍ HỘI VIÊN",
+    "loi": "Bước hai: chuyển xong, chúng báo anh chị lỡ đăng ký gói hội viên vài triệu mỗi tháng, rồi nhắn Zalo gửi đường link chăm sóc khách hàng giả để hủy gói.",
+    "loi_doc": "Bước hai: chuyển xong, chúng báo anh chị lỡ đăng ký gói hội viên vài triệu mỗi tháng, rồi nhắn Zalo gửi đường link chăm sóc khách hàng giả để hủy gói.",
+    "anh": [],
+    "the": {
+     "loai": "chuoi",
+     "tieu": "KỊCH BẢN LỪA",
+     "nguon": "Kênh14 4/12/2026",
+     "buoc": [
+      "BÁO ĐƠN THU HỘ NHỎ",
+      "DỌA PHÍ HỘI VIÊN",
+      "GỬI LINK HỦY GÓI GIẢ"
+     ],
+     "mau": [
+      "tim",
+      "tim",
+      "do"
+     ]
+    },
+    "tu_khoa": [
+     "link"
+    ]
+   },
+   {
+    "chu_to": "ĐỪNG NHẬP OTP",
+    "loi": "Bước cuối: trang giả bắt chọn ngân hàng, nhập tên đăng nhập, mật khẩu và mã OTP. Nhập xong, tài khoản bị chiếm, tiền bị chuyển đi.",
+    "loi_doc": "Bước cuối: trang giả bắt chọn ngân hàng, nhập tên đăng nhập, mật khẩu và mã O T P. Nhập xong, tài khoản bị chiếm, tiền bị chuyển đi.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "BƯỚC CUỐI",
+     "dong": [
+      [
+       "KHÔNG NHẬP OTP",
+       88,
+       "do"
+      ],
+      [
+       "VÀO LINK LẠ",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "Kênh14 4/12/2026"
+    },
+    "tu_khoa": [
+     "OTP"
+    ]
+   },
+   {
+    "chu_to": "DẶN BỐ MẸ",
+    "loi": "Cách chặn: mở ứng dụng mua hàng để kiểm tra đơn, không chuyển tiền cho số lạ, không bấm link hủy gói. Dặn luôn bố mẹ ở nhà.",
+    "loi_doc": "Cách chặn: mở ứng dụng mua hàng để kiểm tra đơn, không chuyển tiền cho số lạ, không bấm link hủy gói. Dặn luôn bố mẹ ở nhà.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CÁCH CHẶN",
+     "dong": [
+      [
+       "MỞ APP KIỂM TRA",
+       72,
+       "vang"
+      ],
+      [
+       "DẶN BỐ MẸ Ở NHÀ",
+       60,
+       "trang"
+      ]
+     ]
+    },
+    "tu_khoa": [
+     "kiểm tra"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "SN0412NGHIHUU",
+  "tieu_de": "Từ năm 2027 tuổi nghỉ hưu tăng tiếp: bố mẹ, vợ chồng mình bao giờ mới được về hưu???",
+  "hook": [
+   "NGHỈ HƯU 2027",
+   "LÙI THÊM BAO LÂU?"
+  ],
+  "nhan": "ĐỌC LUẬT · 4/12/2026",
+  "short_caption": "Năm 2027 tuổi nghỉ hưu nam 61 tuổi 9 tháng, nữ 57 tuổi 4 tháng; nam đủ 62 tuổi năm 2028, nữ đủ 60 tuổi năm 2035 theo Bộ luật Lao động 2019. Nguồn: Tuổi Trẻ 4/12/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "NGHỈ ĐÚNG TUỔI?",
+   "loi": "Anh chị muốn A: nghỉ hưu đúng tuổi, hay B: làm thêm vài năm nữa?",
+   "loi_doc": "Anh chị muốn A: nghỉ hưu đúng tuổi, hay B: làm thêm vài năm nữa?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "NGHỈ ĐÚNG TUỔI?",
+    "dong": [
+     [
+      "A: NGHỈ ĐÚNG TUỔI",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: LÀM THÊM",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline_(time_lapse).webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "elderly couple walking park",
+  "canh": [
+   {
+    "chu_to": "60 VÀ 55 CÒN ĐÚNG?",
+    "loi": "Năm sau nhà mình ai tới tuổi nghỉ hưu? Khoan, đừng tính theo mốc 60 và 55 cũ. Tuổi Trẻ ngày 4/12 vừa nhắc lại lộ trình mới.",
+    "loi_doc": "Năm sau nhà mình ai tới tuổi nghỉ hưu? Khoan, đừng tính theo mốc sáu mươi và năm mươi lăm cũ. Tuổi Trẻ ngày bốn tháng mười hai vừa nhắc lại lộ trình mới.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "TUỔI NGHỈ HƯU",
+     "dong": [
+      [
+       "60 VÀ 55?",
+       120,
+       "do"
+      ],
+      [
+       "MỐC CŨ ĐÃ ĐỔI",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 4/12/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "NGHỈ HƯU",
+      "VẪN 60 VÀ 55?"
+     ],
+     "lat": "ĐÃ TĂNG DẦN TỪ 2021",
+     "tu": "Khoan",
+     "phu": "Bộ luật Lao động 2019 · Tuổi Trẻ 4/12/2026"
+    },
+    "tu_khoa": [
+     "khoan"
+    ]
+   },
+   {
+    "chu_to": "NĂM 2027",
+    "loi": "Năm 2027, nam nghỉ hưu ở 61 tuổi 9 tháng, nữ 57 tuổi 4 tháng, theo Bộ luật Lao động 2019.",
+    "loi_doc": "Năm hai nghìn không trăm hai mươi bảy, nam nghỉ hưu ở sáu mươi mốt tuổi chín tháng, nữ năm mươi bảy tuổi bốn tháng, theo Bộ luật Lao động hai nghìn không trăm mười chín.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "TUỔI NGHỈ HƯU NĂM 2027",
+     "dong": [
+      [
+       "NAM: 61 TUỔI 9 THÁNG",
+       64,
+       "vang"
+      ],
+      [
+       "NỮ: 57 TUỔI 4 THÁNG",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 4/12/2026"
+    },
+    "tu_khoa": [
+     "2027"
+    ]
+   },
+   {
+    "chu_to": "MỖI NĂM THÊM 3 VÀ 4 THÁNG",
+    "loi": "Từ năm 2021, mỗi năm nam tăng thêm 3 tháng, nữ tăng 4 tháng. Nam đủ 62 tuổi vào năm 2028, còn nữ tới năm 2035 mới đủ 60.",
+    "loi_doc": "Từ năm hai nghìn không trăm hai mươi mốt, mỗi năm nam tăng thêm ba tháng, nữ tăng bốn tháng. Nam đủ sáu mươi hai tuổi vào năm hai nghìn không trăm hai mươi tám, còn nữ tới năm hai nghìn không trăm ba mươi lăm mới đủ sáu mươi.",
+    "anh": [],
+    "the": {
+     "loai": "chuoi",
+     "tieu": "LỘ TRÌNH",
+     "nguon": "Tuổi Trẻ 4/12/2026",
+     "buoc": [
+      "2027: NAM 61T9 · NỮ 57T4",
+      "2028: NAM ĐỦ 62",
+      "2035: NỮ ĐỦ 60"
+     ],
+     "mau": [
+      "tim",
+      "vang",
+      "do"
+     ]
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "MỖI NĂM TĂNG THÊM · THÁNG",
+     "a": [
+      "NAM",
+      3
+     ],
+     "b": [
+      "NỮ",
+      4
+     ],
+     "dv": "",
+     "tu_b": "4 tháng",
+     "max": 5,
+     "nguon": "Bộ luật Lao động 2019 · Tuổi Trẻ 4/12/2026"
+    },
+    "tu_khoa": [
+     "4 tháng"
+    ]
+   },
+   {
+    "chu_to": "AI ĐƯỢC VỀ SỚM?",
+    "loi": "Ai được về sớm? Người đóng bảo hiểm xã hội từ 15 năm, làm nghề nặng nhọc, độc hại hoặc ở vùng đặc biệt khó khăn, được nghỉ sớm không quá 5 năm.",
+    "loi_doc": "Ai được về sớm? Người đóng bảo hiểm xã hội từ mười lăm năm, làm nghề nặng nhọc, độc hại hoặc ở vùng đặc biệt khó khăn, được nghỉ sớm không quá năm năm.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "NGHỈ HƯU SỚM",
+     "dong": [
+      [
+       "TỐI ĐA 5 NĂM",
+       84,
+       "vang"
+      ],
+      [
+       "NGHỀ NẶNG NHỌC · VÙNG KHÓ KHĂN",
+       42,
+       "trang"
+      ],
+      [
+       "ĐÓNG BHXH TỪ 15 NĂM",
+       42,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 4/12/2026"
+    },
+    "tu_khoa": [
+     "5 năm"
+    ]
+   },
+   {
+    "chu_to": "TÍNH LẠI TIỀN HƯU",
+    "loi": "Về hưu muộn thêm vài tháng, kế hoạch tiền cho bố mẹ và cho chính mình nên tính lại theo mốc mới.",
+    "loi_doc": "Về hưu muộn thêm vài tháng, kế hoạch tiền cho bố mẹ và cho chính mình nên tính lại theo mốc mới.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CẢ NHÀ CÙNG TÍNH",
+     "dong": [
+      [
+       "TÍNH LẠI",
+       100,
+       "vang"
+      ],
+      [
+       "KẾ HOẠCH TIỀN HƯU",
+       56,
+       "trang"
+      ]
+     ]
+    },
+    "tu_khoa": [
+     "tính lại"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "SP0412CPI",
+  "tieu_de": "Giá cả giảm 1,41% nhờ xăng rẻ: sao tiền đi chợ nhà mình vẫn chưa nhẹ???",
+  "hook": [
+   "GIÁ CẢ GIẢM 1,41%",
+   "ĐI CHỢ NHẸ CHƯA?"
+  ],
+  "nhan": "TIN NÓNG · 4/12/2026",
+  "short_caption": "Chỉ số giá tiêu dùng tháng 11/2026 giảm 1,41% so với tháng trước, chủ yếu do xăng giảm 21,5%; ăn uống chỉ giảm 0,78%, bình quân 11 tháng vẫn tăng 4,44%. Nguồn: Báo Đấu thầu 4/12/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "NHẸ HƠN CHƯA?",
+   "loi": "Tháng này anh chị thấy A: chi tiêu nhẹ hơn, hay B: vẫn như cũ?",
+   "loi_doc": "Tháng này anh chị thấy A: chi tiêu nhẹ hơn, hay B: vẫn như cũ?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "NHẸ HƠN CHƯA?",
+    "dong": [
+     [
+      "A: NHẸ HƠN",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: VẪN NHƯ CŨ",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "GIÁ CẢ GIẢM",
+    "loi": "Giá cả giảm, ví nhà mình có thấy nhẹ không? Bản tin sáng 4/12 cho biết chỉ số giá tháng 11 giảm 1,41% so với tháng trước.",
+    "loi_doc": "Giá cả giảm, ví nhà mình có thấy nhẹ không? Bản tin sáng bốn tháng mười hai cho biết chỉ số giá tháng mười một giảm một phẩy bốn mươi mốt phần trăm so với tháng trước.",
+    "anh": [
+     "Vietnam wet market vegetables||vegetable market"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CPI THÁNG 11/2026 SO THÁNG 10",
+     "dong": [
+      [
+       "GIẢM 1,41%",
+       110,
+       "vang"
+      ]
+     ],
+     "nguon": "Báo Đấu thầu 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "XĂNG GIẢM 21,5%",
+    "loi": "Thủ phạm chính là xăng: giá xăng giảm 21,5%, nhóm giao thông giảm 10,51%, kéo chỉ số chung xuống 1,05 điểm phần trăm.",
+    "loi_doc": "Thủ phạm chính là xăng: giá xăng giảm hai mươi mốt phẩy năm phần trăm, nhóm giao thông giảm mười phẩy năm mươi mốt phần trăm, kéo chỉ số chung xuống một phẩy không năm điểm phần trăm.",
+    "anh": [
+     "gas station fuel pump||petrol pump"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "MỨC GIẢM THÁNG 11",
+     "nguon": "Báo Đấu thầu 4/12/2026",
+     "hang": [
+      [
+       "GIAO THÔNG",
+       10.51
+      ],
+      [
+       "XĂNG",
+       21.5
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "%",
+     "max": 25
+    }
+   },
+   {
+    "chu_to": "ĂN UỐNG GIẢM ÍT",
+    "loi": "Nhưng nhóm ăn uống chỉ giảm 0,78%, giáo dục còn tăng 0,36%. Đổ xăng thấy rẻ, còn đi chợ, học phí gần như không đổi.",
+    "loi_doc": "Nhưng nhóm ăn uống chỉ giảm không phẩy bảy mươi tám phần trăm, giáo dục còn tăng không phẩy ba mươi sáu phần trăm. Đổ xăng thấy rẻ, còn đi chợ, học phí gần như không đổi.",
+    "anh": [
+     "street food stall Vietnam||food market"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "THÁNG 11/2026",
+     "dong": [
+      [
+       "ĂN UỐNG: GIẢM 0,78%",
+       64,
+       "vang"
+      ],
+      [
+       "GIÁO DỤC: TĂNG 0,36%",
+       64,
+       "do"
+      ]
+     ],
+     "nguon": "Báo Đấu thầu 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "CẢ NĂM VẪN TĂNG",
+    "loi": "Tính cả năm, bình quân 11 tháng giá cả vẫn tăng 4,44% so với cùng kỳ. Lương không tăng kịp mức này là tiền nhà mình đang mỏng đi.",
+    "loi_doc": "Tính cả năm, bình quân mười một tháng giá cả vẫn tăng bốn phẩy bốn mươi bốn phần trăm so với cùng kỳ. Lương không tăng kịp mức này là tiền nhà mình đang mỏng đi.",
+    "anh": [
+     "wallet cash||wallet money"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "BÌNH QUÂN 11 THÁNG",
+     "dong": [
+      [
+       "TĂNG 4,44%",
+       110,
+       "do"
+      ],
+      [
+       "SO CÙNG KỲ",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "Báo Đấu thầu 4/12/2026"
+    }
+   }
+  ]
+ },
+ {
+  "key": "SP0412TIPHU",
+  "tieu_de": "Thế giới lần đầu có hơn 3.300 tỉ phú: người giàu giàu lên nhờ đâu, nhà mình học được gì???",
+  "hook": [
+   "3.300 TỈ PHÚ",
+   "GIÀU NHỜ ĐÂU?"
+  ],
+  "nhan": "TIN NÓNG · 4/12/2026",
+  "short_caption": "Báo cáo tỉ phú thường niên của UBS: thế giới có hơn 3.300 tỉ phú, tăng 13%, tổng tài sản kỷ lục 19.700 tỉ USD, châu Á Thái Bình Dương hơn 1.200 người. Nguồn: Tuổi Trẻ 4/12/2026 dẫn AP.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "CHỌN KÊNH NÀO?",
+   "loi": "Theo anh chị, A: tích lũy cổ phần doanh nghiệp, hay B: gửi tiết kiệm cho chắc?",
+   "loi_doc": "Theo anh chị, A: tích lũy cổ phần doanh nghiệp, hay B: gửi tiết kiệm cho chắc?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHỌN KÊNH NÀO?",
+    "dong": [
+     [
+      "A: CỔ PHẦN",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: TIẾT KIỆM",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "HƠN 3.300 TỈ PHÚ",
+    "loi": "Người giàu nhất thế giới giàu thêm nhanh cỡ nào? Báo cáo của ngân hàng UBS, AP đưa tin ngày 4/12: thế giới có hơn 3.300 tỉ phú, tăng 13%.",
+    "loi_doc": "Người giàu nhất thế giới giàu thêm nhanh cỡ nào? Báo cáo của ngân hàng UBS, AP đưa tin ngày bốn tháng mười hai: thế giới có hơn ba nghìn ba trăm tỉ phú, tăng mười ba phần trăm.",
+    "anh": [
+     "city skyline night||skyscrapers"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "BÁO CÁO UBS",
+     "dong": [
+      [
+       "HƠN 3.300",
+       110,
+       "vang"
+      ],
+      [
+       "TỈ PHÚ · TĂNG 13%",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 4/12/2026 dẫn AP"
+    }
+   },
+   {
+    "chu_to": "19.700 TỈ ĐÔ",
+    "loi": "Tổng tài sản của họ lập kỷ lục 19.700 tỉ đô, tăng gần 25% chỉ trong năm 2026.",
+    "loi_doc": "Tổng tài sản của họ lập kỷ lục mười chín nghìn bảy trăm tỉ đô, tăng gần hai mươi lăm phần trăm chỉ trong năm hai nghìn không trăm hai mươi sáu.",
+    "anh": [
+     "gold coins stack||coins"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "TỔNG TÀI SẢN TỈ PHÚ",
+     "dong": [
+      [
+       "19.700 TỈ USD",
+       96,
+       "vang"
+      ],
+      [
+       "TĂNG GẦN 25%",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "CHÂU Á ĐÔNG NHẤT",
+    "loi": "Châu Á Thái Bình Dương đông tỉ phú nhất, hơn 1.200 người. Mỹ có khoảng một phần ba số tỉ phú và chiếm 44% tổng tài sản.",
+    "loi_doc": "Châu Á Thái Bình Dương đông tỉ phú nhất, hơn một nghìn hai trăm người. Mỹ có khoảng một phần ba số tỉ phú và chiếm bốn mươi bốn phần trăm tổng tài sản.",
+    "anh": [
+     "Asia city skyline||Singapore skyline"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "PHÂN BỐ",
+     "dong": [
+      [
+       "CHÂU Á: HƠN 1.200 NGƯỜI",
+       60,
+       "vang"
+      ],
+      [
+       "MỸ: 44% TÀI SẢN",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "NHỜ AI VÀ LÊN SÀN",
+    "loi": "Động lực chính là tiền đổ vào trí tuệ nhân tạo và các thương vụ đưa công ty lên sàn. Họ giàu thêm khi giá trị công ty mình nắm giữ tăng.",
+    "loi_doc": "Động lực chính là tiền đổ vào trí tuệ nhân tạo và các thương vụ đưa công ty lên sàn. Họ giàu thêm khi giá trị công ty mình nắm giữ tăng.",
+    "anh": [
+     "artificial intelligence computer chip||microchip"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÌ SAO GIÀU THÊM?",
+     "dong": [
+      [
+       "AI",
+       120,
+       "vang"
+      ],
+      [
+       "CÔNG TY LÊN SÀN",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 4/12/2026"
+    }
+   }
+  ]
+ },
+ {
+  "key": "SP0412OCSEN",
+  "tieu_de": "Xem video rao nuôi ốc sên được bao tiêu, 82 người mất tiền: vì sao vẫn có người tin???",
+  "hook": [
+   "NUÔI ỐC SÊN",
+   "82 NGƯỜI MẤT TIỀN"
+  ],
+  "nhan": "CÔNG AN HÀ NỘI · 4/12/2026",
+  "short_caption": "Công an TP Hà Nội khởi tố 6 người dựng video YouTube rao bán giống ốc sên, cam kết bao tiêu giá cao, chiếm đoạt hơn 4,7 tỷ đồng của 82 nạn nhân. Nguồn: Người Quan sát 4/12/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "NHÀ MÌNH BỊ RỦ CHƯA?",
+   "loi": "Anh chị từng được rủ nuôi con giống có bao tiêu chưa, A: có rồi, hay B: chưa bao giờ?",
+   "loi_doc": "Anh chị từng được rủ nuôi con giống có bao tiêu chưa, A: có rồi, hay B: chưa bao giờ?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "NHÀ MÌNH BỊ RỦ CHƯA?",
+    "dong": [
+     [
+      "A: CÓ RỒI",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHƯA BAO GIỜ",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "NUÔI ỐC SÊN?",
+    "loi": "Video YouTube rủ nuôi ốc sên, hứa mua lại toàn bộ, anh chị có tin? Ngày 3/12, Công an Hà Nội khởi tố 6 người trong vụ này.",
+    "loi_doc": "Video YouTube rủ nuôi ốc sên, hứa mua lại toàn bộ, anh chị có tin? Ngày ba tháng mười hai, Công an Hà Nội khởi tố sáu người trong vụ này.",
+    "anh": [
+     "snail on leaf||snail"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "NGÀY 3/12/2026",
+     "dong": [
+      [
+       "6 NGƯỜI",
+       110,
+       "do"
+      ],
+      [
+       "BỊ KHỞI TỐ",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "Người Quan sát 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "345 VIDEO",
+    "loi": "Nhóm đầu đăng 345 video trên 3 kênh YouTube, nói sai nguồn gốc con giống và cam kết bao tiêu với giá cao.",
+    "loi_doc": "Nhóm đầu đăng ba trăm bốn mươi lăm video trên ba kênh YouTube, nói sai nguồn gốc con giống và cam kết bao tiêu với giá cao.",
+    "anh": [
+     "person watching smartphone video||smartphone"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "THỦ ĐOẠN",
+     "dong": [
+      [
+       "345 VIDEO",
+       110,
+       "vang"
+      ],
+      [
+       "TRÊN 3 KÊNH YOUTUBE",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Người Quan sát 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "HƠN 4,7 TỶ",
+    "loi": "Tổng cộng, 6 người chiếm đoạt hơn 4,7 tỷ đồng của 82 nạn nhân. Mẫu ốc ở 5 hộ là ốc sên châu Phi, loài ngoại lai xâm hại.",
+    "loi_doc": "Tổng cộng, sáu người chiếm đoạt hơn bốn phẩy bảy tỷ đồng của tám mươi hai nạn nhân. Mẫu ốc ở năm hộ là ốc sên châu Phi, loài ngoại lai xâm hại.",
+    "anh": [
+     "Achatina fulica||giant African snail"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "THIỆT HẠI",
+     "dong": [
+      [
+       "HƠN 4,7 TỶ",
+       104,
+       "do"
+      ],
+      [
+       "82 NẠN NHÂN",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "Người Quan sát 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "HỨA BAO TIÊU",
+    "loi": "Dấu hiệu chung: chỉ cần mua giống là có người mua lại giá cao. Ai cam kết bao tiêu mọi sản phẩm, nên kiểm tra kỹ trước khi xuống tiền.",
+    "loi_doc": "Dấu hiệu chung: chỉ cần mua giống là có người mua lại giá cao. Ai cam kết bao tiêu mọi sản phẩm, nên kiểm tra kỹ trước khi xuống tiền.",
+    "anh": [
+     "farmer checking documents||contract"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "DẤU HIỆU",
+     "dong": [
+      [
+       "HỨA BAO TIÊU",
+       88,
+       "vang"
+      ],
+      [
+       "KIỂM TRA KỸ",
+       64,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "key": "SP0412VAYDAOHAN",
+  "tieu_de": "Họ hàng vay tiền đáo hạn ngân hàng, trả đủ nhiều lần rồi chiếm 7,5 tỷ: cho người thân vay sao cho an toàn???",
+  "hook": [
+   "CHO HỌ HÀNG VAY",
+   "MẤT 7,5 TỶ?"
+  ],
+  "nhan": "TIN NÓNG · 4/12/2026",
+  "short_caption": "Công an tỉnh Phú Thọ khởi tố một người có quan hệ họ hàng với bị hại, tạo niềm tin bằng các lần vay trả đủ rồi nói vay đáo hạn ngân hàng, chiếm đoạt 7,5 tỷ đồng. Nguồn: An ninh Thủ đô 4/12/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "CHO VAY KHÔNG?",
+   "loi": "Người thân hỏi vay tiền đáo hạn, anh chị A: cho vay có giấy tờ, hay B: từ chối thẳng?",
+   "loi_doc": "Người thân hỏi vay tiền đáo hạn, anh chị A: cho vay có giấy tờ, hay B: từ chối thẳng?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHO VAY KHÔNG?",
+    "dong": [
+     [
+      "A: CÓ GIẤY TỜ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: TỪ CHỐI",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "TRẢ ĐỦ RỒI MỚI LỪA",
+    "loi": "Người thân vay lần nào cũng trả đủ, lần sau anh chị có cho vay tiếp? Báo An ninh Thủ đô ngày 4/12 đưa tin Công an Phú Thọ khởi tố vụ lừa 7,5 tỷ đồng.",
+    "loi_doc": "Người thân vay lần nào cũng trả đủ, lần sau anh chị có cho vay tiếp? Báo An ninh Thủ đô ngày bốn tháng mười hai đưa tin Công an Phú Thọ khởi tố vụ lừa bảy phẩy năm tỷ đồng.",
+    "anh": [
+     "Vietnamese dong banknotes||money"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CÔNG AN PHÚ THỌ",
+     "dong": [
+      [
+       "7,5 TỶ",
+       120,
+       "do"
+      ],
+      [
+       "BỊ CHIẾM ĐOẠT",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "An ninh Thủ đô 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "NGƯỜI QUEN",
+    "loi": "Đối tượng có quan hệ họ hàng, quen biết bị hại từ trước, đã vay và trả đủ nhiều lần để tạo niềm tin.",
+    "loi_doc": "Đối tượng có quan hệ họ hàng, quen biết bị hại từ trước, đã vay và trả đủ nhiều lần để tạo niềm tin.",
+    "anh": [
+     "family dinner table||family"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "BƯỚC 1",
+     "dong": [
+      [
+       "VAY · TRẢ ĐỦ",
+       88,
+       "vang"
+      ],
+      [
+       "TẠO NIỀM TIN",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "An ninh Thủ đô 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "VAY ĐÁO HẠN",
+    "loi": "Sau đó, hắn nhiều lần nói cần tiền đáo hạn khoản vay ngân hàng, hứa giải ngân lại sẽ trả ngay. Tiền nhận được đem đầu tư sàn ngoại hối không phép, trả nợ, tiêu xài.",
+    "loi_doc": "Sau đó, hắn nhiều lần nói cần tiền đáo hạn khoản vay ngân hàng, hứa giải ngân lại sẽ trả ngay. Tiền nhận được đem đầu tư sàn ngoại hối không phép, trả nợ, tiêu xài.",
+    "anh": [
+     "bank loan documents||signing documents"
+    ],
+    "the": {
+     "loai": "chuoi",
+     "tieu": "TIỀN ĐI ĐÂU",
+     "nguon": "An ninh Thủ đô 4/12/2026",
+     "buoc": [
+      "XIN VAY ĐÁO HẠN",
+      "SÀN NGOẠI HỐI KHÔNG PHÉP",
+      "TRẢ NỢ · TIÊU XÀI"
+     ],
+     "mau": [
+      "tim",
+      "do",
+      "do"
+     ]
+    }
+   },
+   {
+    "chu_to": "GIẤY TỜ RÕ RÀNG",
+    "loi": "Cho người thân vay khoản lớn, nên có giấy tờ rõ ràng và tự kiểm tra khoản vay ngân hàng đó có thật hay không.",
+    "loi_doc": "Cho người thân vay khoản lớn, nên có giấy tờ rõ ràng và tự kiểm tra khoản vay ngân hàng đó có thật hay không.",
+    "anh": [
+     "handshake contract||signing contract"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "GIỮ TIỀN NHÀ MÌNH",
+     "dong": [
+      [
+       "GIẤY TỜ RÕ RÀNG",
+       72,
+       "vang"
+      ],
+      [
+       "KIỂM TRA KHOẢN VAY",
+       60,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "key": "SP0412DOANHNGHIEP",
+  "tieu_de": "Hơn 93.200 doanh nghiệp tạm ngừng kinh doanh từ đầu năm: mở công ty lúc này dễ hay khó???",
+  "hook": [
+   "93.200 TẠM NGỪNG",
+   "MỞ CÔNG TY KHÓ?"
+  ],
+  "nhan": "TIN NÓNG · 4/12/2026",
+  "short_caption": "11 tháng năm 2026 có hơn 172.700 doanh nghiệp thành lập mới, 88.800 quay lại hoạt động; chiều ngược lại hơn 93.200 tạm ngừng, 39.200 chờ giải thể, 62.500 đã giải thể. Nguồn: Báo Đấu thầu 4/12/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "TỰ LÀM HAY ĐI LÀM?",
+   "loi": "Năm nay anh chị A: muốn tự kinh doanh, hay B: đi làm công cho chắc?",
+   "loi_doc": "Năm nay anh chị A: muốn tự kinh doanh, hay B: đi làm công cho chắc?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "TỰ LÀM HAY ĐI LÀM?",
+    "dong": [
+     [
+      "A: TỰ KINH DOANH",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: ĐI LÀM CÔNG",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "MỞ CÔNG TY?",
+    "loi": "Nhà anh chị có ai đang tính mở công ty? Số liệu đăng ngày 4/12: 11 tháng năm nay, hơn 172.700 doanh nghiệp thành lập mới.",
+    "loi_doc": "Nhà anh chị có ai đang tính mở công ty? Số liệu đăng ngày bốn tháng mười hai: mười một tháng năm nay, hơn một trăm bảy mươi hai nghìn bảy trăm doanh nghiệp thành lập mới.",
+    "anh": [
+     "small business shop owner||shop opening"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "11 THÁNG 2026",
+     "dong": [
+      [
+       "HƠN 172.700",
+       96,
+       "vang"
+      ],
+      [
+       "DOANH NGHIỆP MỚI",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Báo Đấu thầu 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "QUAY LẠI",
+    "loi": "Thêm hơn 88.800 doanh nghiệp quay lại hoạt động. Tổng cộng hơn 261.500 doanh nghiệp gia nhập và quay lại thị trường.",
+    "loi_doc": "Thêm hơn tám mươi tám nghìn tám trăm doanh nghiệp quay lại hoạt động. Tổng cộng hơn hai trăm sáu mươi mốt nghìn năm trăm doanh nghiệp gia nhập và quay lại thị trường.",
+    "anh": [
+     "office workers team||office"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "GIA NHẬP + QUAY LẠI",
+     "dong": [
+      [
+       "HƠN 261.500",
+       96,
+       "vang"
+      ],
+      [
+       "DOANH NGHIỆP",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Báo Đấu thầu 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "CHIỀU NGƯỢC LẠI",
+    "loi": "Chiều ngược lại: hơn 93.200 doanh nghiệp tạm ngừng kinh doanh, hơn 39.200 chờ giải thể, hơn 62.500 đã giải thể xong.",
+    "loi_doc": "Chiều ngược lại: hơn chín mươi ba nghìn hai trăm doanh nghiệp tạm ngừng kinh doanh, hơn ba mươi chín nghìn hai trăm chờ giải thể, hơn sáu mươi hai nghìn năm trăm đã giải thể xong.",
+    "anh": [
+     "closed shop shutter||closed store"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "RÚT LUI 11 THÁNG (NGHÌN DN)",
+     "nguon": "Báo Đấu thầu 4/12/2026",
+     "hang": [
+      [
+       "TẠM NGỪNG",
+       93.2
+      ],
+      [
+       "CHỜ GIẢI THỂ",
+       39.2
+      ],
+      [
+       "ĐÃ GIẢI THỂ",
+       62.5
+      ]
+     ],
+     "noi": [
+      0
+     ],
+     "dv": "",
+     "max": 100
+    }
+   },
+   {
+    "chu_to": "VỐN THÁNG 11 GIẢM",
+    "loi": "Vốn bình quân mỗi doanh nghiệp mới là 13,6 tỷ đồng. Nhưng riêng tháng 11, vốn đăng ký mới giảm 19,3% so với tháng trước.",
+    "loi_doc": "Vốn bình quân mỗi doanh nghiệp mới là mười ba phẩy sáu tỷ đồng. Nhưng riêng tháng mười một, vốn đăng ký mới giảm mười chín phẩy ba phần trăm so với tháng trước.",
+    "anh": [
+     "calculator money planning||business planning"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "THÁNG 11/2026",
+     "dong": [
+      [
+       "VỐN ĐĂNG KÝ MỚI",
+       60,
+       "trang"
+      ],
+      [
+       "GIẢM 19,3%",
+       104,
+       "do"
+      ]
+     ],
+     "nguon": "Báo Đấu thầu 4/12/2026"
+    }
+   }
+  ]
+ },
+ {
+  "key": "SP0412DANANG",
+  "tieu_de": "Đà Nẵng tăng trưởng 11,29%, năm sau đặt mục tiêu cao hơn: tăng trưởng hai chữ số thì người dân được gì???",
+  "hook": [
+   "ĐÀ NẴNG 11,29%",
+   "DÂN ĐƯỢC GÌ?"
+  ],
+  "nhan": "TIN NÓNG · 4/12/2026",
+  "short_caption": "Đà Nẵng công bố tăng trưởng năm 2026 đạt 11,29%, thu ngân sách gần 91.000 tỉ đồng, FDI hơn 1,05 tỉ USD; năm 2027 đề ra mục tiêu trên 11,5%. Nguồn: Tuổi Trẻ 4/12/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "DÂN THẤY CHƯA?",
+   "loi": "Theo anh chị, tăng trưởng hai chữ số A: dân thấy rõ trong thu nhập, hay B: mới thấy trên con số?",
+   "loi_doc": "Theo anh chị, tăng trưởng hai chữ số A: dân thấy rõ trong thu nhập, hay B: mới thấy trên con số?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "DÂN THẤY CHƯA?",
+    "dong": [
+     [
+      "A: THẤY RÕ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: MỚI TRÊN SỐ",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "HAI CHỮ SỐ",
+    "loi": "Một thành phố tăng trưởng hai chữ số, túi tiền người dân có dày lên? Sáng 4/12, Đà Nẵng công bố tăng trưởng năm 2026 đạt 11,29%.",
+    "loi_doc": "Một thành phố tăng trưởng hai chữ số, túi tiền người dân có dày lên? Sáng bốn tháng mười hai, Đà Nẵng công bố tăng trưởng năm hai nghìn không trăm hai mươi sáu đạt mười một phẩy hai mươi chín phần trăm.",
+    "anh": [
+     "Da Nang Dragon Bridge||Da Nang city"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐÀ NẴNG · NĂM 2026",
+     "dong": [
+      [
+       "11,29%",
+       130,
+       "vang"
+      ],
+      [
+       "TĂNG TRƯỞNG GRDP",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "VƯỢT CHỈ TIÊU",
+    "loi": "Mức này vượt chỉ tiêu Trung ương giao là 11,22%, đứng thứ 8 trong 34 tỉnh thành. Thu ngân sách gần 91.000 tỉ đồng, bằng 137,1% dự toán.",
+    "loi_doc": "Mức này vượt chỉ tiêu Trung ương giao là mười một phẩy hai mươi hai phần trăm, đứng thứ tám trong ba mươi bốn tỉnh thành. Thu ngân sách gần chín mươi mốt nghìn tỉ đồng, bằng một trăm ba mươi bảy phẩy một phần trăm dự toán.",
+    "anh": [
+     "Da Nang skyline Han River||Da Nang"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "THU NGÂN SÁCH",
+     "dong": [
+      [
+       "GẦN 91.000 TỈ",
+       88,
+       "vang"
+      ],
+      [
+       "BẰNG 137,1% DỰ TOÁN",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "VỐN NGOẠI GẤP 3",
+    "loi": "Vốn nước ngoài vào hơn 1,05 tỉ đô, gấp 3 lần cùng kỳ.",
+    "loi_doc": "Vốn nước ngoài vào hơn một phẩy không năm tỉ đô, gấp ba lần cùng kỳ.",
+    "anh": [
+     "construction site cranes||construction"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "NĂM 2026",
+     "dong": [
+      [
+       "FDI HƠN 1,05 TỈ USD",
+       64,
+       "vang"
+      ],
+      [
+       "GẤP 3 CÙNG KỲ",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "MỤC TIÊU 2027",
+    "loi": "Năm 2027, thành phố đề ra mục tiêu tăng trưởng trên 11,5%, quy mô kinh tế trên 420.000 tỉ đồng.",
+    "loi_doc": "Năm hai nghìn không trăm hai mươi bảy, thành phố đề ra mục tiêu tăng trưởng trên mười một phẩy năm phần trăm, quy mô kinh tế trên bốn trăm hai mươi nghìn tỉ đồng.",
+    "anh": [
+     "Da Nang beach||My Khe beach"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "MỤC TIÊU NĂM 2027",
+     "dong": [
+      [
+       "TRÊN 11,5%",
+       110,
+       "vang"
+      ],
+      [
+       "QUY MÔ TRÊN 420.000 TỈ",
+       50,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 4/12/2026"
+    }
+   }
+  ]
+ }
+]
