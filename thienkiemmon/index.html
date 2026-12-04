@@ -10097,8 +10097,8 @@ try{(function(){if(/nohorn/.test(location.search))return;const MT={},bx=new T.Bo
   const hl=hs*[.22,.38,.5,.6][tier-1],hr=hs*[.035,.05,.065,.075][tier-1],H=piece(hr,hl,-.55-.12*tier,5);
   for(const sg of[-1,1])add(H,at(len*.13,sg*wid*.13,h*.93),-.35,yaw,sg*(.45+.08*tier)*(az?-1:1),1);
   const up=h>len*1.2;/* thú đứng thẳng (xương khô, người): chỉ mọc sừng */if(!up){/* nanh: chĩa xuống-trước */const FG=piece(hs*.025+.01,hs*[.12,.16,.2,.24][tier-1],.5,3);
-  for(const sg of[-1,1])add(FG,at(len*.03,sg*wid*.08,h*.62),Math.PI*.82,yaw,0,1);}if(!up){
-  /* gai lưng */const n=up?0:[0,3,3,5,7][tier]||0,SP=piece(hs*.06,hs*.22,-.5,3);for(let i=0;i<n;i++){const t=n>1?i/(n-1):0,k=1-Math.abs(t-.5)*.9;add(SP,at(len*(.32+t*.45),0,h*(.92-.12*t)),-.45,yaw,0,.7+.6*k*(tier/3))}}
+  for(const sg of[-1,1])add(FG,at(len*.07,sg*wid*.07,h*.72),Math.PI*.82,yaw,0,.75);}if(!up){
+  /* gai lưng */const n=up?0:[0,3,3,5,7][tier]||0,SP=piece(hs*.06,hs*.22,-.5,3);for(let i=0;i<n;i++){const t=n>1?i/(n-1):0,k=1-Math.abs(t-.5)*.9;add(SP,at(len*(.32+t*.45),0,h*(.78-.14*t)),-.45,yaw,0,.7+.6*k*(tier/3))}}
   if(!geo.length)return;let cnt=0;geo.forEach(g=>cnt+=g.attributes.position.count);const pos=new Float32Array(cnt*3),cl=new Float32Array(cnt*3),gl=new Float32Array(cnt);let o=0;
   geo.forEach(g=>{const p=g.attributes.position,m=p.count;pos.set(p.array,o*3);/* ngọn sáng: đỉnh nón là đỉnh có y gốc lớn → dùng thứ tự đỉnh của nón (các đỉnh cuối hàng là gần ngọn) — tính lại theo khoảng cách tới tâm đáy */
    let bxm=0,bym=0,bzm=0;for(let i=0;i<m;i++){bxm+=p.getX(i);bym+=p.getY(i);bzm+=p.getZ(i)}bxm/=m;bym/=m;bzm/=m;let far=0,fi=0;for(let i=0;i<m;i++){const d=(p.getX(i)-bxm)**2+(p.getY(i)-bym)**2+(p.getZ(i)-bzm)**2;if(d>far){far=d;fi=i}}const tx=p.getX(fi),ty=p.getY(fi),tz=p.getZ(fi);let mx=0;const ds=[];for(let i=0;i<m;i++){const d=Math.hypot(p.getX(i)-tx,p.getY(i)-ty,p.getZ(i)-tz);ds.push(d);if(d>mx)mx=d}
