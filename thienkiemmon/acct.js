@@ -105,6 +105,7 @@ var TKACCT = (function () {
   function srvName() { var v = +(ls('tkm_srv') || 0); return SRV[v] ? SRV[v][0] : SRV[0][0]; }
   window.tkSrvName = srvName;
   window.tkAcctId = function () { return user && user.uid || ''; };
+  window.tkAcctEmail = function () { return (user && user.email || '').toLowerCase(); };
   window.tkCodeClaim = function (id) { if (!user) return Promise.reject(err('NO_SESSION')); return fsReq('POST', '/tkm_chat?documentId=code_' + encodeURIComponent(id), { fields: { n: { stringValue: '#code' }, m: { stringValue: id + '|' + user.uid }, t: { integerValue: String(Date.now()) } } }); };
   function srvHtml() { var v = +(ls('tkm_srv') || 0); return '<div class="srvs">' + SRV.map(function (s, i) { return '<div class="sv' + (i === v ? ' on' : '') + '" data-sv="' + i + '"><i class="' + (s[2] === 'o' ? 'o' : '') + '"></i>' + s[0] + '<em class="' + s[2] + '">' + s[1] + '</em></div>'; }).join('') + '</div>'; }
   function srvWire(b) { b.querySelectorAll('.sv').forEach(function (x) { x.onclick = function () { ls('tkm_srv', x.dataset.sv); b.querySelectorAll('.sv').forEach(function (y) { y.classList.toggle('on', y === x); }); var v = document.querySelector('#acctov .ver'); if (v) v.textContent = 'Máy chủ ' + srvName() + ' · bản 1.0'; }; }); }
