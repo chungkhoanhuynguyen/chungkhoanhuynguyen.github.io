@@ -9437,7 +9437,7 @@ try{(function(){const EN=()=>window.__LANG==='en',t=(a,b)=>EN()?b:a;
     out.push({n,fps:(r.n*1000/r.ms).toFixed(1),f:(r.ms/r.n).toFixed(1),js:(mm.js/r.n).toFixed(1),g:G&&G.ms!=null?G.ms.toFixed(1):null,d:window.__dcF||(R()?R().info.render.calls:'')});try{undo()}catch(e){}show(0);await sleep(400)}}
   catch(e){console.warn('perftest',e)}finally{G&&G.stop();run=0;show(1);try{console.log('PERF',JSON.stringify(out))}catch(e){}window.__perfOut=out}}
  window.__perfTest=go;
- const fd=document.getElementById('fpsd');if(fd){fd.style.pointerEvents='auto';fd.style.cursor='pointer';fd.title=t('Chạm để đo giật','Tap to run a lag test');fd.addEventListener('click',e=>{e.stopPropagation();go()})}
+ /* 4/12 trưa: bỏ chạm số FPS để đo (bài tắt bloom làm game ngừng vẽ) — chỉ chạy khi mở ?perftest */
  if(/perftest/.test(location.search))setTimeout(()=>{const w=()=>{if(window.__demo&&__demo.hero)setTimeout(go,8000);else setTimeout(w,1000)};w()},1000);
 })()}catch(e){console.warn('perftest',e)}
 /* ===== BÓC ĐÈN THỪA TRONG MÔ HÌNH (4/12): quái FBX Quaternius mang theo 3 đèn mặt trời + 1 đèn bóng + 1 camera từ tệp gốc → 16 con quái = 48 đèn chiếu hướng; mỗi lần quái sinh/chết số đèn đổi làm MỌI shader dịch lại (đo trên máy anh Huy, card Intel UHD: 125 lần dịch trong 30 giây, đơ tới 9,7 giây) và mỗi điểm ảnh phải tính hàng chục đèn. Bóc đèn/camera khỏi mô hình ngay lúc nạp (FBX + GLTF) và quét dọn phòng khi còn sót. Không ẩn vật gì ===== */
