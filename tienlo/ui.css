@@ -38,3 +38,5 @@ html,body{margin:0;height:100%;overflow:hidden;background:#120c1c;font-family:sy
  .side{top:auto;bottom:calc(16vw + 16px);transform:none}.rb{min-width:32px;height:32px;font-size:14px}.side.l{bottom:calc(16vw + 16px)}.rb small{font-size:7px}
  #title h1{font-size:9vw}.mbox{max-width:94vw}}
 @media (max-height:420px){#mm{top:30px;height:12px}.ub{width:54px;height:62px}.rb{min-width:34px;height:34px;font-size:15px}}
+
+.nudge{animation:ndg .5s 3}@keyframes ndg{50%{transform:scale(1.25);box-shadow:0 0 16px #7ad8ff}}
