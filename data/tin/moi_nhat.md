@@ -1,4 +1,4 @@
-# Tin nóng 2026-12-04 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-05 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[6] UAV Iran 'phá hủy radar Patriot của Mỹ' khi tập kích Bahrain** – VnExpress Thế giới · Fri, 04 Dec 2026
   Các quan chức Mỹ tiết lộ cuộc tập kích của Iran nhằm vào Bahrain cách đây hai tuần đã phá hủy radar của tổ hợp phòng không Patriot.
@@ -72,6 +72,6 @@
 - **[3] Jensen Huang lần đầu công khai thừa nhận quan hệ với Alice Huang** – VnExpress Thế giới · Fri, 04 Dec 2026
   CEO Nvidia công khai xác nhận quan hệ tình ái với Alice Huang khi điều trần tại Thượng viện Mỹ, khẳng định không cung cấp thông tin nhạy cảm nào.
   https://vnexpress.net/jensen-huang-lan-dau-cong-khai-thua-nhan-quan-he-voi-alice-huang-5152144.html
-- **[3] Ông Trump ca ngợi quà từ Tổng thống Azerbaijan là 'kiệt tác'** – VnExpress Thế giới · Wed, 02 Dec 2026
-  Tổng thống Azerbaijan Ilham Aliyev tặng ông Donald Trump tấm thảm kiểu Ba Tư dệt chân dung, được lãnh đạo Mỹ ca ngợi là "kiệt tác".
-  https://vnexpress.net/ong-trump-ca-ngoi-qua-tu-tong-thong-azerbaijan-la-kiet-tac-5151478.html
+- **[3] Bổ sung gần 50.000 tỷ đồng hỗ trợ thanh khoản ngân hàng cuối năm** – VnExpress Kinh doanh · Wed, 02 Dec 2026
+  Ngân hàng Nhà nước thông báo hoán đổi thêm 2 tỷ USD kỳ hạn 6 tháng, tương ứng đưa gần 50.000 tỷ đồng ra thị trường để hỗ trợ các ngân hàng cân đối vốn dịp cuối năm.
+  https://vnexpress.net/bo-sung-gan-50-000-ty-dong-ho-tro-thanh-khoan-ngan-hang-cuoi-nam-5151637.html
