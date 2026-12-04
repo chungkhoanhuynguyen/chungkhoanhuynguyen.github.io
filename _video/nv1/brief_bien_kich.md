@@ -31,3 +31,9 @@ Repo đã clone sẵn ở /tmp/cw (KHÔNG git add/commit/push/pull – NV1 sẽ 
 
 ## Nộp
 Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D, % điện thoại/giấy, tiêu đề, 3 bìa + badge, danh sách nguồn (báo + ngày), cách tính số tự tính, đường dẫn kb.txt, chỗ còn nghi ngờ. KHÔNG tự chấm điểm. NV1 sẽ mở người chấm độc lập rồi gửi lỗi lại cho bạn sửa.
+
+## Bổ sung 4/12 06:40 (lỗi người chấm bắt lượt trước)
+- Dùng ĐÚNG tên nhân vật NV1 giao trong đề (không tự chọn "chị Hạnh" – các video cùng tuần trùng tên).
+- Không nói tỷ lệ gộp cả ngành như "trên từng sản phẩm"; "DN Việt đứng tên xuất" ≠ "Việt làm ra"; tiêu đề/bìa cùng kỳ số với cảnh mở đầu; phần nhỏ của một gói không nói như cả gói.
+- Tiêu đề/bìa/badge/MT KHÔNG lộ lời giải 3 chi tiết (dùng "HAY", "THẬT KHÔNG???").
+- Mốc truyện ("một tuần sau", "tuần sau") cộng lại vẫn trước ngày đăng. Biểu đồ vẽ đúng mức mà chữ nói (giữa khoảng thì vẽ giữa khoảng).
