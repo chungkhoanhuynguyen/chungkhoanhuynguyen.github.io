@@ -15,7 +15,13 @@ jobs:
       - env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
         run: |
           B="${{ inputs.batch }}"; K="${{ inputs.key }}"; T="video-$B"; mkdir -p _video/out
-          for f in $K.mp4 $K.srt ${K}_canh.json; do gh release download "$T" -p "$f" -D _video/out --clobber; done
-          export HN_PX="_video/queue/$B/px_tuan.json"
-          timeout 900 python _video/tu_cat_short.py _video/out "$K" "$B"
-          cd _video/out && ls -la && gh release upload "$T" ${K}_S*.mp4 ${K}_R1.mp4 ${K}_shorts.json --clobber
+          for f in $K.mp4 $K.srt ${K}_canh.json ${K}_bia.png; do gh release download "$T" -p "$f" -D _video/out --clobber || true; done
+          [ -f "_video/queue/$B/px_tuan.json" ] && export HN_PX="_video/queue/$B/px_tuan.json" || true  # NV1 5/12
+          timeout 900 python _video/tu_cat_short.py _video/out "$K" "$B" || true
+          timeout 600 python _video/bia_ab.py "$B" "$K" || true  # NV1 5/12: làm lại bìa B/C khi lần dựng trước mất
+          cd _video/out
+          B3=""; for s in "" _b _c; do [ -f ${K}_bia$s.png ] && B3="$B3 -i ${K}_bia$s.png"; done; N=$(echo $B3 | grep -o -- "-i" | wc -l)
+          if [ "$N" -ge 2 ]; then F=""; L=""; for i in $(seq 0 $((N-1))); do F="$F[$i]scale=640:-1[v$i];"; L="$L[v$i]"; done; ffmpeg -v error -y $B3 -filter_complex "${F}${L}hstack=$N" ${K}_bia3.png; fi
+          S=""; for s in 1 2 3; do [ -f ${K}_S$s.mp4 ] && ffmpeg -v error -y -ss 1 -i ${K}_S$s.mp4 -vf "fps=1/8,scale=200:-1,tile=6x1" -frames:v 1 /tmp/s$s.png && S="$S -i /tmp/s$s.png"; done
+          NS=$(echo $S | grep -o -- "-i" | wc -l); [ "$NS" -ge 2 ] && ffmpeg -v error -y $S -filter_complex "vstack=$NS" ${K}_shorts.png; [ "$NS" = 1 ] && cp /tmp/s1.png ${K}_shorts.png
+          ls -la; gh release upload "$T" $(ls ${K}_S*.mp4 ${K}_R1.mp4 ${K}_shorts.json ${K}_bia*.png ${K}_shorts.png 2>/dev/null) --clobber

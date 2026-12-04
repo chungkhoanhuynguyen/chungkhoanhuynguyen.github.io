@@ -178,7 +178,7 @@ jobs:
         continue-on-error: true
         run: |
           B="${{ needs.plan.outputs.batch }}"; K="${{ matrix.key }}"
-          export HN_PX="_video/queue/$B/px_tuan.json"
+          [ -f "_video/queue/$B/px_tuan.json" ] && export HN_PX="_video/queue/$B/px_tuan.json" || true  # NV1 5/12: lô không có px_tuan.json làm cat_short/bia_ab chết import dx2 -> mất S1-S3, bìa B/C
           timeout 900 python _video/tu_cat_short.py _video/out "$K" "$B" || true
           timeout 600 python _video/bia_ab.py "$B" "$K" || true
       - name: Nghe lai giong bang whisper (QC bat buoc, NV1 20/11)

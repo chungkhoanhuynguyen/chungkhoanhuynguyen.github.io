@@ -191,6 +191,7 @@ def candles(im, d, sc, t, box=BX):
         if cc[2]:
             f = F("ExtraBold", 30); tw = d.textlength(cc[2], font=f)
             tx = min(max(X(i)-tw/2, x0), x1-tw); ty = yy-rr-48 if cc[1] > (lo+hi)/2 else yy+rr+10
+            if ty < box[1]+44: ty = yy+rr+10   # NV1 5/12: nhãn đỉnh sát mép trên bị cắt (CH0712TS "...USD")
             d.rounded_rectangle([tx-10, ty-4, tx+tw+10, ty+38], 8, fill=mix((40, 20, 22), ca, PANEL))
             d.text((tx, ty), cc[2], font=f, fill=mix((255, 120, 110), ca, PANEL))
     # title tag
@@ -198,9 +199,13 @@ def candles(im, d, sc, t, box=BX):
     return d
 
 def nice_step(r):
+    # NV1 5/12: trước đây trần 1000 -> Bitcoin (dải 70.000) ra 70 vạch, nhãn trục chồng thành cột chữ (CH0712TS)
     for s in (0.5, 1, 2, 2.5, 5, 10, 20, 25, 50, 100, 200, 250, 500):
         if r/s <= 6: return s
-    return 1000
+    m = 10 ** math.floor(math.log10(max(r, 1)/6))
+    for k in (1, 2, 2.5, 5, 10):
+        if r/(m*k) <= 6: return m*k
+    return m*10
 def fmtp(p):
     s = ("%.2f" % p).rstrip("0").rstrip(".")
     if p >= 1000: s = "{:,.0f}".format(p).replace(",", ".")
