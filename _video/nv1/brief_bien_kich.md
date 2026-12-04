@@ -37,3 +37,8 @@ Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D
 - Không nói tỷ lệ gộp cả ngành như "trên từng sản phẩm"; "DN Việt đứng tên xuất" ≠ "Việt làm ra"; tiêu đề/bìa cùng kỳ số với cảnh mở đầu; phần nhỏ của một gói không nói như cả gói.
 - Tiêu đề/bìa/badge/MT KHÔNG lộ lời giải 3 chi tiết (dùng "HAY", "THẬT KHÔNG???").
 - Mốc truyện ("một tuần sau", "tuần sau") cộng lại vẫn trước ngày đăng. Biểu đồ vẽ đúng mức mà chữ nói (giữa khoảng thì vẽ giữa khoảng).
+
+## Bổ sung 5/12 00:50 (QL1 chặn 6/9 video 4/12 – BẮT BUỘC)
+- LUẬT SỐNG A1: CÂU ĐẦU TIÊN của cảnh 1 là câu HỎI THẲNG "anh chị" về túi tiền/nỗi lo của họ, kết bằng "?" (vd "Tiền điện nhà anh chị tháng này bao nhiêu?"). Không mở bằng câu đưa tin ("Nhà nước vừa…", "Theo…", "Sáng thứ Sáu…", "Bốn mươi tám tỷ đô…"). _kiem_chung.py nay chạy kiem_loi dai=True – phải sạch dòng "LỖI mở bài".
+- Nói GIÁ cổ phiếu/chỉ số/Bitcoin thì phải có ≥1 cảnh nến ('k':'hook' + 'chart' sym …W, xem 20261204_0102) – tốt nhất KHÔNG nói giá cổ phiếu/chỉ số.
+- Hôm nay 5/12/2026.

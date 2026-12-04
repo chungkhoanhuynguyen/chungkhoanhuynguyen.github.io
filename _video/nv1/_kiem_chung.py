@@ -6,7 +6,7 @@ for b in ('badge', 'badge_b', 'badge_c'): print(b, len(META[KEY][b]))
 for b in ('bia_hook', 'bia_hook_b', 'bia_hook_c'): print(b, [len(x) for x in META[KEY][b]])
 import kiem_loi, kiem_goi
 print('goi', kiem_goi.kiem(TIEU, META[KEY]['bia_hook']))
-for q in kiem_loi.kiem([{"loi": c['say']} for c in S], None, False):
+for q in kiem_loi.kiem([{"loi": __import__("xung_ho").le_phep(c["say"])} for c in S if not c.get("cta")], None, False, dai=True):
     if 'câu cụt' not in q: print(q)
 from xung_ho import le_phep
 for c in S:
