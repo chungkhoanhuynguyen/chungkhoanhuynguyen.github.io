@@ -37,7 +37,7 @@ S = [
         ('Zalo', 'Nhóm cư dân tương lai', 'Nghe nói chủ đầu tư lớn cũng thiếu tiền, dự án mình có sao không?', V_),
         ('Tùng', 'Tin nhắn', 'Chị ơi, cổ phiếu em mất gần 7% chỉ trong một buổi', X_)]),
       say=("Anh chị đang trả góp một căn hộ chưa xây xong, hay đang giữ vài cổ phiếu bất động sản? Nếu có, tin này chạm thẳng vào túi tiền nhà mình. "
-           "Chiều ngày ba tháng mười hai, cuối buổi giao dịch, cổ phiếu Vinhomes vừa giảm gần bảy phần trăm, đúng lúc lan ra tin đồn công ty giãn tiến độ hàng loạt dự án vì thiếu tiền. "
+           "Chiều thứ Năm, mùng ba tháng mười hai, cuối buổi giao dịch, cổ phiếu Vinhomes vừa giảm gần bảy phần trăm, đúng lúc lan ra tin đồn công ty giãn tiến độ hàng loạt dự án vì thiếu tiền. "
            "Tối đó, chị Hạnh, giáo viên ở Hà Nội, đang trả góp một căn hộ ở một dự án khác, đọc tin mà mất ngủ. Chị tự hỏi: công ty lớn còn bị đồn thiếu tiền, chủ đầu tư nhà mình thì sao?")),
  dict(k='bignum', anh=SGD, cap=('GIẢM HẾT MỨC CHO PHÉP', 'TRONG MỘT BUỔI'), cols=CR, value=6.78, fmt='{:,.2f}', unit='%', top='VHM GIẢM SÀN PHIÊN 3/12/2026', sub='Còn 55.000 đồng/cổ phiếu (Tuổi Trẻ 3/12/2026)', col=RED,
       say=("Giảm sàn nghĩa là giảm hết mức tối đa sàn chứng khoán cho phép trong một buổi. Theo báo Tuổi Trẻ, mã VHM, tức cổ phiếu của Vinhomes, giảm đúng mức đó. "
@@ -65,7 +65,7 @@ S = [
       say=("Chín tháng đầu năm, tiền lãi sau khi nộp thuế hơn bảy mươi lăm nghìn tỷ đồng, gấp gần năm lần chín tháng năm ngoái. Doanh số bán hàng tăng ba mươi lăm phần trăm, tiền thu về từ kinh doanh cũng dồi dào. "
            "Nói gọn: việc bán nhà vẫn chạy. Vậy vì sao tin thiếu tiền lại làm nhiều người tin đến thế?")),
  dict(k='bignum', anh=HN, short=True, cap=('NỢ VAY GẤP KHOẢNG 12 LẦN', 'SO VỚI CUỐI NĂM 2021'), cols=CR, moc=True, value=240622, fmt='{:,.0f}', unit=' tỷ', top='NỢ VAY CỦA VINHOMES, 30/9/2026', sub='Cuối 2021 gần 20.000 tỷ (MarketTimes 4/12/2026)', col=RED,
-      say=("Đây là điều khiến tin đồn dễ được tin. Cùng bản báo cáo, công ty đang nợ vay gần hai trăm bốn mươi mốt nghìn tỷ đồng, khoảng mười hai lần so với cuối năm 2021. "
+      say=("Đây là điều khiến tin đồn dễ được tin. Cùng bản báo cáo, công ty đang nợ vay hơn hai trăm bốn mươi nghìn tỷ đồng, khoảng mười hai lần so với cuối năm 2021. "
            "Doanh nghiệp lớn vay để làm dự án là chuyện thường. Điều đáng để ý là nợ tăng rất nhanh, riêng từ đầu năm đã thêm sáu mươi tư phần trăm.")),
  dict(k='giay', cap=('TIỀN LÀM RA NHIỀU', 'TIỀN BỎ RA CÒN NHIỀU HƠN'), cols=CC, moc=True, giay=dict(tieu_de='TIỀN ĐI ĐÂU TRONG 9 THÁNG', so='Một số dòng chính, theo MarketTimes 4/12/2026', dau='ĐÃ ĐỌC', dieu=[
         ('Dòng tiền kinh doanh: 181.070 tỷ.', 'VÀO'),
@@ -83,7 +83,7 @@ S = [
  dict(k='cards', anh=NHA, cap=('TIỀN NHẬN TRƯỚC', 'VÀ NHÀ ĐANG CHỜ GIAO'), cols=CR, moc=True,
       cards=[('315.018 tỷ', 'Đối tác góp vốn, đặt cọc', 'GẤP GẦN 6 LẦN ĐẦU NĂM'), ('127.000 tỷ', 'Người mua trả tiền trước', 'GHI TRÊN SỔ SÁCH'), ('185.600 tỷ', 'Nhà đã bán, chưa giao', 'GẤP 1,7 LẦN BÌNH QUÂN 5 NĂM')],
       say=("Bảng cân đối còn có tiền đối tác góp vốn, đặt cọc theo thỏa thuận, tăng gần sáu lần từ đầu năm. Nhưng chi tiết chạm tới mọi người mua nhà chưa xây xong, kể cả chị Hạnh, là dòng này. "
-           "Trên sổ sách, công ty ghi nhận hơn một trăm hai mươi bảy nghìn tỷ đồng người mua trả trước khi nhận nhà. Còn tổng giá trị nhà đã bán mà chưa giao là khoảng một trăm tám mươi lăm nghìn tỷ, cao hơn hẳn mức thường thấy những năm trước. "
+           "Trên sổ sách, công ty ghi nhận hơn một trăm hai mươi bảy nghìn tỷ đồng người mua trả trước khi nhận nhà. Còn tổng giá trị nhà đã bán mà chưa giao là hơn một trăm tám mươi lăm nghìn tỷ, cao hơn hẳn mức thường thấy những năm trước. "
            "Đó là những lời hứa đang chờ được giao. Và không riêng công ty này: ai mua nhà chưa xây xong, đều trả tiền trước như vậy.")),
  # ---------------- CHƯƠNG 3 ----------------
  dict(k='giay', ch='Chương 3 – Người mua nhà được che chắn gì?', short=True, cap=('NHÀ CHƯA XÂY XONG', 'LUẬT CHO THU TỐI ĐA BAO NHIÊU?'), cols=CC, moc=True, giay=dict(tieu_de='MUA NHÀ CHƯA XÂY XONG: TRẦN THU TIỀN', so='Luật KDBĐS 2023 và bản sửa đổi (CafeF 21/11/2026)', dau='LUẬT', dieu=[
@@ -93,12 +93,12 @@ S = [
         ('Chưa có sổ: tối đa 95% (luật 2023).', 'GIỮ LẠI')]),
       say=("Vậy người mua như chị Hạnh được che chắn gì? Luật đặt mức trần, tức mức tối đa chủ đầu tư được thu ở từng bước. Theo Luật Kinh doanh bất động sản năm 2023 đang áp dụng, khi dự án đã đủ điều kiện bán, tiền đặt cọc tối đa năm phần trăm giá bán. "
            "Lần đóng đầu tiên tối đa ba mươi phần trăm, tính cả tiền cọc. Trước khi nhận nhà, tối đa bảy mươi phần trăm, nếu chủ đầu tư có vốn nước ngoài thì năm mươi phần trăm. Chưa có sổ thì không thu quá chín mươi lăm phần trăm. "
-           "Theo báo CafeF, bản luật sửa đổi Quốc hội vừa thông qua vẫn giữ ba mức năm, ba mươi và bảy mươi phần trăm.")),
+           "Theo báo CafeF, bản luật sửa đổi Quốc hội vừa thông qua vẫn giữ ba mức: năm phần trăm, ba mươi phần trăm và bảy mươi phần trăm.")),
  dict(k='checklist', anh=NHA, cap=('LƯỚI AN TOÀN THỨ HAI', 'THƯ BẢO LÃNH CỦA NGÂN HÀNG'), cols=CC, moc=True,
       items=[('Có thư bảo lãnh ngân hàng chưa?', GOLD), ('Đã đóng bao nhiêu % hợp đồng?', GOLD), ('Ngày giao nhà trong hợp đồng?', GOLD), ('Chậm giao thì bồi thường ra sao?', RED)],
       say=("Lưới an toàn thứ hai là thư bảo lãnh. Theo luật hiện hành, chủ đầu tư bán nhà ở chưa xây xong phải có ngân hàng đứng ra bảo lãnh. "
            "Hiểu đơn giản: nếu chủ đầu tư không giao nhà đúng hẹn đã cam kết, người mua có quyền yêu cầu ngân hàng hoàn lại khoản đã đóng, trong phạm vi bảo lãnh. Bốn câu trên màn hình là bốn điều nên hỏi, bắt đầu bằng thư bảo lãnh.")),
- dict(k='giay', short=True, cap=('CĂN 3 TỶ, ĐÃ ĐÓNG 900 TRIỆU', 'TRƯỚC KHI NHẬN NHÀ TỐI ĐA 2,1 TỶ'), cols=CC, moc=True, giay=dict(tieu_de='HỢP ĐỒNG CỦA CHỊ HẠNH (GIẢ ĐỊNH)', so='Số tự tính theo các mức trong luật', dau='GIẢ ĐỊNH', dieu=[
+ dict(k='giay', cap=('CĂN 3 TỶ, ĐÃ ĐÓNG 900 TRIỆU', 'TRƯỚC KHI NHẬN NHÀ TỐI ĐA 2,1 TỶ'), cols=CC, moc=True, giay=dict(tieu_de='HỢP ĐỒNG CỦA CHỊ HẠNH (GIẢ ĐỊNH)', so='Số tự tính theo các mức trong luật', dau='GIẢ ĐỊNH', dieu=[
         ('Giá căn hộ: 3 tỷ đồng.', 'GIÁ'),
         ('Đã đóng lần đầu 30%: 900 triệu.', 'ĐÃ ĐÓNG'),
         ('Tối đa trước khi nhận nhà: 2,1 tỷ.', '70%'),
@@ -158,7 +158,7 @@ S = [
 ]
 import ql_post; S = ql_post.tach(S, max_tu=50, anh_mac_dinh='Ho Chi Minh City skyline night')
 for c in S: c['say'] = lib.doc(c['say'])
-TIEU = "Vinhomes Giảm Sàn, Tin Đồn Thiếu Tiền: Người Mua Nhà Lo Gì?"
+TIEU = "Vinhomes Giảm Sàn 6,78% Giữa Tin Đồn: Người Mua Nhà Lo Gì?"
 MT = ("NÓNG: Phiên 3/12/2026, cổ phiếu Vinhomes (VHM) giảm sàn 6,78% đúng lúc lan ra tin đồn giãn tiến độ hàng loạt dự án vì thiếu tiền; lãnh đạo tài chính Vinhomes bác bỏ: chỉ điều chỉnh tiến độ hạng mục chưa bán, căn đã bán giữ tiến độ cam kết, \"bán đến đâu xây đến đó\". "
       "Báo cáo tài chính quý III nói gì về tiền mặt, nợ vay, tiền người mua trả trước – và người mua nhà chưa xây xong được luật che chắn những gì (5% – 30% – 70% – 95%, thư bảo lãnh ngân hàng). Kèm phép thử cho căn nhà chưa nhận của anh chị.\n\n"
       "Nguồn số liệu:\n"
