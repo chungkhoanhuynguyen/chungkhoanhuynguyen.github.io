@@ -8,16 +8,20 @@ const ADS_CLIENT='ca-pub-1473458130993450';
 const ADS=(()=>{let prov=null,lastMid=Date.now(),t0=Date.now(),busy=0,lastRw=0,ggReady=0;
  const sc=(src,a)=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.async=true;if(a)for(const k in a)s.setAttribute(k,a[k]);s.onload=ok;s.onerror=no;document.head.appendChild(s)});
  function hold(on){window.__ADON=on;try{if(typeof AC!='undefined'&&AC){on?AC.suspend():AC.resume()}}catch(e){}if(on){ADS.wasP=paused;paused=true}else{paused=ADS.wasP&&$('#menu').style.display!='none'}}
- if(__ONCG){sc('https://sdk.crazygames.com/crazygames-sdk-v3.js').then(async()=>{try{await window.CrazyGames.SDK.init();prov='cg';window.__CG=1;const g=CrazyGames.SDK.game;
+ if(window.Y8CFG&&Y8CFG.force&&Y8CFG.appId){addEventListener('y8sdk.ready',()=>{try{window.y8Sdk=y8.sdk();y8Sdk.init({appId:Y8CFG.appId,autoLogin:false},{gameId:Y8CFG.gameId,preloadAdBreaks:'on',sound:'on',onReady:()=>{}});prov='y8';adBtn()}catch(e){}},{once:true});
+   sc('https://cdn.y8.com/minimal-sdk/2-0/y8.min.js').then(()=>{try{if(window.y8&&y8.emitReadyEvent)y8.emitReadyEvent()}catch(e){}}).catch(()=>{})}
+ else if(__ONCG){sc('https://sdk.crazygames.com/crazygames-sdk-v3.js').then(async()=>{try{await window.CrazyGames.SDK.init();prov='cg';window.__CG=1;const g=CrazyGames.SDK.game;
    try{g.loadingStop()}catch(e){}let on=false;setInterval(()=>{try{const play=!document.hidden&&!window.__ADON&&(mode=='map'||mode=='battle')&&typeof G!='undefined'&&G&&G.L&&!paused;if(play!==on){on=play;on?g.gameplayStart():g.gameplayStop()}}catch(e){}},1000);
    CGS.boot();adBtn()}catch(e){console.warn('cg',e)}}).catch(()=>{})}
  else if(/^ca-pub-\d+$/.test(ADS_CLIENT)&&!/localhost|127\.0\.0\.1/.test(location.hostname)){window.adsbygoogle=window.adsbygoogle||[];window.adBreak=window.adConfig=function(o){adsbygoogle.push(o)};
    sc('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+ADS_CLIENT,{crossorigin:'anonymous','data-ad-frequency-hint':'60s'}).then(()=>{try{adConfig({preloadAdBreaks:'on',sound:'on',onReady:()=>{ggReady=1;prov='gg';adBtn()}})}catch(e){}}).catch(()=>{})}
  function reward(done){if(!prov||busy){done(false);return}busy=1;let fin=0;const end=ok=>{if(fin)return;fin=1;busy=0;hold(false);if(ok)lastRw=Date.now();done(ok)};hold(true);
-  try{if(prov=='cg'){CrazyGames.SDK.ad.requestAd('rewarded',{adStarted:()=>{},adFinished:()=>end(true),adError:()=>end(false)});return}
+  try{if(prov=='y8'){let got=0;y8Sdk.showAd({type:'reward',name:'ltlc_reward',beforeReward:sw=>sw(),adViewed:()=>{got=1},adDismissed:()=>{},adBreakDone:()=>end(!!got)});return}
+   if(prov=='cg'){CrazyGames.SDK.ad.requestAd('rewarded',{adStarted:()=>{},adFinished:()=>end(true),adError:()=>end(false)});return}
    if(prov=='gg'){let got=0,shown=0;adBreak({type:'reward',name:'ltlc_reward',beforeReward:sw=>{shown=1;sw()},adDismissed:()=>{},adViewed:()=>{got=1},afterAd:()=>{},adBreakDone:()=>{if(!shown)toast('📺 Hiện chưa có quảng cáo — thử lại sau ít phút','#ffe9a8');end(!!got)}});return}}catch(e){}end(false)}
  function mid(){if(!prov||busy||Date.now()-lastMid<180000||Date.now()-t0<120000)return;lastMid=Date.now();busy=1;let fin=0;const end=()=>{if(fin)return;fin=1;busy=0;hold(false)};hold(true);
-  try{if(prov=='cg'){CrazyGames.SDK.ad.requestAd('midgame',{adStarted:()=>{},adFinished:end,adError:end});return}if(prov=='gg'){adBreak({type:'next',name:'ltlc_next',afterAd:end,adBreakDone:end});return}}catch(e){}end()}
+  try{if(prov=='y8'){y8Sdk.showAd({type:'next',name:'ltlc_next',adBreakDone:end});return}
+   if(prov=='cg'){CrazyGames.SDK.ad.requestAd('midgame',{adStarted:()=>{},adFinished:end,adError:end});return}if(prov=='gg'){adBreak({type:'next',name:'ltlc_next',afterAd:end,adBreakDone:end});return}}catch(e){}end()}
  function happy(){if(prov=='cg')try{CrazyGames.SDK.game.happytime()}catch(e){}}
  const cd=()=>Math.max(0,Math.ceil((lastRw+90000-Date.now())/1000));
  return{reward,mid,happy,cd,get ok(){return !!prov},get prov(){return prov},wasP:false}})();
