@@ -1,5 +1,5 @@
 # Thẻ số liệu CHẠY (animation) cho reel dọc: cột mọc lên, số đếm lên, dòng hiện lần lượt.
-# spec trong reel.json: "the": {"loai": "cot"|"thang"|"lon", "tieu": "...", "nguon": "...", ...}
+# spec trong reel.json: "the": {"loai": "cot"|"thang"|"lon"|"giam"|"dem"|"chuoi"|"dong_ho"|"pheu"|"odo"|"vs", "tieu": "...", "nguon": "...", ...}
 #   cot:   "hang": [[nhãn, giá trị], ...], "noi": [chỉ số tô vàng], "dv": "%", "max": 11
 #   thang: "hang": [[nhãn, giá trị, "tim"|"tim2"|"vang"], ...], "dv": " USD"
 #   lon:   "dong": [[chữ, cỡ, "vang"|"trang"|"tim2"|"do"], ...]
@@ -252,5 +252,52 @@ def odo(sp, t):
         im.paste(st, (int(W / 2 - st.width / 2), min(H - 200, int(y + ch + 110))), st)
     return im
 
+# ======= VS (4/12 QL1 R&D kênh phụ, học Ý từ kiểu "split screen versus" trong Shorts so sánh + HugoM25/Character_Versus_Video_Generator – không chạy mã lạ):
+# màn hình CHIA ĐÔI: ô trái trượt vào từ trái, ô phải trượt vào từ phải, số đếm lên cùng lúc; vòng "VS" nảy (overshoot) ở giữa
+# = 'pattern interrupt' giây 1–2; dấu chênh lệch nảy ra sau cùng. Hợp hook SO SÁNH / NGHỊCH LÝ (trong nước – thế giới, trước – nay).
+#   vs: "trai": ["TRONG NƯỚC", 137.5, "vang"], "phai": ["THẾ GIỚI", 118.79, "tim2"], "dv": "", "nd": 1,
+#       "don_vi": "triệu/lượng" (dòng nhỏ dưới số), "dau": "ĐẮT HƠN 18,7 TRIỆU" (tuỳ chọn), "phu": "..." (tuỳ chọn)
+def _nay(x):   # ease-out-back: vượt quá 1 rồi dội về → cảm giác "nảy"
+    x = max(0.0, min(1.0, x)); c = 1.70158
+    return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2
+
+def vs(sp, t):
+    im, d = nen(sp, t); dv = sp.get("dv", ""); top, bot = 170, H - 170 if sp.get("nguon") else H - 120
+    gw = 24; pw = (W - 60 - gw) / 2
+    def _nd(v): return sp.get("nd", min(2, len(("%r" % float(v)).split(".")[1].rstrip("0"))))
+    for k, (lab, v, c) in enumerate([sp["trai"], sp["phai"]]):
+        a = ease((t - 0.2 - k * 0.3) / 0.6)
+        if a <= 0: continue
+        col = MAU.get(c, MAU["tim"]); x0 = 30 + k * (pw + gw); dx = (1 - a) * (-(x0 + pw) if k == 0 else (W - x0))
+        x0 += dx; x1 = x0 + pw
+        d.rounded_rectangle([x0, top, x1, bot], 30, fill=(40, 22, 72), outline=col, width=6)
+        fz = 40
+        while fz > 24 and d.textlength(lab, font=F("Black", fz)) > pw - 40: fz -= 2
+        d.text(((x0 + x1) / 2, top + 40), lab, font=F("Black", fz), fill=col, anchor="ma")
+        cnt = ease((t - 0.5 - k * 0.3) / 1.1); s_ = so(v * cnt, dv, _nd(v)); fs = 110
+        while fs > 44 and d.textlength(s_, font=F("Black", fs)) > pw - 36: fs -= 4
+        if cnt > 0.02: d.text(((x0 + x1) / 2, (top + bot) / 2 - 10), s_, font=F("Black", fs), fill=MAU["trang"], anchor="mm")   # không hiện "0,0" lúc ô vừa trượt vào
+        if sp.get("don_vi"): d.text(((x0 + x1) / 2, (top + bot) / 2 + fs * 0.55 + 10), sp["don_vi"], font=F("Bold", 30), fill=MO, anchor="ma")
+    p = (t - 1.2) / 0.45
+    if p > 0:   # vòng VS nảy ở khe giữa
+        r = 62 * _nay(p); cx, cy = W / 2, top + 150
+        if r > 2:
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=MAU["do"], outline=MAU["trang"], width=5)
+            if r > 30: d.text((cx, cy), "VS", font=F("Black", int(r * 0.8)), fill=MAU["trang"], anchor="mm")
+    if sp.get("phu"):
+        a = ease((t - 2.0) / 0.5)
+        if a > 0: d.text((W / 2, bot - 70), sp["phu"], font=F("Bold", 34), fill=tuple(int(c * a + 40 * (1 - a)) for c in MAU["tim2"]), anchor="ma")
+    p = (t - 2.4) / 0.4
+    if p > 0 and sp.get("dau"):   # dấu chênh lệch nảy giữa màn
+        txt = sp["dau"]; f2 = F("Black", 52); tw = d.textlength(txt, font=f2)
+        st = Image.new("RGBA", (int(tw + 70), 100), (0, 0, 0, 0)); sd = ImageDraw.Draw(st)
+        sd.rounded_rectangle([0, 0, st.width - 1, 99], 20, fill=MAU["vang"] + (255,))
+        sd.text((35, 20), txt, font=f2, fill=(20, 10, 30, 255))
+        st = st.rotate(-4, expand=True, resample=Image.BICUBIC); k = max(0.05, _nay(p))
+        if st.width * k > W - 40: k *= (W - 40) / (st.width * k)
+        st = st.resize((max(1, int(st.width * k)), max(1, int(st.height * k))))
+        im.paste(st, (int(W / 2 - st.width / 2), int(bot - 40 - st.height / 2) if not sp.get("phu") else int(bot - 160 - st.height / 2)), st)
+    return im
+
 def ve(sp, t):
-    return {"cot": cot, "thang": thang, "lon": lon, "giam": giam, "dem": dem, "chuoi": chuoi, "dong_ho": dong_ho, "pheu": pheu, "odo": odo}[sp.get("loai", "lon")](sp, t)
+    return {"cot": cot, "thang": thang, "lon": lon, "giam": giam, "dem": dem, "chuoi": chuoi, "dong_ho": dong_ho, "pheu": pheu, "odo": odo, "vs": vs}[sp.get("loai", "lon")](sp, t)
