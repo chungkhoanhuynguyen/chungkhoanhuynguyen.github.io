@@ -6793,6 +6793,7 @@ try{(function(){if(/nomon1/.test(location.search))return;const HID=29;
     const flip=M.determinant()<0;if(g.index){for(let k=0;k<g.index.count;k++)idx[i0+k]=g.index.getX(k)+v0;}else{for(let k=0;k<P.count;k++)idx[i0+k]=k+v0}
     const n=g.index?g.index.count:P.count;if(flip)for(let k=0;k<n;k+=3){const t=idx[i0+k+1];idx[i0+k+1]=idx[i0+k+2];idx[i0+k+2]=t}
     v0+=P.count;i0+=n;bones.push(o);inv.push(new T.Matrix4().copy(o.matrixWorld).invert())});
+   for(let i=0;i<pos.length;i++){if(!isFinite(pos[i])){window.__mon1nan=(window.__mon1nan||0)+1;return}}/* 4/12: mảnh có ma trận hỏng (co về 0) sinh NaN → bỏ gộp nhóm này, giữ mảnh gốc */
    const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(pos,3));g.setAttribute('normal',new T.BufferAttribute(nor,3));if(hasUV)g.setAttribute('uv',new T.BufferAttribute(uv,2));if(col)g.setAttribute('color',new T.BufferAttribute(col,3));
    g.setAttribute('skinIndex',new T.BufferAttribute(si,4));g.setAttribute('skinWeight',new T.BufferAttribute(sw,4));g.setIndex(new T.BufferAttribute(nv>65535?idx:new Uint16Array(idx),1));g.computeBoundingSphere();g.boundingSphere.radius+=3;
    const sm=new T.SkinnedMesh(g,mat);sm.name='mon1';sm.userData.m1=1;sm.userData.noBake=1;sm.castShadow=list.some(o=>o.castShadow);sm.receiveShadow=list.some(o=>o.receiveShadow);sm.frustumCulled=true;
