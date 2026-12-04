@@ -81,6 +81,9 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:24px 16px;bord
 def _ngan(t, n=64):
     t = t.strip()
     if len(t) <= n: return t
+    if ": " in t and _rx.search(r"#\d+$", t.split(": ")[0]):  # bài trong loạt (#1, #2…): giữ số tập + nội dung riêng, tránh 3 tiêu đề na ná nhau
+        h, r = t.split(": ", 1); r = r if len(h) + 2 + len(r) <= n else r[:n - len(h) - 2].rsplit(" ", 1)[0].rstrip(",:–-") + "…"
+        return h + ": " + r
     for sep in (": ", " – ", " - ", ", "):
         if sep in t and len(t.split(sep)[0]) >= 25 and len(t.split(sep)[0]) <= n: return t.split(sep)[0]
     return t[:n].rsplit(" ", 1)[0].rstrip(",:–-") + "…"

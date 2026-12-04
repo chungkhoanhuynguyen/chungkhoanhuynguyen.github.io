@@ -19,7 +19,7 @@ for p in sorted(glob.glob(ROOT + "/**/*.html", recursive=True)):
     s = open(p, encoding="utf-8", errors="ignore").read(8000)
     m = re.search(r"<title>([^<]*)</title>", s)
     if not m: continue
-    t = html.unescape(m.group(1)).split(" | ")[0].strip()
+    t = re.sub(r"\s*\|\s*(Chứng Khoán )?Huy Nguyễn\s*$", "", html.unescape(m.group(1))).strip()  # chỉ bỏ đuôi thương hiệu; "Đọc BCTC 5 phút | VPB…" giữ cả phần sau
     u = rel[:-10] or "/" if rel.endswith("/index.html") else rel
     out.append([t, u, NH.get(rel.split("/")[1], "Trang")])
 json.dump(out, open(os.path.join(ROOT, "tim.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
