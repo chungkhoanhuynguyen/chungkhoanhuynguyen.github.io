@@ -24,9 +24,6 @@
 - **[4] Tòa phúc thẩm khôi phục kế hoạch xử bắn cựu thiếu tá lục quân Mỹ** – VnExpress Thế giới · Thu, 03 Dec 2026
   Tòa phúc thẩm liên bang Mỹ cho phép quân đội tiếp tục kế hoạch xử bắn đối với Nidal Hasan, người bị kết án tử hình vì xả súng giết đồng đội.
   https://vnexpress.net/toa-phuc-tham-khoi-phuc-ke-hoach-xu-ban-cuu-thieu-ta-luc-quan-my-5151672.html
-- **[4] Mỹ cảnh báo nguy cơ chiến sự Ukraine 'di căn' sang châu Âu** – VnExpress Thế giới · Wed, 02 Dec 2026
-  Ngoại trưởng Mỹ cảnh báo cuộc chiến Ukraine có nguy cơ "di căn, lan rộng" và bắt đầu tác động tới những quốc gia khác ở châu Âu.
-  https://vnexpress.net/my-canh-bao-nguy-co-chien-su-ukraine-di-can-sang-chau-au-5151598.html
 - **[4] Các tỷ phú thế giới giàu kỷ lục** – VnExpress Kinh doanh · Fri, 04 Dec 2026
   Hơn 3.000 tỷ phú trên thế giới đang nắm trong tay khối tài sản giá trị kỷ lục gần 20.000 tỷ USD, theo Ngân hàng UBS (Thụy Sĩ).
   https://vnexpress.net/cac-ty-phu-the-gioi-giau-ky-luc-5152524.html
@@ -75,3 +72,6 @@
 - **[3] Bổ sung gần 50.000 tỷ đồng hỗ trợ thanh khoản ngân hàng cuối năm** – VnExpress Kinh doanh · Wed, 02 Dec 2026
   Ngân hàng Nhà nước thông báo hoán đổi thêm 2 tỷ USD kỳ hạn 6 tháng, tương ứng đưa gần 50.000 tỷ đồng ra thị trường để hỗ trợ các ngân hàng cân đối vốn dịp cuối năm.
   https://vnexpress.net/bo-sung-gan-50-000-ty-dong-ho-tro-thanh-khoan-ngan-hang-cuoi-nam-5151637.html
+- **[3] Mỹ bắt nhà báo Nga tại bang Virginia, Matxcơva phản ứng mạnh** – Tuổi Trẻ Thế giới · 12/4/2026 9:38:0
+  Ngày 3-12, Bộ An ninh nội địa Mỹ (DHS) cho hay nhà báo Mikhail Akinchenko thuộc kênh truyền hình Channel One của Nga vừa bị bắt giữ tại bang Virginia. Matxcơva yêu cầu Mỹ lập tức trả tự do cho ông này.
+  https://tuoitre.vn/my-bat-nha-bao-nga-tai-bang-virginia-matxcova-phan-ung-manh-100261204091644959.htm
