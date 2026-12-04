@@ -1,0 +1,1927 @@
+[
+ {
+  "key": "SN0412VANG",
+  "tieu_de": "Sáng 3/12/2026 vàng SJC tăng 600.000 đồng lên 135,5 triệu, thế giới tăng 85 USD nhưng SJC vẫn cao hơn khoảng 19 triệu mỗi lượng: mua lúc này là trả giá nào???",
+  "hook": [
+   "SJC 135,5 TRIỆU",
+   "ĐẮT HƠN 19 TRIỆU?"
+  ],
+  "nhan": "ĐIỀU TRA · 3/12/2026",
+  "short_caption": "Theo VietnamPlus sáng 3/12/2026, vàng miếng SJC mua 131 triệu, bán 135,5 triệu đồng mỗi lượng, tăng 600.000 đồng; vàng thế giới khoảng 3.660 USD/ounce, tăng 85 USD, quy đổi khoảng 116,5 triệu, thấp hơn SJC khoảng 19 triệu.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "MUA HAY CHỜ?",
+   "loi": "Chênh thế giới khoảng 19 triệu, anh chị A: vẫn mua tích lũy, hay B: chờ chênh lệch hẹp lại?",
+   "loi_doc": "Chênh thế giới khoảng 19 triệu, anh chị A: vẫn mua tích lũy, hay B: chờ chênh lệch hẹp lại?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "MUA HAY CHỜ?",
+    "dong": [
+     [
+      "A: VẪN MUA",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHỜ CHÊNH HẸP",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "SJC 135,5 TRIỆU",
+    "loi": "Vàng miếng lên 135,5 triệu một lượng, có phải chỉ vì thế giới tăng? Khoan. Sáng 3/12, vàng thế giới tăng 85 đô, còn SJC tăng 600 nghìn, bán ra 135,5 triệu.",
+    "loi_doc": "Vàng miếng lên một trăm ba mươi lăm phẩy năm triệu một lượng, có phải chỉ vì thế giới tăng? Khoan. Sáng ba tháng mười hai, vàng thế giới tăng tám mươi lăm đô, còn SJC tăng sáu trăm nghìn, bán ra một trăm ba mươi lăm phẩy năm triệu.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG MIẾNG SJC · SÁNG 3/12",
+     "dong": [
+      [
+       "135,5 TRIỆU",
+       104,
+       "vang"
+      ],
+      [
+       "TĂNG 600.000 ĐỒNG",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "VietnamPlus 3/12/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "VÀNG SJC 135,5",
+      "VÌ THẾ GIỚI TĂNG?"
+     ],
+     "lat": "CÒN CHÊNH 19 TRIỆU",
+     "tu": "Khoan",
+     "phu": "VietnamPlus 3/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "135,5"
+    ]
+   },
+   {
+    "chu_to": "CHÊNH 19 TRIỆU",
+    "loi": "Vàng thế giới khoảng 3.660 đô một ounce, quy theo tỷ giá Vietcombank chỉ khoảng 116,5 triệu một lượng. Tức là SJC vẫn cao hơn khoảng 19 triệu.",
+    "loi_doc": "Vàng thế giới khoảng ba nghìn sáu trăm sáu mươi đô một ounce, quy theo tỷ giá Vietcombank chỉ khoảng một trăm mười sáu phẩy năm triệu một lượng. Tức là SJC vẫn cao hơn khoảng mười chín triệu.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "SJC VÀ THẾ GIỚI QUY ĐỔI",
+     "dong": [
+      [
+       "116,5 → 135,5",
+       84,
+       "vang"
+      ],
+      [
+       "CHÊNH KHOẢNG 19 TRIỆU",
+       56,
+       "do"
+      ]
+     ],
+     "nguon": "VietnamPlus 3/12/2026"
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "TRIỆU ĐỒNG/LƯỢNG · SÁNG 3/12/2026",
+     "a": [
+      "THẾ GIỚI QUY ĐỔI",
+      116.5
+     ],
+     "b": [
+      "SJC BÁN RA",
+      135.5
+     ],
+     "dv": "",
+     "tu_b": "19 triệu",
+     "max": 140,
+     "nguon": "VietnamPlus 3/12/2026"
+    },
+    "tu_khoa": [
+     "19"
+    ]
+   },
+   {
+    "chu_to": "MUA 131 · BÁN 135,5",
+    "loi": "Thêm một khoản nữa: SJC mua vào 131 triệu, bán ra 135,5 triệu. Mua xong bán lại ngay là hụt 4,5 triệu mỗi lượng.",
+    "loi_doc": "Thêm một khoản nữa: SJC mua vào một trăm ba mươi mốt triệu, bán ra một trăm ba mươi lăm phẩy năm triệu. Mua xong bán lại ngay là hụt bốn phẩy năm triệu mỗi lượng.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CHÊNH MUA – BÁN SJC",
+     "dong": [
+      [
+       "4,5 TRIỆU",
+       110,
+       "do"
+      ],
+      [
+       "MỖI LƯỢNG",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "VietnamPlus 3/12/2026"
+    },
+    "tu_khoa": [
+     "4,5"
+    ]
+   },
+   {
+    "chu_to": "NHẪN 130 – 134",
+    "loi": "Vàng nhẫn cũng tăng theo: Phú Quý 130 đến 134 triệu, Bảo Tín Minh Châu 129,5 đến 134,5 triệu một lượng.",
+    "loi_doc": "Vàng nhẫn cũng tăng theo: Phú Quý một trăm ba mươi đến một trăm ba mươi tư triệu, Bảo Tín Minh Châu một trăm hai mươi chín phẩy năm đến một trăm ba mươi tư phẩy năm triệu một lượng.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG NHẪN · SÁNG 3/12",
+     "dong": [
+      [
+       "PHÚ QUÝ 130 – 134",
+       60,
+       "vang"
+      ],
+      [
+       "BTMC 129,5 – 134,5",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "VietnamPlus 3/12/2026"
+    },
+    "tu_khoa": [
+     "134"
+    ]
+   },
+   {
+    "chu_to": "GIÁ VÀO CỬA",
+    "loi": "Tài sản nào cũng có giá vào cửa. Vàng là chênh mua bán và chênh thế giới, cổ phiếu là phí và thuế. Tính trước rồi hãy xuống tiền.",
+    "loi_doc": "Tài sản nào cũng có giá vào cửa. Vàng là chênh mua bán và chênh thế giới, cổ phiếu là phí và thuế. Tính trước rồi hãy xuống tiền.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "TRƯỚC KHI XUỐNG TIỀN",
+     "dong": [
+      [
+       "TÍNH GIÁ VÀO CỬA",
+       70,
+       "vang"
+      ],
+      [
+       "VÀNG · CỔ PHIẾU",
+       52,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wolframbarren_erkennen_-_how_to_detect_tungsten_filled_gold_bars.ogv",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_crystallization_phenomenon_when_liquid_gold_solidifies_is_full_of_dendrites..webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "gold bars"
+ },
+ {
+  "key": "SN0412USD",
+  "tieu_de": "Ngày 3/12/2026 tỷ giá trung tâm 25.700 đồng, cao nhất từ trước đến nay; Vietcombank bán USD 26.400 đồng, cả tuần tăng 370 đồng: đổi 1.000 đô giờ hết bao nhiêu???",
+  "hook": [
+   "TỶ GIÁ KỶ LỤC",
+   "1.000 ĐÔ = 26,4TR?"
+  ],
+  "nhan": "ĐIỀU TRA · 3/12/2026",
+  "short_caption": "Theo Thanh Niên 3/12/2026, tỷ giá trung tâm 25.700 đồng, cao nhất từ trước đến nay; Vietcombank mua 25.990 – 26.020, bán 26.400 đồng, cả tuần tăng 370 đồng; DXY 104,83 điểm, tăng phiên thứ năm liên tiếp.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "GIỮ ĐÔ HAY ĐỒNG?",
+   "loi": "Tỷ giá trung tâm cao nhất từ trước đến nay, anh chị A: đổi đô sớm cho việc cần, hay B: cứ giữ tiền đồng?",
+   "loi_doc": "Tỷ giá trung tâm cao nhất từ trước đến nay, anh chị A: đổi đô sớm cho việc cần, hay B: cứ giữ tiền đồng?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "GIỮ ĐÔ HAY ĐỒNG?",
+    "dong": [
+     [
+      "A: ĐỔI SỚM",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: GIỮ TIỀN ĐỒNG",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "26,4 TRIỆU",
+    "loi": "Một nghìn đô cho con đi học giờ tốn bao nhiêu? Khoan. Ngày 3/12, Vietcombank bán đô 26.400 đồng, tức 26,4 triệu cho một nghìn đô.",
+    "loi_doc": "Một nghìn đô cho con đi học giờ tốn bao nhiêu? Khoan. Ngày ba tháng mười hai, Vietcombank bán đô hai mươi sáu nghìn bốn trăm đồng, tức hai mươi sáu phẩy bốn triệu cho một nghìn đô.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "VIETCOMBANK BÁN USD · 3/12",
+     "dong": [
+      [
+       "26.400 ĐỒNG",
+       100,
+       "vang"
+      ],
+      [
+       "1.000 USD = 26,4 TRIỆU",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "Thanh Niên 3/12/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "ĐỔI 1.000 ĐÔ",
+      "HẾT BAO NHIÊU?"
+     ],
+     "lat": "26,4 TRIỆU ĐỒNG",
+     "tu": "Khoan",
+     "phu": "Thanh Niên 3/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "26.400"
+    ]
+   },
+   {
+    "chu_to": "KỶ LỤC 25.700",
+    "loi": "Tỷ giá trung tâm của Ngân hàng Nhà nước giữ ở 25.700 đồng, báo Thanh Niên ghi là mức cao nhất từ trước đến nay.",
+    "loi_doc": "Tỷ giá trung tâm của Ngân hàng Nhà nước giữ ở hai mươi lăm nghìn bảy trăm đồng, báo Thanh Niên ghi là mức cao nhất từ trước đến nay.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "TỶ GIÁ TRUNG TÂM · 3/12",
+     "dong": [
+      [
+       "25.700 ĐỒNG",
+       100,
+       "vang"
+      ],
+      [
+       "CAO NHẤT TỪ TRƯỚC ĐẾN NAY",
+       46,
+       "do"
+      ]
+     ],
+     "nguon": "Thanh Niên 3/12/2026"
+    },
+    "tu_khoa": [
+     "25.700"
+    ]
+   },
+   {
+    "chu_to": "1 TUẦN +370",
+    "loi": "Ngày 2/12 ngân hàng tăng 200 đồng, ngày 3/12 tăng tiếp 30 đồng. Tính cả tuần, giá đô ở ngân hàng đã tăng 370 đồng.",
+    "loi_doc": "Ngày hai tháng mười hai ngân hàng tăng hai trăm đồng, ngày ba tháng mười hai tăng tiếp ba mươi đồng. Tính cả tuần, giá đô ở ngân hàng đã tăng ba trăm bảy mươi đồng.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "GIÁ ĐÔ NGÂN HÀNG",
+     "dong": [
+      [
+       "+370 ĐỒNG",
+       100,
+       "do"
+      ],
+      [
+       "TRONG MỘT TUẦN",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Thanh Niên 3/12/2026"
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "VIETCOMBANK BÁN USD · ĐỒNG",
+     "a": [
+      "TỶ GIÁ TRUNG TÂM",
+      25700
+     ],
+     "b": [
+      "VIETCOMBANK BÁN",
+      26400
+     ],
+     "dv": "",
+     "tu_b": "370",
+     "max": 26600,
+     "nguon": "Thanh Niên 3/12/2026"
+    },
+    "tu_khoa": [
+     "370"
+    ]
+   },
+   {
+    "chu_to": "DXY 104,83",
+    "loi": "Vì sao? Chỉ số đô la DXY lên 104,83 điểm, tăng phiên thứ năm liên tiếp. Đô mạnh trên thế giới thì tiền đồng chịu sức ép.",
+    "loi_doc": "Vì sao? Chỉ số đô la DXY lên một trăm linh bốn phẩy tám mươi ba điểm, tăng phiên thứ năm liên tiếp. Đô mạnh trên thế giới thì tiền đồng chịu sức ép.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CHỈ SỐ DXY · 3/12",
+     "dong": [
+      [
+       "104,83 ĐIỂM",
+       100,
+       "vang"
+      ],
+      [
+       "TĂNG 5 PHIÊN LIÊN TIẾP",
+       50,
+       "trang"
+      ]
+     ],
+     "nguon": "Thanh Niên 3/12/2026"
+    },
+    "tu_khoa": [
+     "104,83"
+    ]
+   },
+   {
+    "chu_to": "CHỨNG KHOÁN ĐỂ Ý",
+    "loi": "Tỷ giá là con số nhà đầu tư chứng khoán theo dõi hằng ngày, vì nó chạm tới dòng tiền nước ngoài. Ai cần đô thì tính trước, đừng đợi sát ngày.",
+    "loi_doc": "Tỷ giá là con số nhà đầu tư chứng khoán theo dõi hằng ngày, vì nó chạm tới dòng tiền nước ngoài. Ai cần đô thì tính trước, đừng đợi sát ngày.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CẦN ĐÔ?",
+     "dong": [
+      [
+       "TÍNH TRƯỚC",
+       80,
+       "vang"
+      ],
+      [
+       "ĐỪNG ĐỢI SÁT NGÀY",
+       52,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%24100_Note_Unveiling_Video_2010.ogv",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 8
+   }
+  ],
+  "broll_tim": "us dollar banknotes"
+ },
+ {
+  "key": "SN0412XANG",
+  "tieu_de": "Chiều 3/12/2026 xăng giảm lần thứ bảy liên tiếp, E10 giảm thêm 470 đồng; đỉnh năm nay 31.420 đồng ngày 24/3: đổ đầy bình 50 lít giờ nhẹ hơn bao nhiêu???",
+  "hook": [
+   "ĐỈNH 31.420 ĐỒNG",
+   "GIẢM 7 LẦN LIỀN?"
+  ],
+  "nhan": "ĐIỀU TRA · 3/12/2026",
+  "short_caption": "Theo Thời báo Ngân hàng 4/12/2026, kỳ điều hành chiều 3/12 giá xăng giảm lần thứ bảy liên tiếp, E10 giảm 470 đồng, E5 giảm 550 đồng mỗi lít. Theo Ngôi Sao 3/12/2026, giá trần E10 kỳ 26/11 là 19.056 đồng, đỉnh 31.420 đồng ngày 24/3.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "CHI TIÊU NHẸ CHƯA?",
+   "loi": "Xăng giảm bảy lần liên tiếp, anh chị A: thấy chi tiêu nhẹ hơn rồi, hay B: vẫn chưa thấy khác?",
+   "loi_doc": "Xăng giảm bảy lần liên tiếp, anh chị A: thấy chi tiêu nhẹ hơn rồi, hay B: vẫn chưa thấy khác?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHI TIÊU NHẸ CHƯA?",
+    "dong": [
+     [
+      "A: NHẸ HƠN RỒI",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHƯA THẤY KHÁC",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "GIẢM 7 LẦN",
+    "loi": "Đổ một bình xăng giờ rẻ hơn hồi tháng 3 bao nhiêu? Khoan. Chiều 3/12, giá xăng giảm lần thứ bảy liên tiếp, E10 giảm thêm 470 đồng một lít.",
+    "loi_doc": "Đổ một bình xăng giờ rẻ hơn hồi tháng ba bao nhiêu? Khoan. Chiều ba tháng mười hai, giá xăng giảm lần thứ bảy liên tiếp, E10 giảm thêm bốn trăm bảy mươi đồng một lít.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "KỲ ĐIỀU HÀNH CHIỀU 3/12",
+     "dong": [
+      [
+       "LẦN GIẢM THỨ 7",
+       84,
+       "vang"
+      ],
+      [
+       "E10 −470 ĐỒNG/LÍT",
+       56,
+       "do"
+      ]
+     ],
+     "nguon": "Thời báo Ngân hàng 4/12/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "XĂNG CÒN ĐẮT",
+      "NHƯ THÁNG 3?"
+     ],
+     "lat": "GIẢM 7 LẦN LIỀN",
+     "tu": "Khoan",
+     "phu": "Thời báo Ngân hàng 4/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "470"
+    ]
+   },
+   {
+    "chu_to": "31.420 → 19.056",
+    "loi": "Đỉnh của xăng E10 năm nay là 31.420 đồng một lít, ngày 24/3. Kỳ 26/11, giá trần chỉ còn 19.056 đồng, rồi chiều 3/12 lại giảm tiếp.",
+    "loi_doc": "Đỉnh của xăng E10 năm nay là ba mươi mốt nghìn bốn trăm hai mươi đồng một lít, ngày hai mươi tư tháng ba. Kỳ hai mươi sáu tháng mười một, giá trần chỉ còn mười chín nghìn không trăm năm mươi sáu đồng, rồi chiều ba tháng mười hai lại giảm tiếp.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "XĂNG E10 · ĐỒNG/LÍT",
+     "dong": [
+      [
+       "31.420 → 19.056",
+       80,
+       "vang"
+      ],
+      [
+       "ĐỈNH 24/3 · KỲ 26/11",
+       50,
+       "trang"
+      ]
+     ],
+     "nguon": "Ngôi Sao 3/12/2026"
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "XĂNG E10 · ĐỒNG/LÍT",
+     "a": [
+      "ĐỈNH 24/3",
+      31420
+     ],
+     "b": [
+      "KỲ 26/11",
+      19056
+     ],
+     "dv": "",
+     "tu_b": "19.056",
+     "max": 33000,
+     "nguon": "Ngôi Sao 3/12/2026"
+    },
+    "tu_khoa": [
+     "19.056"
+    ]
+   },
+   {
+    "chu_to": "BÌNH 50 LÍT",
+    "loi": "Đổ 50 lít E10: theo giá đỉnh tháng 3 là hơn 1,57 triệu, theo giá kỳ 26/11 khoảng 953 nghìn. Nhẹ hơn hơn 600 nghìn mỗi bình.",
+    "loi_doc": "Đổ năm mươi lít E10: theo giá đỉnh tháng ba là hơn một phẩy năm mươi bảy triệu, theo giá kỳ hai mươi sáu tháng mười một khoảng chín trăm năm mươi ba nghìn. Nhẹ hơn hơn sáu trăm nghìn mỗi bình.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐỔ 50 LÍT E10",
+     "dong": [
+      [
+       "1,57 TR → 953 NGHÌN",
+       64,
+       "vang"
+      ],
+      [
+       "NHẸ HƠN HƠN 600 NGHÌN",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "Ngôi Sao 3/12/2026"
+    },
+    "tu_khoa": [
+     "600"
+    ]
+   },
+   {
+    "chu_to": "E5 −550 · DẦU −180",
+    "loi": "Kỳ 3/12, xăng E5 giảm 550 đồng, dầu diesel giảm 180 đồng một lít. Quỹ bình ổn vẫn trích 600 đồng mỗi lít xăng sinh học.",
+    "loi_doc": "Kỳ ba tháng mười hai, xăng E5 giảm năm trăm năm mươi đồng, dầu diesel giảm một trăm tám mươi đồng một lít. Quỹ bình ổn vẫn trích sáu trăm đồng mỗi lít xăng sinh học.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "KỲ 3/12 · ĐỒNG/LÍT",
+     "dong": [
+      [
+       "E5 −550",
+       80,
+       "vang"
+      ],
+      [
+       "DIESEL −180",
+       80,
+       "trang"
+      ]
+     ],
+     "nguon": "Thời báo Ngân hàng 4/12/2026"
+    },
+    "tu_khoa": [
+     "550"
+    ]
+   },
+   {
+    "chu_to": "CHI PHÍ CẢ NỀN",
+    "loi": "Giá xăng là chi phí của cả nền kinh tế, từ chở hàng tới đi làm. Nhà đầu tư chứng khoán cũng nhìn con số này khi xem chi phí của doanh nghiệp vận tải.",
+    "loi_doc": "Giá xăng là chi phí của cả nền kinh tế, từ chở hàng tới đi làm. Nhà đầu tư chứng khoán cũng nhìn con số này khi xem chi phí của doanh nghiệp vận tải.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "GIÁ XĂNG",
+     "dong": [
+      [
+       "CHI PHÍ CẢ NỀN KINH TẾ",
+       58,
+       "vang"
+      ],
+      [
+       "VẬN TẢI · HÀNG HOÁ",
+       52,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Filling_Up_Gas_Tank.webm",
+    "tu": 0,
+    "den": 8
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pumpjack_at_the_Kern_River_Oil_Field.webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "gas station fuel pump"
+ },
+ {
+  "key": "SP0412BTCAI",
+  "tieu_de": "Phiên 3/12/2026 Bitcoin giảm hơn 10%, thấp nhất hơn hai năm, cùng lúc 8 hãng công nghệ lớn giục nâng cấp mã hóa vì cảnh báo về AI: ví tiền số có còn an toàn???",
+  "hook": [
+   "BITCOIN −10%",
+   "AI ĐE DỌA MẬT MÃ?"
+  ],
+  "nhan": "TIN NÓNG · 3/12/2026",
+  "short_caption": "Theo Hà Nội Mới đăng lại trên CafeF 4/12/2026, phiên 3/12 Bitcoin giảm hơn 10%, thấp nhất hơn hai năm; tối 2/12 tám hãng công nghệ lớn kêu gọi sớm dùng chuẩn mật mã hậu lượng tử, Microsoft dời mốc chuyển đổi từ 2033 lên 2029.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "VÍ AN TOÀN CHƯA?",
+   "loi": "Nghe tin này, anh chị A: vẫn tin mật mã của tiền số, hay B: bắt đầu lo rồi?",
+   "loi_doc": "Nghe tin này, anh chị A: vẫn tin mật mã của tiền số, hay B: bắt đầu lo rồi?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "VÍ AN TOÀN CHƯA?",
+    "dong": [
+     [
+      "A: VẪN TIN",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: BẮT ĐẦU LO",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "−10%",
+    "loi": "Bitcoin rơi hơn 10% chỉ trong một phiên. Phiên 3/12, giá Bitcoin xuống thấp nhất hơn hai năm.",
+    "loi_doc": "Bitcoin rơi hơn mười phần trăm chỉ trong một phiên. Phiên ba tháng mười hai, giá Bitcoin xuống thấp nhất hơn hai năm.",
+    "anh": [
+     "bitcoin coins||cryptocurrency"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "BITCOIN · PHIÊN 3/12",
+     "dong": [
+      [
+       "GIẢM HƠN 10%",
+       96,
+       "do"
+      ],
+      [
+       "THẤP NHẤT HƠN 2 NĂM",
+       54,
+       "trang"
+      ]
+     ],
+     "nguon": "Hà Nội Mới, CafeF 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "8 HÃNG CÔNG NGHỆ",
+    "loi": "Cùng lúc, tối 2/12, tám hãng công nghệ lớn như Google, Microsoft, Apple kêu gọi sớm dùng chuẩn mật mã hậu lượng tử.",
+    "loi_doc": "Cùng lúc, tối hai tháng mười hai, tám hãng công nghệ lớn như Google, Microsoft, Apple kêu gọi sớm dùng chuẩn mật mã hậu lượng tử.",
+    "anh": [
+     "data center servers||server room"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "TỐI 2/12",
+     "dong": [
+      [
+       "8 HÃNG CÔNG NGHỆ",
+       80,
+       "vang"
+      ],
+      [
+       "GIỤC NÂNG CẤP MÃ HÓA",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "Hà Nội Mới, CafeF 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "2033 → 2029",
+    "loi": "Lý do: tiến bộ của AI trong giải toán có thể ảnh hưởng tới cách bảo mật hiện nay. Microsoft dời mốc chuyển đổi từ năm 2033 lên năm 2029.",
+    "loi_doc": "Lý do: tiến bộ của AI trong giải toán có thể ảnh hưởng tới cách bảo mật hiện nay. Microsoft dời mốc chuyển đổi từ năm hai nghìn không trăm ba mươi ba lên năm hai nghìn không trăm hai mươi chín.",
+    "anh": [
+     "computer code screen||encryption"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "MỐC CHUYỂN ĐỔI",
+     "dong": [
+      [
+       "2033 → 2029",
+       100,
+       "vang"
+      ],
+      [
+       "SỚM HƠN 4 NĂM",
+       54,
+       "trang"
+      ]
+     ],
+     "nguon": "Hà Nội Mới, CafeF 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "AN NINH MẠNG +13%",
+    "loi": "Ngược chiều, cổ phiếu an ninh mạng CrowdStrike và Palo Alto Networks cùng phiên tăng hơn 13%.",
+    "loi_doc": "Ngược chiều, cổ phiếu an ninh mạng CrowdStrike và Palo Alto Networks cùng phiên tăng hơn mười ba phần trăm.",
+    "anh": [
+     "stock market screen||stock ticker"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CỔ PHIẾU AN NINH MẠNG",
+     "dong": [
+      [
+       "TĂNG HƠN 13%",
+       96,
+       "vang"
+      ],
+      [
+       "CÙNG PHIÊN",
+       54,
+       "trang"
+      ]
+     ],
+     "nguon": "Hà Nội Mới, CafeF 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "MỘT TIN, HAI CHIỀU",
+    "loi": "Một tin, tài sản này rơi, cổ phiếu kia lên. Hiểu tin thì đỡ hoảng, đừng dồn hết tiền vào một chỗ.",
+    "loi_doc": "Một tin, tài sản này rơi, cổ phiếu kia lên. Hiểu tin thì đỡ hoảng, đừng dồn hết tiền vào một chỗ.",
+    "anh": [
+     "calculator coins savings||money jar"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "MỘT TIN",
+     "dong": [
+      [
+       "HAI CHIỀU",
+       96,
+       "vang"
+      ],
+      [
+       "ĐỪNG DỒN MỘT CHỖ",
+       54,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP0412BDSCK",
+  "tieu_de": "Chủ đầu tư đua chiết khấu tới 14 – 15%, voucher 8 – 10%, trong khi quý III giao dịch nhà đất giảm 8%, tồn kho khoảng 51.950 sản phẩm: chiết khấu cao đã là giá rẻ???",
+  "hook": [
+   "CHIẾT KHẤU 14%",
+   "ĐÃ RẺ THẬT CHƯA?"
+  ],
+  "nhan": "TIN NÓNG · 4/12/2026",
+  "short_caption": "Theo Tiền Phong đăng lại trên CafeF 4/12/2026, có dự án chiết khấu tới 14% khi thanh toán nhanh 95%; theo Bộ Xây dựng, quý III có khoảng 92.000 giao dịch, giảm 8%, tồn kho khoảng 51.950 sản phẩm.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "RẺ HAY CHƯA?",
+   "loi": "Chiết khấu 14%, anh chị A: thấy đã rẻ, hay B: phải so giá gốc trước đã?",
+   "loi_doc": "Chiết khấu 14%, anh chị A: thấy đã rẻ, hay B: phải so giá gốc trước đã?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "RẺ HAY CHƯA?",
+    "dong": [
+     [
+      "A: ĐÃ RẺ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: SO GIÁ GỐC ĐÃ",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "CHIẾT KHẤU 14%",
+    "loi": "Mua nhà được giảm 14%, nghe hấp dẫn. Một dự án ở TP.HCM chiết khấu tới 14% nếu trả nhanh 95% giá trị căn hộ.",
+    "loi_doc": "Mua nhà được giảm mười bốn phần trăm, nghe hấp dẫn. Một dự án ở thành phố Hồ Chí Minh chiết khấu tới mười bốn phần trăm nếu trả nhanh chín mươi lăm phần trăm giá trị căn hộ.",
+    "anh": [
+     "apartment building Ho Chi Minh City||apartment towers"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐIỀU KIỆN",
+     "dong": [
+      [
+       "CHIẾT KHẤU 14%",
+       90,
+       "vang"
+      ],
+      [
+       "KHI TRẢ NHANH 95%",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Tiền Phong, CafeF 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "VOUCHER 8–10%",
+    "loi": "Có chủ đầu tư còn tặng voucher 8 đến 10% giá trị nhà đang sở hữu, nhưng chỉ dùng tối đa 30% giá trị căn mới.",
+    "loi_doc": "Có chủ đầu tư còn tặng voucher tám đến mười phần trăm giá trị nhà đang sở hữu, nhưng chỉ dùng tối đa ba mươi phần trăm giá trị căn mới.",
+    "anh": [
+     "real estate sales office||property brochure"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VOUCHER",
+     "dong": [
+      [
+       "8 – 10%",
+       100,
+       "vang"
+      ],
+      [
+       "DÙNG TỐI ĐA 30%",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Tiền Phong, CafeF 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "92.000 GIAO DỊCH",
+    "loi": "Vì sao phải giảm? Theo Bộ Xây dựng, quý III có khoảng 92.000 giao dịch, giảm 8%. Riêng căn hộ và nhà riêng lẻ giảm khoảng 14%.",
+    "loi_doc": "Vì sao phải giảm? Theo Bộ Xây dựng, quý ba có khoảng chín mươi hai nghìn giao dịch, giảm tám phần trăm. Riêng căn hộ và nhà riêng lẻ giảm khoảng mười bốn phần trăm.",
+    "anh": [
+     "empty apartment interior||new apartment"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "QUÝ III/2026",
+     "dong": [
+      [
+       "92.000 GIAO DỊCH",
+       80,
+       "vang"
+      ],
+      [
+       "GIẢM 8%",
+       70,
+       "do"
+      ]
+     ],
+     "nguon": "Bộ Xây dựng, Tiền Phong 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "TỒN KHO 51.950",
+    "loi": "Tồn kho khoảng 51.950 sản phẩm. Bài báo nhắc: chiết khấu cao chưa chắc đồng nghĩa với giá mua thấp.",
+    "loi_doc": "Tồn kho khoảng năm mươi mốt nghìn chín trăm năm mươi sản phẩm. Bài báo nhắc: chiết khấu cao chưa chắc đồng nghĩa với giá mua thấp.",
+    "anh": [
+     "construction site apartment||building construction"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "TỒN KHO",
+     "dong": [
+      [
+       "51.950",
+       110,
+       "vang"
+      ],
+      [
+       "SẢN PHẨM",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Tiền Phong, CafeF 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "SO GIÁ GỐC",
+    "loi": "Nhà hay cổ phiếu cũng vậy: giảm bao nhiêu phần trăm không quan trọng bằng giá gốc đã hợp lý chưa.",
+    "loi_doc": "Nhà hay cổ phiếu cũng vậy: giảm bao nhiêu phần trăm không quan trọng bằng giá gốc đã hợp lý chưa.",
+    "anh": [
+     "calculator house keys||house keys"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "TRƯỚC KHI MUA",
+     "dong": [
+      [
+       "SO GIÁ GỐC",
+       96,
+       "vang"
+      ],
+      [
+       "KHÔNG CHỈ % GIẢM",
+       54,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP0412FED",
+  "tieu_de": "Chỉ số dịch vụ ISM của Mỹ tháng 11/2026 lên 55,8%, đơn hàng mới cao nhất từ tháng 12/2021, thị trường kỳ vọng Fed tăng lãi 0,25 điểm phần trăm: lãi vay trong nước có bị kéo theo???",
+  "hook": [
+   "MỸ 55,8%",
+   "FED LẠI TĂNG LÃI?"
+  ],
+  "nhan": "TIN NÓNG · 3/12/2026",
+  "short_caption": "Theo Thời báo Ngân hàng 4/12/2026, chỉ số ISM dịch vụ Mỹ tháng 11/2026 đạt 55,8%, cao hơn dự báo 54,6%; đơn hàng mới 61,9%, cao nhất từ tháng 12/2021; thị trường kỳ vọng Fed tăng lãi 0,25 điểm phần trăm kỳ họp tới.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "VAY HAY CHỜ?",
+   "loi": "Nếu Fed tăng lãi, anh chị A: vẫn vay như kế hoạch, hay B: hoãn khoản vay lại?",
+   "loi_doc": "Nếu Fed tăng lãi, anh chị A: vẫn vay như kế hoạch, hay B: hoãn khoản vay lại?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "VAY HAY CHỜ?",
+    "dong": [
+     [
+      "A: VẪN VAY",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: HOÃN LẠI",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "55,8%",
+    "loi": "Kinh tế Mỹ nóng hơn dự báo. Chỉ số dịch vụ ISM tháng 11 lên 55,8%, dự báo chỉ 54,6%.",
+    "loi_doc": "Kinh tế Mỹ nóng hơn dự báo. Chỉ số dịch vụ ISM tháng mười một lên năm mươi lăm phẩy tám phần trăm, dự báo chỉ năm mươi tư phẩy sáu phần trăm.",
+    "anh": [
+     "New York city street shoppers||Manhattan shopping"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "ISM DỊCH VỤ MỸ · THÁNG 11",
+     "dong": [
+      [
+       "55,8%",
+       120,
+       "vang"
+      ],
+      [
+       "DỰ BÁO 54,6%",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Thời báo Ngân hàng 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "ĐƠN HÀNG 61,9%",
+    "loi": "Đơn hàng mới lên 61,9%, cao nhất từ tháng 12/2021. Giá đầu vào vẫn ở 68,5%.",
+    "loi_doc": "Đơn hàng mới lên sáu mươi mốt phẩy chín phần trăm, cao nhất từ tháng mười hai năm hai nghìn không trăm hai mươi mốt. Giá đầu vào vẫn ở sáu mươi tám phẩy năm phần trăm.",
+    "anh": [
+     "warehouse shipping boxes||distribution center"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐƠN HÀNG MỚI",
+     "dong": [
+      [
+       "61,9%",
+       120,
+       "vang"
+      ],
+      [
+       "CAO NHẤT TỪ 12/2021",
+       54,
+       "trang"
+      ]
+     ],
+     "nguon": "Thời báo Ngân hàng 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "FED +0,25?",
+    "loi": "Thị trường kỳ vọng Fed tăng lãi thêm 0,25 điểm phần trăm ở kỳ họp tới.",
+    "loi_doc": "Thị trường kỳ vọng Fed tăng lãi thêm không phẩy hai mươi lăm điểm phần trăm ở kỳ họp tới.",
+    "anh": [
+     "Federal Reserve building Washington||Marriner S. Eccles Federal Reserve Board Building"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "KỲ VỌNG THỊ TRƯỜNG",
+     "dong": [
+      [
+       "+0,25 ĐIỂM %",
+       96,
+       "do"
+      ],
+      [
+       "KỲ HỌP TỚI",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Thời báo Ngân hàng 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "TỶ GIÁ CHỊU SỨC ÉP",
+    "loi": "Lãi Mỹ cao thì đô mạnh. Cùng ngày 3/12, tỷ giá trung tâm ở 25.700 đồng, cao nhất từ trước đến nay.",
+    "loi_doc": "Lãi Mỹ cao thì đô mạnh. Cùng ngày ba tháng mười hai, tỷ giá trung tâm ở hai mươi lăm nghìn bảy trăm đồng, cao nhất từ trước đến nay.",
+    "anh": [
+     "us dollar banknotes||dollar bills"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "TỶ GIÁ TRUNG TÂM 3/12",
+     "dong": [
+      [
+       "25.700",
+       110,
+       "vang"
+      ],
+      [
+       "CAO NHẤT TỪ TRƯỚC ĐẾN NAY",
+       46,
+       "trang"
+      ]
+     ],
+     "nguon": "Thanh Niên 3/12/2026"
+    }
+   },
+   {
+    "chu_to": "TỪ MỸ VỀ TÚI",
+    "loi": "Lãi suất Mỹ đi qua tỷ giá, rồi tới lãi vay và chứng khoán trong nước. Theo dõi Fed là theo dõi túi tiền mình.",
+    "loi_doc": "Lãi suất Mỹ đi qua tỷ giá, rồi tới lãi vay và chứng khoán trong nước. Theo dõi Fed là theo dõi túi tiền mình.",
+    "anh": [
+     "wallet money||vietnamese dong banknotes"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "TỪ MỸ VỀ TÚI",
+     "dong": [
+      [
+       "FED → TỶ GIÁ",
+       72,
+       "vang"
+      ],
+      [
+       "→ LÃI VAY",
+       72,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP0412LNH",
+  "tieu_de": "Ngày 3/12/2026 lãi suất liên ngân hàng kỳ hạn 1 tháng lên 6,85%, Ngân hàng Nhà nước bơm ròng 2.117,98 tỷ đồng qua thị trường mở: ngân hàng đang thiếu tiền???",
+  "hook": [
+   "LÃI 1 THÁNG 6,85%",
+   "NGÂN HÀNG THIẾU?"
+  ],
+  "nhan": "TIN NÓNG · 3/12/2026",
+  "short_caption": "Theo Thời báo Ngân hàng 4/12/2026, phiên 3/12 lãi suất liên ngân hàng qua đêm 5,30%, 1 tuần 5,25%, 1 tháng 6,85%; Ngân hàng Nhà nước bơm ròng 2.117,98 tỷ đồng qua thị trường mở với lãi 4,5%, dư nợ 216.689,99 tỷ đồng.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "GỬI DÀI HAY NGẮN?",
+   "loi": "Lãi ngắn hạn giữa các ngân hàng nhích lên, anh chị A: gửi kỳ hạn ngắn, hay B: gửi kỳ hạn dài?",
+   "loi_doc": "Lãi ngắn hạn giữa các ngân hàng nhích lên, anh chị A: gửi kỳ hạn ngắn, hay B: gửi kỳ hạn dài?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "GỬI DÀI HAY NGẮN?",
+    "dong": [
+     [
+      "A: KỲ HẠN NGẮN",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: KỲ HẠN DÀI",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "6,85%",
+    "loi": "Ngân hàng vay nhau một tháng giờ tốn 6,85% một năm. Đó là lãi liên ngân hàng phiên 3/12.",
+    "loi_doc": "Ngân hàng vay nhau một tháng giờ tốn sáu phẩy tám mươi lăm phần trăm một năm. Đó là lãi liên ngân hàng phiên ba tháng mười hai.",
+    "anh": [
+     "bank building Vietnam||bank exterior"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "LIÊN NGÂN HÀNG 1 THÁNG",
+     "dong": [
+      [
+       "6,85%",
+       120,
+       "vang"
+      ],
+      [
+       "PHIÊN 3/12/2026",
+       54,
+       "trang"
+      ]
+     ],
+     "nguon": "Thời báo Ngân hàng 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "QUA ĐÊM 5,3%",
+    "loi": "Qua đêm 5,30%, một tuần 5,25%, hai tuần 5,40%. Các kỳ hạn tăng từ 0,05 đến 1,30 điểm phần trăm.",
+    "loi_doc": "Qua đêm năm phẩy ba phần trăm, một tuần năm phẩy hai mươi lăm phần trăm, hai tuần năm phẩy bốn phần trăm. Các kỳ hạn tăng từ không phẩy không năm đến một phẩy ba điểm phần trăm.",
+    "anh": [
+     "bank trading room||trading desk"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "LÃI LIÊN NGÂN HÀNG 3/12",
+     "dong": [
+      [
+       "QUA ĐÊM 5,30%",
+       66,
+       "trang"
+      ],
+      [
+       "1 TUẦN 5,25%",
+       66,
+       "trang"
+      ],
+      [
+       "1 THÁNG 6,85%",
+       66,
+       "vang"
+      ]
+     ],
+     "nguon": "Thời báo Ngân hàng 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "BƠM RÒNG 2.118 TỶ",
+    "loi": "Ngân hàng Nhà nước trúng thầu hơn 20.580 tỷ, đáo hạn 18.462 tỷ, tức bơm ròng khoảng 2.118 tỷ đồng, lãi 4,5%.",
+    "loi_doc": "Ngân hàng Nhà nước trúng thầu hơn hai mươi nghìn năm trăm tám mươi tỷ, đáo hạn mười tám nghìn bốn trăm sáu mươi hai tỷ, tức bơm ròng khoảng hai nghìn một trăm mười tám tỷ đồng, lãi bốn phẩy năm phần trăm.",
+    "anh": [
+     "vietnamese dong banknotes||money stack"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "THỊ TRƯỜNG MỞ 3/12",
+     "dong": [
+      [
+       "BƠM RÒNG 2.117,98 TỶ",
+       60,
+       "vang"
+      ],
+      [
+       "LÃI 4,5%",
+       70,
+       "trang"
+      ]
+     ],
+     "nguon": "Thời báo Ngân hàng 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "DƯ NỢ 216.690 TỶ",
+    "loi": "Dư nợ trên thị trường mở đã lên 216.689,99 tỷ đồng. Đó là lượng tiền ngắn hạn Ngân hàng Nhà nước đang cho các ngân hàng vay qua kênh này.",
+    "loi_doc": "Dư nợ trên thị trường mở đã lên hai trăm mười sáu nghìn sáu trăm tám mươi chín phẩy chín mươi chín tỷ đồng. Đó là lượng tiền ngắn hạn Ngân hàng Nhà nước đang cho các ngân hàng vay qua kênh này.",
+    "anh": [
+     "bank vault||safe deposit"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "DƯ NỢ THỊ TRƯỜNG MỞ",
+     "dong": [
+      [
+       "216.689,99 TỶ",
+       80,
+       "vang"
+      ],
+      [
+       "ĐỒNG",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Thời báo Ngân hàng 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "NHÌN LÃI LIÊN NGÂN HÀNG",
+    "loi": "Lãi liên ngân hàng là đèn báo sớm cho lãi gửi, lãi vay và cả chứng khoán. Đáng để liếc mỗi tuần.",
+    "loi_doc": "Lãi liên ngân hàng là đèn báo sớm cho lãi gửi, lãi vay và cả chứng khoán. Đáng để liếc mỗi tuần.",
+    "anh": [
+     "savings passbook money||savings"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐÈN BÁO SỚM",
+     "dong": [
+      [
+       "LÃI GỬI · LÃI VAY",
+       64,
+       "vang"
+      ],
+      [
+       "CHỨNG KHOÁN",
+       64,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP0412FDI",
+  "tieu_de": "Đến 30/11/2026 vốn FDI đăng ký đạt 58,11 tỷ USD, nhưng 11 tháng giải ngân khoảng 26,80 tỷ USD: tiền đăng ký và tiền về thật chênh nhau gì???",
+  "hook": [
+   "FDI 58,11 TỶ ĐÔ",
+   "VỀ THẬT 26,8 TỶ?"
+  ],
+  "nhan": "TIN NÓNG · 4/12/2026",
+  "short_caption": "Theo Thời báo Ngân hàng 4/12/2026, vốn FDI đăng ký tính đến 30/11/2026 đạt 58,11 tỷ USD, vốn FDI giải ngân 11 tháng khoảng 26,80 tỷ USD.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ĐĂNG KÝ HAY GIẢI NGÂN?",
+   "loi": "Anh chị A: nhìn vốn đăng ký, hay B: nhìn vốn giải ngân mới tin?",
+   "loi_doc": "Anh chị A: nhìn vốn đăng ký, hay B: nhìn vốn giải ngân mới tin?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ĐĂNG KÝ HAY GIẢI NGÂN?",
+    "dong": [
+     [
+      "A: VỐN ĐĂNG KÝ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: VỐN GIẢI NGÂN",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "58,11 TỶ ĐÔ",
+    "loi": "Tới 30/11, vốn FDI đăng ký vào Việt Nam đạt 58,11 tỷ đô.",
+    "loi_doc": "Tới ba mươi tháng mười một, vốn FDI đăng ký vào Việt Nam đạt năm mươi tám phẩy mười một tỷ đô.",
+    "anh": [
+     "factory industrial park Vietnam||industrial park"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "FDI ĐĂNG KÝ ĐẾN 30/11",
+     "dong": [
+      [
+       "58,11 TỶ USD",
+       96,
+       "vang"
+      ]
+     ],
+     "nguon": "Thời báo Ngân hàng 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "GIẢI NGÂN 26,8 TỶ",
+    "loi": "Nhưng tiền thực sự giải ngân trong 11 tháng khoảng 26,80 tỷ đô, chưa tới một nửa số đăng ký.",
+    "loi_doc": "Nhưng tiền thực sự giải ngân trong mười một tháng khoảng hai mươi sáu phẩy tám tỷ đô, chưa tới một nửa số đăng ký.",
+    "anh": [
+     "electronics factory assembly||electronics manufacturing"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "FDI GIẢI NGÂN 11 THÁNG",
+     "dong": [
+      [
+       "26,80 TỶ USD",
+       96,
+       "vang"
+      ],
+      [
+       "CHƯA TỚI 1/2 ĐĂNG KÝ",
+       52,
+       "do"
+      ]
+     ],
+     "nguon": "Thời báo Ngân hàng 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "VÌ SAO CHÊNH?",
+    "loi": "Đăng ký là cam kết, nhiều năm mới rót hết. Giải ngân mới là tiền xây nhà máy, trả lương.",
+    "loi_doc": "Đăng ký là cam kết, nhiều năm mới rót hết. Giải ngân mới là tiền xây nhà máy, trả lương.",
+    "anh": [
+     "factory construction site||construction crane"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐĂNG KÝ ≠ GIẢI NGÂN",
+     "dong": [
+      [
+       "CAM KẾT",
+       80,
+       "trang"
+      ],
+      [
+       "TIỀN VỀ THẬT",
+       80,
+       "vang"
+      ]
+     ]
+    }
+   },
+   {
+    "chu_to": "XUẤT KHẨU +1%",
+    "loi": "Cũng theo số liệu được dẫn, tháng 11 xuất khẩu tăng 1%, nhập khẩu tăng 6,5%, xuất siêu 4,24 tỷ đô.",
+    "loi_doc": "Cũng theo số liệu được dẫn, tháng mười một xuất khẩu tăng một phần trăm, nhập khẩu tăng sáu phẩy năm phần trăm, xuất siêu bốn phẩy hai mươi tư tỷ đô.",
+    "anh": [
+     "container port cranes||container terminal"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "THÁNG 11/2026",
+     "dong": [
+      [
+       "XUẤT SIÊU 4,24 TỶ USD",
+       60,
+       "vang"
+      ],
+      [
+       "NHẬP KHẨU +6,5%",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Thời báo Ngân hàng 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "KHU CÔNG NGHIỆP",
+    "loi": "Vốn FDI về thật là đơn hàng cho khu công nghiệp, cảng, điện. Nhà đầu tư nên nhìn tiền giải ngân, không chỉ con số đăng ký.",
+    "loi_doc": "Vốn FDI về thật là đơn hàng cho khu công nghiệp, cảng, điện. Nhà đầu tư nên nhìn tiền giải ngân, không chỉ con số đăng ký.",
+    "anh": [
+     "industrial park aerial||industrial zone"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "NHÌN GÌ?",
+     "dong": [
+      [
+       "TIỀN GIẢI NGÂN",
+       80,
+       "vang"
+      ],
+      [
+       "KHÔNG CHỈ ĐĂNG KÝ",
+       54,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "key": "SP0412APPXE",
+  "tieu_de": "Sửa ứng dụng tài xế xe công nghệ để né đơn giao hàng, bán 1 triệu đồng mỗi bản, thu khoảng 8 triệu: công an phường Phúc Lợi, Hà Nội bắt giữ – mua phần mềm lậu rủi ro gì???",
+  "hook": [
+   "APP LẬU 1 TRIỆU",
+   "TÀI XẾ ĐƯỢC GÌ?"
+  ],
+  "nhan": "TIN NÓNG · 4/12/2026",
+  "short_caption": "Theo VTV đăng lại trên CafeF 4/12/2026, Công an phường Phúc Lợi, Hà Nội bắt giữ một người sửa ứng dụng tài xế xe công nghệ để chỉ nhận cuốc chở khách, bán qua hội nhóm 1 triệu đồng một bản, thu khoảng 8 triệu đồng.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "DÁM CÀI KHÔNG?",
+   "loi": "Có người rao app sửa giúp kiếm nhiều hơn, anh chị A: thử cài, hay B: chặn ngay?",
+   "loi_doc": "Có người rao app sửa giúp kiếm nhiều hơn, anh chị A: thử cài, hay B: chặn ngay?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "DÁM CÀI KHÔNG?",
+    "dong": [
+     [
+      "A: THỬ CÀI",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHẶN NGAY",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "1 TRIỆU MỘT BẢN",
+    "loi": "Bỏ ra một triệu để app tài xế chỉ nhận cuốc chở khách, nghe có lời? Một người ở Hà Nội đã bán phần mềm như vậy.",
+    "loi_doc": "Bỏ ra một triệu để app tài xế chỉ nhận cuốc chở khách, nghe có lời? Một người ở Hà Nội đã bán phần mềm như vậy.",
+    "anh": [
+     "motorbike taxi driver smartphone||ride hailing driver"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "PHẦN MỀM SỬA LẬU",
+     "dong": [
+      [
+       "1 TRIỆU ĐỒNG",
+       96,
+       "vang"
+      ],
+      [
+       "MỖI BẢN",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "VTV, CafeF 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "NÉ ĐƠN GIAO HÀNG",
+    "loi": "Phần mềm bị sửa để né đơn giao hàng, tắt chức năng bắt buộc cập nhật và đổi thông tin phiên bản.",
+    "loi_doc": "Phần mềm bị sửa để né đơn giao hàng, tắt chức năng bắt buộc cập nhật và đổi thông tin phiên bản.",
+    "anh": [
+     "smartphone app screen||mobile phone"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CÁCH LÀM",
+     "dong": [
+      [
+       "NÉ ĐƠN GIAO HÀNG",
+       70,
+       "vang"
+      ],
+      [
+       "TẮT CẬP NHẬT BẮT BUỘC",
+       50,
+       "trang"
+      ]
+     ],
+     "nguon": "VTV, CafeF 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "THU 8 TRIỆU",
+    "loi": "Phần mềm được bán qua hội nhóm trên mạng, thu khoảng 8 triệu đồng. Người mua bị phát hiện sau khoảng 2 tuần dùng.",
+    "loi_doc": "Phần mềm được bán qua hội nhóm trên mạng, thu khoảng tám triệu đồng. Người mua bị phát hiện sau khoảng hai tuần dùng.",
+    "anh": [
+     "police motorbike Hanoi||police station"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CÔNG AN PHƯỜNG PHÚC LỢI",
+     "dong": [
+      [
+       "KHOẢNG 8 TRIỆU",
+       90,
+       "vang"
+      ],
+      [
+       "BỊ PHÁT HIỆN SAU 2 TUẦN",
+       50,
+       "trang"
+      ]
+     ],
+     "nguon": "VTV, CafeF 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "MẤT HƠN ĐƯỢC",
+    "loi": "Một triệu mua app lậu, đổi lại là rủi ro tài khoản và rắc rối pháp lý. Cái lợi trước mắt nhỏ hơn cái mất.",
+    "loi_doc": "Một triệu mua app lậu, đổi lại là rủi ro tài khoản và rắc rối pháp lý. Cái lợi trước mắt nhỏ hơn cái mất.",
+    "anh": [
+     "smartphone warning||phone security"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "APP LẬU",
+     "dong": [
+      [
+       "MẤT HƠN ĐƯỢC",
+       96,
+       "do"
+      ]
+     ]
+    }
+   },
+   {
+    "chu_to": "APP CHỨNG KHOÁN CŨNG VẬY",
+    "loi": "Đầu tư cũng vậy: chỉ tải app chứng khoán từ kho chính thức, đừng cài bản sửa ai đó gửi qua nhóm chat.",
+    "loi_doc": "Đầu tư cũng vậy: chỉ tải app chứng khoán từ kho chính thức, đừng cài bản sửa ai đó gửi qua nhóm chat.",
+    "anh": [
+     "stock trading app phone||mobile trading"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐẦU TƯ AN TOÀN",
+     "dong": [
+      [
+       "APP TỪ KHO CHÍNH THỨC",
+       58,
+       "vang"
+      ],
+      [
+       "KHÔNG CÀI BẢN SỬA",
+       54,
+       "trang"
+      ]
+     ]
+    }
+   }
+  ],
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "VÀNG · ĐẤT · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  }
+ }
+]
