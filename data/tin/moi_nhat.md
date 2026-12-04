@@ -27,9 +27,6 @@
 - **[4] Mỹ cảnh báo nguy cơ chiến sự Ukraine 'di căn' sang châu Âu** – VnExpress Thế giới · Wed, 02 Dec 2026
   Ngoại trưởng Mỹ cảnh báo cuộc chiến Ukraine có nguy cơ "di căn, lan rộng" và bắt đầu tác động tới những quốc gia khác ở châu Âu.
   https://vnexpress.net/my-canh-bao-nguy-co-chien-su-ukraine-di-can-sang-chau-au-5151598.html
-- **[4] Hãng bay Mỹ bị tố 'phân biệt đối xử' với khách châu Á** – VnExpress Thế giới · Wed, 02 Dec 2026
-  Người phụ nữ Trung Quốc tố hãng bay American Airlines phân biệt đối xử khi yêu cầu cô và một khách Ấn Độ rời khoang hạng nhất với lý do "ghế hỏng".
-  https://vnexpress.net/hang-bay-my-bi-to-phan-biet-doi-xu-voi-khach-chau-a-5150909.html
 - **[4] Giá vàng thế giới lên cao nhất hai tuần** – VnExpress Kinh doanh · Fri, 04 Dec 2026
   Giá vàng lần đầu quay lại mốc 3.700 USD kể từ giữa tháng 11, một phần do tiền số toàn cầu bị bán tháo
   https://vnexpress.net/gia-vang-the-gioi-len-cao-nhat-hai-tuan-5152151.html
@@ -75,3 +72,6 @@
 - **[3] Trung Quốc có thể đã thử vũ khí trên quỹ đạo** – VnExpress Thế giới · Wed, 02 Dec 2026
   Trung Quốc dường như đã thử nghiệm vũ khí triển khai trên không gian, giữa lúc các nước chạy đua phát triển khí tài tấn công vệ tinh, theo Reuters.
   https://vnexpress.net/trung-quoc-co-the-da-thu-vu-khi-tren-quy-dao-5151373.html
+- **[3] Jensen Huang bị chỉ trích 'quá ngây thơ' sau phiên điều trần 11 tiếng** – VnExpress Thế giới · Wed, 02 Dec 2026
+  CEO Nvidia trải qua phiên điều trần dài 11 tiếng, bị nghị sĩ Mỹ chỉ trích quá ngây thơ trước những tính toán của Trung Quốc về công nghệ AI.
+  https://vnexpress.net/jensen-huang-bi-chi-trich-qua-ngay-tho-sau-phien-dieu-tran-11-tieng-5151309.html
