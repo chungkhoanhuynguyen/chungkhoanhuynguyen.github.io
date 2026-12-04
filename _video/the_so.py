@@ -1,5 +1,5 @@
 # Thẻ số liệu CHẠY (animation) cho reel dọc: cột mọc lên, số đếm lên, dòng hiện lần lượt.
-# spec trong reel.json: "the": {"loai": "cot"|"thang"|"lon"|"giam"|"dem"|"chuoi"|"dong_ho"|"pheu"|"odo"|"vs", "tieu": "...", "nguon": "...", ...}
+# spec trong reel.json: "the": {"loai": "cot"|"thang"|"lon"|"giam"|"dem"|"chuoi"|"dong_ho"|"pheu"|"odo"|"vs"|"duong", "tieu": "...", "nguon": "...", ...}
 #   cot:   "hang": [[nhãn, giá trị], ...], "noi": [chỉ số tô vàng], "dv": "%", "max": 11
 #   thang: "hang": [[nhãn, giá trị, "tim"|"tim2"|"vang"], ...], "dv": " USD"
 #   lon:   "dong": [[chữ, cỡ, "vang"|"trang"|"tim2"|"do"], ...]
@@ -299,5 +299,51 @@ def vs(sp, t):
         im.paste(st, (int(W / 2 - st.width / 2), int(bot - 40 - st.height / 2) if not sp.get("phu") else int(bot - 160 - st.height / 2)), st)
     return im
 
+
+# 4/12 R&D (học artemnovitckii/claude-animation-skills, skill /graph, MIT): đường giá TỰ VẼ, số to ĐẾM THEO đầu đường, tới cuối hiện vòng toả + vạch chấm rơi xuống trục.
+#   duong: "diem": [giá trị theo thời gian], "nhan": [nhãn trục, tùy chọn], "dv": " đ", "nd": 0, "nhan_so": "Giá vàng SJC" (chữ nhỏ trên số)
+def _muot(P, k=12):   # Catmull-Rom → điểm dày, cho đường cong mượt đi qua mọi điểm thật
+    out = []
+    for i in range(len(P) - 1):
+        p0, p1, p2, p3 = P[max(0, i - 1)], P[i], P[i + 1], P[min(len(P) - 1, i + 2)]
+        for j in range(k):
+            u = j / k; u2 = u * u; u3 = u2 * u
+            out.append(tuple(0.5 * (2 * p1[a] + (-p0[a] + p2[a]) * u + (2 * p0[a] - 5 * p1[a] + 4 * p2[a] - p3[a]) * u2 + (-p0[a] + 3 * p1[a] - 3 * p2[a] + p3[a]) * u3) for a in (0, 1)))
+    out.append(P[-1]); return out
+
+def duong(sp, t):
+    im, d = nen(sp, t); V = [float(v) for v in sp["diem"]]; M = sp.get("nhan", [])
+    lo_, hi_ = min(V), max(V); pad = (hi_ - lo_) * 0.12 or abs(hi_) * 0.05 or 1; lo_ -= pad; hi_ += pad * 0.3
+    x0, x1, yT, yB = 90, W - 90, 400, H - 170
+    px = lambda i: x0 + i * (x1 - x0) / (len(V) - 1); py = lambda v: yB - (v - lo_) / (hi_ - lo_) * (yB - yT)
+    xuong = V[-1] < V[0]; cl = MAU["do"] if xuong else MAU["vang"]
+    for k_, yy in enumerate((yT, (yT + yB) / 2, yB)):   # 3 vạch kẻ mờ tự kéo ngang
+        a = ease((t - k_ * 0.06) / 0.45)
+        if a > 0: d.line([(x0, yy), (x0 + (x1 - x0) * a, yy)], fill=(70, 50, 110) if k_ < 2 else (120, 100, 160), width=2)
+    ev = max(1, -(-len(M) // 6))
+    for i, m in enumerate(M[:len(V)]):
+        if i % ev == 0 or i == len(V) - 1: d.text((px(i), yB + 18), str(m), font=F("Bold", 26), fill=MO, anchor="ma")
+    Q = _muot([(px(i), py(v)) for i, v in enumerate(V)])
+    L = [0.0]
+    for i in range(1, len(Q)): L.append(L[-1] + math.dist(Q[i - 1], Q[i]))
+    u = max(0.0, min(1.0, (t - 0.3) / 2.7)); p = u * u * (3 - 2 * u)   # vẽ 2,7 giây, chậm–nhanh–chậm
+    if p <= 0: return im
+    q = p * L[-1]; k = next((i for i in range(len(L)) if L[i] >= q), len(L) - 1)
+    pts = Q[:k] + [Q[k] if k == 0 else tuple(Q[k - 1][a] + (Q[k][a] - Q[k - 1][a]) * ((q - L[k - 1]) / ((L[k] - L[k - 1]) or 1)) for a in (0, 1))]
+    if len(pts) > 1: d.line(pts, fill=cl, width=9, joint="curve")
+    tx, ty = pts[-1]
+    if p >= 1:   # tới đích: vòng toả + vạch chấm rơi xuống trục
+        a = ease((t - 3.0) / 0.7)
+        if a < 1: r = 14 + 46 * a; d.ellipse([tx - r, ty - r, tx + r, ty + r], outline=tuple(int(c * (1 - a) + 24 * a) for c in cl), width=4)
+        b = ease((t - 3.05) / 0.45); yy = ty + 24
+        while yy < ty + 24 + (yB - ty - 24) * b: d.line([(tx, yy), (tx, min(yy + 6, yB))], fill=MO, width=3); yy += 16
+    d.ellipse([tx - 15, ty - 15, tx + 15, ty + 15], fill=MAU["trang"], outline=cl, width=6)
+    v = V[-1] if p >= 1 else lo_ + (yB - ty) / (yB - yT) * (hi_ - lo_)   # số = giá trị dưới đầu đường
+    if sp.get("nhan_so"): d.text((x0, 150), sp["nhan_so"], font=F("Bold", 34), fill=MO)
+    s_ = so(v, sp.get("dv", ""), sp.get("nd")); fz = 130
+    while fz > 60 and d.textlength(s_, font=F("Black", fz)) > W - 2 * x0: fz -= 6
+    d.text((x0, 196), s_, font=F("Black", fz), fill=cl if p >= 1 else MAU["trang"])
+    return im
+
 def ve(sp, t):
-    return {"cot": cot, "thang": thang, "lon": lon, "giam": giam, "dem": dem, "chuoi": chuoi, "dong_ho": dong_ho, "pheu": pheu, "odo": odo, "vs": vs}[sp.get("loai", "lon")](sp, t)
+    return {"cot": cot, "thang": thang, "lon": lon, "giam": giam, "dem": dem, "chuoi": chuoi, "dong_ho": dong_ho, "pheu": pheu, "odo": odo, "vs": vs, "duong": duong}[sp.get("loai", "lon")](sp, t)
