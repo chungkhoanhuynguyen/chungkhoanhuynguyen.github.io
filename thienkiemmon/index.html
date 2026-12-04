@@ -9661,7 +9661,7 @@ try{(function(){const EN=()=>window.__LANG==='en',t=(a,b)=>EN()?b:a;
  const EN5={kim:['Kim','Metal','#ffe27a'],moc:['Mộc','Wood','#7dff9a'],thuy:['Thủy','Water','#8fd8ff'],hoa:['Hỏa','Fire','#ff7a3a'],tho:['Thổ','Earth','#d9a35a']};
  const st=document.createElement('style');st.textContent='.igem{margin:6px 0;padding:6px 8px;border-radius:6px;background:rgba(40,10,60,.35);border:1px solid rgba(200,150,255,.4);font-size:12px;line-height:1.5}.igem .h{color:#e3c4ff;text-align:center;margin-bottom:3px}.igem .r{display:flex;align-items:center;gap:6px;margin:2px 0}.igem img{width:22px;height:22px;filter:saturate(1.6) contrast(1.2)}.psk{display:inline-block;margin:2px;padding:3px 8px;border-radius:12px;font-size:12px;line-height:1.35;text-align:left}';document.head.appendChild(st);
  const _oh=optHTML;optHTML=function(it){if(!it||!window.__sock)return _oh.apply(this,arguments);const g=it.gem;let h;try{it.gem=null;h=_oh.apply(this,arguments)}finally{it.gem=g}
-  try{const n=__sock(it);if(!n)return h;const G=window.__GEM,O=typeof OPTS!=='undefined'?OPTS:{};const used=(g||[]).filter(Boolean).length;
+  try{h+=(window.__wTraitHTML?__wTraitHTML(it):'');const n=__sock(it);if(!n)return h;const G=window.__GEM,O=typeof OPTS!=='undefined'?OPTS:{};const used=(g||[]).filter(Boolean).length;
    h+='<div class="igem"><div class="h">💎 '+t('Ngọc khảm','Socketed gems')+' ('+used+'/'+n+')</div>'+Array.from({length:n},(_,i)=>{const q=g&&g[i];if(!q)return '<div class="r" style="opacity:.55">◇ '+t('Lỗ trống','Empty socket')+'</div>';const e=EN5[q[0]]||['?','?','#fff'],k=G[q[0]].k,v=+(G[q[0]].v*q[1]).toFixed(1),o=O[k]||[k,0,0,'%'];
     return '<div class="r"><img src="'+window.__icoDraw('m_'+q[0])+'"><span><b style="color:'+e[2]+'">'+t('Ngọc ','')+e[EN()?1:0]+t(' cấp ',' Gem Lv ')+q[1]+'</b> · '+o[0]+' <b>+'+v+(o[3]||'')+'</b></span></div>'}).join('')+'</div>'}catch(e){}return h};
  const RQ={p_ke:0,p_linh:0,p_tai:0,p_hut:1,p_ho:1,a_can:1,a_hoa:2,a_gam:2},RN=[['Thường','Common','#bfe7ff'],['Hiếm','Rare','#d29bff'],['Cực phẩm','Epic','#ffd36b']];
@@ -9669,8 +9669,8 @@ try{(function(){const EN=()=>window.__LANG==='en',t=(a,b)=>EN()?b:a;
  window.__petSkHTML=(p,SK,N)=>(p.sk||[]).map(k=>{const r=RN[RQ[k]|0];return '<span class="psk" style="background:rgba(255,255,255,.06);border:1px solid '+r[2]+'"><b style="color:'+r[2]+'">'+N(k)+'</b> <small style="color:'+r[2]+'">['+r[EN()?1:0]+']</small><br><small style="opacity:.85">'+SK[k][2]+'</small></span>'}).join('');
 })()}catch(e){console.warn('gemshow',e)}
 /* ===== MỖI PHÁI 1 LOẠI BINH KHÍ (4/12 tối, anh Huy: "mỗi phái chỉ cầm 1 loại đồ riêng; nhặt thương mà đeo lên thành kiếm"): TSIG rút còn 1 loại: kim Kiếm, mộc Đao, thủy Thương, hỏa Đại kiếm, thổ Đại kiếm, ma tu Phiên. Đồ rơi chỉ ra đúng loại của phái. Hình vũ khí cầm tay luôn khớp món đang đeo (trước lấy theo kiểu chọn lúc tạo nhân vật). Đang đeo sai loại thì tự đổi sang món đúng loại tốt nhất trong túi ===== */
-try{(function(){const MAIN={kim:'jian',moc:'dao',thuy:'spear',hoa:'great',tho:'great'};
- const ADD={moc:[['dao','Bích Lạc Đao'],['dao','Thanh Mộc Trảm Đao']],hoa:[['great','Xích Diễm Cự Kiếm'],['great','Phượng Hỏa Trọng Kiếm']],kim:[['jian','Canh Kim Kiếm']],thuy:[['spear','Hàn Thủy Thương']],tho:[['great','Trấn Sơn Cự Kiếm']]};
+try{(function(){const MAIN={kim:'jian',moc:'fan',thuy:'spear',hoa:'great',tho:'chuy'};/* 4/12 tối: thêm Thiết Phiến (Mộc), Chùy (Thổ) */
+ const ADD={moc:[['fan','Bích Lạc Thiết Phiến'],['fan','Thanh Mộc Phong Phiến'],['fan','Linh Đằng Vũ Phiến']],hoa:[['great','Xích Diễm Cự Kiếm'],['great','Phượng Hỏa Trọng Kiếm']],kim:[['jian','Canh Kim Kiếm']],thuy:[['spear','Hàn Thủy Thương']],tho:[['chuy','Hậu Thổ Trấn Sơn Chùy'],['chuy','Hoàng Sa Lôi Chùy'],['chuy','Khai Sơn Cự Chùy']]};
  Object.keys(MAIN).forEach(k=>{if(!TSIG[k])return;const keep=TSIG[k].filter(q=>q[0]===MAIN[k]).concat(ADD[k]||[]);TSIG[k].length=0;keep.forEach(q=>TSIG[k].push(q))});
  window.__sectWp=MAIN;
  const fix=()=>{try{const w=INV.eq.weapon,h=hero;if(!w||!h||!h.c||!h.c.w)return;const tg=TU.tong;
@@ -9697,7 +9697,7 @@ try{(function(){const EN=()=>window.__LANG==='en',t=(a,b)=>EN()?b:a;
   let left='<div style="font-weight:800;color:#ffe9a0;margin-bottom:4px">'+t('Cơ bản','Basics')+'</div>'+
    L(t('Nhân vật','Character'),esc(LOOK.name))+L(t('Cảnh giới','Realm'),realmText())+L(t('Tông môn','Sect'),u.tong?TONG[u.tong].n:'—')+
    L(t('Binh khí','Weapon'),w?(WEAPONS[w.kind]?WEAPONS[w.kind][0]:w.kind)+(w.plus?' +'+w.plus:''):'—')+
-   L(t('Sinh lực','HP'),Math.round(h.max))+L(t('Công','Attack'),'+'+eqAtk()+'%')+L(t('Thủ','Defense'),'+'+eqDef())+
+   (w&&window.__wTrait&&__wTrait[w.kind]?'<small style="display:block;color:#7fffb0">▲ '+__wTrait[w.kind][0][EN()?1:0]+'</small><small style="display:block;color:#ff9a8a">▼ '+__wTrait[w.kind][1][EN()?1:0]+'</small>':'')+L(t('Sinh lực','HP'),Math.round(h.max))+L(t('Công','Attack'),'+'+eqAtk()+'%')+L(t('Thủ','Defense'),'+'+eqDef())+
    L(t('Chiến lực','Power'),lvOf(u.realm,u.realm?u.tang:u.lv)*40+eqAtk()*3+eqDef())+
    (window.__ppDmg?L(t('Tiềm năng: sát thương','Build: damage'),((__ppDmg()-1)*100).toFixed(1)+'%'):'')+
    '<div style="font-weight:800;color:#ffe9a0;margin:8px 0 4px">'+t('Kinh mạch · Ám khí · Ấn','Meridians · Hidden weapon · Seal')+'</div>'+
@@ -9757,6 +9757,55 @@ try{(function(){const $=id=>document.getElementById(id);
  document.addEventListener('pointerdown',e=>{if(g.classList.contains('on')&&!g.contains(e.target)&&e.target.id!=='mnub'&&!e.target.closest('#mnub'))g.classList.remove('on')},true);
  setTimeout(sync,1500);setInterval(sync,3000);window.__mnuSync=sync;
 })()}catch(e){console.warn('mnugrid',e)}
+/* ===== THÊM BINH KHÍ + ƯU NHƯỢC (4/12 tối, anh Huy: "làm thêm nhiều loại binh khí đa dạng đặc sắc, mỗi loại có ưu nhược riêng"): thêm Thiết Phiến (quạt sắt), Chùy, Côn. Mỗi loại 1 đặc tính (ưu + nhược) cộng thẳng vào đòn/chỉ số, hiện ở thẻ đồ và bảng Chỉ số. Phái: Kim Kiếm, Mộc Thiết Phiến, Thủy Thương, Hỏa Đại kiếm, Thổ Chùy, Ma Phiên; Đao và Côn để dành cho thánh địa sau (vẫn rơi, giao dịch được) ===== */
+try{(function(){const EN=()=>window.__LANG==='en',t=(a,b)=>EN()?b:a;
+ function mkFan(v){const M=wmV(v),g=new T.Group(),tr=v?v.t|0:3,k=v?v.s%4:0,R=.62,r0=.16,A=1.25+k*.08;
+  const sh=new T.Shape();sh.absarc(0,0,R,Math.PI/2-A,Math.PI/2+A,false);sh.absarc(0,0,r0,Math.PI/2+A,Math.PI/2-A,true);wblade(g,sh,M,.006,.01);
+  const n=9+(tr>=4?4:0);for(let i=0;i<n;i++){const a=Math.PI/2-A+i/(n-1)*A*2,b=wbar(g,M.gold,.012,R+.04,.026,Math.cos(a)*R/2,Math.sin(a)*R/2,a-Math.PI/2)}
+  for(let i=0;i<(tr>=4?7:4);i++){const a=Math.PI/2-A*.8+i/((tr>=4?7:4)-1)*A*1.6,c=new T.Mesh(new T.ConeGeometry(.022,.1,5),M.gold);c.position.set(Math.cos(a)*(R+.04),Math.sin(a)*(R+.04),0);c.rotation.z=a-Math.PI/2;g.add(c)}
+  const p=new T.Mesh(new T.SphereGeometry(.04,10,8),M.gem);g.add(p);wbar(g,M.wood,.05,.22,.045,0,-.12);const ts=new T.Mesh(new T.ConeGeometry(.035,.18,6),M.silk);ts.position.y=-.32;ts.rotation.x=Math.PI;g.add(ts);
+  g.position.y=.12;const o=new T.Group();o.add(g);wtier(o,M,tr,.2,.1);return wrapM(o,.15)}
+ function mkHammer(v){const M=wmV(v),g=new T.Group(),tr=v?v.t|0:3,k=v?v.s%4:0,S=1.25;
+  const sf=new T.Mesh(new T.CylinderGeometry(.032,.04,S,10),M.wood);sf.position.y=S*.35;g.add(sf);
+  for(const y of[-S*.12,S*.2,S*.5])for(let i=0;i<2;i++){const q=new T.Mesh(new T.TorusGeometry(.042,.008,5,12),M.gold);q.rotation.x=Math.PI/2;q.position.y=y+i*.05;g.add(q)}
+  const top=S*.35+S/2,hd=new T.Group();hd.position.y=top+.12;g.add(hd);
+  const body=k%2?new T.Mesh(new T.SphereGeometry(.2,14,10),M.steel):new T.Mesh(new T.CylinderGeometry(.17,.17,.42,12),M.steel);if(!(k%2))body.rotation.z=Math.PI/2;hd.add(body);
+  const bands=k%2?[0]:[-.15,0,.15];bands.forEach(x=>{const b=new T.Mesh(new T.TorusGeometry(k%2?.205:.175,.018,6,18),M.gold);if(k%2)b.rotation.x=Math.PI/2;else{b.rotation.y=Math.PI/2;b.position.x=x}hd.add(b)});
+  const ns=tr>=4?10:6;for(let i=0;i<ns;i++){const a=i/ns*6.283,c=new T.Mesh(new T.ConeGeometry(.035,.12,5),M.edge);const rr=k%2?.2:.17;c.position.set(k%2?Math.cos(a)*rr:(i%2?.1:-.1),Math.sin(a)*rr,k%2?0:Math.cos(a)*rr);c.lookAt(k%2?c.position.x*3:c.position.x,c.position.y*3,c.position.z*3);c.rotateX(Math.PI/2);hd.add(c)}
+  const cap=new T.Mesh(new T.OctahedronGeometry(.06),M.gem);cap.position.y=.26;hd.add(cap);
+  const pm=new T.Mesh(new T.SphereGeometry(.05,8,6),M.gold);pm.position.y=-S*.15-.03;g.add(pm);wtier(g,M,tr,top-.1,.12);return wrapM(g,.05)}
+ function mkStaff(v){const M=wmV(v),g=new T.Group(),tr=v?v.t|0:3,S=2.3;
+  const sf=new T.Mesh(new T.CylinderGeometry(.034,.034,S,10),M.wood);g.add(sf);
+  for(const s of[-1,1]){const cp=new T.Mesh(new T.CylinderGeometry(.045,.04,.2,10),M.gold);cp.position.y=s*(S/2-.1);g.add(cp);for(let i=0;i<3;i++){const q=new T.Mesh(new T.TorusGeometry(.05,.008,5,12),M.gold);q.rotation.x=Math.PI/2;q.position.y=s*(S/2-.26-i*.07);g.add(q)}const gm=new T.Mesh(new T.OctahedronGeometry(.045),M.gem);gm.position.y=s*(S/2+.04);g.add(gm)}
+  for(let i=0;i<6;i++){const q=new T.Mesh(new T.TorusGeometry(.04,.006,5,12),M.rune);q.rotation.x=Math.PI/2;q.position.y=-.3+i*.12;g.add(q)}
+  wtier(g,M,tr,S/2-.4,.07);return wrapM(g,-.05)}
+ const makeFan=wcache('fan',mkFan),makeHammer=wcache('chuy',mkHammer),makeStaff=wcache('con',mkStaff);
+ WEAPONS.fan=['Thiết Phiến',makeFan,[.25,0,-.2],[1,1]];WEAPONS.chuy=['Chùy',makeHammer,[.25,0,-.2],[1,1]];WEAPONS.con=['Côn',makeStaff,[.2,0,-.15],[1,1]];
+ try{ATK.fan=ATK.jian;ATK.chuy=ATK.great;ATK.con=ATK.spear}catch(e){}
+ try{QI.fan=Object.assign({},QI.jian,{col:[.6,2.4,1]});QI.chuy=Object.assign({},QI.great,{col:[2.4,1.6,.4]});QI.con=Object.assign({},QI.spear,{col:[1.8,1.6,.8]})}catch(e){}
+ try{IIC.fan='<path d="M12 20L4 8a10 10 0 0 1 16 0z"/><path d="M12 20V7M12 20L8 8M12 20l4-12"/>';IIC.chuy='<path d="M6 20l8-8"/><rect x="12" y="4" width="8" height="8" rx="2"/>';IIC.con='<path d="M4 20L20 4"/><path d="M5 17l2 2M17 5l2 2"/>'}catch(e){}
+ const TR={jian:[['Linh hoạt: +6% chí mạng, +10% sát thương chí mạng','Nimble: +6% crit, +10% crit damage'],['Đòn thường −5%','Hits −5%'],.95,{crit:6,critd:10}],
+  dao:[['Chém mạnh: +12% sát thương, 8% gây chảy máu 3 giây','Heavy cut: +12% damage, 8% bleed for 3s'],['−6% sinh lực','−6% HP'],1.12,{hp:-6},{bleed:.08}],
+  spear:[['Xuyên giáp: +10% sát thương, tầm đánh xa','Pierce: +10% damage, long reach'],['−10% thủ','−10% defense'],1.1,{},{def:-.1}],
+  great:[['Trọng kích: +18% sát thương','Crushing: +18% damage'],['Chậm: −8% né, nhận thêm 8% sát thương','Slow: −8% dodge, take 8% more damage'],1.18,{dodge:-8},{taken:1.08}],
+  fan:[['Phong nhận: 15% đòn có gió đánh thêm 45%, +8% né','Gale: 15% of hits add a 45% wind strike, +8% dodge'],['−12% sát thương','−12% damage'],.88,{dodge:8},{extra:.15}],
+  chuy:[['Chấn động: +16% sát thương, 8% gây choáng 1 giây','Quake: +16% damage, 8% stun for 1s'],['−8% né, −5% chí mạng','−8% dodge, −5% crit'],1.16,{dodge:-8,crit:-5},{stun:.08,st:1000}],
+  con:[['Kiên thủ: +15% thủ, +10% sinh lực, 6% choáng 0,6 giây','Bulwark: +15% defense, +10% HP, 6% stun for 0.6s'],['−10% sát thương','−10% damage'],.9,{hp:10},{def:.15,stun:.06,st:600}],
+  phien:[['Hút hồn: hút tu vi người bị hạ (Ma tu)','Soul drain: absorb cultivation of the slain (Demonic only)'],['Chỉ Ma tu dùng được','Demonic cultivators only'],1,{}]};
+ window.__wTrait=TR;
+ const wk=()=>{try{const w=INV.eq.weapon;return w&&TR[w.kind]?w.kind:null}catch(e){return null}};
+ const ob=window.__bo;if(ob)window.__bo=(k,v)=>{const q=wk();if(q&&TR[q][3][k])v+=TR[q][3][k];return ob(k,v)};
+ const od=window.__bd;if(od)window.__bd=v=>{const q=wk(),x=q&&TR[q][4]&&TR[q][4].def;return od(x?Math.round(v*(1+x)):v)};
+ const _h=hit;hit=function(att,e,d){const h=hero,q=wk();
+  try{if(q&&typeof d==='number'){if(att===h&&e&&e!==h)arguments[2]=d*TR[q][2];else if(e===h&&TR[q][4]&&TR[q][4].taken)arguments[2]=d*TR[q][4].taken}}catch(er){}
+  const r=_h.apply(this,arguments);
+  try{if(q&&att===h&&e&&e!==h&&e.hp>0&&typeof d==='number'){const X=TR[q][4]||{};
+   if(X.extra&&Math.random()<X.extra){_h(h,e,d*.45);try{burst(tmp2.copy(e.c.g.position).setY(e.c.g.position.y+1.2),10,'#9dffc8',6)}catch(er){}}
+   if(X.bleed&&Math.random()<X.bleed&&!e._bl){e._bl=1;let c=0;const iv=setInterval(()=>{if(++c>3||!e||e.hp<=0||e.dead){e._bl=0;return clearInterval(iv)}_h(h,e,d*.05)},1000)}
+   if(X.stun&&Math.random()<X.stun&&!e._stn&&e.spd){const s=e.spd;e._stn=1;e.spd=0;try{burst(tmp2.copy(e.c.g.position).setY(e.c.g.position.y+2),8,'#ffe27a',3)}catch(er){}setTimeout(()=>{e.spd=s;e._stn=0},X.st||800)}}}catch(er){}
+  return r};
+ window.__wTraitHTML=it=>{if(!it||it.slot!=='weapon'||!TR[it.kind])return '';const x=TR[it.kind];return '<div style="margin:6px 0;padding:6px 8px;border-radius:6px;background:rgba(30,20,8,.4);border:1px solid rgba(255,211,107,.4);font-size:12px;line-height:1.5"><div style="color:#ffe9a0;text-align:center">⚔ '+t('Đặc tính ','Trait: ')+(WEAPONS[it.kind]?(EN()?({jian:'Sword',dao:'Saber',spear:'Spear',great:'Greatsword',fan:'Iron Fan',chuy:'Hammer',con:'Staff',phien:'Soul Banner'})[it.kind]:WEAPONS[it.kind][0]):it.kind)+'</div><div style="color:#7fffb0">▲ '+x[0][EN()?1:0]+'</div><div style="color:#ff9a8a">▼ '+x[1][EN()?1:0]+'</div></div>'};
+})()}catch(e){console.warn('wtrait',e)}
 window.__wp={renderer,T,WEAPONS,fabaoModel,TIERS,FBE,RT,VB:()=>VB,hero:()=>hero,TD:{tdKiem,tdXuan,tdBang,tdAn,swordRain,phoenix,tornado,maVortex,dQi:()=>dragonE('qi'),dTh:()=>dragonE('thunder'),dFi:()=>dragonE('fire'),dBl:()=>dragonE('blood'),vortex:()=>{const T0=performance.now();maVortex();return performance.now()-T0},ice:()=>{const t=TU.tong,r=TU.realm,l=TU.learned;TU.tong='thuy';TU.realm=4;TU.learned=['Huyền Băng Trảm','Băng Phong Vạn Lý'];hero.mp=100;P.cds[1]=0;try{_useSkill(1+'')}finally{TU.tong=t;TU.realm=r;TU.learned=l}}},TU:()=>TU};setTimeout(()=>{if(typeof TKACCT!=='undefined')TKACCT.boot()},0);
 window.__demo={closeInv:()=>closeInv(),castAt:(id,x,z)=>{const h=heroPos(),o=h.clone(),f=hero.face;h.x=x;h.z=z;hero.face=Math.random()*6.28;try{castCP(id,true)}catch(e){}h.copy(o);hero.face=f},BF,bfJoin,bfBuild,allEnts:()=>ents,ICL:()=>ICL,equipWeapon:(a,b)=>equipWeapon(a,b),wearBest,equip:i=>{equip.silent=1;try{equip(i)}finally{equip.silent=0}},heroPos,TRIB:()=>TRIB,addCorpse,deathDrop,ents:()=>ents,foe:e=>foe(e),castCP,CP,mkBook,learnBook,P2P,NET,itemCard,optHTML,onHunt,rankTick,RANK,WFALL,castFX,VILLC:()=>window.__vc,tribGo,tribReady,needXp,bankPanel,CG,titles,leaveBC,zoneStream,ZPOP,GANGS,PARTY,ptInvite,hit,NET,netUpd,CORPSE,goInt,toggleFly,updFabao,GARR,WFIX,spawnMon,EV,EVT,npcAct,openInv,SQUADS:()=>SQUADS,CIT:()=>CIT,MUS,PK,togglePK,callReinf,maAct,gainXp,realmText,updPK,INV,BC,mkItem,dropItem,enterBC,TU,refreshTL,bloom:()=>bloom,LOOK,buildAvatar,setSW:(a,b,c)=>{hero.vw&&hero.vw.rotation.set(a,b,c)},hero,P,useSkill,ents,setView:(y,p,d)=>{yaw=y;pitch=p;dist=d}};
 }
