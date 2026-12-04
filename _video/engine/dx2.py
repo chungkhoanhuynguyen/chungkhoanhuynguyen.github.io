@@ -14,7 +14,9 @@ GOLD = (214, 170, 88); CREAM = (242, 234, 216); RED = (222, 64, 60); GREEN = (56
 BG0 = (13, 16, 23); PANEL = (19, 24, 34); BORDER = (46, 55, 72); GRID = (31, 37, 50); DIM = (128, 136, 152); INK = (24, 28, 38)
 ease = lambda t: 1 - (1 - max(0., min(1., t))) ** 3
 clamp = lambda t: max(0., min(1., t))
-PX = json.load(open(os.environ.get("HN_PX", SP + "px.json")))
+_PXF = os.environ.get("HN_PX", SP + "px.json")   # NV1 5/12: thiếu file giá thì không chết import (bia_ab/cat_short mất bìa B,C + Shorts)
+if not os.path.exists(_PXF): _PXF = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "queue", "20261110_2300_vt", "px_tuan.json")
+PX = json.load(open(_PXF)) if os.path.exists(_PXF) else {}
 
 def series(sym, n):
     d = PX[sym][::-1][-n - 60:]
