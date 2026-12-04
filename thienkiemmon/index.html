@@ -113,7 +113,7 @@ canvas#gl{display:block;position:fixed;inset:0;width:100%;height:100%}
 <script src="lib/ShaderPass.js"></script>
 <script src="lib/UnrealBloomPass.js"></script>
 <script src="lib/GLTFLoader.js"></script><script src="lib/meshopt_decoder.js"></script>
-<script src="lib/SkeletonUtils.js"></script><script src="lib/fflate.min.js"></script><script src="lib/FBXLoader.js"></script><script src="lib/KTX2Loader.js"></script><script src="acct.js?v=24"></script>
+<script src="lib/SkeletonUtils.js"></script><script src="lib/fflate.min.js"></script><script src="lib/FBXLoader.js"></script><script src="lib/KTX2Loader.js"></script><script src="acct.js?v=25"></script>
 <script>
 /* ===== TIẾNG ANH / TIẾNG VIỆT (29/11): chọn ngôn ngữ (máy không phải tiếng Việt tự vào tiếng Anh). Bộ dịch cụm từ chạy trên mọi chữ giao diện (bảng, nút, thông báo) — có bộ nhớ đệm, chữ không dấu bỏ qua ngay nên không tốn máy. Tên riêng (tông môn, NPC, chiêu) giữ âm Hán-Việt như game kiếm hiệp quốc tế. ?lang=en / ?lang=vi ===== */
 try{(function(){
@@ -8981,7 +8981,7 @@ try{(function(){
   if(r.e&&Date.now()>r.e)return t('Mã đã hết hạn.','Code expired.');s.codes=s.codes||[];if(s.codes.includes(r.i))return t('Nhân vật này đã dùng mã này rồi.','This code was already used on this character.');
   /* 4/12: a = mã chỉ cho 1 tài khoản; u = mã dùng 1 lần trên toàn server (ghi tkm_chat/code_<id>, tạo trùng là bị từ chối) */
   const me=(window.tkAcctId&&tkAcctId())||'';
-  const em=(window.tkAcctEmail&&tkAcctEmail())||'',ra=String(r.a||'').trim().toLowerCase();/* 4/12: ID tài khoản = uid HOẶC email đăng nhập */if(r.a&&ra!==String(me).toLowerCase()&&ra!==em&&!(em&&ra===em.split('@')[0]))return me?t('Mã này dành cho tài khoản khác.','This code belongs to another account.'):t('Mã này cần đăng nhập đúng tài khoản.','Log in to the right account to use this code.');
+  let em=(window.tkAcctEmail&&tkAcctEmail())||'';if(!em){try{const li=localStorage.getItem('tkm_lastid');if(li)em=String(li).replace(/"/g,'').toLowerCase()+'@tkm.game'}catch(e){}}const ra=String(r.a||'').trim().toLowerCase().replace(/@tkm\.game$/,'');/* 4/12: ID tài khoản = uid HOẶC email đăng nhập */if(r.a&&ra!==String(me).toLowerCase()&&ra!==em&&!(em&&ra===em.split('@')[0]))return me?t('Mã này dành cho tài khoản "'+r.a+'" — bạn đang đăng nhập "'+(em.split('@')[0]||me)+'".','This code is for account "'+r.a+'" — you are logged in as "'+(em.split('@')[0]||me)+'".'):t('Mã này cần đăng nhập đúng tài khoản.','Log in to the right account to use this code.');
   /* 4/12: chống lách bằng nhân vật mới — mã nạp/gắn tài khoản/1 lần: 1 lần trên toàn server; mã sự kiện: 1 lần mỗi TÀI KHOẢN (ghi server), không phải mỗi nhân vật */const one=r.u||r.a||r.v;if(one&&(!me||!window.tkCodeClaim))return t('Mã này cần đăng nhập để nhận.','Log in to redeem this code.');if(me&&window.tkCodeClaim){try{await tkCodeClaim(one?r.i:r.i+'_'+me)}catch(e){if(!one&&/EXISTS|exists/.test(String(e&&e.message||e)))return t('Tài khoản này đã dùng mã này rồi.','This account already used this code.');if(one)return /EXISTS|exists/.test(String(e&&e.message||e))?t('Mã đã có người dùng rồi.','This code has already been used.'):t('Không kiểm được mã, thử lại sau.','Could not verify the code, try again later.')}}
   s.codes.push(r.i);const got=[];
   if(r.v){s.vnd=(s.vnd||0)+r.v;const jj=r.vj!=null?r.vj:Math.round(r.v/100);if(jj){try{window.__addJade(jj,'code-nap')}catch(e){}}got.push(t('Nạp ','Top-up ')+(+r.v).toLocaleString('vi-VN')+(EN()?' VND':'đ')+(jj?' → ◆ '+jj:''));try{window.__vipCh&&__vipCh()}catch(e){}}
