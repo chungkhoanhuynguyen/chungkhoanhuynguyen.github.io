@@ -63,15 +63,15 @@
 - **[4] Tin tức quốc tế ngày 3.12: Mỹ cảnh báo về Ukraine, Israel có diễn biến nóng** – Thanh Niên Thế giới · Thu, 03 Dec 26 0
   Ngoại trưởng Mỹ Marco Rubio cảnh báo nguy cơ xung đột tại Ukraine lan rộng trong khi cuộc đàm phán lập chính phủ mới tại Israel có diễn biến bất ngờ.
   https://thanhnien.vn/tin-tuc-quoc-te-ngay-312-my-canh-bao-ve-ukraine-israel-co-dien-bien-nong-185261203062819234.htm
-- **[3] Jesen Huang lần đầu công khai thừa nhận quan hệ với Alice Huang** – VnExpress Thế giới · Fri, 04 Dec 2026
+- **[3] Đòn chế giễu của nghị sĩ Mỹ với Jensen Huang trong phiên điều trần** – VnExpress Thế giới · Fri, 04 Dec 2026
+  Các thượng nghị sĩ lưỡng đảng Mỹ chế giễu, chỉ trích Jensen Huang với giọng điệu gay gắt, khi CEO Nvidia ra điều trần công khai tại ủy ban Thượng viện.
+  https://vnexpress.net/don-che-gieu-cua-nghi-si-my-voi-jensen-huang-trong-phien-dieu-tran-5152141.html
+- **[3] Jensen Huang lần đầu công khai thừa nhận quan hệ với Alice Huang** – VnExpress Thế giới · Fri, 04 Dec 2026
   CEO Nvidia công khai xác nhận quan hệ tình ái với Alice Huang khi điều trần tại Thượng viện Mỹ, khẳng định không cung cấp thông tin nhạy cảm nào.
-  https://vnexpress.net/jesen-huang-lan-dau-cong-khai-thua-nhan-quan-he-voi-alice-huang-5152144.html
+  https://vnexpress.net/jensen-huang-lan-dau-cong-khai-thua-nhan-quan-he-voi-alice-huang-5152144.html
 - **[3] Ông Trump ca ngợi quà từ Tổng thống Azerbaijan là 'kiệt tác'** – VnExpress Thế giới · Wed, 02 Dec 2026
   Tổng thống Azerbaijan Ilham Aliyev tặng ông Donald Trump tấm thảm kiểu Ba Tư dệt chân dung, được lãnh đạo Mỹ ca ngợi là "kiệt tác".
   https://vnexpress.net/ong-trump-ca-ngoi-qua-tu-tong-thong-azerbaijan-la-kiet-tac-5151478.html
 - **[3] Trung Quốc có thể đã thử vũ khí trên quỹ đạo** – VnExpress Thế giới · Wed, 02 Dec 2026
   Trung Quốc dường như đã thử nghiệm vũ khí triển khai trên không gian, giữa lúc các nước chạy đua phát triển khí tài tấn công vệ tinh, theo Reuters.
   https://vnexpress.net/trung-quoc-co-the-da-thu-vu-khi-tren-quy-dao-5151373.html
-- **[3] Jensen Huang bị chỉ trích 'quá ngây thơ' sau phiên điều trần 11 tiếng** – VnExpress Thế giới · Wed, 02 Dec 2026
-  CEO Nvidia trải qua phiên điều trần dài 11 tiếng, bị nghị sĩ Mỹ chỉ trích quá ngây thơ trước những tính toán của Trung Quốc về công nghệ AI.
-  https://vnexpress.net/jensen-huang-bi-chi-trich-qua-ngay-tho-sau-phien-dieu-tran-11-tieng-5151309.html
