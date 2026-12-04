@@ -1,0 +1,1 @@
+NONG0412A | 1:9 2:9 3:9 4:9 5:9 6:9 7:9 8:9 9:9 10:9 | đã soát V1 V2 (V2: whisper khớp mọi số, -11,2 LUFS, 0 LỖI QC, khung toàn video + 3 Shorts + 3 bìa đã xem; V3 = chỉ đổi tiêu đề trong meta.json cho khác bìa, không dựng lại) | chấm chéo người mới 7→8, thám tử 6,5→8,5

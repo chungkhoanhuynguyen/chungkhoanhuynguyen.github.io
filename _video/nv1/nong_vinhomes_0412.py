@@ -158,7 +158,7 @@ S = [
 ]
 import ql_post; S = ql_post.tach(S, max_tu=50, anh_mac_dinh='Ho Chi Minh City skyline night')
 for c in S: c['say'] = lib.doc(c['say'])
-TIEU = "Vinhomes Giảm Sàn 6,78% Giữa Tin Đồn: Người Mua Nhà Lo Gì?"
+TIEU = "Vinhomes Rơi 6,78% Một Phiên: Căn Nhà Chưa Nhận Có Sao?"
 MT = ("NÓNG: Phiên 3/12/2026, cổ phiếu Vinhomes (VHM) giảm sàn 6,78% đúng lúc lan ra tin đồn giãn tiến độ hàng loạt dự án vì thiếu tiền; lãnh đạo tài chính Vinhomes bác bỏ: chỉ điều chỉnh tiến độ hạng mục chưa bán, căn đã bán giữ tiến độ cam kết, \"bán đến đâu xây đến đó\". "
       "Báo cáo tài chính quý III nói gì về tiền mặt, nợ vay, tiền người mua trả trước – và người mua nhà chưa xây xong được luật che chắn những gì (5% – 30% – 70% – 95%, thư bảo lãnh ngân hàng). Kèm phép thử cho căn nhà chưa nhận của anh chị.\n\n"
       "Nguồn số liệu:\n"
