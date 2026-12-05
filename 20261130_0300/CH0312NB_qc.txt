@@ -1,0 +1,5 @@
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Trang ngồi tính."
+CẢNH BÁO cảnh 15: lặp từ liền nhau
+CẢNH BÁO bìa lặp lại tiêu đề (85% từ trùng) – cùng lời hứa, khác chữ
+
+WHISPER: khớp mọi con số trên phụ đề.

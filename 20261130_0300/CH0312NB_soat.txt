@@ -1,0 +1,33 @@
+== SOÁT TỰ ĐỘNG CH0312NB (2026-11-30 19:02 UTC) – thời lượng 402s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Trang ngồi tính."
+CẢNH BÁO cảnh 15: lặp từ liền nhau
+CẢNH BÁO bìa lặp lại tiêu đề (85% từ trùng) – cùng lời hứa, khác chữ
+
+WHISPER: khớp mọi con số trên phụ đề.
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_1.jpg
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+ov:Ho Chi Minh City skyline night – Jim 陳 (CC BY-SA 2.0) https://commons.wikimedia.org/w/index.php?curid=75798427
+ov:Hanoi skyline night – NKSTTSSHNVN (CC BY-SA 4.0) https://commons.wikimedia.org/w/index.php?curid=117043700
+ov:Hanoi skyline night – Ongbac9999 (CC BY-SA 3.0) https://commons.wikimedia.org/w/index.php?curid=17912194
+Ho Chi Minh City skyline – Jim 陳 (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_(night).jpg
+Ho Chi Minh City skyline – Pimnl (CC0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg
+ov:Hanoi apartment buildings – Vuong Tri Binh (CC BY-SA 4.0) https://commons.wikimedia.org/w/index.php?curid=63503443
+Hanoi skyline – NKSTTSSHNVN (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Hanoi_Skyline_-_NKS.jpg
+Hanoi skyline – Ongbac9999 (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Hanoi_Skyline_panorama.JPG
+Ho Chi Minh City skyline – Xuanphuocle (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_2022_(3).jpg
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_2.jpg
+== FILE
+CH0312NB.mp4 CH0312NB.srt CH0312NB_anh.txt CH0312NB_bia.png CH0312NB_canh.json CH0312NB_chuong.txt CH0312NB_khung1.png CH0312NB_qc.txt CH0312NB_soat.txt CH0312NB_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 503
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 503
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem CH0312NB_khung1.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+00:03:20.000 – chữ tràn/bị cắt/đè nhau

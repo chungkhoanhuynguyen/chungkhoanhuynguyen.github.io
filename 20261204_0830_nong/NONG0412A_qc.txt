@@ -1,0 +1,6 @@
+CẢNH BÁO cảnh 2: câu quá dài (39 từ) – tách đôi
+CẢNH BÁO cảnh 16: câu cụt thiếu chủ ngữ – "Tiền đi đâu?"
+CẢNH BÁO cảnh 33: câu cụt thiếu chủ ngữ – "Trưa đó Tùng gọi điện."
+CẢNH BÁO bìa lặp lại tiêu đề (100% từ trùng) – cùng lời hứa, khác chữ
+
+WHISPER: khớp mọi con số trên phụ đề.
