@@ -118,7 +118,7 @@ S = [
         tieu_de='ĐẤT NỀN PHÍA NAM ĐẦU NĂM 2026', so='Một sàn giao dịch ở Đồng Nai, theo VnExpress 12/5/2026', dau='TIN THẬT', dieu=[
         ('Năm 2023 đến 2024', 'CHỦ ĐẤT GIẢM 10–15%'), ('Năm 2025', 'GIẢM PHỔ BIẾN 25–30%'), ('Đầu năm 2026', 'CÓ NGƯỜI LỖ TỚI 50%, CHƯA BÁN'), ('Bảo Lâm (báo ghi nhận)', 'GẦN NHƯ ĐỨNG TỪ GIỮA 2023')]),
       say=("Giờ là điều ngược với suy nghĩ của nhiều người: cứ hạ giá là bán được. Một sàn giao dịch ở Đồng Nai cho biết, đầu năm nay có chủ đất chấp nhận lỗ tới một nửa mà vẫn chưa bán được. "
-           "Báo cũng ghi nhận ở Bảo Lâm, giao dịch gần như đứng yên từ giữa năm hai nghìn không trăm hai mươi ba.")),
+           "Báo cũng ghi nhận ở Bảo Lâm, từ giữa năm hai nghìn không trăm hai mươi ba đến nay, giao dịch gần như đứng yên.")),
  dict(k='giay', short=True, cap=('ĐẤT NÔNG NGHIỆP ĐANG MIỄN THUẾ', 'ĐẾN HẾT 2030, SAU ĐÓ THEO LUẬT'), cols=CC, moc=True, giay=dict(
         tieu_de='GIỮ VƯỜN CHÈ CÓ PHẢI ĐÓNG THUẾ?', so='Nghị quyết của Quốc hội · SGGP 26/6/2025', dau='TIN THẬT', dieu=[
         ('Thuế sử dụng đất nông nghiệp', 'ĐANG MIỄN'), ('Hiệu lực', 'TỪ 1/1/2026'), ('Đến hết ngày', '31/12/2030')]),
