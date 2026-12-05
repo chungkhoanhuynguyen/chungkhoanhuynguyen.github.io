@@ -17989,6 +17989,10 @@
 ]
 ],
 [
+"p",
+"Mười một tháng 2026, Kho bạc đã phát hành 392,4 nghìn tỷ trái phiếu Chính phủ, gần 1,8 lần cả năm 2022. Lý do nằm ở bài <a href=\"/f0/thu-ngan-sach-2026-boi-chi.html\">thu ngân sách vượt dự toán, sao vẫn bội chi</a>."
+],
+[
 "h2",
 "2. Khác trái phiếu doanh nghiệp thế nào?"
 ],
@@ -18060,12 +18064,14 @@
 ]
 ],
 "rel": [
+"thu-ngan-sach-2026-boi-chi",
 "trai-phieu-la-gi",
 "trai-phieu-doanh-nghiep-rui-ro",
 "lai-suat-tang-anh-huong-chung-khoan",
 "dcf-la-gi"
 ],
-"add": []
+"add": [],
+"mod": "2026-12-05"
 },
 {
 "slug": "co-phieu-thuong-va-co-phieu-uu-dai",
@@ -19430,6 +19436,10 @@
 ]
 ],
 [
+"p",
+"Cách dễ rơi vào nhóm 2 mùa cuối năm: chồng ba khoản trả góp, hạn trả trước ngày lương. Ví dụ bằng số ở bài <a href=\"/f0/tra-gop-0-phan-tram-phi-chuyen-doi.html\">trả góp 0%, lãi thẻ và trễ hạn</a>."
+],
+[
 "h2",
 "Checklist"
 ],
@@ -19462,13 +19472,14 @@
 ]
 ],
 "rel": [
+"tra-gop-0-phan-tram-phi-chuyen-doi",
 "het-uu-dai-lai-suat-vay-mua-nha",
 "no-xau-ngan-hang-la-gi",
 "bao-phu-no-xau-la-gi",
 "chi-phi-du-phong-la-gi",
 "doc-bctc-ngan-hang"
 ],
-"mod": "2026-11-18"
+"mod": "2026-12-05"
 },
 {
 "slug": "lai-suat-huy-dong-va-loi-nhuan-ngan-hang",
@@ -22666,15 +22677,15 @@
 ],
 [
 "p",
-"PV Power (POW, chủ yếu điện khí và than): lợi nhuận công ty mẹ quý 3 khoảng 1.860 tỷ đồng, tăng 129,8% so với cùng kỳ; doanh thu 16.772 tỷ, tăng 113,5%; biên gộp 13,8% (cùng kỳ 16,4%). Tổng bốn quý lãi khoảng 7.004 tỷ nhưng dòng tiền kinh doanh chỉ khoảng 1.419 tỷ, vì khoản phải thu tăng mạnh. ROE 15,3%, P/E 6,18, P/B 0,85."
+"Mỗi doanh nghiệp một kiểu nguồn điện, nên kết quả quý 3/2026 rất khác nhau:"
 ],
 [
-"p",
-"Nhơn Trạch 2 (NT2, điện khí): quý 3 lãi 419 tỷ, tăng 95,4%; biên gộp 17,5% so với 10,6% cùng kỳ. ROE 29,4%, P/E 4,3, tỷ suất cổ tức theo dữ liệu tổng hợp 3,21%. REE (điện, nước, cơ điện, văn phòng): quý 3 lãi 788 tỷ, tăng 16,9%; bốn quý có dòng tiền kinh doanh khoảng 4.304 tỷ, cao hơn lãi khoảng 2.754 tỷ nhờ <a href='/f0/khau-hao-la-gi.html'>khấu hao</a> lớn."
-],
+"ul",
 [
-"p",
+"PV Power (POW, chủ yếu điện khí và than): lợi nhuận công ty mẹ quý 3 khoảng 1.860 tỷ đồng, tăng 129,8% so với cùng kỳ; doanh thu 16.772 tỷ, tăng 113,5%; biên gộp 13,8% (cùng kỳ 16,4%). Tổng bốn quý lãi khoảng 7.004 tỷ nhưng dòng tiền kinh doanh chỉ khoảng 1.419 tỷ, vì khoản phải thu tăng mạnh. ROE 15,3%, P/E 6,18, P/B 0,85.",
+"Nhơn Trạch 2 (NT2, điện khí): quý 3 lãi 419 tỷ, tăng 95,4%; biên gộp 17,5% so với 10,6% cùng kỳ. ROE 29,4%, P/E 4,3, tỷ suất cổ tức theo dữ liệu tổng hợp 3,21%. REE (điện, nước, cơ điện, văn phòng): quý 3 lãi 788 tỷ, tăng 16,9%; bốn quý có dòng tiền kinh doanh khoảng 4.304 tỷ, cao hơn lãi khoảng 2.754 tỷ nhờ <a href='/f0/khau-hao-la-gi.html'>khấu hao</a> lớn.",
 "Hà Đô (HDG, thủy điện và điện tái tạo): quý 3 lãi khoảng 163 tỷ, thấp hơn mức 285 tỷ cùng kỳ; biên gộp vẫn rất cao, khoảng 60%. Gelex Điện (GEG, điện gió và mặt trời): biên gộp khoảng 47%, nhưng nợ vay khoảng 8.597 tỷ so với vốn chủ khoảng 6.851 tỷ, ROE chỉ 6,2%. Biên cao chưa chắc ROE cao khi nợ lớn (xem <a href='/f0/he-so-no-de-la-gi.html'>hệ số nợ trên vốn</a>)."
+]
 ],
 [
 "h2",
@@ -22690,12 +22701,44 @@
 ]
 ],
 [
+"p",
+"Phía hóa đơn hộ gia đình: biểu giá sinh hoạt 5 bậc từ 1/11/2026 làm nhà dùng ít điện giảm tiền, nhà dùng trên khoảng 900 số tăng. Bảng tra ở bài <a href=\"/f0/gia-dien-5-bac-2026.html\">giá điện 5 bậc</a>."
+],
+[
 "h2",
 "Ví dụ: vì sao năm mưa nhiều thủy điện lãi lớn"
 ],
 [
 "p",
-"Giả sử một nhà máy thủy điện công suất 100 MW, bán điện giá bình quân 1.200 đồng/kWh. Năm bình thường chạy 4.000 giờ, sản lượng 400 triệu kWh, doanh thu 480 tỷ. Năm mưa nhiều chạy 4.800 giờ, doanh thu lên 576 tỷ. Chi phí khấu hao và nhân công gần như không đổi, nên gần trọn 96 tỷ chênh lệch chảy vào lợi nhuận. Ngược lại năm khô hạn, lợi nhuận sụt nhanh. Đây là ví dụ minh họa, không phải số của doanh nghiệp cụ thể."
+"Giả sử một nhà máy thủy điện 100 MW bán điện giá bình quân 1.200 đồng/kWh (ví dụ minh họa, không phải số của doanh nghiệp cụ thể):"
+],
+[
+"table",
+[
+[
+"Năm",
+"Giờ chạy",
+"Doanh thu"
+],
+[
+"Bình thường",
+"4.000 giờ",
+"480 tỷ"
+],
+[
+"Mưa nhiều",
+"4.800 giờ",
+"576 tỷ"
+]
+]
+],
+[
+"p",
+"Khấu hao và nhân công gần như không đổi, nên gần trọn 96 tỷ chênh lệch chảy vào lợi nhuận. Ngược lại năm khô hạn, lợi nhuận sụt nhanh."
+],
+[
+"h2",
+"Cổ phiếu điện có ít rủi ro hơn ngành khác?"
 ],
 [
 "p",
@@ -22721,13 +22764,14 @@
 ]
 ],
 "rel": [
+"gia-dien-5-bac-2026",
 "el-nino-2027-mua-kho-thieu-dien-han-man",
 "co-phieu-chu-ky-la-gi",
 "dong-tien-kinh-doanh-la-gi",
 "khau-hao-la-gi",
 "co-phieu-dau-khi-khi-gia-dau-tang"
 ],
-"mod": "2026-11-22"
+"mod": "2026-12-05"
 },
 {
 "slug": "co-phieu-det-may",
@@ -22759,11 +22803,17 @@
 ],
 [
 "p",
-"Sông Hồng (MSH, may mặc): doanh thu quý 3 khoảng 1.630 tỷ, lãi công ty mẹ khoảng 196 tỷ, gần bằng cùng kỳ; biên gộp khoảng 22,4%. ROE 26,3%, P/E 6,26, P/B 1,8, tỷ suất cổ tức theo dữ liệu tổng hợp 14,17%. TNG (may mặc): lãi quý 3 là 152 tỷ, tăng 29,5%; 9 tháng 362 tỷ, tăng 29,0%; doanh thu 3.229 tỷ, tăng 22,6%. ROE 23,7%, P/E 4,91."
+"Mỗi khâu trong chuỗi chịu áp lực khác nhau, nhìn rõ qua kết quả quý 3/2026:"
 ],
 [
-"p",
-"Thành Công (TCM): quý 3 lãi khoảng 48 tỷ, thấp hơn 63 tỷ cùng kỳ; ROE 8,4%, P/B 0,7. Vinatex (VGT, tập đoàn đa ngành): ROE 11,2%, P/E 4,74, P/B 0,68. Sợi Thế Kỷ (STK, sợi): quý 3 lỗ khoảng 34 tỷ, biên gộp chỉ khoảng 10,7% so với 22,9% cùng kỳ, cho thấy khâu sợi chịu áp lực nặng hơn khâu may."
+"ul",
+[
+"Sông Hồng (MSH, may mặc): doanh thu quý 3 khoảng 1.630 tỷ, lãi công ty mẹ khoảng 196 tỷ, gần bằng cùng kỳ; biên gộp khoảng 22,4%. ROE 26,3%, P/E 6,26, P/B 1,8, tỷ suất cổ tức theo dữ liệu tổng hợp 14,17%.",
+"TNG (may mặc): lãi quý 3 là 152 tỷ, tăng 29,5%; 9 tháng 362 tỷ, tăng 29,0%; doanh thu 3.229 tỷ, tăng 22,6%. ROE 23,7%, P/E 4,91.",
+"Thành Công (TCM): quý 3 lãi khoảng 48 tỷ, thấp hơn 63 tỷ cùng kỳ; ROE 8,4%, P/B 0,7.",
+"Vinatex (VGT, tập đoàn đa ngành): ROE 11,2%, P/E 4,74, P/B 0,68.",
+"Sợi Thế Kỷ (STK, sợi): quý 3 lỗ khoảng 34 tỷ, biên gộp chỉ khoảng 10,7% so với 22,9% cùng kỳ, cho thấy khâu sợi chịu áp lực nặng hơn khâu may."
+]
 ],
 [
 "p",
@@ -22783,12 +22833,24 @@
 ]
 ],
 [
+"p",
+"Phía người thợ của con số 48 tỷ USD (phiếu lương, tăng ca, phần ở lại trong nước) ở bài <a href=\"/f0/xuat-khau-det-may-2026-luong-cong-nhan.html\">dệt may xuất khẩu 2026</a>."
+],
+[
 "h2",
 "Ví dụ: tỷ giá tác động thế nào"
 ],
 [
 "p",
-"Giả sử doanh nghiệp may xuất khẩu 10 triệu USD hàng hóa một quý, chi phí bằng đồng Việt Nam cố định. Nếu tỷ giá tăng 2%, doanh thu quy đổi tăng khoảng 2% trong khi chi phí gần như giữ nguyên, nên lợi nhuận tăng nhiều hơn 2%. Ngược lại, nếu doanh nghiệp nhập bông, vải bằng USD hoặc vay ngoại tệ, phần lợi này bị bù trừ. Vì vậy phải xem cả đầu vào lẫn đầu ra. Đây là ví dụ minh họa."
+"Giả sử doanh nghiệp may xuất khẩu 10 triệu USD hàng hóa một quý, chi phí bằng đồng Việt Nam cố định (ví dụ minh họa):"
+],
+[
+"ul",
+[
+"Tỷ giá tăng 2%: doanh thu quy đổi tăng khoảng 2%, chi phí gần như giữ nguyên, nên lợi nhuận tăng nhiều hơn 2%.",
+"Nếu doanh nghiệp nhập bông, vải bằng USD hoặc vay ngoại tệ, phần lợi này bị bù trừ.",
+"Vì vậy phải xem cả đầu vào lẫn đầu ra."
+]
 ],
 [
 "p",
@@ -22810,11 +22872,13 @@
 ]
 ],
 "rel": [
+"xuat-khau-det-may-2026-luong-cong-nhan",
 "co-phieu-chu-ky-la-gi",
 "ty-gia-tang-anh-huong-co-phieu",
 "dong-tien-kinh-doanh-la-gi",
 "co-phieu-thuy-san-la-gi"
-]
+],
+"mod": "2026-12-05"
 },
 {
 "slug": "gia-vang-va-chung-khoan",
@@ -28724,6 +28788,10 @@
 ]
 ],
 [
+"p",
+"Nhà có thu nhập dựa vào tăng ca thì tính quỹ theo phần lương chắc chắn; ví dụ nhà thợ may ở bài <a href=\"/f0/xuat-khau-det-may-2026-luong-cong-nhan.html\">dệt may 2026: thợ may còn lại bao nhiêu</a>."
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -28785,6 +28853,7 @@
 ]
 ],
 "rel": [
+"xuat-khau-det-may-2026-luong-cong-nhan",
 "giu-tien-mat-bao-nhieu",
 "giau-nha-dat-thieu-tien-mat",
 "el-nino-2027-mua-kho-thieu-dien-han-man",
@@ -28792,7 +28861,7 @@
 "mua-vang-dinh-lo-bao-nhieu",
 "rui-ro-khi-tich-san"
 ],
-"mod": "2026-12-04"
+"mod": "2026-12-05"
 },
 {
 "slug": "rui-ro-he-thong-va-phi-he-thong",
@@ -33664,12 +33733,20 @@
 ]
 ],
 [
+"p",
+"Bitcoin đã rơi hơn 60% từ đỉnh (giá đóng cửa 4/12/2026), và Việt Nam mới thí điểm sàn tiền số, chưa sàn nào được cấp phép. Đọc bài <a href=\"/f0/san-tai-san-ma-hoa-thi-diem-lua-dao.html\">sàn tài sản mã hóa thí điểm</a> trước khi nạp tiền vào đâu."
+],
+[
 "h2",
 "Vàng và Bitcoin khác nhau"
 ],
 [
 "p",
-"Vàng nhiều lúc đi ngược cổ phiếu: phiên 5/11/2026 Nasdaq giảm khoảng 5,52% trong khi vàng tăng khoảng 0,99%. Nhưng vàng không tạo dòng tiền, và vàng miếng trong nước còn chênh lệch mua bán. Bitcoin trong nhiều giai đoạn đi cùng cổ phiếu công nghệ Mỹ, nên vai trò trú ẩn chưa rõ; ở Việt Nam còn rủi ro sàn và rủi ro mất khóa ví (xem <a href=\"/f0/gia-vang-va-chung-khoan.html\">giá vàng và chứng khoán</a>)."
+"Vàng nhiều lúc đi ngược cổ phiếu: phiên 5/11/2026 Nasdaq giảm khoảng 5,52% trong khi vàng tăng khoảng 0,99%. Nhưng vàng không tạo dòng tiền, và vàng miếng trong nước còn chênh lệch mua bán."
+],
+[
+"p",
+"Bitcoin trong nhiều giai đoạn đi cùng cổ phiếu công nghệ Mỹ, nên vai trò trú ẩn chưa rõ; ở Việt Nam còn rủi ro sàn và rủi ro mất khóa ví (xem <a href=\"/f0/gia-vang-va-chung-khoan.html\">giá vàng và chứng khoán</a>)."
 ],
 [
 "h2",
@@ -33699,6 +33776,7 @@
 ]
 ],
 "rel": [
+"san-tai-san-ma-hoa-thi-diem-lua-dao",
 "mua-vang-dinh-lo-bao-nhieu",
 "gia-vang-va-chung-khoan",
 "tai-can-bang-danh-muc-la-gi",
@@ -33730,7 +33808,8 @@
 "p",
 "Bảng giá vàng, Bitcoin và chỉ số thế giới cập nhật hằng ngày trên chungkhoanhuynguyen.com."
 ]
-]
+],
+"mod": "2026-12-05"
 },
 {
 "slug": "ty-trong-theo-dong-luc-rui-ro",
@@ -37302,7 +37381,11 @@
 ],
 [
 "p",
-"Lãi suất 12 tháng nhóm ngân hàng thương mại Nhà nước ngày 11/11/2026 là 5,4%/năm; CPI tháng 10/2026 tăng 5,09% so cùng kỳ. Lãi thật chỉ khoảng 0,3 điểm %. Tiền gửi không lỗ nhưng gần như đứng yên, nên ngân hàng khó huy động thêm. Muốn thấy rõ hơn tiền gửi so với góp đều cổ phiếu qua nhiều năm, anh chị có thể xem <a href=\"/bao-cao-2026.html#tichsan\">bảng tích sản cổ phiếu ngân hàng 2018–2026</a>."
+"Lãi suất 12 tháng nhóm ngân hàng thương mại Nhà nước ngày 11/11/2026 là 5,4%/năm; CPI tháng 10/2026 tăng 5,09% so cùng kỳ. Lãi thật chỉ khoảng 0,3 điểm %."
+],
+[
+"p",
+"Tiền gửi không lỗ nhưng gần như đứng yên, nên ngân hàng khó huy động thêm. Muốn thấy rõ hơn tiền gửi so với góp đều cổ phiếu qua nhiều năm, anh chị có thể xem <a href=\"/bao-cao-2026.html#tichsan\">bảng tích sản cổ phiếu ngân hàng 2018–2026</a>."
 ],
 [
 "h2",
@@ -37315,6 +37398,10 @@
 "<b>Rút tiền theo tin đồn</b>: rút sổ trước hạn mất lãi, mua vàng lúc đông người xếp hàng thường mua ở giá cao. Nỗi sợ không thay được phép tính.",
 "<b>Quên khoản nợ của chính mình</b>: rủi ro gần nhất với nhiều gia đình là khoản vay lãi thả nổi. Vay 1,2 tỷ trong 20 năm, lãi tăng từ 8% lên 10% làm tiền trả mỗi tháng tăng từ 10,04 lên 11,58 triệu (chi tiết ở bài <a href=\"/f0/tinh-tien-tra-gop-vay-mua-nha.html\">tính tiền trả góp vay mua nhà</a>)."
 ]
+],
+[
+"p",
+"Vì sao năm 2026 thu ngân sách vượt dự toán mà vẫn phải vay thêm? Em tách tiền thu, tiền chi và tiền vay ở bài <a href=\"/f0/thu-ngan-sach-2026-boi-chi.html\">thu ngân sách 2026 và bội chi</a>."
 ],
 [
 "h2",
@@ -37331,12 +37418,11 @@
 ]
 ],
 [
-"p",
-"Với câu cuối, anh chị tra nợ vay, chi phí lãi vay từng quý của hơn 400 mã trên <a href=\"/ket-qua-kinh-doanh-quy.html\">bảng kết quả kinh doanh quý</a>; cách đọc nằm ở bài <a href=\"/f0/he-so-bao-phu-lai-vay-la-gi.html\">hệ số bao phủ lãi vay</a>."
-],
+"ul",
 [
-"p",
+"Với câu cuối, anh chị tra nợ vay, chi phí lãi vay từng quý của hơn 400 mã trên <a href=\"/ket-qua-kinh-doanh-quy.html\">bảng kết quả kinh doanh quý</a>; cách đọc nằm ở bài <a href=\"/f0/he-so-bao-phu-lai-vay-la-gi.html\">hệ số bao phủ lãi vay</a>.",
 "Nợ là một nửa câu chuyện; nửa còn lại là nhu cầu vốn sắp tới: Việt Nam cần khoảng 38,5 triệu tỷ cho 2026–2030 – xem <a href=\"/f0/von-dau-tu-38-5-trieu-ty-tien-o-dau-ra.html\">38,5 triệu tỷ vốn đầu tư: tiền ở đâu ra</a>."
+]
 ],
 [
 "p",
@@ -37358,6 +37444,7 @@
 ]
 ],
 "rel": [
+"thu-ngan-sach-2026-boi-chi",
 "von-dau-tu-38-5-trieu-ty-tien-o-dau-ra",
 "tinh-tien-tra-gop-vay-mua-nha",
 "tang-truong-tin-dung-la-gi",
@@ -37365,7 +37452,7 @@
 "lai-suat-tang-anh-huong-chung-khoan",
 "tich-san-co-phieu-hay-gui-tiet-kiem"
 ],
-"mod": "2026-11-16"
+"mod": "2026-12-05"
 },
 {
 "slug": "tinh-tien-tra-gop-vay-mua-nha",
@@ -37721,6 +37808,10 @@
 ]
 ],
 [
+"p",
+"Một ví dụ lương chạm giá thật: vé khứ hồi Tết về Vinh rẻ nhất 10,46 triệu, hơn một tháng thu nhập bình quân 9,2 triệu. Xem bài <a href=\"/f0/ve-may-bay-tet-2027.html\">vé máy bay Tết 2027</a>."
+],
+[
 "h2",
 "Phần tăng trưởng còn lại đi đâu?"
 ],
@@ -37770,12 +37861,11 @@
 ]
 ],
 [
-"p",
-"Đọc thêm: <a href=\"/f0/lam-phat-va-chung-khoan.html\">lạm phát ảnh hưởng chứng khoán thế nào</a> và <a href=\"/f0/viet-nam-dang-no-bao-nhieu.html\">Việt Nam đang nợ bao nhiêu</a>."
-],
+"ul",
 [
-"p",
+"Đọc thêm: <a href=\"/f0/lam-phat-va-chung-khoan.html\">lạm phát ảnh hưởng chứng khoán thế nào</a> và <a href=\"/f0/viet-nam-dang-no-bao-nhieu.html\">Việt Nam đang nợ bao nhiêu</a>.",
 "Lương tăng nhưng phải nộp thuế nhiều hơn vì mức giảm trừ đứng yên? Từ 2026 giảm trừ đã lên 15,5 triệu, bảng tra thuế cũ – mới em để ở bài <a href='/f0/cach-tinh-thue-thu-nhap-ca-nhan-2026.html'>cách tính thuế thu nhập cá nhân 2026</a>."
+]
 ],
 [
 "p",
@@ -37797,6 +37887,7 @@
 ]
 ],
 "rel": [
+"ve-may-bay-tet-2027",
 "thuong-tet-2027",
 "cach-tinh-thue-thu-nhap-ca-nhan-2026",
 "lam-phat-va-chung-khoan",
@@ -37804,7 +37895,7 @@
 "tich-san-co-phieu-hay-gui-tiet-kiem",
 "lai-kep-trong-dau-tu"
 ],
-"mod": "2026-12-04"
+"mod": "2026-12-05"
 },
 {
 "slug": "ty-le-tra-no-tren-thu-nhap-la-gi",
@@ -37925,6 +38016,10 @@
 "Tra lợi nhuận từng quý"
 ],
 [
+"p",
+"Muốn biết trả góp 0% thực tốn bao nhiêu và trễ một kỳ mất gì, xem bài <a href=\"/f0/tra-gop-0-phan-tram-phi-chuyen-doi.html\">trả góp 0% có thật miễn phí</a>."
+],
+[
 "h2",
 "Ví dụ có số thật"
 ],
@@ -37951,15 +38046,15 @@
 ]
 ],
 "rel": [
+"tra-gop-0-phan-tram-phi-chuyen-doi",
 "dau-gia-dat-tien-dat-truoc-bo-coc",
 "het-uu-dai-lai-suat-vay-mua-nha",
 "quy-du-phong-truoc-khi-dau-tu",
 "cho-vay-tieu-dung-va-cho-vay-doanh-nghiep-khac-gi",
 "tinh-tien-tra-gop-vay-mua-nha",
-"luong-thuc-te-la-gi",
-"tich-san-cho-nguoi-luong-10-trieu"
+"luong-thuc-te-la-gi"
 ],
-"mod": "2026-11-29"
+"mod": "2026-12-05"
 },
 {
 "slug": "dan-so-vang-la-gi",
@@ -38171,7 +38266,24 @@
 ],
 [
 "p",
-"Thuê nhà 9 triệu, trả góp điện thoại 3,5 triệu, trả góp xe 3 triệu, thẻ tín dụng trả tối thiểu 2,5 triệu, đồ ăn giao và cà phê 6 triệu, chợ – điện – nước – xăng 4 triệu, mua trước trả sau 2 triệu. Cộng lại vừa đúng 30 triệu. Mỗi khoản nhìn nhỏ, nhưng lương vừa về đã “có chủ”, và chỉ cần một biến cố (mất việc, ốm đau) là phải đi vay."
+"Ví dụ một nhà thu nhập 30 triệu, mỗi tháng chi:"
+],
+[
+"ul",
+[
+"Thuê nhà 9 triệu; chợ, điện, nước, xăng 4 triệu.",
+"Trả góp điện thoại 3,5 triệu, trả góp xe 3 triệu, mua trước trả sau 2 triệu.",
+"Thẻ tín dụng trả tối thiểu 2,5 triệu.",
+"Đồ ăn giao và cà phê 6 triệu."
+]
+],
+[
+"p",
+"Cộng lại vừa đúng 30 triệu. Mỗi khoản nhìn nhỏ, nhưng lương vừa về đã “có chủ”, và chỉ cần một biến cố (mất việc, ốm đau) là phải đi vay."
+],
+[
+"p",
+"Vì sao người nước ngoài khen Việt Nam rẻ mà nhiều nhà vẫn hết tiền cuối tháng? Em so điện thoại, nhà ở với thu nhập ở bài <a href=\"/f0/chi-phi-sinh-hoat-viet-nam-re-hay-dat.html\">sống ở Việt Nam rẻ hay đắt</a>."
 ],
 [
 "h2",
@@ -38186,8 +38298,12 @@
 "Thứ tự ưu tiên 3 bước"
 ],
 [
-"p",
-"<b>Bước 1:</b> dừng các khoản trả góp mới cho đồ không tạo ra tiền, trả hết dư nợ thẻ tín dụng (lãi thẻ ở một số ngân hàng có thể tới 38,8%/năm theo Báo Đầu tư 12/2025). <b>Bước 2:</b> xây quỹ dự phòng 3–6 tháng chi tiêu thiết yếu. <b>Bước 3:</b> tích lũy đều hằng tháng vào tài sản sinh ra tiền, không vay để đầu tư."
+"ol",
+[
+"Dừng các khoản trả góp mới cho đồ không tạo ra tiền, trả hết dư nợ thẻ tín dụng (lãi thẻ ở một số ngân hàng có thể tới 38,8%/năm theo Báo Đầu tư 12/2025).",
+"Xây quỹ dự phòng 3–6 tháng chi tiêu thiết yếu.",
+"Tích lũy đều hằng tháng vào tài sản sinh ra tiền, không vay để đầu tư."
+]
 ],
 [
 "p",
@@ -38205,11 +38321,13 @@
 ]
 ],
 "rel": [
+"chi-phi-sinh-hoat-viet-nam-re-hay-dat",
 "quy-du-phong-truoc-khi-dau-tu",
 "tich-san-cho-nguoi-luong-10-trieu",
 "mua-truoc-tra-sau-va-vay-qua-ung-dung",
 "lai-kep-trong-dau-tu"
-]
+],
+"mod": "2026-12-05"
 },
 {
 "slug": "mua-truoc-tra-sau-va-vay-qua-ung-dung",
@@ -38229,6 +38347,10 @@
 [
 "p",
 "Trả tối thiểu thì phần dư nợ còn lại bị tính lãi. Theo Báo Đầu tư (4/12/2025), lãi thẻ ở một số ngân hàng đã lên tới 38,8%/năm, có loại 3,99%/tháng. Trễ hạn còn bị phạt và ghi vào lịch sử tín dụng."
+],
+[
+"p",
+"Riêng trả góp 0% qua thẻ (phí chuyển đổi, lãi thẻ tới 47,88%/năm, trễ 10 ngày là nhóm 2), em viết ở bài <a href=\"/f0/tra-gop-0-phan-tram-phi-chuyen-doi.html\">trả góp 0% và phí chuyển đổi</a>."
 ],
 [
 "h2",
@@ -38258,11 +38380,13 @@
 ]
 ],
 "rel": [
+"tra-gop-0-phan-tram-phi-chuyen-doi",
 "luong-cao-van-het-tien",
 "quy-du-phong-truoc-khi-dau-tu",
 "margin-la-gi",
 "lai-suat-margin"
-]
+],
+"mod": "2026-12-05"
 },
 {
 "slug": "vay-mua-dat-nen-rui-ro",
@@ -38290,6 +38414,10 @@
 [
 "p",
 "Giá rao trên mạng không phải giá giao dịch. Lúc thị trường trầm lắng, lô đất có thể không ai hỏi, người cần tiền buộc phải hạ giá sâu mới bán được."
+],
+[
+"p",
+"Trước khi đóng tiền cho nền đất, căn hộ chưa xây, soi văn bản đủ điều kiện bán và bảo lãnh ngân hàng. Chi tiết ở bài <a href=\"/f0/du-an-ao-suat-noi-bo-dat-coc.html\">tiền giữ chỗ nằm ở đâu</a>."
 ],
 [
 "h2",
@@ -38335,6 +38463,7 @@
 ]
 ],
 "rel": [
+"du-an-ao-suat-noi-bo-dat-coc",
 "thue-dat-bo-hoang-0-2-phan-tram",
 "dau-gia-dat-tien-dat-truoc-bo-coc",
 "apec-2027-phu-quoc-dat-co-sot-lai",
@@ -38342,7 +38471,7 @@
 "quy-du-phong-truoc-khi-dau-tu",
 "tinh-tien-tra-gop-vay-mua-nha"
 ],
-"mod": "2026-12-04"
+"mod": "2026-12-05"
 },
 {
 "slug": "ly-thuyet-tro-choi-la-gi",
@@ -45273,6 +45402,7 @@
 ]
 ],
 "rel": [
+"du-an-ao-suat-noi-bo-dat-coc",
 "vay-mua-dat-nen-rui-ro",
 "ty-le-tra-no-tren-thu-nhap-la-gi",
 "tinh-tien-tra-gop-vay-mua-nha",
@@ -45354,6 +45484,10 @@
 "Đặt trước 20% → <b>112 triệu</b> là được giơ biển.",
 "Nếu đặt trước 50% → 280 triệu."
 ]
+],
+[
+"p",
+"Tiền đặt trước khi đấu giá khác hẳn tiền \"giữ suất nội bộ\" ở dự án chưa đủ điều kiện bán. Ba tờ giấy cần soi có ở bài <a href=\"/f0/du-an-ao-suat-noi-bo-dat-coc.html\">suất nội bộ, dự án ảo</a>."
 ],
 [
 "h2",
@@ -45585,8 +45719,20 @@
 ]
 ],
 [
+"h2",
+"Ba mốc nào nên ghi lịch?"
+],
+[
 "p",
-"Ba mốc nên ghi lịch: 11/12/2026 Thủ Thiêm dự kiến đấu giá trực tuyến 3.790 căn hộ, đặt trước hơn 3.650 tỷ (Tạp chí Kinh tế Tài chính 11/11/2026); 28/2/2027 Nghị quyết 66.11 hết hạn; 1/7/2027 luật mới có hiệu lực."
+"Mốc nào tới cũng có thể đổi số tiền phải đặt trước và cách nộp:"
+],
+[
+"ul",
+[
+"11/12/2026: Thủ Thiêm dự kiến đấu giá trực tuyến 3.790 căn hộ, đặt trước hơn 3.650 tỷ (Tạp chí Kinh tế Tài chính 11/11/2026).",
+"28/2/2027: Nghị quyết 66.11 hết hạn.",
+"1/7/2027: luật mới có hiệu lực."
+]
 ],
 [
 "p",
@@ -45597,7 +45743,7 @@
 "<small>Nguồn: Công Thương, Tin nhanh chứng khoán, VietnamPlus 20/11/2026; VietnamFinance, Báo Đầu tư 6/1/2026; Báo Đầu tư 14/1/2026, 23/11/2024; Người Quan Sát 23/12/2024; VTC News 19–20/8/2024; 24hmoney 17/8/2026; Tiền Phong 18/8/2026; Báo Đấu thầu 11/6/2026; Tạp chí Kinh tế Tài chính 11/11/2026. Nhân vật là giả định; em tự tính các phép nhân, chia.</small>"
 ]
 ],
-"mod": "2026-11-29"
+"mod": "2026-12-05"
 },
 {
 "slug": "lua-dao-gia-giong-ai",
@@ -45621,6 +45767,7 @@
 ]
 ],
 "rel": [
+"san-tai-san-ma-hoa-thi-diem-lua-dao",
 "chung-khoan-co-phai-lua-dao-khong",
 "tai-khoan-chung-khoan-co-mat-tien-khong",
 "quy-du-phong-truoc-khi-dau-tu",
@@ -45797,6 +45944,10 @@
 ]
 ],
 [
+"p",
+"Một kiểu lừa khác đang nở rộ: nhóm chat hứa lãi cố định 2%/tuần, mượn tiếng \"tiền số hợp pháp\". Ba dấu hiệu nhận ra ở bài <a href=\"/f0/san-tai-san-ma-hoa-thi-diem-lua-dao.html\">sàn tiền số thí điểm</a>."
+],
+[
 "h2",
 "Phép thử: nhà mình đã có mấy lớp khoá?"
 ],
@@ -45866,7 +46017,7 @@
 "<small>Nguồn: McAfee (BusinessWire 1/5/2023); Fortune 17/5/2024; Tuổi Trẻ 16/12/2024; VietNamNet 7/1/2026; Đại biểu Nhân dân 14/5/2026; VOV 30/12/2025; Tiền Phong 13/11/2026, 12/5/2026; LuatVietnam 27/12/2023 (QĐ 2345/QĐ-NHNN); VietTimes 26/9/2024; CafeF 8/10/2026, 9/6/2026; Đại Đoàn Kết 19/6/2023; Báo Đầu tư 22/9/2020; VTC News 15/3/2023; Công an tỉnh Tây Ninh 13/8/2026. Nhân vật là giả định.</small>"
 ]
 ],
-"mod": "2026-11-30"
+"mod": "2026-12-05"
 },
 {
 "slug": "viet-nam-vuot-thai-lan-gdp",
@@ -47467,6 +47618,7 @@
 ]
 ],
 "rel": [
+"ve-may-bay-tet-2027",
 "quy-du-phong-truoc-khi-dau-tu",
 "luong-thuc-te-la-gi",
 "luong-cao-van-het-tien",
@@ -47575,6 +47727,10 @@
 ]
 ],
 [
+"p",
+"Tiền thưởng chưa về mà vé khứ hồi Tết về Vinh đã từ 10,46 triệu? Em so máy bay, tàu, xe Tết 2027 với thu nhập ở bài <a href=\"/f0/ve-may-bay-tet-2027.html\">vé máy bay Tết 2027 về quê</a>."
+],
+[
 "h2",
 "Doanh nghiệp có bắt buộc thưởng Tết không?"
 ],
@@ -47673,7 +47829,8 @@
 "p",
 "<small>Nguồn: Tiền Phong 26/11, 28/11, 29/11/2026 (Sở Nội vụ Tây Ninh, Bắc Ninh, Cần Thơ); Tuổi Trẻ 26/12/2025 (Sở Nội vụ TP.HCM); Thời báo Tài chính Việt Nam 4/2/2026 (Bộ Nội vụ); Báo Văn hóa 3/11/2026 (Điều 104 BLLĐ 2019); Tuổi Trẻ 21/1/2023, VnExpress 15/1/2023. Nhà Phúc là giả định; phép chia em tự tính.</small>"
 ]
-]
+],
+"mod": "2026-12-05"
 },
 {
 "slug": "du-no-margin-ky-luc",
@@ -48767,5 +48924,2280 @@
 "<small>Nguồn: Cục Thống kê qua Nhân Dân 3/11/2026, nso.gov.vn (CPI tháng 10/2026), Nhà Đầu Tư 3/12/2026 (CPI tháng 11/2026), Đại biểu Nhân dân 8/10/2026 (thu nhập quý III); Lao Động, Pháp luật 18/6/2026 (WiGroup, đỉnh SJC); Người Quan Sát 1/12/2026; Znews 15/10/2026 (Batdongsan); CafeF 18/10/2026 (HoREA, Bộ Xây dựng); Batdongsan 8/1/2024; Tuổi Trẻ 23/1/2024; SGGP 29/12/2023. Nhà Thu, nhà Bình là giả định; phép tính em tự làm.</small>"
 ]
 ]
+},
+{
+"slug": "ve-may-bay-tet-2027",
+"kw": "vé máy bay Tết 2027",
+"grp": 7,
+"title": "Vé máy bay Tết 2027 về Vinh 10,46 triệu: đi đường nào cho đỡ?",
+"desc": "Vé khứ hồi Tết 2027 TP.HCM – Vinh từ 10,46 triệu, hơn 1 tháng thu nhập bình quân 9,2 triệu. So máy bay, tàu, xe và phép thử 5 phút trước khi mua vé.",
+"faq": [
+[
+"Vé máy bay Tết 2027 TP.HCM – Vinh bao nhiêu tiền?",
+"Theo khảo sát chiều 28/11/2026 (VTC News, CafeF đăng lại), vé khứ hồi đi 4/2 về 10/2/2027 khoảng 10,46 triệu đến 13,26 triệu đồng một người, tăng khoảng 3 triệu so với hai tuần trước. Giá đổi theo ngày, giờ và hạng vé."
+],
+[
+"Giá trần vé máy bay đã gồm thuế, phí chưa?",
+"Chưa. Theo Thông tư 23/2026/TT-BXD (hiệu lực 1/7/2026), mức tối đa áp cho hạng phổ thông cơ bản, chưa gồm thuế GTGT, phí an ninh và giá dịch vụ phục vụ hành khách tại sân bay."
+],
+[
+"Vé tàu Tết 2027 tăng bao nhiêu?",
+"Khoảng 4–8% (Tiền Phong 5/9/2026); chặng Sài Gòn – Hà Nội phổ biến 2,5–4 triệu đồng một vé. Mua trước ít nhất 10 ngày, chặng trên 900 km được giảm 5–20% tùy chiều tàu và thời điểm."
+]
+],
+"rel": [
+"thuong-tet-2027",
+"luong-thuc-te-la-gi",
+"quy-du-phong-truoc-khi-dau-tu",
+"luong-cao-van-het-tien",
+"chi-phi-sinh-hoat-viet-nam-re-hay-dat",
+"tra-gop-0-phan-tram-phi-chuyen-doi"
+],
+"body": [
+[
+"p",
+"Tối thứ Bảy 28/11, anh Khải mở ứng dụng đặt vé: TP.HCM – Vinh, đi 28 Tết, về mùng 5. Vé khứ hồi rẻ nhất <b>10,46 triệu</b> một người. Hai vợ chồng công nhân, cộng lại làm được 18 triệu một tháng."
+],
+[
+"p",
+"Khải là nhân vật giả định như trong video, số liệu có nguồn. Đọc xong, anh chị biết vé Tết 2027 đang ở đâu so với thu nhập, vì sao ghế nhiều mà vé không rẻ, và một phép thử 5 phút trước khi bấm mua."
+],
+[
+"h2",
+"Vé máy bay Tết 2027 về Vinh bao nhiêu tiền?"
+],
+[
+"p",
+"Rẻ nhất khoảng 10,46 triệu, cao tới khoảng 13,26 triệu đồng một người cho chiều khứ hồi đi 4/2, về 10/2/2027 (khảo sát chiều 28/11/2026, VTC News qua CafeF). Em đặt cạnh thu nhập:"
+],
+[
+"table",
+[
+[
+"Khoản",
+"Số tiền"
+],
+[
+"Vé khứ hồi rẻ nhất",
+"10,46 triệu"
+],
+[
+"Thu nhập bình quân<br>quý III/2026",
+"9,2 triệu/tháng"
+],
+[
+"Vé bằng mấy tháng<br>thu nhập",
+"≈1,1 tháng"
+],
+[
+"Tăng trong 2 tuần",
+"≈3 triệu<br>≈10 ngày thu nhập"
+]
+]
+],
+[
+"p",
+"Bình quân là mức trung bình, nhiều người nhận ít hơn 9,2 triệu. Nhà Khải đi hai vợ chồng, 2 vé đã khoảng <b>21 triệu</b>, chưa tính vé bé Na và quà Tết: hơn một tháng thu nhập cả nhà."
+],
+[
+"h2",
+"Vé máy bay có giá trần, sao vẫn hơn 10 triệu?"
+],
+[
+"p",
+"Có giá trần, nhưng trần chỉ áp cho hạng phổ thông cơ bản (ghế thường, hành lý tối thiểu) và chưa gồm các khoản cộng thêm. Theo Thông tư 23/2026/TT-BXD (hiệu lực 1/7/2026), mức tối đa chia theo nhóm cự ly."
+],
+[
+"ul",
+[
+"Chưa gồm thuế giá trị gia tăng (VAT), khoản thuế cộng vào giá vé.",
+"Chưa gồm phí an ninh và giá dịch vụ phục vụ hành khách ở sân bay.",
+"Giá khảo sát là giá hãng niêm yết lúc đó, có thể gồm hạng vé cao hơn phổ thông cơ bản."
+]
+],
+[
+"h2",
+"Vì sao nhiều ghế hơn mà vé Tết vẫn tăng?"
+],
+[
+"p",
+"Vì người muốn đi cùng mấy ngày cuối năm còn đông hơn số ghế thêm. Ghế năm nay nhiều chưa từng có (VnBusiness 27/10, Báo Văn hóa 28/10/2026):"
+],
+[
+"table",
+[
+[
+"Chỉ số",
+"Tết 2027"
+],
+[
+"Vé và chỗ các hãng<br>mở bán",
+"gần 6,8 triệu<br>(gồm quốc tế)"
+],
+[
+"Một nhóm hãng lớn",
+"gần 3,7 triệu chỗ<br>+11% so Tết 2026"
+],
+[
+"Chặng TP.HCM đi Vinh,<br>Thanh Hóa, Huế, Hải Phòng",
+"+6–13% số chỗ"
+],
+[
+"Giá đi miền Bắc, miền<br>Trung sau 2 tháng",
+"+10–20%"
+]
+]
+],
+[
+"p",
+"\"Vé và chỗ\" là số ghế hãng đưa lên bán, chưa phải số vé đã bán. Cuối tháng 8, vé đi Vinh được rao \"từ 890.000 đồng\", chưa gồm thuế phí; chữ \"từ\" là mức thấp nhất, không phải ghế nào cũng có."
+],
+[
+"p",
+"Hai tháng sau lúc mở bán, giá đi miền Bắc, miền Trung đã tăng 10–20% so với lúc mở bán."
+],
+[
+"h2",
+"Tàu hỏa và xe khách Tết 2027 thì sao?"
+],
+[
+"p",
+"Tàu rẻ hơn nhưng lâu hơn; xe khách Tết thường tăng mạnh. Những gì báo đã đưa:"
+],
+[
+"table",
+[
+[
+"Phương tiện",
+"Đã biết"
+],
+[
+"Tàu Tết 2027",
+"tăng ≈4–8%<br>SG – Hà Nội 2,5–4 triệu"
+],
+[
+"Tàu SG – Vinh",
+"thêm 2 đôi tàu<br>giá riêng chưa thấy nêu"
+],
+[
+"Ưu đãi tàu",
+"giảm 5–20% khi mua<br>trước 10 ngày, >900 km"
+],
+[
+"Xe khách Tết 2026",
+"cao hơn Tết trước<br>10–50%"
+]
+]
+],
+[
+"p",
+"Một đôi tàu là một chuyến đi và một chuyến về. Nhà xe tăng giá Tết vì chiều quay lại gần như chạy rỗng (Tuổi Trẻ 26/1/2026). Đường Sài Gòn về Vinh đủ dài để thuộc nhóm chặng trên 900 km."
+],
+[
+"h2",
+"Lần trước vé Tết đắt là khi nào?"
+],
+[
+"p",
+"Tết Giáp Thìn 2024: khứ hồi TP.HCM – Vinh ở ba hãng là 5,6 triệu, 7,1 triệu và 8,2–9 triệu đồng (Tuổi Trẻ 24/11/2023), khi thu nhập bình quân quý IV/2023 khoảng 7,3 triệu."
+],
+[
+"table",
+[
+[
+"Điểm",
+"Tết 2024",
+"Tết 2027"
+],
+[
+"Vé rẻ nhất",
+"5,6 triệu",
+"10,46 triệu"
+],
+[
+"Chia thu nhập<br>một tháng",
+"≈0,8 tháng",
+"≈1,1 tháng"
+],
+[
+"Nguồn cung",
+"hãng cắt hàng<br>chục nghìn chuyến",
+"ghế kỷ lục"
+]
+]
+],
+[
+"p",
+"Hai lần khảo sát khác hãng, khác ngày bay, em đặt cạnh chỉ để hình dung. Năm ấy, sau Tết vé khan đến mức Cục Hàng không yêu cầu các hãng báo cáo việc bán vé (Tuổi Trẻ 21/2/2024)."
+],
+[
+"h2",
+"Nhà mình có mấy đường về quê cho đỡ tốn?"
+],
+[
+"p",
+"Ba đường, đường nào cũng đổi bằng thời gian, sức khỏe hoặc ngày phép. Câu hỏi đúng không phải vé đắt hay rẻ, mà là nhà mình có nhất thiết đi đúng ngày, đúng giờ, đúng phương tiện ai cũng chọn không."
+],
+[
+"ol",
+[
+"<b>Đổi ngày:</b> về sớm, ra muộn; chọn chuyến sáng sớm, tối muộn (khoảng 17% số chuyến của một nhóm hãng, ít người tranh hơn).",
+"<b>Đổi đường:</b> ít nhất một chiều đi tàu hoặc xe, mua sớm và hỏi ưu đãi.",
+"<b>Chia đôi:</b> mẹ con về trước, hoặc cả nhà về sau rằm tháng Giêng."
+]
+],
+[
+"p",
+"Nhà Khải chọn chiều về đi tàu, mua trước 10 ngày; chiều ra lùi sau mùng 5. Dòng quan trọng nhất trên tờ giấy: tổng tiền đi lại dưới một tháng thu nhập cả nhà. Mẹ Khải dặn: về được thì về, đừng vay tiền mà về."
+],
+[
+"h2",
+"Phép thử 5 phút trước khi bấm mua vé"
+],
+[
+"p",
+"Cộng tiền vé đi và về của cả nhà, rồi so với thu nhập một tháng của cả nhà:"
+],
+[
+"table",
+[
+[
+"Kết quả",
+"Nghĩa là"
+],
+[
+"A. Dưới nửa tháng<br>thu nhập",
+"Nhẹ"
+],
+[
+"B. Nửa tháng đến<br>1 tháng",
+"Cân thêm quà Tết,<br>tiền tiêu"
+],
+[
+"C. Hơn 1 tháng<br>thu nhập",
+"Thử đổi ngày, đổi<br>đường, chia đôi"
+]
+]
+],
+[
+"p",
+"Đây là mốc em tự đặt để soi, không phải lời khuyên chung. Nhà nào ở C, ba đường ở trên là chỗ để thử trước khi tính tới chuyện vay."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Nghĩ vé sẽ rẻ đi sát Tết:</b> năm nay, trong 2 tuần, chặng Vinh đã tăng khoảng 3 triệu một vé.",
+"<b>Tin chữ \"từ 890.000 đồng\":</b> đó là mức thấp nhất, chưa gồm thuế phí.",
+"<b>Quên vé em bé và chiều quay lại:</b> hỏi kỹ giá vé trẻ em trước khi đặt; chiều ra cũng đông không kém."
+]
+],
+[
+"h2",
+"Checklist đặt vé Tết"
+],
+[
+"ol",
+[
+"Viết ra ngày đi, ngày về có thể xê dịch bao nhiêu.",
+"So ít nhất 2 phương tiện cho mỗi chiều.",
+"Hỏi ga về ưu đãi mua trước 10 ngày, đúng chiều tàu mình đi.",
+"Cộng tổng tiền đi lại cả nhà, so với thu nhập một tháng.",
+"Theo dõi số thu nhập bình quân quý IV của Cục Thống kê."
+]
+],
+[
+"p",
+"Giá cả và tin vĩ mô cập nhật mỗi ngày ở <a href=\"/\">trang chủ</a>. Muốn tính chi tiêu Tết cho nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: CafeF 28/11/2026 (VTC News); Cục Thống kê qua VietnamPlus 3/10/2026; VnBusiness 27/10/2026; Báo Văn hóa 6/9, 28/10/2026; Tiền Phong 5/9/2026; VnExpress 10/2/2026; Tuổi Trẻ 24/11/2023, 26/1/2026, 21/2/2024; Báo Lào Cai 8/1/2024; Thông tư 23/2026/TT-BXD. Nhà Khải là giả định; phép chia em tự tính. Bài không nhằm quảng cáo hay đánh giá hãng bay, nhà xe nào.</small>"
+]
+],
+"date": "2026-12-05"
+},
+{
+"slug": "thu-ngan-sach-2026-boi-chi",
+"kw": "thu ngân sách 11 tháng 2026",
+"grp": 8,
+"title": "Thu ngân sách 2026 vượt dự toán, sao vẫn bội chi và đi vay?",
+"desc": "Thu ngân sách 11 tháng 2026 ước 2.673 nghìn tỷ, vượt 5,7% dự toán. Tiền thu từ đâu, chi đi đâu, vì sao vẫn bội chi, và nhà mình góp qua hóa đơn bao nhiêu.",
+"faq": [
+[
+"Thu ngân sách 11 tháng 2026 bao nhiêu?",
+"Khoảng 2.673 nghìn tỷ đồng, bằng 105,7% dự toán cả năm, tăng 11,1% so cùng kỳ (Bộ Tài chính, Bnews 2/12/2026). Thu nội địa 2.303,9 nghìn tỷ; chi 2.337,9 nghìn tỷ, bằng 74% dự toán."
+],
+[
+"Vì sao thu vượt dự toán mà vẫn bội chi?",
+"Vì chi cũng vượt: ước tính tháng 10 của Bộ Tài chính, cả năm 2026 thu vượt dự toán 20,8% nhưng chi bằng 116,4% dự toán, bội chi khoảng 598,3 nghìn tỷ (≈4,1% GDP). Tiền vay còn dùng để trả nợ gốc cũ đến hạn."
+],
+[
+"Thuế thu nhập cá nhân chiếm bao nhiêu trong ngân sách?",
+"Theo ước tính tháng 10/2026, thuế TNCN cả năm khoảng 203,2 nghìn tỷ, chưa tới 7% tổng thu (em tự chia) và hụt khoảng 14,3% dự toán. Phần lớn thu nội địa đến từ doanh nghiệp (49,6%) và tiền sử dụng đất (≈19%)."
+]
+],
+"rel": [
+"viet-nam-dang-no-bao-nhieu",
+"trai-phieu-chinh-phu-la-gi",
+"cach-tinh-thue-thu-nhap-ca-nhan-2026",
+"lam-phat-va-chung-khoan",
+"luong-thuc-te-la-gi",
+"thue-dat-bo-hoang-0-2-phan-tram"
+],
+"body": [
+[
+"p",
+"Hóa đơn tiền điện tháng 11 của nhà anh Toàn có một dòng nhỏ: thuế GTGT 8%, <b>80.000 đồng</b>. Cùng tuần, nhóm Zalo tổ điện rộ lên câu hỏi: nhà nước thu dư tiền rồi, sao còn đi vay?"
+],
+[
+"p",
+"Toàn là nhân vật giả định như trong video, hóa đơn là ví dụ em tự đặt, số ngân sách có nguồn. Đọc xong, anh chị biết tiền ngân sách đến từ đâu, chi đi đâu, và vì sao thu vượt vẫn phải vay."
+],
+[
+"h2",
+"Thu ngân sách 11 tháng 2026 là bao nhiêu?"
+],
+[
+"p",
+"Khoảng 2.673 nghìn tỷ đồng, bằng 105,7% dự toán cả năm, tăng 11,1% so cùng kỳ (Bộ Tài chính, Bnews 2/12/2026). Dự toán là kế hoạch thu chi Quốc hội duyệt từ đầu năm."
+],
+[
+"table",
+[
+[
+"Khoản (11 tháng)",
+"Số"
+],
+[
+"Tổng thu",
+"≈2.673 nghìn tỷ"
+],
+[
+"Thu nội địa",
+"2.303,9 nghìn tỷ"
+],
+[
+"Thu xuất nhập khẩu",
+"299,5 nghìn tỷ<br>(11,2%)"
+],
+[
+"Dầu thô",
+"64,3 nghìn tỷ<br>(2,4%)"
+],
+[
+"Tổng chi",
+"2.337,9 nghìn tỷ<br>(74% dự toán)"
+]
+]
+],
+[
+"p",
+"Chia đều cho khoảng 102,3 triệu dân, mỗi người tương đương <b>26,1 triệu</b>, em tự tính. Đó là phép chia để hình dung độ lớn, không phải tiền mỗi người nộp."
+],
+[
+"h2",
+"Tiền ngân sách đến từ đâu nhiều nhất?"
+],
+[
+"p",
+"Từ doanh nghiệp và từ đất, không phải từ thuế lương. Trong thu nội địa 11 tháng (Bộ Tài chính, em tự nhân ra số tiền):"
+],
+[
+"table",
+[
+[
+"Nguồn thu",
+"Ước tính"
+],
+[
+"Ba khu vực doanh nghiệp<br>(nhà nước, FDI, tư nhân)",
+"49,6%<br>≈1.143 nghìn tỷ"
+],
+[
+"Tiền sử dụng đất",
+"≈19%<br>≈438 nghìn tỷ"
+],
+[
+"Thuế TNCN<br>(ước CẢ NĂM)",
+"203,2 nghìn tỷ"
+]
+]
+],
+[
+"p",
+"Tiền sử dụng đất là tiền nộp khi được giao đất hay chuyển đất vườn lên đất ở. Mười một tháng, khoản này đã hơn <b>gấp đôi</b> thuế thu nhập cá nhân (TNCN) ước cả năm, dù tiền đất năm nhiều năm ít, không đều như thuế."
+],
+[
+"p",
+"Thuế TNCN gồm thuế trừ vào lương và thuế khi bán nhà, bán cổ phiếu. Ước cả năm hụt khoảng 14,3% dự toán, và chỉ chiếm khoảng 6,7% tổng thu theo ước tính tháng 10 (Dân trí 24/10/2026)."
+],
+[
+"h2",
+"Thuế GTGT trên hóa đơn có phải mình đóng không?"
+],
+[
+"p",
+"Có: người mua trả, bên bán nộp hộ, và khoản này được tính vào thu từ doanh nghiệp. Người làm công góp vào ngân sách chủ yếu qua từng lần mua, không qua phiếu lương."
+],
+[
+"ul",
+[
+"Thuế GTGT (VAT) 10% đang giảm còn 8% từ 1/7/2025 đến hết 31/12/2026, trừ một số nhóm như viễn thông, ngân hàng, bất động sản.",
+"Thuế bảo vệ môi trường với xăng, dầu diesel về 0 đồng/lít từ cuối tháng 3/2026; cả năm ước chỉ đạt khoảng 40% dự toán.",
+"Giảm trừ gia cảnh bản thân 15,5 triệu/tháng từ kỳ tính thuế 2026: lương 12 triệu như Toàn chưa phải nộp thuế TNCN. Xem <a href=\"/f0/cach-tinh-thue-thu-nhap-ca-nhan-2026.html\">cách tính thuế TNCN 2026</a>."
+]
+],
+[
+"h2",
+"Thu vượt dự toán, sao vẫn bội chi?"
+],
+[
+"p",
+"Vì chi cũng vượt. Ước tính hồi tháng 10 của Bộ Tài chính cho cả năm 2026 (CafeF 17/10/2026):"
+],
+[
+"table",
+[
+[
+"Cả năm 2026 (ước)",
+"Số"
+],
+[
+"Thu",
+"hơn 3,05 triệu tỷ<br>(+20,8% dự toán)"
+],
+[
+"Chi",
+"hơn 3,68 triệu tỷ<br>(116,4% dự toán)"
+],
+[
+"Bội chi",
+"≈598,3 nghìn tỷ<br>≈4,1% GDP"
+]
+]
+],
+[
+"p",
+"GDP là tổng giá trị nền kinh tế làm ra trong năm; bội chi 4,1% GDP nghĩa là phần chi vượt thu bằng khoảng 4 đồng trên mỗi 100 đồng cả nước làm ra."
+],
+[
+"p",
+"Bội chi là chi nhiều hơn thu, phần thiếu phải đi vay. Mười một tháng thu lớn hơn chi chỉ vì chi mới được 74% dự toán, chưa phải dư; giống tiệm tạp hóa tháng Chạp, bán nhiều nhưng nhập hàng Tết còn nhiều hơn."
+],
+[
+"ul",
+[
+"Chi thường xuyên (lương, trường, bệnh viện): khoảng 61% chi 11 tháng.",
+"Chi đầu tư phát triển (đường, cầu): 34,7%.",
+"Trả lãi các khoản đã vay: 4,2% (Cục Thống kê)."
+]
+],
+[
+"h2",
+"Nhà nước vay để làm gì?"
+],
+[
+"p",
+"Để bù bội chi và trả nợ gốc cũ đến hạn. Kế hoạch vay 2026 khoảng 969.796 tỷ (Quyết định 352/QĐ-TTg, VnEconomy 22/4/2026), trong đó:"
+],
+[
+"ul",
+[
+"Vay bù đắp bội chi: khoảng 583.700 tỷ.",
+"Vay trả nợ gốc: khoảng 376.005 tỷ.",
+"Mười một tháng, Kho bạc Nhà nước đã phát hành <b>392,4 nghìn tỷ</b> trái phiếu Chính phủ, lãi bình quân 4,24%/năm."
+]
+],
+[
+"p",
+"Trái phiếu Chính phủ là giấy nhà nước vay tiền, xem <a href=\"/f0/trai-phieu-chinh-phu-la-gi.html\">trái phiếu chính phủ là gì</a>. Trả lãi 11 tháng gần 98,8 nghìn tỷ, chia đầu người gần 1 triệu đồng. Dự toán 2027: bội chi 739.597 tỷ, bằng 4,5% GDP."
+],
+[
+"h2",
+"Năm 2022 ngân sách cũng vượt thu, giống gì khác gì?"
+],
+[
+"p",
+"Năm 2022 thu 1.803,6 nghìn tỷ, đạt 127,8% dự toán, dầu thô đạt 176% dự toán (Báo Chính phủ 3/1/2023). So vài dòng:"
+],
+[
+"table",
+[
+[
+"Điểm",
+"2022",
+"2026"
+],
+[
+"Thuế bảo vệ<br>môi trường",
+"72% dự toán",
+"≈40% dự toán<br>(ước)"
+],
+[
+"Thuế TNCN",
+"vượt 38,5%",
+"ước hụt 14,3%"
+],
+[
+"Trái phiếu CP<br>phát hành",
+"214,7 nghìn tỷ<br>(cả năm)",
+"392,4 nghìn tỷ<br>(11 tháng)"
+]
+]
+],
+[
+"p",
+"Giống nhau: giảm thuế xăng làm thuế bảo vệ môi trường hụt. Khác nhau: năm nay thuế TNCN ước hụt, và trái phiếu 11 tháng đã gần <b>1,8 lần</b> cả năm 2022. Thông tin nợ công chi tiết hơn có ở bài <a href=\"/f0/viet-nam-dang-no-bao-nhieu.html\">Việt Nam đang nợ bao nhiêu</a>."
+],
+[
+"h2",
+"Phép thử 5 phút: nhà mình góp bao nhiêu qua hóa đơn?"
+],
+[
+"p",
+"Lấy hóa đơn điện, nước, phiếu siêu thị tháng này, tìm dòng thuế GTGT:"
+],
+[
+"table",
+[
+[
+"Kết quả",
+"Nghĩa là"
+],
+[
+"A. Đã cộng được số<br>thuế trong tháng",
+"Biết mình góp<br>bao nhiêu"
+],
+[
+"B. Biết có dòng thuế,<br>chưa cộng",
+"Cộng thử tháng sau"
+],
+[
+"C. Chưa từng để ý",
+"Bắt đầu từ<br>hóa đơn điện"
+]
+]
+],
+[
+"p",
+"Mốc em tự đặt để soi. Vợ Toàn cộng hóa đơn tháng 11, ví dụ giả định ra khoảng 215.000 đồng, rồi gạch con số \"hơn 100 triệu\" (26,1 triệu × 4 người) trên tờ lịch."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Lấy phép chia đầu người làm tiền mình nộp:</b> 26,1 triệu là để hình dung, không phải hóa đơn của ai.",
+"<b>Nghĩ thuế lương là khoản lớn nhất:</b> theo ước tính tháng 10, chưa tới 7 đồng trên 100 đồng thu là thuế TNCN.",
+"<b>So số 11 tháng với số cả năm như cùng kỳ:</b> tiền đất 11 tháng so với TNCN cả năm chỉ để thấy độ lớn."
+]
+],
+[
+"h2",
+"Checklist theo dõi"
+],
+[
+"ol",
+[
+"Số thu chi cả năm khi Bộ Tài chính công bố.",
+"Mức VAT 8%, hiện áp dụng đến hết 31/12/2026.",
+"Giải ngân đầu tư công, tức tiền làm đường, xây trường thực sự được chi ra: hết tháng 11 đạt 83,5% kế hoạch (809.386,1 tỷ).",
+"Lãi suất phát hành trái phiếu Chính phủ các phiên tới."
+]
+],
+[
+"p",
+"Tin thuế, ngân sách và vĩ mô cập nhật mỗi ngày ở <a href=\"/\">trang chủ</a>. Muốn tính nhà mình đang góp bao nhiêu qua hóa đơn, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Bnews (TTXVN), Tiền Phong, Thanh Niên 2/12/2026 (Bộ Tài chính); Mekong ASEAN 3/12/2026 (Cục Thống kê); CafeF 17/10/2026; VnEconomy 22/4/2026; Dân trí 24/10/2026; Xây dựng chính sách 26/6/2025; Tuổi Trẻ 17/10/2025; Nhân Dân 5/3/2026; Báo Chính phủ 3/1/2023. Nhà Toàn và hóa đơn là giả định; phép chia em tự tính.</small>"
+]
+],
+"date": "2026-12-05"
+},
+{
+"slug": "san-tai-san-ma-hoa-thi-diem-lua-dao",
+"kw": "sàn tài sản mã hóa thí điểm",
+"grp": 6,
+"title": "Sàn tiền số thí điểm: hợp pháp rồi, lãi 2%/tuần có an toàn?",
+"desc": "Bitcoin rơi hơn 60% từ đỉnh, nhóm chat vẫn hứa lãi 2%/tuần. Việt Nam thí điểm sàn tài sản mã hóa nhưng chưa sàn nào được cấp phép. 3 dấu hiệu lừa.",
+"faq": [
+[
+"Đã có sàn tài sản mã hóa nào được cấp phép ở Việt Nam chưa?",
+"Theo báo chí đến giữa tháng 11/2026 (VietnamFinance 12/11), chưa sàn nào được Bộ Tài chính cấp phép chính thức, và đến 4/12/2026 em chưa thấy tin mới hơn. Nghị quyết 05/2025/NQ-CP chỉ cho phép tổ chức được cấp phép, vốn tối thiểu 10.000 tỷ đồng."
+],
+[
+"Lãi 2% mỗi tuần có thật không?",
+"Tính đơn giản, 2% mỗi tuần là khoảng 104% một năm, tức tiền lãi nhiều hơn tiền gốc. Lời hứa lãi cố định, cao, chắc chắn là kiểu lời mời Bộ Công an khuyến cáo cảnh giác, nhất là khi giá tiền số có thể rơi hơn một nửa."
+],
+[
+"Lỡ nạp tiền vào sàn lạ thì làm gì?",
+"Không nạp thêm đồng nào, kể cả \"phí mở khóa\"; chụp lại tin nhắn, số tài khoản đã chuyển, in sao kê; mang đến công an nơi gần nhất trình báo sớm."
+]
+],
+"rel": [
+"lua-dao-gia-giong-ai",
+"chung-khoan-co-phai-lua-dao-khong",
+"ty-trong-vang-bitcoin-trong-danh-muc",
+"bong-bong-tai-san-la-gi",
+"quy-du-phong-truoc-khi-dau-tu",
+"cach-nhan-biet-tin-don-chung-khoan"
+],
+"body": [
+[
+"p",
+"Thứ Sáu 20/11, anh Tùng chuyển <b>20 triệu</b> từ sổ tiết kiệm học phí của con vào \"sàn Ngân Long Global\". Một tuần sau, 400.000 đồng tiền lãi về tài khoản thật. Hai tuần sau, muốn rút gốc, anh được báo phải nạp thêm 6 triệu \"phí mở khóa\"."
+],
+[
+"p",
+"Tùng và cái sàn trong truyện là giả định như trong video, số liệu có nguồn. Đọc xong, anh chị biết thí điểm sàn tiền số hợp pháp nghĩa là gì, ba dấu hiệu của lời mời lừa, và việc cần làm nếu lỡ nạp tiền."
+],
+[
+"h2",
+"Tiền số ở Việt Nam đã hợp pháp chưa?"
+],
+[
+"p",
+"Đã có khung thí điểm, nhưng chỉ cho tổ chức được Bộ Tài chính cấp phép. Nghị quyết 05/2025/NQ-CP hiệu lực 9/9/2025, thí điểm 5 năm (VnEconomy 9/9/2025):"
+],
+[
+"ul",
+[
+"Doanh nghiệp mở sàn phải góp đủ vốn điều lệ (vốn chủ góp vào công ty) tối thiểu 10.000 tỷ đồng.",
+"Chào bán, giao dịch, thanh toán bằng đồng Việt Nam.",
+"Sáu tháng sau khi tổ chức đầu tiên được cấp phép, giao dịch không qua tổ chức được cấp phép sẽ bị xử lý."
+]
+],
+[
+"p",
+"Tài sản mã hóa, tài sản số hay tiền số gần như một; \"sàn\" là chợ trực tuyến mua bán tiền số. Theo báo chí, đến giữa tháng 11/2026 chưa sàn nào được cấp phép chính thức (VietnamFinance 12/11), và đến 4/12 em chưa thấy tin mới hơn."
+],
+[
+"h2",
+"Bitcoin đã giảm bao nhiêu từ đỉnh?"
+],
+[
+"p",
+"Hơn 60% tính theo giá đóng cửa. Ngày 3/12/2026 Bitcoin có lúc thủng 51.000 USD (CafeF 4/12); giá đóng cửa những ngày sau còn thấp hơn (dữ liệu web):"
+],
+[
+"table",
+[
+[
+"Mốc (giá đóng cửa)",
+"Bitcoin"
+],
+[
+"Đỉnh 6/10/2025",
+"124.753 USD"
+],
+[
+"4/12/2026",
+"45.358 USD"
+],
+[
+"Mức giảm",
+"≈63,6%"
+],
+[
+"100 triệu mua ở đỉnh",
+"còn ≈36 triệu"
+]
+]
+],
+[
+"p",
+"Đỉnh trong phiên hơn 126.000 USD, nên báo viết \"mất gần 60%\" khi giá ở 51.000. Một tài sản có thể mất gần hai phần ba giá trị trong 14 tháng; vì thế lời hứa \"lãi cố định\" trên tiền số là chỗ đáng ngờ đầu tiên."
+],
+[
+"h2",
+"Lãi 2% mỗi tuần thực ra là bao nhiêu?"
+],
+[
+"p",
+"Khoảng 104% một năm nếu tính đơn giản: tiền lãi nhiều hơn tiền gốc. Ví dụ em tự tính với 20 triệu:"
+],
+[
+"table",
+[
+[
+"Nạp 20 triệu",
+"Theo lời hứa"
+],
+[
+"Lãi mỗi tuần",
+"400.000 đ"
+],
+[
+"Lãi 52 tuần",
+"20,8 triệu (104%)"
+],
+[
+"Mất gốc sau<br>1 tuần lãi",
+"mất 19,6 triệu"
+]
+]
+],
+[
+"p",
+"Với thu nhập chạy xe khoảng 11 triệu/tháng (giả định), 19,6 triệu là gần <b>1,8 tháng</b> làm việc. Tiền lãi tuần đầu là mồi; khoản \"nạp thêm mới cho rút\" là để kéo nạp tiếp."
+],
+[
+"h2",
+"Ba dấu hiệu nhận ra lời mời lừa"
+],
+[
+"p",
+"Nơi nhận tiền không có giấy phép, lãi cố định, và đòi nạp thêm mới cho rút. Cả ba đều nằm trong những gì luật và cơ quan công an đã cảnh báo:"
+],
+[
+"ol",
+[
+"Tên sàn không có trong danh sách được Bộ Tài chính cấp phép (hiện chưa có sàn nào).",
+"Hứa lợi nhuận cao, chắc chắn: kiểu lời mời Bộ Công an khuyến cáo cảnh giác (25/8/2026).",
+"Đòi \"phí mở khóa\", \"phí xác minh\" mới cho rút gốc, hoặc thúc \"còn 30 phút ưu đãi\"."
+]
+],
+[
+"p",
+"Từ 1/12/2026, Luật Phòng, chống rửa tiền sửa đổi có 15 dấu hiệu giao dịch tài sản mã hóa đáng ngờ để sàn, ngân hàng soi và báo cáo (LuatVietnam 1/12/2026)."
+],
+[
+"p",
+"Trong đó có trường hợp khách là nạn nhân lừa đảo, chuyển tiền theo chỉ dẫn người khác, và giao dịch với đơn vị không được cấp phép. Rửa tiền là biến tiền bất chính thành tiền trông như hợp pháp."
+],
+[
+"h2",
+"Lần trước sàn lớn sụp là khi nào?"
+],
+[
+"p",
+"Sàn FTX năm 2022: đầu năm được định giá 32 tỷ USD, tháng 11 sụp trong vài ngày (Reuters, VnExpress International 12/11/2022)."
+],
+[
+"table",
+[
+[
+"FTX 2022",
+"Số"
+],
+[
+"Định giá 1/2022",
+"32 tỷ USD"
+],
+[
+"Khách rút trong 72 giờ",
+"≈6 tỷ USD"
+],
+[
+"Nộp đơn bảo hộ phá sản<br>(nhờ tòa xử lý nợ)",
+"11/11/2022"
+],
+[
+"Người, đơn vị bị nợ tiền",
+"hơn 100.000"
+]
+]
+],
+[
+"p",
+"Giống nhau: tiền khách nằm trong tay sàn, chuyện chỉ lộ ra khi nhiều người cùng rút. Khác nhau: FTX còn đi qua tòa án phá sản để chia tài sản còn lại; một \"sàn\" không tên tuổi, không giấy phép thì chẳng có ai đứng ra chia."
+],
+[
+"h2",
+"Lỡ nạp tiền rồi thì làm gì?"
+],
+[
+"p",
+"Dừng nạp thêm, giữ bằng chứng và trình báo sớm. Nhà Tùng làm ba việc:"
+],
+[
+"ol",
+[
+"Không nạp thêm đồng nào, kể cả \"phí mở khóa\".",
+"Chụp lại tin nhắn, số tài khoản đã chuyển, in sao kê (bản in các lần chuyển tiền).",
+"Mang sao kê và ảnh chụp đến công an phường trình báo."
+]
+],
+[
+"p",
+"Nếu không lấy lại được, nhà Tùng mất 19,6 triệu. Nhưng 6 triệu định nạp thêm vẫn còn nguyên, và hàng xóm chưa kịp chuyển đồng nào. Vợ anh dán lên tủ lạnh: tiền học của con, không chuyển cho người lạ."
+],
+[
+"h2",
+"Phép thử 5 phút với lời mời gần nhất"
+],
+[
+"p",
+"Mở lời mời đầu tư gần nhất nhận được, đếm ba dấu hiệu ở trên:"
+],
+[
+"table",
+[
+[
+"Kết quả",
+"Nghĩa là"
+],
+[
+"A. Không có<br>dấu hiệu nào",
+"Vẫn hỏi kỹ<br>giấy phép"
+],
+[
+"B. Có 1 dấu hiệu",
+"Dừng lại, hỏi<br>người am hiểu"
+],
+[
+"C. Từ 2 dấu hiệu,<br>hoặc đã nạp thêm",
+"Giống chuyện<br>nhà Tùng"
+]
+]
+],
+[
+"p",
+"Mốc em tự đặt để soi. Vì hiện chưa sàn nào được cấp phép, nơi nào đang mời nạp tiền số lúc này đều dính dấu hiệu 1. Kiểu lừa giả giọng người thân thì xem <a href=\"/f0/lua-dao-gia-giong-ai.html\">lừa đảo giả giọng bằng AI</a>."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>\"Nhà nước cho phép rồi\":</b> cho phép là cho sàn có giấy phép, không phải mọi lời mời trên mạng.",
+"<b>Tin vì đã nhận lãi tuần đầu:</b> trả lãi nhỏ là cách giữ chân để mình nạp nhiều hơn.",
+"<b>\"Hơn 20 triệu người có tiền số\":</b> số Triple-A được báo dẫn tháng 8/2026, nhưng đông người không làm nơi nhận tiền an toàn hơn."
+]
+],
+[
+"h2",
+"Checklist trước khi chuyển tiền"
+],
+[
+"ol",
+[
+"Tra tên sàn với danh sách Bộ Tài chính cấp phép.",
+"Không chuyển tiền vào tài khoản cá nhân do \"hỗ trợ viên\" gửi.",
+"Không nạp thêm để được rút.",
+"Không dùng tiền học, tiền dự phòng của nhà.",
+"Từ 18/12/2026, Thông tư 165/2026/TT-BTC bắt sàn được cấp phép công bố thông tin: xem họ có công bố không."
+]
+],
+[
+"p",
+"Quy định mới về tài sản số và tin vĩ mô cập nhật mỗi ngày ở <a href=\"/\">trang chủ</a>. Lời mời nào thấy lạ, anh chị nhắn Zalo 0365.188.286, em soi cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: VnEconomy 9/9/2025; CafeF 5/9/2026, 4/12/2026; VietnamFinance 12/11/2026; LuatVietnam 1/12/2026; VnExpress 24/8/2026; Vietstock 5/11/2026; Stockbiz 14/8/2026 (VTC News, Triple-A); CoinDesk 6/10/2026; Cổng TTĐT Bộ Công an 25/8/2026; VnExpress International 12/11/2022 (Reuters); giá đóng cửa Bitcoin từ dữ liệu web. Tùng và \"sàn Ngân Long Global\" là hư cấu; phép tính em tự làm. Bài không khuyên mua bán tiền số, không dự đoán giá.</small>"
+]
+],
+"date": "2026-12-05"
+},
+{
+"slug": "chi-phi-sinh-hoat-viet-nam-re-hay-dat",
+"kw": "chi phí sinh hoạt Việt Nam",
+"grp": 7,
+"title": "Sống ở Việt Nam rẻ hay đắt? 4 tháng lương một chiếc điện thoại",
+"desc": "Người nước ngoài chấm Việt Nam số 1 về tài chính cá nhân, nhưng điện thoại cao cấp 39 triệu bằng 4,2 tháng thu nhập. Rẻ với ai, đắt với ai? Phép thử trả góp.",
+"faq": [
+[
+"Chi phí sinh hoạt ở Việt Nam có rẻ không?",
+"Rẻ với người cầm lương nước ngoài: khảo sát InterNations 2025 xếp Việt Nam hạng 1 về tài chính cá nhân năm thứ 5 liên tiếp, 89% hài lòng với chi phí sinh hoạt. Nhưng hàng nhập và nhà ở thì đắt so với thu nhập bình quân 9,2 triệu/tháng (quý III/2026)."
+],
+[
+"Người Việt cần bao nhiêu ngày công để mua một chiếc điện thoại cao cấp?",
+"Theo bảng VnEconomy 3/9/2026 (lương theo dữ liệu ILO, máy đời trước): Việt Nam 99 ngày, Thái Lan 61, Malaysia 45, Đức 5, Mỹ 4. Máy đời mới 38,999 triệu đồng bằng khoảng 4,2 tháng thu nhập bình quân (em tự chia)."
+],
+[
+"Giá nhà Việt Nam bằng bao nhiêu năm thu nhập?",
+"Theo UN-Habitat (Báo cáo Thành phố thế giới 2026), giá nhà bằng khoảng 23,5 năm thu nhập hộ gia đình, gấp khoảng 2,1 lần mức bình quân thế giới 11,2 năm."
+]
+],
+"rel": [
+"luong-cao-van-het-tien",
+"ty-le-tra-no-tren-thu-nhap-la-gi",
+"tra-gop-0-phan-tram-phi-chuyen-doi",
+"mua-truoc-tra-sau-va-vay-qua-ung-dung",
+"quy-du-phong-truoc-khi-dau-tu",
+"tich-san-cho-nguoi-luong-10-trieu"
+],
+"body": [
+[
+"p",
+"Tối ấy, điện thoại chị Vy hiện tin nhắc trả góp kỳ thứ ba: <b>3,25 triệu</b> cho chính chiếc máy đang cầm. Cùng lúc, Khoa, bạn đại học của chồng chị làm kỹ sư ở Đức, gọi về: \"Tết về nước sướng, cái gì cũng rẻ.\""
+],
+[
+"p",
+"Nhà Vy là giả định như trong video, số liệu có nguồn. Đọc xong, anh chị biết vì sao người nước ngoài thấy Việt Nam rẻ, những món nào lại đắt so với lương mình, và một phép thử 5 phút cho các khoản trả góp."
+],
+[
+"h2",
+"Người nước ngoài thấy Việt Nam rẻ thật không?"
+],
+[
+"p",
+"Thật, với người cầm lương nước ngoài. Khảo sát Expat Insider 2025 của InterNations, mạng lưới người nước ngoài, ở 46 điểm đến (Việt Nam News 18/9/2025):"
+],
+[
+"ul",
+[
+"Việt Nam hạng 1 về tài chính cá nhân, năm thứ 5 liên tiếp; hạng 5 chung.",
+"89% người được hỏi hài lòng với chi phí sinh hoạt.",
+"87% nói thu nhập đủ hoặc dư để sống thoải mái."
+]
+],
+[
+"p",
+"Bảng 2026 không xếp Việt Nam vì chưa đủ 50 người trả lời (Vietcetera 16/11/2026). Đó là cảm nhận của người cầm lương nước ngoài, còn thu nhập bình quân của người lao động Việt Nam quý III/2026 là <b>9,2 triệu</b>/tháng."
+],
+[
+"h2",
+"Một chiếc điện thoại cao cấp bằng mấy tháng lương?"
+],
+[
+"p",
+"Khoảng 4,2 tháng thu nhập bình quân: bản 256 GB đời mới giá công bố 38,999 triệu đồng (VietnamPlus 10/9/2026), em chia cho 9,2 triệu. Bảng ngày công dưới đây tính cho máy đời trước:"
+],
+[
+"table",
+[
+[
+"Nước",
+"Ngày công mua máy"
+],
+[
+"Việt Nam",
+"99 ngày"
+],
+[
+"Thái Lan",
+"61 ngày"
+],
+[
+"Malaysia",
+"45 ngày"
+],
+[
+"Đức",
+"5 ngày"
+],
+[
+"Mỹ",
+"4 ngày"
+]
+]
+],
+[
+"p",
+"Bảng của VnEconomy (3/9/2026) dùng lương theo dữ liệu Tổ chức Lao động Quốc tế (ILO), 8 giờ một ngày công, cách đo khác phép chia 4,2 tháng. Hàng nhập giá gần như nhau ở mọi nước, lương thì không: người Việt cần số ngày công gấp khoảng <b>20 lần</b> người Đức."
+],
+[
+"p",
+"Vậy mà chưa đầy một ngày mở đặt trước đã có gần 300.000 đơn đặt cọc (VietnamPlus 13/9/2026)."
+],
+[
+"h2",
+"Vì sao phở rẻ mà điện thoại, nhà lại đắt?"
+],
+[
+"p",
+"Vì thứ làm bằng sức người ở đây rẻ, còn hàng nhập và nhà ở thì đắt so với lương. Bát phở rẻ vì công người làm rẻ; chiếc điện thoại bán theo giá thế giới."
+],
+[
+"table",
+[
+[
+"Món",
+"So với thu nhập"
+],
+[
+"Điện thoại cao cấp mới",
+"≈4,2 tháng<br>thu nhập BQ"
+],
+[
+"Giá nhà ÷ thu nhập hộ<br>(UN-Habitat)",
+"23,5 năm<br>(thế giới 11,2)"
+],
+[
+"Căn hộ bán mới Hà Nội<br>quý III/2026 (Savills)",
+"BQ 107 triệu/m²"
+]
+]
+],
+[
+"p",
+"Giá nhà Việt Nam bằng khoảng 2,1 lần mức bình quân thế giới tính theo năm thu nhập. Căn 60 m² giá khoảng 6,42 tỷ; với thu nhập giả định 19 triệu/tháng của nhà Vy, phải hơn <b>28 năm</b> không tiêu gì mới đủ."
+],
+[
+"h2",
+"Trả góp 0% có làm món đồ rẻ đi không?"
+],
+[
+"p",
+"Không, trả góp chỉ chia nhỏ con số, chưa kể có thể có phí chuyển đổi. Bảng chi tiêu giả định của nhà Vy mỗi tháng:"
+],
+[
+"table",
+[
+[
+"Khoản",
+"Số tiền"
+],
+[
+"Thu nhập 2 vợ chồng",
+"19 triệu"
+],
+[
+"Thuê căn hộ",
+"7 triệu"
+],
+[
+"Trả góp điện thoại<br>(12 kỳ)",
+"3,25 triệu"
+],
+[
+"Ăn, xăng, điện nước",
+"8,75 triệu"
+],
+[
+"Tiết kiệm",
+"0"
+]
+]
+],
+[
+"p",
+"Riêng tiền nhà và trả góp đã gần <b>54%</b> thu nhập. Phí chuyển đổi, lãi thẻ và chuyện trễ kỳ, em viết riêng ở bài <a href=\"/f0/tra-gop-0-phan-tram-phi-chuyen-doi.html\">trả góp 0% có thật miễn phí</a>."
+],
+[
+"h2",
+"Lần trước trả góp ồ ạt gây ra chuyện gì?"
+],
+[
+"p",
+"Thái Lan 2011–2012 hoàn thuế tới 100.000 baht (khoảng 3.200 USD) cho người mua xe hơi lần đầu, khoảng 1,2 triệu người đăng ký (Reuters)."
+],
+[
+"ul",
+[
+"Năm 2013, hơn 100.000 người không trả nổi tiền góp; doanh số các hãng xe Nhật quý 2/2013 giảm bình quân 30%.",
+"Nợ hộ gia đình năm ấy gần 80% GDP.",
+"Cuối 2025 vẫn ở 86,7% GDP, phần lớn là vay tiêu dùng (SCB EIC, The Nation 17/4/2026)."
+]
+],
+[
+"p",
+"Hai số nợ từ hai nguồn khác nhau, em đặt cạnh chỉ để thấy khoản nợ ấy chưa nhỏ đi. Ở ta không có chính sách hoàn thuế nào thúc mua điện thoại, và điện thoại nhỏ hơn xe hơi rất nhiều."
+],
+[
+"p",
+"Điểm giống: mua món đắt bằng trả góp khi thu nhập chưa cao, và hàng trăm nghìn người cùng mua một lúc."
+],
+[
+"h2",
+"Ba cách nhà Vy đổi bảng chi tiêu"
+],
+[
+"p",
+"Không cắt hết, chỉ đổi thứ tự: trích tiết kiệm trước, tiêu phần còn lại."
+],
+[
+"ol",
+[
+"Đồ nhập đắt tiền dùng đến khi hỏng, không đổi theo đời máy mới.",
+"Khoản trả góp cũ chưa xong thì chưa mở khoản mới.",
+"Lương về, trích ngay 2 triệu tiết kiệm; ăn ngoài và mua sắm giảm 2 triệu."
+]
+],
+[
+"p",
+"Vy gỡ tờ giấy \"mua nhà năm 2031\" trên gương, viết lại: \"mỗi tháng 2 triệu trước đã\". Muốn xem tiết kiệm đều mỗi tháng có thể đi xa đến đâu, anh chị tham khảo <a href=\"/bao-cao-2026.html#tichsan\">bảng tích sản</a>."
+],
+[
+"h2",
+"Phép thử 5 phút: trả góp chiếm mấy phần thu nhập?"
+],
+[
+"p",
+"Cộng mọi khoản trả góp mỗi tháng (điện thoại, xe, điện máy, thẻ tín dụng), chia cho thu nhập cả nhà:"
+],
+[
+"table",
+[
+[
+"Kết quả",
+"Nghĩa là"
+],
+[
+"A. Dưới 10%",
+"Nhẹ"
+],
+[
+"B. Từ 10% đến 30%",
+"Cần theo dõi"
+],
+[
+"C. Trên 30%, hoặc<br>khoản cũ chưa xong<br>đã mở khoản mới",
+"Nặng"
+]
+]
+],
+[
+"p",
+"Mốc em tự đặt để soi, anh chị điều chỉnh theo nhà mình. Cách tính kỹ hơn có ở bài <a href=\"/f0/ty-le-tra-no-tren-thu-nhap-la-gi.html\">tỷ lệ trả nợ trên thu nhập</a>."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Lấy lời khen của người nước ngoài làm thước đo:</b> họ cầm lương nước ngoài, mình cầm lương trong nước.",
+"<b>\"Trả góp không lãi là miễn phí\":</b> chỉ chia nhỏ con số, không làm món đồ rẻ đi.",
+"<b>Tiêu kiểu nước giàu ở đúng món đắt nhất:</b> hàng nhập, đổi máy theo đời mới."
+]
+],
+[
+"h2",
+"Checklist chi tiêu tháng"
+],
+[
+"ol",
+[
+"Ghi tổng các khoản trả góp đang chạy.",
+"Trích tiết kiệm ngay ngày lương về.",
+"Chỉ mở khoản góp mới khi khoản cũ đã xong.",
+"So lương nhà mình với thu nhập bình quân quý IV khi Cục Thống kê công bố.",
+"Để ý giá đồ nhập khi tỷ giá thay đổi."
+]
+],
+[
+"p",
+"Giá cả và tin vĩ mô cập nhật mỗi ngày ở <a href=\"/\">trang chủ</a>. Muốn soi bảng chi tiêu nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Cục Thống kê (3/10/2026); Việt Nam News 18/9/2025 (InterNations); Vietcetera 16/11/2026; VietnamPlus 10/9, 13/9/2026; VnExpress International 18/9/2026; VnEconomy 3/9/2026; Doanh nhân – Pháp luật Việt Nam 8/8/2026 (UN-Habitat); Tiền Phong 2/11/2026 (Savills); Malay Mail 23/9/2013 (Reuters); The Nation 17/4/2026 (SCB EIC). Nhà Vy là giả định; phép chia em tự tính.</small>"
+]
+],
+"date": "2026-12-05"
+},
+{
+"slug": "tra-gop-0-phan-tram-phi-chuyen-doi",
+"kw": "trả góp 0%",
+"grp": 7,
+"title": "Trả góp 0% có thật miễn phí? Phí chuyển đổi, lãi thẻ và trễ hạn",
+"desc": "Trả góp 0% qua thẻ có thể kèm phí chuyển đổi 3% (≈10%/năm). Lãi thẻ phổ biến 25–35%, có nơi 47,88%/năm; trễ từ 10 ngày là nợ nhóm 2. Phép thử 5 phút.",
+"faq": [
+[
+"Trả góp 0% có mất phí không?",
+"Có thể có. Lãi suất 0% nhưng nhiều nơi thu phí chuyển đổi trả góp; ví dụ báo đăng: phí 3% với điện thoại 20 triệu trả 6 tháng là thêm 600.000 đồng (CafeF 9/11/2026), em quy ra khoảng 10%/năm. Mức phí mỗi nơi một khác."
+],
+[
+"Lãi suất thẻ tín dụng hiện nay bao nhiêu?",
+"Phổ biến khoảng 25–35%/năm (CafeF 27/11/2025); có ngân hàng đã nâng lên tới 3,99%/tháng, tương đương 47,88%/năm (CafeF 28/9/2026). Lãi áp vào phần không trả đủ đúng hạn."
+],
+[
+"Trễ hạn trả góp bao nhiêu ngày thì bị nợ nhóm 2?",
+"Theo Thông tư 31/2024/TT-NHNN, quá hạn dưới 10 ngày vẫn là nhóm 1; từ 10 đến 90 ngày là nhóm 2 (nợ cần chú ý); từ 91 ngày là nhóm 3 trở lên, tức nợ xấu."
+]
+],
+"rel": [
+"mua-truoc-tra-sau-va-vay-qua-ung-dung",
+"no-nhom-2-la-gi",
+"ty-le-tra-no-tren-thu-nhap-la-gi",
+"chi-phi-sinh-hoat-viet-nam-re-hay-dat",
+"luong-cao-van-het-tien",
+"thuong-tet-2027"
+],
+"body": [
+[
+"p",
+"Một tuần cuối tháng 11, chị Mai mở ba khoản góp: điện thoại 20 triệu qua thẻ tín dụng \"0%\", đồ Tết 4,5 triệu qua ví trả sau, máy lọc không khí 9 triệu qua công ty tài chính. Khoản nào cũng nhẹ; cộng lại <b>5,83 triệu</b> mỗi tháng, khoảng 42% lương."
+],
+[
+"p",
+"Mai là nhân vật giả định như trong video, số liệu có nguồn. Đọc xong, anh chị biết \"0%\" có thể tốn bao nhiêu, trễ một kỳ mất gì, và khi thiếu tiền thì trả khoản nào trước."
+],
+[
+"h2",
+"Trả góp 0% có mất thêm tiền không?"
+],
+[
+"p",
+"Có thể có: lãi 0% nhưng nhiều nơi thu phí chuyển đổi trả góp, khoản thu khi biến một lần quẹt thẻ thành nhiều kỳ trả. Ví dụ báo đăng: phí 3% với điện thoại 20 triệu trả 6 tháng (Thời báo Ngân hàng, CafeF 9/11/2026):"
+],
+[
+"table",
+[
+[
+"Điện thoại 20 triệu, 6 kỳ",
+"Số tiền"
+],
+[
+"Gốc mỗi kỳ",
+"≈3,33 triệu"
+],
+[
+"Phí chuyển đổi 3%",
+"600.000 đ"
+],
+[
+"Quy ra lãi một năm",
+"≈10,4%"
+]
+]
+],
+[
+"p",
+"Em quy năm theo dòng tiền, coi phí trả cùng kỳ đầu. \"0%\" là lãi suất, chưa chắc là chi phí; mức phí mỗi nơi một khác, nên hỏi trước khi quẹt."
+],
+[
+"h2",
+"Lãi thẻ tín dụng bây giờ bao nhiêu?"
+],
+[
+"p",
+"Phổ biến khoảng 25–35%/năm (An ninh tiền tệ, CafeF 27/11/2025); có ngân hàng đã nâng tới 3,99%/tháng, tương đương 47,88%/năm (CafeF 28/9/2026). Lãi áp vào phần không trả đủ đúng hạn."
+],
+[
+"table",
+[
+[
+"Kỳ 3,33 triệu trễ 20 ngày<br>(giả định)",
+"Tiền lãi"
+],
+[
+"Lãi 30%/năm",
+"≈55.000 đ"
+],
+[
+"Lãi 47,88%/năm",
+"≈87.000 đ"
+],
+[
+"Phí chậm trả",
+"theo biểu phí<br>từng nơi"
+]
+]
+],
+[
+"p",
+"Tiền lãi trễ vài tuần không lớn. Cái đắt hơn là kỳ trễ ấy có thể rơi vào <b>nợ nhóm 2</b>."
+],
+[
+"h2",
+"Trễ bao nhiêu ngày thì thành nợ nhóm 2?"
+],
+[
+"p",
+"Từ 10 ngày. Theo Thông tư 31/2024/TT-NHNN, Điều 10:"
+],
+[
+"table",
+[
+[
+"Quá hạn",
+"Nhóm nợ"
+],
+[
+"Dưới 10 ngày",
+"Nhóm 1"
+],
+[
+"10–90 ngày",
+"Nhóm 2<br>(cần chú ý)"
+],
+[
+"Từ 91 ngày",
+"Nhóm 3 trở lên<br>(nợ xấu)"
+]
+]
+],
+[
+"p",
+"Nhóm nợ nằm trong lịch sử tín dụng, tức sổ ghi vay trả của mỗi người ở Trung tâm Thông tin tín dụng. Trả xong thì hết nợ, nhưng việc từng trễ vẫn nằm lại một thời gian; xem thêm <a href=\"/f0/no-nhom-2-la-gi.html\">nợ nhóm 2 là gì</a>."
+],
+[
+"h2",
+"Vì sao cửa vay nhỏ ngày càng rộng?"
+],
+[
+"p",
+"Vì quy định mới bỏ trần dư nợ vay trực tuyến, và mua trả chậm đang lớn nhanh. Vài con số:"
+],
+[
+"ul",
+[
+"Thông tư 29/2026/TT-NHNN (hiệu lực 15/8/2026) bỏ trần 100 triệu đồng với khoản vay trực tuyến; nơi cho vay tự đặt hạn mức cho từng khách.",
+"Nợ quá hạn nay thu gốc trước, lãi sau: tiền trả vào trừ tiền vay trước.",
+"Công ty tài chính tiêu dùng: dư nợ đời sống và thẻ gần 185 nghìn tỷ (8/2026), tăng 13,37% so cùng kỳ.",
+"Ở một nhà bán lẻ điện máy lớn, bán trả chậm chiếm 38% doanh thu 9 tháng 2026."
+]
+],
+[
+"p",
+"Nợ xấu toàn ngành ngân hàng nhích từ 2,2% lên 2,3% sau 9 tháng 2026, vay tiêu dùng là một nguồn góp chính (VIS Rating, MarketTimes 21/11/2026). Mua trước trả sau và vay qua app, em đã viết ở bài <a href=\"/f0/mua-truoc-tra-sau-va-vay-qua-ung-dung.html\">mua trước trả sau, vay qua ứng dụng</a>."
+],
+[
+"h2",
+"Năm 2023 nợ tiêu dùng đã vỡ thế nào?"
+],
+[
+"p",
+"Kinh tế chậm lại (GDP 9 tháng 2023 tăng 4,24%), nợ xấu công ty tài chính tăng vọt. Số của FiinGroup ở các mốc khác nhau:"
+],
+[
+"table",
+[
+[
+"Thời điểm",
+"Nợ xấu công ty<br>tài chính"
+],
+[
+"Cuối 2022",
+"10,7%"
+],
+[
+"Giữa 2023",
+"12,5%"
+],
+[
+"Năm 2023",
+"11,2%"
+],
+[
+"Năm 2025",
+"7,2%"
+]
+]
+],
+[
+"p",
+"Năm ấy dư nợ 16 công ty tài chính giảm hơn 30%, và có hội nhóm trên mạng rủ nhau \"bùng nợ\". Bùng nợ tưởng không mất tiền, nhưng tên mình nằm lại trong lịch sử tín dụng."
+],
+[
+"h2",
+"Thiếu tiền thì trả khoản nào trước?"
+],
+[
+"p",
+"Kỳ thẻ trước, vì lãi thẻ cao nhất, và trả trước khi trễ đủ 10 ngày. Ba việc nhà Mai làm:"
+],
+[
+"ol",
+[
+"Hỏi nơi phát hành thẻ có đổi được ngày hạn trả sang sau ngày lương không (hạn thẻ ngày 5, lương về ngày 10).",
+"Để riêng một khoản từ lương tháng 1 cho kỳ thẻ tháng 2, không chờ thưởng Tết chưa thông báo.",
+"Chưa mở khoản góp thứ tư."
+]
+],
+[
+"h2",
+"Phép thử 5 phút: các kỳ góp chiếm mấy phần lương?"
+],
+[
+"p",
+"Cộng mọi kỳ trả góp mỗi tháng, chia cho lương, và xem ngày hạn trả so với ngày lương:"
+],
+[
+"table",
+[
+[
+"Kết quả",
+"Nghĩa là"
+],
+[
+"A. Dưới 20%, hạn trả<br>sau ngày lương",
+"Ổn"
+],
+[
+"B. Từ 20% đến 35%",
+"Cần theo dõi"
+],
+[
+"C. Trên 35%, hoặc hạn<br>trả trước ngày lương",
+"Giống nhà Mai"
+]
+]
+],
+[
+"p",
+"Mốc em tự đặt để soi, không phải lời khuyên chung. Nhà Mai ở C: 42% lương, hạn thẻ ngày 5 trước ngày lương 10."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Chỉ đọc chữ to \"0%\":</b> dòng chữ nhỏ là phí chuyển đổi.",
+"<b>Trông vào thưởng Tết chưa thông báo:</b> phương án thưởng có thể dời, xem <a href=\"/f0/thuong-tet-2027.html\">thưởng Tết 2027</a>.",
+"<b>\"Trễ vài hôm chẳng sao\":</b> từ ngày thứ 10 là nhóm 2."
+]
+],
+[
+"h2",
+"Checklist trước khi quẹt trả góp"
+],
+[
+"ol",
+[
+"Hỏi phí chuyển đổi và quy ra số tiền.",
+"Cộng kỳ góp mới vào tổng các khoản đang chạy.",
+"Ghi hạn trả từng khoản lên lịch, so với ngày lương.",
+"Đọc kỹ thông báo điều chỉnh lãi suất thẻ gửi về điện thoại.",
+"Hỏi biểu phí chậm trả nơi mình vay."
+]
+],
+[
+"p",
+"Lãi suất và tin vĩ mô cập nhật mỗi ngày ở <a href=\"/\">trang chủ</a>. Muốn cộng thử các khoản trả góp nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: CafeF 9/11/2026 (Thời báo Ngân hàng), 27/11/2025 (An ninh tiền tệ), 28/9/2026, 5/10/2026 (CLB Tài chính tiêu dùng – VNBA, FiinGroup); Thông tư 31/2024/TT-NHNN; Znews 5/7/2026, VNBA 1/7/2026 (Thông tư 29/2026/TT-NHNN); MarketTimes 21/11/2026 (VIS Rating); Thị trường Tài chính Tiền tệ 6/10/2026; VnExpress, CafeF 31/10/2023. Nhà Mai là giả định; phép tính em tự làm.</small>"
+]
+],
+"date": "2026-12-05"
+},
+{
+"slug": "gia-dien-5-bac-2026",
+"kw": "giá điện 5 bậc",
+"grp": 8,
+"title": "Giá điện 5 bậc từ 1/11/2026: sao nhà dùng 1.000 số lại tăng tiền?",
+"desc": "Giá điện bình quân giảm 2% từ 1/11/2026, biểu sinh hoạt còn 5 bậc. Hộ 100 kWh bớt 11.600 đồng, hộ 1.000 kWh tăng 37.300 đồng. Bảng tra, bù chéo, phép thử.",
+"faq": [
+[
+"Biểu giá điện sinh hoạt 5 bậc mới là bao nhiêu?",
+"Từ 1/11/2026 (chưa VAT): bậc 1 (0–100 kWh) 1.901 đồng; bậc 2 (101–200) 2.289; bậc 3 (201–400) 2.894; bậc 4 (401–700) 3.456; bậc 5 (từ 701 kWh) 3.844 đồng/kWh (Tiền Phong 4/11/2026)."
+],
+[
+"Vì sao giá điện giảm mà tiền điện nhà tôi vẫn tăng?",
+"Vì giảm 2% là giảm giá bình quân cả hệ thống, còn hóa đơn tính theo bậc thang. Bậc 5 mới (3.844 đồng) đắt hơn bậc cao nhất cũ (3.460 đồng), nên nhà dùng trên khoảng 900 kWh/tháng có thể trả nhiều hơn; khoảng 98,23% số hộ dùng đến 900 kWh được giảm (EVN)."
+],
+[
+"Bù chéo giá điện là gì?",
+"Là nhóm khách hàng này trả thấp hơn giá bình quân, phần chênh do nhóm khác trả cao hơn gánh. Luật Điện lực sửa đổi thông qua 21/11/2026, hiệu lực 1/6/2027, xóa từng bước bù chéo giữa các nhóm khách hàng theo lộ trình Thủ tướng quyết định."
+]
+],
+"rel": [
+"gia-dien-va-co-phieu-dien",
+"el-nino-2027-mua-kho-thieu-dien-han-man",
+"lam-phat-va-chung-khoan",
+"vang-nha-giam-sao-chi-tieu-van-tang",
+"luong-thuc-te-la-gi",
+"thu-ngan-sach-2026-boi-chi"
+],
+"body": [
+[
+"p",
+"Bốn giờ sáng, nồi tráng bánh cuốn nhà chị Loan đã chạy. Cộng tủ đông, hai máy lạnh, bình nóng lạnh, nhà chị dùng cỡ 1.000 số điện một tháng. Đọc tin giá điện giảm 2%, chồng chị mừng; đọc tiếp bảng tính thì khựng lại: nhà 1.000 số trả thêm <b>37.300 đồng</b>."
+],
+[
+"p",
+"Nhà Loan là ví dụ giả định như trong video; số liệu có nguồn và chưa gồm VAT. Đọc xong, anh chị biết biểu giá 5 bậc tính thế nào, vì sao giảm bình quân mà có nhà vẫn tăng, và \"bù chéo\" trong luật mới là gì."
+],
+[
+"h2",
+"Biểu giá điện sinh hoạt 5 bậc mới là bao nhiêu?"
+],
+[
+"p",
+"Từ 1/11/2026, giá bán lẻ điện bình quân là 2.159,9 đồng/kWh (Quyết định 1305/QĐ-EVN), biểu sinh hoạt đổi từ 6 bậc xuống 5 bậc (Tiền Phong 4/11/2026). Cột cuối em tự so với giá bình quân:"
+],
+[
+"table",
+[
+[
+"Bậc (số/tháng)",
+"Giá (đ/kWh)",
+"So bình quân"
+],
+[
+"1: 0–100",
+"1.901",
+"−12%"
+],
+[
+"2: 101–200",
+"2.289",
+"+6%"
+],
+[
+"3: 201–400",
+"2.894",
+"+34%"
+],
+[
+"4: 401–700",
+"3.456",
+"+60%"
+],
+[
+"5: từ 701",
+"3.844",
+"+78%"
+]
+]
+],
+[
+"p",
+"Một số điện là một kWh, đơn vị ghi trên công tơ. Bậc rẻ nhất nay rộng tới 100 số đầu. Bậc đắt nhất cũ là 3.460 đồng cho số trên 400; bậc 5 mới đắt hơn nhưng chỉ tính cho số vượt 700."
+],
+[
+"h2",
+"Vì sao giá giảm mà hóa đơn nhà dùng nhiều lại tăng?"
+],
+[
+"p",
+"Vì \"giảm 2%\" là giảm giá bình quân cả hệ thống, còn hóa đơn nhà mình tính theo bậc thang. Bảng tính báo đăng (VTC News qua CafeF 5/11/2026, chưa VAT), em tính lại từng bậc thấy khớp:"
+],
+[
+"table",
+[
+[
+"Số điện<br>/tháng",
+"Trước → sau<br>1/11 (đồng)",
+"Chênh"
+],
+[
+"100 kWh",
+"201.700<br>→ 190.100",
+"−11.600"
+],
+[
+"1.000 kWh",
+"3.150.500<br>→ 3.187.800",
+"+37.300"
+],
+[
+"2.000 kWh",
+"6.610.500<br>→ 7.031.800",
+"+421.300"
+]
+]
+],
+[
+"p",
+"Theo EVN, tính cả đợt giảm, khoảng <b>98,23%</b> số hộ, những nhà dùng đến 900 kWh/tháng, được giảm tiền điện (VTV qua CafeF 4/11/2026). Em tính điểm hòa giữa biểu cũ và mới rơi vào khoảng 903 số, khớp với mốc 900 của EVN."
+],
+[
+"p",
+"Nhà Loan nằm trong nhóm rất nhỏ dùng nhiều hơn thế: 300 số cuối rơi vào bậc 5, phần giảm ở các bậc dưới không bù nổi."
+],
+[
+"h2",
+"Mức giảm 2% kéo dài đến khi nào?"
+],
+[
+"p",
+"Đến hết 31/3/2027, khoảng 44 đồng/kWh (Nhân Dân 1/11/2026). Sau đó giá thế nào, đến nay em chưa thấy văn bản công bố. Các lần điều chỉnh gần đây:"
+],
+[
+"table",
+[
+[
+"Ngày",
+"Giá bình quân"
+],
+[
+"4/5/2023",
+"+3%"
+],
+[
+"9/11/2023",
+"+4,5%"
+],
+[
+"11/10/2024",
+"+4,8%"
+],
+[
+"10/5/2025",
+"+4,8%"
+],
+[
+"1/11/2026",
+"−2%"
+]
+]
+],
+[
+"p",
+"Bốn lần tăng nhân dồn khoảng <b>18%</b>, em tự tính. Giá bình quân sau giảm vẫn cao hơn mức trước đợt tăng 10/5/2025 khoảng 2,7% (2.159,9 so với 2.103,1 đồng)."
+],
+[
+"p",
+"Đây là lần đầu sau 20 năm giá bình quân giảm, không tính 5 đợt giảm tiền điện mùa COVID-19, tổng gần 17.000 tỷ đồng (VnEconomy 1/11/2026)."
+],
+[
+"h2",
+"Bù chéo giá điện là gì?"
+],
+[
+"p",
+"Là nhóm này trả thấp hơn giá bình quân, phần chênh do nhóm khác trả cao hơn gánh. Giống đám giỗ góp tiền: ai cũng ăn như nhau, nhà khá góp nhiều, nhà khó góp ít."
+],
+[
+"ul",
+[
+"Hộ dùng 100 số: cả hóa đơn khoảng 190.100 đồng, toàn bộ ở bậc 1, thấp hơn bình quân khoảng 12%.",
+"300 số cuối nhà Loan: giá bậc 5, cao hơn bình quân khoảng 78%.",
+"Tiệm nhỏ, cửa hàng (giá kinh doanh, điện áp dưới 1 kV), giờ bình thường: 3.089 đồng/kWh, cao hơn bình quân khoảng 43% (SGGP 5/11/2026)."
+]
+],
+[
+"p",
+"Luật Điện lực sửa đổi thông qua 21/11/2026, hiệu lực 1/6/2027, xóa từng bước bù chéo giữa các nhóm khách hàng chưa tham gia thị trường bán lẻ cạnh tranh, theo lộ trình Bộ Công Thương trình Thủ tướng."
+],
+[
+"p",
+"Mục tiêu này đã có từ Luật Điện lực 2024. Biểu bậc sinh hoạt có đổi theo hay không, đến nay chưa có văn bản nào nói; giá điện theo giờ cho hộ gia đình cũng còn chờ lộ trình."
+],
+[
+"h2",
+"Nhà dùng nhiều điện làm gì cho đỡ tiền?"
+],
+[
+"p",
+"Bớt ở những số đắt nhất: mỗi số bớt được ở bậc 5 đỡ 3.844 đồng, khoảng gấp đôi một số ở bậc 1. Nhà Loan làm ba việc:"
+],
+[
+"ol",
+[
+"Ghi số công tơ mỗi tuần, biết cuối tháng đang ở bậc nào.",
+"Vệ sinh máy lạnh, thay gioăng tủ đông bị hở, đặt máy lạnh ở mức vừa phải.",
+"Ghi hai mốc lên lịch: 31/3/2027 hết đợt giảm, 1/6/2027 luật mới có hiệu lực."
+]
+],
+[
+"h2",
+"Phép thử 5 phút với hóa đơn tháng gần nhất"
+],
+[
+"p",
+"Xem số điện tiêu thụ trên hóa đơn:"
+],
+[
+"table",
+[
+[
+"Kết quả",
+"Nghĩa là"
+],
+[
+"A. Dưới 100 số",
+"Gọn trong bậc<br>rẻ nhất"
+],
+[
+"B. Từ 100 đến 900 số",
+"Theo EVN, đợt này<br>tiền điện giảm"
+],
+[
+"C. Trên 900 số",
+"Có thể tăng<br>như nhà Loan"
+]
+]
+],
+[
+"p",
+"Mốc 100 số là hết bậc 1; mốc 900 số theo số liệu EVN. Giá điện tác động tới doanh nghiệp ngành điện thế nào, xem <a href=\"/f0/gia-dien-va-co-phieu-dien.html\">giá điện và cổ phiếu điện</a>."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Đọc \"giảm 2%\" thành hóa đơn mình giảm 2%:</b> đó là giá bình quân cả hệ thống.",
+"<b>So hóa đơn hai tháng mà quên số điện khác nhau:</b> tháng nóng dùng nhiều hơn, rơi lên bậc cao hơn.",
+"<b>Nghĩ luật xóa bù chéo áp dụng ngay:</b> hiệu lực 1/6/2027, lộ trình chưa công bố."
+]
+],
+[
+"h2",
+"Checklist tiền điện"
+],
+[
+"ol",
+[
+"Ghi số kWh trên 3 hóa đơn gần nhất.",
+"Đánh dấu tháng nào vượt 700 số (bậc 5).",
+"Soát thiết bị chạy cả ngày: tủ đông, máy lạnh, bình nóng lạnh.",
+"Theo dõi giá điện sau 31/3/2027.",
+"Theo dõi lộ trình xóa bù chéo và giá điện theo giờ."
+]
+],
+[
+"p",
+"Giá điện và tin vĩ mô cập nhật mỗi ngày ở <a href=\"/\">trang chủ</a>. Muốn tính hóa đơn điện nhà mình theo bậc, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Tiền Phong 31/10, 4/11/2026; Nhân Dân 1/11/2026; VietnamPlus 31/10/2026 (Quyết định 1305/QĐ-EVN); CafeF 4/11/2026 (VTV, EVN), 5/11/2026 (VTC News); SGGP 5/11/2026; Bộ Công Thương, Báo Đấu thầu 21/11/2026; VnEconomy 30/11/2024, 1/11/2026; Người Quan Sát 22/11/2026; Tin nhanh chứng khoán 9/11/2023; Bộ Công Thương 14/10/2024; Tuổi Trẻ 9/5/2025. Nhà Loan là giả định; hóa đơn từng bậc em tự tính lại.</small>"
+]
+],
+"date": "2026-12-05"
+},
+{
+"slug": "du-an-ao-suat-noi-bo-dat-coc",
+"kw": "suất nội bộ dự án ảo",
+"grp": 7,
+"title": "Suất nội bộ, dự án ảo: tiền giữ chỗ nhà chưa xây nằm ở đâu?",
+"desc": "Vụ Alibaba: tòa buộc bồi thường 2.445 tỷ, đến 2/2026 mới trả hơn 812 tỷ (≈33%). Luật cọc tối đa 5%, bảo lãnh ngân hàng, 3 tờ giấy cần soi trước khi nộp.",
+"faq": [
+[
+"Mua nhà hình thành trong tương lai được đặt cọc tối đa bao nhiêu?",
+"Theo Luật Kinh doanh bất động sản 2023 (hiệu lực 1/8/2024), chủ đầu tư chỉ được thu tiền đặt cọc không quá 5% giá bán, và chỉ khi nhà đã đủ điều kiện đưa vào kinh doanh. Luật sửa đổi hiệu lực 1/7/2027 cấm thu tiền dưới bất kỳ hình thức nào trước khi đủ điều kiện."
+],
+[
+"Bảo lãnh ngân hàng khi mua nhà chưa xây là gì?",
+"Theo Điều 26 Luật KDBĐS 2023, ngân hàng cam kết hoàn trả tiền người mua đã thanh toán nếu chủ đầu tư không bàn giao nhà. Người mua chỉ mất lớp bảo vệ này khi tự thỏa thuận bằng văn bản không cần bảo lãnh."
+],
+[
+"Vụ Địa ốc Alibaba đã trả lại người mua được bao nhiêu?",
+"Theo Cục THADS TP.HCM, tòa buộc bồi thường hơn 2.445 tỷ đồng cho 4.548 người; đến 10/2/2026 đã chi trả hơn 812 tỷ, khoảng 33% (em tự chia)."
+]
+],
+"rel": [
+"dau-gia-dat-tien-dat-truoc-bo-coc",
+"vay-mua-dat-nen-rui-ro",
+"thue-dat-bo-hoang-0-2-phan-tram",
+"giau-nha-dat-thieu-tien-mat",
+"tinh-tien-tra-gop-vay-mua-nha",
+"quy-du-phong-truoc-khi-dau-tu"
+],
+"body": [
+[
+"p",
+"Tháng 3, vợ chồng anh Toàn, công nhân khu công nghiệp, rút sổ tiết kiệm đóng <b>300 triệu</b> giữ một \"suất nội bộ\" căn hộ 1,5 tỷ chưa xây. Người quen bảo: giá gốc chủ đầu tư, không cần bảo lãnh cho đỡ thủ tục. Tháng 12, đọc báo về dự án ảo, anh lặng đi."
+],
+[
+"p",
+"Nhà Toàn và dự án trong truyện là giả định như trong video; các vụ án và luật là thật. Đọc xong, anh chị biết tiền giữ chỗ thực ra nằm ở đâu, luật giới hạn tiền cọc thế nào, và ba tờ giấy cần soi trước khi đóng đồng nào."
+],
+[
+"h2",
+"Vụ Alibaba trả lại được bao nhiêu tiền?"
+],
+[
+"p",
+"Khoảng một phần ba sau hơn 3 năm. Theo Cục Thi hành án dân sự TP.HCM (Người Quan Sát 10/2/2026):"
+],
+[
+"table",
+[
+[
+"Vụ Địa ốc Alibaba",
+"Số"
+],
+[
+"Người bị hại",
+"4.548"
+],
+[
+"Tòa buộc bồi thường",
+"hơn 2.445 tỷ"
+],
+[
+"Đã chi trả<br>đến 10/2/2026",
+"hơn 812 tỷ<br>(≈33%)"
+],
+[
+"Chưa về",
+"≈1.633 tỷ"
+]
+]
+],
+[
+"p",
+"Nhóm này lập 22 công ty, mua đất nông nghiệp rồi tự vẽ 58 dự án; tháng 12/2022 người đứng đầu nhận án chung thân. Có bản án rồi mà tiền vẫn về nhỏ giọt, vì tiền đã đi qua nhiều lớp công ty."
+],
+[
+"h2",
+"Dự án ảo bây giờ còn không?"
+],
+[
+"p",
+"Còn. Sài Gòn Giải Phóng ngày 3/12/2026 kể hai vụ mới:"
+],
+[
+"ul",
+[
+"Bà Rịa – Vũng Tàu cũ: 2 doanh nghiệp ký cam kết chuyển nhượng với 423 khách khi pháp lý chưa xong; chủ đầu tư bị phạt 500 triệu, người mua chưa có đất, chưa lấy lại tiền.",
+"Bến Cát: 455 hợp đồng ở 7 dự án chưa được cấp phép; hơn 162 tỷ của 384 khách bị chiếm đoạt, chia đều khoảng <b>422 triệu</b> một người."
+]
+],
+[
+"p",
+"Tiền phạt nộp vào ngân sách, không về túi người mua. Dự án đủ giấy tờ thì người mua xếp hàng chờ sổ hồng; dự án không giấy tờ thì xếp hàng chờ thi hành án, tức chờ cơ quan nhà nước thu tài sản rồi chia lại."
+],
+[
+"h2",
+"Luật cho thu tiền cọc nhà chưa xây bao nhiêu?"
+],
+[
+"p",
+"Tối đa 5% giá bán, và chỉ khi nhà đã đủ điều kiện đưa vào kinh doanh (Điều 23 Luật Kinh doanh bất động sản 2023, hiệu lực 1/8/2024). So với khoản nhà Toàn đã đóng:"
+],
+[
+"table",
+[
+[
+"Căn 1,5 tỷ (giả định)",
+"Số tiền"
+],
+[
+"Cọc tối đa 5%",
+"75 triệu"
+],
+[
+"Nhà Toàn đã đóng (20%)",
+"300 triệu<br>= 4 lần"
+],
+[
+"Để dành 5 triệu/tháng",
+"60 tháng<br>(5 năm)"
+],
+[
+"Rút giữa chừng, phạt 30%",
+"mất 90 triệu"
+]
+]
+],
+[
+"p",
+"Luật sửa đổi vừa thông qua (hiệu lực 1/7/2027) ghi thẳng: chưa đủ điều kiện thì không được thu tiền dưới bất kỳ hình thức nào (SGGP 21/11/2026)."
+],
+[
+"h2",
+"Bảo lãnh ngân hàng nhà ở là gì?"
+],
+[
+"p",
+"Là cam kết ngân hàng hoàn trả tiền người mua đã trả nếu chủ đầu tư không giao nhà (Điều 26 Luật KDBĐS 2023). Người mua chỉ mất lớp bảo vệ này khi tự ký văn bản không cần bảo lãnh."
+],
+[
+"p",
+"Câu \"không cần bảo lãnh cho đỡ thủ tục\" vì vậy là dấu hiệu đầu tiên. Bảo lãnh chỉ có với nhà đã đủ điều kiện bán; bảy tháng đầu 2026, TP.HCM xác nhận 37 dự án, 21.165 căn (Tiền Phong 26/7/2026)."
+],
+[
+"h2",
+"Ba tờ giấy cần soi trước khi đóng tiền"
+],
+[
+"p",
+"Văn bản đủ điều kiện bán, thư bảo lãnh, và tên trên biên nhận. Cục An ninh kinh tế (Bộ Công an) lưu ý hợp đồng \"góp vốn\", \"đặt cọc\" là giao dịch dân sự nên rất khó xử lý (Diễn đàn Doanh nghiệp 2/10/2026)."
+],
+[
+"ol",
+[
+"<b>Văn bản Sở Xây dựng</b> xác nhận nhà đủ điều kiện bán. Từ 18/9/2026, danh sách tra được tới từng mã căn (Quyết định 1649/QĐ-BXD).",
+"<b>Thư bảo lãnh</b> của ngân hàng theo Điều 26.",
+"<b>Con dấu trên biên nhận</b> phải đúng tên chủ đầu tư; hợp đồng phải là hợp đồng mua bán, không phải \"hợp tác đầu tư\", \"giữ suất\"."
+]
+],
+[
+"p",
+"Nhà Toàn soi lại: hợp đồng mang tên \"hợp tác đầu tư\", con dấu của một công ty khác chủ đầu tư, dự án không có trong danh sách. Ba trăm triệu không nằm trong căn hộ nào."
+],
+[
+"h2",
+"Lỡ đóng tiền rồi thì làm gì?"
+],
+[
+"p",
+"Dừng đóng thêm, giữ chứng từ và đòi lại bằng văn bản. Ba con đường nhà Toàn cân nhắc:"
+],
+[
+"ol",
+[
+"Đóng tiếp đợt 2, chờ mở bán: tiền càng nằm sâu hơn.",
+"Dừng đóng, gửi văn bản yêu cầu hoàn tiền kèm hợp đồng, biên nhận, tin nhắn.",
+"Không được trả theo hẹn: làm đơn tố giác gửi cơ quan công an."
+]
+],
+[
+"p",
+"Hai vợ chồng chọn đường thứ hai; đến tối Chủ nhật vẫn chưa ai trả lời. Không ai hứa trước được kết quả, nhưng từ hôm ấy nhà Toàn không đóng thêm đồng nào vào tờ giấy không có ngân hàng đứng sau."
+],
+[
+"h2",
+"Phép thử 5 phút với căn nhà đang đóng tiền"
+],
+[
+"p",
+"Lấy hợp đồng căn nhà chưa xây đang đóng tiền, soi ba tờ giấy ở trên:"
+],
+[
+"table",
+[
+[
+"Kết quả",
+"Nghĩa là"
+],
+[
+"A. Đủ cả ba",
+"Có lớp bảo vệ"
+],
+[
+"B. Dự án đủ điều kiện,<br>thiếu 1 trong 2 giấy kia",
+"Hỏi bổ sung trước<br>khi đóng tiếp"
+],
+[
+"C. Chưa có văn bản đủ<br>điều kiện mà đã đóng tiền",
+"Giống nhà Toàn"
+]
+]
+],
+[
+"p",
+"Mốc em tự đặt để soi. Tiền đặt trước khi đấu giá đất là chuyện khác, có luật riêng: xem <a href=\"/f0/dau-gia-dat-tien-dat-truoc-bo-coc.html\">đấu giá đất và bỏ cọc</a>."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>\"Suất nội bộ, giá gốc\":</b> nhà chưa đủ điều kiện bán thì không có suất nào hợp lệ.",
+"<b>Đổi tên giấy để né luật:</b> \"hợp tác đầu tư\", \"giữ suất\" không phải hợp đồng mua bán.",
+"<b>Tin vì có dấu đỏ:</b> dấu đỏ của công ty nào mới quan trọng."
+]
+],
+[
+"h2",
+"Checklist trước khi đóng tiền nhà chưa xây"
+],
+[
+"ol",
+[
+"Tra dự án, mã căn trong danh sách đủ điều kiện bán của Sở Xây dựng.",
+"Đòi thư bảo lãnh ngân hàng trước khi trả tiền.",
+"Đối chiếu tên trên hợp đồng, biên nhận với chủ đầu tư.",
+"Không đóng quá 5% khi chưa ký hợp đồng mua bán.",
+"Giữ đủ chứng từ, tin nhắn, sao kê."
+]
+],
+[
+"p",
+"Tin nhà đất và vĩ mô cập nhật mỗi ngày ở <a href=\"/\">trang chủ</a>. Chưa chắc giấy tờ căn nhà đang đóng tiền, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Sài Gòn Giải Phóng 21/11, 2/12, 3/12/2026; Người Quan Sát 10/2/2026 (Cục THADS TP.HCM), 8/10/2026; Báo Pháp Luật TP.HCM 2/8/2024; Diễn đàn Doanh nghiệp 25/7/2024, 2/10/2026; Tạp chí Ngân hàng 23/12/2024; Tiền Phong 26/7/2026; VietnamFinance 24/9/2026. Nhà Toàn và dự án trong truyện là giả định; phép chia em tự tính.</small>"
+]
+],
+"date": "2026-12-05"
+},
+{
+"slug": "xuat-khau-det-may-2026-luong-cong-nhan",
+"kw": "xuất khẩu dệt may 2026",
+"grp": 8,
+"title": "Dệt may xuất 48 tỷ USD năm 2026: thợ may còn lại bao nhiêu?",
+"desc": "Xuất khẩu dệt may 2026 ước 48 tỷ USD, nhập nguyên phụ liệu 26,6 tỷ. Phần ở lại trong nước, phiếu lương thợ may, vì sao đơn nhiều mà bớt tăng ca, và phép thử.",
+"faq": [
+[
+"Xuất khẩu dệt may 2026 bao nhiêu?",
+"VITAS ước 48 tỷ USD (10 tháng 39,84 tỷ), nhập nguyên phụ liệu khoảng 26,6 tỷ USD, xuất siêu khoảng 21,4 tỷ USD; hàng may mặc Việt Nam đứng số 1 tại Mỹ với thị phần 22,6% (Thời báo Tài chính Việt Nam 30/11/2026)."
+],
+[
+"Lương công nhân may bình quân bao nhiêu?",
+"Theo một bài trên trang VCCI (8/7/2026), lương bình quân ngành dệt may năm 2025 khoảng 11,7 triệu đồng/tháng. Lương tối thiểu vùng I từ 1/1/2026 là 5,31 triệu đồng/tháng."
+],
+[
+"Vì sao đơn hàng tăng mà công nhân bớt tăng ca?",
+"Vì khách chia đơn nhỏ, giao gấp, giá trị mỗi đơn thấp: có doanh nghiệp số đơn 6 tháng đầu 2026 tăng hơn 20% nhưng doanh thu đơn hoàn thành gần như đi ngang (VietnamPlus 1/8/2026). Khi đơn xuống, xưởng thường cắt tăng ca trước."
+]
+],
+"rel": [
+"co-phieu-det-may",
+"quy-du-phong-truoc-khi-dau-tu",
+"nhap-khau-tu-trung-quoc-2026",
+"xuat-khau-dien-tu-2026-bong-bong-ai",
+"luong-thuc-te-la-gi",
+"thue-doi-ung-la-gi"
+],
+"body": [
+[
+"p",
+"Mười giờ tối, chị Hạnh vừa tan ca thì đọc tin: dệt may Việt Nam năm nay ước xuất khẩu <b>48 tỷ USD</b>. Cùng lúc, nhóm Zalo tổ chuyền báo: từ tháng 12, tổ mình bớt tăng ca. Chồng chị cười hỏi: bán áo giỏi thế, sao lại bớt giờ làm?"
+],
+[
+"p",
+"Hạnh là nhân vật giả định như trong video, số liệu có nguồn. Đọc xong, anh chị biết phần nào trong 48 tỷ USD ở lại Việt Nam, vì sao đơn nhiều mà tiền không nhiều, và phép thử cho nhà có người làm hàng xuất khẩu."
+],
+[
+"h2",
+"Xuất khẩu dệt may 2026 bao nhiêu?"
+],
+[
+"p",
+"Ước 48 tỷ USD, nhưng phải nhập khoảng 26,6 tỷ USD vải, sợi, bông và phụ liệu như cúc áo, khóa kéo, chỉ may (Hiệp hội Dệt may Việt Nam – VITAS, họp báo 30/11/2026):"
+],
+[
+"table",
+[
+[
+"Dệt may 2026 (ước)",
+"Số"
+],
+[
+"Xuất khẩu",
+"48 tỷ USD"
+],
+[
+"Nhập nguyên phụ liệu",
+"26,6 tỷ USD"
+],
+[
+"Xuất siêu",
+"≈21,4 tỷ USD"
+],
+[
+"Nhập ÷ xuất (em tính)",
+"≈55,4%"
+],
+[
+"Tỷ lệ giá trị gia tăng<br>(VITAS)",
+"≈50,5%"
+]
+]
+],
+[
+"p",
+"Gộp cả ngành, cứ 10 đô xuất khẩu phải nhập hơn 5,5 đô nguyên phụ liệu. VITAS tính theo cách khác: khoảng một nửa giá trị vẫn tạo ra trong nước (tỷ lệ giá trị gia tăng). Xuất siêu, tức bán ra nhiều hơn mua vào, cũng chưa phải tiền ở lại hết, vì lợi nhuận doanh nghiệp vốn nước ngoài có thể chuyển ra."
+],
+[
+"h2",
+"Chia cho người thợ thì được bao nhiêu?"
+],
+[
+"p",
+"Phép chia đều cho ra khoảng 13,9 triệu/người/tháng, nhưng đó không phải lương. Em lấy 21,4 tỷ USD chia cho hơn 3,3 triệu lao động, đổi theo tỷ giá trung tâm 25.685 đồng/USD:"
+],
+[
+"table",
+[
+[
+"So sánh",
+"Mỗi tháng"
+],
+[
+"Xuất siêu chia đều<br>(để hình dung)",
+"≈13,9 triệu"
+],
+[
+"Lương BQ ngành 2025<br>(VCCI)",
+"≈11,7 triệu"
+],
+[
+"Lương tối thiểu<br>vùng I 2026",
+"5,31 triệu"
+],
+[
+"Phiếu lương giả định<br>của Hạnh",
+"10,5 triệu"
+]
+]
+],
+[
+"p",
+"Từ phần chia đều còn phải trả điện, thuê xưởng, máy móc, lãi vay, vận chuyển, lợi nhuận. Các số đo khác nhau, em đặt cạnh chỉ để hình dung, đừng trừ cái này cho cái kia."
+],
+[
+"h2",
+"Phiếu lương thợ may gồm những gì?"
+],
+[
+"p",
+"Lương cơ bản, tiền sản phẩm và tăng ca; hai phần sau đi theo giờ máy chạy. Phiếu tháng 11 giả định của Hạnh:"
+],
+[
+"table",
+[
+[
+"Khoản",
+"Số tiền"
+],
+[
+"Lương cơ bản",
+"5,8 triệu"
+],
+[
+"Tiền sản phẩm<br>(vượt định mức)",
+"2,2 triệu"
+],
+[
+"Tăng ca",
+"2,5 triệu"
+],
+[
+"Tổng",
+"10,5 triệu"
+]
+]
+],
+[
+"p",
+"Gần một nửa phiếu lương, khoảng <b>45%</b>, là sản phẩm và tăng ca. Định mức là số sản phẩm xưởng giao mỗi ngày, may vượt thì được trả thêm. Thu nhập của Hạnh đi theo số giờ máy chạy, không theo con số xuất khẩu cả nước."
+],
+[
+"h2",
+"Vì sao đơn hàng nhiều mà tiền không nhiều?"
+],
+[
+"p",
+"Vì khách chia đơn nhỏ, giao gấp, mỗi mã vài nghìn chiếc. Giữa năm, có doanh nghiệp số đơn hàng 6 tháng đầu tăng hơn 20% nhưng doanh thu đơn hoàn thành gần như đi ngang (VietnamPlus 1/8/2026)."
+],
+[
+"ul",
+[
+"Hàng may mặc Việt Nam đứng số 1 tại Mỹ, thị phần 22,6%, gần gấp đôi Trung Quốc 11,9%.",
+"Ở EU, Việt Nam từ vị trí thứ 6 lên thứ 4.",
+"Bangladesh tăng 36% lương tối thiểu ngành may, bậc thấp nhất 17.000 taka (136 USD)/tháng từ 1/12/2026."
+]
+],
+[
+"p",
+"Mục tiêu năm sau phụ thuộc nhiều vào kết quả đàm phán thuế quan với Mỹ (Việt Báo 30/11/2026). Doanh nghiệp dệt may niêm yết đọc thế nào, có bài <a href=\"/f0/co-phieu-det-may.html\">cổ phiếu dệt may</a>."
+],
+[
+"h2",
+"Năm 2023 ngành may đã trải qua gì?"
+],
+[
+"p",
+"Đơn hàng giảm, xuất khẩu giảm, và người lao động chịu trước. So với năm nay:"
+],
+[
+"table",
+[
+[
+"Điểm",
+"2023",
+"2026"
+],
+[
+"Xuất khẩu<br>dệt may",
+"40,3 tỷ USD<br>(−9,2%)",
+"ước 48 tỷ USD"
+],
+[
+"Lương tối thiểu<br>may Bangladesh",
+"113 USD",
+"136 USD"
+],
+[
+"Ẩn số lớn",
+"đơn hàng giảm",
+"thuế quan Mỹ"
+]
+]
+],
+[
+"p",
+"Riêng quý II/2023, lao động dệt may giảm 142.500 người so với quý trước vì đơn hàng giảm (Tổng cục Thống kê). Đơn xuống thì xưởng cắt tăng ca trước, rồi mới tới người. Năm nay ước cao hơn năm ấy gần <b>8 tỷ USD</b>."
+],
+[
+"h2",
+"Nhà có người làm hàng xuất khẩu chuẩn bị gì?"
+],
+[
+"p",
+"Chi tiêu theo phần lương chắc chắn, coi tăng ca là khoản thêm. Kế hoạch nhà Hạnh:"
+],
+[
+"ol",
+[
+"Ngân sách tháng tính theo lương cơ bản và tiền sản phẩm của Hạnh cộng tiền công của chồng.",
+"Tháng nào có tăng ca thì bỏ hết vào quỹ dự phòng, đến khi đủ 3 tháng chi tiêu.",
+"Hỏi công đoàn, tổ trưởng về lớp học thêm những khâu khó, để tay nghề không gắn với một mã hàng."
+]
+],
+[
+"p",
+"Quỹ dự phòng là khoản chỉ dùng khi mất thu nhập; cách tính có ở bài <a href=\"/f0/quy-du-phong-truoc-khi-dau-tu.html\">quỹ dự phòng bao nhiêu tháng là đủ</a>."
+],
+[
+"h2",
+"Phép thử 5 phút cho nhà làm hàng xuất khẩu"
+],
+[
+"p",
+"Lấy phiếu lương 3 tháng gần nhất, gạch hết dòng tăng ca, so phần còn lại với chi tiêu một tháng của cả nhà:"
+],
+[
+"table",
+[
+[
+"Kết quả",
+"Nghĩa là"
+],
+[
+"A. Vẫn đủ chi,<br>đã có quỹ dự phòng",
+"Vững"
+],
+[
+"B. Không đủ, nhưng quỹ<br>chống được 3 tháng",
+"Có đệm"
+],
+[
+"C. Không đủ,<br>chưa có quỹ",
+"Cần đệm sớm"
+]
+]
+],
+[
+"p",
+"Mốc em tự đặt để soi, anh chị điều chỉnh theo nhà mình."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Lấy 48 tỷ USD làm thước đo thu nhập nhà mình:</b> đó là doanh số cả ngành.",
+"<b>Coi phép chia 13,9 triệu là lương:</b> còn điện, xưởng, máy, lãi vay, lợi nhuận.",
+"<b>Chi tiêu theo tháng có tăng ca nhiều nhất:</b> tháng ít tăng ca sẽ hụt."
+]
+],
+[
+"h2",
+"Checklist theo dõi"
+],
+[
+"ol",
+[
+"Kết quả đàm phán thuế quan Việt Nam – Mỹ.",
+"Số xuất khẩu dệt may cả năm chính thức của hải quan.",
+"Lịch đơn hàng tháng Giêng ở chính xưởng mình.",
+"Tách tăng ca khỏi ngân sách chi tiêu mỗi tháng."
+]
+],
+[
+"p",
+"Tin xuất khẩu và vĩ mô cập nhật mỗi ngày ở <a href=\"/\">trang chủ</a>. Muốn tính quỹ dự phòng cho nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Thời báo Tài chính Việt Nam 30/11/2026 (VITAS); Báo Đầu tư 1/12/2026; Việt Báo 30/11/2026; Mekong ASEAN 30/11/2026; VietnamPlus 1/8/2026; VCCI 8/7/2026; Tạp chí Công Thương (Nghị định 293/2025/NĐ-CP); Đại biểu Nhân dân 26/11/2026; Thị trường Tài chính Tiền tệ 1/12/2026; Nhân Dân 23/11/2023; Báo Đầu tư 30/6/2023; Dawn 8/11/2023. Nhà Hạnh là giả định; phép chia em tự tính.</small>"
+]
+],
+"date": "2026-12-05"
 }
 ]
