@@ -2749,7 +2749,7 @@ function safeSpawn(dp){const foes=ents.filter(x=>x.team==='enemy'&&!x.dead);cons
  cand.sort((p,q)=>Math.hypot(p[0]-dp.x,p[1]-dp.z)-Math.hypot(q[0]-dp.x,q[1]-dp.z));for(const c of cand)if(safe(c[0],c[1]))return c;
  const fixed=[[0,14,'quảng trường'],[-58,-38,'chi nhánh tông môn'],[58,-38,'chi nhánh tông môn'],[-58,38,'chi nhánh tông môn'],[58,38,'chi nhánh tông môn'],[0,77,'chi nhánh tông môn']];
  fixed.sort((p,q)=>Math.hypot(p[0]-dp.x,p[1]-dp.z)-Math.hypot(q[0]-dp.x,q[1]-dp.z));return fixed.find(f=>safe(f[0],f[1]))||fixed[0]}
-function collide(p,r){for(const c of colliders){if(p.y>=c[4]-.1)continue;if(p.x>c[0]-r&&p.x<c[1]+r&&p.z>c[2]-r&&p.z<c[3]+r){const dl=p.x-(c[0]-r),dr=c[1]+r-p.x,dn=p.z-(c[2]-r),ds=c[3]+r-p.z,m=Math.min(dl,dr,dn,ds);if(m===dl)p.x=c[0]-r;else if(m===dr)p.x=c[1]+r;else if(m===dn)p.z=c[2]-r;else p.z=c[3]+r}}}
+window.__cols=()=>colliders;function collide(p,r){for(const c of colliders){if(p.y>=c[4]-.1)continue;if(p.x>c[0]-r&&p.x<c[1]+r&&p.z>c[2]-r&&p.z<c[3]+r){const dl=p.x-(c[0]-r),dr=c[1]+r-p.x,dn=p.z-(c[2]-r),ds=c[3]+r-p.z,m=Math.min(dl,dr,dn,ds);if(m===dl)p.x=c[0]-r;else if(m===dr)p.x=c[1]+r;else if(m===dn)p.z=c[2]-r;else p.z=c[3]+r}}}
 const fovFit=()=>{camera.fov=innerWidth<innerHeight?60:45};fovFit();
 addEventListener('resize',()=>{fovFit();camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);composer.setSize(innerWidth,innerHeight);bloom.setSize(innerWidth/2,innerHeight/2)});
 const clock=new T.Clock();let first=true;
