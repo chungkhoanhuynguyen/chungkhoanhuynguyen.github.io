@@ -167,7 +167,7 @@ var TKACCT = (function () {
   setInterval(function () { save(false); }, 30000);
   addEventListener('pagehide', function () { save(true); delOnline(); });
   document.addEventListener('visibilitychange', function () { if (document.hidden) save(true); });
-  return { boot: boot, save: save, viErr: viErr, setOnline: setOnline, delOnline: delOnline, queryOnline: queryOnline, sendChat: sendChat, pollChat: pollChat,
+  return { fs: fsReq, boot: boot, save: save, viErr: viErr, setOnline: setOnline, delOnline: delOnline, queryOnline: queryOnline, sendChat: sendChat, pollChat: pollChat,
     get user() { return user; }, get slot() { return slot; }, get online() { return !!(user && slot >= 0 && !denied); }, get denied() { return denied; }, set denied(v) { denied = v; },
     switchChar: function () { save(true).then(function () { ss('tkm_slot', null); location.reload(); }); } };
 })();
