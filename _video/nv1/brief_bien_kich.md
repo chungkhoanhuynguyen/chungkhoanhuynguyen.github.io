@@ -56,3 +56,12 @@ Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D
 - Bình quân thế giới không gán thành số thật của nhân vật; mốc A/B/C không đặt trùng đúng số vừa tính.
 - Thuế/ưu đãi tạm thời: nêu cả mức khi hết hạn theo luật (vd thuế BVMT về khung NQ 579/2018), không chỉ "như đầu năm".
 - Thẻ/top ghi "Bộ X" thì chỉ ghi điều Bộ X nói; phần mình đối chiếu ghi "em đối chiếu".
+
+## Bổ sung 6/12 06:30 (lỗi người chấm bắt lượt 03:36 – 5 video 13/12)
+- Không chia 2 số khác cách đo để ra "bình quân mỗi vụ/mỗi người" (thiệt hại ƯỚC cả nước ÷ số vụ PHÁT HIỆN). Tỷ lệ tự tính không lên bìa; bìa dùng 2 số thật.
+- Đọc kỹ chữ nhỏ văn bản nước ngoài ("net of existing tariffs" = tính trừ, không cộng dồn; cách tính chưa rõ thì nói chưa rõ). Thuế ngành riêng (Mục 232) có thể thay thế thuế chung – kiểm mặt hàng nhân vật làm.
+- Số 10 tháng và 11 tháng không đặt chung một thẻ. Số quý cũ khi đã có quý mới → dùng quý mới.
+- Mốc lãi suất/giá dùng trong phép tính phải đúng kỳ hạn, đúng nhóm ngân hàng, đúng ngày nhân vật quyết định (giá vàng ngày 4/12, không phải 19/11).
+- Lời giải manh mối không được hiện ra dưới dạng SỐ ở chương đầu (6,6% xuất hiện cảnh 14 làm lộ chi tiết 3).
+- Video/bài mạng hư cấu trong truyện không gắn số lượt xem; tên nền tảng (Zalo…) không đặt ở cảnh lừa đảo/tiêu cực.
+- Gán đúng cơ quan cho từng câu trích (A05 ≠ Hiệp hội An ninh mạng; "Chính phủ" ≠ NHNN); "được cho là" ≠ "phần lớn".
