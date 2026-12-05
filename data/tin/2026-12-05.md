@@ -63,9 +63,6 @@
 - **[4] Vụ tấn công gây thương vong lớn nhất cho lính Mỹ trong cuộc chiến Iran: Lộ nhiều lỗ hổng và mâu thuẫn điều tra** – Tuổi Trẻ Thế giới · 12/4/2026 1:24:0
   Đây là vụ tấn công gây thương vong lớn nhất đối với lực lượng Mỹ trong cuộc chiến với Iran.
   https://tuoitre.vn/vu-tan-cong-gay-thuong-vong-lon-nhat-cho-linh-my-trong-cuoc-chien-iran-lo-nhieu-lo-hong-va-mau-thuan-dieu-tra-100261204123233999.htm
-- **[4] Tin tức thế giới 4-12: Chip Nvidia bị buôn lậu qua Trung Quốc; Đức gửi thêm tên lửa cho Ukraine** – Tuổi Trẻ Thế giới · 12/4/2026 6:27:0
-  CEO Jensen Huang cho rằng máy tính gắn chip Nvidia bị đưa sang Trung Quốc; 500 binh sĩ quốc tế sắp được triển khai tới Gaza.
-  https://tuoitre.vn/tin-tuc-the-gioi-4-12-chip-nvidia-bi-buon-lau-qua-trung-quoc-duc-gui-them-ten-lua-cho-ukraine-10026120406071633.htm
 - **[3] Jensen Huang nói 'không biết, không nhớ' 260 lần khi điều trần trước Hạ viện Mỹ** – VnExpress Thế giới · Sat, 05 Dec 2026
   Hạ viện Mỹ công bố lời khai của Jensen Huang trong phiên điều trần kín, trong đó ông 260 lần trả lời chất vấn bằng câu "không biết" và "không nhớ".
   https://vnexpress.net/jensen-huang-noi-khong-biet-khong-nho-260-lan-khi-dieu-tran-truoc-ha-vien-my-5152604.html
@@ -75,3 +72,6 @@
 - **[3] Jensen Huang lần đầu công khai thừa nhận quan hệ với Alice Huang** – VnExpress Thế giới · Fri, 04 Dec 2026
   CEO Nvidia công khai xác nhận quan hệ tình ái với Alice Huang khi điều trần tại Thượng viện Mỹ, khẳng định không cung cấp thông tin nhạy cảm nào.
   https://vnexpress.net/jensen-huang-lan-dau-cong-khai-thua-nhan-quan-he-voi-alice-huang-5152144.html
+- **[3] Jensen Huang mất 10 tỷ USD sau phiên điều trần** – VnExpress Kinh doanh · Sat, 05 Dec 2026
+  Tài sản của CEO Nvidia giảm 10 tỷ USD chỉ trong một phiên, do cổ phiếu hãng chip lao dốc sau phiên điều trần của Huang.
+  https://vnexpress.net/jensen-huang-mat-10-ty-usd-sau-phien-dieu-tran-5152601.html
