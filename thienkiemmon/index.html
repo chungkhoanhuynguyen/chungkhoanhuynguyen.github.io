@@ -8990,8 +8990,8 @@ try{(function(){
  const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
  async function parse(code){code=code.trim();if(!code)return null;
   if(code.includes('.')){const [p,sg]=code.split('.');try{const key=await crypto.subtle.importKey('jwk',PUB,{name:'ECDSA',namedCurve:'P-256'},false,['verify']);const ok=await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},key,b64u(sg),new TextEncoder().encode(p));if(!ok)return null;return JSON.parse(new TextDecoder().decode(b64u(p)))}catch(e){return null}}
-  const h=hex(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(code.toUpperCase())));return NAMED[h]||null}
- async function redeem(code){const s=S();if(!s)return t('Chưa vào game.','Not in game yet.');const r=await parse(code);if(!r||!r.i)return t('Mã không đúng.','Invalid code.');
+  const h=hex(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(code.toUpperCase())));/* 6/12 anh Huy: mã thử nghiệm (ALPHATEST, CODE1331) chỉ cho bản web alpha, CrazyGames là bản đã mở chính thức */if(window.__ONCG&&NAMED[h])return {cg:1};return NAMED[h]||null}
+ async function redeem(code){const s=S();if(!s)return t('Chưa vào game.','Not in game yet.');const r=await parse(code);if(r&&r.cg)return t('Mã thử nghiệm chỉ dùng ở bản web alpha.','This test code only works on the alpha website version.');if(!r||!r.i)return t('Mã không đúng.','Invalid code.');
   if(r.e&&Date.now()>r.e)return t('Mã đã hết hạn.','Code expired.');s.codes=s.codes||[];if(s.codes.includes(r.i))return t('Nhân vật này đã dùng mã này rồi.','This code was already used on this character.');
   /* 4/12: a = mã chỉ cho 1 tài khoản; u = mã dùng 1 lần trên toàn server (ghi tkm_chat/code_<id>, tạo trùng là bị từ chối) */
   const me=(window.tkAcctId&&tkAcctId())||'';
