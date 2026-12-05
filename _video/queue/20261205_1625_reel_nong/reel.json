@@ -1,0 +1,1653 @@
+[
+ {
+  "key": "SN0512THUONGTET",
+  "tieu_de": "Tin nhắn mời tra cứu thưởng Tết của công ty: bấm vào là mất tài khoản???",
+  "hook": [
+   "TRA THƯỞNG TẾT?",
+   "BẤM LÀ MẤT TIỀN"
+  ],
+  "nhan": "CẢNH BÁO · 4/12/2026",
+  "short_caption": "Ngày 4/12/2026 Công an xã Bình Hiệp (Gia Lai) cảnh báo chiêu \"tra cứu thưởng Tết\": giả phòng nhân sự, kế toán, công đoàn gửi link, dụ nhập mật khẩu, mã OTP, có khi đòi phí kích hoạt thưởng. Nguồn: CafeF 5/12/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "CÔNG TY BÁO THƯỞNG QUA ĐÂU?",
+   "loi": "Thưởng Tết ở công ty anh chị báo qua đâu, A: bảng lương chính thức, hay B: tin nhắn trong nhóm?",
+   "loi_doc": "Thưởng Tết ở công ty anh chị báo qua đâu, A: bảng lương chính thức, hay B: tin nhắn trong nhóm?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CÔNG TY BÁO THƯỞNG QUA ĐÂU?",
+    "dong": [
+     [
+      "A: BẢNG LƯƠNG",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: TIN NHẮN NHÓM",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline_(time_lapse).webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "smartphone text message scam",
+  "canh": [
+   {
+    "chu_to": "TRA CỨU THƯỞNG TẾT?",
+    "loi": "Nhận tin nhắn mời tra cứu thưởng Tết của công ty, anh chị có bấm vào? Khoan, ngày 4/12, Công an xã Bình Hiệp, Gia Lai vừa cảnh báo chiêu này.",
+    "loi_doc": "Nhận tin nhắn mời tra cứu thưởng Tết của công ty, anh chị có bấm vào? Khoan, ngày bốn tháng mười hai, Công an xã Bình Hiệp, Gia Lai vừa cảnh báo chiêu này.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CẢNH BÁO LỪA ĐẢO",
+     "dong": [
+      [
+       "TRA CỨU",
+       84,
+       "trang"
+      ],
+      [
+       "THƯỞNG TẾT?",
+       120,
+       "do"
+      ]
+     ],
+     "nguon": "CafeF 5/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "thưởng Tết"
+    ],
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "TRA CỨU",
+      "THƯỞNG TẾT?"
+     ],
+     "lat": "CHIÊU LỪA CUỐI NĂM",
+     "tu": "Khoan",
+     "phu": "Công an xã Bình Hiệp, Gia Lai · 4/12/2026"
+    }
+   },
+   {
+    "chu_to": "GIẢ NHÂN SỰ, KẾ TOÁN",
+    "loi": "Kẻ gian dò nơi làm việc trên mạng, giả phòng nhân sự, kế toán hay công đoàn, gửi link tra cứu thưởng.",
+    "loi_doc": "Kẻ gian dò nơi làm việc trên mạng, giả phòng nhân sự, kế toán hay công đoàn, gửi link tra cứu thưởng.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "BƯỚC 1: GIẢ NGƯỜI CÔNG TY",
+     "dong": [
+      [
+       "NHÂN SỰ · KẾ TOÁN",
+       70,
+       "trang"
+      ],
+      [
+       "CÔNG ĐOÀN",
+       90,
+       "vang"
+      ]
+     ],
+     "nguon": "CafeF 5/12/2026"
+    },
+    "tu_khoa": [
+     "nhân sự",
+     "công đoàn"
+    ]
+   },
+   {
+    "chu_to": "ĐÒI OTP, ĐÒI PHÍ",
+    "loi": "Trang giả đòi mật khẩu, mã OTP, có khi bắt đóng phí kích hoạt thưởng. Tài khoản bị chiếm lại đi lừa người thân.",
+    "loi_doc": "Trang giả đòi mật khẩu, mã Ô Tê Pê, có khi bắt đóng phí kích hoạt thưởng. Tài khoản bị chiếm lại đi lừa người thân.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "BƯỚC 2: CHIẾM TÀI KHOẢN",
+     "dong": [
+      [
+       "MẬT KHẨU · OTP",
+       80,
+       "do"
+      ],
+      [
+       "PHÍ KÍCH HOẠT THƯỞNG",
+       56,
+       "vang"
+      ]
+     ],
+     "nguon": "CafeF 5/12/2026"
+    },
+    "tu_khoa": [
+     "OTP",
+     "phí"
+    ]
+   },
+   {
+    "chu_to": "CÔNG AN KHUYẾN CÁO",
+    "loi": "Công an khuyến cáo: tuyệt đối không cung cấp mật khẩu, mã OTP, mã xác thực ngân hàng cho bất kỳ cá nhân nào.",
+    "loi_doc": "Công an khuyến cáo: tuyệt đối không cung cấp mật khẩu, mã Ô Tê Pê, mã xác thực ngân hàng cho bất kỳ cá nhân nào.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CÔNG AN KHUYẾN CÁO",
+     "dong": [
+      [
+       "TUYỆT ĐỐI KHÔNG",
+       86,
+       "vang"
+      ],
+      [
+       "CUNG CẤP OTP",
+       70,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 5/12/2026"
+    },
+    "tu_khoa": [
+     "tuyệt đối không"
+    ],
+    "dt": {
+     "loai": "ban_goc",
+     "dong": [
+      [
+       "CÔNG AN XÃ BÌNH HIỆP KHUYẾN CÁO",
+       "dau"
+      ],
+      [
+       "Tuyệt đối không cung cấp mật khẩu,",
+       "dam"
+      ],
+      [
+       "mã OTP, mã xác thực ngân hàng",
+       "dam"
+      ],
+      [
+       "cho bất kỳ cá nhân nào.",
+       "dam"
+      ]
+     ],
+     "to": [
+      [
+       1,
+       "tuyệt đối không"
+      ],
+      [
+       2,
+       "OTP"
+      ]
+     ],
+     "nhan": "BẢN GỐC",
+     "nguon": "CafeF 5/12/2026 dẫn Công an xã Bình Hiệp, Gia Lai"
+    }
+   }
+  ]
+ },
+ {
+  "key": "SN0512THEONLINE",
+  "tieu_de": "Mua hàng online chỉ nhập số thẻ: vì sao ngân hàng khuyên tắt thanh toán trực tuyến???",
+  "hook": [
+   "MUA HÀNG ONLINE",
+   "LỘ LUÔN SỐ THẺ?"
+  ],
+  "nhan": "CẢNH BÁO · 4/12/2026",
+  "short_caption": "Tối 4/12/2026 VPBank gửi email cảnh báo nguy cơ lộ thông tin thẻ từ cuộc tấn công mạng ảnh hưởng hơn 170 website; mã độc có thể lấy số thẻ, ngày hết hạn, mã CVV/CVC. Nguồn: Tuổi Trẻ 5/12/2026, CafeF 4/12/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "THẺ NHÀ MÌNH THẾ NÀO?",
+   "loi": "Thẻ của anh chị đang A: luôn bật thanh toán online, hay B: chỉ bật khi cần?",
+   "loi_doc": "Thẻ của anh chị đang A: luôn bật thanh toán online, hay B: chỉ bật khi cần?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "THẺ NHÀ MÌNH THẾ NÀO?",
+    "dong": [
+     [
+      "A: LUÔN BẬT",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: BẬT KHI CẦN",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline_(time_lapse).webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "credit card online payment",
+  "canh": [
+   {
+    "chu_to": "NHẬP SỐ THẺ",
+    "loi": "Mua hàng online, nhập số thẻ và mã CVV, anh chị có nghĩ mình bị lộ? Khoan, tối 4/12, VPBank vừa gửi email cảnh báo khách hàng.",
+    "loi_doc": "Mua hàng online, nhập số thẻ và mã CVV, anh chị có nghĩ mình bị lộ? Khoan, tối bốn tháng mười hai, VPBank vừa gửi email cảnh báo khách hàng.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CẢNH BÁO THẺ",
+     "dong": [
+      [
+       "NHẬP SỐ THẺ",
+       90,
+       "trang"
+      ],
+      [
+       "LÀ BỊ LỘ?",
+       110,
+       "do"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 5/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "cảnh báo"
+    ],
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "NHẬP SỐ THẺ",
+      "LÀ BỊ LỘ?"
+     ],
+     "lat": "MÃ ĐỘC CÀI SẴN TRÊN WEB",
+     "tu": "Khoan",
+     "phu": "Tuổi Trẻ · 5/12/2026"
+    }
+   },
+   {
+    "chu_to": "HƠN 170 WEBSITE",
+    "loi": "Theo Tuổi Trẻ, một cuộc tấn công mạng ảnh hưởng hơn 170 website, có cả Zoom, HSBC, IKEA. Mã độc có thể lấy số thẻ và mã CVV khi mình nhập.",
+    "loi_doc": "Theo Tuổi Trẻ, một cuộc tấn công mạng ảnh hưởng hơn một trăm bảy mươi website, có cả Zoom, HSBC, IKEA. Mã độc có thể lấy số thẻ và mã CVV khi mình nhập.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "TẤN CÔNG MẠNG",
+     "dong": [
+      [
+       "HƠN 170",
+       120,
+       "do"
+      ],
+      [
+       "WEBSITE BỊ ẢNH HƯỞNG",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 5/12/2026"
+    },
+    "tu_khoa": [
+     "170",
+     "CVV"
+    ]
+   },
+   {
+    "chu_to": "TIN NHẮN GIẢ",
+    "loi": "Ngân hàng khác còn cảnh báo tin nhắn giả đơn hàng lỗi, giả phạt nguội để dụ mình bấm link.",
+    "loi_doc": "Ngân hàng khác còn cảnh báo tin nhắn giả đơn hàng lỗi, giả phạt nguội để dụ mình bấm link.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CHIÊU ĐI KÈM",
+     "dong": [
+      [
+       "ĐƠN HÀNG LỖI",
+       80,
+       "trang"
+      ],
+      [
+       "PHẠT NGUỘI GIẢ",
+       80,
+       "vang"
+      ]
+     ],
+     "nguon": "Tuổi Trẻ 5/12/2026"
+    },
+    "tu_khoa": [
+     "phạt nguội"
+    ]
+   },
+   {
+    "chu_to": "TẮT KHI KHÔNG DÙNG",
+    "loi": "Ngân hàng khuyên: không có nhu cầu thì tắt thanh toán trực tuyến, bật thông báo biến động số dư, nghi lộ thẻ thì gọi khóa ngay.",
+    "loi_doc": "Ngân hàng khuyên: không có nhu cầu thì tắt thanh toán trực tuyến, bật thông báo biến động số dư, nghi lộ thẻ thì gọi khóa ngay.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "NGÂN HÀNG KHUYÊN",
+     "dong": [
+      [
+       "TẮT THANH TOÁN",
+       80,
+       "vang"
+      ],
+      [
+       "KHI KHÔNG DÙNG",
+       70,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 4/12/2026"
+    },
+    "tu_khoa": [
+     "tắt"
+    ],
+    "dt": {
+     "loai": "ban_goc",
+     "dong": [
+      [
+       "VPBANK KHUYẾN CÁO",
+       "dau"
+      ],
+      [
+       "Trong trường hợp không có nhu cầu sử dụng,",
+       "dam"
+      ],
+      [
+       "khách hàng có thể tắt tính năng",
+       "dam"
+      ],
+      [
+       "thanh toán trực tuyến",
+       "dam"
+      ]
+     ],
+     "to": [
+      [
+       2,
+       "tắt"
+      ],
+      [
+       3,
+       "thanh toán trực tuyến"
+      ]
+     ],
+     "nhan": "BẢN GỐC",
+     "nguon": "CafeF 4/12/2026 dẫn VPBank"
+    }
+   }
+  ]
+ },
+ {
+  "key": "SN0512USD",
+  "tieu_de": "Đô la quay đầu giảm mạnh: đổi tiền cho con đi học lúc này đỡ hơn bao nhiêu???",
+  "hook": [
+   "ĐÔ LA QUAY ĐẦU",
+   "ĐỔI LÚC NÀY?"
+  ],
+  "nhan": "ĐỌC BẢNG GIÁ · 5/12/2026",
+  "short_caption": "Sáng 5/12/2026 Vietcombank giảm 220 đồng, bán USD 26.280 đồng; VietinBank giảm 335 đồng. Chỉ số USD giảm còn 104,95 điểm sau báo cáo việc làm Mỹ tháng 11 mất 6.000 việc làm. Nguồn: Thanh Niên 5/12/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ ĐỔI THẾ NÀO?",
+   "loi": "Cần đô cho con đi học, đi du lịch, anh chị A: đổi dần từng đợt, hay B: đổi một lần?",
+   "loi_doc": "Cần đô cho con đi học, đi du lịch, anh chị A: đổi dần từng đợt, hay B: đổi một lần?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ ĐỔI THẾ NÀO?",
+    "dong": [
+     [
+      "A: ĐỔI DẦN",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: ĐỔI MỘT LẦN",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%24100_Note_Unveiling_Video_2010.ogv",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "us dollar banknotes",
+  "canh": [
+   {
+    "chu_to": "ĐÔ LA QUAY ĐẦU",
+    "loi": "Đang định đổi đô cho con đi học, anh chị đã đổi chưa? Khoan, sáng 5/12, giá đô ở ngân hàng quay đầu giảm mạnh.",
+    "loi_doc": "Đang định đổi đô cho con đi học, anh chị đã đổi chưa? Khoan, sáng năm tháng mười hai, giá đô ở ngân hàng quay đầu giảm mạnh.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "VIETCOMBANK BÁN USD · SÁNG 5/12",
+     "dong": [
+      [
+       "26.280 ĐỒNG",
+       104,
+       "vang"
+      ],
+      [
+       "GIẢM 220 ĐỒNG",
+       70,
+       "do"
+      ]
+     ],
+     "nguon": "Thanh Niên 5/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "giảm mạnh"
+    ],
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "ĐỔI ĐÔ",
+      "CHO CON CHƯA?"
+     ],
+     "lat": "GIÁ ĐÔ QUAY ĐẦU GIẢM",
+     "tu": "Khoan",
+     "phu": "Thanh Niên · 5/12/2026"
+    }
+   },
+   {
+    "chu_to": "220 VÀ 335",
+    "loi": "Vietcombank giảm 220 đồng, bán ra 26.280 đồng một đô. VietinBank giảm mạnh hơn, tới 335 đồng.",
+    "loi_doc": "Vietcombank giảm hai trăm hai mươi đồng, bán ra hai mươi sáu nghìn hai trăm tám mươi đồng một đô. VietinBank giảm mạnh hơn, tới ba trăm ba mươi lăm đồng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "MỨC GIẢM GIÁ USD SÁNG 5/12 (ĐỒNG)",
+     "nguon": "Thanh Niên 5/12/2026",
+     "hang": [
+      [
+       "VIETCOMBANK",
+       220
+      ],
+      [
+       "VIETINBANK",
+       335
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 400
+    },
+    "tu_khoa": [
+     "220",
+     "335"
+    ],
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "MỨC GIẢM GIÁ USD · ĐỒNG",
+     "a": [
+      "VIETCOMBANK",
+      220
+     ],
+     "b": [
+      "VIETINBANK",
+      335
+     ],
+     "dv": "",
+     "tu_b": "335",
+     "max": 400,
+     "nguon": "Thanh Niên 5/12/2026"
+    }
+   },
+   {
+    "chu_to": "VÌ SAO GIẢM?",
+    "loi": "Vì sao? Mỹ vừa công bố tháng 11 mất 6 nghìn việc làm, trong khi dự báo tăng 90 nghìn.",
+    "loi_doc": "Vì sao? Mỹ vừa công bố tháng mười một mất sáu nghìn việc làm, trong khi dự báo tăng chín mươi nghìn.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "VIỆC LÀM MỸ THÁNG 11",
+     "dong": [
+      [
+       "MẤT 6.000",
+       104,
+       "do"
+      ],
+      [
+       "DỰ BÁO TĂNG 90.000",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Thanh Niên 5/12/2026"
+    },
+    "tu_khoa": [
+     "6 nghìn",
+     "104,95"
+    ]
+   },
+   {
+    "chu_to": "1.000 ĐÔ ĐỠ 220 NGHÌN",
+    "loi": "Đổi 1.000 đô giờ là 26 triệu 280 nghìn, bớt 220 nghìn so với hôm trước.",
+    "loi_doc": "Đổi một nghìn đô giờ là hai mươi sáu triệu hai trăm tám mươi nghìn, bớt hai trăm hai mươi nghìn so với hôm trước.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐỔI 1.000 USD (GIÁ BÁN VCB)",
+     "dong": [
+      [
+       "26,28 TRIỆU",
+       104,
+       "vang"
+      ],
+      [
+       "BỚT 220 NGHÌN",
+       70,
+       "trang"
+      ]
+     ],
+     "nguon": "Tính từ giá Vietcombank sáng 5/12/2026"
+    },
+    "tu_khoa": [
+     "220 nghìn"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "SP0512VANGTANG",
+  "tieu_de": "Vàng miếng quay đầu tăng lên 138 triệu: mua vào lúc này trả giá nào???",
+  "hook": [
+   "VÀNG QUAY ĐẦU",
+   "MUA GIÁ NÀO?"
+  ],
+  "nhan": "ĐỌC BẢNG GIÁ · 5/12/2026",
+  "short_caption": "Sáng 5/12/2026 vàng miếng SJC mua vào 134 triệu, bán ra 138 triệu đồng/lượng, tăng 500.000 đồng; vàng thế giới 3.794 USD/ounce, tăng 69 USD. Nguồn: Thanh Niên 5/12/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ CHỌN GÌ?",
+   "loi": "Vàng lên xuống từng ngày, anh chị A: vẫn tích vàng, hay B: đứng ngoài xem thêm?",
+   "loi_doc": "Vàng lên xuống từng ngày, anh chị A: vẫn tích vàng, hay B: đứng ngoài xem thêm?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ CHỌN GÌ?",
+    "dong": [
+     [
+      "A: TÍCH VÀNG",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: ĐỨNG NGOÀI",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "VÀNG QUAY ĐẦU",
+    "loi": "Vàng vừa rơi mạnh chiều 4/12, sáng 5/12 đã quay đầu tăng, anh chị có kịp trở tay? Vàng miếng SJC bán ra 138 triệu một lượng, tăng 500 nghìn.",
+    "loi_doc": "Vàng vừa rơi mạnh chiều bốn tháng mười hai, sáng năm tháng mười hai đã quay đầu tăng, anh chị có kịp trở tay? Vàng miếng SJC bán ra một trăm ba mươi tám triệu một lượng, tăng năm trăm nghìn.",
+    "anh": [
+     "gold bars||gold bullion"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG MIẾNG SJC · SÁNG 5/12",
+     "dong": [
+      [
+       "138 TRIỆU/LƯỢNG",
+       96,
+       "vang"
+      ],
+      [
+       "TĂNG 500 NGHÌN",
+       70,
+       "do"
+      ]
+     ],
+     "nguon": "Thanh Niên 5/12/2026"
+    },
+    "tu_khoa": [
+     "138"
+    ]
+   },
+   {
+    "chu_to": "MUA 138, BÁN 134",
+    "loi": "Nhưng tiệm chỉ mua lại 134 triệu, chênh 4 triệu. Vàng thế giới lên 3.794 đô một ounce, tăng 69 đô.",
+    "loi_doc": "Nhưng tiệm chỉ mua lại một trăm ba mươi tư triệu, chênh bốn triệu. Vàng thế giới lên ba nghìn bảy trăm chín mươi tư đô một ounce, tăng sáu mươi chín đô.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "VÀNG MIẾNG SJC SÁNG 5/12 (TRIỆU/LƯỢNG)",
+     "nguon": "Thanh Niên 5/12/2026",
+     "hang": [
+      [
+       "MUA VÀO",
+       134
+      ],
+      [
+       "BÁN RA",
+       138
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 145
+    },
+    "tu_khoa": [
+     "4 triệu"
+    ]
+   },
+   {
+    "chu_to": "VÌ SAO TĂNG?",
+    "loi": "Theo Thanh Niên, việc làm ở Mỹ yếu, cùng lúc tiền số bị bán tháo, nên dòng tiền tìm về vàng để trú ẩn.",
+    "loi_doc": "Theo Thanh Niên, việc làm ở Mỹ yếu, cùng lúc tiền số bị bán tháo, nên dòng tiền tìm về vàng để trú ẩn.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "LÝ DO THEO THANH NIÊN",
+     "dong": [
+      [
+       "VIỆC LÀM MỸ YẾU",
+       76,
+       "trang"
+      ],
+      [
+       "TIỀN SỐ BỊ BÁN THÁO",
+       64,
+       "do"
+      ]
+     ],
+     "nguon": "Thanh Niên 5/12/2026"
+    },
+    "tu_khoa": [
+     "trú ẩn"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "SP0512THUONGTB",
+  "tieu_de": "Thưởng Tết Dương lịch bình quân 1,39 triệu: nhà mình được bao nhiêu???",
+  "hook": [
+   "THƯỞNG TẾT TÂY",
+   "BÌNH QUÂN MẤY?"
+  ],
+  "nhan": "TIN NÓNG · 2/12/2026",
+  "short_caption": "Ngày 2/12/2026 Bộ Nội vụ cho biết thưởng Tết Dương lịch 2027 bình quân khoảng 1,39 triệu đồng/người, tăng 21%; doanh nghiệp nhà nước 2,69 triệu, tư nhân 1,29 triệu, FDI 1,36 triệu; cao nhất khoảng 1,218 tỷ đồng. Số liệu sơ bộ 33 tỉnh, thành. Nguồn: Báo Chính phủ 2/12/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "NHÀ MÌNH THÌ SAO?",
+   "loi": "Thưởng Tết Dương lịch năm nay ở chỗ anh chị A: cao hơn năm ngoái, hay B: bằng hoặc thấp hơn?",
+   "loi_doc": "Thưởng Tết Dương lịch năm nay ở chỗ anh chị A: cao hơn năm ngoái, hay B: bằng hoặc thấp hơn?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "NHÀ MÌNH THÌ SAO?",
+    "dong": [
+     [
+      "A: CAO HƠN",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: BẰNG HOẶC THẤP",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "1,39 TRIỆU",
+    "loi": "Thưởng Tết Dương lịch năm nay, anh chị được bao nhiêu? Ngày 2/12, Bộ Nội vụ cho biết bình quân khoảng 1,39 triệu đồng một người, tăng 21%.",
+    "loi_doc": "Thưởng Tết Dương lịch năm nay, anh chị được bao nhiêu? Ngày hai tháng mười hai, Bộ Nội vụ cho biết bình quân khoảng một phẩy ba mươi chín triệu đồng một người, tăng hai mươi mốt phần trăm.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "THƯỞNG TẾT DƯƠNG LỊCH 2027",
+     "dong": [
+      [
+       "1,39 TRIỆU",
+       110,
+       "vang"
+      ],
+      [
+       "BÌNH QUÂN / NGƯỜI",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Báo Chính phủ 2/12/2026"
+    },
+    "tu_khoa": [
+     "1,39"
+    ]
+   },
+   {
+    "chu_to": "NHÀ NƯỚC CAO NHẤT",
+    "loi": "Doanh nghiệp nhà nước bình quân 2,69 triệu, doanh nghiệp vốn nước ngoài 1,36 triệu, tư nhân 1,29 triệu.",
+    "loi_doc": "Doanh nghiệp nhà nước bình quân hai phẩy sáu mươi chín triệu, doanh nghiệp vốn nước ngoài một phẩy ba mươi sáu triệu, tư nhân một phẩy hai mươi chín triệu.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "BÌNH QUÂN THEO LOẠI DOANH NGHIỆP (TRIỆU)",
+     "nguon": "Báo Chính phủ 2/12/2026",
+     "hang": [
+      [
+       "TƯ NHÂN",
+       1.29
+      ],
+      [
+       "VỐN NƯỚC NGOÀI",
+       1.36
+      ],
+      [
+       "NHÀ NƯỚC",
+       2.69
+      ]
+     ],
+     "noi": [
+      2
+     ],
+     "dv": "",
+     "max": 3
+    },
+    "tu_khoa": [
+     "2,69"
+    ]
+   },
+   {
+    "chu_to": "CAO NHẤT HƠN 1 TỶ",
+    "loi": "Mức cao nhất khoảng 1,218 tỷ đồng, ở một công ty phần mềm vốn nước ngoài tại TP.HCM. Đây mới là số liệu sơ bộ 33 tỉnh, thành.",
+    "loi_doc": "Mức cao nhất khoảng một phẩy hai trăm mười tám tỷ đồng, ở một công ty phần mềm vốn nước ngoài tại Thành phố Hồ Chí Minh. Đây mới là số liệu sơ bộ ba mươi ba tỉnh, thành.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "MỨC CAO NHẤT",
+     "dong": [
+      [
+       "1,218 TỶ ĐỒNG",
+       96,
+       "do"
+      ],
+      [
+       "SỐ LIỆU SƠ BỘ 33 TỈNH, THÀNH",
+       44,
+       "trang"
+      ]
+     ],
+     "nguon": "Báo Chính phủ 2/12/2026"
+    },
+    "tu_khoa": [
+     "1,218"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "SP0512LAICONG",
+  "tieu_de": "Ngân hàng đua cộng thêm lãi cuối năm: gửi tiết kiệm lúc này cần đọc kỹ điều gì???",
+  "hook": [
+   "CỘNG THÊM LÃI",
+   "ĐỌC KỸ ĐIỀU KIỆN"
+  ],
+  "nhan": "LÃI GỬI · 4/12/2026",
+  "short_caption": "Ngày 4/12/2026 nhiều ngân hàng cộng thêm lãi tiết kiệm; mức 9,1%/năm của Cake by VPBank áp dụng khoản từ 200 triệu, kỳ hạn 6–18 tháng, trong tháng 12/2026; lãi niêm yết 12 tháng online đa số 5,6–6,8%/năm. Nguồn: Báo Nghệ An 4/12/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ GỬI THẾ NÀO?",
+   "loi": "Gửi tiết kiệm cuối năm, anh chị A: chạy theo mức cộng thêm, hay B: chọn ngân hàng quen?",
+   "loi_doc": "Gửi tiết kiệm cuối năm, anh chị A: chạy theo mức cộng thêm, hay B: chọn ngân hàng quen?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ GỬI THẾ NÀO?",
+    "dong": [
+     [
+      "A: THEO LÃI CỘNG",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: NGÂN HÀNG QUEN",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "LÃI 9,1%?",
+    "loi": "Thấy quảng cáo lãi tiết kiệm 9,1% một năm, anh chị có vội gửi? Theo báo Nghệ An ngày 4/12, cuộc đua cộng thêm lãi đang nóng lại.",
+    "loi_doc": "Thấy quảng cáo lãi tiết kiệm chín phẩy một phần trăm một năm, anh chị có vội gửi? Theo báo Nghệ An ngày bốn tháng mười hai, cuộc đua cộng thêm lãi đang nóng lại.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "LÃI ƯU ĐÃI CAO NHẤT",
+     "dong": [
+      [
+       "9,1%/NĂM",
+       120,
+       "vang"
+      ],
+      [
+       "CÓ ĐIỀU KIỆN",
+       60,
+       "do"
+      ]
+     ],
+     "nguon": "Báo Nghệ An 4/12/2026"
+    },
+    "tu_khoa": [
+     "9,1"
+    ]
+   },
+   {
+    "chu_to": "ĐIỀU KIỆN",
+    "loi": "Mức 9,1% của Cake by VPBank chỉ áp dụng cho khoản từ 200 triệu, kỳ hạn 6 đến 18 tháng, trong tháng 12.",
+    "loi_doc": "Mức chín phẩy một phần trăm của Cake by VPBank chỉ áp dụng cho khoản từ hai trăm triệu, kỳ hạn sáu đến mười tám tháng, trong tháng mười hai.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐIỀU KIỆN MỨC 9,1%",
+     "dong": [
+      [
+       "TỪ 200 TRIỆU",
+       90,
+       "vang"
+      ],
+      [
+       "KỲ HẠN 6–18 THÁNG",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "Báo Nghệ An 4/12/2026"
+    },
+    "tu_khoa": [
+     "200 triệu"
+    ]
+   },
+   {
+    "chu_to": "NIÊM YẾT THẤP HƠN",
+    "loi": "Còn lãi niêm yết 12 tháng gửi online, đa số ngân hàng chỉ khoảng 5,6% đến 6,8%. Lãi cuối cùng tùy số tiền, kỳ hạn và kênh gửi.",
+    "loi_doc": "Còn lãi niêm yết mười hai tháng gửi online, đa số ngân hàng chỉ khoảng năm phẩy sáu đến sáu phẩy tám phần trăm. Lãi cuối cùng tùy số tiền, kỳ hạn và kênh gửi.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "LÃI 12 THÁNG ONLINE (%/NĂM)",
+     "nguon": "Báo Nghệ An 4/12/2026",
+     "hang": [
+      [
+       "NIÊM YẾT PHỔ BIẾN",
+       6.8
+      ],
+      [
+       "ƯU ĐÃI CÓ ĐIỀU KIỆN",
+       9.1
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "%",
+     "max": 10
+    },
+    "tu_khoa": [
+     "6,8"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "SP0512BHYT",
+  "tieu_de": "Cán bộ phường gọi làm thẻ bảo hiểm y tế: đọc mã OTP là mất tiền???",
+  "hook": [
+   "LÀM THẺ BHYT?",
+   "ĐỪNG ĐỌC OTP"
+  ],
+  "nhan": "CẢNH BÁO · 3/12/2026",
+  "short_caption": "Ngày 3/12/2026 Công an phường Phú Khương (Vĩnh Long) cảnh báo kẻ gian giả cán bộ phường gọi điện thu thông tin cấp thẻ BHYT, dụ cài ứng dụng qua link và đọc mã OTP. Nguồn: CafeF 3/12/2026 dẫn Công an tỉnh Vĩnh Long.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "BỐ MẸ MÌNH BIẾT CHƯA?",
+   "loi": "Bố mẹ anh chị nếu nhận cuộc gọi này sẽ A: cúp máy gọi lại phường, hay B: làm theo vì tưởng thật?",
+   "loi_doc": "Bố mẹ anh chị nếu nhận cuộc gọi này sẽ A: cúp máy gọi lại phường, hay B: làm theo vì tưởng thật?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "BỐ MẸ MÌNH BIẾT CHƯA?",
+    "dong": [
+     [
+      "A: GỌI LẠI PHƯỜNG",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: LÀM THEO",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "CÁN BỘ PHƯỜNG GỌI?",
+    "loi": "Có người tự xưng cán bộ phường gọi làm thẻ bảo hiểm y tế, bố mẹ mình có làm theo? Ngày 3/12, Công an phường Phú Khương, Vĩnh Long cảnh báo chiêu này.",
+    "loi_doc": "Có người tự xưng cán bộ phường gọi làm thẻ bảo hiểm y tế, bố mẹ mình có làm theo? Ngày ba tháng mười hai, Công an phường Phú Khương, Vĩnh Long cảnh báo chiêu này.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CẢNH BÁO LỪA ĐẢO",
+     "dong": [
+      [
+       "GỌI LÀM THẺ",
+       84,
+       "trang"
+      ],
+      [
+       "BẢO HIỂM Y TẾ?",
+       96,
+       "do"
+      ]
+     ],
+     "nguon": "CafeF 3/12/2026"
+    },
+    "tu_khoa": [
+     "bảo hiểm y tế"
+    ]
+   },
+   {
+    "chu_to": "CÀI APP, ĐỌC OTP",
+    "loi": "Kẻ gian nói đang thu thông tin cấp thẻ cho vùng an toàn khu, rồi bảo cài ứng dụng qua đường link và đọc mã OTP vừa nhận.",
+    "loi_doc": "Kẻ gian nói đang thu thông tin cấp thẻ cho vùng an toàn khu, rồi bảo cài ứng dụng qua đường link và đọc mã Ô Tê Pê vừa nhận.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "THỦ ĐOẠN",
+     "dong": [
+      [
+       "CÀI APP QUA LINK",
+       76,
+       "vang"
+      ],
+      [
+       "ĐỌC MÃ OTP",
+       90,
+       "do"
+      ]
+     ],
+     "nguon": "CafeF 3/12/2026"
+    },
+    "tu_khoa": [
+     "OTP"
+    ]
+   },
+   {
+    "chu_to": "KHÔNG CÓ CHÍNH SÁCH NÀY",
+    "loi": "Công an khẳng định không có chính sách gọi điện, nhắn tin bắt dân cung cấp thông tin hay tài khoản ngân hàng để làm thẻ bảo hiểm y tế.",
+    "loi_doc": "Công an khẳng định không có chính sách gọi điện, nhắn tin bắt dân cung cấp thông tin hay tài khoản ngân hàng để làm thẻ bảo hiểm y tế.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CÔNG AN KHẲNG ĐỊNH",
+     "dong": [
+      [
+       "KHÔNG GỌI ĐIỆN",
+       80,
+       "vang"
+      ],
+      [
+       "XIN TÀI KHOẢN",
+       80,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 3/12/2026"
+    },
+    "tu_khoa": [
+     "không có chính sách"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "SP0512CAPHE",
+  "tieu_de": "Bán cà phê nhiều hơn mà thu về ít hơn: nông dân Tây Nguyên đang gặp gì???",
+  "hook": [
+   "BÁN NHIỀU HƠN",
+   "THU VỀ ÍT HƠN?"
+  ],
+  "nhan": "GIÁ NÔNG SẢN · 5/12/2026",
+  "short_caption": "11 tháng năm 2026 Việt Nam xuất khẩu 1,67 triệu tấn cà phê, tăng 18,3%, nhưng kim ngạch 7,55 tỷ USD, giảm 5,3% (Cục Thống kê). Ngày 5/12/2026 cà phê nhân Đắk Lắk, Gia Lai 72.800 đồng/kg, giảm 500 đồng. Nguồn: Doanh nghiệp Hội nhập, Báo Công Thương 5/12/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ NGHĨ SAO?",
+   "loi": "Nếu nhà trồng cà phê, anh chị A: giữ hàng chờ giá, hay B: bán dần lấy tiền?",
+   "loi_doc": "Nếu nhà trồng cà phê, anh chị A: giữ hàng chờ giá, hay B: bán dần lấy tiền?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ NGHĨ SAO?",
+    "dong": [
+     [
+      "A: GIỮ HÀNG",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: BÁN DẦN",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "BÁN NHIỀU, THU ÍT",
+    "loi": "Bán nhiều hơn mà thu về ít hơn, chuyện gì đang xảy ra với cà phê? 11 tháng năm 2026, cả nước xuất 1,67 triệu tấn, tăng 18,3%.",
+    "loi_doc": "Bán nhiều hơn mà thu về ít hơn, chuyện gì đang xảy ra với cà phê? Mười một tháng năm hai nghìn không trăm hai mươi sáu, cả nước xuất một phẩy sáu mươi bảy triệu tấn, tăng mười tám phẩy ba phần trăm.",
+    "anh": [
+     "coffee beans harvest||coffee cherries"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "XUẤT KHẨU CÀ PHÊ 11 THÁNG",
+     "dong": [
+      [
+       "1,67 TRIỆU TẤN",
+       96,
+       "vang"
+      ],
+      [
+       "TĂNG 18,3%",
+       80,
+       "trang"
+      ]
+     ],
+     "nguon": "Cục Thống kê, Doanh nghiệp Hội nhập 5/12/2026"
+    },
+    "tu_khoa": [
+     "18,3"
+    ]
+   },
+   {
+    "chu_to": "TIỀN VỀ GIẢM",
+    "loi": "Nhưng tiền thu về chỉ 7,55 tỷ đô, giảm 5,3%. Nghĩa là mỗi tấn bán đi được trả rẻ hơn hẳn.",
+    "loi_doc": "Nhưng tiền thu về chỉ bảy phẩy năm mươi lăm tỷ đô, giảm năm phẩy ba phần trăm. Nghĩa là mỗi tấn bán đi được trả rẻ hơn hẳn.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "KIM NGẠCH 11 THÁNG",
+     "dong": [
+      [
+       "7,55 TỶ USD",
+       104,
+       "vang"
+      ],
+      [
+       "GIẢM 5,3%",
+       90,
+       "do"
+      ]
+     ],
+     "nguon": "Cục Thống kê, Doanh nghiệp Hội nhập 5/12/2026"
+    },
+    "tu_khoa": [
+     "5,3"
+    ]
+   },
+   {
+    "chu_to": "72.800 MỘT KÝ",
+    "loi": "Sáng 5/12, cà phê nhân Đắk Lắk, Gia Lai còn 72.800 đồng một ký, giảm 500 đồng; Lâm Đồng 71.700 đồng.",
+    "loi_doc": "Sáng năm tháng mười hai, cà phê nhân Đắk Lắk, Gia Lai còn bảy mươi hai nghìn tám trăm đồng một ký, giảm năm trăm đồng; Lâm Đồng bảy mươi mốt nghìn bảy trăm đồng.",
+    "anh": [
+     "coffee beans||roasted coffee beans"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CÀ PHÊ NHÂN · SÁNG 5/12",
+     "dong": [
+      [
+       "72.800 Đ/KG",
+       100,
+       "vang"
+      ],
+      [
+       "GIẢM 500 ĐỒNG",
+       70,
+       "do"
+      ]
+     ],
+     "nguon": "Báo Công Thương 5/12/2026"
+    },
+    "tu_khoa": [
+     "72.800"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "SP0512NHGIA",
+  "tieu_de": "Tin báo giao dịch lạ kèm link đăng nhập: trang giả nhái hơn 170 ngân hàng Mỹ đã bẫy người ta thế nào???",
+  "hook": [
+   "BÁO GIAO DỊCH LẠ",
+   "BẤM LINK LÀ MẤT?"
+  ],
+  "nhan": "CẢNH BÁO · 5/12/2026",
+  "short_caption": "CafeF 5/12/2026 dẫn công ty bảo mật KELA: chiến dịch \"I See You\" dùng 818 tên miền giả nhái trang đăng nhập của hơn 170 ngân hàng, quỹ tín dụng Mỹ; kẻ vận hành lộ danh tính vì máy cá nhân nhiễm mã độc khi tải phần mềm lậu. Bài không nêu bắt giữ.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ LÀM GÌ?",
+   "loi": "Nhận tin báo giao dịch lạ, anh chị A: bấm link kiểm tra, hay B: tự mở ứng dụng ngân hàng?",
+   "loi_doc": "Nhận tin báo giao dịch lạ, anh chị A: bấm link kiểm tra, hay B: tự mở ứng dụng ngân hàng?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ LÀM GÌ?",
+    "dong": [
+     [
+      "A: BẤM LINK",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: TỰ MỞ ỨNG DỤNG",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "GIAO DỊCH ĐÁNG NGỜ?",
+    "loi": "Nhận tin báo có giao dịch đáng ngờ, kèm đường link đăng nhập, anh chị có bấm? Ngày 5/12, CafeF dẫn công ty bảo mật KELA: một chiến dịch dùng 818 tên miền giả.",
+    "loi_doc": "Nhận tin báo có giao dịch đáng ngờ, kèm đường link đăng nhập, anh chị có bấm? Ngày năm tháng mười hai, CafeF dẫn công ty bảo mật KELA: một chiến dịch dùng tám trăm mười tám tên miền giả.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CHIẾN DỊCH LỪA ĐẢO",
+     "dong": [
+      [
+       "818",
+       130,
+       "do"
+      ],
+      [
+       "TÊN MIỀN GIẢ",
+       70,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 5/12/2026"
+    },
+    "tu_khoa": [
+     "818"
+    ]
+   },
+   {
+    "chu_to": "NHÁI 170 NGÂN HÀNG",
+    "loi": "Các trang này nhái trang đăng nhập của hơn 170 ngân hàng và quỹ tín dụng ở Mỹ, lấy cả tên đăng nhập, mật khẩu và mã phiên.",
+    "loi_doc": "Các trang này nhái trang đăng nhập của hơn một trăm bảy mươi ngân hàng và quỹ tín dụng ở Mỹ, lấy cả tên đăng nhập, mật khẩu và mã phiên.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "TRANG ĐĂNG NHẬP GIẢ",
+     "dong": [
+      [
+       "HƠN 170",
+       110,
+       "vang"
+      ],
+      [
+       "NGÂN HÀNG, QUỸ TÍN DỤNG",
+       50,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 5/12/2026"
+    },
+    "tu_khoa": [
+     "170"
+    ]
+   },
+   {
+    "chu_to": "LỘ VÌ PHẦN MỀM LẬU",
+    "loi": "Kẻ vận hành còn dùng AI viết tin nhắn cho tự nhiên, nhưng lại lộ danh tính vì tải phần mềm lậu nhiễm mã độc trên chính máy mình.",
+    "loi_doc": "Kẻ vận hành còn dùng AI viết tin nhắn cho tự nhiên, nhưng lại lộ danh tính vì tải phần mềm lậu nhiễm mã độc trên chính máy mình.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CÚ LẬT",
+     "dong": [
+      [
+       "TẢI PHẦN MỀM LẬU",
+       76,
+       "vang"
+      ],
+      [
+       "TỰ LỘ DANH TÍNH",
+       76,
+       "do"
+      ]
+     ],
+     "nguon": "CafeF 5/12/2026"
+    },
+    "tu_khoa": [
+     "phần mềm lậu"
+    ]
+   }
+  ]
+ }
+]
