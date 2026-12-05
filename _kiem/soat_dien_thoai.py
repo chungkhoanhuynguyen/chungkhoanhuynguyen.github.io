@@ -14,16 +14,21 @@ async def main():
         ctx=await b.new_context(viewport={'width':390,'height':844},device_scale_factor=1,is_mobile=True,has_touch=True)
         await ctx.route('**/*',lambda r: r.abort() if r.request.url.startswith('http') else r.continue_())
         sem=asyncio.Semaphore(8)
-        async def one(f):
+        async def one(f,to=15000):
             async with sem:
                 pg=await ctx.new_page(); errs=[]
                 pg.on('pageerror',lambda e: errs.append(str(e)[:80]))
                 try:
-                    await pg.goto('file://'+f,wait_until='domcontentloaded',timeout=15000); await pg.wait_for_timeout(600)
+                    await pg.goto('file://'+f,wait_until='domcontentloaded',timeout=to); await pg.wait_for_timeout(600)
                     r=await pg.evaluate(JS); r['f']=f.replace('/tmp/cw/',''); r['err']=[] if any('HKTD: ten mien' in x for x in errs) else errs[:2]; out.append(r)  # thienkiemmon khoá tên miền: chạy file:// báo lỗi là cố ý
                 except Exception as e: out.append({'f':f.replace('/tmp/cw/',''),'fail':str(e)[:60]})
                 await pg.close()
         await asyncio.gather(*[one(f) for f in files])
+        # Trang 3D nặng (vd thienkiemmon/lk/tc.html ~4MB) có thể quá 15s khi chạy song song: thử lại riêng từng trang, 60s
+        lai=[r['f'] for r in out if r.get('fail')]
+        if lai:
+            out[:]=[r for r in out if not r.get('fail')]; sem=asyncio.Semaphore(1)
+            for f in lai: await one('/tmp/cw/'+f,60000)
     json.dump(out,open('/tmp/scan_mob.json','w'),ensure_ascii=False)
     tr=[r['f'] for r in out if r.get('bad')]; js=[r['f'] for r in out if r.get('err')]; nho=[r['f'] for r in out if r.get('small')]; nut=[r['f'] for r in out if r.get('tap')]; hong=[r['f'] for r in out if r.get('fail')]
     print(f"Tong {len(out)}/{len(files)} trang | tran ngang {len(tr)} | loi JS {len(js)} | chu<12px {len(nho)} | nut<24px {len(nut)} | khong mo {len(hong)}")

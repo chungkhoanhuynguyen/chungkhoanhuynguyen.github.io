@@ -72,7 +72,12 @@ try:
 except Exception: pass
 try: SECM.update((D("data/sec.bin") or {}).get("m", {}))
 except Exception: pass
-SYMS = sorted(s for s, x in S.items() if x[1] in EXN and s in FD and (FD[s].get("v10") or 0) >= 20000 and os.path.exists(os.path.join(ROOT, "data/c", s + ".bin")))
+def _co_bctc(s):  # B3 (huong_seo_0312): mã thanh khoản thấp vẫn có trang nếu có BCTC thật (đủ nội dung, không phải trang mỏng)
+    p = os.path.join(ROOT, "data/bctc/%s.bin" % s)
+    if not os.path.exists(p): return False
+    try: return bool((hncodec.load(p) or {}).get("q", {}).get("d"))
+    except Exception: return False
+SYMS = sorted(s for s, x in S.items() if x[1] in EXN and s in FD and os.path.exists(os.path.join(ROOT, "data/c", s + ".bin")) and ((FD[s].get("v10") or 0) >= 20000 or _co_bctc(s)))
 SYMS = [s for s in SYMS if len(bars(s)) >= 30]  # NV2 14/11: bỏ mã mới niêm yết <30 phiên (vd DVV) để không sinh link /ma/ tới trang chưa có
 
 def head(title, desc, url, ld):
@@ -137,7 +142,10 @@ for s in SYMS:
     nm2 = f" ({name})" if name != s else ""
     BT = hncodec.load(os.path.join(ROOT, "data/bctc/%s.bin" % s)) if os.path.exists(os.path.join(ROOT, "data/bctc/%s.bin" % s)) else None
     bhtml, bfaq, bql = bctc_tinh(s, BT) if BT and BT.get("q", {}).get("d") else ("", [], None)
-    title = f"Cổ phiếu {s}: BCTC {bql}, giá, định giá P/E, P/B" if bql else f"Cổ phiếu {s}: giá hôm nay, định giá P/E, P/B, lợi nhuận"
+    # Tiêu đề '<MÃ> – <tên DN>: kết quả kinh doanh, ROE, P/B mới nhất' (seo_tang_toc_0412), chọn bản dài nhất còn ≤70 ký tự kể cả đuôi thương hiệu
+    _tc = ([f"{s} – {name}: kết quả kinh doanh, ROE, P/B mới nhất", f"{s} – {name}: BCTC {bql}, ROE, P/B" if bql else f"{s} – {name}: giá, ROE, P/B mới nhất", f"{s} – {name}: BCTC, ROE, P/B"] if name != s else []) + \
+          ([f"Cổ phiếu {s}: kết quả kinh doanh, ROE, P/B mới nhất", f"Cổ phiếu {s}: BCTC {bql}, ROE, P/B mới nhất"] if bql else [f"Cổ phiếu {s}: giá hôm nay, ROE, P/B, lợi nhuận"])
+    title = next((t for t in _tc if len(t) + 24 <= 70), _tc[-1])
     desc = f"Cổ phiếu {s} hôm nay {nf(p)} nghìn đồng ({dmy(last)}), {pc(yr)} 1 năm. P/E {nf(pe,1)}, P/B {nf(pb,2)}, ROE {nf(roe,1)}%. Định giá {s}, lợi nhuận, xu hướng."
     if bql: desc = (f"Báo cáo tài chính {s} {bql}: cân đối kế toán, KQKD, lưu chuyển tiền tệ 8 quý. " + desc)[:158]
     intro = (f"Cổ phiếu <b>{e(s)}</b>" + (f" của {e(name)}" if name != s else "") + f" niêm yết trên sàn {ex}. Phiên {dmy(last)}, {e(s)} đóng cửa ở <b>{nf(p)}</b> nghìn đồng, "
@@ -169,9 +177,12 @@ for s in SYMS:
         {"@type": "WebPage", "name": title, "description": desc, "url": url, "inLanguage": "vi", "dateModified": today,
          "about": {"@type": "Corporation", "name": name, "tickerSymbol": f"{ex}:{s}"}},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]}
+    # Giá phiên gần nhất hiện sẵn (không chờ JS): tiêu điểm 3 giây + không xô lệch bố cục khi rtma.js điền giá trực tiếp (web_cham_10_tieu_chi_0512)
+    _d1 = c[-1] - c[-2] if len(c) > 1 else 0; _p1 = _d1 / c[-2] * 100 if len(c) > 1 and c[-2] else 0; _cl = "" if abs(_d1) < .005 else ("up" if _d1 > 0 else "dn")
+    _px0 = f'Phiên {dmy(last)}: <b class="{_cl}">{nf(p)}</b> <span class="{_cl}">{"+" if _d1 > 0 else "−" if _d1 < 0 else ""}{nf(abs(_d1))} ({"+" if _d1 > 0 else "−" if _d1 < 0 else ""}{nf(abs(_p1))}%)</span> · 1 năm <span class="{'up' if (yr or 0) >= 0 else 'dn'}">{pc(yr)}</span>'
     P = [head(title + " | Chứng Khoán Huy Nguyễn", desc, url, ld), "<main><article>",
          f'<div class="bc"><a href="/">Trang chủ</a> › <a href="/ma/">Mã cổ phiếu</a> › {e(s)}</div>',
-         f'<h1>Cổ phiếu {e(s)}' + (f' – {e(name)}' if name != s else '') + f'</h1><div class="meta">Sàn {ex} · cập nhật {dmy(last)} · giá điều chỉnh, nghìn đồng</div>'+f'<div id="rtpx" data-s="{e(s)}" hidden style="margin:8px 0 14px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;font-size:16px"></div><script src="/rtma.js" defer></script>',
+         f'<h1>Cổ phiếu {e(s)}' + (f' – {e(name)}' if name != s else '') + f'</h1><div class="meta">Sàn {ex} · cập nhật {dmy(last)} · giá điều chỉnh, nghìn đồng</div>'+f'<div id="rtpx" data-s="{e(s)}" style="margin:8px 0 14px;padding:10px 14px;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;font-size:16px;background:var(--panel)">{_px0}</div><script src="/rtma.js" defer></script>',
          f"<p>{intro}</p>"]
     if _s3: P.append(soi3.the_html(_s3) + '<p class="s3k" style="font-size:14px">Đọc thêm 3 dòng được soi: <a href="/f0/lo-luy-ke-la-gi.html">lỗ lũy kế là gì</a> · <a href="/f0/dong-tien-kinh-doanh-la-gi.html">dòng tiền kinh doanh âm là gì</a> · <a href="/f0/chi-phi-lai-vay-la-gi.html">lãi vay ăn bao nhiêu lợi nhuận</a></p>'); N3.append(s)
     else: P.append(f'<section class="s3" id="soi3" aria-label="Gửi mã {e(s)} để soi"><h2>Soi báo cáo tài chính {e(s)}</h2><p class="s3k">Mã này chưa đủ dữ liệu để chấm đèn Soi 3 dòng tự động.</p>'

@@ -56,7 +56,7 @@ def cd_li(ks): return "".join(f'<li><a href="/chu-de/{k}.html">Chủ đề: {e(C
 
 CSS = """:root{--bg:#f6f4f8;--panel:#fff;--line:#e3dfe9;--fg:#1f1b26;--mute:#5f5a69;--acc:#6a2d86;--gold:#b8892f}
 @media (prefers-color-scheme:dark){:root{--bg:#070b14;--panel:#0e1526;--line:#1f2b45;--fg:#f1ead9;--mute:#9aa4bb;--acc:#c77dff;--gold:#d9b26a}}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.75 "Be Vietnam Pro",system-ui,sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;background:var(--bg)}#rtpx b{font-size:1.5em;font-weight:800;line-height:1.2}td a,a[href^="/ma/"][href$=".html"]{display:inline-block;min-width:24px;min-height:24px;text-align:center}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.75 "Be Vietnam Pro",system-ui,sans-serif}
 a{color:var(--acc)}.top{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--line)}
 .top .in{max-width:880px;margin:auto;padding:10px 16px;display:flex;gap:16px;align-items:center;justify-content:space-between}
 .brand{font-weight:800;letter-spacing:.04em;text-decoration:none;color:var(--fg);font-size:15px}.brand b{color:var(--gold)}
