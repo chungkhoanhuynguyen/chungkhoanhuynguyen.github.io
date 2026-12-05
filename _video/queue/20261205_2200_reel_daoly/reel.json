@@ -1,0 +1,258 @@
+[
+ {
+  "key": "SP0512DL2",
+  "tieu_de": "Vì sao người có tiền thật càng ít kể chuyện tiền? 2 cái bẫy khi khoe lãi chứng khoán",
+  "hook": [
+   "TIỀN THẬT",
+   "THÌ IM LẶNG"
+  ],
+  "nhan": "ĐẠO LÝ TIỀN BẠC",
+  "short_caption": "Vì sao người có tiền thật ít kể chuyện tiền: 2 cái bẫy khi khoe lãi và 3 điều nên nhớ khi đầu tư.",
+  "tags": [],
+  "toc": 0.97,
+  "nhac": "lofi",
+  "music_db": -3,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ ĐÃ TỪNG?",
+   "loi": "Anh chị đã từng vì sĩ diện mà giữ một khoản đầu tư lâu hơn mình muốn chưa?",
+   "loi_doc": "Anh chị đã từng vì sĩ diện mà giữ một khoản đầu tư lâu hơn mình muốn chưa?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ ĐÃ TỪNG?",
+    "dong": [
+     [
+      "VÌ SĨ DIỆN",
+      80,
+      "do"
+     ],
+     [
+      "MÀ GỒNG LỖ?",
+      80,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "ĐẠO LÝ TIỀN BẠC",
+   "loi": "Mỗi tuần một bài học tiền bạc, em để trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Mỗi tuần một bài học tiền bạc, em để trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "ĐẠO LÝ TIỀN BẠC",
+      50,
+      "vang"
+     ],
+     [
+      "MỖI TUẦN MỘT BÀI",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "VÌ SAO NGƯỜI GIÀU ÍT NÓI?",
+    "loi": "Anh chị để ý không, người càng có tiền thật thì càng ít kể chuyện tiền? Không phải họ giấu, mà họ hiểu một điều rất ít người hiểu.",
+    "loi_doc": "Anh chị để ý không, người càng có tiền thật thì càng ít kể chuyện tiền? Không phải họ giấu, mà họ hiểu một điều rất ít người hiểu.",
+    "anh": [
+     "coins money jar||savings coins"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "NGƯỜI CÓ TIỀN THẬT",
+     "dong": [
+      [
+       "CÀNG ÍT",
+       90,
+       "trang"
+      ],
+      [
+       "KỂ CHUYỆN TIỀN",
+       80,
+       "vang"
+      ]
+     ]
+    },
+    "tu_khoa": []
+   },
+   {
+    "chu_to": "CHUYỆN ANH TUẤN",
+    "loi": "Anh Tuấn vừa lãi chứng khoán tháng đầu, đăng ngay lên nhóm bạn bè. Bạn bè ai cũng khen anh giỏi. Từ hôm đó, anh không còn đầu tư cho mình nữa, mà đầu tư cho lời khen.",
+    "loi_doc": "Anh Tuấn vừa lãi chứng khoán tháng đầu, đăng ngay lên nhóm bạn bè. Bạn bè ai cũng khen anh giỏi. Từ hôm đó, anh không còn đầu tư cho mình nữa, mà đầu tư cho lời khen.",
+    "anh": [
+     "smartphone social media||people looking at phone"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "SAU KHI KHOE LÃI",
+     "dong": [
+      [
+       "ĐẦU TƯ",
+       80,
+       "trang"
+      ],
+      [
+       "CHO LỜI KHEN",
+       80,
+       "do"
+      ]
+     ]
+    },
+    "tu_khoa": []
+   },
+   {
+    "chu_to": "CÁI BẪY THỨ NHẤT",
+    "loi": "Cái bẫy thứ nhất: đã nói ra là phải giữ thể diện. Thị trường xấu, đáng lẽ phải dừng, anh lại mua thêm, vay thêm, vì sợ người ta biết mình sai.",
+    "loi_doc": "Cái bẫy thứ nhất: đã nói ra là phải giữ thể diện. Thị trường xấu, đáng lẽ phải dừng, anh lại mua thêm, vay thêm, vì sợ người ta biết mình sai.",
+    "anh": [
+     "stock market screen||trading screen"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "BẪY 1: THỂ DIỆN",
+     "dong": [
+      [
+       "ĐÁNG LẼ DỪNG",
+       70,
+       "trang"
+      ],
+      [
+       "LẠI VAY THÊM",
+       80,
+       "do"
+      ]
+     ]
+    },
+    "tu_khoa": []
+   },
+   {
+    "chu_to": "CÁI BẪY THỨ HAI",
+    "loi": "Cái bẫy thứ hai: chỉ kể lúc lãi, giấu lúc lỗ. Kể mãi thành tin luôn, cuối năm cộng lại mới thấy tài khoản không lớn như lời mình nói.",
+    "loi_doc": "Cái bẫy thứ hai: chỉ kể lúc lãi, giấu lúc lỗ. Kể mãi thành tin luôn, cuối năm cộng lại mới thấy tài khoản không lớn như lời mình nói.",
+    "anh": [
+     "notebook calculator||accounting ledger"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "BẪY 2: KỂ LÃI, GIẤU LỖ",
+     "dong": [
+      [
+       "TỰ LỪA",
+       80,
+       "do"
+      ],
+      [
+       "CHÍNH MÌNH",
+       80,
+       "trang"
+      ]
+     ]
+    },
+    "tu_khoa": []
+   },
+   {
+    "chu_to": "CHỊ LAN CÙNG PHÒNG",
+    "loi": "Còn chị Lan cùng phòng, tháng nào cũng mua đều một khoản nhỏ, lãi không kể, lỗ thì ghi vào sổ để rút kinh nghiệm. Không ai thúc, chị cứ đi đúng kế hoạch của mình.",
+    "loi_doc": "Còn chị Lan cùng phòng, tháng nào cũng mua đều một khoản nhỏ, lãi không kể, lỗ thì ghi vào sổ để rút kinh nghiệm. Không ai thúc, chị cứ đi đúng kế hoạch của mình.",
+    "anh": [
+     "woman writing notebook||person writing journal"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "CHỊ LAN LÀM GÌ?",
+     "dong": [
+      [
+       "MUA ĐỀU MỖI THÁNG",
+       66,
+       "vang"
+      ],
+      [
+       "LÃI KHÔNG KỂ",
+       66,
+       "trang"
+      ],
+      [
+       "LỖ GHI VÀO SỔ",
+       66,
+       "trang"
+      ]
+     ]
+    },
+    "tu_khoa": []
+   },
+   {
+    "chu_to": "ĐÚC KẾT 3 ĐIỀU",
+    "loi": "Đúc kết lại ba điều. Một, lãi thì im, lỗ thì ghi. Hai, kế hoạch viết ra giấy, đừng nói ra miệng. Ba, đo mình bằng tài sản sau năm năm, đừng đo bằng lời khen hôm nay.",
+    "loi_doc": "Đúc kết lại ba điều. Một, lãi thì im, lỗ thì ghi. Hai, kế hoạch viết ra giấy, đừng nói ra miệng. Ba, đo mình bằng tài sản sau năm năm, đừng đo bằng lời khen hôm nay.",
+    "anh": [
+     "pen paper plan||checklist notebook"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐÚC KẾT",
+     "dong": [
+      [
+       "1. LÃI IM, LỖ GHI",
+       62,
+       "vang"
+      ],
+      [
+       "2. KẾ HOẠCH VIẾT RA GIẤY",
+       56,
+       "vang"
+      ],
+      [
+       "3. ĐO BẰNG TÀI SẢN 5 NĂM",
+       56,
+       "vang"
+      ]
+     ]
+    },
+    "tu_khoa": []
+   },
+   {
+    "chu_to": "TIỀN THẬT THÌ IM LẶNG",
+    "loi": "Tiền thật thì im lặng, chỉ tiền chưa chắc của mình mới ồn ào. Đầu tư cũng vậy, kỷ luật mới làm nên tài sản, không phải tiếng vỗ tay.",
+    "loi_doc": "Tiền thật thì im lặng, chỉ tiền chưa chắc của mình mới ồn ào. Đầu tư cũng vậy, kỷ luật mới làm nên tài sản, không phải tiếng vỗ tay.",
+    "anh": [
+     "quiet sunrise||calm lake"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "NHỚ CÂU NÀY",
+     "dong": [
+      [
+       "TIỀN THẬT",
+       90,
+       "vang"
+      ],
+      [
+       "THÌ IM LẶNG",
+       90,
+       "trang"
+      ]
+     ]
+    },
+    "tu_khoa": []
+   }
+  ]
+ }
+]
