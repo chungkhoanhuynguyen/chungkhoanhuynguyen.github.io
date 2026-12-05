@@ -1,0 +1,196 @@
+[
+ {
+  "key": "SP0512DL1",
+  "tieu_de": "Người khôn có 3 điều không bao giờ kể: vì sao người giàu ít nói về tiền???",
+  "hook": [
+   "3 ĐIỀU",
+   "KHÔNG BAO GIỜ KỂ"
+  ],
+  "nhan": "ĐẠO LÝ TIỀN BẠC",
+  "short_caption": "Người khôn có 3 điều không kể: kiếm bao nhiêu, định làm gì, đang có bao nhiêu. Chuyện khoe lãi và chuyện lặng lẽ tích sản.",
+  "tags": [],
+  "toc": 1.08,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ LÀ AI?",
+   "loi": "Tiền không cần ồn ào, kỷ luật mới làm nên tài sản. Anh chị là A: người hay kể, hay B: người lặng lẽ tích?",
+   "loi_doc": "Tiền không cần ồn ào, kỷ luật mới làm nên tài sản. Anh chị là A: người hay kể, hay B: người lặng lẽ tích?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ LÀ AI?",
+    "dong": [
+     [
+      "A: NGƯỜI HAY KỂ",
+      72,
+      "do"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: LẶNG LẼ TÍCH",
+      72,
+      "vang"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "ĐẠO LÝ TIỀN BẠC",
+   "loi": "Mỗi tuần một bài học tiền bạc, em để trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Mỗi tuần một bài học tiền bạc, em để trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "ĐẠO LÝ TIỀN BẠC",
+      50,
+      "vang"
+     ],
+     [
+      "MỖI TUẦN MỘT BÀI",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "3 ĐIỀU KHÔNG KỂ",
+    "loi": "Người khôn có ba điều không bao giờ kể: mình kiếm bao nhiêu, mình định làm gì, và mình đang có bao nhiêu. Anh chị có biết vì sao không?",
+    "anh": [
+     "thoughtful man window||calm businessman thinking"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "NGƯỜI KHÔN KHÔNG KỂ",
+     "dong": [
+      [
+       "KIẾM BAO NHIÊU",
+       70,
+       "trang"
+      ],
+      [
+       "ĐỊNH LÀM GÌ",
+       70,
+       "trang"
+      ],
+      [
+       "ĐANG CÓ BAO NHIÊU",
+       70,
+       "vang"
+      ]
+     ]
+    },
+    "tu_khoa": [
+     "ba điều"
+    ],
+    "loi_doc": "Người khôn có ba điều không bao giờ kể: mình kiếm bao nhiêu, mình định làm gì, và mình đang có bao nhiêu. Anh chị có biết vì sao không?"
+   },
+   {
+    "chu_to": "KHOE LÃI",
+    "loi": "Anh Tuấn vừa lãi chứng khoán một tháng, khoe ngay trong nhóm bạn. Tuần sau, ba người hỏi vay, năm người xin mã.",
+    "anh": [
+     "friends group chat smartphone||man showing phone friends"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "SAU KHI KHOE LÃI",
+     "dong": [
+      [
+       "3 NGƯỜI HỎI VAY",
+       76,
+       "do"
+      ],
+      [
+       "5 NGƯỜI XIN MÃ",
+       76,
+       "do"
+      ]
+     ]
+    },
+    "tu_khoa": [
+     "khoe"
+    ],
+    "loi_doc": "Anh Tuấn vừa lãi chứng khoán một tháng, khoe ngay trong nhóm bạn. Tuần sau, ba người hỏi vay, năm người xin mã."
+   },
+   {
+    "chu_to": "ÁP LỰC PHẢI THẮNG",
+    "loi": "Khoe rồi thì sợ mất mặt. Thế là anh mua thêm, vay thêm, để giữ tiếng là người giỏi. Thị trường đảo chiều, lãi mất, vốn cũng hụt.",
+    "anh": [
+     "stressed man stock chart||worried investor screen red"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "SỢ MẤT MẶT",
+     "dong": [
+      [
+       "MUA THÊM",
+       70,
+       "trang"
+      ],
+      [
+       "VAY THÊM",
+       70,
+       "do"
+      ],
+      [
+       "LÃI MẤT, VỐN HỤT",
+       70,
+       "do"
+      ]
+     ]
+    },
+    "tu_khoa": [
+     "vay thêm"
+    ],
+    "loi_doc": "Khoe rồi thì sợ mất mặt. Thế là anh mua thêm, vay thêm, để giữ tiếng là người giỏi. Thị trường đảo chiều, lãi mất, vốn cũng hụt."
+   },
+   {
+    "chu_to": "LẶNG LẼ TÍCH SẢN",
+    "loi": "Còn chị Lan cùng phòng, tháng nào cũng mua đều, không kể với ai. Không ai hỏi vay, không ai thúc, chị cứ đúng kế hoạch mà đi.",
+    "anh": [
+     "woman writing notebook savings||woman calm planning finances"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐÚNG KẾ HOẠCH",
+     "dong": [
+      [
+       "MUA ĐỀU MỖI THÁNG",
+       70,
+       "vang"
+      ],
+      [
+       "KHÔNG KỂ VỚI AI",
+       70,
+       "trang"
+      ]
+     ]
+    },
+    "tu_khoa": [
+     "kế hoạch"
+    ],
+    "loi_doc": "Còn chị Lan cùng phòng, tháng nào cũng mua đều, không kể với ai. Không ai hỏi vay, không ai thúc, chị cứ đúng kế hoạch mà đi."
+   }
+  ]
+ }
+]
