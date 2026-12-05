@@ -158,7 +158,7 @@ S = [
            "Giá bình quân giảm không có nghĩa lúa chú Tám lúc này đang rẻ.")),
  D3('vp', HUY, VY, 'CHI TIẾT 2 · CUỐN SỔ', ('CHI TIẾT 2: CUỐN SỔ', 'LỜI LÀ BÁN LÚA TRỪ CHI PHÍ'),
     ("Chi tiết hai, cuốn sổ của chú Tám. Lời là tiền bán lúa trừ hết chi phí. Báo Nhân Dân dẫn số ở xã Châu Phong, An Giang, vụ hè thu năm nay. "
-     "Ruộng mô hình bán lúa tươi bảy nghìn hai trăm đồng một ký. Cùng vụ, ruộng làm kiểu cũ ở đó tốn khoảng hai mươi bảy triệu đồng mỗi héc ta, lãi gần hai mươi sáu triệu đồng mỗi héc ta. "
+     "Ruộng mô hình bán lúa tươi bảy nghìn hai trăm đồng một ký. Cùng vụ, ruộng làm kiểu cũ ở đó tốn chi phí khoảng hai mươi bảy triệu đồng cho mỗi héc ta, lãi gần hai mươi sáu triệu đồng mỗi héc ta. "
      "Sổ của chú Tám ghi chi phí gần bằng ruộng làm kiểu cũ ở Châu Phong, nên em lấy số ruộng ấy để tính.")),
  dict(k='giay', cap=('BA CÔNG MỘT VỤ', 'LÃI GẦN 8 TRIỆU ĐỒNG'), cols=CC, moc=True, giay=dict(
         tieu_de='LÃI 3 CÔNG MỘT VỤ, THEO SỐ VỤ HÈ THU (EM TÍNH)', so='Ruộng làm kiểu cũ xã Châu Phong, theo Nhân Dân 15/11/2026', dau='EM TÍNH', dieu=[
