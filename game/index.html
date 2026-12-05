@@ -75,13 +75,13 @@ footer{margin-top:56px;padding:24px 0 100px;border-top:1px solid var(--ln);font-
 #mus{position:fixed;right:14px;bottom:14px;z-index:9000;width:44px;height:44px;border-radius:50%;border:1px solid #e0b55a;background:rgba(20,12,6,.85);color:#f3d48a;font-size:19px;cursor:pointer;display:none}
 @media (prefers-reduced-motion:reduce){#intro *{animation:none!important}}
 </style>
-<div id="intro"><video muted autoplay loop playsinline preload="auto" poster="hktd-trailer.jpg?v=1"><source src="hktd-trailer.mp4?v=1" type="video/mp4"></video>
+<div id="intro" style="display:none"><video muted playsinline preload="none" poster="hktd-trailer.jpg?v=1"><source src="hktd-trailer.mp4?v=1" type="video/mp4"></video>
 <div class="cl b"></div><div class="cl a"></div><canvas id="inp"></canvas><div class="vg"></div>
 <div class="st"><div class="em"></div><h2>Huyền Kiếm Tiên Đồ</h2><div class="sb">Ngự kiếm biển mây · Đột phá thành tiên</div><button class="go" id="ingo">⚔ Chạm để nhập thế</button></div>
 <button class="sk" id="insk">Bỏ qua ›</button></div>
 <button id="mus" aria-label="Bật tắt nhạc">♪</button>
 <script>
-(function(){var I=document.getElementById('intro'),M=document.getElementById('mus'),A=new Audio('../thienkiemmon/audio/login.mp3?v=3012');A.loop=true;A.volume=.55;
+(function(){/* 5/12: anh Huy bỏ intro */var _i=document.getElementById('intro');if(_i)_i.remove();try{document.documentElement.style.overflow='';document.body.style.overflow=''}catch(e){}return;var I=document.getElementById('intro'),M=document.getElementById('mus'),A=new Audio('../thienkiemmon/audio/login.mp3?v=3012');A.loop=true;A.volume=.55;
  var seen=false;try{seen=sessionStorage.getItem('hk_intro')==='1'}catch(e){}
  var c=document.getElementById('inp'),g=c.getContext('2d'),P=[],run=true;function rs(){c.width=innerWidth;c.height=innerHeight}rs();addEventListener('resize',rs);
  for(var i=0;i<70;i++)P.push({x:Math.random(),y:Math.random(),z:.3+Math.random()*.7,s:Math.random()*2+.6});
