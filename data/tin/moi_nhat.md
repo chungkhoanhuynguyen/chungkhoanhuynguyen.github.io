@@ -1,5 +1,8 @@
-# Tin nóng 2026-12-05 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-06 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
+- **[6] Iran bắt xuồng không người lái 'Mỹ triển khai để cứu phi công F-16'** – VnExpress Thế giới · Sat, 05 Dec 2026
+  Iran tuyên bố thu giữ xuồng không người lái Corsair mà Mỹ đã triển khai để giải cứu phi công của tiêm kích F-16 bị rơi gần Oman.
+  https://vnexpress.net/iran-bat-xuong-khong-nguoi-lai-my-trien-khai-de-cuu-phi-cong-f-16-5152838.html
 - **[6] UAV Iran 'phá hủy radar Patriot của Mỹ' khi tập kích Bahrain** – VnExpress Thế giới · Fri, 04 Dec 2026
   Các quan chức Mỹ tiết lộ cuộc tập kích của Iran nhằm vào Bahrain cách đây hai tuần đã phá hủy radar của tổ hợp phòng không Patriot.
   https://vnexpress.net/uav-iran-pha-huy-radar-patriot-cua-my-khi-tap-kich-bahrain-5152301.html
@@ -48,6 +51,9 @@
 - **[4] Loạt ngân hàng huy động hàng tỷ USD vốn ngoại** – VnExpress Kinh doanh · Thu, 03 Dec 2026
   Techcombank mới vay hợp vốn 1,45 tỷ USD, còn SHB phát hành trái phiếu bằng đôla Singapore, nối dài danh sách nhà băng tìm nguồn vốn quốc tế.
   https://vnexpress.net/loat-ngan-hang-huy-dong-hang-ty-usd-von-ngoai-5151574.html
+- **[4] Iran nói không còn tin Mỹ, cảnh báo tình hình ‘rất nguy hiểm’** – Tuổi Trẻ Thế giới · 12/5/2026 10:24:
+  Ngoại trưởng Iran Abbas Araghchi cảnh báo xung đột với Mỹ có thể vượt khỏi tầm kiểm soát bất cứ lúc nào.
+  https://tuoitre.vn/iran-noi-khong-con-tin-my-canh-bao-tinh-hinh-rat-nguy-hiem-100261205220954021.htm
 - **[4] Iran nói tiêm kích F-16 Mỹ gặp nạn do bị đồng đội bắn nhầm** – Tuổi Trẻ Thế giới · 12/5/2026 4:48:0
   Bộ tư lệnh trung ương Khatam al-Anbiya của Iran tuyên bố chiếc F-16 rơi gần eo biển Hormuz hôm 4-12 do một tiêm kích khác của phía Mỹ bắn nhầm.
   https://tuoitre.vn/iran-noi-tiem-kich-f-16-my-gap-nan-do-bi-dong-doi-ban-nham-10026120516353198.htm
@@ -69,9 +75,3 @@
 - **[3] Đòn chế giễu của nghị sĩ Mỹ với Jensen Huang trong phiên điều trần** – VnExpress Thế giới · Fri, 04 Dec 2026
   Các thượng nghị sĩ lưỡng đảng Mỹ chế giễu, chỉ trích Jensen Huang với giọng điệu gay gắt, khi CEO Nvidia ra điều trần công khai tại ủy ban Thượng viện.
   https://vnexpress.net/don-che-gieu-cua-nghi-si-my-voi-jensen-huang-trong-phien-dieu-tran-5152141.html
-- **[3] Jensen Huang lần đầu công khai thừa nhận quan hệ với Alice Huang** – VnExpress Thế giới · Fri, 04 Dec 2026
-  CEO Nvidia công khai xác nhận quan hệ tình ái với Alice Huang khi điều trần tại Thượng viện Mỹ, khẳng định không cung cấp thông tin nhạy cảm nào.
-  https://vnexpress.net/jensen-huang-lan-dau-cong-khai-thua-nhan-quan-he-voi-alice-huang-5152144.html
-- **[3] Jensen Huang mất 10 tỷ USD sau phiên điều trần** – VnExpress Kinh doanh · Sat, 05 Dec 2026
-  Tài sản của CEO Nvidia giảm 10 tỷ USD chỉ trong một phiên, do cổ phiếu hãng chip lao dốc sau phiên điều trần của Huang.
-  https://vnexpress.net/jensen-huang-mat-10-ty-usd-sau-phien-dieu-tran-5152601.html
