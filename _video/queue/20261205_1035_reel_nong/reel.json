@@ -1,0 +1,1638 @@
+[
+ {
+  "key": "SN0512VANG",
+  "tieu_de": "Vàng thế giới rơi hơn 2% trong một buổi: mua vàng miếng rồi bán ngay, nhà mình mất bao nhiêu???",
+  "hook": [
+   "VÀNG RƠI HƠN 2%",
+   "MUA LÀ LỖ NGAY?"
+  ],
+  "nhan": "ĐỌC BẢNG GIÁ · 4/12/2026",
+  "short_caption": "Chiều 4/12/2026 vàng thế giới giảm 2,3% còn 3.645 USD/ounce; vàng miếng SJC mua vào 131,5 triệu, bán ra 135,5 triệu mỗi lượng, chênh 4 triệu giữa hai chiều. Nguồn: Báo Đà Nẵng 4/12/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ CHỌN GÌ?",
+   "loi": "Chênh 4 triệu một lượng, anh chị A: vẫn giữ vàng để dành, hay B: chuyển sang kênh khác?",
+   "loi_doc": "Chênh bốn triệu một lượng, anh chị A: vẫn giữ vàng để dành, hay B: chuyển sang kênh khác?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ CHỌN GÌ?",
+    "dong": [
+     [
+      "A: GIỮ VÀNG",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: KÊNH KHÁC",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_crystallization_phenomenon_when_liquid_gold_solidifies_is_full_of_dendrites..webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wolframbarren_erkennen_-_how_to_detect_tungsten_filled_gold_bars.ogv",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "gold bullion bars",
+  "canh": [
+   {
+    "chu_to": "VÀNG RƠI MẠNH",
+    "loi": "Vàng thế giới rơi mạnh, mua vàng miếng lúc này có hời không? Khoan, chiều 4/12, vàng thế giới giảm 2,3%, còn 3.645 đô một ounce.",
+    "loi_doc": "Vàng thế giới rơi mạnh, mua vàng miếng lúc này có hời không? Khoan, chiều bốn tháng mười hai, vàng thế giới giảm hai phẩy ba phần trăm, còn ba nghìn sáu trăm bốn mươi lăm đô một ounce.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG THẾ GIỚI 13H31 · 4/12",
+     "dong": [
+      [
+       "3.645 USD/OUNCE",
+       96,
+       "vang"
+      ],
+      [
+       "GIẢM 2,3%",
+       90,
+       "do"
+      ]
+     ],
+     "nguon": "Báo Đà Nẵng 4/12/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "VÀNG RƠI MẠNH",
+      "MUA LÀ HỜI?"
+     ],
+     "lat": "NHÌN CẢ 2 CHIỀU GIÁ",
+     "tu": "Khoan",
+     "phu": "Báo Đà Nẵng · 4/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "2,3%"
+    ]
+   },
+   {
+    "chu_to": "131,5 VÀ 135,5",
+    "loi": "Cùng chiều 4/12, vàng miếng SJC bán ra 135,5 triệu một lượng, nhưng chỉ được mua lại 131,5 triệu.",
+    "loi_doc": "Cùng chiều bốn tháng mười hai, vàng miếng SJC bán ra một trăm ba mươi lăm phẩy năm triệu một lượng, nhưng chỉ được mua lại một trăm ba mươi mốt phẩy năm triệu.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "VÀNG MIẾNG SJC CHIỀU 4/12 (TRIỆU/LƯỢNG)",
+     "nguon": "Báo Đà Nẵng 4/12/2026",
+     "hang": [
+      [
+       "MUA VÀO",
+       131.5
+      ],
+      [
+       "BÁN RA",
+       135.5
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 140
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "VÀNG MIẾNG SJC · TRIỆU/LƯỢNG",
+     "a": [
+      "TIỆM MUA LẠI",
+      131.5
+     ],
+     "b": [
+      "TIỆM BÁN RA",
+      135.5
+     ],
+     "dv": "",
+     "tu_b": "135,5",
+     "max": 140,
+     "nguon": "Báo Đà Nẵng 4/12/2026"
+    },
+    "tu_khoa": [
+     "135,5"
+    ]
+   },
+   {
+    "chu_to": "MẤT 4 TRIỆU",
+    "loi": "Nghĩa là mua một lượng rồi bán ngay, nhà mình mất 4 triệu. Giá phải lên hơn 4 triệu mới bắt đầu hòa vốn.",
+    "loi_doc": "Nghĩa là mua một lượng rồi bán ngay, nhà mình mất bốn triệu. Giá phải lên hơn bốn triệu mới bắt đầu hòa vốn.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "MUA 1 LƯỢNG RỒI BÁN NGAY",
+     "dong": [
+      [
+       "MẤT 4 TRIỆU",
+       110,
+       "do"
+      ],
+      [
+       "CHÊNH MUA – BÁN",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Tính từ giá SJC chiều 4/12/2026"
+    },
+    "tu_khoa": [
+     "4 triệu",
+     "hòa vốn"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "SN0512CCCD",
+  "tieu_de": "Được bảo lấy thẻ căn cước che màn hình điện thoại: phụ huynh vừa chuyển tiền cho ai???",
+  "hook": [
+   "CHE MÀN HÌNH",
+   "BẰNG CĂN CƯỚC?"
+  ],
+  "nhan": "CẢNH BÁO · 5/12/2026",
+  "short_caption": "Công an tỉnh Cà Mau cảnh báo: kẻ gian giả cán bộ gọi phụ huynh báo hồ sơ của con bị sai, dụ quét mã QR đóng phí 10.000 đồng, rồi bảo dùng thẻ căn cước che màn hình để giấu khoản tiền lớn đang chuyển đi. Nguồn: Soha 5/12/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "NHÀ MÌNH THÌ SAO?",
+   "loi": "Gặp cuộc gọi này, anh chị A: gọi thẳng nhà trường, hay B: hỏi công an phường?",
+   "loi_doc": "Gặp cuộc gọi này, anh chị A: gọi thẳng nhà trường, hay B: hỏi công an phường?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "NHÀ MÌNH THÌ SAO?",
+    "dong": [
+     [
+      "A: GỌI NHÀ TRƯỜNG",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: HỎI CÔNG AN",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline_(time_lapse).webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "smartphone scam phone call",
+  "canh": [
+   {
+    "chu_to": "HỒ SƠ CỦA CON SAI?",
+    "loi": "Có người gọi báo hồ sơ của con bị sai, anh chị có làm theo? Khoan, Công an Cà Mau vừa cảnh báo chiêu này ngày 5/12.",
+    "loi_doc": "Có người gọi báo hồ sơ của con bị sai, anh chị có làm theo? Khoan, Công an Cà Mau vừa cảnh báo chiêu này ngày năm tháng mười hai.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CẢNH BÁO LỪA ĐẢO",
+     "dong": [
+      [
+       "HỒ SƠ CỦA CON",
+       84,
+       "trang"
+      ],
+      [
+       "BỊ SAI?",
+       120,
+       "do"
+      ]
+     ],
+     "nguon": "Soha 5/12/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "HỒ SƠ CỦA CON",
+      "BỊ SAI?"
+     ],
+     "lat": "CHIÊU LỪA MỚI",
+     "tu": "Khoan",
+     "phu": "Công an tỉnh Cà Mau · 5/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "hồ sơ"
+    ]
+   },
+   {
+    "chu_to": "PHÍ 10 NGHÌN",
+    "loi": "Kẻ gian giả cán bộ, dụ kết bạn Zalo, quét mã QR đóng phí hồ sơ 10 nghìn đồng.",
+    "loi_doc": "Kẻ gian giả cán bộ, dụ kết bạn Zalo, quét mã QR đóng phí hồ sơ mười nghìn đồng.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "BƯỚC 1: MỒI NHỎ",
+     "dong": [
+      [
+       "PHÍ HỒ SƠ",
+       72,
+       "trang"
+      ],
+      [
+       "10.000 ĐỒNG",
+       110,
+       "vang"
+      ]
+     ],
+     "nguon": "Soha 5/12/2026"
+    },
+    "tu_khoa": [
+     "10"
+    ]
+   },
+   {
+    "chu_to": "CHE MÀN HÌNH",
+    "loi": "Rồi chúng bảo quét lại mã, lấy thẻ căn cước che một phần màn hình. Phần bị che chính là số tiền lớn đang chuyển đi.",
+    "loi_doc": "Rồi chúng bảo quét lại mã, lấy thẻ căn cước che một phần màn hình. Phần bị che chính là số tiền lớn đang chuyển đi.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "BƯỚC 2: CHE MẮT",
+     "dong": [
+      [
+       "CHE MÀN HÌNH",
+       96,
+       "do"
+      ],
+      [
+       "= GIẤU SỐ TIỀN LỚN",
+       56,
+       "vang"
+      ]
+     ],
+     "nguon": "Soha 5/12/2026"
+    },
+    "tu_khoa": [
+     "căn cước",
+     "số tiền lớn"
+    ]
+   },
+   {
+    "chu_to": "CÔNG AN KHUYẾN CÁO",
+    "loi": "Công an khuyến cáo: không làm theo yêu cầu của người tự xưng cán bộ Công an, cơ quan nhà nước qua điện thoại khi chưa xác minh danh tính.",
+    "loi_doc": "Công an khuyến cáo: không làm theo yêu cầu của người tự xưng cán bộ Công an, cơ quan nhà nước qua điện thoại khi chưa xác minh danh tính.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CÔNG AN KHUYẾN CÁO",
+     "dong": [
+      [
+       "KHÔNG LÀM THEO",
+       90,
+       "vang"
+      ],
+      [
+       "KHI CHƯA XÁC MINH",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "Soha 5/12/2026"
+    },
+    "dt": {
+     "loai": "ban_goc",
+     "dong": [
+      [
+       "CÔNG AN TỈNH CÀ MAU KHUYẾN CÁO",
+       "dau"
+      ],
+      [
+       "không làm theo yêu cầu của người tự xưng",
+       "dam"
+      ],
+      [
+       "cán bộ Công an, cơ quan nhà nước",
+       "dam"
+      ],
+      [
+       "qua điện thoại khi chưa xác minh danh tính",
+       "dam"
+      ]
+     ],
+     "to": [
+      [
+       1,
+       "không làm theo"
+      ],
+      [
+       3,
+       "xác minh"
+      ]
+     ],
+     "nhan": "BẢN GỐC",
+     "nguon": "Soha 5/12/2026 dẫn Công an tỉnh Cà Mau"
+    },
+    "tu_khoa": [
+     "không làm theo"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "SN0512GIACON",
+  "tieu_de": "Tin nhắn con gái xin chuyển 100 triệu: một cuộc gọi lại đã giữ được cả khoản tiền???",
+  "hook": [
+   "CON NHẮN XIN",
+   "100 TRIỆU?"
+  ],
+  "nhan": "CẢNH BÁO · 4/12/2026",
+  "short_caption": "Ngày 2/12/2026 ở xã Hoài Ân, Gia Lai, một phụ nữ nhận tin nhắn Messenger đề nghị chuyển tiền cho con gái, ra ngân hàng chuyển 100 triệu; nhân viên bảo gọi thẳng cho con và phát hiện kẻ gian mạo danh. Nguồn: Kenh14 4/12/2026 dẫn Công an tỉnh Gia Lai.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "NHÀ MÌNH CÓ CHƯA?",
+   "loi": "Nhà mình có câu mật khẩu riêng để xác minh chưa, A: có rồi, hay B: tối nay đặt luôn?",
+   "loi_doc": "Nhà mình có câu mật khẩu riêng để xác minh chưa, A: có rồi, hay B: tối nay đặt luôn?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CÂU MẬT KHẨU CẢ NHÀ",
+    "dong": [
+     [
+      "A: CÓ RỒI",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: TỐI NAY ĐẶT",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline_(time_lapse).webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "mobile phone text message",
+  "canh": [
+   {
+    "chu_to": "CON NHẮN XIN TIỀN",
+    "loi": "Con nhắn tin xin chuyển tiền gấp, anh chị có chuyển ngay không? Khoan, ngày 2/12 ở Gia Lai, một người mẹ suýt mất 100 triệu vì tin nhắn như vậy.",
+    "loi_doc": "Con nhắn tin xin chuyển tiền gấp, anh chị có chuyển ngay không? Khoan, ngày hai tháng mười hai ở Gia Lai, một người mẹ suýt mất một trăm triệu vì tin nhắn như vậy.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "XÃ HOÀI ÂN, GIA LAI · 2/12",
+     "dong": [
+      [
+       "SUÝT MẤT",
+       80,
+       "trang"
+      ],
+      [
+       "100 TRIỆU",
+       120,
+       "do"
+      ]
+     ],
+     "nguon": "Kenh14 4/12/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "CON NHẮN",
+      "CHUYỂN GẤP TIỀN?"
+     ],
+     "lat": "KẺ GIAN MẠO DANH",
+     "tu": "Khoan",
+     "phu": "Công an tỉnh Gia Lai · 4/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "100"
+    ]
+   },
+   {
+    "chu_to": "RA QUẦY CHUYỂN TIỀN",
+    "loi": "Bà nhận tin nhắn Messenger đề nghị chuyển tiền cho con gái, liền ra quầy ngân hàng để chuyển 100 triệu.",
+    "loi_doc": "Bà nhận tin nhắn Messenger đề nghị chuyển tiền cho con gái, liền ra quầy ngân hàng để chuyển một trăm triệu.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "TIN NHẮN MESSENGER",
+     "dong": [
+      [
+       "CHUYỂN CHO CON",
+       84,
+       "trang"
+      ],
+      [
+       "100 TRIỆU",
+       110,
+       "vang"
+      ]
+     ],
+     "nguon": "Kenh14 4/12/2026"
+    },
+    "tu_khoa": [
+     "Messenger"
+    ]
+   },
+   {
+    "chu_to": "1 CUỘC GỌI",
+    "loi": "Nhân viên bảo bà gọi thẳng cho con. Chỉ một cuộc gọi, bà phát hiện kẻ gian đang mạo danh người thân.",
+    "loi_doc": "Nhân viên bảo bà gọi thẳng cho con. Chỉ một cuộc gọi, bà phát hiện kẻ gian đang mạo danh người thân.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CÁCH CHẶN",
+     "dong": [
+      [
+       "1 CUỘC GỌI",
+       110,
+       "vang"
+      ],
+      [
+       "GỌI ĐÚNG SỐ ĐÃ LƯU",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Kenh14 4/12/2026"
+    },
+    "tu_khoa": [
+     "gọi thẳng"
+    ]
+   },
+   {
+    "chu_to": "CÔNG AN KHUYẾN CÁO",
+    "loi": "Công an xã Hoài Ân khuyến cáo: tuyệt đối không chuyển tiền khi chưa xác minh chính xác người nhận.",
+    "loi_doc": "Công an xã Hoài Ân khuyến cáo: tuyệt đối không chuyển tiền khi chưa xác minh chính xác người nhận.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CÔNG AN KHUYẾN CÁO",
+     "dong": [
+      [
+       "KHÔNG CHUYỂN TIỀN",
+       84,
+       "vang"
+      ],
+      [
+       "KHI CHƯA XÁC MINH",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "Kenh14 4/12/2026"
+    },
+    "dt": {
+     "loai": "ban_goc",
+     "dong": [
+      [
+       "CÔNG AN XÃ HOÀI ÂN KHUYẾN CÁO",
+       "dau"
+      ],
+      [
+       "tuyệt đối không chuyển tiền",
+       "dam"
+      ],
+      [
+       "khi chưa xác minh chính xác người nhận",
+       "dam"
+      ]
+     ],
+     "to": [
+      [
+       1,
+       "tuyệt đối"
+      ],
+      [
+       2,
+       "xác minh"
+      ]
+     ],
+     "nhan": "BẢN GỐC",
+     "nguon": "Kenh14 4/12/2026 dẫn Công an tỉnh Gia Lai"
+    },
+    "tu_khoa": [
+     "tuyệt đối"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "SP0512CUBA",
+  "tieu_de": "Nhân viên ngân hàng can ngăn mà bà vẫn đòi chuyển 100 triệu: bố mẹ mình có như vậy???",
+  "hook": [
+   "CAN MÃI",
+   "VẪN ĐÒI CHUYỂN?"
+  ],
+  "nhan": "CẢNH BÁO · 4/12/2026",
+  "short_caption": "Sáng 4/12/2026 ở xã Thái Thụy, Hưng Yên, một bà cụ ra quầy ngân hàng đòi chuyển 100 triệu vào tài khoản nằm trong danh sách cảnh báo lừa đảo; khuyên can không được, ngân hàng báo công an xã. Nguồn: Gia đình & Xã hội 4/12/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "BỐ MẸ MÌNH THÌ SAO?",
+   "loi": "Bố mẹ ở nhà nhận cuộc gọi lạ, anh chị A: dặn gọi con trước, hay B: giữ thẻ giúp bố mẹ?",
+   "loi_doc": "Bố mẹ ở nhà nhận cuộc gọi lạ, anh chị A: dặn gọi con trước, hay B: giữ thẻ giúp bố mẹ?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "BỐ MẸ MÌNH THÌ SAO?",
+    "dong": [
+     [
+      "A: GỌI CON TRƯỚC",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: GIỮ THẺ GIÚP",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "CAN MÃI KHÔNG ĐƯỢC",
+    "loi": "Người ngăn mình chuyển tiền là ân nhân hay người cản đường? 10 giờ 30 sáng 4/12, ở Hưng Yên, một bà cụ ra quầy ngân hàng đòi chuyển 100 triệu.",
+    "loi_doc": "Người ngăn mình chuyển tiền là ân nhân hay người cản đường? Mười giờ ba mươi sáng bốn tháng mười hai, ở Hưng Yên, một bà cụ ra quầy ngân hàng đòi chuyển một trăm triệu.",
+    "anh": [
+     "elderly woman bank counter||bank teller"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "XÃ THÁI THỤY, HƯNG YÊN · 4/12",
+     "dong": [
+      [
+       "ĐÒI CHUYỂN",
+       80,
+       "trang"
+      ],
+      [
+       "100 TRIỆU",
+       120,
+       "do"
+      ]
+     ],
+     "nguon": "Gia đình & Xã hội 4/12/2026"
+    },
+    "tu_khoa": [
+     "100"
+    ]
+   },
+   {
+    "chu_to": "TÀI KHOẢN BỊ CẢNH BÁO",
+    "loi": "Tài khoản nhận tiền nằm trong danh sách cảnh báo lừa đảo. Nhân viên giải thích, khuyên can, nhưng bà vẫn muốn chuyển.",
+    "loi_doc": "Tài khoản nhận tiền nằm trong danh sách cảnh báo lừa đảo. Nhân viên giải thích, khuyên can, nhưng bà vẫn muốn chuyển.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "TÀI KHOẢN NHẬN TIỀN",
+     "dong": [
+      [
+       "CÓ TRONG",
+       70,
+       "trang"
+      ],
+      [
+       "DANH SÁCH CẢNH BÁO",
+       70,
+       "do"
+      ]
+     ],
+     "nguon": "Gia đình & Xã hội 4/12/2026"
+    },
+    "tu_khoa": [
+     "cảnh báo"
+    ]
+   },
+   {
+    "chu_to": "CÔNG AN ĐẾN",
+    "loi": "Ngân hàng báo công an xã. Nghe phân tích, bà bình tĩnh lại và nhận ra mình suýt thành nạn nhân của tội phạm công nghệ cao.",
+    "loi_doc": "Ngân hàng báo công an xã. Nghe phân tích, bà bình tĩnh lại và nhận ra mình suýt thành nạn nhân của tội phạm công nghệ cao.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "KẾT QUẢ",
+     "dong": [
+      [
+       "GIỮ ĐƯỢC",
+       80,
+       "trang"
+      ],
+      [
+       "100 TRIỆU",
+       110,
+       "vang"
+      ]
+     ],
+     "nguon": "Gia đình & Xã hội 4/12/2026"
+    },
+    "tu_khoa": [
+     "công an"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "SP0512NFT",
+  "tieu_de": "Rủ thêm người vào để hưởng hoa hồng: hơn 13 tỉ đồng đã biến mất thế nào???",
+  "hook": [
+   "RỦ NGƯỜI VÀO",
+   "ĂN HOA HỒNG?"
+  ],
+  "nhan": "TIN NÓNG · 5/12/2026",
+  "short_caption": "Viện Kiểm sát nhân dân tỉnh Thái Nguyên truy tố một nhóm dùng website giao dịch NFT, thu phí bằng đồng tiền tự tạo, trả hoa hồng theo tầng; bị cáo buộc chiếm đoạt hơn 13 tỉ đồng. Nguồn: An ninh Thủ đô 5/12/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ GẶP CHƯA?",
+   "loi": "Có người rủ vào kênh hưởng hoa hồng theo tầng, anh chị A: từ chối luôn, hay B: tìm hiểu thử?",
+   "loi_doc": "Có người rủ vào kênh hưởng hoa hồng theo tầng, anh chị A: từ chối luôn, hay B: tìm hiểu thử?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "RỦ VÀO ĂN HOA HỒNG",
+    "dong": [
+     [
+      "A: TỪ CHỐI",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: TÌM HIỂU",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "HƠN 13 TỈ",
+    "loi": "Được trả hoa hồng mỗi khi người mình rủ vào giao dịch, nghe có hấp dẫn? Ngày 5/12, Viện Kiểm sát tỉnh Thái Nguyên truy tố một vụ như vậy, chiếm đoạt hơn 13 tỉ đồng.",
+    "loi_doc": "Được trả hoa hồng mỗi khi người mình rủ vào giao dịch, nghe có hấp dẫn? Ngày năm tháng mười hai, Viện Kiểm sát tỉnh Thái Nguyên truy tố một vụ như vậy, chiếm đoạt hơn mười ba tỉ đồng.",
+    "anh": [
+     "laptop cryptocurrency screen||computer screen code"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "BỊ CÁO BUỘC CHIẾM ĐOẠT",
+     "dong": [
+      [
+       "HƠN 13 TỈ",
+       120,
+       "do"
+      ],
+      [
+       "ĐỒNG",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "An ninh Thủ đô 5/12/2026"
+    },
+    "tu_khoa": [
+     "13"
+    ]
+   },
+   {
+    "chu_to": "TỰ TẠO ĐỒNG TIỀN",
+    "loi": "Theo cáo trạng, người đứng đầu lập website mua bán NFT, thu phí bằng một đồng tiền số do chính mình tạo ra.",
+    "loi_doc": "Theo cáo trạng, người đứng đầu lập website mua bán N F T, thu phí bằng một đồng tiền số do chính mình tạo ra.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "THEO CÁO TRẠNG",
+     "dong": [
+      [
+       "PHÍ TRẢ BẰNG",
+       70,
+       "trang"
+      ],
+      [
+       "ĐỒNG TIỀN TỰ TẠO",
+       80,
+       "vang"
+      ]
+     ],
+     "nguon": "An ninh Thủ đô 5/12/2026"
+    },
+    "tu_khoa": [
+     "tự tạo",
+     "chính mình"
+    ]
+   },
+   {
+    "chu_to": "TIỀN SAU TRẢ TRƯỚC",
+    "loi": "Tiền người vào sau dùng trả cho người vào trước. Họ còn dùng phần mềm tự mua NFT để giữ niềm tin. Hết người mới nạp, hệ thống sụp.",
+    "loi_doc": "Tiền người vào sau dùng trả cho người vào trước. Họ còn dùng phần mềm tự mua N F T để giữ niềm tin. Hết người mới nạp, hệ thống sụp.",
+    "anh": [],
+    "the": {
+     "loai": "pheu",
+     "tieu": "MÔ HÌNH ĐA CẤP",
+     "nguon": "An ninh Thủ đô 5/12/2026",
+     "tren": [
+      "NGƯỜI VÀO SAU",
+      "NẠP TIỀN"
+     ],
+     "duoi": [
+      "NGƯỜI VÀO TRƯỚC",
+      "NHẬN TIỀN",
+      "HẾT NGƯỜI MỚI = SỤP"
+     ]
+    },
+    "tu_khoa": [
+     "sụp"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "SP0512HEO",
+  "tieu_de": "Heo hơi giảm suốt tuần, sao thịt ba rọi ngoài chợ vẫn đắt???",
+  "hook": [
+   "HEO HƠI GIẢM",
+   "THỊT CHỢ VẪN ĐẮT?"
+  ],
+  "nhan": "GIÁ CHỢ · 5/12/2026",
+  "short_caption": "Ngày 5/12/2026 heo hơi TP.HCM và Đồng Nai còn 55.000 đồng/kg, miền Bắc 52.000–53.000 đồng/kg; trong khi ba rọi ở chợ, siêu thị TP.HCM 157.000 đồng/kg. Nguồn: Thanh Niên 5/12/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ĐI CHỢ TUẦN NÀY",
+   "loi": "Đi chợ tuần này, anh chị thấy thịt heo A: đã rẻ hơn, hay B: vẫn y như cũ?",
+   "loi_doc": "Đi chợ tuần này, anh chị thấy thịt heo A: đã rẻ hơn, hay B: vẫn y như cũ?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "THỊT HEO TUẦN NÀY",
+    "dong": [
+     [
+      "A: RẺ HƠN",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: VẪN NHƯ CŨ",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "55 NGHÌN MỘT KÝ",
+    "loi": "Heo hơi giảm, sao tiền chợ nhà mình chưa nhẹ? Sáng 5/12, heo hơi TP.HCM và Đồng Nai còn 55 nghìn một ký, giảm thêm 1 nghìn.",
+    "loi_doc": "Heo hơi giảm, sao tiền chợ nhà mình chưa nhẹ? Sáng năm tháng mười hai, heo hơi Thành phố Hồ Chí Minh và Đồng Nai còn năm mươi lăm nghìn một ký, giảm thêm một nghìn.",
+    "anh": [
+     "pig farm Vietnam||pigs farm"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "HEO HƠI TP.HCM · 5/12",
+     "dong": [
+      [
+       "55.000 Đ/KG",
+       100,
+       "vang"
+      ],
+      [
+       "GIẢM 1.000",
+       70,
+       "do"
+      ]
+     ],
+     "nguon": "Thanh Niên 5/12/2026"
+    },
+    "tu_khoa": [
+     "55"
+    ]
+   },
+   {
+    "chu_to": "MIỀN BẮC CŨNG GIẢM",
+    "loi": "Miền Bắc còn 52 đến 53 nghìn, tuần đầu tháng 12 giảm bình quân khoảng 3 nghìn một ký, vì người nuôi đẩy bán và hàng nhập khẩu tăng.",
+    "loi_doc": "Miền Bắc còn năm mươi hai đến năm mươi ba nghìn, tuần đầu tháng mười hai giảm bình quân khoảng ba nghìn một ký, vì người nuôi đẩy bán và hàng nhập khẩu tăng.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "HEO HƠI MIỀN BẮC",
+     "dong": [
+      [
+       "52.000–53.000",
+       90,
+       "vang"
+      ],
+      [
+       "Đ/KG",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "Thanh Niên 5/12/2026"
+    },
+    "tu_khoa": [
+     "3"
+    ]
+   },
+   {
+    "chu_to": "BA RỌI 157 NGHÌN",
+    "loi": "Nhưng ở chợ và siêu thị TP.HCM, ba rọi vẫn 157 nghìn, sườn non 165 nghìn một ký.",
+    "loi_doc": "Nhưng ở chợ và siêu thị Thành phố Hồ Chí Minh, ba rọi vẫn một trăm năm mươi bảy nghìn, sườn non một trăm sáu mươi lăm nghìn một ký.",
+    "anh": [
+     "pork belly market||raw pork meat"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "GIÁ BÁN LẺ TP.HCM (NGHÌN Đ/KG)",
+     "nguon": "Thanh Niên 5/12/2026",
+     "hang": [
+      [
+       "HEO HƠI",
+       55
+      ],
+      [
+       "BA RỌI",
+       157
+      ],
+      [
+       "SƯỜN NON",
+       165
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 180
+    },
+    "tu_khoa": [
+     "157"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "SP0512DAU",
+  "tieu_de": "Dầu thế giới rơi về quanh 90 đô một thùng: bình xăng nhà mình đang ở mức nào???",
+  "hook": [
+   "DẦU RƠI",
+   "VỀ 90 ĐÔ?"
+  ],
+  "nhan": "TIN NÓNG · 5/12/2026",
+  "short_caption": "Ngày 5/12/2026 dầu Brent còn 90,64 USD/thùng, giảm 2,47%; WTI 82,31 USD/thùng, do tồn kho Mỹ tăng và sản lượng Mỹ lập kỷ lục. Trong nước, xăng E5 RON 92 đang 17.840 đồng/lít từ 15h ngày 3/12. Nguồn: index.vn 5/12/2026 dẫn OilPrice.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ĐỔ XĂNG TUẦN NÀY",
+   "loi": "Đổ xăng tuần này, anh chị A: đổ đầy bình, hay B: đổ vừa đủ đi?",
+   "loi_doc": "Đổ xăng tuần này, anh chị A: đổ đầy bình, hay B: đổ vừa đủ đi?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ĐỔ XĂNG TUẦN NÀY",
+    "dong": [
+     [
+      "A: ĐỔ ĐẦY BÌNH",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: VỪA ĐỦ ĐI",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "90,64 ĐÔ",
+    "loi": "Dầu thế giới rơi, bình xăng nhà mình có nhẹ theo? Ngày 5/12, dầu Brent còn 90,64 đô một thùng, giảm 2,47%.",
+    "loi_doc": "Dầu thế giới rơi, bình xăng nhà mình có nhẹ theo? Ngày năm tháng mười hai, dầu Brent còn chín mươi phẩy sáu mươi tư đô một thùng, giảm hai phẩy bốn mươi bảy phần trăm.",
+    "anh": [
+     "oil pumpjack||oil field"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "DẦU BRENT · 5/12",
+     "dong": [
+      [
+       "90,64 USD",
+       110,
+       "vang"
+      ],
+      [
+       "GIẢM 2,47%",
+       80,
+       "do"
+      ]
+     ],
+     "nguon": "index.vn 5/12/2026 dẫn OilPrice"
+    },
+    "tu_khoa": [
+     "90,64"
+    ]
+   },
+   {
+    "chu_to": "VÌ SAO RƠI?",
+    "loi": "Vì tồn kho dầu của Mỹ tăng, sản lượng Mỹ lập kỷ lục sáu tuần liên tiếp, và thị trường lo dư cung.",
+    "loi_doc": "Vì tồn kho dầu của Mỹ tăng, sản lượng Mỹ lập kỷ lục sáu tuần liên tiếp, và thị trường lo dư cung.",
+    "anh": [
+     "oil storage tanks||oil tanks"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "LÝ DO",
+     "dong": [
+      [
+       "TỒN KHO MỸ TĂNG",
+       70,
+       "trang"
+      ],
+      [
+       "LO DƯ CUNG",
+       90,
+       "vang"
+      ]
+     ],
+     "nguon": "index.vn 5/12/2026 dẫn OilPrice"
+    },
+    "tu_khoa": [
+     "dư cung"
+    ]
+   },
+   {
+    "chu_to": "XĂNG E5 17.840",
+    "loi": "Trong nước, từ 15 giờ ngày 3/12, xăng E5 RON 92 đang 17.840 đồng một lít.",
+    "loi_doc": "Trong nước, từ mười lăm giờ ngày ba tháng mười hai, xăng E năm RON chín mươi hai đang mười bảy nghìn tám trăm bốn mươi đồng một lít.",
+    "anh": [
+     "gas station fuel pump||filling up car fuel"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "XĂNG E5 RON 92 · TỪ 3/12",
+     "dong": [
+      [
+       "17.840",
+       120,
+       "vang"
+      ],
+      [
+       "ĐỒNG/LÍT",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "index.vn 5/12/2026 dẫn OilPrice"
+    },
+    "tu_khoa": [
+     "17.840"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "SP0512DIENTU",
+  "tieu_de": "iPhone đắt thêm 100 đô sau một năm: vì sao AI khiến điện thoại, laptop lên giá???",
+  "hook": [
+   "ĐIỆN THOẠI",
+   "ĐẮT LÊN VÌ AI?"
+  ],
+  "nhan": "TIN 29/11/2026",
+  "short_caption": "Theo VnExpress 29/11/2026 dẫn Forbes và New York Times: iPhone 17 bản 256 GB tại Mỹ 899 USD so với 799 USD một năm trước; chỉ số giá xuất xưởng máy tính và điện tử của Mỹ tháng 10 cao nhất từ 2003 vì các hãng AI mua lượng lớn chip nhớ, RAM.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "MÁY CŨ NHÀ MÌNH",
+   "loi": "Điện thoại cũ nhà mình, anh chị A: dùng thêm một năm, hay B: đổi máy dịp Tết?",
+   "loi_doc": "Điện thoại cũ nhà mình, anh chị A: dùng thêm một năm, hay B: đổi máy dịp Tết?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "MÁY CŨ NHÀ MÌNH",
+    "dong": [
+     [
+      "A: DÙNG THÊM",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: ĐỔI DỊP TẾT",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "899 ĐÔ",
+    "loi": "Định đổi điện thoại dịp Tết, anh chị có thấy máy đắt lên? Tại Mỹ, iPhone 17 bản 256 GB giờ 899 đô, năm trước 799 đô.",
+    "loi_doc": "Định đổi điện thoại dịp Tết, anh chị có thấy máy đắt lên? Tại Mỹ, iPhone mười bảy bản hai trăm năm mươi sáu G B giờ tám trăm chín mươi chín đô, năm trước bảy trăm chín mươi chín đô.",
+    "anh": [
+     "smartphone store||mobile phone shop"
+    ],
+    "the": {
+     "loai": "cot",
+     "tieu": "IPHONE 17 256GB TẠI MỸ (USD)",
+     "nguon": "VnExpress 29/11/2026 dẫn Forbes, NYT",
+     "hang": [
+      [
+       "NĂM TRƯỚC",
+       799
+      ],
+      [
+       "NAY",
+       899
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 1000
+    },
+    "tu_khoa": [
+     "899"
+    ]
+   },
+   {
+    "chu_to": "CAO NHẤT TỪ 2003",
+    "loi": "Chỉ số giá xuất xưởng máy tính và điện tử của Mỹ tháng 10 cao nhất từ năm 2003, tăng 14,5%.",
+    "loi_doc": "Chỉ số giá xuất xưởng máy tính và điện tử của Mỹ tháng mười cao nhất từ năm hai nghìn không trăm linh ba, tăng mười bốn phẩy năm phần trăm.",
+    "anh": [
+     "laptop computers store||laptop"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "GIÁ XUẤT XƯỞNG ĐIỆN TỬ MỸ · T10",
+     "dong": [
+      [
+       "TĂNG 14,5%",
+       110,
+       "do"
+      ],
+      [
+       "CAO NHẤT TỪ 2003",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "VnExpress 29/11/2026 dẫn Forbes, NYT"
+    },
+    "tu_khoa": [
+     "14,5"
+    ]
+   },
+   {
+    "chu_to": "AI MUA HẾT CHIP",
+    "loi": "Thủ phạm: các hãng làm hạ tầng AI mua lượng lớn chip nhớ, RAM, đẩy giá linh kiện tăng nhiều lần.",
+    "loi_doc": "Thủ phạm: các hãng làm hạ tầng AI mua lượng lớn chip nhớ, RAM, đẩy giá linh kiện tăng nhiều lần.",
+    "anh": [
+     "memory chip RAM||computer memory module"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÌ SAO ĐẮT?",
+     "dong": [
+      [
+       "AI MUA CHIP NHỚ",
+       84,
+       "vang"
+      ],
+      [
+       "LINH KIỆN TĂNG GIÁ",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "VnExpress 29/11/2026 dẫn Forbes, NYT"
+    },
+    "tu_khoa": [
+     "chip nhớ"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "SP0512KHOINGOAI",
+  "tieu_de": "Nhà đầu tư nước ngoài quay lại mua cổ phiếu Việt: họ đang chọn nhóm nào???",
+  "hook": [
+   "NGOẠI QUAY LẠI",
+   "MUA GÌ?"
+  ],
+  "nhan": "TIN NÓNG · 4/12/2026",
+  "short_caption": "Phiên 4/12/2026 VN-Index tăng 9,81 điểm lên 1.659,55; khối ngoại mua ròng khoảng 164,76 tỷ đồng trên HOSE, mua nhiều nhất FPT, TCB, MBB. Nguồn: Vietstock 4/12/2026.",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ THEO AI?",
+   "loi": "Khối ngoại mua lại, anh chị A: nhìn theo họ, hay B: giữ kế hoạch của mình?",
+   "loi_doc": "Khối ngoại mua lại, anh chị A: nhìn theo họ, hay B: giữ kế hoạch của mình?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ THEO AI?",
+    "dong": [
+     [
+      "A: NHÌN KHỐI NGOẠI",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: KẾ HOẠCH RIÊNG",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "ĐẢO CHIỀU BUỔI CHIỀU",
+    "loi": "Người nước ngoài bán suốt mấy tuần, giờ quay lại mua? Phiên 4/12, trưa họ còn bán ròng, nhưng cuối ngày mua ròng khoảng 165 tỷ trên sàn HOSE.",
+    "loi_doc": "Người nước ngoài bán suốt mấy tuần, giờ quay lại mua? Phiên bốn tháng mười hai, trưa họ còn bán ròng, nhưng cuối ngày mua ròng khoảng một trăm sáu mươi lăm tỷ trên sàn HOSE.",
+    "anh": [
+     "stock market screen||stock exchange board"
+    ],
+    "the": {
+     "loai": "lon",
+     "tieu": "KHỐI NGOẠI · HOSE · 4/12",
+     "dong": [
+      [
+       "MUA RÒNG",
+       80,
+       "trang"
+      ],
+      [
+       "164,76 TỶ",
+       110,
+       "vang"
+      ]
+     ],
+     "nguon": "Vietstock 4/12/2026"
+    },
+    "tu_khoa": [
+     "165"
+    ]
+   },
+   {
+    "chu_to": "CHỌN NHÓM NÀO?",
+    "loi": "Mua nhiều nhất là FPT 169 tỷ, Techcombank 95 tỷ, MB 78 tỷ, tức công nghệ và ngân hàng.",
+    "loi_doc": "Mua nhiều nhất là F P T một trăm sáu mươi chín tỷ, Techcombank chín mươi lăm tỷ, M B bảy mươi tám tỷ, tức công nghệ và ngân hàng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "KHỐI NGOẠI MUA RÒNG 4/12 (TỶ ĐỒNG)",
+     "nguon": "Vietstock 4/12/2026",
+     "hang": [
+      [
+       "FPT",
+       169.25
+      ],
+      [
+       "TCB",
+       94.67
+      ],
+      [
+       "MBB",
+       77.56
+      ]
+     ],
+     "noi": [
+      0
+     ],
+     "dv": "",
+     "max": 180
+    },
+    "tu_khoa": [
+     "FPT"
+    ]
+   },
+   {
+    "chu_to": "VN-INDEX 1.659",
+    "loi": "VN-Index đóng cửa 1.659,55 điểm, tăng 9,81 điểm. Ngành công nghệ thông tin tăng 2,8%.",
+    "loi_doc": "VN-Index đóng cửa một nghìn sáu trăm năm mươi chín phẩy năm mươi lăm điểm, tăng chín phẩy tám mươi mốt điểm. Ngành công nghệ thông tin tăng hai phẩy tám phần trăm.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "VN-INDEX · 4/12",
+     "dong": [
+      [
+       "1.659,55",
+       110,
+       "vang"
+      ],
+      [
+       "TĂNG 9,81 ĐIỂM",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "Vietstock 4/12/2026"
+    },
+    "tu_khoa": [
+     "1.659"
+    ]
+   }
+  ]
+ }
+]
