@@ -12,6 +12,12 @@
 - **[5] Mỹ mất 6.000 việc làm trong tháng 11, giá vàng bật tăng lên sát 3.800 USD/ounce** – Tuổi Trẻ Kinh doanh · 12/5/2026 10:02:
   Giá vàng kết thúc tuần giao dịch hôm nay, 5-12, ở mức 3.796,1 USD/ounce, tăng 166 USD/ounce so với mức đáy hôm qua, sau khi số liệu việc làm tại Mỹ xấu hơn mong đợi.
   https://tuoitre.vn/my-mat-6000-viec-lam-trong-thang-11-gia-vang-bat-tang-len-sat-3800-usd-ounce-100261205094320283.htm
+- **[4] Đầu bếp gốc Á qua đời sau khi bị nhóm thiếu niên hành hung** – VnExpress Thế giới · Sat, 05 Dec 2026
+  Jie Cai Liang, đầu bếp nhập cư người Trung Quốc, tử vong sau khi bị các thiếu niên đấm đá liên tục vào đầu gây vỡ xương sọ, xuất huyết não.
+  https://vnexpress.net/dau-bep-goc-a-qua-doi-sau-khi-bi-nhom-thieu-nien-hanh-hung-5152699.html
+- **[4] Những lô dầu Iran vượt qua hàng rào phong tỏa của Mỹ** – VnExpress Thế giới · Sat, 05 Dec 2026
+  Iran đang dùng nhiều cách đưa dầu và nhiên liệu vượt qua vòng phong tỏa hải quân của Mỹ, tạo nguồn thu đủ giúp họ duy trì năng lực chiến đấu.
+  https://vnexpress.net/nhung-lo-dau-iran-vuot-qua-hang-rao-phong-toa-cua-my-5151351.html
 - **[4] Tiêm kích F-16 Mỹ rơi ở Hormuz, có khả năng bị Iran bắn hạ** – VnExpress Thế giới · Sat, 05 Dec 2026
   Tiêm kích F-16 Mỹ rơi xuống eo biển Hormuz khi làm nhiệm vụ tuần tra mà chưa rõ nguyên nhân, phi công được giải cứu thành công.
   https://vnexpress.net/tiem-kich-f-16-my-roi-o-hormuz-co-kha-nang-bi-iran-ban-ha-5152586.html
@@ -39,6 +45,9 @@
 - **[4] Loạt ngân hàng huy động hàng tỷ USD vốn ngoại** – VnExpress Kinh doanh · Thu, 03 Dec 2026
   Techcombank mới vay hợp vốn 1,45 tỷ USD, còn SHB phát hành trái phiếu bằng đôla Singapore, nối dài danh sách nhà băng tìm nguồn vốn quốc tế.
   https://vnexpress.net/loat-ngan-hang-huy-dong-hang-ty-usd-von-ngoai-5151574.html
+- **[4] Phi cơ Trung Quốc gây chú ý vì giống UFO bí ẩn từng xuất hiện ở Mỹ** – Tuổi Trẻ Thế giới · 12/5/2026 1:03:0
+  Mẫu phi cơ sáu quạt ống của Trung Quốc có hình dáng thấp, dẹt và khả năng cất cánh thẳng đứng.
+  https://tuoitre.vn/phi-co-trung-quoc-gay-chu-y-vi-giong-ufo-bi-an-tung-xuat-hien-o-my-100261205121745008.htm
 - **[4] FBI áp giải Emylee Thai, nghi phạm bị 'truy nã gắt gao nhất' về Mỹ** – Tuổi Trẻ Thế giới · 12/5/2026 10:46:
   FBI và Bộ Tư pháp Mỹ thông báo bà Emylee Thai, nằm trong danh sách 'Những kẻ lừa đảo bị truy nã gắt gao nhất', đã bị áp giải về Mỹ sau thời gian bỏ trốn ở nước ngoài.
   https://tuoitre.vn/fbi-ap-giai-emylee-thai-nghi-pham-bi-truy-na-gat-gao-nhat-ve-my-100261205092150273.htm
@@ -51,12 +60,6 @@
 - **[4] Tin tức thế giới 4-12: Chip Nvidia bị buôn lậu qua Trung Quốc; Đức gửi thêm tên lửa cho Ukraine** – Tuổi Trẻ Thế giới · 12/4/2026 6:27:0
   CEO Jensen Huang cho rằng máy tính gắn chip Nvidia bị đưa sang Trung Quốc; 500 binh sĩ quốc tế sắp được triển khai tới Gaza.
   https://tuoitre.vn/tin-tuc-the-gioi-4-12-chip-nvidia-bi-buon-lau-qua-trung-quoc-duc-gui-them-ten-lua-cho-ukraine-10026120406071633.htm
-- **[4] Quan hệ với Mỹ rạn nứt, Đan Mạch hợp tác với Pháp về răn đe hạt nhân** – Tuổi Trẻ Thế giới · 12/3/2026 5:33:0
-  Đan Mạch và Pháp sẽ ký tuyên bố về ý định răn đe hạt nhân, khi châu Âu tăng cường năng lực tự chủ quốc phòng và an ninh.
-  https://tuoitre.vn/quan-he-voi-my-ran-nut-dan-mach-hop-tac-voi-phap-ve-ran-de-hat-nhan-100261203161728933.htm
-- **[4] Tin tức quốc tế ngày 3.12: Mỹ cảnh báo về Ukraine, Israel có diễn biến nóng** – Thanh Niên Thế giới · Thu, 03 Dec 26 0
-  Ngoại trưởng Mỹ Marco Rubio cảnh báo nguy cơ xung đột tại Ukraine lan rộng trong khi cuộc đàm phán lập chính phủ mới tại Israel có diễn biến bất ngờ.
-  https://thanhnien.vn/tin-tuc-quoc-te-ngay-312-my-canh-bao-ve-ukraine-israel-co-dien-bien-nong-185261203062819234.htm
 - **[3] Jensen Huang nói 'không biết, không nhớ' 260 lần khi điều trần trước Hạ viện Mỹ** – VnExpress Thế giới · Sat, 05 Dec 2026
   Hạ viện Mỹ công bố lời khai của Jensen Huang trong phiên điều trần kín, trong đó ông 260 lần trả lời chất vấn bằng câu "không biết" và "không nhớ".
   https://vnexpress.net/jensen-huang-noi-khong-biet-khong-nho-260-lan-khi-dieu-tran-truoc-ha-vien-my-5152604.html
@@ -72,6 +75,3 @@
 - **[3] Giá vàng thế giới tiếp tục tăng, lên sát 3.800 USD** – VnExpress Kinh doanh · Sat, 05 Dec 2026
   Giá vàng tăng phiên thứ 3 liên tiếp, khi báo cáo việc làm Mỹ yếu đi và tiền số toàn cầu vẫn bị bán tháo.
   https://vnexpress.net/gia-vang-the-gioi-tiep-tuc-tang-len-sat-3-800-usd-5152592.html
-- **[3] SHB triển khai thanh toán qua Apple Pay cho chủ thẻ Mastercard** – VnExpress Kinh doanh · Sat, 05 Dec 2026
-  Chủ thẻ tín dụng, thẻ ghi nợ Mastercard của SHB có thể thanh toán qua Apple Pay trên các thiết bị Apple, đồng thời được hoàn 50.000 đồng cho giao dịch đầu tiên nếu đủ điều kiện.
-  https://vnexpress.net/shb-trien-khai-thanh-toan-qua-apple-pay-cho-chu-the-mastercard-5152487.html
