@@ -48,3 +48,11 @@ Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D
 - Hai số đặt cạnh nhau trên tiêu đề phải cùng kỳ, cùng cách đo (BX: "1,1 triệu năm 2024" cạnh "giảm 14% 11 tháng 2026" bị chặn).
 - Số chỉ có trong cơ sở dữ liệu (WiData) mà không có bài công khai → không đưa lên tiêu đề/màn; dùng số báo công khai, ghi "số ước" nếu là ước.
 - "Giống 2 khác 2": điểm khác không được là mức độ của điểm giống, và không được lộ lời giải manh mối.
+
+## Bổ sung 6/12 02:30 (lỗi người chấm bắt lượt 00:36)
+- Mốc truyện đọc tin phải SAU ngày tin ra (KH: thứ Ba đã dùng tỷ giá/CPI công bố thứ Năm).
+- Phép tính giả định phải khớp hành động nhân vật (phí trừ vào tiền gửi hay trả riêng; "mai đi gửi" mà 2 hôm sau mới đổi kênh).
+- So giá nguyên liệu với thành phẩm (lúa tươi vs gạo) phải có tỷ lệ quy đổi CÓ NGUỒN; không có thì không ngụ ý phần chênh là lời người giữa.
+- Bình quân thế giới không gán thành số thật của nhân vật; mốc A/B/C không đặt trùng đúng số vừa tính.
+- Thuế/ưu đãi tạm thời: nêu cả mức khi hết hạn theo luật (vd thuế BVMT về khung NQ 579/2018), không chỉ "như đầu năm".
+- Thẻ/top ghi "Bộ X" thì chỉ ghi điều Bộ X nói; phần mình đối chiếu ghi "em đối chiếu".
