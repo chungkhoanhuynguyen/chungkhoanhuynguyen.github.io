@@ -1,0 +1,1 @@
+CH1112TC | 1:9 2:9 3:9 4:9 5:9 6:9 7:9 8:9 9:9 10:9 | đã soát V1 (NV1 6/12 00:50: QC 0 LỖI, 8:16, -11,2 LUFS; whisper '5.900 triệu' = 5 tỷ 900 triệu đúng; Gemini báo 'chữ tràn' mọi khung là sai – xem bằng mắt sạch)
