@@ -42,3 +42,9 @@ Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D
 - LUẬT SỐNG A1: CÂU ĐẦU TIÊN của cảnh 1 là câu HỎI THẲNG "anh chị" về túi tiền/nỗi lo của họ, kết bằng "?" (vd "Tiền điện nhà anh chị tháng này bao nhiêu?"). Không mở bằng câu đưa tin ("Nhà nước vừa…", "Theo…", "Sáng thứ Sáu…", "Bốn mươi tám tỷ đô…"). _kiem_chung.py nay chạy kiem_loi dai=True – phải sạch dòng "LỖI mở bài".
 - Nói GIÁ cổ phiếu/chỉ số/Bitcoin thì phải có ≥1 cảnh nến ('k':'hook' + 'chart' sym …W, xem 20261204_0102) – tốt nhất KHÔNG nói giá cổ phiếu/chỉ số.
 - Hôm nay 5/12/2026.
+
+## Bổ sung 5/12 08:20 (lỗi người chấm bắt lượt 06:36)
+- Số trên tiêu đề/bìa/cảnh mở phải là số KỲ HIỆN TẠI. Số của mùa/năm trước chỉ được dùng giữa phim và ghi rõ "năm ngoái"/"12/2025" trên màn (TC suýt lấy giá Tết 2025 làm tiêu đề 2026).
+- Hai số đặt cạnh nhau trên tiêu đề phải cùng kỳ, cùng cách đo (BX: "1,1 triệu năm 2024" cạnh "giảm 14% 11 tháng 2026" bị chặn).
+- Số chỉ có trong cơ sở dữ liệu (WiData) mà không có bài công khai → không đưa lên tiêu đề/màn; dùng số báo công khai, ghi "số ước" nếu là ước.
+- "Giống 2 khác 2": điểm khác không được là mức độ của điểm giống, và không được lộ lời giải manh mối.
