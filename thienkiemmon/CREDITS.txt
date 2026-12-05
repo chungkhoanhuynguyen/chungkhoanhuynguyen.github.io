@@ -13,3 +13,5 @@ Texture nén KTX2 (texk/): mã hóa bằng ktx2-encoder (MIT) dùng Basis Univer
 - Thú (sói, hổ, ngưu, ngựa, đại bàng, rồng, dơi, bộ xương, slime, cáo): Quaternius (opengameart.org), giấy phép CC0.
 
 Bổ sung 25/11: nhân vật VRoid AvatarSample A, B (VRoid Project/pixiv, CC0). Hoạt ảnh: Universal Animation Library 1 & 2 của Quaternius (CC0).
+
+- Hiệu ứng chiêu (lib/vfx_kiem.js, lib/vfx_chung.js): 00GameDevs (https://00gamedevs.com), MIT License — giữ nguyên ghi chú giấy phép trong tệp.
