@@ -1,4 +1,4 @@
-# Tin nóng 2026-12-06 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-07 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[6] Iran bắt xuồng không người lái 'Mỹ triển khai để cứu phi công F-16'** – VnExpress Thế giới · Sat, 05 Dec 2026
   Iran tuyên bố thu giữ xuồng không người lái Corsair mà Mỹ đã triển khai để giải cứu phi công của tiêm kích F-16 bị rơi gần Oman.
@@ -6,6 +6,9 @@
 - **[6] UAV Iran 'phá hủy radar Patriot của Mỹ' khi tập kích Bahrain** – VnExpress Thế giới · Fri, 04 Dec 2026
   Các quan chức Mỹ tiết lộ cuộc tập kích của Iran nhằm vào Bahrain cách đây hai tuần đã phá hủy radar của tổ hợp phòng không Patriot.
   https://vnexpress.net/uav-iran-pha-huy-radar-patriot-cua-my-khi-tap-kich-bahrain-5152301.html
+- **[6] Bộ trưởng Chiến tranh Mỹ muốn Nhật Bản tăng chi tiêu quốc phòng, báo Trung Quốc phản ứng** – Tuổi Trẻ Thế giới · 12/6/2026 9:43:0
+  Bộ trưởng Chiến tranh Mỹ Pete Hegseth vừa nói rằng Nhật Bản cần tăng chi tiêu quốc phòng trước tình hình an ninh đầy thách thức xung quanh nước này.
+  https://tuoitre.vn/bo-truong-chien-tranh-my-muon-nhat-ban-tang-chi-tieu-quoc-phong-bao-trung-quoc-phan-ung-100261206205224347.htm
 - **[6] Ngoại trưởng Iran tuyên bố chiến tranh với Mỹ khiến nước này mạnh hơn** – Tuổi Trẻ Thế giới · 12/6/2026 11:34:
   Ngoại trưởng Iran Abbas Araghchi khẳng định cuộc xung đột với Mỹ đã khiến nước này mạnh mẽ hơn.
   https://tuoitre.vn/ngoai-truong-iran-tuyen-bo-chien-tranh-voi-my-khien-nuoc-nay-manh-hon-100261206111808206.htm
@@ -18,9 +21,6 @@
 - **[5] Tin tức thế giới 6-12: Nga nêu 'yếu tố nước ngoài' trong drone Ukraine; Mỹ thử vũ khí trong không gian** – Tuổi Trẻ Thế giới · 12/6/2026 6:28:0
   'Bác sĩ khủng bố' Nidal Hasan ở Mỹ đã bị xử tử sáng nay; Nga và Ukraine tạm ngừng bắn quanh nhà máy điện hạt nhân Zaporizhzhia.
   https://tuoitre.vn/tin-tuc-the-gioi-6-12-nga-neu-yeu-to-nuoc-ngoai-trong-drone-ukraine-my-thu-vu-khi-trong-khong-gian-100261206051302911.htm
-- **[5] Trước các ông nghị Mỹ, ông Jensen Huang khai tất tần tật về các mối quan hệ ngoài luồng** – Tuổi Trẻ Thế giới · 12/4/2026 6:44:0
-  Trong phiên điều trần trước Ủy ban Ngân hàng Thượng viện Mỹ ngày 3-12, CEO Nvidia Jensen Huang đã có một số phản hồi về các nghi vấn tình cảm ngoài luồng.
-  https://tuoitre.vn/truoc-cac-ong-nghi-my-ong-jensen-huang-khai-tat-tan-tat-ve-cac-moi-quan-he-ngoai-luong-100261204180622931.htm
 - **[4] F-16 Mỹ có thể bị đồng đội bắn hạ vì tưởng là tên lửa Iran** – VnExpress Thế giới · Sun, 06 Dec 2026
   Truyền thông Mỹ đưa tin phi công F-16 của nước này bắn rơi tiêm kích đồng đội trên eo biển Hormuz vì tưởng nhầm đây là tên lửa Iran.
   https://vnexpress.net/f-16-my-co-the-bi-dong-doi-ban-ha-vi-tuong-la-ten-lua-iran-5152937.html
