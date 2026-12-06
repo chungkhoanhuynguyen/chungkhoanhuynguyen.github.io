@@ -12,15 +12,15 @@
 - **[5] Ông Phạm Nhật Vượng đã rót 1,9 tỷ USD vào VinFast sau hai năm** – VnExpress Kinh doanh · Wed, 02 Dec 2026
   Từ tháng 11/2024 đến ngày 30/9, tỷ phú Phạm Nhật Vượng đã rót 47.500 tỷ đồng, tương đương 1,9 tỷ USD theo tỷ giá trong năm 2024, vào VinFast.
   https://vnexpress.net/ong-pham-nhat-vuong-da-rot-1-9-ty-usd-vao-vinfast-sau-hai-nam-5151641.html
+- **[5] Xôn xao chuyện CEO Nvidia từng có quyền tiếp cận bí mật hạt nhân Mỹ** – Tuổi Trẻ Thế giới · 12/6/2026 5:46:0
+  CEO Nvidia Jensen Huang từng được cấp quyền an ninh cấp Q, cho phép tiếp cận bí mật hạt nhân Mỹ, nhưng lời khai của ông trước Quốc hội về quyền này gây nhiều tranh cãi.
+  https://tuoitre.vn/xon-xao-chuyen-ceo-nvidia-tung-co-quyen-tiep-can-bi-mat-hat-nhan-my-100261206171336046.htm
 - **[5] Tin tức thế giới 6-12: Nga nêu 'yếu tố nước ngoài' trong drone Ukraine; Mỹ thử vũ khí trong không gian** – Tuổi Trẻ Thế giới · 12/6/2026 6:28:0
   'Bác sĩ khủng bố' Nidal Hasan ở Mỹ đã bị xử tử sáng nay; Nga và Ukraine tạm ngừng bắn quanh nhà máy điện hạt nhân Zaporizhzhia.
   https://tuoitre.vn/tin-tuc-the-gioi-6-12-nga-neu-yeu-to-nuoc-ngoai-trong-drone-ukraine-my-thu-vu-khi-trong-khong-gian-100261206051302911.htm
 - **[5] Trước các ông nghị Mỹ, ông Jensen Huang khai tất tần tật về các mối quan hệ ngoài luồng** – Tuổi Trẻ Thế giới · 12/4/2026 6:44:0
   Trong phiên điều trần trước Ủy ban Ngân hàng Thượng viện Mỹ ngày 3-12, CEO Nvidia Jensen Huang đã có một số phản hồi về các nghi vấn tình cảm ngoài luồng.
   https://tuoitre.vn/truoc-cac-ong-nghi-my-ong-jensen-huang-khai-tat-tan-tat-ve-cac-moi-quan-he-ngoai-luong-100261204180622931.htm
-- **[5] Mỹ mất 6.000 việc làm trong tháng 11, giá vàng bật tăng lên sát 3.800 USD/ounce** – Tuổi Trẻ Kinh doanh · 12/5/2026 10:02:
-  Giá vàng kết thúc tuần giao dịch hôm nay, 5-12, ở mức 3.796,1 USD/ounce, tăng 166 USD/ounce so với mức đáy hôm qua, sau khi số liệu việc làm tại Mỹ xấu hơn mong đợi.
-  https://tuoitre.vn/my-mat-6000-viec-lam-trong-thang-11-gia-vang-bat-tang-len-sat-3800-usd-ounce-100261205094320283.htm
 - **[4] F-16 Mỹ có thể bị đồng đội bắn hạ vì tưởng là tên lửa Iran** – VnExpress Thế giới · Sun, 06 Dec 2026
   Truyền thông Mỹ đưa tin phi công F-16 của nước này bắn rơi tiêm kích đồng đội trên eo biển Hormuz vì tưởng nhầm đây là tên lửa Iran.
   https://vnexpress.net/f-16-my-co-the-bi-dong-doi-ban-ha-vi-tuong-la-ten-lua-iran-5152937.html
@@ -42,6 +42,9 @@
 - **[4] Hai lính Mỹ thiệt mạng trong 'tai nạn bi thảm' ở Trung Đông** – VnExpress Thế giới · Fri, 04 Dec 2026
   Hai binh sĩ Mỹ đồn trú ở Jordan thiệt mạng trong "tai nạn xe", được cho là do phương tiện bị lật và không phải tình huống chiến đấu.
   https://vnexpress.net/hai-linh-my-thiet-mang-trong-tai-nan-bi-tham-o-trung-dong-5152322.html
+- **[4] Chứng khoán Mỹ sắp có phiên đầu tiên giao dịch 23 giờ một ngày** – VnExpress Kinh doanh · Sun, 06 Dec 2026
+  Từ ngày 6/12, Nasdaq và một số sở giao dịch lớn tại Mỹ sẽ kéo dài thời gian giao dịch từ 16 giờ lên 23 giờ mỗi ngày.
+  https://vnexpress.net/chung-khoan-my-sap-co-phien-dau-tien-giao-dich-23-gio-mot-ngay-5152985.html
 - **[4] Các tỷ phú thế giới giàu kỷ lục** – VnExpress Kinh doanh · Fri, 04 Dec 2026
   Hơn 3.000 tỷ phú trên thế giới đang nắm trong tay khối tài sản giá trị kỷ lục gần 20.000 tỷ USD, theo Ngân hàng UBS (Thụy Sĩ).
   https://vnexpress.net/cac-ty-phu-the-gioi-giau-ky-luc-5152524.html
@@ -64,7 +67,7 @@
   Bộ trưởng Chiến tranh kêu gọi Quốc hội phê duyệt khoản ngân sách quốc phòng 1.500 tỉ USD nhằm tăng năng lực của Mỹ.
   https://tuoitre.vn/bo-truong-chien-tranh-my-neu-ly-do-can-chi-1500-ti-usd-cho-ngan-sach-quoc-phong-100261206123552495.htm
 - **[4] Nghi phạm Emylee Thai FBI áp giải về Mỹ đang bị tạm giam, chờ phiên điều trần** – Tuổi Trẻ Thế giới · 12/6/2026 7:19:0
-  Sau khi bị bắt tại Việt Nam và áp giải về Mỹ, nghi phạm Emylee Thai đang dự kiến có phiên điều trần để xem xét có tiếp tục bị tạm giam hay không.
+  Sau khi bị bắt và áp giải về Mỹ, nghi phạm Emylee Thai đang dự kiến có phiên điều trần để xem xét có tiếp tục bị tạm giam hay không.
   https://tuoitre.vn/nghi-pham-emylee-thai-fbi-ap-giai-ve-my-dang-bi-tam-giam-cho-phien-dieu-tran-100261206070723339.htm
 - **[4] Tổng thư ký Liên hợp quốc đề xuất Mỹ chấp nhận quyền làm giàu uranium của Iran** – Tuổi Trẻ Thế giới · 12/6/2026 6:22:0
   Theo báo The Guardian, ngày 5-12, Tổng thư ký Liên hợp quốc sắp mãn nhiệm Antonio Guterres cho rằng cuộc xung đột giữa Mỹ - Iran có thể được giải quyết nếu Tehran mở lại eo biển Hormuz, đổi lại Washington chấp nhận việc 
@@ -72,6 +75,3 @@
 - **[4] Báo Trung Quốc bình luận cuộc điều trần của CEO Nvidia: 'Nghị sĩ Mỹ hỏi những câu vô lý'** – Tuổi Trẻ Thế giới · 12/6/2026 6:08:0
   Sau phiên điều trần của Giám đốc điều hành (CEO) Tập đoàn Nvidia Jensen Huang, Thời báo Hoàn Cầu cho rằng "bất kể Mỹ làm gì đi nữa, nước này cũng không thể ngăn cản sự phát triển công nghệ của Trung Quốc".
   https://tuoitre.vn/bao-trung-quoc-binh-luan-cuoc-dieu-tran-cua-ceo-nvidia-nghi-si-my-hoi-nhung-cau-vo-ly-100261205224541272.htm
-- **[4] Iran nói không còn tin Mỹ, cảnh báo tình hình ‘rất nguy hiểm’** – Tuổi Trẻ Thế giới · 12/5/2026 10:24:
-  Ngoại trưởng Iran Abbas Araghchi cảnh báo xung đột với Mỹ có thể vượt khỏi tầm kiểm soát bất cứ lúc nào.
-  https://tuoitre.vn/iran-noi-khong-con-tin-my-canh-bao-tinh-hinh-rat-nguy-hiem-100261205220954021.htm
