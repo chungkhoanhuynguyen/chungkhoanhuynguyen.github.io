@@ -126,6 +126,24 @@ def cong_cu(v):
     return "".join(h)
 os.makedirs(os.path.join(ROOT, "hoc"), exist_ok=True)
 keep = set()
+# Chỉ mục (seo_tiet_kiem_0612, 6/12 Phòng Web): mỗi bài /hoc/ có ≥3 liên kết từ bài khác. Tính trước "Xem thêm" cho mọi bài,
+# bài nào còn <3 liên kết đến thì chèn vào "Xem thêm" của các bài gần chủ đề nhất (tối đa 7 mục/khối).
+def _tg(x): return set(t.lower() for t in x["tags"])
+def _pn(v):
+    same = [x for x in R if x.get("series") == v.get("series")]; i = same.index(v)
+    return (same[i - 1] if i > 0 else None), (same[i + 1] if i + 1 < len(same) else None)
+REL = {}; _IN = {v["slug"]: 0 for v in R}
+for v in R:
+    pv, nx = _pn(v); tv = _tg(v)
+    REL[v["slug"]] = sorted([x for x in R if x is not v and x not in (pv, nx) and x["slug"] not in GOP], key=lambda x: (-len(tv & _tg(x)), x["d"]))[:5]
+    for x in REL[v["slug"]] + [y for y in (pv, nx) if y]: _IN[x["slug"]] += 1
+for v in R:
+    if v["slug"] in GOP: continue
+    tv = _tg(v)
+    for x in sorted([x for x in R if x is not v], key=lambda x: (-len(tv & _tg(x)), x["d"])):
+        if _IN[v["slug"]] >= 3: break
+        if v in REL[x["slug"]] or len(REL[x["slug"]]) >= 7 or v in _pn(x): continue
+        REL[x["slug"]].append(v); _IN[v["slug"]] += 1
 for v in R:
     url = f"{B}/hoc/{v['slug']}.html"; thumb = f"https://i.ytimg.com/vi/{v['id']}/maxresdefault.jpg"
     same = [x for x in R if x.get("series") == v.get("series")]; i = same.index(v)
@@ -159,7 +177,7 @@ for v in R:
         p.append('<nav class="pn">' + (f'<a href="/hoc/{prv["slug"]}.html"><small>← Bài trước</small>{e(prv["h1"])}</a>' if prv else "<span></span>") +
                  (f'<a href="/hoc/{nxt["slug"]}.html"><small>Bài tiếp →</small>{e(nxt["h1"])}</a>' if nxt else "<span></span>") + "</nav>")
     tv = set(t.lower() for t in v["tags"])
-    rel = sorted([x for x in R if x is not v and x not in (prv, nxt) and x["slug"] not in GOP], key=lambda x: (-len(tv & set(t.lower() for t in x["tags"])), x["d"]))[:5]
+    rel = REL[v["slug"]]
     if rel:
         p.append('<h2>Xem thêm</h2><ul>' + cd_li(chu_de(v["h1"] + " " + v["slug"] + " " + " ".join(v["tags"]), v.get("series", ""))) + "".join(f'<li><a href="/hoc/{x["slug"]}.html">{e(x["h1"])}</a></li>' for x in rel) + '<li><a href="/f0/">Cẩm nang chứng khoán cho người mới</a></li><li><a href="/hoc/">Toàn bộ thư viện bài học có video</a></li></ul>')
     if v["src"] or v["img"]:

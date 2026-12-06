@@ -301,17 +301,23 @@ EXTRA.append(page("tu-van-dau-tu-chung-khoan.html", "Tư vấn đầu tư chứn
      "Tư vấn đầu tư chứng khoán", body))
 
 # 4) Trang thông tin (AdSense)
+import glob as _gl
+_NF0 = len([x for x in _gl.glob(os.path.join(ROOT, "f0", "*.html")) if not x.endswith("index.html")])
+_NHOC = len([x for x in _gl.glob(os.path.join(ROOT, "hoc", "*.html")) if not x.endswith("index.html")])
 EXTRA.append(page("gioi-thieu.html", "Giới thiệu Chứng Khoán Huy Nguyễn | chungkhoanhuynguyen.com",
      "Giới thiệu website Chứng Khoán Huy Nguyễn: kiến thức chứng khoán miễn phí cho người mới, dữ liệu cổ phiếu cập nhật mỗi ngày, báo cáo lệnh công khai.",
      "Giới thiệu", ["<p><b>Chứng Khoán Huy Nguyễn</b> (chungkhoanhuynguyen.com) là website chia sẻ kiến thức đầu tư chứng khoán Việt Nam do Huy Nguyễn xây dựng, hướng tới người mới bắt đầu và nhà đầu tư cá nhân muốn đầu tư bài bản, dài hạn.</p>",
-     "<h2>Website có gì?</h2><ul><li><a href='/f0/'>Cẩm nang F0</a>: hơn 90 bài kiến thức miễn phí từ cơ bản đến nâng cao, viết dễ hiểu, cập nhật liên tục.</li><li><a href='/hoc/'>Bài học</a> theo lộ trình.</li><li><a href='/ma/'>Trang từng mã cổ phiếu</a>: giá, P/E, P/B, ROE, kết quả kinh doanh, cập nhật mỗi ngày từ dữ liệu thị trường và báo cáo tài chính.</li><li><a href='/bao-cao-2026.html'>Báo cáo lệnh</a> công khai, gồm cả các năm lỗ.</li></ul>",
+     "<h2>Website có gì?</h2><ul><li><a href='/f0/'>Cẩm nang F0</a>: hơn " + str(_NF0 // 100 * 100) + " bài kiến thức miễn phí từ cơ bản đến nâng cao, viết dễ hiểu, cập nhật liên tục.</li><li><a href='/hoc/'>Thư viện bài học có video</a>: " + str(_NHOC) + " bài, mỗi bài kèm video YouTube, tóm tắt và nguồn số liệu.</li><li><a href='/ma/'>Trang từng mã cổ phiếu</a> (" + str(len(made)) + " mã): giá, P/E, P/B, ROE, kết quả kinh doanh, cập nhật mỗi ngày từ dữ liệu thị trường và báo cáo tài chính.</li><li><a href='/bao-cao-2026.html'>Báo cáo lệnh</a> công khai, gồm cả các năm lỗ.</li></ul>",
+     "<h2>Công cụ miễn phí</h2><ul><li><a href='/soi-ma-mien-phi.html'>Soi mã cổ phiếu</a>: gõ mã, xem đèn xanh, vàng, đỏ cho 3 dòng báo cáo tài chính hay giấu rủi ro nhất (lỗ lũy kế, lãi vay, dòng tiền kinh doanh).</li><li><a href='/dinh-gia-co-phieu.html'>Bảng định giá</a>: P/E, P/B, ROE của các mã vốn hóa lớn so với trung vị thị trường.</li><li><a href='/ket-qua-kinh-doanh-quy.html'>Kết quả kinh doanh quý</a>: doanh thu, lợi nhuận từng doanh nghiệp so với cùng kỳ.</li><li><a href='/the-gioi-hang-hoa.html'>Thế giới và hàng hóa</a>: chỉ số chứng khoán thế giới, USD, dầu, vàng trong ngày.</li><li><a href='/gia-vang-sjc-hom-nay.html'>Giá vàng SJC hôm nay</a> và chênh lệch với giá thế giới.</li><li><a href='/may-tinh-vay-mua-nha.html'>Máy tính vay mua nhà</a> và <a href='/phep-thu-no.html'>phép thử nợ 3 câu</a> cho tài chính gia đình.</li></ul><p>Các công cụ chạy ngay trên trình duyệt, không cần đăng ký, không hỏi thông tin cá nhân. Bài viết được sắp theo <a href='/chu-de/'>chủ đề</a> (vàng, lãi suất, nhà đất, đọc báo cáo tài chính, tin nóng tiền túi) để người mới đọc theo thứ tự dễ hiểu.</p>",
      "<h2>Nguyên tắc nội dung</h2><ul><li>Số liệu lấy từ dữ liệu thị trường và báo cáo tài chính công bố, ghi rõ thời điểm.</li><li>Nội dung là kiến thức và quan điểm cá nhân, không phải khuyến nghị mua bán chứng khoán.</li><li>Nhấn mạnh quản trị rủi ro và quản trị vốn trước lợi nhuận.</li></ul>",
-     "<h2>Kênh khác</h2><p>Video phân tích trên <a href='https://www.youtube.com/@chungkhoanhuynguyen' rel='noopener'>YouTube Chứng Khoán Huy Nguyễn</a>. Cộng đồng trao đổi trên <a href='https://zalo.me/g/jbnbiq994' rel='noopener'>nhóm Zalo</a>.</p>"]))
-EXTRA.append(page("lien-he.html", "Liên hệ | Chứng Khoán Huy Nguyễn",
+     "<h2>Kênh khác</h2><p>Video phân tích trên <a href='https://www.youtube.com/@chungkhoanhuynguyen' rel='noopener'>YouTube Chứng Khoán Huy Nguyễn</a>. Cộng đồng trao đổi trên <a href='https://zalo.me/g/jbnbiq994' rel='noopener'>nhóm Zalo</a>. Góp ý, báo lỗi số liệu: xem trang <a href='/lien-he.html'>Liên hệ</a>.</p>", NAV]))
+_LH = (page("lien-he.html", "Liên hệ | Chứng Khoán Huy Nguyễn",
      "Thông tin liên hệ Chứng Khoán Huy Nguyễn: Zalo, nhóm cộng đồng, kênh YouTube.",
      "Liên hệ", ["<p>Mọi góp ý về nội dung, báo lỗi số liệu hoặc trao đổi hợp tác, anh chị có thể liên hệ:</p>",
      "<ul><li>Zalo: <a href='https://zalo.me/0365188286' rel='noopener'>0365.188.286</a> (Huy Nguyễn)</li><li>Nhóm Zalo cộng đồng: <a href='https://zalo.me/g/jbnbiq994' rel='noopener'>zalo.me/g/jbnbiq994</a></li><li>YouTube: <a href='https://www.youtube.com/@chungkhoanhuynguyen' rel='noopener'>@chungkhoanhuynguyen</a></li><li>Website: chungkhoanhuynguyen.com</li></ul>",
      "<p>Thời gian phản hồi thường trong ngày làm việc. Website không yêu cầu và không bao giờ hỏi mật khẩu, mã OTP hay thông tin thẻ của anh chị.</p>"]))
+_lp = os.path.join(ROOT, "lien-he.html"); _lt = open(_lp, encoding="utf-8").read()
+if 'name="robots"' not in _lt: open(_lp, "w", encoding="utf-8").write(_lt.replace("<title>", '<meta name="robots" content="noindex,follow"><title>', 1))
 EXTRA.append(page("chinh-sach-bao-mat.html", "Chính sách bảo mật | Chứng Khoán Huy Nguyễn",
      "Chính sách bảo mật của chungkhoanhuynguyen.com: dữ liệu thu thập, cookie, quảng cáo của bên thứ ba (Google), liên kết ngoài và quyền của người dùng.",
      "Chính sách bảo mật", ["<p>Cập nhật: 01/11/2026. Chính sách này mô tả cách chungkhoanhuynguyen.com xử lý thông tin khi anh chị truy cập website.</p>",
@@ -403,7 +409,10 @@ body = ["<p>Anh chị đang cầm mã nào? Gõ mã vào ô dưới: web hiện 
         "<style>" + soi3.CSS + ".soima{margin:16px 0;padding:14px 16px;border:1px solid var(--gold);border-radius:12px;background:var(--panel);max-width:520px}.soima label{display:block;font-weight:800;margin-bottom:8px}"
         ".soima-r{display:flex;gap:8px}.soima input{flex:1 1 0;min-width:0;font-weight:700;font-size:18px;font-family:inherit;text-transform:uppercase;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg)}"
         ".soima button{flex:none;min-height:44px;padding:0 16px;border:0;border-radius:10px;background:#0068ff;color:#fff;font-weight:700;font-size:15px;font-family:inherit;cursor:pointer}#soima-t{margin:8px 0 0;font-size:14px;color:var(--mute)}#soima-t:empty{display:none}#soima-o{min-height:24px}.note{color:var(--mute)}</style>",
-        "<script src='/soima.js' defer></script>", CTA]
+        "<script src='/soima.js' defer></script>",
+        "<h2>Hỏi – đáp về công cụ soi mã</h2><h3>Soi mã cổ phiếu có mất phí không?</h3><p>Không. Anh chị gõ mã và xem kết quả ngay trên trình duyệt, không cần đăng ký, không cần đăng nhập. Muốn hỏi thêm thì bấm Gửi qua Zalo, em trả lời miễn phí.</p>"
+        "<h3>Đèn đỏ có nghĩa là nên bán cổ phiếu?</h3><p>Không. Đèn chỉ cho biết dòng đó trên báo cáo tài chính cần đọc kỹ hơn, ví dụ lãi vay ăn nhiều lợi nhuận hay dòng tiền kinh doanh âm. Một doanh nghiệp có thể có đèn đỏ tạm thời vì đang đầu tư mở rộng. Đây là công cụ đọc nhanh, không phải khuyến nghị mua bán.</p>"
+        f"<h3>Số liệu lấy ở đâu, cập nhật khi nào?</h3><p>Số lấy từ báo cáo tài chính hợp nhất doanh nghiệp công bố; mỗi thẻ ghi rõ kỳ báo cáo. Dữ liệu được làm mới khi doanh nghiệp nộp báo cáo quý mới. Hiện có {_n3} mã; xem đầy đủ giá, P/E, P/B, ROE từng mã trong <a href='/ma/'>danh sách mã cổ phiếu</a> và cách đọc từng chỉ số trong <a href='/f0/'>cẩm nang F0</a>.</p>", CTA]
 EXTRA.append(page("soi-ma-mien-phi.html", "Soi mã cổ phiếu miễn phí: Soi 3 dòng báo cáo tài chính | Chứng Khoán Huy Nguyễn",
      f"Gõ mã cổ phiếu, xem ngay đèn xanh vàng đỏ cho 3 dòng BCTC: lỗ lũy kế, lãi vay, dòng tiền kinh doanh. {_n3} mã. Gửi Zalo để được soi cùng, miễn phí.",
      "Soi mã cổ phiếu miễn phí", body))
