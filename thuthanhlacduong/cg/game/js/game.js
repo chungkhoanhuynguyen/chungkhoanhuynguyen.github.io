@@ -742,8 +742,9 @@ PLAT.ready.then(() => {
   try { if (localStorage.getItem('ttld_rank') !== null && !TUT) localStorage.setItem('ttld_rkopen', '1'); } catch (e) {}
   const rankOpen = () => { try { return !!localStorage.getItem('ttld_rkopen') || campStars(3, 0) > 0; } catch (e) { return true; } };
   function updRankBtn() { const b = $('btnPlay'); if (!b) return; const op = rankOpen(); b.classList.toggle('lk', !op); b.textContent = op ? (__EN?'⚔ Ranked Match':'⚔ Đấu Rank') : (__EN?'🔒 Ranked — clear Stage 3 to unlock':'🔒 Đấu Rank — phá Ải 3 để mở'); }
-  function onboard() {
-    showStart(); goPage('pick'); pickS = mySect; renderSects(); document.querySelector('[data-pg=pick]').classList.add('onb');
+  function onboard() { // người mới: vào thẳng ải 1 có hướng dẫn (CrazyGames yêu cầu vào gameplay ngay)
+    showStart(); campSel = { L: 1, d: 0 }; startCamp(1, 0); return;
+    goPage('pick'); pickS = mySect; renderSects(); document.querySelector('[data-pg=pick]').classList.add('onb');
     $('pickGuide').hidden = false; $('btnOnbGo').hidden = false;
   }
   $('btnOnbGo').addEventListener('click', () => { Sfx.init(); Sfx.play('click'); document.querySelector('[data-pg=pick]').classList.remove('onb'); $('pickGuide').hidden = true; $('btnOnbGo').hidden = true; campSel = { L: 1, d: 0 }; startCamp(1, 0); });
