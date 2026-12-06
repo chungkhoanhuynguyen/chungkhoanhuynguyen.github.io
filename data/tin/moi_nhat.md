@@ -9,12 +9,18 @@
 - **[5] Ông Phạm Nhật Vượng đã rót 1,9 tỷ USD vào VinFast sau hai năm** – VnExpress Kinh doanh · Wed, 02 Dec 2026
   Từ tháng 11/2024 đến ngày 30/9, tỷ phú Phạm Nhật Vượng đã rót 47.500 tỷ đồng, tương đương 1,9 tỷ USD theo tỷ giá trong năm 2024, vào VinFast.
   https://vnexpress.net/ong-pham-nhat-vuong-da-rot-1-9-ty-usd-vao-vinfast-sau-hai-nam-5151641.html
+- **[5] Tin tức thế giới 6-12: Nga nêu 'yếu tố nước ngoài' trong drone Ukraine; Mỹ thử vũ khí trong không gian** – Tuổi Trẻ Thế giới · 12/6/2026 6:28:0
+  'Bác sĩ khủng bố' Nidal Hasan ở Mỹ đã bị xử tử sáng nay; Nga và Ukraine tạm ngừng bắn quanh nhà máy điện hạt nhân Zaporizhzhia.
+  https://tuoitre.vn/tin-tuc-the-gioi-6-12-nga-neu-yeu-to-nuoc-ngoai-trong-drone-ukraine-my-thu-vu-khi-trong-khong-gian-100261206051302911.htm
 - **[5] Trước các ông nghị Mỹ, ông Jensen Huang khai tất tần tật về các mối quan hệ ngoài luồng** – Tuổi Trẻ Thế giới · 12/4/2026 6:44:0
   Trong phiên điều trần trước Ủy ban Ngân hàng Thượng viện Mỹ ngày 3-12, CEO Nvidia Jensen Huang đã có một số phản hồi về các nghi vấn tình cảm ngoài luồng.
   https://tuoitre.vn/truoc-cac-ong-nghi-my-ong-jensen-huang-khai-tat-tan-tat-ve-cac-moi-quan-he-ngoai-luong-100261204180622931.htm
 - **[5] Mỹ mất 6.000 việc làm trong tháng 11, giá vàng bật tăng lên sát 3.800 USD/ounce** – Tuổi Trẻ Kinh doanh · 12/5/2026 10:02:
   Giá vàng kết thúc tuần giao dịch hôm nay, 5-12, ở mức 3.796,1 USD/ounce, tăng 166 USD/ounce so với mức đáy hôm qua, sau khi số liệu việc làm tại Mỹ xấu hơn mong đợi.
   https://tuoitre.vn/my-mat-6000-viec-lam-trong-thang-11-gia-vang-bat-tang-len-sat-3800-usd-ounce-100261205094320283.htm
+- **[4] Mỹ xử bắn cựu thiếu tá thảm sát 13 người** – VnExpress Thế giới · Sun, 06 Dec 2026
+  Quân đội Mỹ thi hành vụ xử bắn Hasan tại căn cứ Fort Hood, nơi cựu thiếu tá này đã sát hại 13 người trong vụ xả súng năm 2009.
+  https://vnexpress.net/my-xu-ban-cuu-thieu-ta-tham-sat-13-nguoi-5152859.html
 - **[4] Iran nói tiêm kích F-16 Mỹ bị đồng đội bắn nhầm** – VnExpress Thế giới · Sat, 05 Dec 2026
   Iran cho biết chiến đấu cơ F-16 Mỹ rơi ở khu vực eo biển Hormuz do bị một tiêm kích F-16 khác của Washington bắn nhầm.
   https://vnexpress.net/iran-noi-tiem-kich-f-16-my-bi-dong-doi-ban-nham-5152728.html
@@ -51,6 +57,15 @@
 - **[4] Loạt ngân hàng huy động hàng tỷ USD vốn ngoại** – VnExpress Kinh doanh · Thu, 03 Dec 2026
   Techcombank mới vay hợp vốn 1,45 tỷ USD, còn SHB phát hành trái phiếu bằng đôla Singapore, nối dài danh sách nhà băng tìm nguồn vốn quốc tế.
   https://vnexpress.net/loat-ngan-hang-huy-dong-hang-ty-usd-von-ngoai-5151574.html
+- **[4] Nghi phạm Emylee Thai FBI áp giải về Mỹ đang bị tạm giam, chờ phiên điều trần** – Tuổi Trẻ Thế giới · 12/6/2026 7:19:0
+  Sau khi bị bắt tại Việt Nam và áp giải về Mỹ, nghi phạm Emylee Thai đang dự kiến có phiên điều trần để xem xét có tiếp tục bị tạm giam hay không.
+  https://tuoitre.vn/nghi-pham-emylee-thai-fbi-ap-giai-ve-my-dang-bi-tam-giam-cho-phien-dieu-tran-100261206070723339.htm
+- **[4] Tổng thư ký Liên hợp quốc đề xuất Mỹ chấp nhận quyền làm giàu uranium của Iran** – Tuổi Trẻ Thế giới · 12/6/2026 6:22:0
+  Theo báo The Guardian, ngày 5-12, Tổng thư ký Liên hợp quốc sắp mãn nhiệm Antonio Guterres cho rằng cuộc xung đột giữa Mỹ - Iran có thể được giải quyết nếu Tehran mở lại eo biển Hormuz, đổi lại Washington chấp nhận việc 
+  https://tuoitre.vn/tong-thu-ky-lien-hop-quoc-de-xuat-my-chap-nhan-quyen-lam-giau-uranium-cua-iran-100261206043005093.htm
+- **[4] Báo Trung Quốc bình luận cuộc điều trần của CEO Nvidia: 'Nghị sĩ Mỹ hỏi những câu vô lý'** – Tuổi Trẻ Thế giới · 12/6/2026 6:08:0
+  Sau phiên điều trần của Giám đốc điều hành (CEO) Tập đoàn Nvidia Jensen Huang, Thời báo Hoàn Cầu cho rằng "bất kể Mỹ làm gì đi nữa, nước này cũng không thể ngăn cản sự phát triển công nghệ của Trung Quốc".
+  https://tuoitre.vn/bao-trung-quoc-binh-luan-cuoc-dieu-tran-cua-ceo-nvidia-nghi-si-my-hoi-nhung-cau-vo-ly-100261205224541272.htm
 - **[4] Iran nói không còn tin Mỹ, cảnh báo tình hình ‘rất nguy hiểm’** – Tuổi Trẻ Thế giới · 12/5/2026 10:24:
   Ngoại trưởng Iran Abbas Araghchi cảnh báo xung đột với Mỹ có thể vượt khỏi tầm kiểm soát bất cứ lúc nào.
   https://tuoitre.vn/iran-noi-khong-con-tin-my-canh-bao-tinh-hinh-rat-nguy-hiem-100261205220954021.htm
@@ -60,18 +75,3 @@
 - **[4] Phi cơ Trung Quốc gây chú ý vì giống UFO bí ẩn từng xuất hiện ở Mỹ** – Tuổi Trẻ Thế giới · 12/5/2026 1:03:0
   Mẫu phi cơ sáu quạt ống của Trung Quốc có hình dáng thấp, dẹt và khả năng cất cánh thẳng đứng.
   https://tuoitre.vn/phi-co-trung-quoc-gay-chu-y-vi-giong-ufo-bi-an-tung-xuat-hien-o-my-100261205121745008.htm
-- **[4] FBI áp giải Emylee Thai, nghi phạm bị 'truy nã gắt gao nhất' về Mỹ** – Tuổi Trẻ Thế giới · 12/5/2026 10:46:
-  FBI và Bộ Tư pháp Mỹ thông báo bà Emylee Thai, nằm trong danh sách 'Những kẻ lừa đảo bị truy nã gắt gao nhất', đã bị áp giải về Mỹ sau thời gian bỏ trốn ở nước ngoài.
-  https://tuoitre.vn/fbi-ap-giai-emylee-thai-nghi-pham-bi-truy-na-gat-gao-nhat-ve-my-100261205092150273.htm
-- **[4] Tin tức thế giới 5-12: Iran vẫn sẵn sàng đối thoại với Mỹ; Tướng Đức lên tiếng vụ tên lửa Nga bay vào Ba Lan** – Tuổi Trẻ Thế giới · 12/5/2026 6:46:0
-  Tướng Đức nói tên lửa Nga bay vào Ba Lan là "tín hiệu rõ ràng" gửi phương Tây.
-  https://tuoitre.vn/tin-tuc-the-gioi-5-12-iran-van-san-sang-doi-thoai-voi-my-tuong-duc-len-tieng-vu-ten-lua-nga-bay-vao-ba-lan-100261205063614051.htm
-- **[4] Vụ tấn công gây thương vong lớn nhất cho lính Mỹ trong cuộc chiến Iran: Lộ nhiều lỗ hổng và mâu thuẫn điều tra** – Tuổi Trẻ Thế giới · 12/4/2026 1:24:0
-  Đây là vụ tấn công gây thương vong lớn nhất đối với lực lượng Mỹ trong cuộc chiến với Iran.
-  https://tuoitre.vn/vu-tan-cong-gay-thuong-vong-lon-nhat-cho-linh-my-trong-cuoc-chien-iran-lo-nhieu-lo-hong-va-mau-thuan-dieu-tra-100261204123233999.htm
-- **[3] Jensen Huang nói 'không biết, không nhớ' 260 lần khi điều trần trước Hạ viện Mỹ** – VnExpress Thế giới · Sat, 05 Dec 2026
-  Hạ viện Mỹ công bố lời khai của Jensen Huang trong phiên điều trần kín, trong đó ông 260 lần trả lời chất vấn bằng câu "không biết" và "không nhớ".
-  https://vnexpress.net/jensen-huang-noi-khong-biet-khong-nho-260-lan-khi-dieu-tran-truoc-ha-vien-my-5152604.html
-- **[3] Đòn chế giễu của nghị sĩ Mỹ với Jensen Huang trong phiên điều trần** – VnExpress Thế giới · Fri, 04 Dec 2026
-  Các thượng nghị sĩ lưỡng đảng Mỹ chế giễu, chỉ trích Jensen Huang với giọng điệu gay gắt, khi CEO Nvidia ra điều trần công khai tại ủy ban Thượng viện.
-  https://vnexpress.net/don-che-gieu-cua-nghi-si-my-voi-jensen-huang-trong-phien-dieu-tran-5152141.html
