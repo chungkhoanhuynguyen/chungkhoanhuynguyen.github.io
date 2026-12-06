@@ -6,6 +6,9 @@
 - **[6] UAV Iran 'phá hủy radar Patriot của Mỹ' khi tập kích Bahrain** – VnExpress Thế giới · Fri, 04 Dec 2026
   Các quan chức Mỹ tiết lộ cuộc tập kích của Iran nhằm vào Bahrain cách đây hai tuần đã phá hủy radar của tổ hợp phòng không Patriot.
   https://vnexpress.net/uav-iran-pha-huy-radar-patriot-cua-my-khi-tap-kich-bahrain-5152301.html
+- **[6] Ngoại trưởng Iran tuyên bố chiến tranh với Mỹ khiến nước này mạnh hơn** – Tuổi Trẻ Thế giới · 12/6/2026 11:34:
+  Ngoại trưởng Iran Abbas Araghchi khẳng định cuộc xung đột với Mỹ đã khiến nước này mạnh mẽ hơn.
+  https://tuoitre.vn/ngoai-truong-iran-tuyen-bo-chien-tranh-voi-my-khien-nuoc-nay-manh-hon-100261206111808206.htm
 - **[5] Ông Phạm Nhật Vượng đã rót 1,9 tỷ USD vào VinFast sau hai năm** – VnExpress Kinh doanh · Wed, 02 Dec 2026
   Từ tháng 11/2024 đến ngày 30/9, tỷ phú Phạm Nhật Vượng đã rót 47.500 tỷ đồng, tương đương 1,9 tỷ USD theo tỷ giá trong năm 2024, vào VinFast.
   https://vnexpress.net/ong-pham-nhat-vuong-da-rot-1-9-ty-usd-vao-vinfast-sau-hai-nam-5151641.html
@@ -18,6 +21,9 @@
 - **[5] Mỹ mất 6.000 việc làm trong tháng 11, giá vàng bật tăng lên sát 3.800 USD/ounce** – Tuổi Trẻ Kinh doanh · 12/5/2026 10:02:
   Giá vàng kết thúc tuần giao dịch hôm nay, 5-12, ở mức 3.796,1 USD/ounce, tăng 166 USD/ounce so với mức đáy hôm qua, sau khi số liệu việc làm tại Mỹ xấu hơn mong đợi.
   https://tuoitre.vn/my-mat-6000-viec-lam-trong-thang-11-gia-vang-bat-tang-len-sat-3800-usd-ounce-100261205094320283.htm
+- **[4] F-16 Mỹ có thể bị đồng đội bắn hạ vì tưởng là tên lửa Iran** – VnExpress Thế giới · Sun, 06 Dec 2026
+  Truyền thông Mỹ đưa tin phi công F-16 của nước này bắn rơi tiêm kích đồng đội trên eo biển Hormuz vì tưởng nhầm đây là tên lửa Iran.
+  https://vnexpress.net/f-16-my-co-the-bi-dong-doi-ban-ha-vi-tuong-la-ten-lua-iran-5152937.html
 - **[4] Mỹ xử bắn cựu thiếu tá thảm sát 13 người** – VnExpress Thế giới · Sun, 06 Dec 2026
   Quân đội Mỹ thi hành vụ xử bắn Hasan tại căn cứ Fort Hood, nơi cựu thiếu tá này đã sát hại 13 người trong vụ xả súng năm 2009.
   https://vnexpress.net/my-xu-ban-cuu-thieu-ta-tham-sat-13-nguoi-5152859.html
@@ -36,9 +42,6 @@
 - **[4] Hai lính Mỹ thiệt mạng trong 'tai nạn bi thảm' ở Trung Đông** – VnExpress Thế giới · Fri, 04 Dec 2026
   Hai binh sĩ Mỹ đồn trú ở Jordan thiệt mạng trong "tai nạn xe", được cho là do phương tiện bị lật và không phải tình huống chiến đấu.
   https://vnexpress.net/hai-linh-my-thiet-mang-trong-tai-nan-bi-tham-o-trung-dong-5152322.html
-- **[4] Báo Mỹ nói Nga đang giúp Iran 'chế tạo tên lửa xuyên lục địa'** – VnExpress Thế giới · Fri, 04 Dec 2026
-  Nga dường như đang hỗ trợ Iran chế tạo linh kiện quan trọng cho tên lửa có thể vươn tới Mỹ và bao trùm châu Âu, theo Wall Street Journal.
-  https://vnexpress.net/bao-my-noi-nga-dang-giup-iran-che-tao-ten-lua-xuyen-luc-dia-5151717.html
 - **[4] Các tỷ phú thế giới giàu kỷ lục** – VnExpress Kinh doanh · Fri, 04 Dec 2026
   Hơn 3.000 tỷ phú trên thế giới đang nắm trong tay khối tài sản giá trị kỷ lục gần 20.000 tỷ USD, theo Ngân hàng UBS (Thụy Sĩ).
   https://vnexpress.net/cac-ty-phu-the-gioi-giau-ky-luc-5152524.html
@@ -57,6 +60,9 @@
 - **[4] Loạt ngân hàng huy động hàng tỷ USD vốn ngoại** – VnExpress Kinh doanh · Thu, 03 Dec 2026
   Techcombank mới vay hợp vốn 1,45 tỷ USD, còn SHB phát hành trái phiếu bằng đôla Singapore, nối dài danh sách nhà băng tìm nguồn vốn quốc tế.
   https://vnexpress.net/loat-ngan-hang-huy-dong-hang-ty-usd-von-ngoai-5151574.html
+- **[4] Bộ trưởng Chiến tranh Mỹ nêu lý do cần chi 1.500 tỉ USD cho ngân sách quốc phòng** – Tuổi Trẻ Thế giới · 12/6/2026 2:15:0
+  Bộ trưởng Chiến tranh kêu gọi Quốc hội phê duyệt khoản ngân sách quốc phòng 1.500 tỉ USD nhằm tăng năng lực của Mỹ.
+  https://tuoitre.vn/bo-truong-chien-tranh-my-neu-ly-do-can-chi-1500-ti-usd-cho-ngan-sach-quoc-phong-100261206123552495.htm
 - **[4] Nghi phạm Emylee Thai FBI áp giải về Mỹ đang bị tạm giam, chờ phiên điều trần** – Tuổi Trẻ Thế giới · 12/6/2026 7:19:0
   Sau khi bị bắt tại Việt Nam và áp giải về Mỹ, nghi phạm Emylee Thai đang dự kiến có phiên điều trần để xem xét có tiếp tục bị tạm giam hay không.
   https://tuoitre.vn/nghi-pham-emylee-thai-fbi-ap-giai-ve-my-dang-bi-tam-giam-cho-phien-dieu-tran-100261206070723339.htm
@@ -69,9 +75,3 @@
 - **[4] Iran nói không còn tin Mỹ, cảnh báo tình hình ‘rất nguy hiểm’** – Tuổi Trẻ Thế giới · 12/5/2026 10:24:
   Ngoại trưởng Iran Abbas Araghchi cảnh báo xung đột với Mỹ có thể vượt khỏi tầm kiểm soát bất cứ lúc nào.
   https://tuoitre.vn/iran-noi-khong-con-tin-my-canh-bao-tinh-hinh-rat-nguy-hiem-100261205220954021.htm
-- **[4] Iran nói tiêm kích F-16 Mỹ gặp nạn do bị đồng đội bắn nhầm** – Tuổi Trẻ Thế giới · 12/5/2026 4:48:0
-  Bộ tư lệnh trung ương Khatam al-Anbiya của Iran tuyên bố chiếc F-16 rơi gần eo biển Hormuz hôm 4-12 do một tiêm kích khác của phía Mỹ bắn nhầm.
-  https://tuoitre.vn/iran-noi-tiem-kich-f-16-my-gap-nan-do-bi-dong-doi-ban-nham-10026120516353198.htm
-- **[4] Phi cơ Trung Quốc gây chú ý vì giống UFO bí ẩn từng xuất hiện ở Mỹ** – Tuổi Trẻ Thế giới · 12/5/2026 1:03:0
-  Mẫu phi cơ sáu quạt ống của Trung Quốc có hình dáng thấp, dẹt và khả năng cất cánh thẳng đứng.
-  https://tuoitre.vn/phi-co-trung-quoc-gay-chu-y-vi-giong-ufo-bi-an-tung-xuat-hien-o-my-100261205121745008.htm
