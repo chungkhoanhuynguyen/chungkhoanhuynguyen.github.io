@@ -12957,7 +12957,11 @@
 ],
 [
 "p",
-"Ngân hàng Nhà nước định hướng mức tăng tín dụng toàn hệ thống mỗi năm và phân bổ chỉ tiêu (thường gọi là \"room\") cho từng ngân hàng, dựa trên sức khỏe tài chính và mức an toàn vốn. Ngân hàng được room cao có thể cho vay nhiều hơn. Cuối tháng 10/2026, VietnamFinance đưa tin nhiều ngân hàng có thể cạn room sau quy định mới, nghĩa là quý 4 có nơi phải chậm lại."
+"Ngân hàng Nhà nước định hướng mức tăng tín dụng toàn hệ thống mỗi năm và phân bổ chỉ tiêu (thường gọi là \"room\") cho từng ngân hàng, dựa trên sức khỏe tài chính và mức an toàn vốn. Ngân hàng được room cao có thể cho vay nhiều hơn."
+],
+[
+"p",
+"Cuối tháng 10/2026, VietnamFinance đưa tin nhiều ngân hàng có thể cạn room sau quy định mới, nghĩa là quý 4 có nơi phải chậm lại."
 ],
 [
 "h2",
@@ -12985,65 +12989,47 @@
 [
 [
 "Mã",
-"Cho vay KH gộp 30/9/2026 (tỷ)",
-"Tăng từ đầu năm",
-"Tiền gửi KH tăng từ đầu năm",
-"Cho vay / tiền gửi KH"
+"Cho vay / tiền gửi<br>tăng từ đầu năm",
+"Cho vay ÷<br>tiền gửi"
 ],
 [
 "HDB",
-"719.896",
-"+31,8%",
-"+26,5%",
+"+31,8% / +26,5%",
 "102%"
 ],
 [
 "VPB",
-"1.212.144",
-"+28,4%",
-"+26,3%",
+"+28,4% / +26,3%",
 "153%"
 ],
 [
 "MBB",
-"1.288.128",
-"+18,8%",
-"+7,9%",
+"+18,8% / +7,9%",
 "130%"
 ],
 [
 "TCB",
-"868.473",
-"+13,1%",
-"+6,9%",
+"+13,1% / +6,9%",
 "131%"
 ],
 [
 "ACB",
-"765.614",
-"+11,5%",
-"+1,9%",
+"+11,5% / +1,9%",
 "128%"
 ],
 [
 "VCB",
-"1.816.093",
-"+8,5%",
-"+6,5%",
+"+8,5% / +6,5%",
 "102%"
 ],
 [
 "BID",
-"2.561.795",
-"+8,0%",
-"+6,2%",
+"+8,0% / +6,2%",
 "109%"
 ],
 [
 "CTG",
-"2.141.458",
-"+7,5%",
-"+8,4%",
+"+7,5% / +8,4%",
 "110%"
 ]
 ]
@@ -13067,6 +13053,12 @@
 [
 "p",
 "Quý 3/2026, thu nhập lãi thuần MBB +37,3%, VCB +39,1%, TPB +36,6% so cùng kỳ; ngược lại LPB −7,4%, NAB −13,5%. Cùng một môi trường tín dụng, kết quả rất khác nhau."
+],
+[
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/tin-dung-doanh-nghiep-nho-ho-kinh-doanh-vay-von.html\">Tín dụng tăng 14,4%: vì sao doanh nghiệp nhỏ vẫn khó vay vốn?</a>"
+]
 ],
 [
 "h2",
@@ -13118,6 +13110,7 @@
 ]
 ],
 "rel": [
+"tin-dung-doanh-nghiep-nho-ho-kinh-doanh-vay-von",
 "von-dau-tu-38-5-trieu-ty-tien-o-dau-ra",
 "viet-nam-dang-no-bao-nhieu",
 "nim-la-gi",
@@ -13125,7 +13118,7 @@
 "chu-ky-co-phieu-ngan-hang",
 "lai-suat-tang-anh-huong-chung-khoan"
 ],
-"mod": "2026-11-16"
+"mod": "2026-12-06"
 },
 {
 "slug": "ban-giai-chap-la-gi",
@@ -23419,15 +23412,18 @@
 ],
 [
 "p",
-"Vinamilk (VNM): doanh thu quý 3 là 18.465 tỷ, tăng 8,9%; lợi nhuận công ty mẹ 2.964 tỷ, tăng 17,3%; 9 tháng 8.560 tỷ, tăng 30,3%. Biên gộp 41,4%. ROE 31,1%, P/E 10,32, P/B 3,41. Sabeco (SAB): doanh thu 6.684 tỷ, tăng 3,8%; lợi nhuận 1.232 tỷ, giảm 9,4%; 9 tháng tăng 6,6%; biên gộp 38,1%; ROE 20,1%, P/E 11,58."
+"Số quý 3/2026 từng doanh nghiệp:"
 ],
 [
-"p",
-"Masan (MSN): doanh thu quý 3 là 36.981 tỷ, tăng 74,7%; lợi nhuận 3.671 tỷ, gấp khoảng 3 lần cùng kỳ; biên gộp 28,2% so với 30,4%. Mức tăng đột biến như vậy cần đọc thuyết minh để biết đến từ kinh doanh cốt lõi, thay đổi phạm vi hợp nhất hay khoản một lần (xem <a href='/f0/doc-bctc-hop-nhat-va-rieng-le.html'>BCTC hợp nhất và riêng lẻ</a>). ROE 20,0%, P/E 11,19. Đường Quảng Ngãi (QNS): lợi nhuận 450 tỷ, tăng 18,1%; biên gộp 35,4% so với 32,4%; ROE 19,0%, P/E 9,03."
-],
+"ul",
 [
-"p",
-"Masan Consumer (MCH, sàn UPCoM): lợi nhuận quý 3 là 1.929 tỷ, tăng 15,1%; biên gộp 45,4%; ROE 39,8%, nhưng P/E 24,05 và P/B 9,64. Kido (KDC): lợi nhuận 218 tỷ, tăng mạnh trên nền thấp; ROE 10,5%, P/E 19,15."
+"Vinamilk (VNM): doanh thu quý 3 là 18.465 tỷ, tăng 8,9%; lợi nhuận công ty mẹ 2.964 tỷ, tăng 17,3%; 9 tháng 8.560 tỷ, tăng 30,3%. Biên gộp 41,4%. ROE 31,1%, P/E 10,32, P/B 3,41.",
+"Sabeco (SAB): doanh thu 6.684 tỷ, tăng 3,8%; lợi nhuận 1.232 tỷ, giảm 9,4%; 9 tháng tăng 6,6%; biên gộp 38,1%; ROE 20,1%, P/E 11,58.",
+"Masan (MSN): doanh thu quý 3 là 36.981 tỷ, tăng 74,7%; lợi nhuận 3.671 tỷ, gấp khoảng 3 lần cùng kỳ; biên gộp 28,2% so với 30,4%. Mức tăng đột biến như vậy cần đọc thuyết minh để biết đến từ kinh doanh cốt lõi, thay đổi phạm vi hợp nhất hay khoản một lần (xem <a href='/f0/doc-bctc-hop-nhat-va-rieng-le.html'>BCTC hợp nhất và riêng lẻ</a>). ROE 20,0%, P/E 11,19.",
+"Đường Quảng Ngãi (QNS): lợi nhuận 450 tỷ, tăng 18,1%; biên gộp 35,4% so với 32,4%; ROE 19,0%, P/E 9,03.",
+"Masan Consumer (MCH, sàn UPCoM): lợi nhuận quý 3 là 1.929 tỷ, tăng 15,1%; biên gộp 45,4%; ROE 39,8%, nhưng P/E 24,05 và P/B 9,64.",
+"Kido (KDC): lợi nhuận 218 tỷ, tăng mạnh trên nền thấp; ROE 10,5%, P/E 19,15."
+]
 ],
 [
 "h2",
@@ -23439,6 +23435,13 @@
 "<b>ROE và độ bền:</b> MCH có ROE gần 40% nên thị trường trả P/E cao hơn VNM hay QNS; câu hỏi là mức ROE đó có giữ được không.",
 "<b>Tăng trưởng:</b> lợi nhuận tăng đều được trả giá cao hơn lợi nhuận đi ngang (xem <a href='/f0/peg-la-gi.html'>PEG là gì</a>).",
 "<b>Nền thấp:</b> KDC có P/E cao một phần vì lợi nhuận 4 quý qua chưa phục hồi hết; P/E cao chưa chắc là đắt (xem <a href='/f0/pe-trailing-va-pe-forward-la-gi.html'>P/E trailing và forward</a>)."
+]
+],
+[
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/gia-heo-hoi-va-gia-thit-heo-cho.html\">Heo hơi 53 nghìn, ba rọi 155 nghìn: vì sao thịt heo đắt?</a>",
+"Đọc thêm: <a href=\"/f0/thue-tieu-thu-dac-biet-2027-thuoc-la-bia-nuoc-ngot.html\">Thuế tiêu thụ đặc biệt 2027: thuốc lá thêm 2.000đ/bao, ai trả?</a>"
 ]
 ],
 [
@@ -23456,7 +23459,11 @@
 ],
 [
 "p",
-"Tiêu dùng thiết yếu thường ít biến động hơn thị trường, nhưng vẫn có những năm tăng trưởng chậm khiến giá đi ngang dài. Dùng số liệu trên để hỏi đúng câu, không phải để kết luận. Số liệu: BCTC Q3/2026 và dữ liệu tổng hợp ngày 4/11/2026 (ROE, P/E, P/B tính trên 4 quý gần nhất). Nội dung chỉ mang tính giáo dục, không phải khuyến nghị mua bán."
+"Tiêu dùng thiết yếu thường ít biến động hơn thị trường, nhưng vẫn có những năm tăng trưởng chậm khiến giá đi ngang dài. Dùng số liệu trên để hỏi đúng câu, không phải để kết luận. Số liệu: BCTC Q3/2026 và dữ liệu tổng hợp ngày 4/11/2026 (ROE, P/E, P/B tính trên 4 quý gần nhất)."
+],
+[
+"p",
+"Nội dung chỉ mang tính giáo dục, không phải khuyến nghị mua bán."
 ]
 ],
 "faq": [
@@ -23474,11 +23481,14 @@
 ]
 ],
 "rel": [
+"thue-tieu-thu-dac-biet-2027-thuoc-la-bia-nuoc-ngot",
+"gia-heo-hoi-va-gia-thit-heo-cho",
 "co-phieu-phong-thu-la-gi",
 "pe-la-gi",
 "peg-la-gi",
 "co-phieu-ban-le"
-]
+],
+"mod": "2026-12-06"
 },
 {
 "slug": "co-phieu-chan-nuoi",
@@ -23524,6 +23534,12 @@
 "Quý 4/2025, BAF lỗ khoảng 237 tỷ. Cộng 4 quý gần nhất, lợi nhuận chỉ còn khoảng 92 tỷ, nên P/E theo dữ liệu tổng hợp lên khoảng 135 và ROE chỉ 2,2%. Con số này không nói cổ phiếu đắt hay rẻ; nó nói lợi nhuận 4 quý qua bị một quý lỗ kéo xuống. Ngược lại, P/E thấp ở đỉnh giá heo cũng dễ đánh lừa (xem <a href='/f0/pe-trailing-va-pe-forward-la-gi.html'>P/E trailing và forward</a>)."
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/gia-heo-hoi-va-gia-thit-heo-cho.html\">Heo hơi 53 nghìn, ba rọi 155 nghìn: vì sao thịt heo đắt?</a>"
+]
+],
+[
 "h2",
 "Bốn điều nên xem"
 ],
@@ -23556,11 +23572,13 @@
 ]
 ],
 "rel": [
+"gia-heo-hoi-va-gia-thit-heo-cho",
 "co-phieu-chu-ky-la-gi",
 "bien-loi-nhuan-gop-la-gi",
 "pe-trailing-va-pe-forward-la-gi",
 "co-phieu-thuy-san-la-gi"
-]
+],
+"mod": "2026-12-06"
 },
 {
 "slug": "ty-suat-co-tuc-la-gi",
@@ -28664,23 +28682,23 @@
 [
 [
 "Chỉ tiêu",
-"Cả năm 2024",
-"10 tháng 2026"
+"Cả năm<br>2024",
+"10 tháng<br>2026"
 ],
 [
-"Doanh nghiệp rút lui",
-"197.900<br>(16.500/tháng)",
-"182.000<br>(18.200/tháng)"
+"Doanh nghiệp<br>rút lui",
+"197.900<br>(16.500<br>/tháng)",
+"182.000<br>(18.200<br>/tháng)"
 ],
 [
-"Trong đó hoàn tất giải thể",
+"Hoàn tất<br>giải thể",
 "21.600",
-"56.300<br>(+109,8% cùng kỳ)"
+"56.300<br>(+109,8%<br>cùng kỳ)"
 ],
 [
-"Doanh nghiệp vào thị trường",
+"Vào thị trường",
 "–",
-"243.600<br>(24.400/tháng)"
+"243.600<br>(24.400<br>/tháng)"
 ]
 ]
 ],
@@ -28745,24 +28763,20 @@
 "table",
 [
 [
-"Tầng",
-"Bao nhiêu",
+"Tầng · bao nhiêu",
 "Để ở đâu"
 ],
 [
-"Tiền dùng ngay",
-"Khoảng 1 tháng",
-"Tài khoản thanh toán"
+"Tiền dùng ngay<br>≈1 tháng",
+"Tài khoản<br>thanh toán"
 ],
 [
-"Tiền rút trong vài ngày",
-"Khoảng 2 tháng",
-"Tiết kiệm online kỳ hạn ngắn<br>(rút trước hạn chỉ mất phần lãi)"
+"Rút trong vài ngày<br>≈2 tháng",
+"Tiết kiệm online<br>kỳ hạn ngắn<br>(rút trước hạn<br>chỉ mất phần lãi)"
 ],
 [
-"Phần còn lại",
-"3 tháng trở lên",
-"Tiết kiệm kỳ hạn 6–12 tháng<br>(lãi 12 tháng NHTM nhà nước khoảng 5,4%, 13/11/2026)"
+"Phần còn lại<br>từ 3 tháng",
+"Tiết kiệm<br>kỳ hạn 6–12 tháng<br>(lãi 12 tháng NH<br>nhà nước ≈5,4%,<br>13/11/2026)"
 ]
 ]
 ],
@@ -28790,6 +28804,13 @@
 [
 "p",
 "Nhà có thu nhập dựa vào tăng ca thì tính quỹ theo phần lương chắc chắn; ví dụ nhà thợ may ở bài <a href=\"/f0/xuat-khau-det-may-2026-luong-cong-nhan.html\">dệt may 2026: thợ may còn lại bao nhiêu</a>."
+],
+[
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/thue-ho-kinh-doanh-2027-nguong-10-ty.html\">Thuế hộ kinh doanh 2027: mốc 10 tỷ, tiệm 3,6 tỷ nhẹ thuế thật?</a>",
+"Đọc thêm: <a href=\"/f0/huy-hop-dong-bao-hiem-nhan-tho-gia-tri-hoan-lai.html\">Huỷ hợp đồng bảo hiểm nhân thọ: đóng gần 100 triệu, nhận 10%?</a>"
+]
 ],
 [
 "h2",
@@ -28853,15 +28874,16 @@
 ]
 ],
 "rel": [
+"huy-hop-dong-bao-hiem-nhan-tho-gia-tri-hoan-lai",
+"thue-ho-kinh-doanh-2027-nguong-10-ty",
 "xuat-khau-det-may-2026-luong-cong-nhan",
 "giu-tien-mat-bao-nhieu",
 "giau-nha-dat-thieu-tien-mat",
 "el-nino-2027-mua-kho-thieu-dien-han-man",
 "doanh-nghiep-rut-lui-khoi-thi-truong-la-gi",
-"mua-vang-dinh-lo-bao-nhieu",
-"rui-ro-khi-tich-san"
+"mua-vang-dinh-lo-bao-nhieu"
 ],
-"mod": "2026-12-05"
+"mod": "2026-12-06"
 },
 {
 "slug": "rui-ro-he-thong-va-phi-he-thong",
@@ -37831,6 +37853,12 @@
 "Lương tối thiểu vùng từ 1/1/2027 tăng thêm 310–390 nghìn đồng/tháng tùy vùng (Báo Thanh Hóa 4/11/2026). Mức tăng này giúp người lương thấp, nhưng chỉ đủ bù một phần giá cả nếu giá xăng và nhà ở còn tăng nhanh."
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/luong-toi-thieu-vung-2027.html\">Lương tối thiểu vùng 2027 tăng 350 nghìn: công nhân dư bao nhiêu?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp khi đọc tin GDP"
 ],
@@ -37887,6 +37915,7 @@
 ]
 ],
 "rel": [
+"luong-toi-thieu-vung-2027",
 "ve-may-bay-tet-2027",
 "thuong-tet-2027",
 "cach-tinh-thue-thu-nhap-ca-nhan-2026",
@@ -37895,7 +37924,7 @@
 "tich-san-co-phieu-hay-gui-tiet-kiem",
 "lai-kep-trong-dau-tu"
 ],
-"mod": "2026-12-05"
+"mod": "2026-12-06"
 },
 {
 "slug": "ty-le-tra-no-tren-thu-nhap-la-gi",
@@ -38361,6 +38390,12 @@
 "Ví dụ: vay 10 triệu, bị trừ 3 triệu “phí hồ sơ”, thực nhận 7 triệu, 7 ngày sau trả 12 triệu. Chi phí là 5 triệu trên 7 triệu thực nhận trong 7 ngày ≈ 71% mỗi tuần, quy ra một năm theo lãi đơn khoảng <b>3.700%</b>. Trong khi Bộ luật Dân sự 2015 (Điều 468) chỉ cho phép lãi suất thỏa thuận tối đa <b>20%/năm</b>."
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/tin-dung-doanh-nghiep-nho-ho-kinh-doanh-vay-von.html\">Tín dụng tăng 14,4%: vì sao doanh nghiệp nhỏ vẫn khó vay vốn?</a>"
+]
+],
+[
 "h2",
 "Dấu hiệu khoản vay nguy hiểm"
 ],
@@ -38380,13 +38415,14 @@
 ]
 ],
 "rel": [
+"tin-dung-doanh-nghiep-nho-ho-kinh-doanh-vay-von",
 "tra-gop-0-phan-tram-phi-chuyen-doi",
 "luong-cao-van-het-tien",
 "quy-du-phong-truoc-khi-dau-tu",
 "margin-la-gi",
 "lai-suat-margin"
 ],
-"mod": "2026-12-05"
+"mod": "2026-12-06"
 },
 {
 "slug": "vay-mua-dat-nen-rui-ro",
@@ -39979,34 +40015,24 @@
 "table",
 [
 [
-"Nhóm",
-"10 tháng 2026",
-"So cùng kỳ",
-"Ý nghĩa"
+"Nhóm<br>(10 tháng 2026)",
+"Số · so<br>cùng kỳ"
 ],
 [
-"Tạm ngừng kinh doanh có thời hạn",
-"Gần 92.000",
-"−12,7%",
-"Có thể quay lại hoạt động"
+"Tạm ngừng có thời hạn<br>(có thể quay lại)",
+"Gần 92.000<br>−12,7%"
 ],
 [
-"Ngừng hoạt động, chờ giải thể",
-"Hơn 33.700",
-"−42,3%",
-"Đang làm thủ tục"
+"Chờ giải thể<br>(đang làm thủ tục)",
+"Hơn 33.700<br>−42,3%"
 ],
 [
-"Hoàn tất giải thể",
-"Gần 56.300",
-"+109,8%",
-"Đóng cửa hẳn"
+"Hoàn tất giải thể<br>(đóng cửa hẳn)",
+"Gần 56.300<br>+109,8%"
 ],
 [
 "Cộng (tự tính)",
-"182.000",
-"",
-"Bình quân 18.200 mỗi tháng"
+"182.000<br>≈18.200/tháng"
 ]
 ]
 ],
@@ -40016,7 +40042,14 @@
 ],
 [
 "p",
-"Theo ý kiến được báo Nhà đầu tư (VCCI đăng lại 9/11/2026) dẫn, một phần do rà soát dữ liệu, xử lý hồ sơ tồn đọng gắn với chiến dịch làm sạch mã số thuế năm 2026: nhiều công ty ngừng từ những năm trước, nay mới hoàn tất thủ tục. Năm 2024 có tới <b>76.200</b> doanh nghiệp chờ giải thể nhưng chỉ <b>21.600</b> hoàn tất – “hàng chờ” đó năm nay được giải quyết nhanh hơn."
+"Theo ý kiến được báo Nhà đầu tư (VCCI đăng lại 9/11/2026) dẫn, một phần do rà soát dữ liệu, xử lý hồ sơ tồn đọng gắn với chiến dịch làm sạch mã số thuế năm 2026: nhiều công ty ngừng từ những năm trước, nay mới hoàn tất thủ tục."
+],
+[
+"ul",
+[
+"Năm 2024 có tới <b>76.200</b> doanh nghiệp chờ giải thể nhưng chỉ <b>21.600</b> hoàn tất.",
+"“Hàng chờ” đó năm nay được giải quyết nhanh hơn."
+]
 ],
 [
 "p",
@@ -40072,6 +40105,12 @@
 ]
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/thuong-mai-dien-tu-2026-phi-san-nguoi-ban.html\">Thương mại điện tử 2026: bán 100 đồng, người bán còn mấy đồng?</a>"
+]
+],
+[
 "h2",
 "Checklist cho nhà đầu tư và người làm công"
 ],
@@ -40103,10 +40142,12 @@
 ]
 ],
 "rel": [
+"thuong-mai-dien-tu-2026-phi-san-nguoi-ban",
 "quy-du-phong-truoc-khi-dau-tu",
 "lai-suat-thuc-la-gi",
 "von-dau-tu-38-5-trieu-ty-tien-o-dau-ra"
-]
+],
+"mod": "2026-12-06"
 },
 {
 "slug": "mua-vang-dinh-lo-bao-nhieu",
@@ -40858,7 +40899,7 @@
 "body": [
 [
 "p",
-"Phiếu lương tháng 1/2026 của anh Minh ghi thu nhập sau bảo hiểm <b>27 triệu</b>, nuôi 1 con. Dòng thuế thu nhập cá nhân năm ngoái là <b>990 nghìn</b>, năm nay còn <b>265 nghìn</b>. Mỗi tháng anh giữ lại thêm 725 nghìn, cả năm <b>8,7 triệu</b>, không cần tăng lương đồng nào."
+"Phiếu lương tháng 1/2026 của anh Minh ghi thu nhập sau bảo hiểm <b>27 triệu</b>, nuôi 1 con. Dòng thuế thu nhập cá nhân năm ngoái là <b>990 nghìn</b>, năm nay còn 265 nghìn. Mỗi tháng anh giữ lại thêm 725 nghìn, cả năm 8,7 triệu, không cần tăng lương đồng nào."
 ],
 [
 "p",
@@ -40968,7 +41009,7 @@
 ],
 [
 "p",
-"<b>Chị Lan</b> (110 triệu, không người phụ thuộc): 110 − 15,5 = 94,5 → 10 × 5% + 20 × 10% + 30 × 20% + 34,5 × 30% = 0,5 + 2 + 6 + 10,35 = <b>18,85 triệu</b>. Cách cũ ra 24,8 triệu. Chị bớt <b>5,95 triệu mỗi tháng</b>."
+"<b>Chị Lan</b> (110 triệu, không người phụ thuộc): 110 − 15,5 = 94,5 → 10 × 5% + 20 × 10% + 30 × 20% + 34,5 × 30% = 0,5 + 2 + 6 + 10,35 = <b>18,85 triệu</b>. Cách cũ ra 24,8 triệu. Chị bớt 5,95 triệu mỗi tháng."
 ],
 [
 "h2",
@@ -41067,7 +41108,11 @@
 ],
 [
 "p",
-"Mức 11 triệu đứng yên <b>5 năm rưỡi</b> (7/2020 đến hết 2025). Trong lúc đó thu nhập bình quân của lao động tăng từ 5,79 triệu (quý 3/2020) lên 9,18 triệu (quý 3/2026), khoảng <b>+58,6%</b>; giá cả 2021–2025 cộng dồn khoảng <b>+16%</b> (em nhân 5 năm CPI bình quân). Nhiều người bị kéo vào diện nộp thuế chỉ vì lương tăng theo giá cả. Khác biệt giữa lương danh nghĩa và lương thật em đã viết ở bài <a href='/f0/luong-thuc-te-la-gi.html'>lương thực tế là gì</a>."
+"Mức 11 triệu đứng yên <b>5 năm rưỡi</b> (7/2020 đến hết 2025). Trong lúc đó thu nhập bình quân của lao động tăng từ 5,79 triệu (quý 3/2020) lên 9,18 triệu (quý 3/2026), khoảng <b>+58,6%</b>; giá cả 2021–2025 cộng dồn khoảng +16% (em nhân 5 năm CPI bình quân)."
+],
+[
+"p",
+"Nhiều người bị kéo vào diện nộp thuế chỉ vì lương tăng theo giá cả. Khác biệt giữa lương danh nghĩa và lương thật em đã viết ở bài <a href='/f0/luong-thuc-te-la-gi.html'>lương thực tế là gì</a>."
 ],
 [
 "h2",
@@ -41080,6 +41125,12 @@
 [
 "p",
 "Thuế khi bán chứng khoán thì tính riêng theo giá trị bán, không theo biểu lũy tiến ở trên: xem bài <a href='/f0/phi-giao-dich-va-thue-chung-khoan.html'>phí giao dịch và thuế chứng khoán</a>."
+],
+[
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/thue-ho-kinh-doanh-2027-nguong-10-ty.html\">Thuế hộ kinh doanh 2027: mốc 10 tỷ, tiệm 3,6 tỷ nhẹ thuế thật?</a>"
+]
 ],
 [
 "h2",
@@ -41131,12 +41182,14 @@
 ]
 ],
 "rel": [
+"thue-ho-kinh-doanh-2027-nguong-10-ty",
 "luong-thuc-te-la-gi",
 "phi-giao-dich-va-thue-chung-khoan",
 "quy-du-phong-truoc-khi-dau-tu",
 "tich-san-co-phieu-hay-gui-tiet-kiem",
 "ty-le-tra-no-tren-thu-nhap-la-gi"
-]
+],
+"mod": "2026-12-06"
 },
 {
 "slug": "xuat-khau-sau-rieng-2026",
@@ -42048,7 +42101,15 @@
 "body": [
 [
 "p",
-"5 giờ 50 sáng, anh Tuấn, tổ trưởng chuyền lắp bo mạch ở Bắc Giang, đọc ba tin liền nhau. Cổ phiếu công nghệ Mỹ vừa <b>bốc hơi khoảng 2.500 tỷ USD</b> trong một phiên vì lo bong bóng AI. Nhóm chuyền báo tháng 12 vẫn tăng ca 3 tối mỗi tuần. Và vợ anh, chủ quán cơm trước cổng khu công nghiệp, nhắn: <i>\"TV bảo chứng khoán Mỹ sập, công ty anh có cắt ca không?\"</i>"
+"5 giờ 50 sáng, anh Tuấn, tổ trưởng chuyền lắp bo mạch ở Bắc Giang, đọc ba tin liền nhau:"
+],
+[
+"ul",
+[
+"Cổ phiếu công nghệ Mỹ vừa <b>bốc hơi khoảng 2.500 tỷ USD</b> trong một phiên vì lo bong bóng AI.",
+"Nhóm chuyền báo tháng 12 vẫn tăng ca 3 tối mỗi tuần.",
+"Vợ anh, chủ quán cơm trước cổng khu công nghiệp, nhắn: <i>\"TV bảo chứng khoán Mỹ sập, công ty anh có cắt ca không?\"</i>"
+]
 ],
 [
 "p",
@@ -42094,7 +42155,11 @@
 ],
 [
 "p",
-"Em tự tính thêm: phần xuất khẩu cả nước tăng thêm trong 10 tháng là 107,2 tỷ USD, riêng nhóm điện tử góp 62,0 tỷ, tức khoảng <b>58%</b>. Hồi tháng 7, Hiệp hội Doanh nghiệp điện tử chỉ dự báo cả năm tăng 15–20% (VnEconomy 10/7/2026). Hàn Quốc còn dốc hơn: tháng 10 xuất khẩu máy tính +496,6%, tức gấp gần 6 lần, chủ yếu nhờ máy chủ AI (Thời báo Ngân hàng 1/11/2026)."
+"Em tự tính thêm: phần xuất khẩu cả nước tăng thêm trong 10 tháng là 107,2 tỷ USD, riêng nhóm điện tử góp 62,0 tỷ, tức khoảng <b>58%</b>. Hồi tháng 7, Hiệp hội Doanh nghiệp điện tử chỉ dự báo cả năm tăng 15–20% (VnEconomy 10/7/2026)."
+],
+[
+"p",
+"Hàn Quốc còn dốc hơn: tháng 10 xuất khẩu máy tính +496,6%, tức gấp gần 6 lần, chủ yếu nhờ máy chủ AI (Thời báo Ngân hàng 1/11/2026)."
 ],
 [
 "h2",
@@ -42141,7 +42206,11 @@
 ],
 [
 "p",
-"Thị trường Việt Nam giảm nhẹ hơn nhiều, vì sàn Việt Nam ít cổ phiếu chip và công nghệ lớn. Nhưng nhà máy điện tử ở Việt Nam phần lớn là doanh nghiệp vốn nước ngoài, không niêm yết ở HOSE. Nên chỗ chịu tác động nếu đơn hàng chậm lại không nằm nhiều ở bảng điện, mà ở <b>bảng lương và quán xá quanh khu công nghiệp</b>. Vì sao chứng khoán Mỹ và VN-Index không phải lúc nào cũng đi cùng nhau, xem bài <a href=\"/f0/chung-khoan-my-giam-vn-index-co-giam-theo.html\">chứng khoán Mỹ giảm, VN-Index có giảm theo</a>."
+"Thị trường Việt Nam giảm nhẹ hơn nhiều, vì sàn Việt Nam ít cổ phiếu chip và công nghệ lớn. Nhưng nhà máy điện tử ở Việt Nam phần lớn là doanh nghiệp vốn nước ngoài, không niêm yết ở HOSE."
+],
+[
+"p",
+"Nên chỗ chịu tác động nếu đơn hàng chậm lại không nằm nhiều ở bảng điện, mà ở <b>bảng lương và quán xá quanh khu công nghiệp</b>. Vì sao chứng khoán Mỹ và VN-Index không phải lúc nào cũng đi cùng nhau, xem bài <a href=\"/f0/chung-khoan-my-giam-vn-index-co-giam-theo.html\">chứng khoán Mỹ giảm, VN-Index có giảm theo</a>."
 ],
 [
 "h2",
@@ -42149,7 +42218,15 @@
 ],
 [
 "p",
-"Đây là chỗ dễ kết luận vội. Hai tuần sau phiên đó, hãng chip AI lớn nhất thế giới báo quý kết thúc 25/10/2026 lãi ròng <b>65 tỷ USD</b>, cao nhất từ trước tới nay, doanh thu 116 tỷ USD, tăng 103% (Doanh Nhân Việt Nam 18/11/2026). Nhưng cổ phiếu hãng này đã giảm khoảng 1/3 so với đỉnh đầu tháng 10 <i>trước khi</i> báo con số đó (Nhà Đầu Tư 13/11/2026)."
+"Đây là chỗ dễ kết luận vội. Hai tuần sau phiên đó, hãng chip AI lớn nhất thế giới báo kết quả quý kết thúc 25/10/2026:"
+],
+[
+"ul",
+[
+"Lãi ròng <b>65 tỷ USD</b>, cao nhất từ trước tới nay.",
+"Doanh thu 116 tỷ USD, tăng 103% (Doanh Nhân Việt Nam 18/11/2026).",
+"Nhưng cổ phiếu hãng này đã giảm khoảng 1/3 so với đỉnh đầu tháng 10 <i>trước khi</i> báo con số đó (Nhà Đầu Tư 13/11/2026)."
+]
 ],
 [
 "p",
@@ -42161,7 +42238,14 @@
 ],
 [
 "p",
-"Tính đến 15/10/2026, nhóm điện tử xuất <b>135,31 tỷ USD</b> nhưng nhập <b>201,12 tỷ USD</b>; cả nước chuyển từ xuất siêu 17,55 tỷ sang nhập siêu 17,66 tỷ USD (Trung tâm WTO – VCCI 30/10/2026). Một phần linh kiện nhập về dùng cho nhóm hàng khác như điện thoại, nên không thể nói nhóm này \"lỗ\". Điểm chính: hàng đi rất nhiều, nhưng phần giá trị ở lại không lớn như con số xuất khẩu; Hiệp hội cũng thừa nhận tỷ lệ nội địa hóa còn thấp."
+"Tính đến 15/10/2026, nhóm điện tử xuất <b>135,31 tỷ USD</b> nhưng nhập <b>201,12 tỷ USD</b>; cả nước chuyển từ xuất siêu 17,55 tỷ sang nhập siêu 17,66 tỷ USD (Trung tâm WTO – VCCI 30/10/2026)."
+],
+[
+"ul",
+[
+"Một phần linh kiện nhập về dùng cho nhóm hàng khác như điện thoại, nên không thể nói nhóm này \"lỗ\".",
+"Điểm chính: hàng đi rất nhiều, nhưng phần giá trị ở lại không lớn như con số xuất khẩu; Hiệp hội cũng thừa nhận tỷ lệ nội địa hóa còn thấp."
+]
 ],
 [
 "p",
@@ -42173,7 +42257,11 @@
 ],
 [
 "p",
-"Sau cơn sốt mua thiết bị thời Covid, xuất khẩu điện thoại và linh kiện năm 2023 giảm từ 58,0 xuống <b>52,4 tỷ USD</b>, khoảng −9,7% (hải quan). Mức giảm không lớn, nhưng với người làm công, phần bị cắt đầu tiên thường là tăng ca, rồi mới đến giờ làm và người. Nhóm máy tính, điện tử năm nay đi lên dốc hơn nhiều, nên một nhịp chững lại sẽ dễ thấy hơn trong bảng lương."
+"Sau cơn sốt mua thiết bị thời Covid, xuất khẩu điện thoại và linh kiện năm 2023 giảm từ 58,0 xuống <b>52,4 tỷ USD</b>, khoảng −9,7% (hải quan). Mức giảm không lớn, nhưng với người làm công, phần bị cắt đầu tiên thường là tăng ca, rồi mới đến giờ làm và người."
+],
+[
+"p",
+"Nhóm máy tính, điện tử năm nay đi lên dốc hơn nhiều, nên một nhịp chững lại sẽ dễ thấy hơn trong bảng lương."
 ],
 [
 "h2",
@@ -42187,30 +42275,44 @@
 "table",
 [
 [
-"% thu nhập dựa vào<br>1 ngành / 1 nhóm khách",
-"Mức",
-"Nên làm"
+"% thu nhập dựa<br>vào 1 ngành /<br>1 nhóm khách",
+"Mức · nên làm"
 ],
 [
 "Dưới 20%",
-"Khá an toàn",
-"Giữ thói quen tiết kiệm"
+"Khá an toàn ·<br>giữ thói quen<br>tiết kiệm"
 ],
 [
 "20–50%",
-"Cần phương án",
-"Tách khoản phụ thuộc<br>ra sổ riêng"
+"Cần phương án ·<br>tách khoản<br>phụ thuộc ra sổ riêng"
 ],
 [
 "Trên 50%",
-"Rủi ro cao",
-"Dựng quỹ dự phòng<br>trước khi ngành chững"
+"Rủi ro cao ·<br>dựng quỹ dự phòng<br>trước khi ngành chững"
 ]
 ]
 ],
 [
 "p",
-"Đây là mốc em tự đặt để soi, không phải chuẩn chung. Hai vợ chồng anh Tuấn chốt: trả góp xe máy 2 triệu/tháng chuyển sang trả bằng lương cứng, toàn bộ tiền tăng ca vào một sổ riêng coi như không có; quán nhận thêm 20 suất cơm văn phòng; ra Tết anh học lớp bảo trì máy. Mỗi cách đều có giá: chi tiêu chặt hơn, thêm việc, tốn thời gian. Cách dựng khoản đệm trước, em viết ở bài <a href=\"/f0/quy-du-phong-truoc-khi-dau-tu.html\">quỹ dự phòng trước khi đầu tư</a>."
+"Đây là mốc em tự đặt để soi, không phải chuẩn chung. Hai vợ chồng anh Tuấn chốt:"
+],
+[
+"ul",
+[
+"Trả góp xe máy 2 triệu/tháng chuyển sang trả bằng lương cứng; toàn bộ tiền tăng ca vào một sổ riêng, coi như không có.",
+"Quán nhận thêm 20 suất cơm văn phòng.",
+"Ra Tết anh học lớp bảo trì máy."
+]
+],
+[
+"p",
+"Mỗi cách đều có giá: chi tiêu chặt hơn, thêm việc, tốn thời gian. Cách dựng khoản đệm trước, em viết ở bài <a href=\"/f0/quy-du-phong-truoc-khi-dau-tu.html\">quỹ dự phòng trước khi đầu tư</a>."
+],
+[
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/xuat-khau-dien-tu-fdi-gia-tri-o-lai-viet-nam.html\">Xuất khẩu điện tử 240 tỷ USD, 99% do FDI: phần Việt Nam ở đâu?</a>"
+]
 ],
 [
 "h2",
@@ -42262,12 +42364,14 @@
 ]
 ],
 "rel": [
+"xuat-khau-dien-tu-fdi-gia-tri-o-lai-viet-nam",
 "thang-du-thuong-mai-viet-nam-my",
 "bong-bong-tai-san-la-gi",
 "chung-khoan-my-giam-vn-index-co-giam-theo",
 "chi-so-chung-khoan-the-gioi",
 "quy-du-phong-truoc-khi-dau-tu"
-]
+],
+"mod": "2026-12-06"
 },
 {
 "slug": "chi-so-chung-khoan-the-gioi",
@@ -45323,6 +45427,12 @@
 "Đây là mốc em tự đặt để soi, anh chị cân theo hoàn cảnh nhà mình. Tối đó anh Cường bàn với vợ: từ tháng sau để riêng 5 triệu ngay khi nhận lương, vẫn gửi mẹ đều, chỉ bớt tiền ăn ngoài."
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/huy-hop-dong-bao-hiem-nhan-tho-gia-tri-hoan-lai.html\">Huỷ hợp đồng bảo hiểm nhân thọ: đóng gần 100 triệu, nhận 10%?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -45372,13 +45482,15 @@
 ]
 ],
 "rel": [
+"huy-hop-dong-bao-hiem-nhan-tho-gia-tri-hoan-lai",
 "dan-so-vang-la-gi",
 "tich-san-sau-nghi-huu",
 "lai-kep-trong-dau-tu",
 "tich-san-co-phieu-hay-gui-tiet-kiem",
 "mua-trung-binh-gia-dca",
 "quy-du-phong-truoc-khi-dau-tu"
-]
+],
+"mod": "2026-12-06"
 },
 {
 "slug": "dau-gia-dat-tien-dat-truoc-bo-coc",
@@ -48125,6 +48237,7 @@
 ]
 ],
 "rel": [
+"thuong-mai-dien-tu-2026-phi-san-nguoi-ban",
 "viet-nam-nhap-khau-gi-tu-my",
 "thang-du-thuong-mai-viet-nam-my",
 "co-phieu-det-may",
@@ -48322,6 +48435,12 @@
 "Đây là mốc em tự đặt để soi, không phải lời khuyên chung. Hàng dưới 200.000 đồng cũng đã giảm từ 50,1% xuống 42,2% doanh số sàn trong quý III/2026 (Metric), người mua đang chuộng món đắt hơn."
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/thuong-mai-dien-tu-2026-phi-san-nguoi-ban.html\">Thương mại điện tử 2026: bán 100 đồng, người bán còn mấy đồng?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -48354,7 +48473,8 @@
 "p",
 "<small>Nguồn: Tạp chí Thuế Hải quan 11/11/2026 (Cục Hải quan); Báo Đấu thầu 3/11/2026, Báo Văn Hóa 12/11/2026 (Cục Thống kê); China Daily 13/4/2026; Reuters qua New Straits Times 9/11/2026; VnEconomy 2/12/2024; Đại biểu Nhân dân 15/2/2025; VCCI 28/2/2025, 14/7/2025, 8/4/2026; Tuổi Trẻ 25/7/2025; Pháp luật 28/10/2026 (Metric); Bộ Công Thương 7/7/2025; tygiausd.org 1/12/2026; Doanh nghiệp Hội nhập 23/1/2026. Nhà Lộc là giả định; quy đổi em tự tính.</small>"
 ]
-]
+],
+"mod": "2026-12-06"
 },
 {
 "slug": "giu-tien-mat-bao-nhieu",
@@ -49241,6 +49361,7 @@
 ]
 ],
 "rel": [
+"thue-tieu-thu-dac-biet-2027-thuoc-la-bia-nuoc-ngot",
 "viet-nam-dang-no-bao-nhieu",
 "trai-phieu-chinh-phu-la-gi",
 "cach-tinh-thue-thu-nhap-ca-nhan-2026",
@@ -49487,6 +49608,12 @@
 "Mốc em tự đặt để soi. Vợ Toàn cộng hóa đơn tháng 11, ví dụ giả định ra khoảng 215.000 đồng, rồi gạch con số \"hơn 100 triệu\" (26,1 triệu × 4 người) trên tờ lịch."
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/thue-tieu-thu-dac-biet-2027-thuoc-la-bia-nuoc-ngot.html\">Thuế tiêu thụ đặc biệt 2027: thuốc lá thêm 2.000đ/bao, ai trả?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -49520,7 +49647,8 @@
 "<small>Nguồn: Bnews (TTXVN), Tiền Phong, Thanh Niên 2/12/2026 (Bộ Tài chính); Mekong ASEAN 3/12/2026 (Cục Thống kê); CafeF 17/10/2026; VnEconomy 22/4/2026; Dân trí 24/10/2026; Xây dựng chính sách 26/6/2025; Tuổi Trẻ 17/10/2025; Nhân Dân 5/3/2026; Báo Chính phủ 3/1/2023. Nhà Toàn và hóa đơn là giả định; phép chia em tự tính.</small>"
 ]
 ],
-"date": "2026-12-05"
+"date": "2026-12-05",
+"mod": "2026-12-06"
 },
 {
 "slug": "san-tai-san-ma-hoa-thi-diem-lua-dao",
@@ -50923,6 +51051,8 @@
 ]
 ],
 "rel": [
+"luong-toi-thieu-vung-2027",
+"xuat-khau-dien-tu-fdi-gia-tri-o-lai-viet-nam",
 "co-phieu-det-may",
 "quy-du-phong-truoc-khi-dau-tu",
 "nhap-khau-tu-trung-quoc-2026",
@@ -51165,6 +51295,13 @@
 "Mốc em tự đặt để soi, anh chị điều chỉnh theo nhà mình."
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/xuat-khau-dien-tu-fdi-gia-tri-o-lai-viet-nam.html\">Xuất khẩu điện tử 240 tỷ USD, 99% do FDI: phần Việt Nam ở đâu?</a>",
+"Đọc thêm: <a href=\"/f0/luong-toi-thieu-vung-2027.html\">Lương tối thiểu vùng 2027 tăng 350 nghìn: công nhân dư bao nhiêu?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -51198,6 +51335,2640 @@
 "<small>Nguồn: Thời báo Tài chính Việt Nam 30/11/2026 (VITAS); Báo Đầu tư 1/12/2026; Việt Báo 30/11/2026; Mekong ASEAN 30/11/2026; VietnamPlus 1/8/2026; VCCI 8/7/2026; Tạp chí Công Thương (Nghị định 293/2025/NĐ-CP); Đại biểu Nhân dân 26/11/2026; Thị trường Tài chính Tiền tệ 1/12/2026; Nhân Dân 23/11/2023; Báo Đầu tư 30/6/2023; Dawn 8/11/2023. Nhà Hạnh là giả định; phép chia em tự tính.</small>"
 ]
 ],
-"date": "2026-12-05"
+"date": "2026-12-05",
+"mod": "2026-12-06"
+},
+{
+"slug": "xuat-khau-dien-tu-fdi-gia-tri-o-lai-viet-nam",
+"kw": "xuất khẩu điện tử FDI",
+"grp": 8,
+"title": "Xuất khẩu điện tử 240 tỷ USD, 99% do FDI: phần Việt Nam ở đâu?",
+"desc": "Xuất khẩu điện tử 11 tháng 2026 hơn 240 tỷ USD, FDI đứng tên khoảng 99%. Giá trị gia tăng nội địa 5–10%, công nghiệp hỗ trợ, lương kỹ sư vi mạch và phép thử.",
+"faq": [
+[
+"Xuất khẩu điện tử, điện thoại 11 tháng 2026 bao nhiêu?",
+"Theo Cục Thống kê (Báo Công Thương 3/12/2026): máy vi tính, điện tử, linh kiện 178,42 tỷ USD, điện thoại và linh kiện 62,43 tỷ USD, cộng lại 240,85 tỷ USD, khoảng 42,7% tổng xuất khẩu 564,68 tỷ USD (em tính)."
+],
+[
+"Giá trị gia tăng nội địa của hàng điện tử Việt Nam là bao nhiêu?",
+"Báo Đầu tư 26/5/2026 viết khoảng 5–10%, vì phần lớn chip, vi mạch, màn hình phải nhập. Báo Công lý 20/11/2026 dẫn tỷ lệ nội địa hóa khoảng 18–22%, là cách đo khác, không cộng gộp."
+],
+[
+"Kỹ sư vi mạch lương bao nhiêu?",
+"Theo báo Thanh Niên 22/10/2026 (Navigos Search, các trang tuyển dụng): mới tốt nghiệp ở Việt Nam 385–770 USD/tháng, Malaysia 1.060–1.275 USD; sinh viên điện tử mới ra trường 10–20 triệu đồng, 3–5 năm kinh nghiệm 25–45 triệu."
+]
+],
+"rel": [
+"xuat-khau-dien-tu-2026-bong-bong-ai",
+"xuat-khau-det-may-2026-luong-cong-nhan",
+"bay-thu-nhap-trung-binh-la-gi",
+"luong-thuc-te-la-gi",
+"thang-du-thuong-mai-viet-nam-my",
+"nhap-khau-tu-trung-quoc-2026"
+],
+"body": [
+[
+"p",
+"Tối thứ Sáu, Khoa, sinh viên năm hai ngành điện tử, sang phòng trọ chị Liên ở Bắc Ninh: em định nghỉ học vào chuyền cùng chị. Cùng tối ấy có tin 11 tháng 2026, Việt Nam xuất <b>hơn 240 tỷ USD</b> máy tính, điện tử, điện thoại và linh kiện. Khoa nghĩ có việc ngay thì đỡ tốn bốn năm học."
+],
+[
+"p",
+"Liên, Khoa là nhân vật giả định như trong video, số liệu có nguồn. Đọc xong, anh chị biết trong 240 tỷ USD ấy phần nào ở lại Việt Nam, công nghiệp hỗ trợ đang ở đâu, và kỹ sư vi mạch lương bao nhiêu so với công nhân."
+],
+[
+"h2",
+"Xuất khẩu điện tử 2026 bao nhiêu, FDI chiếm mấy phần?"
+],
+[
+"p",
+"11 tháng, máy tính, điện tử, điện thoại và linh kiện (cộng hai dòng dưới đây) xuất 240,85 tỷ USD, khoảng 42,7% tổng xuất khẩu (em tính). FDI là doanh nghiệp có vốn đầu tư trực tiếp nước ngoài; số chia theo loại doanh nghiệp mới có đến tháng 8:"
+],
+[
+"table",
+[
+[
+"Nhóm hàng",
+"Số"
+],
+[
+"Máy tính, điện tử,<br>linh kiện (11 tháng)",
+"178,42 tỷ USD"
+],
+[
+"Điện thoại, linh kiện<br>(11 tháng)",
+"62,43 tỷ USD"
+],
+[
+"Tổng xuất khẩu<br>cả nước (11 tháng)",
+"564,68 tỷ USD"
+],
+[
+"FDI đứng tên, 8 tháng<br>(em tính)",
+"145,98/146,59 tỷ<br>≈99%"
+]
+]
+],
+[
+"p",
+"Riêng điện thoại 8 tháng, doanh nghiệp trong nước tự đứng tên xuất chỉ khoảng <b>50 triệu USD</b> trên 45,59 tỷ (em tính), tức chừng 1 USD trên 1.000 USD. Cả nền kinh tế, FDI chiếm 81,6% xuất khẩu; ngành điện tử còn đậm hơn nhiều."
+],
+[
+"p",
+"Nếu AI hạ nhiệt thì ai chịu, em đã viết ở bài <a href=\"/f0/xuat-khau-dien-tu-2026-bong-bong-ai.html\">xuất khẩu điện tử và bong bóng AI</a>. Bài này chỉ hỏi phần nào ở lại."
+],
+[
+"h2",
+"Giá trị gia tăng nội địa của hàng điện tử là bao nhiêu?"
+],
+[
+"p",
+"Chỉ khoảng 5–10% giá mỗi sản phẩm (Báo Đầu tư 26/5/2026). Giá trị gia tăng nội địa là phần tiền công, tiền lãi và linh kiện làm ở Việt Nam nằm trong giá bán; phần còn lại là chip, màn hình, linh kiện cốt lõi phải nhập."
+],
+[
+"table",
+[
+[
+"Cách đo",
+"Mức"
+],
+[
+"Giá trị gia tăng<br>nội địa",
+"5–10%"
+],
+[
+"Tỷ lệ nội địa hóa<br>(linh kiện mua<br>trong nước)",
+"18–22%"
+]
+]
+],
+[
+"p",
+"Tỷ lệ nội địa hóa chỉ đếm linh kiện, vật tư mua được trong nước, nên là cách đo khác, không cộng gộp; kiểu nào cũng dưới 25%. 11 tháng, Việt Nam nhập 243,57 tỷ USD máy tính, điện tử, linh kiện, hơn số xuất 178,42 tỷ, phần lớn để lắp ráp rồi xuất đi."
+],
+[
+"h2",
+"Công nghiệp hỗ trợ điện tử Việt Nam đã lên đến đâu?"
+],
+[
+"p",
+"Đông hơn nhiều, nhưng vẫn ở khâu đơn giản. Công nghiệp hỗ trợ là doanh nghiệp làm linh kiện, phụ tùng, bao bì bán cho nhà máy lắp ráp. Cấp 1 là bán thẳng cho tập đoàn; cấp 2 là bán cho doanh nghiệp cấp 1:"
+],
+[
+"table",
+[
+[
+"Nhà cung ứng Việt cho<br>một tập đoàn Hàn Quốc",
+"Số doanh nghiệp"
+],
+[
+"2015, cấp 1",
+"4"
+],
+[
+"2015, cấp 1 + cấp 2",
+"32"
+],
+[
+"2026, cấp 1 + cấp 2",
+"340"
+],
+[
+"Gấp (em tính)",
+"hơn 10 lần"
+]
+]
+],
+[
+"p",
+"Theo Bộ Công Thương, phần lớn 340 doanh nghiệp này làm bao bì, in ấn, linh kiện công nghệ thấp. Vốn FDI thực hiện, tức tiền đã giải ngân, 11 tháng đạt 26,80 tỷ USD, trong đó <b>82,9%</b> vào chế biến, chế tạo: việc kiểu của Liên chưa ít đi."
+],
+[
+"h2",
+"Kỹ sư vi mạch lương bao nhiêu so với công nhân?"
+],
+[
+"p",
+"Năm đầu thường chỉ quanh lương công nhân, mức theo kinh nghiệm thì cao hơn nhiều. Vi mạch là con chip, bộ não của thiết bị điện tử (số theo Thanh Niên 22/10/2026, dẫn Navigos Search và trang tuyển dụng):"
+],
+[
+"table",
+[
+[
+"Lương mỗi tháng",
+"Mức"
+],
+[
+"Sinh viên điện tử<br>mới ra trường",
+"10–20 triệu"
+],
+[
+"Kỹ sư 3–5 năm<br>kinh nghiệm",
+"25–45 triệu"
+],
+[
+"Từ 7 năm<br>kinh nghiệm",
+"60–100 triệu<br>trở lên"
+],
+[
+"Bình quân khối FDI<br>ở Bắc Ninh 2026",
+"11,13 triệu"
+]
+]
+],
+[
+"p",
+"Mức mới ra trường 10–20 triệu trùm lên mức bình quân 11,13 triệu: nhiều người năm đầu chỉ nhận ngang phiếu lương giả định 11 triệu của Liên. Mốc 3–5 năm thì gấp khoảng 2,2 đến 4,0 lần mức bình quân ấy (em tính)."
+],
+[
+"p",
+"Bình quân là cộng hết rồi chia đều, gồm cả quản lý. Ở Bắc Ninh, bình quân cả tỉnh khoảng 11,09 triệu, gần như bằng khối FDI; khối vốn Nhà nước chi phối 17,54 triệu, tư nhân 10,67 triệu (Sở Nội vụ Bắc Ninh)."
+],
+[
+"h2",
+"Phiếu lương công nhân điện tử dựa vào tăng ca bao nhiêu?"
+],
+[
+"p",
+"Với phiếu lương giả định của Liên, gần một phần ba. Tổng 11 triệu, ngang bình quân khối FDI ở Bắc Ninh, nhưng nhờ đứng thêm giờ chứ chưa nhờ tay nghề:"
+],
+[
+"table",
+[
+[
+"Khoản (giả định)",
+"Số tiền"
+],
+[
+"Lương cơ bản",
+"6,2 triệu"
+],
+[
+"Phụ cấp",
+"1,3 triệu"
+],
+[
+"Tăng ca",
+"3,5 triệu"
+],
+[
+"Tổng",
+"11 triệu"
+],
+[
+"Tăng ca/tổng<br>(em tính)",
+"≈32%"
+]
+]
+],
+[
+"h2",
+"Malaysia làm bán dẫn thế nào, Việt Nam giống và khác gì?"
+],
+[
+"p",
+"Malaysia cũng đi lên từ lắp ráp chip ở Penang từ thập niên 70, nay nắm khoảng 13% thị trường lắp ráp, đóng gói, kiểm thử chip toàn cầu (CafeF 26/8/2024). Đóng gói, kiểm thử là bọc vỏ bảo vệ con chip rồi thử xem chạy đúng chưa trước khi bán."
+],
+[
+"table",
+[
+[
+"Điểm",
+"Malaysia",
+"Việt Nam"
+],
+[
+"Đi lên nhờ",
+"vốn<br>nước ngoài",
+"vốn<br>nước ngoài"
+],
+[
+"Khâu mạnh",
+"đóng gói,<br>kiểm thử chip",
+"lắp máy<br>thành phẩm"
+],
+[
+"Kỹ sư vi mạch<br>mới ra trường",
+"1.060–1.275<br>USD/tháng",
+"385–770<br>USD/tháng"
+]
+]
+],
+[
+"p",
+"Lấy mức giữa mỗi khoảng, lương kỹ sư mới ra trường bên ấy gấp chừng <b>2 lần</b> Việt Nam (1.167,5 so với 577,5 USD, em tính). Malaysia đặt mục tiêu đào tạo 60.000 kỹ sư, chính phủ hỗ trợ 5,3 tỷ USD."
+],
+[
+"h2",
+"Con đang học điện tử muốn bỏ học vào chuyền: nhìn số gì?"
+],
+[
+"p",
+"Nhìn cả năm đầu lẫn năm thứ năm. Năm đầu thu nhập hai đường có thể ngang nhau; câu hỏi là về sau tiền đến từ số giờ đứng thêm hay từ tay nghề. Trong video, Khoa có ba đường, mỗi nhà một hoàn cảnh:"
+],
+[
+"ol",
+[
+"Học tiếp, theo thiết kế vi mạch: năm đầu lương có thể chỉ ngang chị; số tuyển dụng ghi mốc 3–5 năm kinh nghiệm là 25–45 triệu.",
+"Học nghề kỹ thuật viên bảo trì máy: đi làm sớm mà vẫn có tay nghề.",
+"Vào chuyền ngay: có tiền liền, nhưng thu nhập dựa nhiều vào tăng ca."
+]
+],
+[
+"p",
+"Cuối truyện, Liên đóng học phí để Khoa học cho xong, còn chị đăng ký lớp kỹ thuật buổi tối. Vì sao lương khó tăng nếu chỉ dựa vào lắp ráp, có ở bài <a href=\"/f0/bay-thu-nhap-trung-binh-la-gi.html\">bẫy thu nhập trung bình</a>."
+],
+[
+"h2",
+"Phép thử 5 phút: tăng ca chiếm bao nhiêu thu nhập nhà mình?"
+],
+[
+"p",
+"Lấy phiếu lương 3 tháng gần nhất của người làm chính trong nhà, cộng tiền tăng ca rồi chia cho tổng thu nhập:"
+],
+[
+"table",
+[
+[
+"Tăng ca/tổng thu nhập",
+"Nghĩa là"
+],
+[
+"A. Dưới 20%",
+"Dựa chủ yếu<br>vào lương"
+],
+[
+"B. 20–40%",
+"Phụ thuộc vừa"
+],
+[
+"C. Trên 40%",
+"Bớt ca là<br>hụt ngay"
+]
+]
+],
+[
+"p",
+"Phiếu giả định của Liên rơi vào nhóm B. Mốc em tự đặt để soi, anh chị điều chỉnh theo nhà mình."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Lấy 240 tỷ USD làm phần của Việt Nam:</b> giá trị gia tăng nội địa chỉ khoảng 5–10%.",
+"<b>Cộng 5–10% với 18–22% nội địa hóa:</b> hai cách đo khác nhau, không gộp.",
+"<b>So lương năm đầu rồi kết luận đi học là lỗ:</b> mốc 3–5 năm kinh nghiệm đã là 25–45 triệu."
+]
+],
+[
+"h2",
+"Checklist theo dõi"
+],
+[
+"ol",
+[
+"Số xuất khẩu điện tử cả năm 2026 khi Cục Thống kê công bố đầu tháng 1.",
+"Tỷ trọng FDI trong xuất khẩu điện tử khi hải quan có số cả năm.",
+"Lương kỹ sư vi mạch năm tới so với Malaysia.",
+"Doanh nghiệp Việt cấp 1 làm được gì ngoài bao bì, in ấn."
+]
+],
+[
+"p",
+"Tin xuất khẩu, lương và vĩ mô cập nhật mỗi ngày ở <a href=\"/\">trang chủ</a>. Muốn tính bài toán thu nhập nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Báo Công Thương, Người Quan Sát, VnEconomy 3/12/2026 (Cục Thống kê); Tin nhanh Chứng khoán 11/9/2026 (Cục Hải quan); Báo Đầu tư 26/5/2026; Báo Công lý 20/11/2026; CafeF 5/10/2026 và 26/8/2024; Báo Tin tức 30/11/2026 (Sở Nội vụ Bắc Ninh); Thanh Niên 22/10/2026; VietNamNet 16/7/2015. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-06",
+"mod": "2026-12-06"
+},
+{
+"slug": "thuong-mai-dien-tu-2026-phi-san-nguoi-ban",
+"kw": "thương mại điện tử 2026",
+"grp": 8,
+"title": "Thương mại điện tử 2026: bán 100 đồng, người bán còn mấy đồng?",
+"desc": "Thương mại điện tử bán lẻ 31 tỷ USD, nhưng người bán online lãi ròng chỉ 7–10%. Phí sàn hơn 30%, thuế sàn trừ 1,5% theo Nghị định 117, hàng rẻ và phép thử.",
+"faq": [
+[
+"Thương mại điện tử Việt Nam 2026 lớn cỡ nào?",
+"Theo Cục Thương mại điện tử, Bộ Công Thương (SGGP 3/12/2026): bán lẻ trực tuyến 2025 đạt 31 tỷ USD, tăng 25,5%; 2026 dự kiến khoảng 37 tỷ USD, tăng 20–22%, chiếm 12% tổng mức bán lẻ hàng hóa và dịch vụ tiêu dùng."
+],
+[
+"Phí sàn thương mại điện tử bao nhiêu phần trăm?",
+"Theo nhiều chủ shop (Tạp chí Đầu tư Tài chính, VCCI đăng lại 23/5/2026), tổng phí sàn có thể tăng từ 24,5% lên hơn 30,5% doanh thu đơn hàng, chưa tính quảng cáo; một số ngành hàng tổng chi phí thực tế 40–45%."
+],
+[
+"Sàn khấu trừ thuế người bán bao nhiêu theo Nghị định 117?",
+"Với hàng hóa, sàn có chức năng thanh toán trừ 1,5% doanh thu: thuế GTGT 1%, thuế TNCN 0,5% (Nghị định 117/2025/NĐ-CP, hiệu lực 1/7/2025). Hộ có doanh thu cả năm từ 1 tỷ đồng trở xuống được coi là nộp thừa, cuối năm khai Mẫu 01/TKN-CNKD để hoàn hoặc bù trừ (Cục Thuế, 26/11/2026)."
+]
+],
+"rel": [
+"nhap-khau-tu-trung-quoc-2026",
+"doanh-nghiep-rut-lui-khoi-thi-truong-la-gi",
+"cach-tinh-thue-thu-nhap-ca-nhan-2026",
+"co-phieu-ban-le",
+"tra-gop-0-phan-tram-phi-chuyen-doi",
+"mua-truoc-tra-sau-va-vay-qua-ung-dung"
+],
+"body": [
+[
+"p",
+"Tối Chủ nhật, chị Ngọc bán quần áo online ở Vĩnh Long mở bảng đối soát, tức bảng sàn gửi ghi đơn đã bán và tiền thật sự chuyển về: áo khoác bán <b>150 nghìn</b>, về ví hơn 100 nghìn. Cô em họ Vy nhắn: áo kiểu này trên mạng có 49 nghìn thôi."
+],
+[
+"p",
+"Ngọc, Vy là nhân vật giả định như trong video, số liệu có nguồn; mọi số của shop chị Ngọc là ví dụ giả định. Đọc xong, anh chị biết 100 đồng doanh thu online đi đâu, thuế sàn trừ theo Nghị định 117 lấy lại thế nào, và hàng rẻ có thật rẻ."
+],
+[
+"h2",
+"Thương mại điện tử Việt Nam 2026 lớn cỡ nào?"
+],
+[
+"p",
+"Năm 2025, thương mại điện tử bán lẻ, tức tiền người dân mua hàng và dịch vụ qua mạng, đạt 31 tỷ USD, tăng 25,5%. Năm 2026, Bộ Công Thương dự kiến khoảng 37 tỷ USD (SGGP 3/12/2026):"
+],
+[
+"table",
+[
+[
+"Chỉ số",
+"Mức"
+],
+[
+"Bán lẻ online 2025",
+"31 tỷ USD"
+],
+[
+"Dự kiến 2026",
+"≈37 tỷ USD<br>(+20–22%)"
+],
+[
+"Tỷ trọng trong<br>tổng bán lẻ",
+"12%"
+],
+[
+"Dân số mua online",
+"≈60%"
+],
+[
+"Hà Nội + TPHCM",
+"≈70% thị trường"
+]
+]
+],
+[
+"p",
+"Nói dễ hình dung: cứ 100 đồng người Việt chi cho mua hàng và dịch vụ tiêu dùng, khoảng 12 đồng đã đi qua mạng. Ngoài hai thành phố lớn chỉ còn khoảng 30% (em tính), nên Bộ đặt mục tiêu một nửa giá trị bán online cho người tiêu dùng đến từ địa phương khác."
+],
+[
+"p",
+"37 tỷ là số đã làm tròn: chia thẳng 37 cho 31 chỉ ra khoảng 19,4% (em tính), hơi dưới mức +20–22% Bộ công bố. Anh chị cứ dùng đúng số của Bộ, đừng tự ghép hai số để suy ra tốc độ tăng."
+],
+[
+"h2",
+"Phí sàn thương mại điện tử bây giờ bao nhiêu phần trăm?"
+],
+[
+"p",
+"Theo nhiều chủ shop, tổng phí sàn có thể tăng từ 24,5% lên <b>hơn 30,5%</b> doanh thu đơn hàng, chưa tính quảng cáo. Phí sàn là tiền sàn thu trên mỗi đơn: hoa hồng, phí thanh toán, phí các gói dịch vụ như mã giảm giá."
+],
+[
+"table",
+[
+[
+"Con số",
+"Đo cái gì"
+],
+[
+"Phí sàn 24,5%<br>→ hơn 30,5%",
+"phần sàn thu trên<br>doanh thu đơn hàng"
+],
+[
+"Quảng cáo 10–15%<br>(một người bán)",
+"tiền chạy quảng cáo<br>trên doanh thu"
+],
+[
+"Tổng chi phí 40–45%<br>(một số ngành)",
+"phí sàn + quảng cáo<br>+ khuyến mại"
+],
+[
+"Lãi ròng 7–10%",
+"phần lãi thật sau<br>mọi chi phí, kể cả<br>tiền nhập hàng"
+]
+]
+],
+[
+"p",
+"Các số không cộng vào nhau: phí sàn nằm trong tổng chi phí, còn lãi ròng là phần còn lại sau cả tiền nhập hàng (Tạp chí Đầu tư Tài chính, VCCI đăng lại 23/5/2026; VnExpress 10/7/2026)."
+],
+[
+"h2",
+"100 đồng doanh thu của người bán online đi đâu?"
+],
+[
+"p",
+"Với shop giả định của chị Ngọc, người bán giữ lại khoảng 8 đồng. Em dựng bảng đối soát chiếc áo 150 nghìn, phí sàn giả định 30,5%, thuế sàn trừ 1,5% (giả định, em tự tính):"
+],
+[
+"table",
+[
+[
+"Khoản",
+"Đồng/áo",
+"Trên 100 đồng"
+],
+[
+"Phí sàn",
+"45.750",
+"30,5"
+],
+[
+"Thuế sàn trừ thay",
+"2.250",
+"1,5"
+],
+[
+"Tiền nhập áo",
+"72.000",
+"48"
+],
+[
+"Quảng cáo",
+"15.000",
+"10"
+],
+[
+"Túi, tem, hàng hoàn",
+"3.000",
+"2"
+],
+[
+"Còn lại",
+"12.000",
+"8"
+]
+]
+],
+[
+"p",
+"Tiền về ví sau phí và thuế sàn là 102.000 đồng; trừ tiếp ba khoản còn 12.000 đồng, chừng một ly cà phê. Con số 8 đồng là giả định, nhưng nằm trong khoảng 7–10% người bán kể với báo."
+],
+[
+"h2",
+"Giảm giá cho bằng hàng rẻ thì người bán được gì?"
+],
+[
+"p",
+"Với cùng giả định, giảm xuống 120 nghìn thì mỗi chiếc lỗ khoảng <b>5.400 đồng</b> (em tính). Phí và thuế sàn đi theo từng đơn, giá giảm mà tiền nhập áo giữ nguyên:"
+],
+[
+"table",
+[
+[
+"Áo giả định",
+"Bán 150 nghìn",
+"Bán 120 nghìn"
+],
+[
+"Về ví (68%)",
+"102.000",
+"81.600"
+],
+[
+"Tiền nhập",
+"72.000",
+"72.000"
+],
+[
+"Quảng cáo 10%",
+"15.000",
+"12.000"
+],
+[
+"Túi, tem, hoàn",
+"3.000",
+"3.000"
+],
+[
+"Lãi/lỗ mỗi áo",
+"+12.000",
+"−5.400"
+]
+]
+],
+[
+"p",
+"Trong ví dụ này, giảm giá là bán càng nhiều càng lỗ. Khác với chợ: chú Ba bán vải trả tiền sạp theo tháng, còn trên sàn phí đi theo từng đơn."
+],
+[
+"h2",
+"Sàn khấu trừ thuế theo Nghị định 117 thế nào?"
+],
+[
+"p",
+"Từ 1/7/2025, sàn có chức năng thanh toán khấu trừ, tức trừ sẵn trước khi tiền về ví rồi nộp thay người bán, 1,5% doanh thu mỗi đơn hàng hóa: thuế giá trị gia tăng 1%, thuế thu nhập cá nhân 0,5% (Nghị định 117/2025/NĐ-CP)."
+],
+[
+"p",
+"Hộ kinh doanh là người buôn bán nhỏ tự đứng tên, không lập công ty. Theo Cục Thuế, hộ có doanh thu thực tế cả năm từ <b>1 tỷ đồng</b> trở xuống không phải nộp hai loại thuế này, nên số sàn đã trừ được coi là nộp thừa, tức đóng nhiều hơn mức phải đóng."
+],
+[
+"ol",
+[
+"Cộng doanh thu cả năm ở mọi kênh: các sàn, mạng xã hội, bán tại nhà; ngưỡng 1 tỷ tính chung, không tính riêng từng sàn.",
+"Giữ bảng đối soát cả năm, cộng số thuế sàn đã trừ.",
+"Cuối năm làm tờ khai thuế năm (Cục Thuế ghi là Mẫu 01/TKN-CNKD), chọn hoàn tiền hoặc bù trừ, tức lấy khoản thừa trừ vào thuế khác phải nộp."
+]
+],
+[
+"p",
+"Ví dụ chị Ngọc bán 60 triệu/tháng, cả năm 720 triệu, sàn đã trừ khoảng <b>10,8 triệu đồng</b> (giả định, em tự tính). Khoản này không tự quay về túi, phải kê khai mới có."
+],
+[
+"h2",
+"Hàng giá rẻ trên mạng có thật lợi cho người mua?"
+],
+[
+"p",
+"Chưa chắc, vì phải tính giá mỗi lần dùng. Báo SGGP 22/11/2026 dẫn chuyên gia: áo dưới 100.000 đồng sau vài lần giặt có thể mất phom, sờn chỉ, phai màu; cách tính là lấy giá áo chia cho số lần mặc được:"
+],
+[
+"table",
+[
+[
+"Ví dụ trong bài báo",
+"Mỗi lần mặc"
+],
+[
+"Áo giảm còn 150.000đ,<br>mặc 3 lần",
+"50.000 đồng"
+],
+[
+"Áo 600.000đ,<br>mặc 60 lần",
+"10.000 đồng"
+]
+]
+],
+[
+"p",
+"Rủi ro khác là hàng vi phạm: đến hết tháng 11/2026, hơn 118.000 sản phẩm bị gỡ, hơn 31.270 gian hàng bị ngăn chặn (Bộ Công Thương). Chiếc áo 49 nghìn của Vy giặt hai lần đã bai cổ, nhãn chỉ ghi mỗi cỡ áo."
+],
+[
+"h2",
+"Nửa đầu 2025 người bán online đã trải qua gì?"
+],
+[
+"p",
+"Một đợt thanh lọc: doanh số trên các sàn lớn đạt 202.300 tỷ đồng, tăng 41,52%, nhưng số shop có đơn giảm hơn <b>80.000</b> so với cùng kỳ (Metric.vn, Tuổi Trẻ 25/7/2025). Metric là đơn vị đo dữ liệu bán hàng trực tuyến."
+],
+[
+"table",
+[
+[
+"Điểm",
+"Nửa đầu 2025",
+"2026"
+],
+[
+"Doanh số",
+"tăng 41,52%",
+"dự kiến<br>tăng 20–22%"
+],
+[
+"Phí sàn",
+"một sàn lớn tăng<br>0,5–6% từ 1/4",
+"người bán<br>lại kêu tăng"
+],
+[
+"Thuế sàn trừ thay",
+"chưa có",
+"1,5% mỗi đơn"
+]
+]
+],
+[
+"p",
+"Đừng ghép số: +41,52% là doanh số trên các sàn lớn nửa đầu 2025 theo Metric, còn +25,5% là bán lẻ online cả năm 2025 theo Bộ Công Thương, phạm vi khác nhau. Hàng rẻ nhập về chạm túi nhà mình ra sao, có ở bài <a href=\"/f0/nhap-khau-tu-trung-quoc-2026.html\">nhập 212 tỷ USD hàng Trung Quốc</a>."
+],
+[
+"h2",
+"Phép thử 5 phút cho nhà đang bán trên sàn"
+],
+[
+"p",
+"Lấy bảng đối soát một tuần, cộng phí sàn và thuế sàn đã trừ, rồi chia cho doanh thu:"
+],
+[
+"table",
+[
+[
+"Phí + thuế sàn<br>trên 100 đồng",
+"Nghĩa là"
+],
+[
+"A. Dưới 20 đồng",
+"Còn dư địa"
+],
+[
+"B. 20–30 đồng",
+"Phải tính<br>từng món"
+],
+[
+"C. Trên 30 đồng<br>(chưa tính quảng cáo)",
+"Dễ lỗ khi<br>giảm giá"
+]
+]
+],
+[
+"p",
+"Shop giả định của chị Ngọc là 32 đồng, nhóm C. Mốc em tự đặt để soi, anh chị điều chỉnh theo nhà mình."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Chỉ nhìn tổng tiền về ví:</b> chưa trừ tiền nhập, quảng cáo, hàng hoàn nên tưởng lãi dày.",
+"<b>Giảm giá cho bằng người khác:</b> phí theo đơn, giá thấp hơn có thể thành lỗ mỗi chiếc.",
+"<b>Nghĩ thuế sàn trừ rồi là xong:</b> hộ dưới 1 tỷ/năm phải tự kê khai mới lấy lại được."
+]
+],
+[
+"h2",
+"Checklist theo dõi"
+],
+[
+"ol",
+[
+"Thông báo điều chỉnh phí của sàn anh chị đang bán.",
+"Hướng dẫn kê khai thuế năm cho hộ kinh doanh online của cơ quan thuế.",
+"Số liệu cả năm 2026 của Bộ Công Thương, có đạt khoảng 37 tỷ USD.",
+"Tỷ lệ phí + thuế sàn trên 100 đồng doanh thu của shop mình mỗi tháng."
+]
+],
+[
+"p",
+"Tin vĩ mô chạm túi tiền cập nhật mỗi ngày ở <a href=\"/\">trang chủ</a>. Muốn tính lại 100 đồng doanh thu của shop nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: SGGP 3/12/2026 và 22/11/2026; Tạp chí Đầu tư Tài chính (VCCI đăng lại 23/5/2026); VnExpress 10/7/2026; Đại biểu Nhân dân 24/11/2025 và Báo Lâm Đồng 23/1/2026 (Nghị định 117/2025/NĐ-CP); Tạp chí Kinh tế Tài chính 26/11/2026; Pháp luật Việt Nam 27/11/2026; Người Quan Sát 12/3/2025; Tuổi Trẻ 25/7/2025. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-06"
+},
+{
+"slug": "tin-dung-doanh-nghiep-nho-ho-kinh-doanh-vay-von",
+"kw": "tín dụng doanh nghiệp nhỏ",
+"grp": 8,
+"title": "Tín dụng tăng 14,4%: vì sao doanh nghiệp nhỏ vẫn khó vay vốn?",
+"desc": "Tín dụng 2026 tăng 14,4%, gói 407.000 tỷ mà dư nợ doanh nghiệp nhỏ chưa tới 5%. Vì sao bị hỏi sổ đỏ, 3 cửa vay cho hộ kinh doanh, tín dụng đen đắt cỡ nào.",
+"faq": [
+[
+"Tín dụng doanh nghiệp nhỏ trong gói 407.000 tỷ là bao nhiêu?",
+"Đến đầu tháng 10/2026, dư nợ của nhóm doanh nghiệp nhỏ và vừa khoảng 18.600 tỷ đồng, chưa tới 5% quy mô chương trình hơn 407.000 tỷ (VCCI 14/11/2026); em tính khoảng 4,6%."
+],
+[
+"Không có sổ đỏ có vay ngân hàng được không?",
+"Pháp luật không bắt buộc phải có tài sản bảo đảm (Phó Vụ trưởng NHNN, Thanh Niên 8/6/2026), nhưng 93,5% khoản vay ở Việt Nam vẫn có (VCCI). Hộ kinh doanh vay phục vụ nông nghiệp, nông thôn đúng diện được vay không bảo đảm tới 500 triệu (Nghị định 156/2025)."
+],
+[
+"Lãi vay bao nhiêu là tín dụng đen?",
+"Lãi vay theo quy định không vượt 20%/năm; từ 100%/năm và thu lợi bất chính từ 30 triệu có thể bị xử lý hình sự (VTV 9/4/2026). Vay 200 triệu 3 tháng ở 100%/năm mất 50 triệu tiền lãi (em tính)."
+]
+],
+"rel": [
+"tang-truong-tin-dung-la-gi",
+"mua-truoc-tra-sau-va-vay-qua-ung-dung",
+"ty-le-tra-no-tren-thu-nhap-la-gi",
+"cho-vay-tieu-dung-va-cho-vay-doanh-nghiep-khac-gi",
+"giau-nha-dat-thieu-tien-mat",
+"lai-suat-thuc-la-gi"
+],
+"body": [
+[
+"p",
+"Chiều thứ Tư, chị Thoa đọc tin các ngân hàng sắp được bơm thêm gần <b>50.000 tỷ đồng</b>. Mười lăm phút sau, nhân viên tín dụng nhắn: chị bổ sung giấy tờ tài sản bảo đảm giúp em. Chị cần 200 triệu làm 2.000 hộp quà Tết, mà nhà vẫn đứng tên bố mẹ chồng."
+],
+[
+"p",
+"Thoa, anh Tâm, chú Tư là nhân vật giả định như trong video, số liệu có nguồn. Đọc xong, anh chị biết vì sao tín dụng tăng 14,4% mà tiệm nhỏ vẫn khó vay, ba cửa vay hợp pháp, và vì sao tờ rơi trên cột điện là cửa đắt nhất."
+],
+[
+"h2",
+"Tín dụng tăng 14,4% thì tiền đi đâu?"
+],
+[
+"p",
+"Tiền chảy nhanh tới đâu còn tùy người vay là ai. Tín dụng là tổng tiền ngân hàng cho vay ra; đến cuối tháng 11/2026 tăng 14,4%, định hướng cả năm khoảng 15%. Hai số cách nhau 0,6 điểm phần trăm (em tính), tức hiệu của hai tỷ lệ phần trăm."
+],
+[
+"table",
+[
+[
+"Nhóm vay<br>(số T9–T10/2026)",
+"Tín dụng tăng"
+],
+[
+"DN công nghệ cao",
+"+39,62%"
+],
+[
+"Xuất khẩu",
+"+33,32%"
+],
+[
+"Kinh doanh<br>bất động sản",
+"+19,59%"
+],
+[
+"DN nhỏ và vừa",
+"+12,37%"
+],
+[
+"Tiêu dùng, mua nhà",
+"+1,02%"
+]
+]
+],
+[
+"p",
+"Số của Ngân hàng Nhà nước (NHNN), báo không nêu so với mốc nào. Nhóm công nghệ cao tăng nhanh gấp khoảng <b>3,2 lần</b> nhóm doanh nghiệp nhỏ và vừa (em tính); báo chỉ nói dòng vốn phân hóa."
+],
+[
+"h2",
+"Vì sao hộ kinh doanh vay vốn bị hỏi sổ đỏ?"
+],
+[
+"p",
+"Vì ở Việt Nam, vay có tài sản bảo đảm là cách làm phổ biến. Tài sản bảo đảm là thứ người vay đem cầm cố cho ngân hàng, hay gặp nhất là sổ đỏ, tức giấy chứng nhận quyền sử dụng đất:"
+],
+[
+"table",
+[
+[
+"Theo VCCI",
+"Tỷ lệ"
+],
+[
+"Khoản vay ở Việt Nam<br>cần tài sản bảo đảm",
+"93,5%"
+],
+[
+"Bình quân thế giới",
+"68,3%"
+],
+[
+"DN nói không có thì<br>không vay được",
+"75,5%"
+]
+]
+],
+[
+"p",
+"Một Phó Vụ trưởng NHNN nói luật không buộc phải có tài sản bảo đảm; ngân hàng xét phương án dùng vốn và khả năng trả nợ (Thanh Niên 8/6/2026). Luật không buộc, nhưng thực tế cứ 10 khoản vay thì hơn 9 khoản vẫn có thứ để cầm."
+],
+[
+"h2",
+"Gói 407.000 tỷ cho doanh nghiệp nhỏ đã đi đâu?"
+],
+[
+"p",
+"Riêng nhóm doanh nghiệp nhỏ và vừa mới có dư nợ khoảng 18.600 tỷ đồng, chưa tới 5% quy mô gói. Dư nợ là số tiền đang cho vay; gói hơn 407.000 tỷ dành cho cả doanh nghiệp nhỏ và vừa, công nghệ cao và kinh tế số:"
+],
+[
+"table",
+[
+[
+"Gói tín dụng ưu đãi",
+"Số"
+],
+[
+"Quy mô chương trình",
+"hơn 407.000 tỷ"
+],
+[
+"Dư nợ nhóm DN nhỏ<br>và vừa (đầu T10)",
+"≈18.600 tỷ"
+],
+[
+"Tỷ lệ (em tính)",
+"≈4,6%"
+],
+[
+"Lãi so bình quân",
+"thấp hơn 1–2%/năm"
+]
+]
+],
+[
+"p",
+"Nguồn không nêu tổng đã cho vay của cả gói, nên em không suy ra phần còn lại đã cho ai. Gói rẻ đến đâu, hồ sơ vẫn phải qua thẩm định, tức khâu xem người vay có trả nổi không; NHNN cũng nói nhiều doanh nghiệp nhỏ thiếu tài sản bảo đảm."
+],
+[
+"h2",
+"Hoán đổi ngoại tệ NHNN là gì, khác năm 2023 ra sao?"
+],
+[
+"p",
+"Dễ hình dung như ngân hàng đem USD gửi tạm ở NHNN để lấy tiền đồng dùng trước, 6 tháng sau trả tiền đồng, nhận lại USD. Đợt mới 2 tỷ USD, đổi ra gần 50.000 tỷ đồng; đợt ngày 9/11 cũng cỡ ấy."
+],
+[
+"p",
+"Năm 2023 thì ngược lại. Lãi qua đêm, tức lãi ngân hàng cho nhau vay một đêm, có lúc chỉ 0,15–0,18%; NHNN phải bán tín phiếu, tức giấy nợ ngắn hạn, để hút bớt tiền về (Vietstock 26/9/2023)."
+],
+[
+"table",
+[
+[
+"Điểm",
+"2023",
+"2026"
+],
+[
+"Tín dụng",
+"+13,71%<br>(cả năm)",
+"+14,4%<br>(đến cuối T11)"
+],
+[
+"Định hướng",
+"14–15%",
+"khoảng 15%"
+],
+[
+"Lãi qua đêm",
+"0,15–0,18%<br>(9/2023)",
+"7,16%<br>(30/11/2026)"
+],
+[
+"NHNN làm gì",
+"hút tiền về<br>bằng tín phiếu",
+"bơm thêm<br>qua hoán đổi"
+]
+]
+],
+[
+"p",
+"Năm 2023 ngân hàng thừa tiền, mà một số khách hàng, chủ yếu doanh nghiệp nhỏ và vừa, chưa đủ điều kiện vay (Tạp chí Ngân hàng)."
+],
+[
+"p",
+"Hai năm, tiền khác hẳn, nhưng thứ chặn tiệm nhỏ vẫn là điều kiện vay. Đọc số tín dụng cho đúng, có bài <a href=\"/f0/tang-truong-tin-dung-la-gi.html\">tăng trưởng tín dụng là gì</a>."
+],
+[
+"h2",
+"Không có sổ đỏ, hộ kinh doanh vay vốn ở đâu?"
+],
+[
+"p",
+"Có ba cửa hợp pháp, cửa nào cũng có điều kiện; ngân hàng cần thấy phương án làm ăn và dòng tiền trả nợ:"
+],
+[
+"ol",
+[
+"Vay phục vụ nông nghiệp, nông thôn: Nghị định 156/2025/NĐ-CP cho hộ kinh doanh đúng diện vay không tài sản bảo đảm tới 500 triệu (trước 300 triệu).",
+"Quỹ bảo lãnh tín dụng, tức quỹ trả thay nếu người vay không trả được: quỹ TP.HCM bảo lãnh tới 100% khoản vay, nhưng chỉ cho doanh nghiệp nhỏ và vừa, vốn chủ từ 20%; hộ kinh doanh chưa thuộc diện.",
+"Hạn mức thẻ tín dụng: hợp khoản nhỏ, ngắn ngày; trả trễ thì lãi rất cao."
+]
+],
+[
+"p",
+"Một đại diện ngân hàng tại hội thảo VCCI nói hợp đồng, đơn hàng đầu ra có thể dùng làm tài sản bảo đảm (Diễn đàn Doanh nghiệp 13/11/2026). Sổ ghi tay toàn tiền mặt thì ngân hàng khó kiểm."
+],
+[
+"table",
+[
+[
+"Xưởng Thoa (giả định)",
+"Số tiền"
+],
+[
+"Đơn 2.000 hộp<br>× 250 nghìn",
+"500 triệu"
+],
+[
+"Phải nhập trước",
+"300 triệu"
+],
+[
+"Có sẵn",
+"100 triệu"
+],
+[
+"Thiếu khi chưa cọc",
+"200 triệu"
+],
+[
+"Khách cọc 30%",
+"150 triệu"
+],
+[
+"Còn cần vay",
+"50 triệu"
+]
+]
+],
+[
+"p",
+"Nhập trước 300 triệu, có sẵn 100 triệu, khách cọc 150 triệu: 300 − 100 − 150 = <b>50 triệu</b> còn phải vay, thay vì 200 triệu. Chưa ai hứa chắc được duyệt, nhưng hồ sơ đã có hợp đồng và tiền đi qua tài khoản."
+],
+[
+"h2",
+"Tín dụng đen đắt cỡ nào?"
+],
+[
+"p",
+"Ở 100%/năm, tiền lãi ăn hơn nửa tiền lời đơn hàng. Lãi vay theo quy định không vượt 20%/năm; từ 100%/năm trở lên và thu lợi bất chính từ 30 triệu đồng có thể bị xử lý về tội cho vay lãi nặng (VTV 9/4/2026)."
+],
+[
+"table",
+[
+[
+"Vay 200 triệu, 3 tháng",
+"Tiền lãi<br>(em tính)"
+],
+[
+"Lãi 20%/năm (trần)",
+"10 triệu"
+],
+[
+"Lãi 100%/năm",
+"50 triệu"
+],
+[
+"50 triệu so lời đơn<br>80 triệu (giả định)",
+"62,5%"
+]
+]
+],
+[
+"p",
+"Tờ rơi \"vay nhanh, không cần thế chấp, giải ngân trong ngày\" gần như nguyên văn kiểu quảng cáo Công an TP.HCM khuyên tuyệt đối không vay. Cách tính lãi thật: bài <a href=\"/f0/mua-truoc-tra-sau-va-vay-qua-ung-dung.html\">vay qua app</a>."
+],
+[
+"h2",
+"Phép thử 5 phút: mai cần vay, nhà mình gõ cửa nào?"
+],
+[
+"p",
+"Giả sử mai cần vay một khoản bằng hai tháng thu nhập:"
+],
+[
+"table",
+[
+[
+"Tình trạng",
+"Nghĩa là"
+],
+[
+"A. Lương, tiền hàng<br>qua tài khoản đều",
+"Có hồ sơ<br>để gõ cửa"
+],
+[
+"B. Không dòng tiền rõ,<br>chỉ trông sổ đỏ",
+"Phụ thuộc<br>tài sản cầm"
+],
+[
+"C. Chỉ còn lời mời<br>không cần thế chấp",
+"Cửa đắt nhất"
+]
+]
+],
+[
+"p",
+"Mốc em tự đặt để soi, anh chị điều chỉnh theo nhà mình. Nhà có tiền gửi tiết kiệm, có <a href=\"/bao-cao-2026.html#tichsan\">bảng tích sản</a> để xem thêm."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Nghĩ ngân hàng nhiều tiền thì mình dễ vay:</b> năm 2023 thừa tiền, tiệm nhỏ vẫn bị từ chối.",
+"<b>Nghĩ không sổ đỏ là hết cửa:</b> luật không bắt buộc; hợp đồng, dòng tiền cũng là hồ sơ.",
+"<b>Chọn cửa nhanh nhất:</b> ở 100%/năm, vay 200 triệu trong 3 tháng mất 50 triệu tiền lãi."
+]
+],
+[
+"h2",
+"Checklist theo dõi"
+],
+[
+"ol",
+[
+"Số tín dụng cả năm 2026 so với định hướng khoảng 15%.",
+"Hai đợt hoán đổi đáo hạn khoảng tháng 5 và đầu tháng 6/2027.",
+"Quy định mới về quỹ bảo lãnh tín dụng, hiện còn là dự thảo.",
+"Phần tiền bán hàng nhà mình đi qua tài khoản."
+]
+],
+[
+"p",
+"Tín dụng, lãi suất cập nhật mỗi ngày ở <a href=\"/\">trang chủ</a>. Muốn tính khoản vay nhà mình cho an toàn, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Hà Nội Mới 2–3/12/2026; Công Luận 2/12/2026; Thị trường Tài chính Tiền tệ 2/11, 13/11/2026; Người Quan Sát 3/12/2026; VietnamPlus 11/1/2026; VCCI 14/11/2026; Báo Tin tức 1/12/2026; Thương Trường 11/8/2026; Thanh Niên 8/6/2026; Diễn đàn Doanh nghiệp 13/11/2026; Công an Nhân dân 21/6/2025; Đại biểu Nhân dân 9/6/2026; Vietstock 2023, 2026; VTV 9/4/2026; CafeF 13/2/2026; Tạp chí Ngân hàng 31/1/2024. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-06"
+},
+{
+"slug": "gia-heo-hoi-va-gia-thit-heo-cho",
+"kw": "giá heo hơi hôm nay",
+"grp": 8,
+"title": "Heo hơi 53 nghìn, ba rọi 155 nghìn: vì sao thịt heo đắt?",
+"desc": "Giá heo hơi 24/11/2026 là 53.000đ/kg, ba rọi chợ 155.000đ. 100 kg heo hơi ra 55 kg thịt, chênh lệch giá heo nằm ở khâu nào, CPI thịt lợn −3,39% và phép thử.",
+"faq": [
+[
+"Giá heo hơi hôm nay bao nhiêu?",
+"Ngày 24/11/2026, heo hơi bình quân cả nước 53.000 đồng/kg (Thanh Niên); ngày 1/12, Vĩnh Long 55.000 đồng/kg (Báo Lào Cai). Giá đổi theo tuần, anh chị xem ngày nguồn nêu."
+],
+[
+"Vì sao thịt heo đắt gần 3 lần heo hơi?",
+"100 kg heo hơi chỉ ra khoảng 55 kg thịt ăn được (VnExpress 4/1/2023), nên mỗi ký thịt đã mang khoảng 96.000đ tiền con heo (em tính, giá 53.000đ); phần còn lại trả giết mổ, chở, sạp, công bán."
+],
+[
+"Giá thịt heo ở chợ có giảm không?",
+"Theo Cục Thống kê (Nhà Đầu Tư 3/12/2026), giá thịt lợn trong CPI tháng 11/2026 giảm 3,39% so tháng 10; giá bán lẻ thường đi sau giá tại trại."
+]
+],
+"rel": [
+"co-phieu-chan-nuoi",
+"co-phieu-thuc-pham-do-uong",
+"vang-nha-giam-sao-chi-tieu-van-tang",
+"lam-phat-va-chung-khoan",
+"nhap-khau-tu-trung-quoc-2026",
+"quy-du-phong-truoc-khi-dau-tu"
+],
+"body": [
+[
+"p",
+"Tối 24/11/2026, chị Thắm nhắn cho anh trai: heo hơi cả nước <b>53.000 đồng/kg</b>, còn ba rọi ở chợ TP.HCM 155.000 đồng/kg. Kèm một câu: anh bán rẻ vậy, sao em mua đắt vậy? Anh Lực nuôi heo ở Vĩnh Long, lứa vừa rồi chỉ bán được 46.000 đồng/kg."
+],
+[
+"p",
+"Lực, Thắm và ông Năm là nhân vật giả định như trong video, số liệu có nguồn. Chênh hơn 100 nghìn là so 1 kg heo hơi với 1 kg ba rọi; đổi heo hơi ra ký thịt thì còn khoảng 43 nghìn (em tính), phần còn lại chia cho các khâu. Bài này chỉ rõ từng khâu và có phép thử 5 phút."
+],
+[
+"h2",
+"Giá heo hơi hôm nay và giá thịt heo chợ bao nhiêu?"
+],
+[
+"p",
+"Giá heo đổi theo tuần, nên em ghi kèm ngày báo nêu. Heo hơi là heo còn sống, cân nguyên con; heo mảnh là heo đã mổ, xẻ đôi, bán sỉ ở chợ đầu mối, tức chợ sỉ lớn nơi các sạp thịt lấy hàng:"
+],
+[
+"table",
+[
+[
+"Mốc (ngày, nguồn)",
+"Giá/kg"
+],
+[
+"Heo hơi cả nước<br>24/11 (Thanh Niên)",
+"53.000đ"
+],
+[
+"Heo hơi miền Tây<br>đầu T11 (Báo Cần Thơ)",
+"44.000–47.000đ"
+],
+[
+"Heo mảnh chợ sỉ<br>Hóc Môn 14/11",
+"58.000–65.000đ"
+],
+[
+"Heo hơi Vĩnh Long<br>1/12 (Báo Lào Cai)",
+"55.000đ"
+],
+[
+"Ba rọi TP.HCM<br>24/11 (Thanh Niên)",
+"155.000đ"
+]
+]
+],
+[
+"p",
+"Chia thử, một ký ba rọi đắt gần <b>2,9 lần</b> một ký heo hơi (em tính). Heo mảnh 58–65 nghìn thấp hơn mức 96 nghìn ở mục dưới vì nguyên mảnh còn da, xương, đầu, chưa lọc ra thịt; lại là giá 14/11, khi heo hơi Đồng Nai khoảng 50 nghìn."
+],
+[
+"h2",
+"Vì sao thịt heo đắt khi heo hơi rẻ?"
+],
+[
+"p",
+"Vì một ký heo hơi không phải một ký thịt. Cái cân của thương lái, tức người mua heo tận chuồng để bán cho lò mổ, cân cả da, xương, đầu, lòng:"
+],
+[
+"table",
+[
+[
+"Quy đổi (giá 24/11)",
+"Số"
+],
+[
+"100 kg heo hơi<br>× 53.000đ",
+"5,3 triệu"
+],
+[
+"Thịt ăn được<br>(nạc và mỡ)",
+"khoảng 55 kg"
+],
+[
+"Tiền con heo trong<br>1 kg thịt (em tính)",
+"≈96.000đ"
+]
+]
+],
+[
+"p",
+"Tỷ lệ 55 kg theo các đơn vị giết mổ (VnExpress 4/1/2023). Số 96 nghìn chưa trừ tiền bán xương, lòng, đầu, nên thực tế thấp hơn một chút."
+],
+[
+"h2",
+"Chênh lệch giá heo nằm ở khâu nào?"
+],
+[
+"p",
+"Khoảng 43 nghìn chỉ do đổi ký heo nguyên con ra ký thịt (96 − 53, em tính); phần còn lại chia cho nhiều khâu. Đặt từng phần thịt cạnh 96 nghìn tiền con heo:"
+],
+[
+"table",
+[
+[
+"Phần thịt 24/11",
+"Giá bán lẻ",
+"So 96 nghìn<br>(em tính)"
+],
+[
+"Ba rọi",
+"155.000đ",
+"+59.000đ"
+],
+[
+"Nạc vai",
+"126.000đ",
+"+30.000đ"
+],
+[
+"Mỡ heo",
+"71.000đ",
+"−25.000đ"
+]
+]
+],
+[
+"p",
+"Ba rọi là phần giá cao, mỡ còn thấp hơn tiền con heo. Khoản chênh còn trả tiền giết mổ, chở hàng, giữ lạnh, thuê sạp, công người bán."
+],
+[
+"ul",
+[
+"Con heo đi qua 4–6 khâu: thương lái, lò mổ, xe chở, chợ đầu mối, sạp thịt.",
+"Chi phí và lợi nhuận các khâu trung gian khoảng 30–40% giá bán lẻ (theo doanh nghiệp, VnExpress 23/10/2026).",
+"Áp vào ký ba rọi 155 nghìn là khoảng 46.500–62.000đ, để hình dung (em tính)."
+]
+],
+[
+"p",
+"Không ai giữ trọn 100 nghìn. Doanh nghiệp chăn nuôi niêm yết chịu chu kỳ giá heo ra sao, có bài <a href=\"/f0/co-phieu-chan-nuoi.html\">cổ phiếu chăn nuôi và chu kỳ giá heo</a>."
+],
+[
+"h2",
+"Vì sao giá chợ giảm chậm hơn giá chuồng?"
+],
+[
+"p",
+"Vì giá bán lẻ có độ trễ so với giá tại trại, theo Chủ tịch Hiệp hội Chăn nuôi Đồng Nai. Ông Năm trong video nói gọn: người nuôi biết trước, người ăn biết sau."
+],
+[
+"p",
+"CPI, tức chỉ số giá tiêu dùng, đo giá rổ hàng mỗi nhà hay mua. Tháng 11/2026 so với tháng 10:"
+],
+[
+"table",
+[
+[
+"CPI tháng 11/2026<br>(Cục Thống kê)",
+"So tháng 10"
+],
+[
+"CPI chung",
+"−1,41%"
+],
+[
+"Thực phẩm",
+"−1,19%"
+],
+[
+"Thịt lợn",
+"−3,39%"
+],
+[
+"Rau",
+"−3,35%"
+]
+]
+],
+[
+"p",
+"Thịt lợn trong rổ giảm <b>3,39%</b>, chỉ chưa rõ trên miếng thịt từng nhà mua. Còn ăn uống ngoài gia đình, bình quân 11 tháng vẫn cao hơn cùng kỳ, tức cùng giai đoạn năm ngoái, 7,06%."
+],
+[
+"h2",
+"Người nuôi heo đang lời hay lỗ?"
+],
+[
+"p",
+"Nuôi một con khoảng 100 kg tốn 4,5–5 triệu, tức 45.000–50.000 đồng/kg; với giá miền Tây đầu tháng 11 chỉ 44.000–47.000, phần lớn hộ nhỏ lỗ hoặc hòa vốn (Báo Cần Thơ 4/11/2026). Lứa giả định nhà Lực bán 46.000:"
+],
+[
+"table",
+[
+[
+"20 con × 100 kg,<br>bán 46.000đ/kg",
+"Giả định,<br>em tự tính"
+],
+[
+"Thu mỗi con",
+"4,6 triệu"
+],
+[
+"Thu cả lứa",
+"92 triệu"
+],
+[
+"Chi phí cả lứa",
+"90–100 triệu"
+],
+[
+"Kết quả",
+"+2 đến −8 triệu"
+]
+]
+],
+[
+"p",
+"Chưa tính công hai cha con. Thức ăn chiếm khoảng 65% chi phí (Dân trí 27/10/2026) và năm nay đã tăng giá lần thứ 7; đàn heo cuối tháng 10 khoảng 32 triệu con, tăng hơn 5% so cùng kỳ (Tuổi Trẻ)."
+],
+[
+"p",
+"Ở giá 53.000 ngày 24/11, mỗi con lời khoảng 0,3–0,8 triệu, chưa tính công (em tính); ngày 1/12, Vĩnh Long lên 55.000. Nhưng lứa của Lực bán gần lúc giá thấp; heo để quá lứa thường bị trả thấp hơn, quanh 45.000 đồng/kg, nên hộ nhỏ ít khi chọn được lúc bán."
+],
+[
+"h2",
+"Năm 2017 giá heo đã xuống thế nào?"
+],
+[
+"p",
+"Tệ hơn bây giờ: heo hơi Đồng Nai chỉ 22.000–24.000 đồng/kg, người nuôi lỗ 7.000–11.000 đồng mỗi ký, trong khi thịt ở chợ vẫn khoảng 80.000 đồng/kg (Dân trí 28/4/2017)."
+],
+[
+"table",
+[
+[
+"Điểm",
+"2017",
+"2026"
+],
+[
+"Heo hơi",
+"22–24<br>nghìn",
+"53 nghìn<br>(24/11)"
+],
+[
+"Thịt chợ ÷<br>heo hơi<br>(em tính)",
+"≈3,3–3,6<br>lần",
+"≈2,9 lần<br>(ba rọi)"
+],
+[
+"Sức ép thêm",
+"bán sang<br>Trung Quốc",
+"thịt nhập<br>8 tháng +18,8%"
+]
+]
+],
+[
+"p",
+"Cuối 2017, heo hơi rẻ đi 48–52% so cùng kỳ, còn thịt mông sấn (thịt đùi sau) chỉ rẻ đi 20–27% (Cục Quản lý giá). Lần trước, giá bán lẻ cũng giảm ít hơn giá heo hơi."
+],
+[
+"h2",
+"Phép thử 5 phút: tiền ăn uống chiếm bao nhiêu?"
+],
+[
+"p",
+"Cộng tiền chợ và tiền ăn ngoài của tháng trước, chia cho tổng chi tiêu tháng. Để so, khảo sát mức sống 2024 ghi ăn uống gần 1,4 trong 2,8 triệu đồng chi đời sống mỗi người mỗi tháng, khoảng 50% (em tính)."
+],
+[
+"table",
+[
+[
+"Tiền ăn uống<br>÷ chi tiêu tháng",
+"Nghĩa là"
+],
+[
+"A. Dưới 40%",
+"Giá thịt ít chạm"
+],
+[
+"B. 40–60%",
+"Quanh bình quân"
+],
+[
+"C. Trên 60%",
+"Giá chợ chạm mạnh"
+]
+]
+],
+[
+"p",
+"Mốc em tự đặt để soi, anh chị điều chỉnh theo nhà mình. Nhà làm nông hỏi thêm: một mặt hàng chiếm bao nhiêu phần thu nhập cả năm?"
+],
+[
+"h2",
+"Người nuôi và người mua làm được gì?"
+],
+[
+"p",
+"Người nuôi ghi giá thành, người mua so giá theo từng phần thịt. Giá thành là toàn bộ tiền bỏ ra để nuôi được một ký heo, nhất là tiền cám."
+],
+[
+"ol",
+[
+"Trước lứa mới, ghi sổ tiền giống, cám, thuốc từng lứa.",
+"Nhà làm nông không trông hết thu nhập vào một mặt hàng.",
+"Người mua so giá từng phần: ngày 24/11, nạc vai rẻ hơn ba rọi 29.000đ/kg.",
+"Để ý giá heo hơi vài tuần, vì giá chợ thường đi sau."
+]
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>So ký heo hơi với ký thịt:</b> 100 kg heo hơi chỉ ra khoảng 55 kg thịt.",
+"<b>Lấy giá ba rọi nói cả con heo:</b> cùng ngày, mỡ heo chỉ 71 nghìn.",
+"<b>Đọc giá cũ như giá hôm nay:</b> giá heo đổi theo tuần, luôn xem ngày báo nêu."
+]
+],
+[
+"h2",
+"Checklist theo dõi"
+],
+[
+"ol",
+[
+"Giá heo hơi từng tuần tới Tết; Bộ Nông nghiệp và Môi trường dự báo đi ngang, dao động hẹp (Tuổi Trẻ 4/11/2026).",
+"CPI tháng 12, công bố đầu tháng 1/2027.",
+"Giá thức ăn chăn nuôi, năm nay đã tăng 7 lần.",
+"Thịt heo nhập khẩu: 8 tháng 2026 là 124.100 tấn.",
+"Tỷ lệ tiền ăn uống trong chi tiêu nhà mình."
+]
+],
+[
+"p",
+"Giá cả cập nhật mỗi ngày ở <a href=\"/\">trang chủ</a>; vì sao vài thứ giảm giá mà <a href=\"/f0/vang-nha-giam-sao-chi-tieu-van-tang.html\">chi tiêu vẫn tăng</a>, em có bài riêng. Muốn tính nhà mình dựa vào một mặt hàng bao nhiêu, anh chị nhắn Zalo 0365.188.286, em tính cùng."
+],
+[
+"p",
+"<small>Nguồn: Thanh Niên 24/11/2026; Báo Cần Thơ 4/11/2026; Tuổi Trẻ 4/11/2026; Dân trí 27/10/2026, 14/11/2026, 28/4/2017; VnExpress 4/1/2023, 23/10/2026; Báo Lào Cai 2/12/2026; Nhà Đầu Tư 3/12/2026 (Cục Thống kê); vnbusiness 6/10/2026 (Hải quan); Tổng cục Thống kê 16/5/2025; Vietnambiz 31/1/2018 (Cục Quản lý giá). Giá là số tại ngày nguồn nêu. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-06",
+"mod": "2026-12-06"
+},
+{
+"slug": "thue-tieu-thu-dac-biet-2027-thuoc-la-bia-nuoc-ngot",
+"kw": "thuế tiêu thụ đặc biệt 2027",
+"grp": 8,
+"title": "Thuế tiêu thụ đặc biệt 2027: thuốc lá thêm 2.000đ/bao, ai trả?",
+"desc": "Thuế tiêu thụ đặc biệt 2027: thuốc lá cộng 2.000đ/bao, lên 10.000đ năm 2031; bia 70%, nước ngọt có đường 8%. Nhà mình tốn thêm bao nhiêu và phép thử 5 phút.",
+"faq": [
+[
+"Thuế thuốc lá tăng bao nhiêu từ 2027?",
+"Thuốc lá điếu giữ thuế suất 75%, cộng thêm khoản cố định 2.000 đồng/bao năm 2027, mỗi năm thêm 2.000 đồng, lên 10.000 đồng/bao năm 2031 (Luật 66/2025/QH15; Đại biểu Nhân dân 15/7/2025)."
+],
+[
+"Thuế nước ngọt có đường áp dụng thế nào?",
+"Nước giải khát có trên 5g đường/100ml chịu thuế tiêu thụ đặc biệt 8% từ 1/1/2027, 10% từ 2028; sữa, nước khoáng, nước ép rau quả nguyên chất, nước dừa nguyên chất không chịu (Tạp chí Công Thương)."
+],
+[
+"Giá bia 2027 tăng bao nhiêu?",
+"Thuế bia từ 65% (2026) lên 70% năm 2027, rồi 75–80–85–90% đến 2031 (Luật 66/2025/QH15). Vì thuế tính trên giá chưa có thuế này, giá bia tăng khoảng 3% nếu thuế cộng hết vào giá (em tính: 1,70/1,65)."
+]
+],
+"rel": [
+"co-phieu-thuc-pham-do-uong",
+"thu-ngan-sach-2026-boi-chi",
+"lam-phat-va-chung-khoan",
+"vang-nha-giam-sao-chi-tieu-van-tang",
+"chi-phi-sinh-hoat-viet-nam-re-hay-dat",
+"gia-dien-5-bac-2026"
+],
+"body": [
+[
+"p",
+"Anh Sơn, chủ tiệm tạp hoá nhỏ ở Đồng Nai, khoanh đỏ ngày 1/1/2027 trên lịch: nhập trữ thuốc lá, bia, nước ngọt trước ngày đó, qua năm giá lên là lời. Chị Lan, vợ anh, chỉ hỏi một câu: thuế này rốt cuộc ai trả? Ngoài hiên, ông Bảy, ba anh, đang hút điếu thứ mấy trong ngày."
+],
+[
+"p",
+"Sơn, Lan, ông Bảy là nhân vật giả định như trong video, số liệu có nguồn. Đọc xong, anh chị biết thuế mới cộng bao nhiêu vào bao thuốc, lốc bia, chai nước ngọt, ai thật sự trả, và tự soi nhà mình trong 5 phút."
+],
+[
+"h2",
+"Thuế tiêu thụ đặc biệt 2027 thay đổi gì?"
+],
+[
+"p",
+"Thuế tiêu thụ đặc biệt (thuế TTĐB) là thuế đánh thêm vào những món Nhà nước muốn hạn chế, như thuốc lá, rượu bia. Từ 1/1/2027, ba món chạm túi tiền nhiều nhất là thuốc lá, bia và nước ngọt có đường."
+],
+[
+"table",
+[
+[
+"Món",
+"Năm 2027"
+],
+[
+"Thuốc lá điếu",
+"75% + 2.000đ/bao"
+],
+[
+"Bia",
+"70% (2026: 65%)"
+],
+[
+"Nước ngọt có đường<br>(trên 5g/100ml)",
+"8% (lần đầu)"
+]
+]
+],
+[
+"p",
+"Luật 66/2025/QH15 thông qua ngày 14/6/2025, hiệu lực từ 1/1/2026, nhưng mức mới cho thuốc lá, bia, nước ngọt lùi một năm, từ 1/1/2027. Sữa, nước khoáng, nước đóng chai, nước ép và nước dừa nguyên chất không chịu thuế này."
+],
+[
+"h2",
+"Thuế thuốc lá tăng thế nào đến 2031?"
+],
+[
+"p",
+"Mỗi năm cộng thêm 2.000 đồng/bao 20 điếu, đến <b>10.000 đồng/bao</b> năm 2031, bao rẻ hay bao đắt cộng như nhau. Thuế suất 75% giữ nguyên, tính trên giá bán của nhà sản xuất chưa có thuế TTĐB, tức giá nhà máy bán ra, chưa qua đại lý, cửa hàng."
+],
+[
+"table",
+[
+[
+"Năm",
+"Thuốc lá<br>(cộng/bao)",
+"Bia"
+],
+[
+"2027",
+"2.000đ",
+"70%"
+],
+[
+"2028",
+"4.000đ",
+"75%"
+],
+[
+"2029",
+"6.000đ",
+"80%"
+],
+[
+"2030",
+"8.000đ",
+"85%"
+],
+[
+"2031",
+"10.000đ",
+"90%"
+]
+]
+],
+[
+"p",
+"Ông Bảy hút ngày một bao. Nếu thuế cộng hết vào giá (nguồn không nêu tỷ lệ này, giả định để so, không phải dự báo), năm 2027 ông tốn thêm ít nhất <b>730.000 đồng</b>, năm 2031 ít nhất 3.650.000 đồng (em tính)."
+],
+[
+"p",
+"Cộng cả lộ trình 2027–2031, so với giá bây giờ là ít nhất 10.950.000 đồng, gần 11 triệu (em tính: 365 bao × 30.000 đồng). Chưa gồm thuế giá trị gia tăng (GTGT), tức thuế tính thêm trên giá mỗi món bán ra, và phần cửa hàng cộng thêm nếu có."
+],
+[
+"h2",
+"Giá bia 2027 và nước ngọt tăng bao nhiêu?"
+],
+[
+"p",
+"Bia chỉ tăng khoảng 3%, nước ngọt có đường tối đa 8%, nếu thuế cộng hết vào giá. Bia tăng ít vì thuế tính trên giá gốc: giá gốc 100 đồng, trước cộng thuế thành 165, nay thành 170."
+],
+[
+"table",
+[
+[
+"Nhà Sơn mỗi tuần<br>(giả định)",
+"Thêm mỗi lốc",
+"Thêm cả năm"
+],
+[
+"1 lốc bia 6 lon<br>90.000đ",
+"≈2.700đ",
+"≈140 nghìn"
+],
+[
+"1 lốc nước ngọt<br>6 chai 60.000đ",
+"4.800đ",
+"≈250 nghìn"
+],
+[
+"Tổng 2 món",
+"",
+"≈390 nghìn"
+]
+]
+],
+[
+"p",
+"Với nước ngọt, em lấy mức trần 8%: thuế tính trên giá xuất xưởng, tức giá nhà máy bán ra, nên giá ở quầy có thể tăng ít hơn. Riêng tiền thuốc của ông Bảy (730 nghìn) đã gần gấp đôi tiền bia, nước ngọt của cả nhà (giả định, em tự tính)."
+],
+[
+"h2",
+"Thuế tiêu thụ đặc biệt ai trả?"
+],
+[
+"p",
+"Người hút, người uống trả cuối cùng. Tiệm tạp hoá không nộp thuế này: nhà sản xuất hoặc nhà nhập khẩu nộp, rồi tính vào giá bán."
+],
+[
+"p",
+"Trữ kho trước 1/1/2027 chỉ né được bậc đầu tiên, vì mỗi năm lại cộng thêm. Tiệm nhỏ sống nhờ tiền quay vòng, dồn vốn chờ giá lên là chấp nhận thiếu tiền nhập món khác đúng mùa bán chạy."
+],
+[
+"h2",
+"Thiệt hại 108 nghìn tỷ từ thuốc lá là gì?"
+],
+[
+"p",
+"Theo WHO Việt Nam (16/10/2024), thuốc lá gây thiệt hại kinh tế 108 nghìn tỷ đồng/năm, khoảng 1,14% GDP, với hơn 15 triệu người hút. Con số do Hội Kinh tế Y tế Việt Nam ước tính sơ bộ năm 2022, gấp khoảng 5 lần số thu thuế thuốc lá (VietnamPlus 21/11/2024)."
+],
+[
+"table",
+[
+[
+"Thuế trong giá<br>bán lẻ thuốc lá",
+"Tỷ lệ"
+],
+[
+"Việt Nam",
+"36%"
+],
+[
+"Bình quân thế giới",
+"62%"
+],
+[
+"WHO khuyến nghị",
+"ít nhất 75%"
+]
+]
+],
+[
+"p",
+"36% nghe thấp hơn \"75% + 2.000đ\" vì tính trên nền khác: 75% nhân với giá nhà máy, còn 36% là tổng thuế chia cho giá ở quầy, giá này đã cộng cả thuế, phí phân phối, lãi cửa hàng. Số 36% cũng đo năm 2024, trước khoản 2.000đ/bao."
+],
+[
+"p",
+"Chia 108 nghìn tỷ cho 15 triệu người hút, để hình dung, khoảng <b>7 triệu đồng/người/năm</b> (em tính; chi phí gồm cả người hút thụ động)."
+],
+[
+"h2",
+"Lần tăng thuế trước có làm giảm hút thuốc?"
+],
+[
+"p",
+"Có, nhưng chỉ đúng năm tăng thuế, rồi tiêu thụ tăng lại vì mỗi lần tăng quá ít (chuyên gia VietnamPlus dẫn). Lần trước, bia lên dần tới 65% năm 2018, thuốc lá 75% năm 2019."
+],
+[
+"p",
+"Từ 2010 đến 2022, GDP bình quân đầu người, tức giá trị làm ra tính trên mỗi người, tăng gấp 3, còn giá nhãn thuốc bán chạy nhất chỉ tăng 55% (WHO). Thuốc rẻ đi so với thu nhập, nên câu \"thuốc lá còn rẻ hơn ly cà phê\" của ông Bảy không sai."
+],
+[
+"h2",
+"Phép thử 5 phút: nhà mình tốn thêm bao nhiêu?"
+],
+[
+"p",
+"Đếm bao thuốc, lốc bia, lốc nước ngọt nhà dùng trong 1 tuần, nhân 52. Mỗi bao thuốc cộng 2.000 đồng, bia cộng khoảng 3%, nước ngọt cộng 8%:"
+],
+[
+"table",
+[
+[
+"Tăng thêm năm 2027",
+"Mức"
+],
+[
+"A. Dưới 300 nghìn",
+"Nhẹ"
+],
+[
+"B. 300 nghìn<br>đến 1 triệu",
+"Đáng để ý"
+],
+[
+"C. Trên 1 triệu",
+"Đáng tính lại"
+]
+]
+],
+[
+"p",
+"Mốc em tự đặt để soi, anh chị điều chỉnh theo nhà mình. Nhà Sơn tính cả ông Bảy là khoảng 1,12 triệu, rơi vào C (giả định, em tự tính)."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Nghĩ tiệm tạp hoá gánh thuế:</b> thuế nằm trong giá, người mua trả cuối cùng.",
+"<b>Tưởng thuế thuốc lá tăng một lần:</b> luật ghi lộ trình, mỗi năm thêm 2.000 đồng/bao đến 2031.",
+"<b>Lẫn hai con số 75%:</b> 75% trong luật tính trên giá nhà sản xuất; 75% của WHO là tỷ lệ thuế trong giá bán lẻ."
+]
+],
+[
+"h2",
+"Checklist theo dõi"
+],
+[
+"ol",
+[
+"Hướng dẫn loại nước ngọt nào phải chịu thuế (mức đường trên 5g/100ml).",
+"Giá đại lý báo sau ngày 1/1/2027.",
+"Bậc tiếp theo từ đầu năm 2028: thuốc lá 4.000 đồng/bao, bia 75%, nước ngọt có đường 10%.",
+"Số bao, số lốc nhà mình dùng mỗi tuần, ghi lại đầu năm để so."
+]
+],
+[
+"p",
+"Chuyện thuế thu vào ngân sách đi đâu, anh chị xem thêm bài <a href=\"/f0/thu-ngan-sach-2026-boi-chi.html\">thu ngân sách 2026</a>; doanh nghiệp đồ uống niêm yết đọc thế nào có ở bài <a href=\"/f0/co-phieu-thuc-pham-do-uong.html\">cổ phiếu thực phẩm, đồ uống</a>. Muốn tính khoản tăng thêm cho nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng."
+],
+[
+"p",
+"<small>Nguồn: Tạp chí Công Thương (Quốc hội thông qua Luật Thuế TTĐB sửa đổi, 14/6/2025); Đại biểu Nhân dân 15/7/2025; Tuổi Trẻ 11/7/2025; Luật 66/2025/QH15 (LuatVietnam); WHO Việt Nam 16/10/2024; VietnamPlus 21/11/2024; Báo Đà Nẵng 15/12/2014. Nhà Sơn, Lan, ông Bảy và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-06"
+},
+{
+"slug": "thue-ho-kinh-doanh-2027-nguong-10-ty",
+"kw": "thuế hộ kinh doanh 2027",
+"grp": 7,
+"title": "Thuế hộ kinh doanh 2027: mốc 10 tỷ, tiệm 3,6 tỷ nhẹ thuế thật?",
+"desc": "Thuế hộ kinh doanh 2027: hộ trên 1 đến 10 tỷ được chọn cách tính thuế. Thiếu hóa đơn đầu vào có thể làm thuế gấp 3: ví dụ tiệm 3,6 tỷ và phép thử 5 phút.",
+"faq": [
+[
+"Thuế hộ kinh doanh 2027 thay đổi gì?",
+"Quốc hội thông qua chiều 20/11/2026: hộ doanh thu trên 1 tỷ đến 10 tỷ đồng/năm được chọn tính thuế theo thu nhập hoặc theo tỷ lệ trên doanh thu, áp dụng từ kỳ tính thuế 2027, Chính phủ quy định chi tiết (Báo Văn hóa 21/11/2026)."
+],
+[
+"Hộ kinh doanh doanh thu bao nhiêu thì không phải nộp thuế?",
+"Từ 1 tỷ đồng/năm trở xuống không chịu thuế, theo Nghị định 141/2026/NĐ-CP hiệu lực từ 1/1/2026; hộ trên 1 tỷ phải dùng hóa đơn điện tử (Nhân Dân 29/4/2026, Tạp chí Công Thương 1/5/2026)."
+],
+[
+"Hộ kinh doanh có được giảm thuế 2026–2027 không?",
+"Có: nghị quyết Quốc hội giảm 30% số thuế thu nhập cá nhân (TNCN) phải nộp từ kinh doanh của cá nhân cư trú doanh thu không quá 10 tỷ đồng/năm, kỳ tính thuế 2026 và 2027; nội dung cụ thể chờ nghị định (Đại Đoàn Kết 24/8/2026)."
+]
+],
+"rel": [
+"cach-tinh-thue-thu-nhap-ca-nhan-2026",
+"quy-du-phong-truoc-khi-dau-tu",
+"thu-ngan-sach-2026-boi-chi",
+"doanh-nghiep-rut-lui-khoi-thi-truong-la-gi",
+"ke-hoach-tai-chinh-gia-dinh-khi-co-bien",
+"thue-dat-bo-hoang-0-2-phan-tram"
+],
+"body": [
+[
+"p",
+"Anh Đạt sửa xe, bán phụ tùng đã 12 năm. Nghe Quốc hội nâng mốc được chọn cách tính thuế từ 3 tỷ lên 10 tỷ, cả nhóm Zalo chủ tiệm bảo: nhẹ thuế rồi. Cậu cháu học kế toán cộng sổ: đủ giấy tờ thì thuế thu nhập năm nay khoảng 48 triệu, thiếu thì có thể <b>143 triệu</b>, 36% lãi thật."
+],
+[
+"p",
+"Đạt, chị Nhung (vợ, giữ sổ) và cậu Phát là nhân vật giả định như trong video, số liệu có nguồn. Đọc xong, anh chị biết luật mới đổi gì, vì sao cùng số lãi mà thuế chênh khoảng 95 triệu, và tự soi tiệm nhà mình trong 5 phút."
+],
+[
+"h2",
+"Thuế hộ kinh doanh 2027 thay đổi gì?"
+],
+[
+"p",
+"Hộ doanh thu trên 1 tỷ đến 10 tỷ đồng/năm được chọn cách tính thuế từ kỳ tính thuế 2027, tức thuế tính trên việc kinh doanh cả năm 2027, thay cho mốc 3 tỷ. Quốc hội thông qua 20/11/2026, Chính phủ quy định chi tiết (Báo Văn hóa 21/11/2026)."
+],
+[
+"table",
+[
+[
+"Doanh thu/năm",
+"2026",
+"Từ 2027"
+],
+[
+"Đến 1 tỷ",
+"Không chịu thuế",
+"Chờ hướng dẫn"
+],
+[
+"Trên 1–3 tỷ",
+"Được chọn",
+"Được chọn"
+],
+[
+"Trên 3–10 tỷ",
+"Theo thu nhập",
+"Được chọn"
+]
+]
+],
+[
+"p",
+"\"Theo tỷ lệ\" là nộp một phần trăm cố định trên doanh thu. \"Theo thu nhập\" là lấy tiền bán trừ tiền chi rồi nộp 17% (nhóm trên 3 tỷ năm 2026): ví dụ bán 3,6 tỷ, chi 3,2 tỷ, thì phần chịu thuế là 400 triệu."
+],
+[
+"p",
+"Theo Bộ Tài chính, nhóm 3–10 tỷ chỉ khoảng hơn 20.000 hộ, 0,73% số hộ."
+],
+[
+"h2",
+"Bỏ thuế khoán thì hộ kinh doanh nộp thế nào?"
+],
+[
+"p",
+"Từ 1/1/2026, thuế khoán bị bỏ, hộ tự khai theo doanh thu thực. Thuế khoán là mức cơ quan thuế ấn định sẵn mỗi tháng; cuối năm 2024 có gần 2 triệu hộ khoán, bình quân 672–700 nghìn đồng/tháng (Cục Thuế, Dân trí 14/11/2025)."
+],
+[
+"p",
+"Doanh thu từ 1 tỷ đồng/năm trở xuống không chịu thuế (Nghị định 141/2026/NĐ-CP). Hộ trên 1 tỷ phải dùng hóa đơn điện tử, và thuế năm 2026 khai 2 lần, hạn 31/7/2026 và <b>31/1/2027</b> (Đại Đoàn Kết 20/1/2026)."
+],
+[
+"h2",
+"Tiệm 3,6 tỷ nộp bao nhiêu thuế năm 2026?"
+],
+[
+"p",
+"Tùy chứng từ, tức giấy tờ chứng minh khoản chi như hóa đơn, chuyển khoản, phiếu giao hàng. Đủ thì khoảng 84 triệu cả hai loại thuế, thiếu thì riêng thuế thu nhập có thể 143 triệu (giả định, em tự tính) với tiệm bán 300 triệu/tháng, tức 3,6 tỷ/năm."
+],
+[
+"table",
+[
+[
+"Tiệm Đạt 2026<br>(giả định)",
+"Đủ chứng từ",
+"Thiếu 800 triệu<br>chứng từ"
+],
+[
+"Lãi bị tính thuế",
+"400 triệu",
+"1,2 tỷ"
+],
+[
+"Thuế thu nhập<br>17%, đã giảm 30%",
+"≈48 triệu",
+"≈143 triệu"
+],
+[
+"Thuế GTGT 1%",
+"36 triệu",
+"36 triệu"
+],
+[
+"Tổng",
+"≈84 triệu",
+"≈179 triệu"
+]
+]
+],
+[
+"p",
+"Thuế giá trị gia tăng (GTGT) là thuế tính trên mỗi món bán ra, khách trả qua giá, không được giảm 30%. Khoán cũ giả định 2,5 triệu/tháng (30 triệu/năm), cao hơn bình quân 672–700 nghìn vì tiệm bán nhiều; đủ giấy tờ, tổng thuế vẫn gần gấp 3 (em tính)."
+],
+[
+"p",
+"Cùng lãi thật 400 triệu, thuế thu nhập chênh khoảng <b>95 triệu</b>, gần 3 tháng lãi của tiệm (em tính). Dễ nhớ: 17% × 0,7 ≈ 12%, nên cứ 100 triệu tiền chi không được trừ là thuế tăng khoảng 12 triệu. Tiệm chủ yếu bán phụ tùng nên em tính theo nhóm bán hàng hóa."
+],
+[
+"h2",
+"Hóa đơn đầu vào hộ kinh doanh quan trọng thế nào?"
+],
+[
+"p",
+"Thiếu hóa đơn đầu vào thì khoản chi có thể không được trừ, thuế bị tính trên khoản lãi lớn hơn lãi thật. Hóa đơn đầu vào là hóa đơn khi tiệm mua hàng về; Cục Thuế nêu ba rủi ro khi không lấy:"
+],
+[
+"ul",
+[
+"Khó chứng minh nguồn gốc hàng, có nguy cơ bị tịch thu.",
+"Chi phí mua hàng không được ghi nhận.",
+"Có thể bị nghi trốn thuế."
+]
+],
+[
+"p",
+"Tính theo tỷ lệ vẫn phải lưu hóa đơn đầu vào (Báo Pháp luật VN 21/11/2026). Khoản chi từ 5 triệu đồng phải trả không dùng tiền mặt, tức chuyển khoản, quẹt thẻ (Đại Đoàn Kết 20/1/2026)."
+],
+[
+"h2",
+"Năm 2027 chọn tính theo doanh thu có nhẹ hơn?"
+],
+[
+"p",
+"Có thể, nhưng con số thật còn chờ hướng dẫn. Nếu công thức giống nhóm 1–3 tỷ năm 2026, tức 0,5% trên phần doanh thu vượt 1 tỷ, tiệm Đạt nộp khoảng 9 triệu thuế thu nhập sau giảm 30% (giả định để so, không phải dự báo)."
+],
+[
+"ul",
+[
+"Hộ đã tính theo thu nhập phải giữ 2 năm liên tiếp (NĐ 68/2026, sửa bởi NĐ 141/2026), nên năm 2027 đổi ngay được không vẫn chờ hướng dẫn (Diễn đàn Doanh nghiệp 22/11/2026).",
+"Chủ tịch Hội Tư vấn Thuế Việt Nam lưu ý: được chọn phương pháp không đồng nghĩa chắc chắn giảm thuế (Báo Đầu tư 25/11/2026).",
+"Thuế năm 2026 vẫn tính trên sổ sách năm 2026."
+]
+],
+[
+"h2",
+"Lần trước hộ kinh doanh đổi cách bán ra sao?"
+],
+[
+"p",
+"Từ 1/6/2025, hộ khoán doanh thu từ 1 tỷ/năm bán cho người tiêu dùng phải xuất hóa đơn điện tử từ máy tính tiền. Đến 15/7/2025 có 252.635 cơ sở đăng ký, gấp 2,4 lần cuối 2024, trong đó 110.295 hộ (Cục Thuế)."
+],
+[
+"table",
+[
+[
+"So sánh",
+"2025",
+"2027"
+],
+[
+"Thay đổi",
+"Thêm nghĩa vụ<br>hóa đơn",
+"Thêm quyền chọn<br>cách tính"
+],
+[
+"Mốc 1 tỷ",
+"Chia nghĩa vụ<br>hóa đơn",
+"Chờ hướng dẫn"
+],
+[
+"Thuế khoán",
+"Còn",
+"Đã bỏ"
+]
+]
+],
+[
+"p",
+"Một khảo sát gần 1.400 hộ được Hiệp hội Ngân hàng dẫn lại cho thấy 21% từng tạm ngừng hoạt động, áp lực lớn nhất là tiền thuế, phần mềm, thiết bị. Thuế thu nhập cá nhân của người làm công ăn lương tính khác, xem bài <a href=\"/f0/cach-tinh-thue-thu-nhap-ca-nhan-2026.html\">cách tính thuế thu nhập cá nhân 2026</a>."
+],
+[
+"h2",
+"Phép thử 5 phút cho tiệm nhà mình"
+],
+[
+"p",
+"Cộng tiền nhập hàng 3 tháng gần nhất, xem trong đó bao nhiêu có hóa đơn hoặc chứng từ như chuyển khoản, phiếu giao hàng:"
+],
+[
+"table",
+[
+[
+"Cứ 10 đồng nhập hàng",
+"Nghĩa là"
+],
+[
+"A. Từ 8 đồng trở lên<br>có giấy tờ",
+"Khá vững"
+],
+[
+"B. Từ 5 đến<br>dưới 8 đồng",
+"Cần gom thêm"
+],
+[
+"C. Dưới 5 đồng",
+"Dễ bị tính thuế<br>trên lãi ảo"
+]
+]
+],
+[
+"p",
+"Mốc em tự đặt để soi, anh chị điều chỉnh theo tiệm nhà mình. Trường hợp cụ thể của từng tiệm, anh chị hỏi cơ quan thuế quản lý."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Nghĩ mốc 10 tỷ là tự nhẹ thuế:</b> được chọn cách tính chưa chắc nộp ít hơn.",
+"<b>Giữ thói quen thời khoán:</b> hộ khoán không bắt buộc lưu hóa đơn mua vào, nay đã tự khai.",
+"<b>Lấy giấy viết tay của mối hàng thay hóa đơn:</b> khoản chi đó có thể không được trừ."
+]
+],
+[
+"h2",
+"Checklist theo dõi"
+],
+[
+"ol",
+[
+"Nghị định hướng dẫn mốc 10 tỷ đồng và công thức theo tỷ lệ.",
+"Nghị định chi tiết mức giảm 30% thuế thu nhập 2026–2027.",
+"Hạn khai thuế năm 2026: ngày 31/1/2027.",
+"Hộ đã tính theo thu nhập năm 2026 có được đổi cách năm 2027 không.",
+"Tỷ lệ tiền nhập hàng có hóa đơn, đối chiếu mỗi cuối tháng."
+]
+],
+[
+"p",
+"Tin thuế, vĩ mô cập nhật mỗi ngày ở <a href=\"/\">trang chủ</a>. Muốn tính thử tiền thuế của tiệm nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Báo Văn hóa 21/11/2026; Diễn đàn Doanh nghiệp 22/11/2026; Báo Đầu tư 25/11/2026 (VCCI đăng lại); Báo Pháp luật VN 21/11/2026; Nhân Dân 29/4/2026; Tạp chí Công Thương 1/5/2026; Đại Đoàn Kết 20/1/2026, 24/8/2026, 25/9/2025; Tạp chí Kinh tế Tài chính 1/12/2026; VnEconomy 13/10/2025; Znews 1/1/2026; Dân trí 14/11/2025; VietnamFinance, VCCI 28/9 và 2/10/2026; Báo Lào Cai 21/7/2025. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-06"
+},
+{
+"slug": "huy-hop-dong-bao-hiem-nhan-tho-gia-tri-hoan-lai",
+"kw": "huỷ hợp đồng bảo hiểm nhân thọ",
+"grp": 7,
+"title": "Huỷ hợp đồng bảo hiểm nhân thọ: đóng gần 100 triệu, nhận 10%?",
+"desc": "Huỷ hợp đồng bảo hiểm nhân thọ sớm chỉ nhận giá trị hoàn lại, có khi 10% số đã đóng. Phí ban đầu, 21 ngày cân nhắc, Thông tư 67 và phép thử 5 phút.",
+"faq": [
+[
+"Huỷ hợp đồng bảo hiểm nhân thọ năm đầu có được trả tiền không?",
+"Anh chị nhận giá trị hoàn lại, không phải tổng phí đã đóng. Theo CafeF 14/8/2025, huỷ năm 1–2 giá trị hoàn lại thường bằng 0; năm 4–5 có thể chỉ bằng 20% số đã đóng. Số thật nằm trong bảng giá trị hoàn lại của hợp đồng."
+],
+[
+"21 ngày cân nhắc tính từ khi nào?",
+"Theo Thông tư 67/2023/TT-BTC (hiệu lực 2/11/2023), thời gian cân nhắc 21 ngày tính từ ngày bên mua xác nhận đã nhận tài liệu hợp đồng; huỷ trong thời gian này được trả lại phí. Một doanh nghiệp năm 2022 có 4.440 hợp đồng huỷ kịp, hoàn 222,8 tỷ đồng (Tuổi Trẻ 1/4/2024)."
+],
+[
+"Phí ban đầu bảo hiểm liên kết đầu tư tối đa bao nhiêu?",
+"Theo Điều 22 Thông tư 67/2023, trần phí ban đầu là 50% phí năm 1, 30% năm 2, 20% năm 3–5. Trước đó có sản phẩm thu tới 85% phí năm đầu (VietnamFinance 30/6/2024)."
+]
+],
+"rel": [
+"quy-du-phong-truoc-khi-dau-tu",
+"de-danh-bao-nhieu-cho-tuoi-gia",
+"tich-san-co-phieu-hay-gui-tiet-kiem",
+"lai-suat-tiet-kiem-qua-dinh-gui-ky-han-nao",
+"ke-hoach-tai-chinh-gia-dinh-khi-co-bien",
+"tra-gop-0-phan-tram-phi-chuyen-doi"
+],
+"body": [
+[
+"p",
+"Vinh về Cần Thơ thăm mẹ thì điện thoại báo: kỳ phí năm thứ tư, <b>20 triệu đồng</b>. Cô Hiền tưởng đó là sổ tiết kiệm. Cùng tuần, Vinh đọc trên CafeF chuyện một người ở Hà Nội đóng gần 100 triệu, muốn rút thì được báo chỉ nhận về hơn 10 triệu."
+],
+[
+"p",
+"Cô Hiền, Vinh, chú Sáu là nhân vật giả định như trong video, số liệu có nguồn. Đọc xong, anh chị biết giá trị hoàn lại là gì, vì sao huỷ hợp đồng bảo hiểm nhân thọ sớm nhận lại ít, 21 ngày cân nhắc dùng thế nào, và phép thử 5 phút cho hợp đồng nhà mình."
+],
+[
+"h2",
+"Huỷ hợp đồng bảo hiểm nhân thọ nhận lại bao nhiêu?"
+],
+[
+"p",
+"Anh chị nhận <b>giá trị hoàn lại</b>, tức số tiền doanh nghiệp trả khi huỷ trước hạn, không phải tổng phí đã đóng. Theo CafeF (14/8/2025), huỷ năm 1–2 giá trị này thường bằng 0; năm 4–5 có thể chỉ bằng 20% số đã đóng."
+],
+[
+"p",
+"Trường hợp ở Hà Nội: hơn 10 triệu trên gần 100 triệu, khoảng 10% (em tính). Số thật nằm trong bảng giá trị hoàn lại in kèm hợp đồng. Theo một doanh nghiệp trả lời Tiền Phong (26/4/2023), giá trị này thường tích luỹ nhanh sau 7–10 năm."
+],
+[
+"h2",
+"Bảo hiểm liên kết đầu tư khác gửi tiết kiệm ở đâu?"
+],
+[
+"p",
+"Bảo hiểm liên kết đầu tư là loại hợp đồng vừa chi trả khi người mua ốm nặng, qua đời, vừa đem một phần phí đi đầu tư, lãi lên xuống chứ không cố định. Sổ tiết kiệm rút sớm vẫn đủ gốc; loại này thì không."
+],
+[
+"p",
+"Em giả định cô Hiền đóng 20 triệu/năm, đã đóng 3 năm, nhận lại 20%. Mức 20% báo nêu cho năm 4–5; cô mới qua năm 3 nên số thật thường còn thấp hơn, phải xem bảng của hợp đồng. Đặt cạnh gửi tiết kiệm, lãi giả định 5%/năm (2024: 4,7–6,05%, VnBusiness):"
+],
+[
+"table",
+[
+[
+"Sau 3 năm (giả định)",
+"Số tiền"
+],
+[
+"Tổng phí đã đóng",
+"60 triệu"
+],
+[
+"Huỷ, nhận lại 20%<br>(em tính)",
+"≈12 triệu"
+],
+[
+"Nếu gửi tiết kiệm<br>(em tính)",
+"≈66,2 triệu"
+],
+[
+"Chênh lệch",
+"≈54 triệu"
+]
+]
+],
+[
+"p",
+"Giả định lương hưu của cô 7 triệu/tháng, khoản chênh bằng gần <b>8 tháng lương hưu</b> (em tính). Nhưng sổ tiết kiệm không chi trả khi người gửi ốm nặng hay qua đời; bảo hiểm thì có."
+],
+[
+"h2",
+"Vì sao năm đầu bị trừ nhiều?"
+],
+[
+"p",
+"Vì có phí ban đầu, khoản trừ ngay từ tiền phí trước khi đem đi đầu tư. Theo VietnamFinance (30/6/2024), trước quy định mới có sản phẩm trừ tới 85% phí năm đầu, và sản phẩm cũ đã duyệt vẫn còn bán."
+],
+[
+"p",
+"Thông tư 67/2023 là văn bản của Bộ Tài chính hướng dẫn cách bán và thu phí bảo hiểm, hiệu lực 2/11/2023. Nó đặt trần phí ban đầu cho bảo hiểm liên kết đầu tư; quy ra kỳ phí 20 triệu để hình dung:"
+],
+[
+"table",
+[
+[
+"Năm hợp đồng",
+"Trần phí ban đầu<br>(trên 20 triệu)"
+],
+[
+"Trước quy định<br>(có sản phẩm)",
+"85% ≈ 17 triệu"
+],
+[
+"Năm 1",
+"50% = 10 triệu"
+],
+[
+"Năm 2",
+"30% = 6 triệu"
+],
+[
+"Năm 3–5",
+"20% = 4 triệu"
+]
+]
+],
+[
+"p",
+"Đây là mức tối đa, số trừ thật của cô Hiền nằm trong bảng phí cô chưa đọc. Thông tư còn cấm ngân hàng chào loại này trong 60 ngày trước và sau giải ngân khoản vay, và yêu cầu ghi âm buổi tư vấn."
+],
+[
+"h2",
+"21 ngày cân nhắc là gì?"
+],
+[
+"p",
+"Là thời gian người mua được huỷ và nhận lại phí đã đóng. Theo Thông tư 67, 21 ngày này tính từ ngày người mua xác nhận đã nhận đủ tài liệu hợp đồng."
+],
+[
+"p",
+"Cuộc gọi hỏi cô Hiền đã nhận đủ giấy chưa chính là mốc bắt đầu tính. Cô nói nhận rồi nhưng không đọc, nên cánh cửa ấy đã khép. Ở một doanh nghiệp (Tuổi Trẻ 1/4/2024), năm 2022 có 4.440 hợp đồng huỷ kịp trong 21 ngày, được hoàn bình quân khoảng 50 triệu mỗi hợp đồng (em tính)."
+],
+[
+"h2",
+"Năm 2023 bán bảo hiểm qua ngân hàng đã xảy ra gì?"
+],
+[
+"p",
+"Ngày 30/6/2023, Bộ Tài chính công bố kết luận thanh tra 4 doanh nghiệp bảo hiểm nhân thọ bán qua ngân hàng: tư vấn không đảm bảo chất lượng, khách không hiểu rõ sản phẩm (Báo Luật sư Việt Nam 1/7/2023). Các số dưới đây đo những thứ khác nhau; −12,5% và −10,6% không so thẳng được:"
+],
+[
+"table",
+[
+[
+"Số liệu",
+"Đo cái gì"
+],
+[
+"57%<br>(1 doanh nghiệp, 2022)",
+"Phần phí hợp đồng<br>mua qua ngân hàng bị<br>huỷ, mất hiệu lực<br>ngay năm đầu"
+],
+[
+"≈156.000 tỷ, −12,5%<br>(năm 2023)",
+"Doanh thu phí nhân<br>thọ cả năm, gồm cả<br>hợp đồng cũ"
+],
+[
+"15.894 tỷ, −10,6%<br>(9 tháng 2026)",
+"Phí khai thác mới:<br>chỉ hợp đồng mới ký"
+],
+[
+"−23%<br>(9 tháng 2026)",
+"Hợp đồng liên kết<br>đầu tư mới ký"
+]
+]
+],
+[
+"p",
+"Mất hiệu lực là ngừng đóng phí, hết bảo vệ. Từ 1/7/2024, Luật Các tổ chức tín dụng cấm ngân hàng gắn bảo hiểm không bắt buộc với dịch vụ của mình. Dù vậy, theo Hiệp hội Bảo hiểm, cả thị trường còn 11.252.913 hợp đồng nhân thọ có hiệu lực, <b>67,4%</b> là liên kết đầu tư."
+],
+[
+"p",
+"Cứ 3 hợp đồng thì khoảng 2 là loại như của cô Hiền (em tính). Hợp đồng mới 9 tháng 2026 có 50,3% là tử kỳ, tức loại chỉ chi trả khi người mua qua đời trong thời hạn, không tích luỹ tiền."
+],
+[
+"h2",
+"Đang đóng dở thì nên làm gì trước?"
+],
+[
+"p",
+"Đọc hợp đồng trước, quyết sau. Câu hỏi đúng là nhà mình có cần phần bảo vệ ấy không, có đóng nổi đến hết hạn không. Vinh làm theo thứ tự:"
+],
+[
+"ol",
+[
+"Mở bảng giá trị hoàn lại, ghi số nhận được nếu huỷ năm nay và các năm sau.",
+"Đọc trang quyền lợi: đang được bảo vệ những gì, bao nhiêu.",
+"Gửi văn bản hỏi doanh nghiệp: không đóng kỳ phí tới thì sao, điều khoản cho lựa chọn nào khác.",
+"So kỳ phí với thu nhập: 20 triệu là gần 3 tháng lương hưu giả định của cô (em tính)."
+]
+],
+[
+"p",
+"Nếu tiền phí phải đi vay mượn, dừng và nhận giá trị hoàn lại là một lựa chọn; nếu cần bảo vệ và đóng nổi, giữ lại là lựa chọn khác. Quỹ dự phòng nên có trước, xem bài <a href=\"/f0/quy-du-phong-truoc-khi-dau-tu.html\">quỹ dự phòng bao nhiêu tháng là đủ</a>."
+],
+[
+"h2",
+"Phép thử 5 phút cho hợp đồng nhà mình"
+],
+[
+"p",
+"Mở hợp đồng, tìm bảng giá trị hoàn lại, rồi xem nhà mình ở dòng nào:"
+],
+[
+"table",
+[
+[
+"Kết quả",
+"Nghĩa là"
+],
+[
+"A. Biết quyền lợi,<br>biết huỷ nay nhận<br>bao nhiêu, phí ≤1<br>tháng thu nhập",
+"Đang hiểu<br>mình giữ gì"
+],
+[
+"B. Biết rõ, nhưng phí<br>phải gom góp, cắt chi",
+"Cần soi<br>sức đóng phí"
+],
+[
+"C. Vẫn tưởng là sổ<br>tiết kiệm, chưa mở<br>bảng giá trị hoàn lại",
+"Cần đọc bảng<br>trước khi quyết"
+]
+]
+],
+[
+"p",
+"Kỳ phí giả định của cô Hiền gần 3 tháng lương hưu, nên dù đọc kỹ cô vẫn chưa vào nhóm A; trước hôm Vinh mở hợp đồng, cô ở nhóm C. Mốc em tự đặt để soi, anh chị điều chỉnh theo nhà mình."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Coi bảo hiểm liên kết đầu tư là sổ tiết kiệm:</b> huỷ sớm nhận giá trị hoàn lại, không phải đủ gốc.",
+"<b>Nói “nhận đủ giấy rồi” mà chưa đọc:</b> 21 ngày cân nhắc bắt đầu chạy từ lúc ấy.",
+"<b>Huỷ vội vì tiếc tiền:</b> mất luôn phần bảo vệ, nhất là khi tuổi cao khó mua lại."
+]
+],
+[
+"h2",
+"Checklist theo dõi"
+],
+[
+"ol",
+[
+"Thư báo đổi phí: theo Thông tư 96/2026, phải báo bằng văn bản trước ít nhất 3 tháng.",
+"Quy định mới về hoa hồng, thưởng đại lý (người bán bảo hiểm) áp dụng từ 1/1/2027.",
+"Số liệu cả năm 2026 của thị trường bảo hiểm nhân thọ.",
+"Bảng giá trị hoàn lại của hợp đồng nhà mình, xem lại mỗi năm khi đóng phí."
+]
+],
+[
+"p",
+"Tiền nhàn rỗi muốn tích luỹ đều, anh chị xem thêm <a href=\"/bao-cao-2026.html#tichsan\">bảng tích sản</a> và bài <a href=\"/f0/de-danh-bao-nhieu-cho-tuoi-gia.html\">để dành bao nhiêu cho tuổi già</a>. Muốn tính thử hợp đồng nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: CafeF 27/8/2025, 14/8/2025; Báo Luật sư Việt Nam 1/7/2023; Tuổi Trẻ 1/4/2024; Báo Đầu tư 30/12/2023; Thị trường Tài chính Tiền tệ 29/10/2026 (Hiệp hội Bảo hiểm Việt Nam); VietnamFinance 30/6/2024; VnBusiness 31/12/2024; Thông tư 67/2023/TT-BTC (VnEconomy 14/11/2023, LuatVietnam); Người Quan sát 2/7/2024; Tiền Phong 26/4/2023; Thông tư 96/2026/TT-BTC (LuatVietnam). Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-06"
+},
+{
+"slug": "luong-toi-thieu-vung-2027",
+"kw": "lương tối thiểu vùng 2027",
+"grp": 8,
+"title": "Lương tối thiểu vùng 2027 tăng 350 nghìn: công nhân dư bao nhiêu?",
+"desc": "Lương tối thiểu vùng 2027 từ 1/1: vùng I 5,70, vùng II 5,08 triệu. Trừ bảo hiểm, tiền trọ, giá chợ còn dư bao nhiêu, vì sao 26,8% công nhân phải vay.",
+"faq": [
+[
+"Lương tối thiểu 2027 bao nhiêu?",
+"Theo Nghị định 399/2026/NĐ-CP, từ 1/1/2027 lương tối thiểu tháng vùng I 5,70 triệu, vùng II 5,08 triệu, vùng III 4,45 triệu, vùng IV 4,04 triệu đồng, tăng bình quân 7,8% (VietnamPlus 3/11/2026; VOV 16/7/2026)."
+],
+[
+"Lương tăng 350 nghìn thì thực nhận thêm bao nhiêu?",
+"Người lao động đóng 10,5% lương đóng bảo hiểm (BHXH 8%, BHYT 1,5%, BHTN 1%, Luật Việt Nam 1/2/2026), nên bảo hiểm trừ thêm 36.750 đồng, cầm thêm khoảng 313.250 đồng (em tính)."
+],
+[
+"Bao nhiêu công nhân phải vay tiền hằng tháng?",
+"Khảo sát của Tổng LĐLĐ với gần 2.000 công nhân tháng 3–4/2026: 26,8% thường xuyên vay mượn hằng tháng để trang trải, năm 2025 là 12,5%; 20,6% nói lương không đủ, phải làm thêm (Tuổi Trẻ 24/6/2026)."
+]
+],
+"rel": [
+"luong-thuc-te-la-gi",
+"xuat-khau-det-may-2026-luong-cong-nhan",
+"gia-dien-5-bac-2026",
+"luong-cao-van-het-tien",
+"quy-du-phong-truoc-khi-dau-tu",
+"mua-truoc-tra-sau-va-vay-qua-ung-dung"
+],
+"body": [
+[
+"p",
+"Đọc tin tăng lương, Duy tính nhẩm ngay: sang năm mỗi tháng thêm <b>350 nghìn</b> (mức tăng vùng II; vùng I +390 nghìn). Hưng, bạn ở ghép, giơ điện thoại: chủ trọ báo từ tháng 1 tiền phòng tăng 200 nghìn. Tính hết, phần dư thật của Duy chỉ khoảng 35 nghìn đồng mỗi tháng."
+],
+[
+"p",
+"Duy, Hưng và mẹ Duy là nhân vật giả định như trong video, số liệu có nguồn. Đọc xong, anh chị biết lương tối thiểu vùng 2027 bao nhiêu, thực nhận thêm bao nhiêu sau bảo hiểm, vì sao 26,8% công nhân được hỏi phải vay, và phép thử 5 phút."
+],
+[
+"h2",
+"Lương tối thiểu vùng 2027 bao nhiêu?"
+],
+[
+"p",
+"Từ 1/1/2027, theo Nghị định 399/2026/NĐ-CP đã ban hành, lương tối thiểu tháng tăng bình quân 7,8%. Lương tối thiểu vùng là mức sàn cho công việc giản đơn nhất; cả nước chia 4 vùng, vùng I ở đô thị lớn cao nhất (VietnamPlus 3/11/2026):"
+],
+[
+"table",
+[
+[
+"Vùng",
+"2026 → 2027",
+"Tăng (em tính)"
+],
+[
+"I",
+"5,31 → 5,70 triệu",
+"+390 nghìn<br>(≈7,3%)"
+],
+[
+"II",
+"4,73 → 5,08 triệu",
+"+350 nghìn<br>(≈7,4%)"
+],
+[
+"III",
+"4,14 → 4,45 triệu",
+"+310 nghìn<br>(≈7,5%)"
+],
+[
+"IV",
+"3,70 → 4,04 triệu",
+"+340 nghìn<br>(≈9,2%)"
+]
+]
+],
+[
+"p",
+"Bình quân 7,8% là cách tính chung của Nghị định, em không tự cộng 4 vùng ra số này. Khu công nghiệp Yên Phong, Quế Võ, Tiên Du, Việt Yên ở Bắc Ninh thuộc vùng II (Luật sư Việt Nam 4/11/2026). Mức tăng 310–390 nghìn khớp đề xuất của Hội đồng tiền lương quốc gia (VOV 16/7/2026)."
+],
+[
+"h2",
+"Lương tối thiểu tăng 350 nghìn, thực nhận thêm bao nhiêu?"
+],
+[
+"p",
+"Khoảng <b>313 nghìn</b> (em tính). Lương đóng bảo hiểm là phần lương trong hợp đồng dùng để tính bảo hiểm, ở nhiều nơi chỉ nhỉnh hơn mức sàn. Người lao động đóng 10,5% phần này (Luật Việt Nam 1/2/2026):"
+],
+[
+"ul",
+[
+"Bảo hiểm xã hội (BHXH, để có lương hưu, thai sản, ốm đau): 8%.",
+"Bảo hiểm y tế (BHYT, khám chữa bệnh): 1,5%.",
+"Bảo hiểm thất nghiệp (BHTN, trợ cấp khi mất việc): 1%."
+]
+],
+[
+"p",
+"Lương cơ bản +350 nghìn thì bảo hiểm trừ thêm 36.750 đồng, cầm thêm 313.250 đồng (em tính). Phiếu lương giả định của Duy, chưa tính tăng ca:"
+],
+[
+"table",
+[
+[
+"Phiếu lương Duy<br>(giả định, em tính)",
+"Số tiền"
+],
+[
+"Lương cơ bản<br>(bằng sàn vùng II)",
+"4,73 triệu"
+],
+[
+"Phụ cấp cố định",
+"3,8 triệu"
+],
+[
+"Cộng",
+"8,53 triệu"
+],
+[
+"Bảo hiểm 10,5%<br>lương cơ bản",
+"≈ −0,5 triệu"
+],
+[
+"Thực nhận",
+"≈8,03 triệu"
+]
+]
+],
+[
+"p",
+"Bình quân người làm công hưởng lương quý I/2026 nhận khoảng 10 triệu/tháng (Tuổi Trẻ 22/4/2026), nhiều công nhân như Duy thấp hơn. Lương tối thiểu chỉ là sàn, nhiều người nhận cao hơn nhờ phụ cấp, tăng ca."
+],
+[
+"h2",
+"Lương đã cao hơn sàn có được tăng không?"
+],
+[
+"p",
+"Không bắt buộc. Nghị định chỉ buộc nâng những mức lương đang thấp hơn sàn mới; doanh nghiệp đã trả cao hơn thì không phải điều chỉnh (SGGP 22/11/2026; Thời báo Tài chính Việt Nam 17/6/2022)."
+],
+[
+"p",
+"Lương cơ bản của Duy đúng bằng sàn cũ nên được kéo lên. Hưng làm lâu hơn, lương cơ bản giả định 5,2 triệu, đã cao hơn sàn mới 5,08 triệu, nên tăng hay không là do công ty quyết. Thỏa thuận có lợi hơn cho người lao động vẫn tiếp tục thực hiện."
+],
+[
+"h2",
+"Vì sao 26,8% công nhân phải vay tiền?"
+],
+[
+"p",
+"Khảo sát của Tổng Liên đoàn Lao động với gần 2.000 công nhân ở 196 doanh nghiệp, 7 tỉnh thành (tháng 3–4/2026): <b>26,8%</b> thường xuyên vay mượn hằng tháng để trang trải, năm 2025 là 12,5% (Tuổi Trẻ 24/6/2026)."
+],
+[
+"p",
+"Tức gấp khoảng 2,1 lần (em tính), dù lương tối thiểu từ 1/1/2026 đã tăng 7,2%. Cũng khảo sát ấy, 20,6% nói lương không đủ, phải làm thêm. Vì sao họ vay, chỉ khảo sát trả lời được, câu chuyện của Duy không trả lời thay."
+],
+[
+"h2",
+"Chi phí phòng trọ, chợ búa ăn mất bao nhiêu?"
+],
+[
+"p",
+"Gần hết phần tăng, trong kịch bản giả định để so, không phải dự báo: giá cả sang năm tăng như 11 tháng 2026. CPI, tức chỉ số giá tiêu dùng đo giá một giỏ hàng, bình quân 11 tháng tăng 4,44%; nhà ở, điện nước tăng 6,64% (Nhân Dân 3/12/2026)."
+],
+[
+"table",
+[
+[
+"Mỗi tháng của Duy<br>(giả định, em tính)",
+"Nghìn đồng"
+],
+[
+"Lương cầm thêm",
+"+313"
+],
+[
+"Tiền phòng tăng<br>(200 chia đôi)",
+"−100"
+],
+[
+"Chi chợ, đi lại<br>4 triệu × 4,44%",
+"≈ −178"
+],
+[
+"Còn dư",
+"≈35"
+]
+]
+],
+[
+"p",
+"Bảng chưa tính tiền tăng ca nhích theo lương mới. Lương danh nghĩa là số ghi trên phiếu lương; trừ đi phần giá cả tăng mới ra <a href=\"/f0/luong-thuc-te-la-gi.html\">lương thực tế</a>, tức sức mua thật."
+],
+[
+"p",
+"Mức sống tối thiểu là số tiền tối thiểu đủ ăn, ở, đi lại. Bộ Nội vụ tính: nếu lương sàn đứng yên, cuối 2027 sàn thấp hơn mức ấy khoảng 4,1%; tăng 7,8% thì cao hơn khoảng 3,1% (VnEconomy 22/7/2026). Tức phần lớn mức tăng là để theo kịp giá cả."
+],
+[
+"h2",
+"Tiền điện phòng trọ tính thế nào cho đúng?"
+],
+[
+"p",
+"Người thuê trọ được hưởng giá điện sinh hoạt bậc thang. Chủ trọ không kê khai số người ở hoặc hợp đồng dưới 12 tháng thì tính giá bậc 3: 2.380 đồng/kWh chưa VAT, cộng thuế tối đa 10% là 2.618 đồng (em tính; Dân trí 24/6/2026)."
+],
+[
+"table",
+[
+[
+"Phòng Duy, 150 kWh",
+"Mỗi tháng"
+],
+[
+"Đang trả 4.000đ/số",
+"600.000 đồng"
+],
+[
+"Tính giá bậc 3<br>có VAT (em tính)",
+"392.700 đồng"
+],
+[
+"Chênh mỗi phòng",
+"≈207.000 đồng"
+]
+]
+],
+[
+"p",
+"Chia đôi, mỗi người đang trả dư khoảng 100 nghìn (em tính). Đây là khoản riêng, chưa chắc đòi được, nên em không cộng vào phần dư nhờ tăng lương. Bậc giá mới có ở bài <a href=\"/f0/gia-dien-5-bac-2026.html\">giá điện 5 bậc</a>."
+],
+[
+"h2",
+"Lần tăng lương 2022, 2024 giá cả ra sao?"
+],
+[
+"p",
+"Hai lần trước lương sàn đều tăng nhanh hơn giá cả chung, nhưng nhà ở, điện nước thường tăng nhanh hơn mặt bằng giá:"
+],
+[
+"table",
+[
+[
+"Lần tăng",
+"Lương sàn",
+"Giá cả (CPI)"
+],
+[
+"1/7/2022",
+"+6%<br>(vùng II 4,16 tr)",
+"+3,15%"
+],
+[
+"1/7/2024",
+"+6%<br>(vùng II 4,41 tr)",
+"+3,63%<br>(nhà ở +5,2%)"
+],
+[
+"1/1/2026",
+"+7,2%",
+"11T: +4,44%<br>(nhà ở +6,64%)"
+],
+[
+"1/1/2027",
+"+7,8%<br>(vùng II 5,08 tr)",
+"chưa có"
+]
+]
+],
+[
+"p",
+"Đầu 2025, phòng trọ quanh khu công nghiệp Việt Yên giá phổ biến 600–700 nghìn, tăng vài trăm nghìn mỗi phòng vì nhà máy tuyển thêm người, không phải vì lương sàn (Báo Bắc Giang 26/3/2025). Lần này khác: tăng từ đầu năm, mức cao hơn."
+],
+[
+"h2",
+"Phép thử 5 phút cho nhà mình"
+],
+[
+"p",
+"Lấy phần lương thực nhận tăng thêm ở tháng 1/2027, trừ các khoản chi tăng thêm (phòng, điện, chợ):"
+],
+[
+"table",
+[
+[
+"Kết quả mỗi tháng",
+"Nghĩa là"
+],
+[
+"A. Dư thêm<br>trên 200 nghìn",
+"Có phần để dành"
+],
+[
+"B. Dư thêm<br>dưới 200 nghìn",
+"Mỏng, cần tách<br>ngay ngày lương"
+],
+[
+"C. Chi tăng nhiều<br>hơn lương tăng",
+"Đang hụt,<br>soát từng khoản"
+]
+]
+],
+[
+"p",
+"Mốc em tự đặt để soi, anh chị điều chỉnh theo nhà mình."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Cộng nguyên 350 nghìn vào ngân sách:</b> bảo hiểm trừ thêm 10,5%, cầm thêm khoảng 313 nghìn.",
+"<b>Lấy mức tăng bình quân 7,8% áp cho mình:</b> mỗi vùng khác, lương đã trên sàn có thể không tăng.",
+"<b>Quên các khoản chi tăng cùng lúc:</b> tiền phòng, điện, chợ thường đi trước tờ phiếu lương."
+]
+],
+[
+"h2",
+"Checklist theo dõi"
+],
+[
+"ol",
+[
+"Dòng lương cơ bản trên phiếu lương tháng 1/2027 đã lên sàn mới chưa; chưa thì hỏi công đoàn.",
+"CPI trọn năm 2026, công bố đầu tháng 1.",
+"Giá phòng, giá điện trong hợp đồng thuê trọ mỗi lần gia hạn.",
+"Đề nghị chủ trọ khai đủ số người ở để tính điện bậc thang.",
+"Ngày nhận lương, tách phần dư ra trước rồi mới tiêu."
+]
+],
+[
+"p",
+"Ngành nào nhiều công nhân hưởng lương sàn, xem thêm bài <a href=\"/f0/xuat-khau-det-may-2026-luong-cong-nhan.html\">lương công nhân dệt may</a>. Muốn tính phần dư sau tăng lương của nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: VietnamPlus 3/11/2026 (Nghị định 399/2026/NĐ-CP); VOV 16/7/2026; Luật sư Việt Nam 4/11/2026; SGGP 22/11/2026; Tuổi Trẻ 22/4/2026, 24/6/2026, 29/12/2022; VnEconomy 22/7/2026, 13/1/2025; Nhân Dân 3/12/2026, 12/6/2022; CAND 3/12/2026; Luật Việt Nam 1/2/2026; Dân trí 24/6/2026; Tiền Phong 5/2/2024; Báo Bắc Giang 26/3/2025; Thời báo Tài chính Việt Nam 17/6/2022. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-06"
 }
 ]
