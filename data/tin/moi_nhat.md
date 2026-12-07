@@ -63,15 +63,15 @@
 - **[4] Giá USD ngân hàng cao kỷ lục** – VnExpress Kinh doanh · Thu, 03 Dec 2026
   Nhiều ngân hàng sáng 3/12 tăng mạnh giá bán USD, có nơi lên 26.555 đồng, mức cao nhất từ trước đến nay.
   https://vnexpress.net/gia-usd-ngan-hang-cao-ky-luc-5151817.html
+- **[4] Tổng thống Zelensky muốn Ukraine được bảo vệ dưới 'ô hạt nhân' của Anh** – Tuổi Trẻ Thế giới · 12/7/2026 4:38:0
+  Nhà lãnh đạo Ukraine cho rằng những cam kết an ninh trên giấy không đủ sức ngăn chặn nguy cơ xung đột tái diễn.
+  https://tuoitre.vn/tong-thong-zelensky-muon-ukraine-duoc-bao-ve-duoi-o-hat-nhan-cua-anh-100261207161014894.htm
+- **[4] Trung Quốc yêu cầu Mỹ xử nghiêm vụ đầu bếp bị đánh chết trên tàu điện ngầm ở New York** – Tuổi Trẻ Thế giới · 12/7/2026 4:00:0
+  Vụ một đầu bếp người Trung Quốc bị đánh chết trên tàu điện ngầm gây phẫn nộ tại New York.
+  https://tuoitre.vn/trung-quoc-yeu-cau-my-xu-nghiem-vu-dau-bep-bi-danh-chet-tren-tau-dien-ngam-o-new-york-100261207145323576.htm
 - **[4] Truyền thông Trung Quốc nói tên lửa DF-17 có thể biến mạng lưới phòng thủ Mỹ - Nhật thành 'tro bụi'** – Tuổi Trẻ Thế giới · 12/7/2026 1:24:0
   Tên lửa DF-17 của Trung Quốc có thể đe dọa mạng lưới phòng thủ tên lửa Mỹ - Nhật Bản dọc theo chuỗi đảo thứ nhất.
   https://tuoitre.vn/truyen-thong-trung-quoc-noi-ten-lua-df-17-co-the-bien-mang-luoi-phong-thu-my-nhat-thanh-tro-bui-100261207114133991.htm
 - **[4] Thủ tướng Nhật Bản Takaichi: Tôi tự bỏ tiền túi mua mỹ phẩm, quần áo và trang điểm** – Tuổi Trẻ Thế giới · 12/7/2026 12:54:
   Thủ tướng Nhật Bản Takaichi Sanae lên tiếng giải thích sau khi xuất hiện ý kiến cho rằng bà thường xuyên dùng tiền từ tổ chức quản lý quỹ chính trị của mình để chi trả cho việc trang điểm, mỹ phẩm và quần áo.
   https://tuoitre.vn/thu-tuong-nhat-ban-takaichi-toi-tu-bo-tien-tui-mua-my-pham-quan-ao-va-trang-diem-10026120711551131.htm
-- **[4] Phía Mỹ nhắc nhở Tổng thống Zelensky lý do Ukraine vắng mặt tại G20** – Tuổi Trẻ Thế giới · 12/7/2026 9:40:0
-  Sau khi Tổng thống Zelensky công khai đặt câu hỏi về việc không được mời dự hội nghị thượng đỉnh G20 tại Mỹ, cố vấn của Tổng thống Donald Trump đã lên tiếng nhắc nhở nhà lãnh đạo Ukraine.
-  https://tuoitre.vn/phia-my-nhac-nho-tong-thong-zelensky-ly-do-ukraine-vang-mat-tai-g20-100261207081530605.htm
-- **[4] Bộ trưởng Chiến tranh Mỹ nêu lý do cần chi 1.500 tỉ USD cho ngân sách quốc phòng** – Tuổi Trẻ Thế giới · 12/6/2026 2:15:0
-  Bộ trưởng Chiến tranh kêu gọi Quốc hội phê duyệt khoản ngân sách quốc phòng 1.500 tỉ USD nhằm tăng năng lực của Mỹ.
-  https://tuoitre.vn/bo-truong-chien-tranh-my-neu-ly-do-can-chi-1500-ti-usd-cho-ngan-sach-quoc-phong-100261206123552495.htm
