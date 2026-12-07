@@ -45,9 +45,6 @@
 - **[4] Tiêm kích F-16 Mỹ rơi ở Hormuz, có khả năng bị Iran bắn hạ** – VnExpress Thế giới · Sat, 05 Dec 2026
   Tiêm kích F-16 Mỹ rơi xuống eo biển Hormuz khi làm nhiệm vụ tuần tra mà chưa rõ nguyên nhân, phi công được giải cứu thành công.
   https://vnexpress.net/tiem-kich-f-16-my-roi-o-hormuz-co-kha-nang-bi-iran-ban-ha-5152586.html
-- **[4] Hai lính Mỹ thiệt mạng trong 'tai nạn bi thảm' ở Trung Đông** – VnExpress Thế giới · Fri, 04 Dec 2026
-  Hai binh sĩ Mỹ đồn trú ở Jordan thiệt mạng trong "tai nạn xe", được cho là do phương tiện bị lật và không phải tình huống chiến đấu.
-  https://vnexpress.net/hai-linh-my-thiet-mang-trong-tai-nan-bi-tham-o-trung-dong-5152322.html
 - **[4] Chứng khoán Mỹ sắp có phiên đầu tiên giao dịch 23 giờ một ngày** – VnExpress Kinh doanh · Sun, 06 Dec 2026
   Từ ngày 6/12, Nasdaq và một số sở giao dịch lớn tại Mỹ sẽ kéo dài thời gian giao dịch từ 16 giờ lên 23 giờ mỗi ngày.
   https://vnexpress.net/chung-khoan-my-sap-co-phien-dau-tien-giao-dich-23-gio-mot-ngay-5152985.html
@@ -66,12 +63,15 @@
 - **[4] Giá USD ngân hàng cao kỷ lục** – VnExpress Kinh doanh · Thu, 03 Dec 2026
   Nhiều ngân hàng sáng 3/12 tăng mạnh giá bán USD, có nơi lên 26.555 đồng, mức cao nhất từ trước đến nay.
   https://vnexpress.net/gia-usd-ngan-hang-cao-ky-luc-5151817.html
-- **[4] Loạt ngân hàng huy động hàng tỷ USD vốn ngoại** – VnExpress Kinh doanh · Thu, 03 Dec 2026
-  Techcombank mới vay hợp vốn 1,45 tỷ USD, còn SHB phát hành trái phiếu bằng đôla Singapore, nối dài danh sách nhà băng tìm nguồn vốn quốc tế.
-  https://vnexpress.net/loat-ngan-hang-huy-dong-hang-ty-usd-von-ngoai-5151574.html
+- **[4] Truyền thông Trung Quốc nói tên lửa DF-17 có thể biến mạng lưới phòng thủ Mỹ - Nhật thành 'tro bụi'** – Tuổi Trẻ Thế giới · 12/7/2026 1:24:0
+  Tên lửa DF-17 của Trung Quốc có thể đe dọa mạng lưới phòng thủ tên lửa Mỹ - Nhật Bản dọc theo chuỗi đảo thứ nhất.
+  https://tuoitre.vn/truyen-thong-trung-quoc-noi-ten-lua-df-17-co-the-bien-mang-luoi-phong-thu-my-nhat-thanh-tro-bui-100261207114133991.htm
+- **[4] Thủ tướng Nhật Bản Takaichi: Tôi tự bỏ tiền túi mua mỹ phẩm, quần áo và trang điểm** – Tuổi Trẻ Thế giới · 12/7/2026 12:54:
+  Thủ tướng Nhật Bản Takaichi Sanae lên tiếng giải thích sau khi xuất hiện ý kiến cho rằng bà thường xuyên dùng tiền từ tổ chức quản lý quỹ chính trị của mình để chi trả cho việc trang điểm, mỹ phẩm và quần áo.
+  https://tuoitre.vn/thu-tuong-nhat-ban-takaichi-toi-tu-bo-tien-tui-mua-my-pham-quan-ao-va-trang-diem-10026120711551131.htm
+- **[4] Phía Mỹ nhắc nhở Tổng thống Zelensky lý do Ukraine vắng mặt tại G20** – Tuổi Trẻ Thế giới · 12/7/2026 9:40:0
+  Sau khi Tổng thống Zelensky công khai đặt câu hỏi về việc không được mời dự hội nghị thượng đỉnh G20 tại Mỹ, cố vấn của Tổng thống Donald Trump đã lên tiếng nhắc nhở nhà lãnh đạo Ukraine.
+  https://tuoitre.vn/phia-my-nhac-nho-tong-thong-zelensky-ly-do-ukraine-vang-mat-tai-g20-100261207081530605.htm
 - **[4] Bộ trưởng Chiến tranh Mỹ nêu lý do cần chi 1.500 tỉ USD cho ngân sách quốc phòng** – Tuổi Trẻ Thế giới · 12/6/2026 2:15:0
   Bộ trưởng Chiến tranh kêu gọi Quốc hội phê duyệt khoản ngân sách quốc phòng 1.500 tỉ USD nhằm tăng năng lực của Mỹ.
   https://tuoitre.vn/bo-truong-chien-tranh-my-neu-ly-do-can-chi-1500-ti-usd-cho-ngan-sach-quoc-phong-100261206123552495.htm
-- **[4] Nghi phạm Emylee Thai FBI áp giải về Mỹ đang bị tạm giam, chờ phiên điều trần** – Tuổi Trẻ Thế giới · 12/6/2026 7:19:0
-  Sau khi bị bắt và áp giải về Mỹ, nghi phạm Emylee Thai đang dự kiến có phiên điều trần để xem xét có tiếp tục bị tạm giam hay không.
-  https://tuoitre.vn/nghi-pham-emylee-thai-fbi-ap-giai-ve-my-dang-bi-tam-giam-cho-phien-dieu-tran-100261206070723339.htm
