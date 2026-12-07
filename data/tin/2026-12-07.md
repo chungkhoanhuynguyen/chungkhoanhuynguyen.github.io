@@ -24,6 +24,9 @@
 - **[5] Tin tức thế giới 6-12: Nga nêu 'yếu tố nước ngoài' trong drone Ukraine; Mỹ thử vũ khí trong không gian** – Tuổi Trẻ Thế giới · 12/6/2026 6:28:0
   'Bác sĩ khủng bố' Nidal Hasan ở Mỹ đã bị xử tử sáng nay; Nga và Ukraine tạm ngừng bắn quanh nhà máy điện hạt nhân Zaporizhzhia.
   https://tuoitre.vn/tin-tuc-the-gioi-6-12-nga-neu-yeu-to-nuoc-ngoai-trong-drone-ukraine-my-thu-vu-khi-trong-khong-gian-100261206051302911.htm
+- **[4] Doanh thu quốc phòng Trung Quốc hồi phục sau chiến dịch 'đả hổ'** – VnExpress Thế giới · Mon, 07 Dec 2026
+  Doanh thu các tập đoàn quốc phòng Trung Quốc phục hồi sau chiến dịch chống tham nhũng, cho thấy đà hiện đại hóa quân đội đang được đẩy mạnh.
+  https://vnexpress.net/doanh-thu-quoc-phong-trung-quoc-hoi-phuc-sau-chien-dich-da-ho-5153374.html
 - **[4] Mỹ xác nhận F-16 bị đồng đội 'nhắm sai mục tiêu' ở Hormuz** – VnExpress Thế giới · Mon, 07 Dec 2026
   Đánh giá sơ bộ của quân đội Mỹ cho thấy máy bay nước này đã nhắm sai mục tiêu, khiến tiêm kích F-16 rơi trên eo biển Hormuz.
   https://vnexpress.net/my-xac-nhan-f-16-bi-dong-doi-nham-sai-muc-tieu-o-hormuz-5153068.html
@@ -72,6 +75,3 @@
 - **[4] Truyền thông Trung Quốc nói tên lửa DF-17 có thể biến mạng lưới phòng thủ Mỹ - Nhật thành 'tro bụi'** – Tuổi Trẻ Thế giới · 12/7/2026 1:24:0
   Tên lửa DF-17 của Trung Quốc có thể đe dọa mạng lưới phòng thủ tên lửa Mỹ - Nhật Bản dọc theo chuỗi đảo thứ nhất.
   https://tuoitre.vn/truyen-thong-trung-quoc-noi-ten-lua-df-17-co-the-bien-mang-luoi-phong-thu-my-nhat-thanh-tro-bui-100261207114133991.htm
-- **[4] Thủ tướng Nhật Bản Takaichi: Tôi tự bỏ tiền túi mua mỹ phẩm, quần áo và trang điểm** – Tuổi Trẻ Thế giới · 12/7/2026 12:54:
-  Thủ tướng Nhật Bản Takaichi Sanae lên tiếng giải thích sau khi xuất hiện ý kiến cho rằng bà thường xuyên dùng tiền từ tổ chức quản lý quỹ chính trị của mình để chi trả cho việc trang điểm, mỹ phẩm và quần áo.
-  https://tuoitre.vn/thu-tuong-nhat-ban-takaichi-toi-tu-bo-tien-tui-mua-my-pham-quan-ao-va-trang-diem-10026120711551131.htm
