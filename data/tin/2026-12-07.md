@@ -3,24 +3,30 @@
 - **[6] Iran bắt xuồng không người lái 'Mỹ triển khai để cứu phi công F-16'** – VnExpress Thế giới · Sat, 05 Dec 2026
   Iran tuyên bố thu giữ xuồng không người lái Corsair mà Mỹ đã triển khai để giải cứu phi công của tiêm kích F-16 bị rơi gần Oman.
   https://vnexpress.net/iran-bat-xuong-khong-nguoi-lai-my-trien-khai-de-cuu-phi-cong-f-16-5152838.html
-- **[6] UAV Iran 'phá hủy radar Patriot của Mỹ' khi tập kích Bahrain** – VnExpress Thế giới · Fri, 04 Dec 2026
-  Các quan chức Mỹ tiết lộ cuộc tập kích của Iran nhằm vào Bahrain cách đây hai tuần đã phá hủy radar của tổ hợp phòng không Patriot.
-  https://vnexpress.net/uav-iran-pha-huy-radar-patriot-cua-my-khi-tap-kich-bahrain-5152301.html
+- **[6] Tin tức thế giới 7-12: Quân đội Ukraine tự tin trước Nga; Đảng Dân chủ Mỹ dùng lá bài ngân sách trong vụ Iran** – Tuổi Trẻ Thế giới · 12/7/2026 6:28:0
+  Quân đội Mỹ thừa nhận tiêm kích F-16 bị bắn nhầm; Ông Eisenkot thông báo thành lập được chính phủ mới ở Israel.
+  https://tuoitre.vn/tin-tuc-the-gioi-7-12-quan-doi-ukraine-tu-tin-truoc-nga-dang-dan-chu-my-dung-la-bai-ngan-sach-trong-vu-iran-100261207052007244.htm
 - **[6] Bộ trưởng Chiến tranh Mỹ muốn Nhật Bản tăng chi tiêu quốc phòng, báo Trung Quốc phản ứng** – Tuổi Trẻ Thế giới · 12/6/2026 9:43:0
   Bộ trưởng Chiến tranh Mỹ Pete Hegseth vừa nói rằng Nhật Bản cần tăng chi tiêu quốc phòng trước tình hình an ninh đầy thách thức xung quanh nước này.
   https://tuoitre.vn/bo-truong-chien-tranh-my-muon-nhat-ban-tang-chi-tieu-quoc-phong-bao-trung-quoc-phan-ung-100261206205224347.htm
 - **[6] Ngoại trưởng Iran tuyên bố chiến tranh với Mỹ khiến nước này mạnh hơn** – Tuổi Trẻ Thế giới · 12/6/2026 11:34:
   Ngoại trưởng Iran Abbas Araghchi khẳng định cuộc xung đột với Mỹ đã khiến nước này mạnh mẽ hơn.
   https://tuoitre.vn/ngoai-truong-iran-tuyen-bo-chien-tranh-voi-my-khien-nuoc-nay-manh-hon-100261206111808206.htm
-- **[5] Ông Phạm Nhật Vượng đã rót 1,9 tỷ USD vào VinFast sau hai năm** – VnExpress Kinh doanh · Wed, 02 Dec 2026
-  Từ tháng 11/2024 đến ngày 30/9, tỷ phú Phạm Nhật Vượng đã rót 47.500 tỷ đồng, tương đương 1,9 tỷ USD theo tỷ giá trong năm 2024, vào VinFast.
-  https://vnexpress.net/ong-pham-nhat-vuong-da-rot-1-9-ty-usd-vao-vinfast-sau-hai-nam-5151641.html
+- **[6] Giá vàng hôm nay 7-12: Vàng vượt 3.800 USD/ounce trước giờ Fed quyết định lãi suất** – Tuổi Trẻ Kinh doanh · 12/7/2026 7:59:0
+  Giá vàng thế giới tăng hơn 61 USD/ounce ngay đầu tuần, nâng mức phục hồi từ đáy tuần trước lên khoảng 7%. Trong nước, giá vàng miếng SJC đang ở mốc 138 triệu đồng/lượng.
+  https://tuoitre.vn/gia-vang-hom-nay-7-12-vang-vuot-3800-usd-ounce-truoc-gio-fed-quyet-dinh-lai-suat-100261207073136923.htm
+- **[6] Chứng khoán tuần mới: Fed sắp quyết định lãi suất, VN-Index sẽ đi về đâu?** – Tuổi Trẻ Kinh doanh · 12/7/2026 7:48:0
+  Vừa chấm dứt hai tuần giảm điểm liên tiếp, thị trường chứng khoán bước vào tuần giao dịch mới với tâm điểm là quyết định lãi suất cuối cùng trong năm của Fed, trong khi dòng tiền trong nước vẫn còn thận trọng.
+  https://tuoitre.vn/chung-khoan-tuan-moi-fed-sap-quyet-dinh-lai-suat-vn-index-se-di-ve-dau-100261207071016815.htm
 - **[5] Xôn xao chuyện CEO Nvidia từng có quyền tiếp cận bí mật hạt nhân Mỹ** – Tuổi Trẻ Thế giới · 12/6/2026 5:46:0
   CEO Nvidia Jensen Huang từng được cấp quyền an ninh cấp Q, cho phép tiếp cận bí mật hạt nhân Mỹ, nhưng lời khai của ông trước Quốc hội về quyền này gây nhiều tranh cãi.
   https://tuoitre.vn/xon-xao-chuyen-ceo-nvidia-tung-co-quyen-tiep-can-bi-mat-hat-nhan-my-100261206171336046.htm
 - **[5] Tin tức thế giới 6-12: Nga nêu 'yếu tố nước ngoài' trong drone Ukraine; Mỹ thử vũ khí trong không gian** – Tuổi Trẻ Thế giới · 12/6/2026 6:28:0
   'Bác sĩ khủng bố' Nidal Hasan ở Mỹ đã bị xử tử sáng nay; Nga và Ukraine tạm ngừng bắn quanh nhà máy điện hạt nhân Zaporizhzhia.
   https://tuoitre.vn/tin-tuc-the-gioi-6-12-nga-neu-yeu-to-nuoc-ngoai-trong-drone-ukraine-my-thu-vu-khi-trong-khong-gian-100261206051302911.htm
+- **[4] Mỹ xác nhận F-16 bị đồng đội 'nhắm sai mục tiêu' ở Hormuz** – VnExpress Thế giới · Mon, 07 Dec 2026
+  Đánh giá sơ bộ của quân đội Mỹ cho thấy máy bay nước này đã nhắm sai mục tiêu, khiến tiêm kích F-16 rơi trên eo biển Hormuz.
+  https://vnexpress.net/my-xac-nhan-f-16-bi-dong-doi-nham-sai-muc-tieu-o-hormuz-5153068.html
 - **[4] F-16 Mỹ có thể bị đồng đội bắn hạ vì tưởng là tên lửa Iran** – VnExpress Thế giới · Sun, 06 Dec 2026
   Truyền thông Mỹ đưa tin phi công F-16 của nước này bắn rơi tiêm kích đồng đội trên eo biển Hormuz vì tưởng nhầm đây là tên lửa Iran.
   https://vnexpress.net/f-16-my-co-the-bi-dong-doi-ban-ha-vi-tuong-la-ten-lua-iran-5152937.html
@@ -69,9 +75,3 @@
 - **[4] Nghi phạm Emylee Thai FBI áp giải về Mỹ đang bị tạm giam, chờ phiên điều trần** – Tuổi Trẻ Thế giới · 12/6/2026 7:19:0
   Sau khi bị bắt và áp giải về Mỹ, nghi phạm Emylee Thai đang dự kiến có phiên điều trần để xem xét có tiếp tục bị tạm giam hay không.
   https://tuoitre.vn/nghi-pham-emylee-thai-fbi-ap-giai-ve-my-dang-bi-tam-giam-cho-phien-dieu-tran-100261206070723339.htm
-- **[4] Tổng thư ký Liên hợp quốc đề xuất Mỹ chấp nhận quyền làm giàu uranium của Iran** – Tuổi Trẻ Thế giới · 12/6/2026 6:22:0
-  Theo báo The Guardian, ngày 5-12, Tổng thư ký Liên hợp quốc sắp mãn nhiệm Antonio Guterres cho rằng cuộc xung đột giữa Mỹ - Iran có thể được giải quyết nếu Tehran mở lại eo biển Hormuz, đổi lại Washington chấp nhận việc 
-  https://tuoitre.vn/tong-thu-ky-lien-hop-quoc-de-xuat-my-chap-nhan-quyen-lam-giau-uranium-cua-iran-100261206043005093.htm
-- **[4] Báo Trung Quốc bình luận cuộc điều trần của CEO Nvidia: 'Nghị sĩ Mỹ hỏi những câu vô lý'** – Tuổi Trẻ Thế giới · 12/6/2026 6:08:0
-  Sau phiên điều trần của Giám đốc điều hành (CEO) Tập đoàn Nvidia Jensen Huang, Thời báo Hoàn Cầu cho rằng "bất kể Mỹ làm gì đi nữa, nước này cũng không thể ngăn cản sự phát triển công nghệ của Trung Quốc".
-  https://tuoitre.vn/bao-trung-quoc-binh-luan-cuoc-dieu-tran-cua-ceo-nvidia-nghi-si-my-hoi-nhung-cau-vo-ly-100261205224541272.htm
