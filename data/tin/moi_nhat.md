@@ -9,6 +9,9 @@
 - **[6] Tin tức thế giới 8-12: Chính phủ Mỹ bên bờ vực đóng cửa; Ông Zelensky thúc Mỹ ngả hẳn về Ukraine** – Tuổi Trẻ Thế giới · 12/8/2026 6:39:0
   Phó Tổng thống Mỹ: Hiện đang không có tác chiến quy mô lớn với Iran; Phi vụ sáp nhập Tesla và SpaceX sụp đổ.
   https://tuoitre.vn/tin-tuc-the-gioi-8-12-chinh-phu-my-ben-bo-vuc-dong-cua-ong-zelensky-thuc-my-nga-han-ve-ukraine-100261208063031183.htm
+- **[5] Thẩm phán Mỹ bị chỉ trích vì an ủi nghi phạm giết đầu bếp người Trung Quốc** – Tuổi Trẻ Thế giới · 12/8/2026 6:53:0
+  Hơn 34.000 người yêu cầu thay thẩm phán thụ lý vụ đầu bếp Trung Quốc bị ba thiếu niên đánh chết ở Brooklyn.
+  https://tuoitre.vn/tham-phan-my-bi-chi-trich-vi-an-ui-nghi-pham-giet-dau-bep-nguoi-trung-quoc-100261208181731182.htm
 - **[5] Rộ tin Lầu Năm Góc đã soạn sẵn lệnh ngừng viện trợ Ukraine, rút quân Mỹ khỏi châu Âu** – Tuổi Trẻ Thế giới · 12/8/2026 12:36:
   Bộ trưởng Chiến tranh Mỹ Pete Hegseth được cho là đã soạn sẵn lệnh ngừng viện trợ cho Ukraine và rút binh sĩ khỏi châu Âu nếu chính phủ liên bang thực sự đóng cửa.
   https://tuoitre.vn/ro-tin-lau-nam-goc-da-soan-san-lenh-ngung-vien-tro-ukraine-rut-quan-my-khoi-chau-au-100261208120836824.htm
@@ -42,6 +45,9 @@
 - **[4] Giá USD ngân hàng biến động mạnh** – VnExpress Kinh doanh · Fri, 04 Dec 2026
   Mỗi USD giao dịch trên kênh ngân hàng đảo chiều giảm mạnh tới 200 đồng, sau khi tăng vọt và lập đỉnh vào hôm qua.
   https://vnexpress.net/gia-usd-ngan-hang-bien-dong-manh-5152350.html
+- **[4] Phe Dân chủ Mỹ tung loạt mục tiêu 100 ngày đầu tại Quốc hội, quyết chấm dứt xung đột Iran** – Tuổi Trẻ Thế giới · 12/8/2026 5:28:0
+  Đảng Dân chủ sẽ khởi động Quốc hội Mỹ khóa mới bằng hàng loạt dự luật nhằm giảm chi phí sinh hoạt và chống tham nhũng.
+  https://tuoitre.vn/phe-dan-chu-my-tung-loat-muc-tieu-100-ngay-dau-tai-quoc-hoi-quyet-cham-dut-xung-dot-iran-100261208132204498.htm
 - **[4] Bộ trưởng Mỹ: Iran sẽ mất toàn bộ nguồn thu dầu mỏ vào cuối tháng 12** – Tuổi Trẻ Thế giới · 12/8/2026 2:59:0
   Ngày 7-12, Bộ trưởng Tài chính Mỹ Scott Bessent tuyên bố Iran sẽ mất toàn bộ nguồn thu từ dầu mỏ vào cuối tháng này.
   https://tuoitre.vn/bo-truong-my-iran-se-mat-toan-bo-nguon-thu-dau-mo-vao-cuoi-thang-12-100261208120116936.htm
@@ -63,12 +69,6 @@
 - **[4] Ukraine thiếu tài xế xe buýt ở các thành phố tiền tuyến, tính điều binh sĩ thay thế** – Tuổi Trẻ Thế giới · 12/7/2026 5:24:0
   Ukraine dự kiến huy động hàng trăm quân nhân làm tài xế xe buýt tại các thành phố gần tiền tuyến và biên giới.
   https://tuoitre.vn/ukraine-thieu-tai-xe-xe-buyt-o-cac-thanh-pho-tien-tuyen-tinh-dieu-binh-si-thay-the-100261207163337585.htm
-- **[4] Tổng thống Zelensky muốn Ukraine được bảo vệ dưới 'ô hạt nhân' của Anh** – Tuổi Trẻ Thế giới · 12/7/2026 4:38:0
-  Nhà lãnh đạo Ukraine cho rằng những cam kết an ninh trên giấy không đủ sức ngăn chặn nguy cơ xung đột tái diễn.
-  https://tuoitre.vn/tong-thong-zelensky-muon-ukraine-duoc-bao-ve-duoi-o-hat-nhan-cua-anh-100261207161014894.htm
-- **[4] Trung Quốc yêu cầu Mỹ xử nghiêm vụ đầu bếp bị đánh chết trên tàu điện ngầm ở New York** – Tuổi Trẻ Thế giới · 12/7/2026 4:00:0
-  Vụ một đầu bếp người Trung Quốc bị đánh chết trên tàu điện ngầm gây phẫn nộ tại New York.
-  https://tuoitre.vn/trung-quoc-yeu-cau-my-xu-nghiem-vu-dau-bep-bi-danh-chet-tren-tau-dien-ngam-o-new-york-100261207145323576.htm
 - **[4] Tư lệnh Mỹ muốn biết Nhà Trắng nghĩ thế nào là 'chiến thắng' Iran** – Thanh Niên Thế giới · Tue, 08 Dec 26 1
   Giới thạo tin cho hay Chỉ huy Bộ Tư lệnh trung tâm Mỹ (CENTCOM) Brad Cooper muốn biết Nhà Trắng nghĩ thế nào là chiến thắng trước Iran, trong khi CENTCOM chỉ cho biết đang duy trì tư thế sẵn sàng.
   https://thanhnien.vn/tu-lenh-my-muon-biet-nha-trang-nghi-the-nao-la-chien-thang-iran-185261208113226149.htm
