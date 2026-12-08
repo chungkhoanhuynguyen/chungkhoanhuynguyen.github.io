@@ -45,6 +45,9 @@
 - **[4] Giá USD ngân hàng biến động mạnh** – VnExpress Kinh doanh · Fri, 04 Dec 2026
   Mỗi USD giao dịch trên kênh ngân hàng đảo chiều giảm mạnh tới 200 đồng, sau khi tăng vọt và lập đỉnh vào hôm qua.
   https://vnexpress.net/gia-usd-ngan-hang-bien-dong-manh-5152350.html
+- **[4] Tư lệnh Mỹ đau đầu tìm lời giải: Thế nào mới là ‘chiến thắng’ Iran?** – Tuổi Trẻ Thế giới · 12/8/2026 7:22:0
+  Tư lệnh CENTCOM Brad Cooper được cho là đang tìm cách xác định thế nào mới được coi là “chiến thắng” ở Iran và Mỹ cần làm gì để đạt được mục tiêu đó.
+  https://tuoitre.vn/tu-lenh-my-dau-dau-tim-loi-giai-the-nao-moi-la-chien-thang-iran-100261208191007883.htm
 - **[4] Phe Dân chủ Mỹ tung loạt mục tiêu 100 ngày đầu tại Quốc hội, quyết chấm dứt xung đột Iran** – Tuổi Trẻ Thế giới · 12/8/2026 5:28:0
   Đảng Dân chủ sẽ khởi động Quốc hội Mỹ khóa mới bằng hàng loạt dự luật nhằm giảm chi phí sinh hoạt và chống tham nhũng.
   https://tuoitre.vn/phe-dan-chu-my-tung-loat-muc-tieu-100-ngay-dau-tai-quoc-hoi-quyet-cham-dut-xung-dot-iran-100261208132204498.htm
@@ -72,6 +75,3 @@
 - **[4] Tư lệnh Mỹ muốn biết Nhà Trắng nghĩ thế nào là 'chiến thắng' Iran** – Thanh Niên Thế giới · Tue, 08 Dec 26 1
   Giới thạo tin cho hay Chỉ huy Bộ Tư lệnh trung tâm Mỹ (CENTCOM) Brad Cooper muốn biết Nhà Trắng nghĩ thế nào là chiến thắng trước Iran, trong khi CENTCOM chỉ cho biết đang duy trì tư thế sẵn sàng.
   https://thanhnien.vn/tu-lenh-my-muon-biet-nha-trang-nghi-the-nao-la-chien-thang-iran-185261208113226149.htm
-- **[4] Mỹ tính siết việc dùng AI nghiên cứu mật mã ?** – Thanh Niên Thế giới · Tue, 08 Dec 26 0
-  Việc các mô hình trí tuệ nhân tạo (AI) gần đây giúp tìm ra điểm yếu trong một số hệ thống mật mã nền tảng của nền kinh tế số đã làm dấy lên lo ngại về an ninh mạng, thúc đẩy các nhà quản lý Mỹ vào cuộc.
-  https://thanhnien.vn/my-tinh-siet-viec-dung-ai-nghien-cuu-mat-ma-185261207210234174.htm
