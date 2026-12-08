@@ -33,9 +33,6 @@
 - **[4] F-16 Mỹ có thể bị đồng đội bắn hạ vì tưởng là tên lửa Iran** – VnExpress Thế giới · Sun, 06 Dec 2026
   Truyền thông Mỹ đưa tin phi công F-16 của nước này bắn rơi tiêm kích đồng đội trên eo biển Hormuz vì tưởng nhầm đây là tên lửa Iran.
   https://vnexpress.net/f-16-my-co-the-bi-dong-doi-ban-ha-vi-tuong-la-ten-lua-iran-5152937.html
-- **[4] Mỹ xử bắn cựu thiếu tá thảm sát 13 người** – VnExpress Thế giới · Sun, 06 Dec 2026
-  Quân đội Mỹ thi hành vụ xử bắn Hasan tại căn cứ Fort Hood, nơi cựu thiếu tá này đã sát hại 13 người trong vụ xả súng năm 2009.
-  https://vnexpress.net/my-xu-ban-cuu-thieu-ta-tham-sat-13-nguoi-5152859.html
 - **[4] Chứng khoán Mỹ sắp có phiên đầu tiên giao dịch 23 giờ một ngày** – VnExpress Kinh doanh · Sun, 06 Dec 2026
   Từ ngày 6/12, Nasdaq và một số sở giao dịch lớn tại Mỹ sẽ kéo dài thời gian giao dịch từ 16 giờ lên 23 giờ mỗi ngày.
   https://vnexpress.net/chung-khoan-my-sap-co-phien-dau-tien-giao-dich-23-gio-mot-ngay-5152985.html
@@ -45,9 +42,9 @@
 - **[4] Giá USD ngân hàng biến động mạnh** – VnExpress Kinh doanh · Fri, 04 Dec 2026
   Mỗi USD giao dịch trên kênh ngân hàng đảo chiều giảm mạnh tới 200 đồng, sau khi tăng vọt và lập đỉnh vào hôm qua.
   https://vnexpress.net/gia-usd-ngan-hang-bien-dong-manh-5152350.html
-- **[4] Giá vàng thế giới lên cao nhất hai tuần** – VnExpress Kinh doanh · Fri, 04 Dec 2026
-  Giá vàng lần đầu quay lại mốc 3.700 USD kể từ giữa tháng 11, một phần do tiền số toàn cầu bị bán tháo
-  https://vnexpress.net/gia-vang-the-gioi-len-cao-nhat-hai-tuan-5152151.html
+- **[4] Bộ trưởng Mỹ: Iran sẽ mất toàn bộ nguồn thu dầu mỏ vào cuối tháng 12** – Tuổi Trẻ Thế giới · 12/8/2026 2:59:0
+  Ngày 7-12, Bộ trưởng Tài chính Mỹ Scott Bessent tuyên bố Iran sẽ mất toàn bộ nguồn thu từ dầu mỏ vào cuối tháng này.
+  https://tuoitre.vn/bo-truong-my-iran-se-mat-toan-bo-nguon-thu-dau-mo-vao-cuoi-thang-12-100261208120116936.htm
 - **[4] Ba thiếu niên trong vụ đầu bếp Trung Quốc bị hành hung tử vong ở New York bị xử lý ra sao?** – Tuổi Trẻ Thế giới · 12/8/2026 12:38:
   Ba thiếu niên bị cáo buộc hành hung khiến một đầu bếp người Trung Quốc tử vong ở New York. Nghi phạm nhỏ nhất mới 12 tuổi.
   https://tuoitre.vn/ba-thieu-nien-trong-vu-dau-bep-trung-quoc-bi-hanh-hung-tu-vong-o-new-york-bi-xu-ly-ra-sao-10026120812064085.htm
@@ -72,6 +69,9 @@
 - **[4] Trung Quốc yêu cầu Mỹ xử nghiêm vụ đầu bếp bị đánh chết trên tàu điện ngầm ở New York** – Tuổi Trẻ Thế giới · 12/7/2026 4:00:0
   Vụ một đầu bếp người Trung Quốc bị đánh chết trên tàu điện ngầm gây phẫn nộ tại New York.
   https://tuoitre.vn/trung-quoc-yeu-cau-my-xu-nghiem-vu-dau-bep-bi-danh-chet-tren-tau-dien-ngam-o-new-york-100261207145323576.htm
-- **[4] Truyền thông Trung Quốc nói tên lửa DF-17 có thể biến mạng lưới phòng thủ Mỹ - Nhật thành 'tro bụi'** – Tuổi Trẻ Thế giới · 12/7/2026 1:24:0
-  Tên lửa DF-17 của Trung Quốc có thể đe dọa mạng lưới phòng thủ tên lửa Mỹ - Nhật Bản dọc theo chuỗi đảo thứ nhất.
-  https://tuoitre.vn/truyen-thong-trung-quoc-noi-ten-lua-df-17-co-the-bien-mang-luoi-phong-thu-my-nhat-thanh-tro-bui-100261207114133991.htm
+- **[4] Tư lệnh Mỹ muốn biết Nhà Trắng nghĩ thế nào là 'chiến thắng' Iran** – Thanh Niên Thế giới · Tue, 08 Dec 26 1
+  Giới thạo tin cho hay Chỉ huy Bộ Tư lệnh trung tâm Mỹ (CENTCOM) Brad Cooper muốn biết Nhà Trắng nghĩ thế nào là chiến thắng trước Iran, trong khi CENTCOM chỉ cho biết đang duy trì tư thế sẵn sàng.
+  https://thanhnien.vn/tu-lenh-my-muon-biet-nha-trang-nghi-the-nao-la-chien-thang-iran-185261208113226149.htm
+- **[4] Mỹ tính siết việc dùng AI nghiên cứu mật mã ?** – Thanh Niên Thế giới · Tue, 08 Dec 26 0
+  Việc các mô hình trí tuệ nhân tạo (AI) gần đây giúp tìm ra điểm yếu trong một số hệ thống mật mã nền tảng của nền kinh tế số đã làm dấy lên lo ngại về an ninh mạng, thúc đẩy các nhà quản lý Mỹ vào cuộc.
+  https://thanhnien.vn/my-tinh-siet-viec-dung-ai-nghien-cuu-mat-ma-185261207210234174.htm
