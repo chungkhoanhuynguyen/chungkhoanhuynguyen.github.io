@@ -1,5 +1,8 @@
 # Tin nóng 2026-12-09 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
+- **[6] Mỹ truy tố nhóm doanh nhân với cáo buộc tuồn chip AI sang Trung Quốc** – VnExpress Thế giới · Wed, 09 Dec 2026
+  Giới chức Mỹ cáo buộc một CEO Trung Quốc thông đồng với các doanh nhân khác chuyển máy chủ chứa chip AI của Nvidia tới nước này.
+  https://vnexpress.net/my-truy-to-nhom-doanh-nhan-voi-cao-buoc-tuon-chip-ai-sang-trung-quoc-5153944.html
 - **[6] Trung Quốc kêu gọi Mỹ trừng phạt hung thủ sát hại đầu bếp gốc Á** – VnExpress Thế giới · Mon, 07 Dec 2026
   Bộ Ngoại giao Trung Quốc kêu gọi Mỹ trừng phạt những người gây ra cái chết của đầu bếp Jacky Liang, đồng thời ngăn hành vi bạo lực mang tính phân biệt chủng tộc.
   https://vnexpress.net/trung-quoc-keu-goi-my-trung-phat-hung-thu-sat-hai-dau-bep-goc-a-5153443.html
@@ -9,6 +12,9 @@
 - **[6] Tin tức thế giới 8-12: Chính phủ Mỹ bên bờ vực đóng cửa; Ông Zelensky thúc Mỹ ngả hẳn về Ukraine** – Tuổi Trẻ Thế giới · 12/8/2026 6:39:0
   Phó Tổng thống Mỹ: Hiện đang không có tác chiến quy mô lớn với Iran; Phi vụ sáp nhập Tesla và SpaceX sụp đổ.
   https://tuoitre.vn/tin-tuc-the-gioi-8-12-chinh-phu-my-ben-bo-vuc-dong-cua-ong-zelensky-thuc-my-nga-han-ve-ukraine-100261208063031183.htm
+- **[6] Ẩn họa chiến tranh hạt nhân từ mô hình AI** – Thanh Niên Thế giới · Wed, 09 Dec 26 0
+  Các mô hình trí tuệ nhân tạo (AI) hỗ trợ ra quyết định trong chiến tranh ẩn chứa nguy cơ đưa ra tham vấn có thể khiến tình hình leo thang theo chiều hướng tiêu cực, thậm chí thúc đẩy sử dụng vũ khí hạt nhân.
+  https://thanhnien.vn/an-hoa-chien-tranh-hat-nhan-tu-mo-hinh-ai-185261208210147531.htm
 - **[5] Thẩm phán Mỹ bị chỉ trích vì an ủi nghi phạm giết đầu bếp người Trung Quốc** – Tuổi Trẻ Thế giới · 12/8/2026 6:53:0
   Hơn 34.000 người yêu cầu thay thẩm phán thụ lý vụ đầu bếp Trung Quốc bị ba thiếu niên đánh chết ở Brooklyn.
   https://tuoitre.vn/tham-phan-my-bi-chi-trich-vi-an-ui-nghi-pham-giet-dau-bep-nguoi-trung-quoc-100261208181731182.htm
@@ -69,9 +75,3 @@
 - **[4] Tư lệnh Mỹ muốn biết Nhà Trắng nghĩ thế nào là 'chiến thắng' Iran** – Thanh Niên Thế giới · Tue, 08 Dec 26 1
   Giới thạo tin cho hay Chỉ huy Bộ Tư lệnh trung tâm Mỹ (CENTCOM) Brad Cooper muốn biết Nhà Trắng nghĩ thế nào là chiến thắng trước Iran, trong khi CENTCOM chỉ cho biết đang duy trì tư thế sẵn sàng.
   https://thanhnien.vn/tu-lenh-my-muon-biet-nha-trang-nghi-the-nao-la-chien-thang-iran-185261208113226149.htm
-- **[4] Mỹ tính siết việc dùng AI nghiên cứu mật mã ?** – Thanh Niên Thế giới · Tue, 08 Dec 26 0
-  Việc các mô hình trí tuệ nhân tạo (AI) gần đây giúp tìm ra điểm yếu trong một số hệ thống mật mã nền tảng của nền kinh tế số đã làm dấy lên lo ngại về an ninh mạng, thúc đẩy các nhà quản lý Mỹ vào cuộc.
-  https://thanhnien.vn/my-tinh-siet-viec-dung-ai-nghien-cuu-mat-ma-185261207210234174.htm
-- **[4] Mỹ đổi thuật ngữ quân sự 'bắn nhầm đồng đội' sau vụ tiêm kích F-16 rơi** – Thanh Niên Thế giới · Mon, 07 Dec 26 1
-  Bộ Chiến tranh Mỹ sẽ thay thuật ngữ 'bắn nhầm đồng đội' bằng 'nhắm mục tiêu sai' khi đề cập các vụ tấn công nhầm, sau sự cố khiến một máy bay chiến đấu F-16 rơi gần eo biển Hormuz, theo trang tin Mediaite ngày 7.12.
-  https://thanhnien.vn/my-doi-thuat-ngu-quan-su-ban-nham-dong-doi-sau-vu-tiem-kich-f-16-roi-185261207113929357.htm
