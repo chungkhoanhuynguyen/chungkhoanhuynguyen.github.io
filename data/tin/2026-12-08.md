@@ -9,21 +9,24 @@
 - **[6] Loạt ngân hàng hạ chỉ tiêu lợi nhuận vì giảm lãi suất** – VnExpress Kinh doanh · Tue, 08 Dec 2026
   VietABank, Vietbank và SeABank hạ mục tiêu lợi nhuận năm nay từ vài trăm đến nghìn tỷ đồng sau gần hai tháng giảm lãi suất theo chỉ đạo của Ngân hàng Nhà nước.
   https://vnexpress.net/loat-ngan-hang-ha-chi-tieu-loi-nhuan-vi-giam-lai-suat-5153492.html
+- **[6] Tin tức thế giới 8-12: Chính phủ Mỹ bên bờ vực đóng cửa; Ông Zelensky thúc Mỹ ngả hẳn về Ukraine** – Tuổi Trẻ Thế giới · 12/8/2026 6:39:0
+  Phó Tổng thống Mỹ: Hiện đang không có tác chiến quy mô lớn với Iran; Phi vụ sáp nhập Tesla và SpaceX sụp đổ.
+  https://tuoitre.vn/tin-tuc-the-gioi-8-12-chinh-phu-my-ben-bo-vuc-dong-cua-ong-zelensky-thuc-my-nga-han-ve-ukraine-100261208063031183.htm
 - **[6] Tin tức thế giới 7-12: Quân đội Ukraine tự tin trước Nga; Đảng Dân chủ Mỹ dùng lá bài ngân sách trong vụ Iran** – Tuổi Trẻ Thế giới · 12/7/2026 6:28:0
   Quân đội Mỹ thừa nhận tiêm kích F-16 bị bắn nhầm; Ông Eisenkot thông báo thành lập được chính phủ mới ở Israel.
   https://tuoitre.vn/tin-tuc-the-gioi-7-12-quan-doi-ukraine-tu-tin-truoc-nga-dang-dan-chu-my-dung-la-bai-ngan-sach-trong-vu-iran-100261207052007244.htm
 - **[6] Bộ trưởng Chiến tranh Mỹ muốn Nhật Bản tăng chi tiêu quốc phòng, báo Trung Quốc phản ứng** – Tuổi Trẻ Thế giới · 12/6/2026 9:43:0
   Bộ trưởng Chiến tranh Mỹ Pete Hegseth vừa nói rằng Nhật Bản cần tăng chi tiêu quốc phòng trước tình hình an ninh đầy thách thức xung quanh nước này.
   https://tuoitre.vn/bo-truong-chien-tranh-my-muon-nhat-ban-tang-chi-tieu-quoc-phong-bao-trung-quoc-phan-ung-100261206205224347.htm
-- **[6] Giá vàng hôm nay 7-12: Vàng vượt 3.800 USD/ounce trước giờ Fed quyết định lãi suất** – Tuổi Trẻ Kinh doanh · 12/7/2026 7:59:0
-  Giá vàng thế giới tăng hơn 61 USD/ounce ngay đầu tuần, nâng mức phục hồi từ đáy tuần trước lên khoảng 7%. Trong nước, giá vàng miếng SJC đang ở mốc 138 triệu đồng/lượng.
-  https://tuoitre.vn/gia-vang-hom-nay-7-12-vang-vuot-3800-usd-ounce-truoc-gio-fed-quyet-dinh-lai-suat-100261207073136923.htm
-- **[6] Chứng khoán tuần mới: Fed sắp quyết định lãi suất, VN-Index sẽ đi về đâu?** – Tuổi Trẻ Kinh doanh · 12/7/2026 7:48:0
-  Vừa chấm dứt hai tuần giảm điểm liên tiếp, thị trường chứng khoán bước vào tuần giao dịch mới với tâm điểm là quyết định lãi suất cuối cùng trong năm của Fed, trong khi dòng tiền trong nước vẫn còn thận trọng.
-  https://tuoitre.vn/chung-khoan-tuan-moi-fed-sap-quyet-dinh-lai-suat-vn-index-se-di-ve-dau-100261207071016815.htm
 - **[5] Xôn xao chuyện CEO Nvidia từng có quyền tiếp cận bí mật hạt nhân Mỹ** – Tuổi Trẻ Thế giới · 12/6/2026 5:46:0
   CEO Nvidia Jensen Huang từng được cấp quyền an ninh cấp Q, cho phép tiếp cận bí mật hạt nhân Mỹ, nhưng lời khai của ông trước Quốc hội về quyền này gây nhiều tranh cãi.
   https://tuoitre.vn/xon-xao-chuyen-ceo-nvidia-tung-co-quyen-tiep-can-bi-mat-hat-nhan-my-100261206171336046.htm
+- **[5] Ông Trump duyệt cấp visa cho gia đình đầu bếp Trung Quốc bị đánh chết ở Mỹ** – Thanh Niên Thế giới · Tue, 08 Dec 26 0
+  Tổng thống Mỹ Donald Trump đã đồng ý cấp thị thực cho gia đình ông Lương Kiệt Tài (Liang Jie Cai), đầu bếp nhập cư người Trung Quốc qua đời sau vụ hành hung tại ga tàu điện ngầm ở thành phố New York.
+  https://thanhnien.vn/ong-trump-duyet-cap-visa-cho-gia-dinh-dau-bep-trung-quoc-bi-danh-chet-o-my-185261208084753238.htm
+- **[5] Ông Trump dọa rút quân từ nhiều nước nếu chính phủ Mỹ thiếu ngân sách, đóng cửa** – Thanh Niên Thế giới · Tue, 08 Dec 26 0
+  Tổng thống Mỹ Donald Trump cảnh báo sẽ rút binh sĩ tại nhiều châu lục và cắt giảm thêm viện trợ cho Ukraine nếu chính phủ Mỹ không tránh được tình trạng đóng cửa.
+  https://thanhnien.vn/ong-trump-doa-rut-quan-tu-nhieu-nuoc-neu-chinh-phu-my-thieu-ngan-sach-dong-cua-185261208071603799.htm
 - **[4] Doanh thu quốc phòng Trung Quốc hồi phục sau chiến dịch 'đả hổ'** – VnExpress Thế giới · Mon, 07 Dec 2026
   Doanh thu các tập đoàn quốc phòng Trung Quốc phục hồi sau chiến dịch chống tham nhũng, cho thấy đà hiện đại hóa quân đội đang được đẩy mạnh.
   https://vnexpress.net/doanh-thu-quoc-phong-trung-quoc-hoi-phuc-sau-chien-dich-da-ho-5153374.html
@@ -42,9 +45,6 @@
 - **[4] Đầu bếp gốc Á qua đời sau khi bị nhóm thiếu niên hành hung** – VnExpress Thế giới · Sat, 05 Dec 2026
   Jie Cai Liang, đầu bếp nhập cư người Trung Quốc, tử vong sau khi bị các thiếu niên đấm đá liên tục vào đầu gây vỡ xương sọ, xuất huyết não.
   https://vnexpress.net/dau-bep-goc-a-qua-doi-sau-khi-bi-nhom-thieu-nien-hanh-hung-5152699.html
-- **[4] Những lô dầu Iran vượt qua hàng rào phong tỏa của Mỹ** – VnExpress Thế giới · Sat, 05 Dec 2026
-  Iran đang dùng nhiều cách đưa dầu và nhiên liệu vượt qua vòng phong tỏa hải quân của Mỹ, tạo nguồn thu đủ giúp họ duy trì năng lực chiến đấu.
-  https://vnexpress.net/nhung-lo-dau-iran-vuot-qua-hang-rao-phong-toa-cua-my-5151351.html
 - **[4] Chứng khoán Mỹ sắp có phiên đầu tiên giao dịch 23 giờ một ngày** – VnExpress Kinh doanh · Sun, 06 Dec 2026
   Từ ngày 6/12, Nasdaq và một số sở giao dịch lớn tại Mỹ sẽ kéo dài thời gian giao dịch từ 16 giờ lên 23 giờ mỗi ngày.
   https://vnexpress.net/chung-khoan-my-sap-co-phien-dau-tien-giao-dich-23-gio-mot-ngay-5152985.html
@@ -57,9 +57,6 @@
 - **[4] Giá vàng thế giới lên cao nhất hai tuần** – VnExpress Kinh doanh · Fri, 04 Dec 2026
   Giá vàng lần đầu quay lại mốc 3.700 USD kể từ giữa tháng 11, một phần do tiền số toàn cầu bị bán tháo
   https://vnexpress.net/gia-vang-the-gioi-len-cao-nhat-hai-tuan-5152151.html
-- **[4] Bitcoin lao dốc xuống đáy hai năm** – VnExpress Kinh doanh · Thu, 03 Dec 2026
-  Bitcoin có lúc về sát 52.100 USD trước lo ngại máy tính lượng tử phá vỡ hệ thống mã hóa và dòng vốn tiếp tục rút khỏi thị trường.
-  https://vnexpress.net/bitcoin-lao-doc-xuong-day-hai-nam-5152072.html
 - **[4] Phó Thủ tướng Trung Quốc kiêm nhiệm vai trò Bí thư Thành ủy Thượng Hải** – Tuổi Trẻ Thế giới · 12/7/2026 9:40:0
   Ông Trương Quốc Thanh, Phó Thủ tướng Trung Quốc, được bổ nhiệm giữ chức Bí thư Thành ủy Thượng Hải, thay ông Trần Cát Ninh đang bị điều tra.
   https://tuoitre.vn/pho-thu-tuong-trung-quoc-kiem-nhiem-vai-tro-bi-thu-thanh-uy-thuong-hai-10026120721324052.htm
@@ -75,3 +72,6 @@
 - **[4] Tổng thống Zelensky muốn Ukraine được bảo vệ dưới 'ô hạt nhân' của Anh** – Tuổi Trẻ Thế giới · 12/7/2026 4:38:0
   Nhà lãnh đạo Ukraine cho rằng những cam kết an ninh trên giấy không đủ sức ngăn chặn nguy cơ xung đột tái diễn.
   https://tuoitre.vn/tong-thong-zelensky-muon-ukraine-duoc-bao-ve-duoi-o-hat-nhan-cua-anh-100261207161014894.htm
+- **[4] Trung Quốc yêu cầu Mỹ xử nghiêm vụ đầu bếp bị đánh chết trên tàu điện ngầm ở New York** – Tuổi Trẻ Thế giới · 12/7/2026 4:00:0
+  Vụ một đầu bếp người Trung Quốc bị đánh chết trên tàu điện ngầm gây phẫn nộ tại New York.
+  https://tuoitre.vn/trung-quoc-yeu-cau-my-xu-nghiem-vu-dau-bep-bi-danh-chet-tren-tau-dien-ngam-o-new-york-100261207145323576.htm
