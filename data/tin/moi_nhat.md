@@ -1,4 +1,4 @@
-# Tin nóng 2026-12-08 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-09 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[6] Trung Quốc kêu gọi Mỹ trừng phạt hung thủ sát hại đầu bếp gốc Á** – VnExpress Thế giới · Mon, 07 Dec 2026
   Bộ Ngoại giao Trung Quốc kêu gọi Mỹ trừng phạt những người gây ra cái chết của đầu bếp Jacky Liang, đồng thời ngăn hành vi bạo lực mang tính phân biệt chủng tộc.
