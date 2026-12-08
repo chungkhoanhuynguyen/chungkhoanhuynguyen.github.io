@@ -6,6 +6,9 @@
 - **[6] Iran bắt xuồng không người lái 'Mỹ triển khai để cứu phi công F-16'** – VnExpress Thế giới · Sat, 05 Dec 2026
   Iran tuyên bố thu giữ xuồng không người lái Corsair mà Mỹ đã triển khai để giải cứu phi công của tiêm kích F-16 bị rơi gần Oman.
   https://vnexpress.net/iran-bat-xuong-khong-nguoi-lai-my-trien-khai-de-cuu-phi-cong-f-16-5152838.html
+- **[6] Loạt ngân hàng hạ chỉ tiêu lợi nhuận vì giảm lãi suất** – VnExpress Kinh doanh · Tue, 08 Dec 2026
+  VietABank, Vietbank và SeABank hạ mục tiêu lợi nhuận năm nay từ vài trăm đến nghìn tỷ đồng sau gần hai tháng giảm lãi suất theo chỉ đạo của Ngân hàng Nhà nước.
+  https://vnexpress.net/loat-ngan-hang-ha-chi-tieu-loi-nhuan-vi-giam-lai-suat-5153492.html
 - **[6] Tin tức thế giới 7-12: Quân đội Ukraine tự tin trước Nga; Đảng Dân chủ Mỹ dùng lá bài ngân sách trong vụ Iran** – Tuổi Trẻ Thế giới · 12/7/2026 6:28:0
   Quân đội Mỹ thừa nhận tiêm kích F-16 bị bắn nhầm; Ông Eisenkot thông báo thành lập được chính phủ mới ở Israel.
   https://tuoitre.vn/tin-tuc-the-gioi-7-12-quan-doi-ukraine-tu-tin-truoc-nga-dang-dan-chu-my-dung-la-bai-ngan-sach-trong-vu-iran-100261207052007244.htm
@@ -72,6 +75,3 @@
 - **[4] Tổng thống Zelensky muốn Ukraine được bảo vệ dưới 'ô hạt nhân' của Anh** – Tuổi Trẻ Thế giới · 12/7/2026 4:38:0
   Nhà lãnh đạo Ukraine cho rằng những cam kết an ninh trên giấy không đủ sức ngăn chặn nguy cơ xung đột tái diễn.
   https://tuoitre.vn/tong-thong-zelensky-muon-ukraine-duoc-bao-ve-duoi-o-hat-nhan-cua-anh-100261207161014894.htm
-- **[4] Trung Quốc yêu cầu Mỹ xử nghiêm vụ đầu bếp bị đánh chết trên tàu điện ngầm ở New York** – Tuổi Trẻ Thế giới · 12/7/2026 4:00:0
-  Vụ một đầu bếp người Trung Quốc bị đánh chết trên tàu điện ngầm gây phẫn nộ tại New York.
-  https://tuoitre.vn/trung-quoc-yeu-cau-my-xu-nghiem-vu-dau-bep-bi-danh-chet-tren-tau-dien-ngam-o-new-york-100261207145323576.htm
