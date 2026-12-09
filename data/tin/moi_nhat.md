@@ -39,9 +39,6 @@
 - **[4] UAV 'giống hệt Geran' xuất hiện tại triển lãm Trung Quốc** – VnExpress Thế giới · Tue, 08 Dec 2026
   Trung Quốc giới thiệu hai mẫu UAV phản lực mới tại triển lãm ở Chu Hải, với thiết kế giống hệt dòng Shahed của Iran và Geran của Nga.
   https://vnexpress.net/uav-giong-het-geran-xuat-hien-tai-trien-lam-trung-quoc-5153658.html
-- **[4] Doanh thu quốc phòng Trung Quốc hồi phục sau chiến dịch 'đả hổ'** – VnExpress Thế giới · Mon, 07 Dec 2026
-  Doanh thu các tập đoàn quốc phòng Trung Quốc phục hồi sau chiến dịch chống tham nhũng, cho thấy đà hiện đại hóa quân đội đang được đẩy mạnh.
-  https://vnexpress.net/doanh-thu-quoc-phong-trung-quoc-hoi-phuc-sau-chien-dich-da-ho-5153374.html
 - **[4] Nhiều ngân hàng vẫn trả lãi trái phiếu hơn 9,6% một năm** – VnExpress Kinh doanh · Wed, 09 Dec 2026
   Các ngân hàng vừa huy động gần một tỷ USD trái phiếu từ nhà đầu tư nội địa với lãi suất phổ biến lên tới 9,6% một năm.
   https://vnexpress.net/nhieu-ngan-hang-van-tra-lai-trai-phieu-hon-9-6-mot-nam-5154132.html
@@ -69,6 +66,9 @@
 - **[4] Phe Dân chủ Mỹ tung loạt mục tiêu 100 ngày đầu tại Quốc hội, quyết chấm dứt xung đột Iran** – Tuổi Trẻ Thế giới · 12/8/2026 5:28:0
   Đảng Dân chủ sẽ khởi động Quốc hội Mỹ khóa mới bằng hàng loạt dự luật nhằm giảm chi phí sinh hoạt và chống tham nhũng.
   https://tuoitre.vn/phe-dan-chu-my-tung-loat-muc-tieu-100-ngay-dau-tai-quoc-hoi-quyet-cham-dut-xung-dot-iran-100261208132204498.htm
+- **[4] TP.HCM kích cầu tiêu dùng bằng dịch vụ, sản phẩm số: Hàng trăm nghìn ưu đãi cho người dân, doanh nghiệp** – Tuổi Trẻ Kinh doanh · 12/9/2026 5:56:0
+  Hàng trăm nghìn ưu đãi dịch vụ, sản phẩm số sẽ được các doanh nghiệp công nghệ, viễn thông, ngân hàng tại TPHCM triển khai cho người dân và doanh nghiệp.
+  https://tuoitre.vn/tphcm-kich-cau-tieu-dung-bang-dich-vu-san-pham-so-hang-tram-nghin-uu-dai-cho-nguoi-dan-doanh-nghiep-100261209165753376.htm
 - **[4] Mỹ dự báo sản lượng cà phê Việt Nam lập kỷ lục, tiệm cận 2 triệu tấn** – Tuổi Trẻ Kinh doanh · 12/9/2026 8:31:0
   Bộ Nông nghiệp Mỹ (USDA) dự báo sản lượng và khối lượng xuất khẩu cà phê của Việt Nam sẽ cùng thiết lập kỷ lục mới trong niên vụ 2026-2027. Xuất khẩu cà phê sang Mỹ cũng đang tăng mạnh.
   https://tuoitre.vn/my-du-bao-san-luong-ca-phe-viet-nam-lap-ky-luc-tiem-can-2-trieu-tan-100261208172853704.htm
