@@ -1,0 +1,53 @@
+== SOÁT TỰ ĐỘNG BC0912VCB (2026-12-09 12:00 UTC) – thời lượng 482s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 1: câu quá dài (40 từ) – tách đôi
+CẢNH BÁO cảnh 1: câu quá dài (39 từ) – tách đôi
+CẢNH BÁO cảnh 2: câu quá dài (89 từ) – tách đôi
+CẢNH BÁO cảnh 2: câu quá dài (84 từ) – tách đôi
+CẢNH BÁO cảnh 3: câu quá dài (87 từ) – tách đôi
+CẢNH BÁO cảnh 3: câu quá dài (87 từ) – tách đôi
+CẢNH BÁO cảnh 5: câu quá dài (47 từ) – tách đôi
+CẢNH BÁO cảnh 7: câu quá dài (40 từ) – tách đôi
+CẢNH BÁO cảnh 8: lặp từ liền nhau
+LỖI cảnh 10: câu cuối phải là câu hỏi mở thuần, không xin bình luận
+LỖI cảnh 10: số lẻ 2 chữ số sau dấu phẩy ('tám phẩy tám mươi hai' ra phụ đề '8,8 12%' – CH2411NX V0; 'bốn phẩy mười lăm' NONG1711A) – nói làm tròn 1 chữ số, số chính xác để trên thẻ
+LỖI mở bài video dài: câu đầu là câu đưa tin ("VCB, mã VCB, báo lợi nhuận sau thuế công ty mẹ quý…") – mở bằng câu hỏi/tình huống người thật trước
+LỖI tiêu đề 70 ký tự > 60 (desktop cắt)
+CẢNH BÁO bìa lặp lại tiêu đề (75% từ trùng) – cùng lời hứa, khác chữ
+
+CẢNH BÁO whisper: 5 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:00:12 30 | Cổ phiếu đóng cửa ngày 2.020 sáuâm chínâm 30 ở
+  00:00:12 2.020 | Cổ phiếu đóng cửa ngày 2.020 sáuâm chínâm 30 ở
+  00:00:44 30 | dữ liệu tổng hợp ngày 2.020 sáuâm chínâm 30.
+  00:00:44 2.020 | dữ liệu tổng hợp ngày 2.020 sáuâm chínâm 30.
+  00:03:14 0,7 | Tỷ lệ nợ xấu 0,7%.
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+bank building – Myotus (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Merchants_Bank_building,_Crookston,_Minnesota.jpg
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_1.jpg
+bank loan – Tyler Lahti (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Federal_home_loan_bank_Atlanta.jpg
+risk management – This is a work of the U.S. Federal Government. (Public domain) https://commons.wikimedia.org/wiki/File:Risk-management-framework.jpg
+calculator – Coyau (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Aurora_electronic_calculator_DT210_08.jpg
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_2.jpg
+Ho Chi Minh City Stock Exchange – Ngô Trung (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:S%E1%BB%9F_GDCK_TPHCM_(HOSE).JPG
+warning sign – Dietmar Rabich (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord_--_2020_--_7772.jpg
+balance scale – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+checklist notebook – USFWSAlaska (Public domain) https://commons.wikimedia.org/wiki/File:Ready_for_Brood_Observations_(8727002900).jpg
+Ho Chi Minh City skyline – Jim 陳 (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_(night).jpg
+Ho Chi Minh City skyline – Pimnl (CC0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg
+Ho Chi Minh City skyline – Tri Nguyen (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_skyline.jpg
+Ho Chi Minh City skyline – Xuanphuocle (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_2022_(3).jpg
+Ho Chi Minh City skyline – Xuanphuocle (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_2022_(2).jpg
+== FILE
+BC0912VCB.mp4 BC0912VCB.srt BC0912VCB_R1.mp4 BC0912VCB_S1.mp4 BC0912VCB_S2.mp4 BC0912VCB_S3.mp4 BC0912VCB_anh.txt BC0912VCB_bia.png BC0912VCB_canh.json BC0912VCB_chuong.txt BC0912VCB_khung1.png BC0912VCB_qc.txt BC0912VCB_shorts.json BC0912VCB_shorts.png BC0912VCB_soat.txt BC0912VCB_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 503
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 503
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 503
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem BC0912VCB_khung1.png, BC0912VCB_shorts.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+00:03:20.000 – ô số hoặc thẻ trống

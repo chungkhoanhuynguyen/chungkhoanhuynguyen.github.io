@@ -1,0 +1,25 @@
+total 124604
+drwxr-xr-x 2 runner runner     4096 Dec  1 02:16 .
+drwxr-xr-x 3 runner runner     4096 Dec  1 02:16 ..
+-rw-r--r-- 1 runner runner 85612698 Dec  1 02:16 NONG0112A.mp4
+-rw-r--r-- 1 runner runner    17847 Dec  1 02:16 NONG0112A.srt
+-rw-r--r-- 1 runner runner 17153991 Dec  1 02:16 NONG0112A_R1.mp4
+-rw-r--r-- 1 runner runner  6702948 Dec  1 02:16 NONG0112A_S1.mp4
+-rw-r--r-- 1 runner runner  7045392 Dec  1 02:16 NONG0112A_S2.mp4
+-rw-r--r-- 1 runner runner  6718385 Dec  1 02:16 NONG0112A_S3.mp4
+-rw-r--r-- 1 runner runner     3261 Dec  1 02:16 NONG0112A_anh.txt
+-rw-r--r-- 1 runner runner   696573 Dec  1 02:16 NONG0112A_bia.png
+-rw-r--r-- 1 runner runner   295052 Dec  1 02:16 NONG0112A_bia3.png
+-rw-r--r-- 1 runner runner   696673 Dec  1 02:16 NONG0112A_bia_b.png
+-rw-r--r-- 1 runner runner   683440 Dec  1 02:16 NONG0112A_bia_c.png
+-rw-r--r-- 1 runner runner     7254 Dec  1 02:16 NONG0112A_canh.json
+-rw-r--r-- 1 runner runner      351 Dec  1 02:16 NONG0112A_chuong.txt
+-rw-r--r-- 1 runner runner  1151545 Dec  1 02:16 NONG0112A_khung1.png
+-rw-r--r-- 1 runner runner      110 Dec  1 02:16 NONG0112A_qc.txt
+-rw-r--r-- 1 runner runner      460 Dec  1 02:16 NONG0112A_shorts.json
+-rw-r--r-- 1 runner runner   725478 Dec  1 02:16 NONG0112A_shorts.png
+-rw-r--r-- 1 runner runner     4723 Dec  1 02:16 NONG0112A_soat.txt
+-rw-r--r-- 1 runner runner    11089 Dec  1 02:16 NONG0112A_wsp.txt
+-rw-r--r-- 1 runner runner        0 Dec  1 02:16 TRANG_THAI.txt
+-rw-r--r-- 1 runner runner     5151 Dec  1 02:16 meta.json
+run: https://github.com/chungkhoanhuynguyen/chungkhoanhuynguyen.github.io/actions/runs/46552850345

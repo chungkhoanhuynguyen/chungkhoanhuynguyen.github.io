@@ -1,0 +1,80 @@
+== SOÁT TỰ ĐỘNG BC0212BID (2026-12-02 03:10 UTC) – thời lượng 491s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 1: câu quá dài (42 từ) – tách đôi
+CẢNH BÁO cảnh 2: câu quá dài (88 từ) – tách đôi
+CẢNH BÁO cảnh 2: câu quá dài (83 từ) – tách đôi
+CẢNH BÁO cảnh 3: câu quá dài (87 từ) – tách đôi
+CẢNH BÁO cảnh 3: câu quá dài (86 từ) – tách đôi
+LỖI cảnh 4: 'một phần …' ra phụ đề '1 phần' (CH2011VON, CH2211VANG, CH2311DN V1) – nói 'khoảng X phần trăm' hoặc 'có nguyên nhân từ'
+CẢNH BÁO cảnh 5: câu quá dài (47 từ) – tách đôi
+LỖI cảnh 7: 'một phần …' ra phụ đề '1 phần' (CH2011VON, CH2211VANG, CH2311DN V1) – nói 'khoảng X phần trăm' hoặc 'có nguyên nhân từ'
+CẢNH BÁO cảnh 7: câu quá dài (40 từ) – tách đôi
+CẢNH BÁO cảnh 8: lặp từ liền nhau
+CẢNH BÁO cảnh 10: câu quá dài (53 từ) – tách đôi
+LỖI cảnh 11: câu cuối phải là câu hỏi mở thuần, không xin bình luận
+LỖI cảnh 11: số lẻ 2 chữ số sau dấu phẩy ('tám phẩy tám mươi hai' ra phụ đề '8,8 12%' – CH2411NX V0; 'bốn phẩy mười lăm' NONG1711A) – nói làm tròn 1 chữ số, số chính xác để trên thẻ
+CẢNH BÁO bìa lặp lại tiêu đề (100% từ trùng) – cùng lời hứa, khác chữ
+
+CẢNH BÁO whisper: 31 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:00:12 2.020 | Cổ phiếu đóng cửa ngày 2.020 sáuâm chínâm 30 ở
+  00:00:16 30.200 | khoảng 30,2 nghìn đồng,
+  00:00:44 2.020 | dữ liệu tổng hợp ngày 2.020 sáuâm chínâm 30.
+  00:00:59 11.356 | 2025 với khoảng 11.356 tỷ,
+  00:00:59 356.000.000.000 | 2025 với khoảng 11.356 tỷ,
+  00:01:01 5.840 | thấp nhất ở quý một năm 2025 với khoảng 5.840 tỷ,
+  00:01:01 840.000.000.000 | thấp nhất ở quý một năm 2025 với khoảng 5.840 tỷ,
+  00:01:09 11.356 | Bốn quý gần nhất lần lượt là quý bốn năm 2025 đạt 11.356 tỷ,
+  00:01:09 356.000.000.000 | Bốn quý gần nhất lần lượt là quý bốn năm 2025 đạt 11.356 tỷ,
+  00:01:13 6.801 | quý một năm 2026 đạt 6.801 tỷ,
+  00:01:13 801.000.000.000 | quý một năm 2026 đạt 6.801 tỷ,
+  00:01:16 8.146 | quý hai năm 2026 đạt 8.146 tỷ,
+  00:01:16 146.000.000.000 | quý hai năm 2026 đạt 8.146 tỷ,
+  00:02:11 17.056 | Thu nhập lãi thuần đạt 17.056 tỷ, tăng 12,4%.
+  00:02:11 56.000.000.000 | Thu nhập lãi thuần đạt 17.056 tỷ, tăng 12,4%.
+  00:02:24 19.185 | khoảng 19.185 tỷ,
+  00:02:24 185.000.000.000 | khoảng 19.185 tỷ,
+  00:02:25 13.946 | thấp nhất ở quý một năm 2025 với khoảng 13.946 tỷ,
+  00:02:25 946.000.000.000 | thấp nhất ở quý một năm 2025 với khoảng 13.946 tỷ,
+  00:02:33 19.185 | Bốn quý gần nhất lần lượt là quý bốn năm 2025 đạt 19.185 tỷ,
+  00:02:33 185.000.000.000 | Bốn quý gần nhất lần lượt là quý bốn năm 2025 đạt 19.185 tỷ,
+  00:02:38 15.734 | quý một năm 2026 đạt 15.734 tỷ,
+  00:02:38 734.000.000.000 | quý một năm 2026 đạt 15.734 tỷ,
+  00:02:41 17.804 | quý hai năm 2026 đạt 17.804 tỷ,
+  00:02:41 804.000.000.000 | quý hai năm 2026 đạt 17.804 tỷ,
+  00:02:43 17.056 | quý ba năm 2026 đạt 17.056 tỷ.
+  00:02:43 56.000.000.000 | quý ba năm 2026 đạt 17.056 tỷ.
+  00:03:41 30.200 | Với giá khoảng 30,2 nghìn đồng,
+  00:04:21 50.900 | Đỉnh 52 tuần của BID khoảng 50,9 nghìn đồng,
+  00:06:52 21.300 | vùng giá mua hợp lý của BID là từ 21,3 nghìn đồng trở xuống.
+  00:06:56 30.200 | Giá đóng cửa gần nhất khoảng 30,2 nghìn đồng,
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+bank building – Myotus (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Merchants_Bank_building,_Crookston,_Minnesota.jpg
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_1.jpg
+bank loan – Tyler Lahti (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Federal_home_loan_bank_Atlanta.jpg
+risk management – This is a work of the U.S. Federal Government. (Public domain) https://commons.wikimedia.org/wiki/File:Risk-management-framework.jpg
+calculator – Coyau (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Aurora_electronic_calculator_DT210_08.jpg
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_2.jpg
+warning sign – Dietmar Rabich (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord_--_2020_--_7772.jpg
+Ho Chi Minh City Stock Exchange – Ngô Trung (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:S%E1%BB%9F_GDCK_TPHCM_(HOSE).JPG
+balance scale – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+checklist notebook – USFWSAlaska (Public domain) https://commons.wikimedia.org/wiki/File:Ready_for_Brood_Observations_(8727002900).jpg
+Ho Chi Minh City skyline – Jim 陳 (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_(night).jpg
+Ho Chi Minh City skyline – Pimnl (CC0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg
+Ho Chi Minh City skyline – Tri Nguyen (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_skyline.jpg
+Ho Chi Minh City skyline – Xuanphuocle (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_2022_(3).jpg
+Ho Chi Minh City skyline – Xuanphuocle (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_2022_(2).jpg
+Ho Chi Minh City skyline – lumoplank (CC0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_-_Saigon1324.jpg
+== FILE
+BC0212BID.mp4 BC0212BID.srt BC0212BID_R1.mp4 BC0212BID_S1.mp4 BC0212BID_S2.mp4 BC0212BID_S3.mp4 BC0212BID_anh.txt BC0212BID_bia.png BC0212BID_canh.json BC0212BID_chuong.txt BC0212BID_khung1.png BC0212BID_qc.txt BC0212BID_shorts.json BC0212BID_shorts.png BC0212BID_soat.txt BC0212BID_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem BC0212BID_khung1.png, BC0212BID_shorts.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+KHÔNG THẤY LỖI HÌNH

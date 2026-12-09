@@ -1,0 +1,25 @@
+total 112264
+drwxr-xr-x 2 runner runner     4096 Nov 30 03:20 .
+drwxr-xr-x 3 runner runner     4096 Nov 30 03:20 ..
+-rw-r--r-- 1 runner runner 74814353 Nov 30 03:20 NONG3011A.mp4
+-rw-r--r-- 1 runner runner    16532 Nov 30 03:20 NONG3011A.srt
+-rw-r--r-- 1 runner runner 17258603 Nov 30 03:20 NONG3011A_R1.mp4
+-rw-r--r-- 1 runner runner  5718079 Nov 30 03:20 NONG3011A_S1.mp4
+-rw-r--r-- 1 runner runner  6522505 Nov 30 03:20 NONG3011A_S2.mp4
+-rw-r--r-- 1 runner runner  6494264 Nov 30 03:20 NONG3011A_S3.mp4
+-rw-r--r-- 1 runner runner     1412 Nov 30 03:20 NONG3011A_anh.txt
+-rw-r--r-- 1 runner runner   678676 Nov 30 03:20 NONG3011A_bia.png
+-rw-r--r-- 1 runner runner   279351 Nov 30 03:20 NONG3011A_bia3.png
+-rw-r--r-- 1 runner runner   671993 Nov 30 03:20 NONG3011A_bia_b.png
+-rw-r--r-- 1 runner runner   678722 Nov 30 03:20 NONG3011A_bia_c.png
+-rw-r--r-- 1 runner runner     6033 Nov 30 03:20 NONG3011A_canh.json
+-rw-r--r-- 1 runner runner      344 Nov 30 03:20 NONG3011A_chuong.txt
+-rw-r--r-- 1 runner runner  1061379 Nov 30 03:20 NONG3011A_khung1.png
+-rw-r--r-- 1 runner runner      111 Nov 30 03:20 NONG3011A_qc.txt
+-rw-r--r-- 1 runner runner      381 Nov 30 03:20 NONG3011A_shorts.json
+-rw-r--r-- 1 runner runner   674986 Nov 30 03:20 NONG3011A_shorts.png
+-rw-r--r-- 1 runner runner     2603 Nov 30 03:20 NONG3011A_soat.txt
+-rw-r--r-- 1 runner runner     9942 Nov 30 03:20 NONG3011A_wsp.txt
+-rw-r--r-- 1 runner runner        0 Nov 30 03:20 TRANG_THAI.txt
+-rw-r--r-- 1 runner runner     5648 Nov 30 03:20 meta.json
+run: https://github.com/chungkhoanhuynguyen/chungkhoanhuynguyen.github.io/actions/runs/46340258999

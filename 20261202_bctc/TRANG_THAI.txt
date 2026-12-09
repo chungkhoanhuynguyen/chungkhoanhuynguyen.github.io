@@ -1,0 +1,22 @@
+total 97024
+drwxr-xr-x 2 runner runner     4096 Dec  2 03:11 .
+drwxr-xr-x 3 runner runner     4096 Dec  2 03:11 ..
+-rw-r--r-- 1 runner runner 75080747 Dec  2 03:11 BC0212BID.mp4
+-rw-r--r-- 1 runner runner    15863 Dec  2 03:11 BC0212BID.srt
+-rw-r--r-- 1 runner runner  9204923 Dec  2 03:11 BC0212BID_R1.mp4
+-rw-r--r-- 1 runner runner  2824487 Dec  2 03:11 BC0212BID_S1.mp4
+-rw-r--r-- 1 runner runner  5164682 Dec  2 03:11 BC0212BID_S2.mp4
+-rw-r--r-- 1 runner runner  4329779 Dec  2 03:11 BC0212BID_S3.mp4
+-rw-r--r-- 1 runner runner     2548 Dec  2 03:11 BC0212BID_anh.txt
+-rw-r--r-- 1 runner runner   636346 Dec  2 03:11 BC0212BID_bia.png
+-rw-r--r-- 1 runner runner     1921 Dec  2 03:11 BC0212BID_canh.json
+-rw-r--r-- 1 runner runner      395 Dec  2 03:11 BC0212BID_chuong.txt
+-rw-r--r-- 1 runner runner  1425778 Dec  2 03:11 BC0212BID_khung1.png
+-rw-r--r-- 1 runner runner     3720 Dec  2 03:11 BC0212BID_qc.txt
+-rw-r--r-- 1 runner runner      325 Dec  2 03:11 BC0212BID_shorts.json
+-rw-r--r-- 1 runner runner   594646 Dec  2 03:11 BC0212BID_shorts.png
+-rw-r--r-- 1 runner runner     7199 Dec  2 03:11 BC0212BID_soat.txt
+-rw-r--r-- 1 runner runner     9755 Dec  2 03:11 BC0212BID_wsp.txt
+-rw-r--r-- 1 runner runner        0 Dec  2 03:11 TRANG_THAI.txt
+-rw-r--r-- 1 runner runner     2926 Dec  2 03:11 meta.json
+run: https://github.com/chungkhoanhuynguyen/chungkhoanhuynguyen.github.io/actions/runs/46796635979
