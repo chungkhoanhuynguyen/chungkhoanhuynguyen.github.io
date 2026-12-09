@@ -1,8 +1,8 @@
 # Tin nóng 2026-12-09 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
-- **[6] Mỹ truy tố nhóm doanh nhân với cáo buộc tuồn chip AI sang Trung Quốc** – VnExpress Thế giới · Wed, 09 Dec 2026
+- **[6] Mỹ cáo buộc nhóm doanh nhân liên quan đến Megaspeed tuồn chip AI sang Trung Quốc** – VnExpress Thế giới · Wed, 09 Dec 2026
   Giới chức Mỹ cáo buộc một CEO Trung Quốc thông đồng với các doanh nhân khác chuyển máy chủ chứa chip AI của Nvidia tới nước này.
-  https://vnexpress.net/my-truy-to-nhom-doanh-nhan-voi-cao-buoc-tuon-chip-ai-sang-trung-quoc-5153944.html
+  https://vnexpress.net/my-cao-buoc-nhom-doanh-nhan-lien-quan-den-megaspeed-tuon-chip-ai-sang-trung-quoc-5153944.html
 - **[6] Trung Quốc kêu gọi Mỹ trừng phạt hung thủ sát hại đầu bếp gốc Á** – VnExpress Thế giới · Mon, 07 Dec 2026
   Bộ Ngoại giao Trung Quốc kêu gọi Mỹ trừng phạt những người gây ra cái chết của đầu bếp Jacky Liang, đồng thời ngăn hành vi bạo lực mang tính phân biệt chủng tộc.
   https://vnexpress.net/trung-quoc-keu-goi-my-trung-phat-hung-thu-sat-hai-dau-bep-goc-a-5153443.html
@@ -48,6 +48,9 @@
 - **[4] Giá USD ngân hàng biến động mạnh** – VnExpress Kinh doanh · Fri, 04 Dec 2026
   Mỗi USD giao dịch trên kênh ngân hàng đảo chiều giảm mạnh tới 200 đồng, sau khi tăng vọt và lập đỉnh vào hôm qua.
   https://vnexpress.net/gia-usd-ngan-hang-bien-dong-manh-5152350.html
+- **[4] Đặc phái viên Mỹ thông báo đại diện quân đội Mỹ, Ukraine, châu Âu và NATO sắp gặp nhau** – Tuổi Trẻ Thế giới · 12/9/2026 6:55:0
+  Đặc phái viên Mỹ Jared Kushner - con rể Tổng thống Trump, thông báo cuộc họp giữa đại diện quân đội Mỹ, Ukraine, châu Âu và NATO về xung đột Nga - Ukraine sẽ diễn ra tại Brussels (Bỉ).
+  https://tuoitre.vn/dac-phai-vien-my-thong-bao-dai-dien-quan-doi-my-ukraine-chau-au-va-nato-sap-gap-nhau-100261209062202355.htm
 - **[4] Thiếu khí đốt trầm trọng, Iran cho cả nước nghỉ 1 ngày** – Tuổi Trẻ Thế giới · 12/8/2026 10:15:
   Iran tuyên bố ngày 9-12 là ngày nghỉ trên toàn quốc nhằm tiết kiệm năng lượng.
   https://tuoitre.vn/thieu-khi-dot-tram-trong-iran-cho-ca-nuoc-nghi-1-ngay-100261208220602737.htm
@@ -69,9 +72,6 @@
 - **[4] Hai đặc phái viên Mỹ có động thái khiến giới chức châu Âu sửng sốt** – Tuổi Trẻ Thế giới · 12/8/2026 10:14:
   Hai đặc phái viên Mỹ được cho là vừa khiến châu Âu sửng sốt, khi nhắc tài liệu gây tranh cãi liên quan lãnh đạo Pháp và Anh trong cuộc họp với giới chức khu vực.
   https://tuoitre.vn/hai-dac-phai-vien-my-co-dong-thai-khien-gioi-chuc-chau-au-sung-sot-100261208093725628.htm
-- **[4] Phó Thủ tướng Trung Quốc kiêm nhiệm vai trò Bí thư Thành ủy Thượng Hải** – Tuổi Trẻ Thế giới · 12/7/2026 9:40:0
-  Ông Trương Quốc Thanh, Phó Thủ tướng Trung Quốc, được bổ nhiệm giữ chức Bí thư Thành ủy Thượng Hải, thay ông Trần Cát Ninh đang bị điều tra.
-  https://tuoitre.vn/pho-thu-tuong-trung-quoc-kiem-nhiem-vai-tro-bi-thu-thanh-uy-thuong-hai-10026120721324052.htm
 - **[4] Tư lệnh Mỹ muốn biết Nhà Trắng nghĩ thế nào là 'chiến thắng' Iran** – Thanh Niên Thế giới · Tue, 08 Dec 26 1
   Giới thạo tin cho hay Chỉ huy Bộ Tư lệnh trung tâm Mỹ (CENTCOM) Brad Cooper muốn biết Nhà Trắng nghĩ thế nào là chiến thắng trước Iran, trong khi CENTCOM chỉ cho biết đang duy trì tư thế sẵn sàng.
   https://thanhnien.vn/tu-lenh-my-muon-biet-nha-trang-nghi-the-nao-la-chien-thang-iran-185261208113226149.htm
