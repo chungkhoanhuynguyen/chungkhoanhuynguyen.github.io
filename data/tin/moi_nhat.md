@@ -15,12 +15,24 @@
 - **[6] Ẩn họa chiến tranh hạt nhân từ mô hình AI** – Thanh Niên Thế giới · Wed, 09 Dec 26 0
   Các mô hình trí tuệ nhân tạo (AI) hỗ trợ ra quyết định trong chiến tranh ẩn chứa nguy cơ đưa ra tham vấn có thể khiến tình hình leo thang theo chiều hướng tiêu cực, thậm chí thúc đẩy sử dụng vũ khí hạt nhân.
   https://thanhnien.vn/an-hoa-chien-tranh-hat-nhan-tu-mo-hinh-ai-185261208210147531.htm
+- **[5] Sống chông chênh ở Syria hai năm sau khi chính quyền Assad sụp đổ** – VnExpress Thế giới · Thu, 10 Dec 2026
+  Người dân Syria thời kỳ hậu Assad vẫn tin tưởng về tương lai, nhưng thực tế nghèo đói, bất ổn và khủng hoảng kinh tế đang bào mòn dần hy vọng của họ.
+  https://vnexpress.net/song-chong-chenh-o-syria-hai-nam-sau-khi-chinh-quyen-assad-sup-do-5153985.html
+- **[5] Fed tăng lãi suất** – VnExpress Kinh doanh · Thu, 10 Dec 2026
+  Cục Dự trữ Liên bang Mỹ (Fed) vừa nâng lãi suất thêm 25 điểm cơ bản lần thứ 2 trong năm nay, theo đúng dự báo của thị trường.
+  https://vnexpress.net/fed-tang-lai-suat-5154410.html
 - **[5] Thẩm phán Mỹ bị chỉ trích vì an ủi nghi phạm giết đầu bếp người Trung Quốc** – Tuổi Trẻ Thế giới · 12/8/2026 6:53:0
   Hơn 34.000 người yêu cầu thay thẩm phán thụ lý vụ đầu bếp Trung Quốc bị ba thiếu niên đánh chết ở Brooklyn.
   https://tuoitre.vn/tham-phan-my-bi-chi-trich-vi-an-ui-nghi-pham-giet-dau-bep-nguoi-trung-quoc-100261208181731182.htm
 - **[5] VPBank lập kỷ lục với dịch vụ chuyển tiền quốc tế qua app** – Tuổi Trẻ Kinh doanh · 12/9/2026 12:00:
   Từ đóng học phí, thanh toán chi phí khám chữa bệnh đến chuyển tiền định cư, thừa kế, khách hàng có thể thực hiện ngay trên ứng dụng ngân hàng số VPBank NEO, đồng thời được hưởng nhiều ưu đãi về phí và tỉ giá.
   https://tuoitre.vn/vpbank-lap-ky-luc-voi-dich-vu-chuyen-tien-quoc-te-qua-app-100261209110609181.htm
+- **[5] Tin tức quốc tế ngày 10.12: Fed tăng lãi suất, ông Trump nổi đóa** – Thanh Niên Thế giới · Thu, 10 Dec 26 0
+  Fed tăng lãi suất, quốc hội Mỹ chạy đua ngăn chặn chính phủ đóng cửa, Giám đốc FBI đến Nga là một số tin tức quốc tế nổi bật ngày 10.12.
+  https://thanhnien.vn/tin-tuc-quoc-te-ngay-1012-fed-tang-lai-suat-ong-trump-noi-doa-185261210061059185.htm
+- **[5] Ukraine lo thiếu sự hỗ trợ từ phương Tây** – Thanh Niên Thế giới · Thu, 10 Dec 26 0
+  Tổng thống Ukraine Volodymyr Zelensky ráo riết vận động sự ủng hộ từ Mỹ và châu Âu giữa mùa đông khắc nghiệt, sau khi Washington nêu khả năng tạm ngừng viện trợ.
+  https://thanhnien.vn/ukraine-lo-thieu-su-ho-tro-tu-phuong-tay-185261209231719758.htm
 - **[5] Iran từng suýt nhắm vào tàu chiến Mỹ giữa lúc đàm phán căng thẳng** – Thanh Niên Thế giới · Wed, 09 Dec 26 1
   Chủ tịch Quốc hội Iran Mohammad Bagher Ghalibaf cho biết ông đã ra lệnh cho quân đội nước này tấn công nếu các tàu chiến của Mỹ tiếp tục tiến lên giữa lúc hai bên đang đàm phán ở Pakistan.
   https://thanhnien.vn/iran-tung-suyt-nham-vao-tau-chien-my-giua-luc-dam-phan-cang-thang-185261209100132301.htm
@@ -63,15 +75,3 @@
 - **[4] Tổng thống Zelensky lên tiếng về nguy cơ Mỹ ngừng viện trợ cho Ukraine** – Tuổi Trẻ Thế giới · 12/8/2026 8:02:0
   Ông Zelensky lưu ý đây không phải lần đầu tiên Mỹ phát đi tín hiệu về khả năng ngừng hỗ trợ Ukraine.
   https://tuoitre.vn/tong-thong-zelensky-len-tieng-ve-nguy-co-my-ngung-vien-tro-cho-ukraine-100261208193323889.htm
-- **[4] Tư lệnh Mỹ đau đầu tìm lời giải: Thế nào mới là ‘chiến thắng’ Iran?** – Tuổi Trẻ Thế giới · 12/8/2026 7:22:0
-  Tư lệnh CENTCOM Brad Cooper được cho là đang tìm cách xác định thế nào mới được coi là “chiến thắng” ở Iran và Mỹ cần làm gì để đạt được mục tiêu đó.
-  https://tuoitre.vn/tu-lenh-my-dau-dau-tim-loi-giai-the-nao-moi-la-chien-thang-iran-100261208191007883.htm
-- **[4] TP.HCM kích cầu tiêu dùng bằng dịch vụ, sản phẩm số: Hàng trăm nghìn ưu đãi cho người dân, doanh nghiệp** – Tuổi Trẻ Kinh doanh · 12/9/2026 5:56:0
-  Hàng trăm nghìn ưu đãi dịch vụ, sản phẩm số sẽ được các doanh nghiệp công nghệ, viễn thông, ngân hàng tại TPHCM triển khai cho người dân và doanh nghiệp.
-  https://tuoitre.vn/tphcm-kich-cau-tieu-dung-bang-dich-vu-san-pham-so-hang-tram-nghin-uu-dai-cho-nguoi-dan-doanh-nghiep-100261209165753376.htm
-- **[4] Mỹ dự báo sản lượng cà phê Việt Nam lập kỷ lục, tiệm cận 2 triệu tấn** – Tuổi Trẻ Kinh doanh · 12/9/2026 8:31:0
-  Bộ Nông nghiệp Mỹ (USDA) dự báo sản lượng và khối lượng xuất khẩu cà phê của Việt Nam sẽ cùng thiết lập kỷ lục mới trong niên vụ 2026-2027. Xuất khẩu cà phê sang Mỹ cũng đang tăng mạnh.
-  https://tuoitre.vn/my-du-bao-san-luong-ca-phe-viet-nam-lap-ky-luc-tiem-can-2-trieu-tan-100261208172853704.htm
-- **[4] Giá vàng hôm nay 9-12: Vàng thế giới hụt hơi; vàng nhẫn SJC và PNJ lệch 2,7 triệu đồng/lượng** – Tuổi Trẻ Kinh doanh · 12/9/2026 7:16:0
-  Giá vàng thế giới lùi sát mốc 3.750 USD/ounce trước giờ Fed chốt lãi suất. Trong nước, vàng nhẫn SJC bán ra ở mức 136,3 triệu đồng/lượng, trong khi PNJ chỉ niêm yết ở mức 133,6 triệu đồng/lượng.
-  https://tuoitre.vn/gia-vang-hom-nay-9-12-vang-the-gioi-hut-hoi-vang-nhan-sjc-va-pnj-lech-27-trieu-dong-luong-100261209070144274.htm
