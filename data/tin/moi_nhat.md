@@ -9,9 +9,6 @@
 - **[6] Loạt ngân hàng hạ chỉ tiêu lợi nhuận vì giảm lãi suất** – VnExpress Kinh doanh · Tue, 08 Dec 2026
   VietABank, Vietbank và SeABank hạ mục tiêu lợi nhuận năm nay từ vài trăm đến nghìn tỷ đồng sau gần hai tháng giảm lãi suất theo chỉ đạo của Ngân hàng Nhà nước.
   https://vnexpress.net/loat-ngan-hang-ha-chi-tieu-loi-nhuan-vi-giam-lai-suat-5153492.html
-- **[6] Tin tức thế giới 8-12: Chính phủ Mỹ bên bờ vực đóng cửa; Ông Zelensky thúc Mỹ ngả hẳn về Ukraine** – Tuổi Trẻ Thế giới · 12/8/2026 6:39:0
-  Phó Tổng thống Mỹ: Hiện đang không có tác chiến quy mô lớn với Iran; Phi vụ sáp nhập Tesla và SpaceX sụp đổ.
-  https://tuoitre.vn/tin-tuc-the-gioi-8-12-chinh-phu-my-ben-bo-vuc-dong-cua-ong-zelensky-thuc-my-nga-han-ve-ukraine-100261208063031183.htm
 - **[6] Ẩn họa chiến tranh hạt nhân từ mô hình AI** – Thanh Niên Thế giới · Wed, 09 Dec 26 0
   Các mô hình trí tuệ nhân tạo (AI) hỗ trợ ra quyết định trong chiến tranh ẩn chứa nguy cơ đưa ra tham vấn có thể khiến tình hình leo thang theo chiều hướng tiêu cực, thậm chí thúc đẩy sử dụng vũ khí hạt nhân.
   https://thanhnien.vn/an-hoa-chien-tranh-hat-nhan-tu-mo-hinh-ai-185261208210147531.htm
@@ -21,12 +18,21 @@
 - **[5] Rộ tin Lầu Năm Góc đã soạn sẵn lệnh ngừng viện trợ Ukraine, rút quân Mỹ khỏi châu Âu** – Tuổi Trẻ Thế giới · 12/8/2026 12:36:
   Bộ trưởng Chiến tranh Mỹ Pete Hegseth được cho là đã soạn sẵn lệnh ngừng viện trợ cho Ukraine và rút binh sĩ khỏi châu Âu nếu chính phủ liên bang thực sự đóng cửa.
   https://tuoitre.vn/ro-tin-lau-nam-goc-da-soan-san-lenh-ngung-vien-tro-ukraine-rut-quan-my-khoi-chau-au-100261208120836824.htm
+- **[5] VPBank lập kỷ lục với dịch vụ chuyển tiền quốc tế qua app** – Tuổi Trẻ Kinh doanh · 12/9/2026 12:00:
+  Từ đóng học phí, thanh toán chi phí khám chữa bệnh đến chuyển tiền định cư, thừa kế, khách hàng có thể thực hiện ngay trên ứng dụng ngân hàng số VPBank NEO, đồng thời được hưởng nhiều ưu đãi về phí và tỉ giá.
+  https://tuoitre.vn/vpbank-lap-ky-luc-voi-dich-vu-chuyen-tien-quoc-te-qua-app-100261209110609181.htm
+- **[5] Iran từng suýt nhắm vào tàu chiến Mỹ giữa lúc đàm phán căng thẳng** – Thanh Niên Thế giới · Wed, 09 Dec 26 1
+  Chủ tịch Quốc hội Iran Mohammad Bagher Ghalibaf cho biết ông đã ra lệnh cho quân đội nước này tấn công nếu các tàu chiến của Mỹ tiếp tục tiến lên giữa lúc hai bên đang đàm phán ở Pakistan.
+  https://thanhnien.vn/iran-tung-suyt-nham-vao-tau-chien-my-giua-luc-dam-phan-cang-thang-185261209100132301.htm
 - **[5] Ông Trump duyệt cấp visa cho gia đình đầu bếp Trung Quốc bị đánh chết ở Mỹ** – Thanh Niên Thế giới · Tue, 08 Dec 26 0
   Tổng thống Mỹ Donald Trump đã đồng ý cấp thị thực cho gia đình ông Lương Kiệt Tài (Liang Jie Cai), đầu bếp nhập cư người Trung Quốc qua đời sau vụ hành hung tại ga tàu điện ngầm ở thành phố New York.
   https://thanhnien.vn/ong-trump-duyet-cap-visa-cho-gia-dinh-dau-bep-trung-quoc-bi-danh-chet-o-my-185261208084753238.htm
 - **[5] Ông Trump dọa rút quân từ nhiều nước nếu chính phủ Mỹ thiếu ngân sách, đóng cửa** – Thanh Niên Thế giới · Tue, 08 Dec 26 0
   Tổng thống Mỹ Donald Trump cảnh báo sẽ rút binh sĩ tại nhiều châu lục và cắt giảm thêm viện trợ cho Ukraine nếu chính phủ Mỹ không tránh được tình trạng đóng cửa.
   https://thanhnien.vn/ong-trump-doa-rut-quan-tu-nhieu-nuoc-neu-chinh-phu-my-thieu-ngan-sach-dong-cua-185261208071603799.htm
+- **[4] Ý tưởng đổi tên Bộ Quốc phòng Mỹ thành Bộ Chiến tranh 'chết yểu'** – VnExpress Thế giới · Wed, 09 Dec 2026
+  Kế hoạch đổi tên Bộ Quốc phòng thành Bộ Chiến tranh "chết yểu" khi không được quốc hội Mỹ đưa vào phiên bản cuối cùng của dự luật ngân sách quốc phòng.
+  https://vnexpress.net/y-tuong-doi-ten-bo-quoc-phong-my-thanh-bo-chien-tranh-chet-yeu-5154064.html
 - **[4] Máy bay chính phủ Mỹ hai lần tới Moskva trong ba ngày** – VnExpress Thế giới · Tue, 08 Dec 2026
   Máy bay do Bộ Tư pháp Mỹ vận hành tiếp tục xuất hiện tại thủ đô Nga sau chuyến ghé thăm cuối tuần qua, song chưa rõ mục đích chuyến đi.
   https://vnexpress.net/may-bay-chinh-phu-my-hai-lan-toi-moskva-trong-ba-ngay-5153732.html
@@ -36,18 +42,18 @@
 - **[4] Doanh thu quốc phòng Trung Quốc hồi phục sau chiến dịch 'đả hổ'** – VnExpress Thế giới · Mon, 07 Dec 2026
   Doanh thu các tập đoàn quốc phòng Trung Quốc phục hồi sau chiến dịch chống tham nhũng, cho thấy đà hiện đại hóa quân đội đang được đẩy mạnh.
   https://vnexpress.net/doanh-thu-quoc-phong-trung-quoc-hoi-phuc-sau-chien-dich-da-ho-5153374.html
-- **[4] Mỹ xác nhận F-16 bị đồng đội 'nhắm sai mục tiêu' ở Hormuz** – VnExpress Thế giới · Mon, 07 Dec 2026
-  Đánh giá sơ bộ của quân đội Mỹ cho thấy máy bay nước này đã nhắm sai mục tiêu, khiến tiêm kích F-16 rơi trên eo biển Hormuz.
-  https://vnexpress.net/my-xac-nhan-f-16-bi-dong-doi-nham-sai-muc-tieu-o-hormuz-5153068.html
+- **[4] Nhiều ngân hàng vẫn trả lãi trái phiếu hơn 9,6% một năm** – VnExpress Kinh doanh · Wed, 09 Dec 2026
+  Các ngân hàng vừa huy động gần một tỷ USD trái phiếu từ nhà đầu tư nội địa với lãi suất phổ biến lên tới 9,6% một năm.
+  https://vnexpress.net/nhieu-ngan-hang-van-tra-lai-trai-phieu-hon-9-6-mot-nam-5154132.html
 - **[4] Chứng khoán Mỹ sắp có phiên đầu tiên giao dịch 23 giờ một ngày** – VnExpress Kinh doanh · Sun, 06 Dec 2026
   Từ ngày 6/12, Nasdaq và một số sở giao dịch lớn tại Mỹ sẽ kéo dài thời gian giao dịch từ 16 giờ lên 23 giờ mỗi ngày.
   https://vnexpress.net/chung-khoan-my-sap-co-phien-dau-tien-giao-dich-23-gio-mot-ngay-5152985.html
 - **[4] Các tỷ phú thế giới giàu kỷ lục** – VnExpress Kinh doanh · Fri, 04 Dec 2026
   Hơn 3.000 tỷ phú trên thế giới đang nắm trong tay khối tài sản giá trị kỷ lục gần 20.000 tỷ USD, theo Ngân hàng UBS (Thụy Sĩ).
   https://vnexpress.net/cac-ty-phu-the-gioi-giau-ky-luc-5152524.html
-- **[4] Giá USD ngân hàng biến động mạnh** – VnExpress Kinh doanh · Fri, 04 Dec 2026
-  Mỗi USD giao dịch trên kênh ngân hàng đảo chiều giảm mạnh tới 200 đồng, sau khi tăng vọt và lập đỉnh vào hôm qua.
-  https://vnexpress.net/gia-usd-ngan-hang-bien-dong-manh-5152350.html
+- **[4] Thượng viện Mỹ bác kiến nghị ngăn thỏa thuận hạt nhân với Saudi Arabia, Tổng thống Trump chiến thắng** – Tuổi Trẻ Thế giới · 12/9/2026 10:58:
+  Với kết quả sít sao 50-49 do một thượng nghị sĩ Đảng Dân chủ vắng mặt vì đột quỵ, Thượng viện Mỹ đã bác nỗ lực ngăn chặn thỏa thuận hạt nhân giữa chính quyền Tổng thống Trump và Saudi Arabia.
+  https://tuoitre.vn/thuong-vien-my-bac-kien-nghi-ngan-thoa-thuan-hat-nhan-voi-saudi-arabia-tong-thong-trump-chien-thang-100261209085037115.htm
 - **[4] Đặc phái viên Mỹ thông báo đại diện quân đội Mỹ, Ukraine, châu Âu và NATO sắp gặp nhau** – Tuổi Trẻ Thế giới · 12/9/2026 6:55:0
   Đặc phái viên Mỹ Jared Kushner - con rể Tổng thống Trump, thông báo cuộc họp giữa đại diện quân đội Mỹ, Ukraine, châu Âu và NATO về xung đột Nga - Ukraine sẽ diễn ra tại Brussels (Bỉ).
   https://tuoitre.vn/dac-phai-vien-my-thong-bao-dai-dien-quan-doi-my-ukraine-chau-au-va-nato-sap-gap-nhau-100261209062202355.htm
@@ -69,9 +75,3 @@
 - **[4] Ba thiếu niên trong vụ đầu bếp Trung Quốc bị hành hung tử vong ở New York bị xử lý ra sao?** – Tuổi Trẻ Thế giới · 12/8/2026 12:38:
   Ba thiếu niên bị cáo buộc hành hung khiến một đầu bếp người Trung Quốc tử vong ở New York. Nghi phạm nhỏ nhất mới 12 tuổi.
   https://tuoitre.vn/ba-thieu-nien-trong-vu-dau-bep-trung-quoc-bi-hanh-hung-tu-vong-o-new-york-bi-xu-ly-ra-sao-10026120812064085.htm
-- **[4] Hai đặc phái viên Mỹ có động thái khiến giới chức châu Âu sửng sốt** – Tuổi Trẻ Thế giới · 12/8/2026 10:14:
-  Hai đặc phái viên Mỹ được cho là vừa khiến châu Âu sửng sốt, khi nhắc tài liệu gây tranh cãi liên quan lãnh đạo Pháp và Anh trong cuộc họp với giới chức khu vực.
-  https://tuoitre.vn/hai-dac-phai-vien-my-co-dong-thai-khien-gioi-chuc-chau-au-sung-sot-100261208093725628.htm
-- **[4] Tư lệnh Mỹ muốn biết Nhà Trắng nghĩ thế nào là 'chiến thắng' Iran** – Thanh Niên Thế giới · Tue, 08 Dec 26 1
-  Giới thạo tin cho hay Chỉ huy Bộ Tư lệnh trung tâm Mỹ (CENTCOM) Brad Cooper muốn biết Nhà Trắng nghĩ thế nào là chiến thắng trước Iran, trong khi CENTCOM chỉ cho biết đang duy trì tư thế sẵn sàng.
-  https://thanhnien.vn/tu-lenh-my-muon-biet-nha-trang-nghi-the-nao-la-chien-thang-iran-185261208113226149.htm
