@@ -9,15 +9,15 @@
 - **[6] Loạt ngân hàng hạ chỉ tiêu lợi nhuận vì giảm lãi suất** – VnExpress Kinh doanh · Tue, 08 Dec 2026
   VietABank, Vietbank và SeABank hạ mục tiêu lợi nhuận năm nay từ vài trăm đến nghìn tỷ đồng sau gần hai tháng giảm lãi suất theo chỉ đạo của Ngân hàng Nhà nước.
   https://vnexpress.net/loat-ngan-hang-ha-chi-tieu-loi-nhuan-vi-giam-lai-suat-5153492.html
+- **[6] Quốc hội Mỹ muốn cấm nhập ô tô Trung Quốc đến... năm 2042** – Tuổi Trẻ Thế giới · 12/9/2026 3:12:0
+  Dự thảo Đạo luật NDAA 2027 của Mỹ có nhiều điều khoản hạn chế nhắm thẳng vào Trung Quốc, trong đó có đề xuất luật hóa quy định cấm nhập ô tô Trung Quốc đến tận năm 2042.
+  https://tuoitre.vn/quoc-hoi-my-muon-cam-nhap-o-to-trung-quoc-den-nam-2042-100261209144817959.htm
 - **[6] Ẩn họa chiến tranh hạt nhân từ mô hình AI** – Thanh Niên Thế giới · Wed, 09 Dec 26 0
   Các mô hình trí tuệ nhân tạo (AI) hỗ trợ ra quyết định trong chiến tranh ẩn chứa nguy cơ đưa ra tham vấn có thể khiến tình hình leo thang theo chiều hướng tiêu cực, thậm chí thúc đẩy sử dụng vũ khí hạt nhân.
   https://thanhnien.vn/an-hoa-chien-tranh-hat-nhan-tu-mo-hinh-ai-185261208210147531.htm
 - **[5] Thẩm phán Mỹ bị chỉ trích vì an ủi nghi phạm giết đầu bếp người Trung Quốc** – Tuổi Trẻ Thế giới · 12/8/2026 6:53:0
   Hơn 34.000 người yêu cầu thay thẩm phán thụ lý vụ đầu bếp Trung Quốc bị ba thiếu niên đánh chết ở Brooklyn.
   https://tuoitre.vn/tham-phan-my-bi-chi-trich-vi-an-ui-nghi-pham-giet-dau-bep-nguoi-trung-quoc-100261208181731182.htm
-- **[5] Rộ tin Lầu Năm Góc đã soạn sẵn lệnh ngừng viện trợ Ukraine, rút quân Mỹ khỏi châu Âu** – Tuổi Trẻ Thế giới · 12/8/2026 12:36:
-  Bộ trưởng Chiến tranh Mỹ Pete Hegseth được cho là đã soạn sẵn lệnh ngừng viện trợ cho Ukraine và rút binh sĩ khỏi châu Âu nếu chính phủ liên bang thực sự đóng cửa.
-  https://tuoitre.vn/ro-tin-lau-nam-goc-da-soan-san-lenh-ngung-vien-tro-ukraine-rut-quan-my-khoi-chau-au-100261208120836824.htm
 - **[5] VPBank lập kỷ lục với dịch vụ chuyển tiền quốc tế qua app** – Tuổi Trẻ Kinh doanh · 12/9/2026 12:00:
   Từ đóng học phí, thanh toán chi phí khám chữa bệnh đến chuyển tiền định cư, thừa kế, khách hàng có thể thực hiện ngay trên ứng dụng ngân hàng số VPBank NEO, đồng thời được hưởng nhiều ưu đãi về phí và tỉ giá.
   https://tuoitre.vn/vpbank-lap-ky-luc-voi-dich-vu-chuyen-tien-quoc-te-qua-app-100261209110609181.htm
@@ -48,9 +48,9 @@
 - **[4] Chứng khoán Mỹ sắp có phiên đầu tiên giao dịch 23 giờ một ngày** – VnExpress Kinh doanh · Sun, 06 Dec 2026
   Từ ngày 6/12, Nasdaq và một số sở giao dịch lớn tại Mỹ sẽ kéo dài thời gian giao dịch từ 16 giờ lên 23 giờ mỗi ngày.
   https://vnexpress.net/chung-khoan-my-sap-co-phien-dau-tien-giao-dich-23-gio-mot-ngay-5152985.html
-- **[4] Các tỷ phú thế giới giàu kỷ lục** – VnExpress Kinh doanh · Fri, 04 Dec 2026
-  Hơn 3.000 tỷ phú trên thế giới đang nắm trong tay khối tài sản giá trị kỷ lục gần 20.000 tỷ USD, theo Ngân hàng UBS (Thụy Sĩ).
-  https://vnexpress.net/cac-ty-phu-the-gioi-giau-ky-luc-5152524.html
+- **[4] Đề xuất đổi tên 'Bộ Chiến tranh Mỹ' lặng lẽ biến mất khỏi dự luật quyết định** – Tuổi Trẻ Thế giới · 12/9/2026 3:40:0
+  Hạ viện Mỹ công bố dự thảo cuối cùng của NDAA, trong đó điều khoản đổi tên Bộ Quốc phòng thành Bộ Chiến tranh biến mất.
+  https://tuoitre.vn/de-xuat-doi-ten-bo-chien-tranh-my-lang-le-bien-mat-khoi-du-luat-quyet-dinh-100261209152517259.htm
 - **[4] Thượng viện Mỹ bác kiến nghị ngăn thỏa thuận hạt nhân với Saudi Arabia, Tổng thống Trump chiến thắng** – Tuổi Trẻ Thế giới · 12/9/2026 10:58:
   Với kết quả sít sao 50-49 do một thượng nghị sĩ Đảng Dân chủ vắng mặt vì đột quỵ, Thượng viện Mỹ đã bác nỗ lực ngăn chặn thỏa thuận hạt nhân giữa chính quyền Tổng thống Trump và Saudi Arabia.
   https://tuoitre.vn/thuong-vien-my-bac-kien-nghi-ngan-thoa-thuan-hat-nhan-voi-saudi-arabia-tong-thong-trump-chien-thang-100261209085037115.htm
@@ -69,9 +69,9 @@
 - **[4] Phe Dân chủ Mỹ tung loạt mục tiêu 100 ngày đầu tại Quốc hội, quyết chấm dứt xung đột Iran** – Tuổi Trẻ Thế giới · 12/8/2026 5:28:0
   Đảng Dân chủ sẽ khởi động Quốc hội Mỹ khóa mới bằng hàng loạt dự luật nhằm giảm chi phí sinh hoạt và chống tham nhũng.
   https://tuoitre.vn/phe-dan-chu-my-tung-loat-muc-tieu-100-ngay-dau-tai-quoc-hoi-quyet-cham-dut-xung-dot-iran-100261208132204498.htm
-- **[4] Bộ trưởng Mỹ: Iran sẽ mất toàn bộ nguồn thu dầu mỏ vào cuối tháng 12** – Tuổi Trẻ Thế giới · 12/8/2026 2:59:0
-  Ngày 7-12, Bộ trưởng Tài chính Mỹ Scott Bessent tuyên bố Iran sẽ mất toàn bộ nguồn thu từ dầu mỏ vào cuối tháng này.
-  https://tuoitre.vn/bo-truong-my-iran-se-mat-toan-bo-nguon-thu-dau-mo-vao-cuoi-thang-12-100261208120116936.htm
-- **[4] Ba thiếu niên trong vụ đầu bếp Trung Quốc bị hành hung tử vong ở New York bị xử lý ra sao?** – Tuổi Trẻ Thế giới · 12/8/2026 12:38:
-  Ba thiếu niên bị cáo buộc hành hung khiến một đầu bếp người Trung Quốc tử vong ở New York. Nghi phạm nhỏ nhất mới 12 tuổi.
-  https://tuoitre.vn/ba-thieu-nien-trong-vu-dau-bep-trung-quoc-bi-hanh-hung-tu-vong-o-new-york-bi-xu-ly-ra-sao-10026120812064085.htm
+- **[4] Mỹ dự báo sản lượng cà phê Việt Nam lập kỷ lục, tiệm cận 2 triệu tấn** – Tuổi Trẻ Kinh doanh · 12/9/2026 8:31:0
+  Bộ Nông nghiệp Mỹ (USDA) dự báo sản lượng và khối lượng xuất khẩu cà phê của Việt Nam sẽ cùng thiết lập kỷ lục mới trong niên vụ 2026-2027. Xuất khẩu cà phê sang Mỹ cũng đang tăng mạnh.
+  https://tuoitre.vn/my-du-bao-san-luong-ca-phe-viet-nam-lap-ky-luc-tiem-can-2-trieu-tan-100261208172853704.htm
+- **[4] Giá vàng hôm nay 9-12: Vàng thế giới hụt hơi; vàng nhẫn SJC và PNJ lệch 2,7 triệu đồng/lượng** – Tuổi Trẻ Kinh doanh · 12/9/2026 7:16:0
+  Giá vàng thế giới lùi sát mốc 3.750 USD/ounce trước giờ Fed chốt lãi suất. Trong nước, vàng nhẫn SJC bán ra ở mức 136,3 triệu đồng/lượng, trong khi PNJ chỉ niêm yết ở mức 133,6 triệu đồng/lượng.
+  https://tuoitre.vn/gia-vang-hom-nay-9-12-vang-the-gioi-hut-hoi-vang-nhan-sjc-va-pnj-lech-27-trieu-dong-luong-100261209070144274.htm
