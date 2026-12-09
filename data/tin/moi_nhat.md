@@ -3,9 +3,6 @@
 - **[6] Mỹ cáo buộc nhóm doanh nhân liên quan đến Megaspeed tuồn chip AI sang Trung Quốc** – VnExpress Thế giới · Wed, 09 Dec 2026
   Giới chức Mỹ cáo buộc một CEO Trung Quốc thông đồng với các doanh nhân khác chuyển máy chủ chứa chip AI của Nvidia tới nước này.
   https://vnexpress.net/my-cao-buoc-nhom-doanh-nhan-lien-quan-den-megaspeed-tuon-chip-ai-sang-trung-quoc-5153944.html
-- **[6] Trung Quốc kêu gọi Mỹ trừng phạt hung thủ sát hại đầu bếp gốc Á** – VnExpress Thế giới · Mon, 07 Dec 2026
-  Bộ Ngoại giao Trung Quốc kêu gọi Mỹ trừng phạt những người gây ra cái chết của đầu bếp Jacky Liang, đồng thời ngăn hành vi bạo lực mang tính phân biệt chủng tộc.
-  https://vnexpress.net/trung-quoc-keu-goi-my-trung-phat-hung-thu-sat-hai-dau-bep-goc-a-5153443.html
 - **[6] Loạt ngân hàng hạ chỉ tiêu lợi nhuận vì giảm lãi suất** – VnExpress Kinh doanh · Tue, 08 Dec 2026
   VietABank, Vietbank và SeABank hạ mục tiêu lợi nhuận năm nay từ vài trăm đến nghìn tỷ đồng sau gần hai tháng giảm lãi suất theo chỉ đạo của Ngân hàng Nhà nước.
   https://vnexpress.net/loat-ngan-hang-ha-chi-tieu-loi-nhuan-vi-giam-lai-suat-5153492.html
@@ -75,3 +72,6 @@
 - **[4] Giá vàng hôm nay 9-12: Vàng thế giới hụt hơi; vàng nhẫn SJC và PNJ lệch 2,7 triệu đồng/lượng** – Tuổi Trẻ Kinh doanh · 12/9/2026 7:16:0
   Giá vàng thế giới lùi sát mốc 3.750 USD/ounce trước giờ Fed chốt lãi suất. Trong nước, vàng nhẫn SJC bán ra ở mức 136,3 triệu đồng/lượng, trong khi PNJ chỉ niêm yết ở mức 133,6 triệu đồng/lượng.
   https://tuoitre.vn/gia-vang-hom-nay-9-12-vang-the-gioi-hut-hoi-vang-nhan-sjc-va-pnj-lech-27-trieu-dong-luong-100261209070144274.htm
+- **[4] Mỹ truy tố ba người về tội buôn lậu chip NVIDIA sang Trung Quốc** – Thanh Niên Thế giới · Wed, 09 Dec 26 1
+  Bộ Tư pháp Mỹ ngày 8.12 công bố cáo trạng truy tố 3 người liên quan đến âm mưu vận chuyển trái phép chip NVIDIA sang Trung Quốc, thông qua các công ty bình phong của Megaspeed và một số doanh nghiệp Trung Quốc.
+  https://thanhnien.vn/my-truy-to-ba-nguoi-ve-toi-buon-lau-chip-nvidia-sang-trung-quoc-185261209125708132.htm
