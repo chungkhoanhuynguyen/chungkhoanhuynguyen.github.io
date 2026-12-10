@@ -5,7 +5,7 @@ on:
     paths: ["_video/voice_ab/**", ".github/workflows/voice_ab.yml"]
 jobs:
   ab:
-    strategy: {fail-fast: false, matrix: {m: [C]}}
+    strategy: {fail-fast: false, matrix: {m: [A, B]}}
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
@@ -24,3 +24,17 @@ jobs:
         env: {HN_VOICE_JSON: "${{ secrets.HN_VOICE_JSON }}"}
       - uses: actions/upload-artifact@v4
         with: {name: "ab_${{ matrix.m }}", path: ab_out, retention-days: 7}
+  rel:
+    needs: ab
+    if: always()
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {path: ab}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          ls -R ab
+          F=(); for f in ab/*/A_VieNeu_*.wav ab/*/B_OmniVoice_*.wav ab/*/ref_text.txt; do [ -f "$f" ] && F+=("$f"); done
+          gh release create voice-ab-1012 -R ${{ github.repository }} -t "Nghe thu giong 10/12" -n "A = VieNeu Huy70_HaiDang30 (da cat duoi sss + deesser). B = OmniVoice nhan ban tu mau giong (vn = ban tieng Viet, goc = ban goc). Cung 3 cau. CHUA doi giong san xuat." || true
+          for i in 1 2 3; do gh release upload voice-ab-1012 -R ${{ github.repository }} --clobber "${F[@]}" && break; sleep 10; done

@@ -10,8 +10,22 @@ CAU = [
 ref = hncodec.load(os.path.join(ROOT, "_video/engine/ref_mau.bin"))
 open("ref.ogg", "wb").write(base64.b64decode(ref["ogg_b64"]))
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "ref.ogg", "-ac", "1", "-ar", "24000", "ref.wav"], check=True)
-def norm(i, o):
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", i, "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "24000", "-ac", "1", o], check=True)
+def norm(i, o, af=""):
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", i, "-af", af + "loudnorm=I=-16:TP=-1.5", "-ar", "24000", "-ac", "1", o], check=True)
+def sach_duoi(a, SR):  # chép từ _video/anim3d/vang/tts.py (commit 555c0e2, anh Huy 10/12: cắt đuôi 'sss')
+    f = int(SR * 0.02); n = len(a) // f
+    if n < 8: return a
+    fr = a[:n * f].reshape(n, f); rms = np.sqrt((fr ** 2).mean(1)) + 1e-9
+    zc = (np.abs(np.diff(np.sign(fr), axis=1)) > 0).mean(1)
+    ref = np.median(rms[rms > np.percentile(rms, 40)]); k = n
+    while k > n // 2 and (rms[k - 1] < 0.15 * ref or (zc[k - 1] > 0.35 and rms[k - 1] < 0.6 * ref)): k -= 1
+    a = a[:k * f + int(SR * 0.03)].copy(); m = min(len(a), int(SR * 0.05))
+    a[-m:] *= np.linspace(1, 0, m, dtype=np.float32); return a
+def noi(files, out):  # ghép 3 câu, nghỉ 0,6s, để anh Huy nghe 1 file
+    xs = []
+    for f in files:
+        a, sr = sf.read(f, dtype="float32"); xs += [a, np.zeros(int(sr * 0.6), np.float32)]
+    sf.write(out, np.concatenate(xs), sr)
 mode = sys.argv[1]
 if mode == "A":
     from vieneu import Vieneu
@@ -21,9 +35,10 @@ if mode == "A":
     tts = Vieneu()
     for i, c in enumerate(CAU, 1):
         a = np.asarray(tts.infer(c, voice=V, temperature=0.7), np.float32).reshape(-1)
-        tts.save(a, "t.wav")
+        a = sach_duoi(a, tts.sample_rate); tts.save(a, "t.wav")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "t.wav", "-af", "atempo=0.95", "t2.wav"], check=True)
-        norm("t2.wav", f"{OUT}/A_vieneu_{i}.wav"); print("A", i, flush=True)
+        norm("t2.wav", f"{OUT}/A_vieneu_{i}.wav", "deesser=i=0.6:m=0.5:f=0.5,lowpass=f=11000,"); print("A", i, flush=True)
+    noi([f"{OUT}/A_vieneu_{i}.wav" for i in range(1, 4)], f"{OUT}/A_VieNeu_Huy70_HaiDang30.wav")
 elif mode == "C":
     # VieNeu nhân bản 100% từ mẫu thật của anh Huy (thư viện tự cắt ≤8s): thử 2 khúc mẫu
     from vieneu import Vieneu
@@ -58,6 +73,7 @@ else:
                 a = a.detach().cpu().numpy() if hasattr(a, "detach") else np.asarray(a)
                 sf.write("t.wav", a.reshape(-1).astype(np.float32), 24000)
                 norm("t.wav", f"{OUT}/B_omni_{tag}_{i}.wav"); print("B", tag, i, "%.0fs" % (time.time() - t0), flush=True)
+            noi([f"{OUT}/B_omni_{tag}_{i}.wav" for i in range(1, 4)], f"{OUT}/B_OmniVoice_{tag}.wav")
             del tts
         except Exception:
             traceback.print_exc()
