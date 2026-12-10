@@ -21,9 +21,9 @@
 - **[6] Ẩn họa chiến tranh hạt nhân từ mô hình AI** – Thanh Niên Thế giới · Wed, 09 Dec 26 0
   Các mô hình trí tuệ nhân tạo (AI) hỗ trợ ra quyết định trong chiến tranh ẩn chứa nguy cơ đưa ra tham vấn có thể khiến tình hình leo thang theo chiều hướng tiêu cực, thậm chí thúc đẩy sử dụng vũ khí hạt nhân.
   https://thanhnien.vn/an-hoa-chien-tranh-hat-nhan-tu-mo-hinh-ai-185261208210147531.htm
-- **[5] Sống chông chênh ở Syria hai năm sau khi chính quyền Assad sụp đổ** – VnExpress Thế giới · Thu, 10 Dec 2026
-  Người dân Syria thời kỳ hậu Assad vẫn tin tưởng về tương lai, nhưng thực tế nghèo đói, bất ổn và khủng hoảng kinh tế đang bào mòn dần hy vọng của họ.
-  https://vnexpress.net/song-chong-chenh-o-syria-hai-nam-sau-khi-chinh-quyen-assad-sup-do-5153985.html
+- **[5] Hạ viện Mỹ thông qua dự luật cấm quan chức mua cổ phiếu** – VnExpress Kinh doanh · Thu, 10 Dec 2026
+  Quan chức Mỹ có thể bị cấm mua cổ phiếu, nhằm xoa dịu lo ngại của cử tri về nguy cơ giao dịch nội gián.
+  https://vnexpress.net/ha-vien-my-thong-qua-du-luat-cam-quan-chuc-mua-co-phieu-5154482.html
 - **[5] Fed tăng lãi suất** – VnExpress Kinh doanh · Thu, 10 Dec 2026
   Cục Dự trữ Liên bang Mỹ (Fed) vừa nâng lãi suất thêm 25 điểm cơ bản lần thứ 2 trong năm nay, theo đúng dự báo của thị trường.
   https://vnexpress.net/fed-tang-lai-suat-5154410.html
@@ -45,9 +45,6 @@
 - **[5] Iran từng suýt nhắm vào tàu chiến Mỹ giữa lúc đàm phán căng thẳng** – Thanh Niên Thế giới · Wed, 09 Dec 26 1
   Chủ tịch Quốc hội Iran Mohammad Bagher Ghalibaf cho biết ông đã ra lệnh cho quân đội nước này tấn công nếu các tàu chiến của Mỹ tiếp tục tiến lên giữa lúc hai bên đang đàm phán ở Pakistan.
   https://thanhnien.vn/iran-tung-suyt-nham-vao-tau-chien-my-giua-luc-dam-phan-cang-thang-185261209100132301.htm
-- **[5] Ông Trump duyệt cấp visa cho gia đình đầu bếp Trung Quốc bị đánh chết ở Mỹ** – Thanh Niên Thế giới · Tue, 08 Dec 26 0
-  Tổng thống Mỹ Donald Trump đã đồng ý cấp thị thực cho gia đình ông Lương Kiệt Tài (Liang Jie Cai), đầu bếp nhập cư người Trung Quốc qua đời sau vụ hành hung tại ga tàu điện ngầm ở thành phố New York.
-  https://thanhnien.vn/ong-trump-duyet-cap-visa-cho-gia-dinh-dau-bep-trung-quoc-bi-danh-chet-o-my-185261208084753238.htm
 - **[4] Ý tưởng đổi tên Bộ Quốc phòng Mỹ thành Bộ Chiến tranh 'chết yểu'** – VnExpress Thế giới · Wed, 09 Dec 2026
   Kế hoạch đổi tên Bộ Quốc phòng thành Bộ Chiến tranh "chết yểu" khi không được quốc hội Mỹ đưa vào phiên bản cuối cùng của dự luật ngân sách quốc phòng.
   https://vnexpress.net/y-tuong-doi-ten-bo-quoc-phong-my-thanh-bo-chien-tranh-chet-yeu-5154064.html
@@ -75,3 +72,6 @@
 - **[4] Đặc phái viên Mỹ thông báo đại diện quân đội Mỹ, Ukraine, châu Âu và NATO sắp gặp nhau** – Tuổi Trẻ Thế giới · 12/9/2026 6:55:0
   Đặc phái viên Mỹ Jared Kushner - con rể Tổng thống Trump, thông báo cuộc họp giữa đại diện quân đội Mỹ, Ukraine, châu Âu và NATO về xung đột Nga - Ukraine sẽ diễn ra tại Brussels (Bỉ).
   https://tuoitre.vn/dac-phai-vien-my-thong-bao-dai-dien-quan-doi-my-ukraine-chau-au-va-nato-sap-gap-nhau-100261209062202355.htm
+- **[4] Thiếu khí đốt trầm trọng, Iran cho cả nước nghỉ 1 ngày** – Tuổi Trẻ Thế giới · 12/8/2026 10:15:
+  Iran tuyên bố ngày 9-12 là ngày nghỉ trên toàn quốc nhằm tiết kiệm năng lượng.
+  https://tuoitre.vn/thieu-khi-dot-tram-trong-iran-cho-ca-nuoc-nghi-1-ngay-100261208220602737.htm
