@@ -10661,6 +10661,41 @@ try{(function(){if(/[?&]noblock\b/.test(location.search)||typeof window.__fxp!==
  window.__khoiNL=(v,c)=>window.__fxp(v||'star',c||'#ffb040');
 })()}catch(e){console.warn('khoiNL',e)}
 
+/* ===== BINH KHÍ PHÁT SÁNG (11/12, anh Huy: "vũ khí phát sáng như ảnh gửi"): binh khí của mình có (1) đốm linh quang bay quanh lưỡi theo màu sáng của chính binh khí (hệ/phẩm), lấp lánh, (2) vệt sáng kéo theo khi vung — vung càng nhanh vệt càng rõ, đứng yên thì tắt. Cả hai dựng sẵn, 2 lần vẽ, không tạo vật khi chạy. Tắt: ?nowglow ===== */
+try{(function(){if(/[?&]nowglow\b/.test(location.search))return;const MOB=matchMedia('(pointer:coarse)').matches,NP=MOB?36:64,K=MOB?14:22;
+ const P=new Float32Array(NP*3),PH=new Float32Array(NP),pg=new T.BufferGeometry();pg.setAttribute('position',new T.BufferAttribute(P,3).setUsage(T.DynamicDrawUsage));pg.setAttribute('ph',new T.BufferAttribute(PH,1));for(let i=0;i<NP;i++)PH[i]=Math.random()*100;
+ const pm=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,uniforms:{t:{value:0},c:{value:new T.Color(0x7fd8ff)},k:{value:MOB?420:520}},
+  vertexShader:'attribute float ph;uniform float t,k;varying float a;void main(){vec4 mv=modelViewMatrix*vec4(position,1.);float f=fract(ph+t*.6);a=sin(f*3.1416)*(.55+.45*sin(t*9.+ph*7.));gl_PointSize=min(56.,(.11+.16*sin(f*3.1416))*k/max(1.,-mv.z));gl_Position=projectionMatrix*mv;}',
+  fragmentShader:'uniform vec3 c;varying float a;void main(){vec2 d=gl_PointCoord-.5;float r=dot(d,d)*4.;if(r>1.)discard;float g=exp(-r*3.);gl_FragColor=vec4(c*(g*1.2+pow(g,6.)*1.2),a*g);}'});
+ const pts=new T.Points(pg,pm);pts.frustumCulled=false;pts.renderOrder=61;pts.userData.nomerge=1;pts.visible=false;
+ const TP=new Float32Array(K*2*3),TA=new Float32Array(K*2),tg=new T.BufferGeometry();tg.setAttribute('position',new T.BufferAttribute(TP,3).setUsage(T.DynamicDrawUsage));tg.setAttribute('al',new T.BufferAttribute(TA,1).setUsage(T.DynamicDrawUsage));
+ const ix=[];for(let i=0;i<K-1;i++){const a=i*2;ix.push(a,a+1,a+2,a+1,a+3,a+2)}tg.setIndex(ix);
+ const tm=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,side:T.DoubleSide,uniforms:{c:pm.uniforms.c},vertexShader:'attribute float al;varying float a;void main(){a=al;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'uniform vec3 c;varying float a;void main(){gl_FragColor=vec4(c*.85,a);}'});
+ const trail=new T.Mesh(tg,tm);trail.frustumCulled=false;trail.renderOrder=61;trail.userData.nomerge=1;trail.visible=false;
+ let added=0,W=null,ax=0,lo=0,hi=0,c0=new T.Vector3(),cs=new T.Vector3(),hist=[],last=0,chk=0;const v=new T.Vector3(),b0=new T.Vector3(),b1=new T.Vector3(),bx=new T.Box3(),IM=new T.Matrix4(),tmpC=new T.Color();
+ function setup(w){W=w;w.updateWorldMatrix(true,true);IM.copy(w.matrixWorld).invert();bx.makeEmpty();let best=0;tmpC.set(0x7fd8ff);
+  w.traverse(o=>{if(!o.isMesh||!o.geometry)return;if(!o.geometry.boundingBox)o.geometry.computeBoundingBox();const b=o.geometry.boundingBox.clone().applyMatrix4(new T.Matrix4().multiplyMatrices(IM,o.matrixWorld));bx.union(b);
+   const m=Array.isArray(o.material)?o.material[0]:o.material;if(m&&m.emissive){const e=m.emissive,s=(e.r+e.g+e.b)*(m.emissiveIntensity||1);if(s>best&&(Math.max(e.r,e.g,e.b)-Math.min(e.r,e.g,e.b))>.12){best=s;tmpC.copy(e)}}});
+  if(bx.isEmpty())return;const sz=bx.getSize(v);ax=sz.x>=sz.y&&sz.x>=sz.z?0:sz.y>=sz.z?1:2;lo=bx.min.getComponent(ax);hi=bx.max.getComponent(ax);bx.getCenter(c0);cs.copy(sz);
+  const hsl={};tmpC.getHSL(hsl);pm.uniforms.c.value.setHSL(hsl.h,Math.max(.6,hsl.s),.6);
+  for(let i=0;i<NP;i++)PH[i]=Math.random();pg.attributes.ph.needsUpdate=true;hist=[]}
+ function vis(o){let q=o;while(q){if(!q.visible)return false;q=q.parent}return true}
+ function loc(i,t,out){const f=((PH[i]*7.3+t*.6*(.6+PH[i]))%1),along=lo+(hi-lo)*(.15+.85*((PH[i]*13.7)%1)),r=(.15+.6*f)*Math.max(.08,Math.max(cs.getComponent((ax+1)%3),cs.getComponent((ax+2)%3))*.9),an=PH[i]*40+t*(1.5+PH[i]);
+  out.copy(c0);out.setComponent(ax,along+f*.1*(hi-lo));out.setComponent((ax+1)%3,c0.getComponent((ax+1)%3)+Math.cos(an)*r);out.setComponent((ax+2)%3,c0.getComponent((ax+2)%3)+Math.sin(an)*r);return out}
+ function step(){const now=performance.now(),t=now/1000;if(typeof hero==='undefined'||!hero||!hero.c||(typeof creating!=='undefined'&&creating)){pts.visible=trail.visible=false;return}
+  const w=hero.c.w;if(!w){pts.visible=trail.visible=false;return}if(!added&&typeof scene!=='undefined'){added=1;scene.add(pts,trail)}
+  if(w!==W||now-chk>3000){chk=now;let n=0;w.traverse(o=>{if(o.isMesh)n++});if(w!==W||n!==w.userData.__wgN){w.userData.__wgN=n;setup(w)}}
+  if(!vis(w)||hi-lo<.05){pts.visible=trail.visible=false;return}const M=w.matrixWorld;pm.uniforms.t.value=t;
+  for(let i=0;i<NP;i++){loc(i,t,v).applyMatrix4(M);P[i*3]=v.x;P[i*3+1]=v.y;P[i*3+2]=v.z}pg.attributes.position.needsUpdate=true;pts.visible=true;
+  b0.copy(c0).setComponent(ax,lo+(hi-lo)*.3).applyMatrix4(M);b1.copy(c0).setComponent(ax,hi).applyMatrix4(M);const hp=hero.c.g.position;if(hist.length&&Math.hypot(hp.x-hist[0][7],hp.z-hist[0][9])>2.5)hist=[];hist.unshift([b0.x,b0.y,b0.z,b1.x,b1.y,b1.z,now,hp.x,hp.y,hp.z]);if(hist.length>K)hist.length=K;
+  let sp=0;if(hist.length>2){const a=hist[0],b=hist[2];sp=Math.hypot(a[3]-a[7]-b[3]+b[7],a[4]-a[8]-b[4]+b[8],a[5]-a[9]-b[5]+b[9])/Math.max(.016,(a[6]-b[6])/1000)}
+  const on=Math.min(1,Math.max(0,(sp-1.5)/4));trail.userData.mx=Math.max(trail.userData.mx||0,sp);trail.userData.on=(trail.userData.on||0)*.85+on*.15;const g=trail.userData.on;
+  if(g<.02||hist.length<3){trail.visible=false;return}trail.visible=true;
+  for(let i=0;i<K;i++){const h=hist[Math.min(i,hist.length-1)],f=1-i/(K-1),al=g*f*f*.8;for(let j=0;j<6;j++)TP[i*6+j]=h[j];TA[i*2]=al*.25;TA[i*2+1]=al}
+  tg.attributes.position.needsUpdate=true;tg.attributes.al.needsUpdate=true}
+ const _r=renderer.render;renderer.render=function(s,cam){if(!renderer.getRenderTarget())try{step()}catch(e){window.__wgErr=String(e)}return _r.apply(this,arguments)};window.__wglow=()=>({vis:pts.visible,trail:trail.visible,g:trail.userData.on,c:pm.uniforms.c.value.getHexString(),len:hi-lo,ax,mx:trail.userData.mx});
+})()}catch(e){console.warn('wglow',e)}
+
 window.__wp={renderer,T,WEAPONS,fabaoModel,TIERS,FBE,RT,VB:()=>VB,hero:()=>hero,TD:{tdKiem,tdXuan,tdBang,tdAn,swordRain,phoenix,tornado,maVortex,dQi:()=>dragonE('qi'),dTh:()=>dragonE('thunder'),dFi:()=>dragonE('fire'),dBl:()=>dragonE('blood'),vortex:()=>{const T0=performance.now();maVortex();return performance.now()-T0},ice:()=>{const t=TU.tong,r=TU.realm,l=TU.learned;TU.tong='thuy';TU.realm=4;TU.learned=['Huyền Băng Trảm','Băng Phong Vạn Lý'];hero.mp=100;P.cds[1]=0;try{_useSkill(1+'')}finally{TU.tong=t;TU.realm=r;TU.learned=l}}},TU:()=>TU};setTimeout(()=>{if(typeof TKACCT!=='undefined')TKACCT.boot()},0);
 window.__demo={closeInv:()=>closeInv(),castAt:(id,x,z)=>{const h=heroPos(),o=h.clone(),f=hero.face;h.x=x;h.z=z;hero.face=Math.random()*6.28;try{castCP(id,true)}catch(e){}h.copy(o);hero.face=f},BF,bfJoin,bfBuild,allEnts:()=>ents,ICL:()=>ICL,equipWeapon:(a,b)=>equipWeapon(a,b),wearBest,equip:i=>{equip.silent=1;try{equip(i)}finally{equip.silent=0}},heroPos,TRIB:()=>TRIB,addCorpse,deathDrop,ents:()=>ents,foe:e=>foe(e),castCP,CP,mkBook,learnBook,P2P,NET,itemCard,optHTML,onHunt,rankTick,RANK,WFALL,castFX,VILLC:()=>window.__vc,tribGo,tribReady,needXp,bankPanel,CG,titles,leaveBC,zoneStream,ZPOP,GANGS,PARTY,ptInvite,hit,NET,netUpd,CORPSE,goInt,toggleFly,updFabao,GARR,WFIX,spawnMon,EV,EVT,npcAct,openInv,SQUADS:()=>SQUADS,CIT:()=>CIT,MUS,PK,togglePK,callReinf,maAct,gainXp,realmText,updPK,INV,BC,mkItem,dropItem,enterBC,TU,refreshTL,bloom:()=>bloom,LOOK,buildAvatar,setSW:(a,b,c)=>{hero.vw&&hero.vw.rotation.set(a,b,c)},hero,P,useSkill,ents,setView:(y,p,d)=>{yaw=y;pitch=p;dist=d}};
 }
