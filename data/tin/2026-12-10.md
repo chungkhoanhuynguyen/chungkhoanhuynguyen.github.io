@@ -21,9 +21,6 @@
 - **[6] Quốc hội Mỹ muốn cấm nhập ô tô Trung Quốc đến... năm 2042** – Tuổi Trẻ Thế giới · 12/9/2026 3:12:0
   Dự thảo Đạo luật NDAA 2027 của Mỹ có nhiều điều khoản hạn chế nhắm thẳng vào Trung Quốc, trong đó có đề xuất luật hóa quy định cấm nhập ô tô Trung Quốc đến tận năm 2042.
   https://tuoitre.vn/quoc-hoi-my-muon-cam-nhap-o-to-trung-quoc-den-nam-2042-100261209144817959.htm
-- **[6] Giá vàng thế giới tăng 'ngóng' Fed công bố lãi suất, SJC bán giá 136,5 triệu đồng/lượng** – Tuổi Trẻ Kinh doanh · 12/10/2026 6:21:
-  Giá vàng thế giới có lúc chạm 3.810 USD/ounce, sau đó giảm nhẹ về 3.786,7 USD/ounce. So với phiên trước, giá vàng thế giới vẫn tăng 26,5 USD/ounce.
-  https://tuoitre.vn/gia-vang-the-gioi-tang-ngong-fed-cong-bo-lai-suat-sjc-ban-gia-1365-trieu-dong-luong-100261210011524199.htm
 - **[6] Rộ tin CIA tiết lộ bí mật AI cho doanh nghiệp Mỹ, Trung Quốc phản ứng** – Thanh Niên Thế giới · Thu, 10 Dec 26 1
   Trung Quốc bày tỏ quan ngại trước thông tin Cơ quan Tình báo Trung ương Mỹ (CIA) chia sẻ thông tin tình báo mật về hoạt động trí tuệ nhân tạo (AI) của Trung Quốc với các tập đoàn công nghệ Mỹ nhằm duy trì lợi thế cạnh tr
   https://thanhnien.vn/ro-tin-cia-tiet-lo-bi-mat-ai-cho-doanh-nghiep-my-trung-quoc-phan-ung-185261210122504978.htm
@@ -39,18 +36,12 @@
 - **[5] Fed tăng lãi suất** – VnExpress Kinh doanh · Thu, 10 Dec 2026
   Cục Dự trữ Liên bang Mỹ (Fed) vừa nâng lãi suất thêm 25 điểm cơ bản lần thứ 2 trong năm nay, theo đúng dự báo của thị trường.
   https://vnexpress.net/fed-tang-lai-suat-5154410.html
-- **[5] Tổng thống Putin tổng kết năm 2026: Nhắc đến Ukraine, Kaliningrad, vũ khí hạt nhân** – Tuổi Trẻ Thế giới · 12/10/2026 5:21:
-  Chiến dịch quân sự đặc biệt của Nga tại Ukraine, vùng Kaliningrad, vũ khí hạt nhân... nằm trong số những chủ đề được đề cập tại cuộc họp báo cuối năm của Tổng thống Putin.
-  https://tuoitre.vn/tong-thong-putin-tong-ket-nam-2026-nhac-den-ukraine-kaliningrad-vu-khi-hat-nhan-100261210143829949.htm
 - **[5] Vì sao Fed tiếp tục tăng lãi suất?** – Tuổi Trẻ Thế giới · 12/10/2026 12:18
   Dù đối mặt sức ép yêu cầu hạ lãi suất từ Tổng thống Trump, Fed vẫn phát tín hiệu tiếp tục tăng lãi suất trong năm 2027 để kiềm chế lạm phát.
   https://tuoitre.vn/vi-sao-fed-tiep-tuc-tang-lai-suat-100261210113003698.htm
-- **[5] Đọc nhanh 10-12: Chứng khoán Mỹ đi ngang; Gỗ Trường Thành hủy đại hội cổ đông bất thường** – Tuổi Trẻ Kinh doanh · 12/10/2026 7:17:
-  Fed tăng lãi suất thêm 0,25 điểm phần trăm và phát tín hiệu có thể tăng thêm hai lần năm 2027. Trong nước, nhiều thông tin liên quan đến Gỗ Trường Thành, Nhựa Tiền Phong, Tổng công ty 36...
-  https://tuoitre.vn/doc-nhanh-10-12-chung-khoan-my-di-ngang-go-truong-thanh-huy-dai-hoi-co-dong-bat-thuong-100261210063102794.htm
-- **[5] Fed tăng lãi suất, vàng thế giới bật lên 3.825 USD/ounce, SJC bán giá 136,5 triệu/lượng** – Tuổi Trẻ Kinh doanh · 12/10/2026 7:06:
-  Từ vùng đáy dưới 3.720 USD/ounce sau khi Fed tăng lãi suất, giá vàng thế giới phục hồi lên hơn 3.825 USD/ounce. Trong nước, vàng miếng SJC ở mức 136,5 triệu đồng/lượng.
-  https://tuoitre.vn/fed-tang-lai-suat-vang-the-gioi-bat-len-3825-usd-sjc-ban-1365-trieu--luong-100261210064659054.htm
+- **[5] Tổng thống Putin gửi thông điệp cho Mỹ, Ukraine** – Thanh Niên Thế giới · Thu, 10 Dec 26 2
+  Trong cuộc họp báo cuối năm thường niên kết hợp chương trình hỏi đáp ở Moscow hôm nay 10.12, Tổng thống Nga Vladimir Putin đã đề cập nhiều vấn đề, trong đó có xung đột với Ukraine và vũ khí hạt nhân.
+  https://thanhnien.vn/tong-thong-putin-gui-thong-diep-cho-my-ukraine-185261210204732108.htm
 - **[5] Tin tức quốc tế ngày 10.12: Fed tăng lãi suất, ông Trump nổi đóa** – Thanh Niên Thế giới · Thu, 10 Dec 26 0
   Fed tăng lãi suất, quốc hội Mỹ chạy đua ngăn chặn chính phủ đóng cửa, Giám đốc FBI đến Nga là một số tin tức quốc tế nổi bật ngày 10.12.
   https://thanhnien.vn/tin-tuc-quoc-te-ngay-1012-fed-tang-lai-suat-ong-trump-noi-doa-185261210061059185.htm
@@ -63,9 +54,6 @@
 - **[4] Ý tưởng đổi tên Bộ Quốc phòng Mỹ thành Bộ Chiến tranh 'chết yểu'** – VnExpress Thế giới · Wed, 09 Dec 2026
   Kế hoạch đổi tên Bộ Quốc phòng thành Bộ Chiến tranh "chết yểu" khi không được quốc hội Mỹ đưa vào phiên bản cuối cùng của dự luật ngân sách quốc phòng.
   https://vnexpress.net/y-tuong-doi-ten-bo-quoc-phong-my-thanh-bo-chien-tranh-chet-yeu-5154064.html
-- **[4] Máy bay chính phủ Mỹ hai lần tới Moskva trong ba ngày** – VnExpress Thế giới · Tue, 08 Dec 2026
-  Máy bay do Bộ Tư pháp Mỹ vận hành tiếp tục xuất hiện tại thủ đô Nga sau chuyến ghé thăm cuối tuần qua, song chưa rõ mục đích chuyến đi.
-  https://vnexpress.net/may-bay-chinh-phu-my-hai-lan-toi-moskva-trong-ba-ngay-5153732.html
 - **[4] Nhiều ngân hàng vẫn trả lãi trái phiếu hơn 9,6% một năm** – VnExpress Kinh doanh · Wed, 09 Dec 2026
   Các ngân hàng vừa huy động gần một tỷ USD trái phiếu từ nhà đầu tư nội địa với lãi suất phổ biến lên tới 9,6% một năm.
   https://vnexpress.net/nhieu-ngan-hang-van-tra-lai-trai-phieu-hon-9-6-mot-nam-5154132.html
@@ -75,3 +63,15 @@
 - **[4] Greenland muốn NATO triển khai phái bộ, đợi Mỹ làm rõ kế hoạch xây căn cứ** – Tuổi Trẻ Thế giới · 12/10/2026 3:50:
   Thủ hiến Greenland Jens-Frederik Nielsen cho biết chính quyền của ông đang nỗ lực thiết lập một phái bộ NATO trên hòn đảo.
   https://tuoitre.vn/greenland-muon-nato-trien-khai-phai-bo-doi-my-lam-ro-ke-hoach-xay-can-cu-100261210153343119.htm
+- **[4] Triều Tiên quyết không bỏ vũ khí hạt nhân, Mỹ và Hàn Quốc ra tuyên bố mới** – Tuổi Trẻ Thế giới · 12/10/2026 11:24
+  Mỹ và Hàn Quốc quyết tâm phi hạt nhân hóa Triều Tiên, bất chấp việc giới lãnh đạo Triều Tiên nhiều lần tuyên bố kho vũ khí hạt nhân của Bình Nhưỡng là vĩnh viễn và không thể đảo ngược.
+  https://tuoitre.vn/trieu-tien-quyet-khong-bo-vu-khi-hat-nhan-my-va-han-quoc-ra-tuyen-bo-moi-100261210103947386.htm
+- **[4] Ông Rubio: Mỹ không dư tên lửa đánh chặn để gửi Ukraine, chỉ có 2 cách chấm dứt cuộc chiến** – Tuổi Trẻ Thế giới · 12/10/2026 9:41:
+  Ngoại trưởng Mỹ Marco Rubio vừa đưa ra những bình luận đáng chú ý về xung đột Nga - Ukraine tại cuộc họp báo cuối năm của ông ở Bộ Ngoại giao Mỹ.
+  https://tuoitre.vn/ong-rubio-my-khong-du-ten-lua-danh-chan-de-gui-ukraine-chi-co-2-cach-cham-dut-cuoc-chien-10026121008301697.htm
+- **[4] Lãnh tụ tối cao Mojtaba Khamenei cáo buộc Mỹ, Israel tìm cách chia rẽ người dân Iran** – Tuổi Trẻ Thế giới · 12/9/2026 9:48:0
+  Lãnh tụ tối cao Iran Mojtaba Khamenei cho rằng Mỹ và Israel đang tìm cách gây bất hòa giữa các cộng đồng sắc tộc ở Iran.
+  https://tuoitre.vn/lanh-tu-toi-cao-mojtaba-khamenei-cao-buoc-my-israel-tim-cach-chia-re-nguoi-dan-iran-100261209182150601.htm
+- **[4] Đề xuất đổi tên 'Bộ Chiến tranh Mỹ' lặng lẽ biến mất khỏi dự luật quyết định** – Tuổi Trẻ Thế giới · 12/9/2026 3:40:0
+  Hạ viện Mỹ công bố dự thảo cuối cùng của NDAA, trong đó điều khoản đổi tên Bộ Quốc phòng thành Bộ Chiến tranh biến mất.
+  https://tuoitre.vn/de-xuat-doi-ten-bo-chien-tranh-my-lang-le-bien-mat-khoi-du-luat-quyet-dinh-100261209152517259.htm
