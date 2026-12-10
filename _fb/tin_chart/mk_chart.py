@@ -3,7 +3,11 @@ biểu đồ trắng có nhãn viên thuốc đen + dây dẫn, vùng tô mờ, 
 Dùng: python3 _fb/tin_chart/mk_chart.py cfg.json   (mảng cấu hình, xem mẫu out/*.json)
 cfg: ra, ten, sym, gia (chuỗi), doi (chuỗi), mau_doi ('xanh'|'do'), st [[nhãn,giá trị]...], hook1, hook2,
  loai: 'nen' (ohlc: lay_gia mã + den_ngay) | 'duong' (series: [{ten,mau,diem:[[ngày,giá]...]}]),
- diem [{t,g,chu,dx,dy}], muc [{g,chu}], vung [{tren,duoi,chu,mau}], don_vi, nguon (chữ nhỏ dưới chart)."""
+ diem [{t,g,chu,dx,dy}], muc [{g,chu}], vung [{tren,duoi,chu,mau}], don_vi, nguon (chữ nhỏ dưới chart).
+R&D 10/12 (loai 'nen' mặc định kiểu app giá/TradingView; 'kieu_nen':'cu' = kiểu cũ): trục phiên liền, thân nến 0,72 khe,
+ tag giá cuối màu nến (muc lệch ≤0,3% giá cuối tự nhập vào tag, giữ chữ muc), nhãn MA20/MA50, số trục kiểu Việt,
+ 'pct_tu':'YYYY-MM-DD' (+'pct_chu':'từ đáy 9/11', 'pct_gia' nếu muốn mốc khác đáy/đỉnh phiên đó) = mũi tên + thẻ % thật tới giá cuối,
+ 'le_phai' (mặc định 9 phiên trống bên phải). Ảnh trước/sau: _fb/tin_chart/rd/SS_*.jpg."""
 import sys, os, json, datetime as dt
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '../..')); sys.path.insert(0, ROOT); sys.path.insert(0, ROOT + '/_fb/anh_lo')
 import matplotlib; matplotlib.use('Agg')
