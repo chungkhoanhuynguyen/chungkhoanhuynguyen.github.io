@@ -7165,7 +7165,7 @@ try{(function(){const st=document.createElement('style');st.textContent=`@media 
 #quest{max-height:calc(100vh - 175px)!important;overflow-y:auto!important}
 }`;document.head.appendChild(st)})()}catch(e){}
 /* ===== GỘP XUYÊN CỤM TRONG THÀNH v2 (29/11): mảnh nhà/sạp/cột… đứng yên trong thành gộp theo ô 40 m: mảnh không ảnh gộp chung theo độ nhám (màu chuyển vào màu đỉnh), mảnh có ảnh gộp theo ảnh (màu nhân vào màu đỉnh). Ô ngoài tầm (điện thoại 115 m) không vẽ. Cụm gốc bị game dời/ẩn → tự gỡ, trả lại như cũ. ?nogx để tắt ===== */
-try{(function(){if(/nogx|nogop/.test(location.search))return;const snap=new WeakMap(),done=new WeakSet(),MG=[];let made=0,hid=0;const CELL=40;
+try{(function(){if(/nogx|nogop/.test(location.search))return;const snap=new WeakMap(),done=new WeakSet(),MG=[];let made=0,hid=0;/* 11/12: ô 40 m → 90 m (Full/Cao nhìn cả thành: 201 khối gộp → ít hơn nhiều, không ẩn gì) */const CELL=(new URLSearchParams(location.search).get('gxcell')|0)||(()=>{try{const m=(JSON.parse(localStorage.getItem('tkm_gfx')||'{}').m);return m==='full'||m==='cao'?170:90}catch(e){return 90}})();
  const R=()=>window.__FULLG?1e9:(window.__farR||(window.__LOWPC&&!('ontouchstart'in window)?140:(LITE?115:210)))*(window.__HIG?2:1);
  function roots(){const S=new Set();try{(typeof ents!=='undefined'?ents:[]).forEach(e=>{if(e&&e.c&&e.c.g)S.add(e.c.g)})}catch(e){}try{if(hero&&hero.c)S.add(hero.c.g)}catch(e){}return S}
  function sig(o){const e=o.matrixWorld.elements;return e[12].toFixed(2)+','+e[13].toFixed(2)+','+e[14].toFixed(2)+','+e[0].toFixed(3)+','+e[2].toFixed(3)+(o.visible?1:0)}
