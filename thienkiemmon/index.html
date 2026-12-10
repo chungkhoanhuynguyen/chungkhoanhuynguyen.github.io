@@ -718,7 +718,7 @@ const RMAP_U=[['pelvis','J_Bip_C_Hips'],['spine_01','J_Bip_C_Spine'],['spine_02'
 const RMAP=[...RMAP_U,...RMAP_K.filter(m=>!RMAP_U.some(u=>u[1]===m[1]))];
 RMAP_K.forEach(m=>m[0]=T.PropertyBinding.sanitizeNodeName(m[0]));const WFIX=new T.Quaternion().setFromEuler(new T.Euler(-Math.PI/2,0,0));const rq0=new T.Quaternion(),rq1=new T.Quaternion(),rq2=new T.Quaternion(),rqg=new T.Quaternion(),rv0=new T.Vector3();
 const UAL_AS={Idle:'Idle_Loop',Unarmed_Idle:'Idle_Loop','2H_Melee_Idle':'Sword_Idle',Walking_A:'Walk_Loop',Running_A:'Jog_Fwd_Loop',Jump_Idle:'Jump_Loop',Death_A:'Death01',Spellcast_Long:'Spell_Simple_Idle_Loop',Spellcast_Shoot:'Spell_Simple_Shoot'};
-function rtRig(key,url,map,hip,tpose){new T.GLTFLoader(LM).load(url,gl=>{const G={key,base:gl.scene,map,hip,restS:{}},sb={};G.base.traverse(o=>sb[o.name]=o);const by={};gl.animations.forEach(a=>by[a.name]=a);
+function rtRig(key,url,map,hip,tpose){/* 11/12: tải bản nén .gz (nhỏ 3–4 lần) */gzLoad(new T.GLTFLoader(LM),url,gl=>{const G={key,base:gl.scene,map,hip,restS:{}},sb={};G.base.traverse(o=>sb[o.name]=o);const by={};gl.animations.forEach(a=>by[a.name]=a);
   if(tpose&&by[tpose]){const mx=new T.AnimationMixer(G.base);mx.clipAction(by[tpose]).play();mx.setTime(0);G.base.updateMatrixWorld(true);map.forEach(([s])=>{if(sb[s])G.restS[s]=sb[s].getWorldQuaternion(new T.Quaternion()).invert()});G.hipY=sb[hip].getWorldPosition(new T.Vector3()).y;mx.stopAllAction();mx.uncacheRoot(G.base)}
   else{G.base.updateMatrixWorld(true);map.forEach(([s])=>{if(sb[s])G.restS[s]=sb[s].getWorldQuaternion(new T.Quaternion()).invert()});G.hipY=sb[hip].getWorldPosition(new T.Vector3()).y}
   RT.rigs[key]=G;for(const n in by){if(key==='k'&&(UAL_AS[n]||RT.rigOf[n]==='u'))continue;RT.clips[n]=by[n];RT.rigOf[n]=key}
