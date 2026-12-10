@@ -60,6 +60,9 @@
 - **[4] Chứng khoán Mỹ sắp có phiên đầu tiên giao dịch 23 giờ một ngày** – VnExpress Kinh doanh · Sun, 06 Dec 2026
   Từ ngày 6/12, Nasdaq và một số sở giao dịch lớn tại Mỹ sẽ kéo dài thời gian giao dịch từ 16 giờ lên 23 giờ mỗi ngày.
   https://vnexpress.net/chung-khoan-my-sap-co-phien-dau-tien-giao-dich-23-gio-mot-ngay-5152985.html
+- **[4] Ông Rubio: Mỹ không dư tên lửa đánh chặn để gửi Ukraine, chỉ có 2 cách chấm dứt cuộc chiến** – Tuổi Trẻ Thế giới · 12/10/2026 9:41:
+  Ngoại trưởng Mỹ Marco Rubio vừa đưa ra những bình luận đáng chú ý về xung đột Nga - Ukraine tại cuộc họp báo cuối năm của ông ở Bộ Ngoại giao Mỹ.
+  https://tuoitre.vn/ong-rubio-my-khong-du-ten-lua-danh-chan-de-gui-ukraine-chi-co-2-cach-cham-dut-cuoc-chien-10026121008301697.htm
 - **[4] Lãnh tụ tối cao Mojtaba Khamenei cáo buộc Mỹ, Israel tìm cách chia rẽ người dân Iran** – Tuổi Trẻ Thế giới · 12/9/2026 9:48:0
   Lãnh tụ tối cao Iran Mojtaba Khamenei cho rằng Mỹ và Israel đang tìm cách gây bất hòa giữa các cộng đồng sắc tộc ở Iran.
   https://tuoitre.vn/lanh-tu-toi-cao-mojtaba-khamenei-cao-buoc-my-israel-tim-cach-chia-re-nguoi-dan-iran-100261209182150601.htm
@@ -72,6 +75,3 @@
 - **[4] Đặc phái viên Mỹ thông báo đại diện quân đội Mỹ, Ukraine, châu Âu và NATO sắp gặp nhau** – Tuổi Trẻ Thế giới · 12/9/2026 6:55:0
   Đặc phái viên Mỹ Jared Kushner - con rể Tổng thống Trump, thông báo cuộc họp giữa đại diện quân đội Mỹ, Ukraine, châu Âu và NATO về xung đột Nga - Ukraine sẽ diễn ra tại Brussels (Bỉ).
   https://tuoitre.vn/dac-phai-vien-my-thong-bao-dai-dien-quan-doi-my-ukraine-chau-au-va-nato-sap-gap-nhau-100261209062202355.htm
-- **[4] Thiếu khí đốt trầm trọng, Iran cho cả nước nghỉ 1 ngày** – Tuổi Trẻ Thế giới · 12/8/2026 10:15:
-  Iran tuyên bố ngày 9-12 là ngày nghỉ trên toàn quốc nhằm tiết kiệm năng lượng.
-  https://tuoitre.vn/thieu-khi-dot-tram-trong-iran-cho-ca-nuoc-nghi-1-ngay-100261208220602737.htm
