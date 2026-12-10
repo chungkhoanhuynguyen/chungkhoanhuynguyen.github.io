@@ -1,0 +1,6 @@
+Soát R&D 10/12 – mk_chart.py kiểu app giá/TradingView. Vùng đo: chart x20–700, y200–820 (bỏ thẻ % và tag giá).
+USD truoc: điểm ảnh nến 1218, cột có nến 38%, thân nến (bách phân vị 75) 4px
+USD sau: điểm ảnh nến 5398, cột có nến 71%, thân nến (bách phân vị 75) 2px
+FPT truoc: điểm ảnh nến 5137, cột có nến 50%, thân nến (bách phân vị 75) 4px
+FPT sau: điểm ảnh nến 9530, cột có nến 82%, thân nến (bách phân vị 75) 6px
+Thêm ở bản sau: tag giá cuối màu nến dính trục phải, nhãn MA20/MA50, số trục kiểu Việt (26.200), mũi tên + thẻ % từ mốc (pct_tu), bỏ khoảng nghỉ cuối tuần.
