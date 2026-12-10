@@ -1,0 +1,10 @@
+R&D 10/12 – đọc trang bằng ẢNH vs CÂY DOM (ý tưởng Playwright CLI), 390x844, file cục bộ, chặn mạng ngoài.
+Token ảnh ước theo (390*844)/750 mỗi màn; token aria ước = ký tự/3 (tiếng Việt, ước lượng).
+trang | ảnh (số màn) ~token | aria snapshot ký tự ~token | tràn ngang (DOM)
+index.html | 6 màn ~2634 | 9127 ~3042 | scrollWidth 390 ok
+soi-ma-mien-phi.html | 3 màn ~1317 | 3629 ~1209 | scrollWidth 390 ok
+gia-vang-sjc-hom-nay.html | 5 màn ~2195 | 7954 ~2651 | scrollWidth 390 ok
+dinh-gia-co-phieu.html | 4 màn ~1756 | 12181 ~4060 | scrollWidth 390 ok
+Kết luận: cả cây DOM lẫn ảnh full-page đều ~1–4 nghìn token/trang, DOM KHÔNG rẻ hơn khi đọc cả trang.
+Rẻ thật là đo ĐÚNG CHỖ: 1 phép evaluate (scrollWidth, đếm lỗi JS, tìm phần tử) ~20 token. Quy tắc: kiểm tra web = số từ JS;
+chỉ chụp ảnh khi cần xem thẩm mỹ; snapshot thì ghi ra file và grep/đọc 1 phần tử (giống `playwright-cli snapshot` + `find`).
