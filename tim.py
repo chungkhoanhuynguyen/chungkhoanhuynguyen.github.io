@@ -5,7 +5,7 @@ MUC = [("Top 10 cổ phiếu khỏe nhất", "/#top-10-co-phieu-khoe"), ("Sức 
        ("Bảng giá chứng khoán 3 sàn", "/#banggia"), ("Soi chart cổ phiếu", "/#soichart"), ("So sánh 2 mã cổ phiếu", "/#sosanh"), ("Vĩ mô Việt Nam", "/#vimo"),
        ("Thị trường thế giới, hàng hóa", "/the-gioi-hang-hoa.html"), ("Đánh giá BCTC kết quả kinh doanh quý", "/#bctc"), ("Kết quả kinh doanh quý toàn thị trường: xếp hạng lợi nhuận", "/ket-qua-kinh-doanh-quy.html"), ("Tin tức doanh nghiệp và vĩ mô", "/#tintuc"),
        ("Báo cáo phân tích công ty chứng khoán", "/#baocao"), ("Lịch sự kiện, cổ tức, họp ĐHCĐ", "/#lichsk"), ("Bảng theo dõi cổ phiếu", "/#bang"),
-       ("Hỏi đáp chuyên sâu PRO", "/#hoidap"), ("Tư vấn đầu tư 1:1", "/tu-van-dau-tu-chung-khoan.html"), ("Gửi tích lũy, lợi suất", "/#tichluy"),
+       ("Hỏi đáp chuyên sâu PRO", "/#hoidap"), ("Tư vấn đầu tư 1:1", "/tu-van-dau-tu-chung-khoan.html"), 
        ("Cộng đồng Zalo miễn phí", "/#congdong"), ("Công cụ quản trị rủi ro, tính lãi lỗ", "/#congcu"), ("Seri phân tích cơ bản cho người mới", "/#seri"),
        ("Học chứng khoán từ số 0: lộ trình 7 bước", "/f0/"), ("Lịch sử và câu chuyện chứng khoán", "/#lichsu"), ("Định giá cổ phiếu", "/dinh-gia-co-phieu.html"),
        ("Tra cứu mã cổ phiếu A–Z", "/ma/"), ("Mở tài khoản chứng khoán", "/mo-tai-khoan-chung-khoan.html"), ("Bài học có video", "/hoc/"),
