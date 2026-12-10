@@ -75,3 +75,9 @@ Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D
 - Định nghĩa thuật ngữ đặt ngay sau manh mối có thể lộ lời giải (VS: "giá mua vào" ngay sau manh mối "hai cột số").
 - Mốc "nghỉ ngay Tết" phải tính lại theo đúng ngày đó; "kỷ lục" chỉ khi nguồn nói kỷ lục ("lớn nhất từ 2017" ≠ kỷ lục).
 - Trước khi đặt tên file: kiểm _video/nv1/<ten>.py chưa tồn tại (ql_gia_truoc_giau.py đã là CH0212GG).
+
+## Bổ sung 10/12 22:00 (anh Huy 10/12 – BẮT BUỘC)
+- HÔM NAY 10/12/2026 (thứ Năm). Video đăng 15/12/2026 (thứ Hai). Mốc truyện ≤ 14/12 và sau ngày ra tin.
+- 3D kể chuyện: BỎ hẳn câu kiểu "Nhân vật hư cấu, số liệu thật" / "đây là câu chuyện hư cấu" khỏi lời đọc và chữ trên màn (chỉ được ghi trong MT mô tả YouTube).
+- Giọng đọc mới đã tự áp (engine), không cần làm gì.
+- Tên lô do NV1 giao (20261210_22xx) – không dùng lô khác; tên script do NV1 giao, kiểm chưa tồn tại.
