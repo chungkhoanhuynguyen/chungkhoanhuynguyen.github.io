@@ -54,6 +54,9 @@
 - **[4] Ý tưởng đổi tên Bộ Quốc phòng Mỹ thành Bộ Chiến tranh 'chết yểu'** – VnExpress Thế giới · Wed, 09 Dec 2026
   Kế hoạch đổi tên Bộ Quốc phòng thành Bộ Chiến tranh "chết yểu" khi không được quốc hội Mỹ đưa vào phiên bản cuối cùng của dự luật ngân sách quốc phòng.
   https://vnexpress.net/y-tuong-doi-ten-bo-quoc-phong-my-thanh-bo-chien-tranh-chet-yeu-5154064.html
+- **[4] WGC: 'Giá vàng khó giảm mạnh năm tới, trừ khi có cú sốc lớn'** – VnExpress Kinh doanh · Fri, 11 Dec 2026
+  Hội đồng Vàng thế giới cho rằng giá vàng có thể phục hồi 10-20% nếu kinh tế xấu đi, hoặc cũng có thể giảm trong biên độ 10% nếu lạm phát dai dẳng.
+  https://vnexpress.net/wgc-gia-vang-kho-giam-manh-nam-toi-tru-khi-co-cu-soc-lon-5154729.html
 - **[4] Nhiều ngân hàng vẫn trả lãi trái phiếu hơn 9,6% một năm** – VnExpress Kinh doanh · Wed, 09 Dec 2026
   Các ngân hàng vừa huy động gần một tỷ USD trái phiếu từ nhà đầu tư nội địa với lãi suất phổ biến lên tới 9,6% một năm.
   https://vnexpress.net/nhieu-ngan-hang-van-tra-lai-trai-phieu-hon-9-6-mot-nam-5154132.html
@@ -72,6 +75,3 @@
 - **[4] Lãnh tụ tối cao Mojtaba Khamenei cáo buộc Mỹ, Israel tìm cách chia rẽ người dân Iran** – Tuổi Trẻ Thế giới · 12/9/2026 9:48:0
   Lãnh tụ tối cao Iran Mojtaba Khamenei cho rằng Mỹ và Israel đang tìm cách gây bất hòa giữa các cộng đồng sắc tộc ở Iran.
   https://tuoitre.vn/lanh-tu-toi-cao-mojtaba-khamenei-cao-buoc-my-israel-tim-cach-chia-re-nguoi-dan-iran-100261209182150601.htm
-- **[4] Fed tăng lãi suất nhưng chứng khoán Việt Nam có thể khởi sắc trong năm 2027?** – Tuổi Trẻ Kinh doanh · 12/10/2026 12:39
-  Fed tăng lãi suất thêm 0,25 điểm phần trăm lên 4-4,25% như dự báo. Lãi suất năm 2027 dự báo cao hơn kỳ vọng của thị trường. Tuy nhiên, các chuyên gia cho rằng điều này đã được phản ánh vào giá cổ phiếu.
-  https://tuoitre.vn/fed-tang-lai-suat-nhung-chung-khoan-viet-nam-co-the-khoi-sac-trong-nam-2027-10026121011165343.htm
