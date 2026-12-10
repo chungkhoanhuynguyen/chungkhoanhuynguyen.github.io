@@ -10713,6 +10713,46 @@ try{(function(){if(/[?&]notdblock\b/.test(location.search)||!window.__khoiSH)ret
  try{const o=dragonE;if(!o.__tdb){dragonE=function(t){const r=o.apply(this,arguments);K.go((S,h,f,C)=>{S.dragon(h,f,C(DC[t]||'#9fe8ff'));S.dome(h,f,C(DC[t]||'#9fe8ff'),5,8)});return r};dragonE.__tdb=1}}catch(e){console.warn('tdblock dragonE',e)}
  window.__tdTest=nm=>({tdKiem,swordRain,tdXuan,tdBang,phoenix,tdAn,maVortex,tornado,dragonE:()=>dragonE('qi')})[nm]();
 })()}catch(e){console.warn('tdblock',e)}
+/* ===== THẦN BINH PHẨM CAO (11/12, anh Huy gửi 6 ảnh: "vũ khí nhiều loại, to, nhiều lớp lưỡi, phát sáng"): binh khí phẩm Hoàng trở lên (t≥4) đổi sang dáng thần binh riêng do mình thiết kế — Thương: Long Văn Thương (lưỡi lá dài + 2 vây rồng răng cưa + dải long khí xoắn quanh cán); Đao: Hắc Sát Đao (bản to cong, sống răng cưa, mũi móc); Đại kiếm: Tuyệt Nhận (bản khổng lồ, hai mép răng tinh thể, lõi sáng); Kiếm: Thanh Phong Kiếm (dài mảnh, hộ thủ cánh vút, rãnh sáng). Mép lưỡi phát sáng theo hệ/phẩm, thêm lớp quầng sáng mờ bao quanh lưỡi. Gộp lưới như binh khí cũ. Tắt: ?nothanbinh ===== */
+try{(function(){if(/[?&]nothanbinh\b/.test(location.search)||typeof WEAPONS==='undefined')return;const TB={};
+ const halo=(M)=>{const k='h'+M.edge.emissive.getHex();if(!TB[k]){TB[k]=new T.MeshBasicMaterial({color:M.edge.emissive.clone(),transparent:true,opacity:.42,blending:T.AdditiveBlending,depthWrite:false,side:T.DoubleSide,toneMapped:false,fog:false})}return TB[k]};
+ const P=pts=>{const s=new T.Shape();s.moveTo(pts[0][0],pts[0][1]);for(let i=1;i<pts.length;i++)s.lineTo(pts[i][0],pts[i][1]);s.lineTo(pts[0][0],pts[0][1]);return s};
+ const sym=half=>{const L=half.map(p=>[-p[0],p[1]]),R=half.slice(0,-1).reverse();return P(L.concat(R))};
+ const glowShell=(g,pts,M,sx,sy,oy)=>{for(const k of[1,1.45]){const q=pts.map(p=>[p[0]*(1+(sx-1)*k*1.4),(p[1]-oy)*(1+(sy-1)*k)+oy]);g.add(new T.Mesh(new T.ShapeGeometry(P(q),8),halo(M)))}};
+ const blade=(g,pts,M,th,bs,mat)=>{const sh=P(pts);g.add(new T.Mesh(ext(sh,th,th*1.4,bs),mat||M.steel));g.add(new T.Mesh(ext(sh,.003,.004,bs+.014,1),M.edge))};
+ const saw=(x0,x1,y0,y1,n,amp)=>{const r=[];for(let i=0;i<=n;i++){const f=i/n,x=x0+(x1-x0)*f,y=y0+(y1-y0)*f;r.push([x,y]);if(i<n)r.push([x+amp*(1-f*.6),y+(y1-y0)/n*.45])}return r};
+ function spear(v){const M=wmV(v),g=new T.Group(),t=v.t|0;const S=3.1,top=2.15;
+  const sh=new T.Mesh(new T.CylinderGeometry(.03,.038,S,10),M.wood||M.dsteel);sh.position.y=top-S/2;g.add(sh);
+  for(const y of[-.55,.2,1.0,top-.05]){const r=new T.Mesh(new T.TorusGeometry(.042,.012,5,14),M.gold);r.rotation.x=Math.PI/2;r.position.y=y;g.add(r)}
+  const hd=new T.Group();hd.position.y=top;g.add(hd);
+  const leaf=[[-.05,0],[-.13,.22],[-.11,.5],[0,.92],[.11,.5],[.13,.22],[.05,0]];blade(hd,leaf,M,.012,.02);glowShell(hd,leaf,M,1.45,1.12,0);
+  for(const sx of[-1,1]){const fin=[[.04,.02],[.2,.1],[.36,.3],[.45,.52],[.38,.42],[.4,.36],[.3,.3],[.33,.22],[.22,.16],[.26,.06],[.14,.02],[.18,-.12],[.06,-.04]].map(p=>[p[0]*sx,p[1]]);blade(hd,sx<0?fin.slice().reverse():fin,M,.008,.012);glowShell(hd,fin,M,1.18,1.18,.15)}
+  const gem=new T.Mesh(new T.OctahedronGeometry(.055,0),M.gem);gem.position.y=.02;hd.add(gem);
+  const hp=[];for(let i=0;i<=60;i++){const f=i/60,a=f*Math.PI*2*2.6;hp.push(new T.Vector3(Math.cos(a)*.085,top-1.25+f*1.2,Math.sin(a)*.085))}g.add(new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(hp),90,.011,5,false),M.edge));
+  const tail=new T.Mesh(new T.ConeGeometry(.045,.22,6),M.gold);tail.rotation.x=Math.PI;tail.position.y=top-S-.1;g.add(tail);
+  g.scale.setScalar(t>=5?1.2:1.1);return wrapM(g,.0)}
+ function dao(v){const M=wmV(v),g=new T.Group(),t=v.t|0;
+  const pts=[[-.05,0],[-.08,.35],[-.05,.4],[-.09,.62],[-.055,.67],[-.095,.9],[-.06,.95],[-.08,1.15],[-.02,1.3],[.1,1.5],[.12,1.38],[.2,1.12],[.22,.75],[.18,.35],[.07,0]];
+  blade(g,pts,M,.014,.03);glowShell(g,pts,M,1.3,1.08,.2);
+  const rn=[[-.005,.12],[.035,.12],[.08,.9],[.04,1.15]];g.add(new T.Mesh(ext(P(rn),.002,.004,.004,1),M.rune));
+  const hook=new T.Mesh(new T.TorusGeometry(.06,.012,5,12,Math.PI*1.3),M.gold);hook.position.set(-.07,.5,0);g.add(hook);
+  hilt2(g,M,.4,.2,2,t,true);g.scale.setScalar(t>=5?1.25:1.12);return wrapM(g,.24)}
+ function great(v){const M=wmV(v),g=new T.Group(),t=v.t|0;const L=2.05;
+  const R=[[.12,0]].concat(saw(.19,.2,.12,L*.82,7,.06),[[.06,L*.95],[0,L]]);const half=R.map(p=>p);const pts=half.map(p=>[-p[0],p[1]]).concat(half.slice(0,-1).reverse());
+  blade(g,pts,M,.016,.05);glowShell(g,pts,M,1.22,1.05,.3);
+  const core=sym([[.035,.15],[.05,L*.5],[.03,L*.8],[0,L*.9]]);g.add(new T.Mesh(ext(core,.03,.004,.004,1),M.rune));
+  const wing=sym([[.1,-.02],[.32,.04],[.44,.18],[.36,.12],[.28,.1],[.0,.12]]);g.add(new T.Mesh(ext(wing,.05,.01,.01),M.gold));
+  hilt2(g,M,.5,.24,0,t,true);g.scale.setScalar(t>=5?1.15:1.05);return wrapM(g,.32)}
+ function jian(v){const M=wmV(v),g=new T.Group(),t=v.t|0;const L=1.6;
+  const pts=[[-.04,0],[-.05,L*.7],[-.035,L*.9],[0,L],[.035,L*.9],[.05,L*.7],[.04,0]];blade(g,pts,M,.009,.012);glowShell(g,pts,M,1.9,1.04,.2);
+  g.add(new T.Mesh(ext(sym([[.008,.08],[.01,L*.75],[0,L*.85]]),.012,.002,.002,1),M.rune));
+  for(const sx of[-1,1]){const w=[[.02,-.02],[.16,0],[.3,.12],[.24,.13],[.2,.08],[.1,.06],[.03,.05]].map(p=>[p[0]*sx,p[1]]);g.add(new T.Mesh(ext(P(sx<0?w.reverse():w),.03,.006,.006),M.gold))}
+  hilt2(g,M,.3,.12,1,t,true);g.scale.setScalar(t>=5?1.2:1.1);return wrapM(g,.2)}
+ const MK={spear,dao,great,jian},GC={};
+ for(const k in MK){const W=WEAPONS[k];if(!W||W.__tb)continue;const o=W[1];W[1]=function(v){if(!v||(v.t|0)<4)return o.apply(this,arguments);const key=k+'|'+Math.min(6,v.t|0)+'|'+(v.el||'');let p=GC[key];if(!p){try{p=GC[key]=MK[k](v);p.traverse(q=>{if(q.isMesh){q.geometry.userData.keep=1;q.castShadow=!q.material.transparent}})}catch(e){console.warn('thanbinh',e);return o.apply(this,arguments)}}return p.clone()};W.__tb=1}
+ window.__thanBinh=(k,t,el)=>MK[k]({t:t||5,s:0,el:el||''});window.__eqW=(id)=>{try{equipWeapon(id,true)}catch(e){console.warn(e)}};
+})()}catch(e){console.warn('thanbinh',e)}
+
 window.__wp={renderer,T,WEAPONS,fabaoModel,TIERS,FBE,RT,VB:()=>VB,hero:()=>hero,TD:{tdKiem,tdXuan,tdBang,tdAn,swordRain,phoenix,tornado,maVortex,dQi:()=>dragonE('qi'),dTh:()=>dragonE('thunder'),dFi:()=>dragonE('fire'),dBl:()=>dragonE('blood'),vortex:()=>{const T0=performance.now();maVortex();return performance.now()-T0},ice:()=>{const t=TU.tong,r=TU.realm,l=TU.learned;TU.tong='thuy';TU.realm=4;TU.learned=['Huyền Băng Trảm','Băng Phong Vạn Lý'];hero.mp=100;P.cds[1]=0;try{_useSkill(1+'')}finally{TU.tong=t;TU.realm=r;TU.learned=l}}},TU:()=>TU};setTimeout(()=>{if(typeof TKACCT!=='undefined')TKACCT.boot()},0);
 window.__demo={closeInv:()=>closeInv(),castAt:(id,x,z)=>{const h=heroPos(),o=h.clone(),f=hero.face;h.x=x;h.z=z;hero.face=Math.random()*6.28;try{castCP(id,true)}catch(e){}h.copy(o);hero.face=f},BF,bfJoin,bfBuild,allEnts:()=>ents,ICL:()=>ICL,equipWeapon:(a,b)=>equipWeapon(a,b),wearBest,equip:i=>{equip.silent=1;try{equip(i)}finally{equip.silent=0}},heroPos,TRIB:()=>TRIB,addCorpse,deathDrop,ents:()=>ents,foe:e=>foe(e),castCP,CP,mkBook,learnBook,P2P,NET,itemCard,optHTML,onHunt,rankTick,RANK,WFALL,castFX,VILLC:()=>window.__vc,tribGo,tribReady,needXp,bankPanel,CG,titles,leaveBC,zoneStream,ZPOP,GANGS,PARTY,ptInvite,hit,NET,netUpd,CORPSE,goInt,toggleFly,updFabao,GARR,WFIX,spawnMon,EV,EVT,npcAct,openInv,SQUADS:()=>SQUADS,CIT:()=>CIT,MUS,PK,togglePK,callReinf,maAct,gainXp,realmText,updPK,INV,BC,mkItem,dropItem,enterBC,TU,refreshTL,bloom:()=>bloom,LOOK,buildAvatar,setSW:(a,b,c)=>{hero.vw&&hero.vw.rotation.set(a,b,c)},hero,P,useSkill,ents,setView:(y,p,d)=>{yaw=y;pitch=p;dist=d}};
 }
