@@ -87,7 +87,7 @@ def head(title, desc, url, ld):
 <link rel="icon" href="/img/fav-32.png"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=Playfair+Display:wght@800;900&display=swap">
 <style>{CSS}.mt{{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0 18px}}.mt td{{border-bottom:1px solid var(--line);padding:8px 6px}}.mt td.r{{text-align:right;font-variant-numeric:tabular-nums}}.mt td.n{{color:var(--mute);font-size:13px;text-align:right}}.up{{color:#0a8a4a}}.dn{{color:#c0392b}}.az{{columns:4 120px;font-size:15px;line-height:1.9}}.az a{{text-decoration:none}}.tag{{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:2px 8px;background:#f1eef6}}{soi3.CSS}</style><script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head><body>
 <header class="top"><div class="in"><a class="brand" href="/">HUY NGUYỄN <b>·</b> CHỨNG KHOÁN</a><nav class="nav"><a href="/#timnhanh">🔎 Tìm</a><a href="/mo-tai-khoan-chung-khoan.html">Mở TK</a><a href="/ma/">Mã CP</a><a href="/f0/">F0</a><a href="/hoc/">Bài học</a></nav></div></header>"""
-FOOT = """<footer>© Chứng Khoán Huy Nguyễn · <a href="/">chungkhoanhuynguyen.com</a><br>Thông tin tổng hợp từ dữ liệu thị trường và báo cáo tài chính, tham khảo, không phải khuyến nghị mua bán.<br><a href="/gioi-thieu.html">Giới thiệu</a> · <a href="/lien-he.html">Liên hệ</a> · <a href="/chinh-sach-bao-mat.html">Chính sách bảo mật</a></footer></body></html>"""
+FOOT = """<footer>© Chứng Khoán Huy Nguyễn · <a href="/">chungkhoanhuynguyen.com</a><br>Thông tin tổng hợp từ dữ liệu thị trường và báo cáo tài chính, tham khảo, không phải khuyến nghị mua bán.<br><a href="/gioi-thieu.html">Giới thiệu</a> · <a href="/tac-gia-huy-nguyen.html">Tác giả</a> · <a href="/lien-he.html">Liên hệ</a> · <a href="/chinh-sach-bao-mat.html">Chính sách bảo mật</a></footer></body></html>"""
 
 os.makedirs(os.path.join(ROOT, "ma"), exist_ok=True)
 keep = set(); made = []; N3 = []
@@ -122,6 +122,26 @@ def bctc_tinh(s, B):
         sm = f"Theo báo cáo tài chính hợp nhất {ql}, {s} lãi sau thuế công ty mẹ {_nt(ln[0])} tỷ đồng{ys}" + (f"; tổng tài sản {_nt(ta)} tỷ đồng" if ta else "") + "."
         faq = [(f"Lợi nhuận {ql} của {s} là bao nhiêu?", sm), (f"Xem báo cáo tài chính {s} ở đâu?", f"Trang này có đủ cân đối kế toán, kết quả kinh doanh, lưu chuyển tiền tệ và chỉ số tài chính của {s} theo 8 quý và 5 năm, tải được về Excel.")]
     return f"<p>{sm}</p>{t}", faq, ql
+
+# Web 10/12 (SEO: trang /ma/ khác biệt + liên kết nội bộ): gom bài /hoc/ và /f0/ thật sự nói về từng mã (mã ở tiêu đề hoặc ≥2 lần trong thân bài)
+import glob as _g0, collections as _c0
+_LQ = _c0.defaultdict(list); _BO = {"HCM", "VND", "NAV", "VPS", "DMX", "BMI", "CCC", "ABS", "SGN", "VIP", "AAA"}
+_SY = set(SYMS); _WD = "A-Za-z0-9À-ỹĐđ"; _RX = re.compile(r"(?<![%s])([A-Z0-9]{3})(?![%s])" % (_WD, _WD))
+for _p in sorted(_g0.glob(os.path.join(ROOT, "hoc", "*.html")) + _g0.glob(os.path.join(ROOT, "f0", "*.html"))):
+    if _p.endswith("index.html"): continue
+    _t = open(_p, encoding="utf-8", errors="ignore").read()
+    if "noindex" in _t[:6000] or 'rel="canonical"' not in _t: continue
+    _rel = "/" + os.path.relpath(_p, ROOT).replace(os.sep, "/")
+    _cm = re.search(r'rel="canonical" href="https://chungkhoanhuynguyen\.com([^"]+)"', _t)
+    if not _cm or _cm.group(1) != _rel: continue  # bỏ trang phụ đã gộp (canonical về trang khác)
+    _i = _t.find("<h1"); _h1 = re.search(r"<h1[^>]*>(.*?)</h1>", _t, re.S)
+    if _i < 0 or not _h1: continue
+    _j = min([k for k in (_t.find(x, _i) for x in ('<div class="pn"', "<section", '<div class="cta"', "<h2>Đọc tiếp", "<h2>Xem thêm", '<div class="mk"', "<footer")) if k > 0] or [len(_t)])
+    _tt = html.unescape(re.sub(r"<[^>]+>", " ", _h1.group(1))).strip(); _bd = html.unescape(re.sub(r"<[^>]+>", " ", _t[_i:_j]))
+    _ti = set(_RX.findall(_tt))
+    for _m, _n in _c0.Counter(_RX.findall(_bd)).items():
+        if _m in _SY and _m not in _BO and (_m in _ti or _n >= 2): _LQ[_m].append((_m in _ti, _n, _rel, _tt, _rel.startswith("/hoc/")))
+for _m in _LQ: _LQ[_m].sort(key=lambda z: (-z[0], -z[1], z[2]))
 
 for s in SYMS:
     x = S[s]; r = FD[s]; name = x[2] if x[2] and x[2] != s else s; ex = EXN[x[1]]
@@ -240,6 +260,8 @@ for s in SYMS:
                 note = f"<p>P/E của {e(s)} ({nf(pe,1)} lần) đang {'cao hơn' if pe > mpe else 'thấp hơn'} trung vị nhóm {e(ng.lower())} ({nf(mpe,1)} lần). Định giá thấp hơn chưa chắc rẻ: cần xem thêm tăng trưởng lợi nhuận và chất lượng tài sản.</p>"
             P.append(f"<h2>So sánh {e(s)} với cổ phiếu cùng ngành {e(ng.lower())}</h2>" + note +
                      "<div style='overflow-x:auto'><table class='mt'><tr><td><b>Mã</b></td><td class='r'><b>Giá</b></td><td class='r'><b>P/E</b></td><td class='r'><b>P/B</b></td><td class='r'><b>ROE</b></td><td class='r'><b>1 năm</b></td></tr>" + "".join(trs) + "</table></div>")
+    _lq = _LQ.get(s, [])[:6]
+    if _lq: P.append(f"<h2>Bài viết và video có nói về {e(s)}</h2><ul>" + "".join(f'<li><a href="{u}">{e(tt)}</a>' + (" <small>(có video)</small>" if hv else "") + "</li>" for _a, _b, u, tt, hv in _lq) + "</ul>")
     same = [t for t in SYMS if S[t][1] == x[1] and t != s]
     i0 = SYMS.index(s); near = [t for t in SYMS[max(0, i0 - 4): i0 + 5] if t != s][:8]
     P.append("<h2>Mã cổ phiếu khác</h2><p>" + " · ".join(f'<a href="/ma/{t}.html">{t}</a>' for t in near) + ' · <a href="/ma/">Tất cả mã</a></p>')
@@ -306,11 +328,21 @@ _NF0 = len([x for x in _gl.glob(os.path.join(ROOT, "f0", "*.html")) if not x.end
 _NHOC = len([x for x in _gl.glob(os.path.join(ROOT, "hoc", "*.html")) if not x.endswith("index.html")])
 EXTRA.append(page("gioi-thieu.html", "Giới thiệu Chứng Khoán Huy Nguyễn | chungkhoanhuynguyen.com",
      "Giới thiệu website Chứng Khoán Huy Nguyễn: kiến thức chứng khoán miễn phí cho người mới, dữ liệu cổ phiếu cập nhật mỗi ngày, báo cáo lệnh công khai.",
-     "Giới thiệu", ["<p><b>Chứng Khoán Huy Nguyễn</b> (chungkhoanhuynguyen.com) là website chia sẻ kiến thức đầu tư chứng khoán Việt Nam do Huy Nguyễn xây dựng, hướng tới người mới bắt đầu và nhà đầu tư cá nhân muốn đầu tư bài bản, dài hạn.</p>",
+     "Giới thiệu", ["<p><b>Chứng Khoán Huy Nguyễn</b> (chungkhoanhuynguyen.com) là website chia sẻ kiến thức đầu tư chứng khoán Việt Nam do <a href='/tac-gia-huy-nguyen.html'>Huy Nguyễn</a> xây dựng, hướng tới người mới bắt đầu và nhà đầu tư cá nhân muốn đầu tư bài bản, dài hạn.</p>",
      "<h2>Website có gì?</h2><ul><li><a href='/f0/'>Cẩm nang F0</a>: hơn " + str(_NF0 // 100 * 100) + " bài kiến thức miễn phí từ cơ bản đến nâng cao, viết dễ hiểu, cập nhật liên tục.</li><li><a href='/hoc/'>Thư viện bài học có video</a>: " + str(_NHOC) + " bài, mỗi bài kèm video YouTube, tóm tắt và nguồn số liệu.</li><li><a href='/ma/'>Trang từng mã cổ phiếu</a> (" + str(len(made)) + " mã): giá, P/E, P/B, ROE, kết quả kinh doanh, cập nhật mỗi ngày từ dữ liệu thị trường và báo cáo tài chính.</li><li><a href='/bao-cao-2026.html'>Báo cáo lệnh</a> công khai, gồm cả các năm lỗ.</li></ul>",
      "<h2>Công cụ miễn phí</h2><ul><li><a href='/soi-ma-mien-phi.html'>Soi mã cổ phiếu</a>: gõ mã, xem đèn xanh, vàng, đỏ cho 3 dòng báo cáo tài chính hay giấu rủi ro nhất (lỗ lũy kế, lãi vay, dòng tiền kinh doanh).</li><li><a href='/dinh-gia-co-phieu.html'>Bảng định giá</a>: P/E, P/B, ROE của các mã vốn hóa lớn so với trung vị thị trường.</li><li><a href='/ket-qua-kinh-doanh-quy.html'>Kết quả kinh doanh quý</a>: doanh thu, lợi nhuận từng doanh nghiệp so với cùng kỳ.</li><li><a href='/the-gioi-hang-hoa.html'>Thế giới và hàng hóa</a>: chỉ số chứng khoán thế giới, USD, dầu, vàng trong ngày.</li><li><a href='/gia-vang-sjc-hom-nay.html'>Giá vàng SJC hôm nay</a> và chênh lệch với giá thế giới.</li><li><a href='/may-tinh-vay-mua-nha.html'>Máy tính vay mua nhà</a> và <a href='/phep-thu-no.html'>phép thử nợ 3 câu</a> cho tài chính gia đình.</li></ul><p>Các công cụ chạy ngay trên trình duyệt, không cần đăng ký, không hỏi thông tin cá nhân. Bài viết được sắp theo <a href='/chu-de/'>chủ đề</a> (vàng, lãi suất, nhà đất, đọc báo cáo tài chính, tin nóng tiền túi) để người mới đọc theo thứ tự dễ hiểu.</p>",
      "<h2>Nguyên tắc nội dung</h2><ul><li>Số liệu lấy từ dữ liệu thị trường và báo cáo tài chính công bố, ghi rõ thời điểm.</li><li>Nội dung là kiến thức và quan điểm cá nhân, không phải khuyến nghị mua bán chứng khoán.</li><li>Nhấn mạnh quản trị rủi ro và quản trị vốn trước lợi nhuận.</li></ul>",
      "<h2>Kênh khác</h2><p>Video phân tích trên <a href='https://www.youtube.com/@chungkhoanhuynguyen' rel='noopener'>YouTube Chứng Khoán Huy Nguyễn</a>. Cộng đồng trao đổi trên <a href='https://zalo.me/g/jbnbiq994' rel='noopener'>nhóm Zalo</a>. Góp ý, báo lỗi số liệu: xem trang <a href='/lien-he.html'>Liên hệ</a>.</p>", NAV]))
+# Web 10/12 (SEO P1, YMYL): trang tác giả + chính sách biên tập. Anh Huy 10/12: KHÔNG ghi chức danh công ty chứng khoán. Chỉ dùng thông tin đã có trên web, không thêm bằng cấp/thành tích.
+EXTRA.append(page("tac-gia-huy-nguyen.html", "Huy Nguyễn – tác giả và chính sách biên tập | Chứng Khoán Huy Nguyễn",
+     "Huy Nguyễn, người viết và chịu trách nhiệm nội dung chungkhoanhuynguyen.com: viết về điều gì, lấy số liệu từ đâu, cập nhật và sửa lỗi thế nào.",
+     "Huy Nguyễn – tác giả", [
+     "<p><b>Huy Nguyễn</b> là người xây dựng, viết và chịu trách nhiệm nội dung của Chứng Khoán Huy Nguyễn: website chungkhoanhuynguyen.com và kênh <a href='https://www.youtube.com/@chungkhoanhuynguyen' rel='noopener'>YouTube Chứng Khoán Huy Nguyễn</a>.</p>",
+     "<h2>Viết về điều gì</h2><ul><li>Kiến thức chứng khoán cho người mới: <a href='/f0/'>Cẩm nang F0</a> (hơn " + str(_NF0 // 100 * 100) + " bài).</li><li>Đọc báo cáo tài chính, chu kỳ ngành, dòng tiền và rủi ro của doanh nghiệp: <a href='/ma/'>trang từng mã cổ phiếu</a> và <a href='/soi-ma-mien-phi.html'>công cụ Soi 3 dòng</a>.</li><li>Vĩ mô và tài chính gia đình qua video: <a href='/hoc/'>thư viện bài học có video</a> (" + str(_NHOC) + " bài).</li><li>Quản trị rủi ro, quản trị vốn và kỷ luật đầu tư.</li><li>Lịch sử lệnh công khai trong <a href='/bao-cao-2026.html'>Báo cáo lệnh 2016–2026</a>, gồm cả các năm lỗ.</li></ul>",
+     "<h2 id='bien-tap'>Chính sách biên tập</h2><ul><li><b>Nguồn số liệu:</b> giá giao dịch lấy từ dữ liệu thị trường; số tài chính lấy từ báo cáo tài chính doanh nghiệp đã công bố. Mỗi bảng ghi rõ kỳ báo cáo hoặc ngày dữ liệu.</li><li><b>Dữ kiện và quan điểm:</b> số liệu và sự kiện được ghi kèm nguồn; phần nhận xét là quan điểm cá nhân và được viết tách riêng.</li><li><b>Không khuyến nghị:</b> nội dung không đưa giá mục tiêu, không hô mua bán và không cam kết lợi nhuận. Quyết định đầu tư là của người đọc.</li><li><b>Cập nhật:</b> trang mã cổ phiếu cập nhật giá mỗi phiên và cập nhật số tài chính khi doanh nghiệp công bố báo cáo mới. Bài kiến thức chỉ sửa khi có thông tin mới hoặc phát hiện sai.</li><li><b>Sửa lỗi:</b> thấy số sai hoặc thông tin cũ, anh chị báo qua trang <a href='/lien-he.html'>Liên hệ</a> hoặc Zalo 0365.188.286. Lỗi được sửa trực tiếp trên bài.</li><li><b>Công cụ hỗ trợ:</b> một phần bảng số và bản nháp được tạo tự động từ dữ liệu, sau đó được kiểm lại trước khi đăng.</li></ul>",
+     "<h2>Liên hệ</h2><p>Kênh chính thức: website chungkhoanhuynguyen.com, <a href='https://www.youtube.com/@chungkhoanhuynguyen' rel='noopener'>YouTube</a>, <a href='https://zalo.me/g/jbnbiq994' rel='noopener'>nhóm Zalo cộng đồng</a>, Zalo 0365.188.286. Xem thêm <a href='/gioi-thieu.html'>Giới thiệu</a>.</p>", NAV],
+     [{"@type": "ProfilePage", "url": B + "/tac-gia-huy-nguyen.html", "mainEntity": {"@type": "Person", "@id": B + "/tac-gia-huy-nguyen.html#huy", "name": "Huy Nguyễn", "url": B + "/tac-gia-huy-nguyen.html",
+       "sameAs": ["https://www.youtube.com/@chungkhoanhuynguyen"], "knowsAbout": ["Chứng khoán", "Báo cáo tài chính", "Quản trị rủi ro"]}}]))
 _LH = (page("lien-he.html", "Liên hệ | Chứng Khoán Huy Nguyễn",
      "Thông tin liên hệ Chứng Khoán Huy Nguyễn: Zalo, nhóm cộng đồng, kênh YouTube.",
      "Liên hệ", ["<p>Mọi góp ý về nội dung, báo lỗi số liệu hoặc trao đổi hợp tác, anh chị có thể liên hệ:</p>",
@@ -496,7 +528,7 @@ EXTRA.append(page("phep-thu-no.html", "Phép thử nợ 3 câu: nhà mình nợ 
      "Phép thử nợ của nhà mình", body,
      [{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqn]}]))
 sp = os.path.join(ROOT, "sitemap.xml"); sm = open(sp, encoding="utf-8").read()
-sm = re.sub(r"<url><loc>" + re.escape(B) + r"/(ma/[^<]*|thi-truong-chung-khoan-hom-nay\.html|dinh-gia-co-phieu\.html|tu-van-dau-tu-chung-khoan\.html|gioi-thieu\.html|lien-he\.html|chinh-sach-bao-mat\.html|the-gioi-hang-hoa\.html|ket-qua-kinh-doanh-quy\.html|soi-ma-mien-phi\.html|gia-vang-sjc-hom-nay\.html|may-tinh-vay-mua-nha\.html|phep-thu-no\.html)</loc>.*?</url>\n", "", sm)
+sm = re.sub(r"<url><loc>" + re.escape(B) + r"/(ma/[^<]*|thi-truong-chung-khoan-hom-nay\.html|dinh-gia-co-phieu\.html|tu-van-dau-tu-chung-khoan\.html|gioi-thieu\.html|tac-gia-huy-nguyen\.html|lien-he\.html|chinh-sach-bao-mat\.html|the-gioi-hang-hoa\.html|ket-qua-kinh-doanh-quy\.html|soi-ma-mien-phi\.html|gia-vang-sjc-hom-nay\.html|may-tinh-vay-mua-nha\.html|phep-thu-no\.html)</loc>.*?</url>\n", "", sm)
 add = "".join(f"<url><loc>{u}</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>\n" for u in EXTRA) + f"<url><loc>{B}/ma/</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>\n" + \
       "".join(f"<url><loc>{B}/ma/{t}.html</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>\n" for t in made)
 sm = sm.replace("</urlset>", add + "</urlset>")
