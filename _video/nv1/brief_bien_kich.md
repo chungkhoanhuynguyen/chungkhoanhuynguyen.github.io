@@ -81,3 +81,10 @@ Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D
 - 3D kể chuyện: BỎ hẳn câu kiểu "Nhân vật hư cấu, số liệu thật" / "đây là câu chuyện hư cấu" khỏi lời đọc và chữ trên màn (chỉ được ghi trong MT mô tả YouTube).
 - Giọng đọc mới đã tự áp (engine), không cần làm gì.
 - Tên lô do NV1 giao (20261210_22xx) – không dùng lô khác; tên script do NV1 giao, kiểm chưa tồn tại.
+
+## Bổ sung 10/12 23:00 (lỗi người chấm bắt lượt 10/12 – 5 video 15/12)
+- Lần 3 lỗi "2 số trên tiêu đề khác kỳ/khác thước" (TP: tăng trưởng 9T/2026 + thu nhập 2025) → tiêu đề phải cùng kỳ CÙNG đơn vị; badge ghi kỳ không cứu được (tiêu đề hiện riêng ở gợi ý/tìm kiếm).
+- Pháp lý: mua bán ngoại tệ sai chỗ nay theo NĐ 340/2025/NĐ-CP (hiệu lực 9/2/2026), KHÔNG còn NĐ 88/2019. Địa giới: Quảng Ninh (1/9/2026) và Bắc Ninh (20/9/2026) là thành phố trực thuộc TW – không gọi "tỉnh" ở thời điểm sau đó.
+- Mốc dự kiến chưa có quyết định (ngày mở sân bay…) không đưa lên bìa như sự thật; ghi "mốc cũ/đề xuất".
+- Ô "giống 2 khác 2": điểm "giống" phải CÙNG thước đo cả hai lần (không ghép % trong số DN giải thể với % trong số DN đang hoạt động).
+- Mọi nhãn checklist ≤32 ký tự TÍNH CẢ "Giống: "/"Khác: ".
