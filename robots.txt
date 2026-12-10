@@ -27,5 +27,9 @@ User-agent: ImagesiftBot
 Disallow: /bao-cao-2026.html
 
 Sitemap: https://chungkhoanhuynguyen.com/sitemap.xml
+Sitemap: https://chungkhoanhuynguyen.com/sitemap-f0.xml
+Sitemap: https://chungkhoanhuynguyen.com/sitemap-ma.xml
+Sitemap: https://chungkhoanhuynguyen.com/sitemap-hoc.xml
+Sitemap: https://chungkhoanhuynguyen.com/sitemap-trang.xml
 Disallow: /nhandinhthitruong/
 Sitemap: https://chungkhoanhuynguyen.com/game/sitemap.xml

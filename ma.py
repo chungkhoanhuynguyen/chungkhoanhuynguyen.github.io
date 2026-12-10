@@ -123,6 +123,69 @@ def bctc_tinh(s, B):
         faq = [(f"Lợi nhuận {ql} của {s} là bao nhiêu?", sm), (f"Xem báo cáo tài chính {s} ở đâu?", f"Trang này có đủ cân đối kế toán, kết quả kinh doanh, lưu chuyển tiền tệ và chỉ số tài chính của {s} theo 8 quý và 5 năm, tải được về Excel.")]
     return f"<p>{sm}</p>{t}", faq, ql
 
+def bctc_nam(s, B):
+    """Web 10/12 (làm dày /ma/): bảng 5 năm tĩnh + câu tóm tắt riêng từng mã, số từ BCTC năm đã công bố."""
+    y = B.get("y") or {}; d = (y.get("d") or [])[:5]
+    if len(d) < 3: return ""
+    bs, is_, cf = y.get("bs", []), y.get("is", []), y.get("cf", [])
+    bank = B.get("f") == "bank"
+    dt = _bf(is_, "thu nhập lãi thuần") if bank else _bf(is_, "doanh thu thuần", "cộng doanh thu hoạt động", "doanh thu hoạt động")
+    ln = _bf(is_, "lợi nhuận sau thuế của công ty mẹ", "lợi nhuận sau thuế của cổ đông", "lợi nhuận sau thuế thu nhập doanh nghiệp")
+    vc = _bf(bs, "vốn chủ sở hữu"); lg = None if bank else _bf(is_, "lợi nhuận gộp")
+    ck = _bf(cf, "lưu chuyển tiền thuần từ hoạt động kinh doanh", "lưu chuyển tiền thuần từ các hoạt động sản xuất", "lưu chuyển tiền thuần từ hoạt động sản xuất")
+    if not ln or not any(v is not None for v in ln[:len(d)]): return ""
+    g = lambda v, i: v[i] if v and i < len(v) else None
+    roe = [(g(ln, i) / g(vc, i) * 100) if g(ln, i) is not None and g(vc, i) else None for i in range(len(d))]
+    bg = [(g(lg, i) / g(dt, i) * 100) if g(lg, i) is not None and g(dt, i) else None for i in range(len(d))] if lg and dt else None
+    R = [("Thu nhập lãi thuần" if bank else "Doanh thu thuần", dt and [_nt(g(dt, i)) for i in range(len(d))]),
+         ("Lợi nhuận sau thuế công ty mẹ", [_nt(g(ln, i)) for i in range(len(d))]),
+         ("Biên lợi nhuận gộp", bg and [("–" if v is None else f"{v:.1f}%".replace(".", ",")) for v in bg]),
+         ("Vốn chủ sở hữu cuối năm", vc and [_nt(g(vc, i)) for i in range(len(d))]),
+         ("ROE (lãi ÷ vốn chủ cuối năm)", [("–" if v is None else f"{v:.1f}%".replace(".", ",")) for v in roe]),
+         ("Dòng tiền kinh doanh", ck and [_nt(g(ck, i)) for i in range(len(d))])]
+    R = [(a, v) for a, v in R if v]
+    nm = [x[:4] for x in d]
+    t = ("<div style='overflow-x:auto;max-width:100%'><table class='mt'><tr><td><b>Tỷ đồng</b></td>" + "".join(f"<td class='r'><b>{x}</b></td>" for x in nm) + "</tr>" +
+         "".join(f"<tr><td>{a}</td>" + "".join(f"<td class='r'>{z}</td>" for z in v) + "</tr>" for a, v in R) + "</table></div>")
+    L = [(nm[i], ln[i]) for i in range(len(d)) if i < len(ln) and ln[i] is not None]
+    cau = []
+    if len(L) >= 3:
+        hi = max(L, key=lambda z: z[1]); lo = min(L, key=lambda z: z[1])
+        cau.append(f"Trong {len(L)} năm {L[-1][0]}–{L[0][0]}, {s} lãi cao nhất năm {hi[0]} ({_nt(hi[1])} tỷ) và thấp nhất năm {lo[0]} ({_nt(lo[1])} tỷ).")
+        if L[-1][1] > 0 and L[0][1] > 0:
+            cg = (L[0][1] / L[-1][1]) ** (1 / (len(L) - 1)) - 1
+            cau.append(f"Lợi nhuận năm {L[0][0]} bằng {str(round(L[0][1] / L[-1][1], 2)).replace('.', ',')} lần năm {L[-1][0]}, bình quân {'tăng' if cg >= 0 else 'giảm'} {str(round(abs(cg) * 100, 1)).replace('.', ',')}% mỗi năm.")
+        am = [n for n, v in L if v < 0]
+        if am: cau.append(f"Có {len(am)} năm lỗ: {', '.join(sorted(am))}.")
+    if ck and ln:
+        lech = [nm[i] for i in range(len(d)) if g(ck, i) is not None and g(ln, i) is not None and g(ln, i) > 0 and g(ck, i) < 0]
+        if lech: cau.append(f"Năm {', '.join(sorted(lech))} có lãi nhưng dòng tiền kinh doanh âm: lãi chưa thành tiền về, cần xem khoản phải thu và tồn kho.")
+    return f"<h2>{e(s)} qua {len(d)} năm ({nm[-1]}–{nm[0]})</h2><p>{' '.join(e(c) for c in cau)}</p>{t}<p class='meta'>Nguồn: báo cáo tài chính năm hợp nhất đã công bố. ROE tính trên vốn chủ cuối năm nên có thể lệch nhẹ so với ROE trung bình.</p>"
+
+def gia_nam(s, b):
+    """Diễn biến giá theo năm + mức sụt lớn nhất, từ giá đóng cửa điều chỉnh."""
+    Y = {}
+    for q in b:
+        if q[4] > 0: Y.setdefault(q[0][:4], []).append(q)
+    rows = []; prev = None
+    for yy in sorted(Y):
+        z = Y[yy]
+        if prev is not None and len(z) >= 20:
+            ch = (z[-1][4] / prev - 1) * 100
+            hi = max(z, key=lambda q: q[4]); lo = min(z, key=lambda q: q[4])
+            rows.append((yy + ("" if z[-1][0][5:7] == "12" and int(z[-1][0][8:]) > 20 else f" (tới {dmy(z[-1][0])})"), nf(z[-1][4]), pc(ch), f"{nf(hi[4])} / {nf(lo[4])}"))
+        prev = z[-1][4]
+    if len(rows) < 2: return ""
+    pk = b[0]; dd = 0; dpk = dlo = None
+    for q in b:
+        if q[4] <= 0: continue
+        if q[4] > pk[4]: pk = q
+        r = q[4] / pk[4] - 1
+        if r < dd: dd, dpk, dlo = r, pk, q
+    sd = f" Mức sụt lớn nhất trong giai đoạn: {pc(dd * 100)}, từ {nf(dpk[4])} ({dmy(dpk[0])}) xuống {nf(dlo[4])} ({dmy(dlo[0])}). Người mua ở đỉnh đó cần lãi khoảng {pc((1 / (1 + dd) - 1) * 100)} để hòa vốn." if dpk else ""
+    return (f"<h2>Giá {e(s)} theo từng năm</h2><p>Giá đóng cửa điều chỉnh, nghìn đồng, từ {dmy(b[0][0])}.{e(sd)}</p><div style='overflow-x:auto'><table class='mt'><tr><td><b>Năm</b></td><td class='r'><b>Đóng cửa</b></td><td class='r'><b>Thay đổi</b></td><td class='r'><b>Cao / thấp</b></td></tr>" +
+            "".join(f"<tr><td>{a}</td><td class='r'>{c}</td><td class='r'>{d}</td><td class='r'>{f}</td></tr>" for a, c, d, f in rows) + "</table></div>")
+
 # Web 10/12 (SEO: trang /ma/ khác biệt + liên kết nội bộ): gom bài /hoc/ và /f0/ thật sự nói về từng mã (mã ở tiêu đề hoặc ≥2 lần trong thân bài)
 import glob as _g0, collections as _c0
 _LQ = _c0.defaultdict(list); _BO = {"HCM", "VND", "NAV", "VPS", "DMX", "BMI", "CCC", "ABS", "SGN", "VIP", "AAA"}
@@ -232,6 +295,8 @@ for s in SYMS:
     if os.path.exists(os.path.join(ROOT, "data/bctc/%s.bin" % s)):
         _ng = SECM.get(s); _pe = ",".join(sorted([t for t in SYMS if _ng and SECM.get(t) == _ng and os.path.exists(os.path.join(ROOT, "data/bctc/%s.bin" % t))], key=lambda t: -(FD.get(t, {}).get("mc") or 0))[:10])
         P.append(f'<h2>Báo cáo tài chính {e(s)}: cân đối kế toán, kết quả kinh doanh, lưu chuyển tiền tệ, chỉ số tài chính</h2><div id="bctc" data-ma="{e(s)}" data-peers="{_pe}">{bhtml or "<p>Đang tải báo cáo tài chính " + e(s) + "…</p>"}</div><script src="/bctc.js?v=1" defer></script>')
+    if BT: P.append(bctc_nam(s, BT))
+    P.append(gia_nam(s, b))
     if nx: P.append(f"<h2>Nhận định của Huy Nguyễn về {e(s)}</h2><blockquote>{e(nx)}</blockquote>")
     P.append(ZBOX.format(s=e(s)))
     P.append('<div style="margin:18px 0;padding:16px;border:1px solid #6b21a855;border-radius:12px;background:#6b21a80a"><b>📘 Cẩm nang F0 – Đầu tư cổ phiếu từ A đến Z</b><br>43 trang, 18 bài cho người mới: đọc BCTC, P/E, P/B, quản trị vốn. Nhắn Zalo <b>0365.188.286</b> chữ <b>F0</b>, em gửi miễn phí.<br><a class="btn b1" style="margin-top:10px" href="https://zalo.me/0365188286" target="_blank" rel="noopener">Nhận Cẩm nang F0 qua Zalo</a></div>')
@@ -533,4 +598,12 @@ add = "".join(f"<url><loc>{u}</loc><lastmod>{today}</lastmod><changefreq>daily</
       "".join(f"<url><loc>{B}/ma/{t}.html</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>\n" for t in made)
 sm = sm.replace("</urlset>", add + "</urlset>")
 open(sp, "w", encoding="utf-8").write(sm)
+# Web 10/12 (SEO_AUDIT mục 8): sitemap con theo nhóm để đo lập chỉ mục từng nhóm trong GSC; sitemap.xml vẫn đủ mọi URL (không đổi)
+_grp = {"f0": [], "ma": [], "hoc": [], "trang": []}
+for _u in re.findall(r"<url>.*?</url>", sm, re.S):
+    _l = re.search(r"<loc>(.*?)</loc>", _u).group(1)[len(B):]
+    _grp["f0" if _l.startswith("/f0/") else "ma" if _l.startswith("/ma/") else "hoc" if _l.startswith(("/hoc/", "/chu-de/")) else "trang"].append(_u)
+for _k, _v in _grp.items():
+    open(os.path.join(ROOT, f"sitemap-{_k}.xml"), "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(_v) + "\n</urlset>\n")
+print("sitemap nhom:", {k: len(v) for k, v in _grp.items()})
 print("ma:", len(made), "trang")
