@@ -3,6 +3,9 @@
 - **[6] Mỹ cáo buộc nhóm doanh nhân liên quan đến Megaspeed tuồn chip AI sang Trung Quốc** – VnExpress Thế giới · Wed, 09 Dec 2026
   Giới chức Mỹ cáo buộc một CEO Trung Quốc thông đồng với các doanh nhân khác chuyển máy chủ chứa chip AI của Nvidia tới nước này.
   https://vnexpress.net/my-cao-buoc-nhom-doanh-nhan-lien-quan-den-megaspeed-tuon-chip-ai-sang-trung-quoc-5153944.html
+- **[6] Ngân hàng thứ ba giảm lãi suất trong hai tuần** – VnExpress Kinh doanh · Thu, 10 Dec 2026
+  Sau gần nửa năm duy trì lãi suất niêm yết 7% một năm, VIB lần đầu hạ 0,5 điểm phần trăm tiền gửi trực tuyến với kỳ hạn từ 6 tháng trở lên.
+  https://vnexpress.net/ngan-hang-thu-ba-giam-lai-suat-trong-hai-tuan-5154565.html
 - **[6] Loạt ngân hàng hạ chỉ tiêu lợi nhuận vì giảm lãi suất** – VnExpress Kinh doanh · Tue, 08 Dec 2026
   VietABank, Vietbank và SeABank hạ mục tiêu lợi nhuận năm nay từ vài trăm đến nghìn tỷ đồng sau gần hai tháng giảm lãi suất theo chỉ đạo của Ngân hàng Nhà nước.
   https://vnexpress.net/loat-ngan-hang-ha-chi-tieu-loi-nhuan-vi-giam-lai-suat-5153492.html
@@ -18,6 +21,12 @@
 - **[6] Giá vàng thế giới tăng 'ngóng' Fed công bố lãi suất, SJC bán giá 136,5 triệu đồng/lượng** – Tuổi Trẻ Kinh doanh · 12/10/2026 6:21:
   Giá vàng thế giới có lúc chạm 3.810 USD/ounce, sau đó giảm nhẹ về 3.786,7 USD/ounce. So với phiên trước, giá vàng thế giới vẫn tăng 26,5 USD/ounce.
   https://tuoitre.vn/gia-vang-the-gioi-tang-ngong-fed-cong-bo-lai-suat-sjc-ban-gia-1365-trieu-dong-luong-100261210011524199.htm
+- **[6] Rộ tin CIA tiết lộ bí mật AI cho doanh nghiệp Mỹ, Trung Quốc phản ứng** – Thanh Niên Thế giới · Thu, 10 Dec 26 1
+  Trung Quốc bày tỏ quan ngại trước thông tin Cơ quan Tình báo Trung ương Mỹ (CIA) chia sẻ thông tin tình báo mật về hoạt động trí tuệ nhân tạo (AI) của Trung Quốc với các tập đoàn công nghệ Mỹ nhằm duy trì lợi thế cạnh tr
+  https://thanhnien.vn/ro-tin-cia-tiet-lo-bi-mat-ai-cho-doanh-nghiep-my-trung-quoc-phan-ung-185261210122504978.htm
+- **[6] Ngoại trưởng Mỹ chỉ trích Tổng thống Ukraine 'thiếu lòng biết ơn'** – Thanh Niên Thế giới · Thu, 10 Dec 26 1
+  Ngoại trưởng Mỹ Marco Rubio đã chỉ trích Tổng thống Ukraine Volodymyr Zelensky sau khi nhà lãnh đạo Ukraine cho rằng Tổng thống Mỹ Donald Trump không muốn Kyiv giành chiến thắng trong cuộc xung đột với Nga.
+  https://thanhnien.vn/ngoai-truong-my-chi-trich-tong-thong-ukraine-thieu-long-biet-on-185261210121051473.htm
 - **[6] Ẩn họa chiến tranh hạt nhân từ mô hình AI** – Thanh Niên Thế giới · Wed, 09 Dec 26 0
   Các mô hình trí tuệ nhân tạo (AI) hỗ trợ ra quyết định trong chiến tranh ẩn chứa nguy cơ đưa ra tham vấn có thể khiến tình hình leo thang theo chiều hướng tiêu cực, thậm chí thúc đẩy sử dụng vũ khí hạt nhân.
   https://thanhnien.vn/an-hoa-chien-tranh-hat-nhan-tu-mo-hinh-ai-185261208210147531.htm
@@ -27,15 +36,15 @@
 - **[5] Fed tăng lãi suất** – VnExpress Kinh doanh · Thu, 10 Dec 2026
   Cục Dự trữ Liên bang Mỹ (Fed) vừa nâng lãi suất thêm 25 điểm cơ bản lần thứ 2 trong năm nay, theo đúng dự báo của thị trường.
   https://vnexpress.net/fed-tang-lai-suat-5154410.html
+- **[5] Vì sao Fed tiếp tục tăng lãi suất?** – Tuổi Trẻ Thế giới · 12/10/2026 12:18
+  Dù đối mặt sức ép yêu cầu hạ lãi suất từ Tổng thống Trump, Fed vẫn phát tín hiệu tiếp tục tăng lãi suất trong năm 2027 để kiềm chế lạm phát.
+  https://tuoitre.vn/vi-sao-fed-tiep-tuc-tang-lai-suat-100261210113003698.htm
 - **[5] Đọc nhanh 10-12: Chứng khoán Mỹ đi ngang; Gỗ Trường Thành hủy đại hội cổ đông bất thường** – Tuổi Trẻ Kinh doanh · 12/10/2026 7:17:
   Fed tăng lãi suất thêm 0,25 điểm phần trăm và phát tín hiệu có thể tăng thêm hai lần năm 2027. Trong nước, nhiều thông tin liên quan đến Gỗ Trường Thành, Nhựa Tiền Phong, Tổng công ty 36...
   https://tuoitre.vn/doc-nhanh-10-12-chung-khoan-my-di-ngang-go-truong-thanh-huy-dai-hoi-co-dong-bat-thuong-100261210063102794.htm
 - **[5] Fed tăng lãi suất, vàng thế giới bật lên 3.825 USD/ounce, SJC bán giá 136,5 triệu/lượng** – Tuổi Trẻ Kinh doanh · 12/10/2026 7:06:
   Từ vùng đáy dưới 3.720 USD/ounce sau khi Fed tăng lãi suất, giá vàng thế giới phục hồi lên hơn 3.825 USD/ounce. Trong nước, vàng miếng SJC ở mức 136,5 triệu đồng/lượng.
   https://tuoitre.vn/fed-tang-lai-suat-vang-the-gioi-bat-len-3825-usd-sjc-ban-1365-trieu--luong-100261210064659054.htm
-- **[5] VPBank lập kỷ lục với dịch vụ chuyển tiền quốc tế qua app** – Tuổi Trẻ Kinh doanh · 12/9/2026 12:00:
-  Từ đóng học phí, thanh toán chi phí khám chữa bệnh đến chuyển tiền định cư, thừa kế, khách hàng có thể thực hiện ngay trên ứng dụng ngân hàng số VPBank NEO, đồng thời được hưởng nhiều ưu đãi về phí và tỉ giá.
-  https://tuoitre.vn/vpbank-lap-ky-luc-voi-dich-vu-chuyen-tien-quoc-te-qua-app-100261209110609181.htm
 - **[5] Tin tức quốc tế ngày 10.12: Fed tăng lãi suất, ông Trump nổi đóa** – Thanh Niên Thế giới · Thu, 10 Dec 26 0
   Fed tăng lãi suất, quốc hội Mỹ chạy đua ngăn chặn chính phủ đóng cửa, Giám đốc FBI đến Nga là một số tin tức quốc tế nổi bật ngày 10.12.
   https://thanhnien.vn/tin-tuc-quoc-te-ngay-1012-fed-tang-lai-suat-ong-trump-noi-doa-185261210061059185.htm
@@ -60,18 +69,9 @@
 - **[4] Chứng khoán Mỹ sắp có phiên đầu tiên giao dịch 23 giờ một ngày** – VnExpress Kinh doanh · Sun, 06 Dec 2026
   Từ ngày 6/12, Nasdaq và một số sở giao dịch lớn tại Mỹ sẽ kéo dài thời gian giao dịch từ 16 giờ lên 23 giờ mỗi ngày.
   https://vnexpress.net/chung-khoan-my-sap-co-phien-dau-tien-giao-dich-23-gio-mot-ngay-5152985.html
+- **[4] Triều Tiên quyết không bỏ vũ khí hạt nhân, Mỹ và Hàn Quốc ra tuyên bố mới** – Tuổi Trẻ Thế giới · 12/10/2026 11:24
+  Mỹ và Hàn Quốc quyết tâm phi hạt nhân hóa Triều Tiên, bất chấp việc giới lãnh đạo Triều Tiên nhiều lần tuyên bố kho vũ khí hạt nhân của Bình Nhưỡng là vĩnh viễn và không thể đảo ngược.
+  https://tuoitre.vn/trieu-tien-quyet-khong-bo-vu-khi-hat-nhan-my-va-han-quoc-ra-tuyen-bo-moi-100261210103947386.htm
 - **[4] Ông Rubio: Mỹ không dư tên lửa đánh chặn để gửi Ukraine, chỉ có 2 cách chấm dứt cuộc chiến** – Tuổi Trẻ Thế giới · 12/10/2026 9:41:
   Ngoại trưởng Mỹ Marco Rubio vừa đưa ra những bình luận đáng chú ý về xung đột Nga - Ukraine tại cuộc họp báo cuối năm của ông ở Bộ Ngoại giao Mỹ.
   https://tuoitre.vn/ong-rubio-my-khong-du-ten-lua-danh-chan-de-gui-ukraine-chi-co-2-cach-cham-dut-cuoc-chien-10026121008301697.htm
-- **[4] Lãnh tụ tối cao Mojtaba Khamenei cáo buộc Mỹ, Israel tìm cách chia rẽ người dân Iran** – Tuổi Trẻ Thế giới · 12/9/2026 9:48:0
-  Lãnh tụ tối cao Iran Mojtaba Khamenei cho rằng Mỹ và Israel đang tìm cách gây bất hòa giữa các cộng đồng sắc tộc ở Iran.
-  https://tuoitre.vn/lanh-tu-toi-cao-mojtaba-khamenei-cao-buoc-my-israel-tim-cach-chia-re-nguoi-dan-iran-100261209182150601.htm
-- **[4] Đề xuất đổi tên 'Bộ Chiến tranh Mỹ' lặng lẽ biến mất khỏi dự luật quyết định** – Tuổi Trẻ Thế giới · 12/9/2026 3:40:0
-  Hạ viện Mỹ công bố dự thảo cuối cùng của NDAA, trong đó điều khoản đổi tên Bộ Quốc phòng thành Bộ Chiến tranh biến mất.
-  https://tuoitre.vn/de-xuat-doi-ten-bo-chien-tranh-my-lang-le-bien-mat-khoi-du-luat-quyet-dinh-100261209152517259.htm
-- **[4] Thượng viện Mỹ bác kiến nghị ngăn thỏa thuận hạt nhân với Saudi Arabia, Tổng thống Trump chiến thắng** – Tuổi Trẻ Thế giới · 12/9/2026 10:58:
-  Với kết quả sít sao 50-49 do một thượng nghị sĩ Đảng Dân chủ vắng mặt vì đột quỵ, Thượng viện Mỹ đã bác nỗ lực ngăn chặn thỏa thuận hạt nhân giữa chính quyền Tổng thống Trump và Saudi Arabia.
-  https://tuoitre.vn/thuong-vien-my-bac-kien-nghi-ngan-thoa-thuan-hat-nhan-voi-saudi-arabia-tong-thong-trump-chien-thang-100261209085037115.htm
-- **[4] Đặc phái viên Mỹ thông báo đại diện quân đội Mỹ, Ukraine, châu Âu và NATO sắp gặp nhau** – Tuổi Trẻ Thế giới · 12/9/2026 6:55:0
-  Đặc phái viên Mỹ Jared Kushner - con rể Tổng thống Trump, thông báo cuộc họp giữa đại diện quân đội Mỹ, Ukraine, châu Âu và NATO về xung đột Nga - Ukraine sẽ diễn ra tại Brussels (Bỉ).
-  https://tuoitre.vn/dac-phai-vien-my-thong-bao-dai-dien-quan-doi-my-ukraine-chau-au-va-nato-sap-gap-nhau-100261209062202355.htm
