@@ -400,7 +400,7 @@ def _giong_ghep(key, ns, wav_dir, gap=0.28, tail=1.2, tempo=1.0):
         src = os.path.join(wav_dir, "%02d.wav" % i); dst = os.path.join(tmpd, "%02d.wav" % i)
         pad = gap + (tail if i == len(scenes)-1 else 0)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af",
-            "silenceremove=start_periods=1:start_threshold=-40dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-40dB:start_silence=0.08,areverse,atempo=%.3f,apad=pad_dur=%.2f" % (tempo, pad),
+            "silenceremove=start_periods=1:start_threshold=-40dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-32dB:start_silence=0.06,areverse,afade=t=in:d=0.05,areverse,atempo=%.3f,apad=pad_dur=%.2f" % (tempo, pad),
             "-ar", "44100", "-ac", "1", dst])
         with wave.open(dst) as w: dd = w.getnframes()/w.getframerate()
         b.append(b[-1] + dd); parts.append(dst)
@@ -468,7 +468,7 @@ def build_land(key, scenes, wav_dir, out, gap=0.28, tail=1.2, tempo=1.0):
         json.dump([dict(a=round(b[i], 2), e=round(b[i + 1], 2), k=sc.get("k"), cap=list(sc.get("cap") or []), ch=sc.get("ch", ""), short=bool(sc.get("short")))
                    for i, sc in enumerate(scenes) if i < len(b) - 1], open(os.path.join(OUT, key + "_canh.json"), "w", encoding="utf-8"), ensure_ascii=False)
     except Exception as _e: print("canh.json: bo qua", _e, flush=True)
-    af = ("highpass=f=120,acompressor=threshold=-26dB:ratio=4:attack=3:release=60:makeup=6,"
+    af = ("highpass=f=120,deesser=i=0.6:m=0.5:f=0.5,lowpass=f=11000,acompressor=threshold=-26dB:ratio=4:attack=3:release=60:makeup=6,"
           "loudnorm=I=-14:TP=-1:LRA=7,alimiter=limit=0.95:attack=1:release=40:level=false")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-i", A, "-af", af, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", out])
     return b

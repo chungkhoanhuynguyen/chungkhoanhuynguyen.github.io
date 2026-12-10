@@ -353,7 +353,7 @@ def main():
         tts.save(np.asarray(tts.infer((bo_mien_tru(c.get("loi_doc") or c.get("loi")) or ".").strip(), voice=VOICE, temperature=0.7), dtype=np.float32), src)
         pad = 0.18 + (0.9 if i == len(R["canh"]) - 1 else 0)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af",
-            "silenceremove=start_periods=1:start_threshold=-40dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-40dB:start_silence=0.08,areverse,atempo=%.2f,apad=pad_dur=%.2f" % (float(R.get("toc", 1.08)), pad),
+            "silenceremove=start_periods=1:start_threshold=-40dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-32dB:start_silence=0.06,areverse,afade=t=in:d=0.05,areverse,atempo=%.2f,apad=pad_dur=%.2f" % (float(R.get("toc", 1.08)), pad),
             "-ar", "44100", "-ac", "1", dst])
         with wave.open(dst) as w: b.append(b[-1] + w.getnframes() / w.getframerate())
         parts.append(dst)
@@ -363,7 +363,7 @@ def main():
     tmp = WORK + "/v.mp4"
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "%dx%d" % (W, H), "-r", str(FPS), "-i", "-",
                           "-i", A, "-pix_fmt", "yuv420p", "-c:v", "libx264", "-crf", "17", "-g", "60", "-preset", "veryfast",
-                          "-af", "highpass=f=120,loudnorm=I=-11:TP=-1:LRA=7,volume=3.5dB,alimiter=limit=0.89:level=false", "-c:a", "aac", "-b:a", "192k", "-shortest", tmp], stdin=subprocess.PIPE)
+                          "-af", "highpass=f=120,deesser=i=0.6:m=0.5:f=0.5,lowpass=f=11000,loudnorm=I=-11:TP=-1:LRA=7,volume=3.5dB,alimiter=limit=0.89:level=false", "-c:a", "aac", "-b:a", "192k", "-shortest", tmp], stdin=subprocess.PIPE)
     fr = 0
     for i in range(len(R["canh"])):
         n = int(round(b[i + 1] * FPS)) - fr; T = n / FPS
