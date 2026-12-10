@@ -1,4 +1,4 @@
-# Tin nóng 2026-12-10 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-11 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[8] Giá USD ngân hàng đảo chiều tăng khi Fed nâng lãi suất** – VnExpress Kinh doanh · Thu, 10 Dec 2026
   Sau nhiều phiên giảm liên tiếp từ khi lập kỷ lục, giá USD hôm nay đảo chiều tăng theo quyết định nâng lãi suất thêm 25 điểm cơ bản của Cục Dự trữ Liên bang Mỹ (Fed).
@@ -72,6 +72,6 @@
 - **[4] Lãnh tụ tối cao Mojtaba Khamenei cáo buộc Mỹ, Israel tìm cách chia rẽ người dân Iran** – Tuổi Trẻ Thế giới · 12/9/2026 9:48:0
   Lãnh tụ tối cao Iran Mojtaba Khamenei cho rằng Mỹ và Israel đang tìm cách gây bất hòa giữa các cộng đồng sắc tộc ở Iran.
   https://tuoitre.vn/lanh-tu-toi-cao-mojtaba-khamenei-cao-buoc-my-israel-tim-cach-chia-re-nguoi-dan-iran-100261209182150601.htm
-- **[4] Đề xuất đổi tên 'Bộ Chiến tranh Mỹ' lặng lẽ biến mất khỏi dự luật quyết định** – Tuổi Trẻ Thế giới · 12/9/2026 3:40:0
-  Hạ viện Mỹ công bố dự thảo cuối cùng của NDAA, trong đó điều khoản đổi tên Bộ Quốc phòng thành Bộ Chiến tranh biến mất.
-  https://tuoitre.vn/de-xuat-doi-ten-bo-chien-tranh-my-lang-le-bien-mat-khoi-du-luat-quyet-dinh-100261209152517259.htm
+- **[4] Fed tăng lãi suất nhưng chứng khoán Việt Nam có thể khởi sắc trong năm 2027?** – Tuổi Trẻ Kinh doanh · 12/10/2026 12:39
+  Fed tăng lãi suất thêm 0,25 điểm phần trăm lên 4-4,25% như dự báo. Lãi suất năm 2027 dự báo cao hơn kỳ vọng của thị trường. Tuy nhiên, các chuyên gia cho rằng điều này đã được phản ánh vào giá cổ phiếu.
+  https://tuoitre.vn/fed-tang-lai-suat-nhung-chung-khoan-viet-nam-co-the-khoi-sac-trong-nam-2027-10026121011165343.htm
