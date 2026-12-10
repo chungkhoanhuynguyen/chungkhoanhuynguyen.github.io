@@ -18,9 +18,6 @@
 - **[6] Trung Quốc: CIA đang làm suy yếu cạnh tranh công bằng về AI giữa doanh nghiệp Mỹ và Trung Quốc** – Tuổi Trẻ Thế giới · 12/9/2026 10:11:
   Bắc Kinh cho rằng CIA đang làm suy yếu cạnh tranh công bằng giữa các doanh nghiệp Mỹ và Trung Quốc trên cuộc đua AI.
   https://tuoitre.vn/trung-quoc-cia-dang-lam-suy-yeu-canh-tranh-cong-bang-ve-ai-giua-doanh-nghiep-my-va-trung-quoc-100261209215509603.htm
-- **[6] Quốc hội Mỹ muốn cấm nhập ô tô Trung Quốc đến... năm 2042** – Tuổi Trẻ Thế giới · 12/9/2026 3:12:0
-  Dự thảo Đạo luật NDAA 2027 của Mỹ có nhiều điều khoản hạn chế nhắm thẳng vào Trung Quốc, trong đó có đề xuất luật hóa quy định cấm nhập ô tô Trung Quốc đến tận năm 2042.
-  https://tuoitre.vn/quoc-hoi-my-muon-cam-nhap-o-to-trung-quoc-den-nam-2042-100261209144817959.htm
 - **[6] Rộ tin CIA tiết lộ bí mật AI cho doanh nghiệp Mỹ, Trung Quốc phản ứng** – Thanh Niên Thế giới · Thu, 10 Dec 26 1
   Trung Quốc bày tỏ quan ngại trước thông tin Cơ quan Tình báo Trung ương Mỹ (CIA) chia sẻ thông tin tình báo mật về hoạt động trí tuệ nhân tạo (AI) của Trung Quốc với các tập đoàn công nghệ Mỹ nhằm duy trì lợi thế cạnh tr
   https://thanhnien.vn/ro-tin-cia-tiet-lo-bi-mat-ai-cho-doanh-nghiep-my-trung-quoc-phan-ung-185261210122504978.htm
@@ -39,6 +36,9 @@
 - **[5] Vì sao Fed tiếp tục tăng lãi suất?** – Tuổi Trẻ Thế giới · 12/10/2026 12:18
   Dù đối mặt sức ép yêu cầu hạ lãi suất từ Tổng thống Trump, Fed vẫn phát tín hiệu tiếp tục tăng lãi suất trong năm 2027 để kiềm chế lạm phát.
   https://tuoitre.vn/vi-sao-fed-tiep-tuc-tang-lai-suat-100261210113003698.htm
+- **[5] Đọc nhanh 10-12: Chứng khoán Mỹ đi ngang; Gỗ Trường Thành hủy đại hội cổ đông bất thường** – Tuổi Trẻ Kinh doanh · 12/10/2026 7:17:
+  Fed tăng lãi suất thêm 0,25 điểm phần trăm và phát tín hiệu có thể tăng thêm hai lần năm 2027. Trong nước, nhiều thông tin liên quan đến Gỗ Trường Thành, Nhựa Tiền Phong, Tổng công ty 36...
+  https://tuoitre.vn/doc-nhanh-10-12-chung-khoan-my-di-ngang-go-truong-thanh-huy-dai-hoi-co-dong-bat-thuong-100261210063102794.htm
 - **[5] Tổng thống Putin gửi thông điệp cho Mỹ, Ukraine** – Thanh Niên Thế giới · Thu, 10 Dec 26 2
   Trong cuộc họp báo cuối năm thường niên kết hợp chương trình hỏi đáp ở Moscow hôm nay 10.12, Tổng thống Nga Vladimir Putin đã đề cập nhiều vấn đề, trong đó có xung đột với Ukraine và vũ khí hạt nhân.
   https://thanhnien.vn/tong-thong-putin-gui-thong-diep-cho-my-ukraine-185261210204732108.htm
