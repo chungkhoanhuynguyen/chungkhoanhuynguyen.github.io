@@ -3,6 +3,7 @@
 import re
 CAM = [(r"\btôi\b|(?<!\d )(?<!người )\bbạn\b(?!\s*(bè|nào|học|đồng hành|đời|thân|[A-Z]{2,})\b)", "gọi 'bạn'/xưng 'tôi' – phải xưng em, gọi anh chị"),
        (r"không phải (là )?khuyến nghị|chia sẻ kiến thức", "câu miễn trừ – anh Huy đã bỏ"),
+       (r"(?i)nhân vật (là )?hư cấu|(câu )?chuyện hư cấu|là hư cấu", "câu 'nhân vật hư cấu' – anh Huy 10/12: video kể chuyện/3D vốn là hư cấu, không cần nói"),
        (r"em là Huy|môi giới chứng khoán\.", "tự giới thiệu 'em là môi giới' – không cần"),
        (r"bình luận giúp em|để lại (giúp em )?một chữ", "câu cuối phải là câu hỏi mở thuần, không xin bình luận"),
        (r"phần trăm (một|1) năm", "viết 'X phần trăm mỗi năm' – 'một năm' làm phụ đề ra '5 phần 101 năm' (VT6VANG)"),

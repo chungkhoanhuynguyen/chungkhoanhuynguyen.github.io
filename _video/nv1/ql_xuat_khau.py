@@ -111,7 +111,6 @@ MT = ("10 tháng 2026 Việt Nam xuất khẩu 498,8 tỷ USD (+27,4%). Nhưng k
       "• Cán cân thanh toán Q3/2025–Q2/2026: chi thu nhập đầu tư ra nước ngoài 17,9 tỷ USD; FDI vào 23,1 tỷ USD\n\n"
       "Soi P/E, lợi nhuận từng quý 400+ mã: https://chungkhoanhuynguyen.com\n"
       "Cần trao đổi riêng về danh mục: Zalo 0365.188.286\n\n"
-      "Nhân vật chị Mai, anh Hùng, Long là hư cấu; số liệu là thật.\n"
       "Chia sẻ góc nhìn, không phải khuyến nghị mua bán.")
 META = {KEY: dict(kenh='@chungkhoanhuynguyen', seri='Câu hỏi lớn', ngay='2026-11-17', gio_goi_y='12:00', gio='12:00', nhac='lofi',
     tieu_de=TIEU, title=TIEU, mo_ta=MT,
