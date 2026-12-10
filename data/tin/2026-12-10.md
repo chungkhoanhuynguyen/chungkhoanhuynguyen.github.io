@@ -6,12 +6,18 @@
 - **[6] Loạt ngân hàng hạ chỉ tiêu lợi nhuận vì giảm lãi suất** – VnExpress Kinh doanh · Tue, 08 Dec 2026
   VietABank, Vietbank và SeABank hạ mục tiêu lợi nhuận năm nay từ vài trăm đến nghìn tỷ đồng sau gần hai tháng giảm lãi suất theo chỉ đạo của Ngân hàng Nhà nước.
   https://vnexpress.net/loat-ngan-hang-ha-chi-tieu-loi-nhuan-vi-giam-lai-suat-5153492.html
+- **[6] Tin tức thế giới 10-12: Fed tăng lãi suất, Tổng thống Trump chỉ trích gắt; Trực thăng chở Tổng thống Colombia bị tấn công** – Tuổi Trẻ Thế giới · 12/10/2026 5:53:
+  Ngoại trưởng Mỹ nói Tổng thống Zelensky “không biết ơn”; Trung Quốc xử tử cựu quan chức Nam Kinh tham nhũng 330 triệu USD.
+  https://tuoitre.vn/tin-tuc-the-gioi-10-12-fed-tang-lai-suat-tong-thong-trump-chi-trich-gat-truc-thang-cho-tong-thong-colombia-bi-tan-cong-100261210052959842.htm
 - **[6] Trung Quốc: CIA đang làm suy yếu cạnh tranh công bằng về AI giữa doanh nghiệp Mỹ và Trung Quốc** – Tuổi Trẻ Thế giới · 12/9/2026 10:11:
   Bắc Kinh cho rằng CIA đang làm suy yếu cạnh tranh công bằng giữa các doanh nghiệp Mỹ và Trung Quốc trên cuộc đua AI.
   https://tuoitre.vn/trung-quoc-cia-dang-lam-suy-yeu-canh-tranh-cong-bang-ve-ai-giua-doanh-nghiep-my-va-trung-quoc-100261209215509603.htm
 - **[6] Quốc hội Mỹ muốn cấm nhập ô tô Trung Quốc đến... năm 2042** – Tuổi Trẻ Thế giới · 12/9/2026 3:12:0
   Dự thảo Đạo luật NDAA 2027 của Mỹ có nhiều điều khoản hạn chế nhắm thẳng vào Trung Quốc, trong đó có đề xuất luật hóa quy định cấm nhập ô tô Trung Quốc đến tận năm 2042.
   https://tuoitre.vn/quoc-hoi-my-muon-cam-nhap-o-to-trung-quoc-den-nam-2042-100261209144817959.htm
+- **[6] Giá vàng thế giới tăng 'ngóng' Fed công bố lãi suất, SJC bán giá 136,5 triệu đồng/lượng** – Tuổi Trẻ Kinh doanh · 12/10/2026 6:21:
+  Giá vàng thế giới có lúc chạm 3.810 USD/ounce, sau đó giảm nhẹ về 3.786,7 USD/ounce. So với phiên trước, giá vàng thế giới vẫn tăng 26,5 USD/ounce.
+  https://tuoitre.vn/gia-vang-the-gioi-tang-ngong-fed-cong-bo-lai-suat-sjc-ban-gia-1365-trieu-dong-luong-100261210011524199.htm
 - **[6] Ẩn họa chiến tranh hạt nhân từ mô hình AI** – Thanh Niên Thế giới · Wed, 09 Dec 26 0
   Các mô hình trí tuệ nhân tạo (AI) hỗ trợ ra quyết định trong chiến tranh ẩn chứa nguy cơ đưa ra tham vấn có thể khiến tình hình leo thang theo chiều hướng tiêu cực, thậm chí thúc đẩy sử dụng vũ khí hạt nhân.
   https://thanhnien.vn/an-hoa-chien-tranh-hat-nhan-tu-mo-hinh-ai-185261208210147531.htm
@@ -21,9 +27,12 @@
 - **[5] Fed tăng lãi suất** – VnExpress Kinh doanh · Thu, 10 Dec 2026
   Cục Dự trữ Liên bang Mỹ (Fed) vừa nâng lãi suất thêm 25 điểm cơ bản lần thứ 2 trong năm nay, theo đúng dự báo của thị trường.
   https://vnexpress.net/fed-tang-lai-suat-5154410.html
-- **[5] Thẩm phán Mỹ bị chỉ trích vì an ủi nghi phạm giết đầu bếp người Trung Quốc** – Tuổi Trẻ Thế giới · 12/8/2026 6:53:0
-  Hơn 34.000 người yêu cầu thay thẩm phán thụ lý vụ đầu bếp Trung Quốc bị ba thiếu niên đánh chết ở Brooklyn.
-  https://tuoitre.vn/tham-phan-my-bi-chi-trich-vi-an-ui-nghi-pham-giet-dau-bep-nguoi-trung-quoc-100261208181731182.htm
+- **[5] Đọc nhanh 10-12: Chứng khoán Mỹ đi ngang; Gỗ Trường Thành hủy đại hội cổ đông bất thường** – Tuổi Trẻ Kinh doanh · 12/10/2026 7:17:
+  Fed tăng lãi suất thêm 0,25 điểm phần trăm và phát tín hiệu có thể tăng thêm hai lần năm 2027. Trong nước, nhiều thông tin liên quan đến Gỗ Trường Thành, Nhựa Tiền Phong, Tổng công ty 36...
+  https://tuoitre.vn/doc-nhanh-10-12-chung-khoan-my-di-ngang-go-truong-thanh-huy-dai-hoi-co-dong-bat-thuong-100261210063102794.htm
+- **[5] Fed tăng lãi suất, vàng thế giới bật lên 3.825 USD/ounce, SJC bán giá 136,5 triệu/lượng** – Tuổi Trẻ Kinh doanh · 12/10/2026 7:06:
+  Từ vùng đáy dưới 3.720 USD/ounce sau khi Fed tăng lãi suất, giá vàng thế giới phục hồi lên hơn 3.825 USD/ounce. Trong nước, vàng miếng SJC ở mức 136,5 triệu đồng/lượng.
+  https://tuoitre.vn/fed-tang-lai-suat-vang-the-gioi-bat-len-3825-usd-sjc-ban-1365-trieu--luong-100261210064659054.htm
 - **[5] VPBank lập kỷ lục với dịch vụ chuyển tiền quốc tế qua app** – Tuổi Trẻ Kinh doanh · 12/9/2026 12:00:
   Từ đóng học phí, thanh toán chi phí khám chữa bệnh đến chuyển tiền định cư, thừa kế, khách hàng có thể thực hiện ngay trên ứng dụng ngân hàng số VPBank NEO, đồng thời được hưởng nhiều ưu đãi về phí và tỉ giá.
   https://tuoitre.vn/vpbank-lap-ky-luc-voi-dich-vu-chuyen-tien-quoc-te-qua-app-100261209110609181.htm
@@ -39,9 +48,6 @@
 - **[5] Ông Trump duyệt cấp visa cho gia đình đầu bếp Trung Quốc bị đánh chết ở Mỹ** – Thanh Niên Thế giới · Tue, 08 Dec 26 0
   Tổng thống Mỹ Donald Trump đã đồng ý cấp thị thực cho gia đình ông Lương Kiệt Tài (Liang Jie Cai), đầu bếp nhập cư người Trung Quốc qua đời sau vụ hành hung tại ga tàu điện ngầm ở thành phố New York.
   https://thanhnien.vn/ong-trump-duyet-cap-visa-cho-gia-dinh-dau-bep-trung-quoc-bi-danh-chet-o-my-185261208084753238.htm
-- **[5] Ông Trump dọa rút quân từ nhiều nước nếu chính phủ Mỹ thiếu ngân sách, đóng cửa** – Thanh Niên Thế giới · Tue, 08 Dec 26 0
-  Tổng thống Mỹ Donald Trump cảnh báo sẽ rút binh sĩ tại nhiều châu lục và cắt giảm thêm viện trợ cho Ukraine nếu chính phủ Mỹ không tránh được tình trạng đóng cửa.
-  https://thanhnien.vn/ong-trump-doa-rut-quan-tu-nhieu-nuoc-neu-chinh-phu-my-thieu-ngan-sach-dong-cua-185261208071603799.htm
 - **[4] Ý tưởng đổi tên Bộ Quốc phòng Mỹ thành Bộ Chiến tranh 'chết yểu'** – VnExpress Thế giới · Wed, 09 Dec 2026
   Kế hoạch đổi tên Bộ Quốc phòng thành Bộ Chiến tranh "chết yểu" khi không được quốc hội Mỹ đưa vào phiên bản cuối cùng của dự luật ngân sách quốc phòng.
   https://vnexpress.net/y-tuong-doi-ten-bo-quoc-phong-my-thanh-bo-chien-tranh-chet-yeu-5154064.html
@@ -69,9 +75,3 @@
 - **[4] Đặc phái viên Mỹ thông báo đại diện quân đội Mỹ, Ukraine, châu Âu và NATO sắp gặp nhau** – Tuổi Trẻ Thế giới · 12/9/2026 6:55:0
   Đặc phái viên Mỹ Jared Kushner - con rể Tổng thống Trump, thông báo cuộc họp giữa đại diện quân đội Mỹ, Ukraine, châu Âu và NATO về xung đột Nga - Ukraine sẽ diễn ra tại Brussels (Bỉ).
   https://tuoitre.vn/dac-phai-vien-my-thong-bao-dai-dien-quan-doi-my-ukraine-chau-au-va-nato-sap-gap-nhau-100261209062202355.htm
-- **[4] Thiếu khí đốt trầm trọng, Iran cho cả nước nghỉ 1 ngày** – Tuổi Trẻ Thế giới · 12/8/2026 10:15:
-  Iran tuyên bố ngày 9-12 là ngày nghỉ trên toàn quốc nhằm tiết kiệm năng lượng.
-  https://tuoitre.vn/thieu-khi-dot-tram-trong-iran-cho-ca-nuoc-nghi-1-ngay-100261208220602737.htm
-- **[4] Tổng thống Zelensky lên tiếng về nguy cơ Mỹ ngừng viện trợ cho Ukraine** – Tuổi Trẻ Thế giới · 12/8/2026 8:02:0
-  Ông Zelensky lưu ý đây không phải lần đầu tiên Mỹ phát đi tín hiệu về khả năng ngừng hỗ trợ Ukraine.
-  https://tuoitre.vn/tong-thong-zelensky-len-tieng-ve-nguy-co-my-ngung-vien-tro-cho-ukraine-100261208193323889.htm
