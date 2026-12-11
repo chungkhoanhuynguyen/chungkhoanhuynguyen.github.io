@@ -1,4 +1,4 @@
-# Tin nóng 2026-12-11 (tự động, 220 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-11 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[8] Giá USD ngân hàng đảo chiều tăng khi Fed nâng lãi suất** – VnExpress Kinh doanh · Thu, 10 Dec 2026
   Sau nhiều phiên giảm liên tiếp từ khi lập kỷ lục, giá USD hôm nay đảo chiều tăng theo quyết định nâng lãi suất thêm 25 điểm cơ bản của Cục Dự trữ Liên bang Mỹ (Fed).
@@ -6,9 +6,6 @@
 - **[7] Giá vàng mất tới 113 USD/ounce sau khi Mỹ công bố CPI tháng 11** – Tuổi Trẻ Kinh doanh · 12/11/2026 5:02:
   Báo cáo CPI tháng 11 của Mỹ công bố tối 10-12 cho thấy lạm phát Mỹ vẫn còn dai dẳng, buộc Fed phải hành động quyết liệt trong năm tới. Giá vàng thế giới đã giảm 113 USD/ounce, xóa sạch thành quả những ngày gần đây.
   https://tuoitre.vn/gia-vang-mat-toi-113-usd-ounce-sau-khi-my-cong-bo-cpi-thang-11-10026121100475317.htm
-- **[6] Mỹ cáo buộc nhóm doanh nhân liên quan đến Megaspeed tuồn chip AI sang Trung Quốc** – VnExpress Thế giới · Wed, 09 Dec 2026
-  Giới chức Mỹ cáo buộc một CEO Trung Quốc thông đồng với các doanh nhân khác chuyển máy chủ chứa chip AI của Nvidia tới nước này.
-  https://vnexpress.net/my-cao-buoc-nhom-doanh-nhan-lien-quan-den-megaspeed-tuon-chip-ai-sang-trung-quoc-5153944.html
 - **[6] Ngân hàng thứ ba giảm lãi suất trong hai tuần** – VnExpress Kinh doanh · Thu, 10 Dec 2026
   Sau gần nửa năm duy trì lãi suất niêm yết 7% một năm, VIB lần đầu hạ 0,5 điểm phần trăm tiền gửi trực tuyến với kỳ hạn từ 6 tháng trở lên.
   https://vnexpress.net/ngan-hang-thu-ba-giam-lai-suat-trong-hai-tuan-5154565.html
@@ -21,6 +18,15 @@
 - **[6] Trung Quốc: CIA đang làm suy yếu cạnh tranh công bằng về AI giữa doanh nghiệp Mỹ và Trung Quốc** – Tuổi Trẻ Thế giới · 12/9/2026 10:11:
   Bắc Kinh cho rằng CIA đang làm suy yếu cạnh tranh công bằng giữa các doanh nghiệp Mỹ và Trung Quốc trên cuộc đua AI.
   https://tuoitre.vn/trung-quoc-cia-dang-lam-suy-yeu-canh-tranh-cong-bang-ve-ai-giua-doanh-nghiep-my-va-trung-quoc-100261209215509603.htm
+- **[6] Rộ tin CIA tiết lộ bí mật AI cho doanh nghiệp Mỹ, Trung Quốc phản ứng** – Thanh Niên Thế giới · Thu, 10 Dec 26 1
+  Trung Quốc bày tỏ quan ngại trước thông tin Cơ quan Tình báo Trung ương Mỹ (CIA) chia sẻ thông tin tình báo mật về hoạt động trí tuệ nhân tạo (AI) của Trung Quốc với các tập đoàn công nghệ Mỹ nhằm duy trì lợi thế cạnh tr
+  https://thanhnien.vn/ro-tin-cia-tiet-lo-bi-mat-ai-cho-doanh-nghiep-my-trung-quoc-phan-ung-185261210122504978.htm
+- **[6] Ngoại trưởng Mỹ chỉ trích Tổng thống Ukraine 'thiếu lòng biết ơn'** – Thanh Niên Thế giới · Thu, 10 Dec 26 1
+  Ngoại trưởng Mỹ Marco Rubio đã chỉ trích Tổng thống Ukraine Volodymyr Zelensky sau khi nhà lãnh đạo Ukraine cho rằng Tổng thống Mỹ Donald Trump không muốn Kyiv giành chiến thắng trong cuộc xung đột với Nga.
+  https://thanhnien.vn/ngoai-truong-my-chi-trich-tong-thong-ukraine-thieu-long-biet-on-185261210121051473.htm
+- **[5] Người Mỹ quyên góp cao kỷ lục cho gia đình đầu bếp gốc Hoa** – VnExpress Thế giới · Fri, 11 Dec 2026
+  Chiến dịch gây quỹ ủng hộ gia đình Jacky Liang Jiecai, đầu bếp gốc Hoa bị ba thiếu niên đánh chết, nhận được 10 triệu USD, mức cao kỷ lục năm nay.
+  https://vnexpress.net/nguoi-my-quyen-gop-cao-ky-luc-cho-gia-dinh-dau-bep-goc-hoa-5154880.html
 - **[5] 'Giấc mơ Mỹ' dang dở của đầu bếp gốc Hoa bị nhóm thiếu niên đánh chết** – VnExpress Thế giới · Fri, 11 Dec 2026
   Trước khi bị nhóm thiếu niên tấn công dẫn đến tử vong, Jie Cai Liang gây ấn tượng với bạn bè và đồng nghiệp vì luôn nỗ lực để mở nhà hàng ở Mỹ.
   https://vnexpress.net/giac-mo-my-dang-do-cua-dau-bep-goc-hoa-bi-nhom-thieu-nien-danh-chet-5154714.html
@@ -33,6 +39,18 @@
 - **[5] Vì sao Fed tiếp tục tăng lãi suất?** – Tuổi Trẻ Thế giới · 12/10/2026 12:18
   Dù đối mặt sức ép yêu cầu hạ lãi suất từ Tổng thống Trump, Fed vẫn phát tín hiệu tiếp tục tăng lãi suất trong năm 2027 để kiềm chế lạm phát.
   https://tuoitre.vn/vi-sao-fed-tiep-tuc-tang-lai-suat-100261210113003698.htm
+- **[5] Tổng thống Putin gửi thông điệp cho Mỹ, Ukraine** – Thanh Niên Thế giới · Thu, 10 Dec 26 2
+  Trong cuộc họp báo cuối năm thường niên kết hợp chương trình hỏi đáp ở Moscow hôm nay 10.12, Tổng thống Nga Vladimir Putin đã đề cập nhiều vấn đề, trong đó có xung đột với Ukraine và vũ khí hạt nhân.
+  https://thanhnien.vn/tong-thong-putin-gui-thong-diep-cho-my-ukraine-185261210204732108.htm
+- **[5] Tin tức quốc tế ngày 10.12: Fed tăng lãi suất, ông Trump nổi đóa** – Thanh Niên Thế giới · Thu, 10 Dec 26 0
+  Fed tăng lãi suất, quốc hội Mỹ chạy đua ngăn chặn chính phủ đóng cửa, Giám đốc FBI đến Nga là một số tin tức quốc tế nổi bật ngày 10.12.
+  https://thanhnien.vn/tin-tuc-quoc-te-ngay-1012-fed-tang-lai-suat-ong-trump-noi-doa-185261210061059185.htm
+- **[5] Ukraine lo thiếu sự hỗ trợ từ phương Tây** – Thanh Niên Thế giới · Thu, 10 Dec 26 0
+  Tổng thống Ukraine Volodymyr Zelensky ráo riết vận động sự ủng hộ từ Mỹ và châu Âu giữa mùa đông khắc nghiệt, sau khi Washington nêu khả năng tạm ngừng viện trợ.
+  https://thanhnien.vn/ukraine-lo-thieu-su-ho-tro-tu-phuong-tay-185261209231719758.htm
+- **[5] Iran từng suýt nhắm vào tàu chiến Mỹ giữa lúc đàm phán căng thẳng** – Thanh Niên Thế giới · Wed, 09 Dec 26 1
+  Chủ tịch Quốc hội Iran Mohammad Bagher Ghalibaf cho biết ông đã ra lệnh cho quân đội nước này tấn công nếu các tàu chiến của Mỹ tiếp tục tiến lên giữa lúc hai bên đang đàm phán ở Pakistan.
+  https://thanhnien.vn/iran-tung-suyt-nham-vao-tau-chien-my-giua-luc-dam-phan-cang-thang-185261209100132301.htm
 - **[4] Ý tưởng đổi tên Bộ Quốc phòng Mỹ thành Bộ Chiến tranh 'chết yểu'** – VnExpress Thế giới · Wed, 09 Dec 2026
   Kế hoạch đổi tên Bộ Quốc phòng thành Bộ Chiến tranh "chết yểu" khi không được quốc hội Mỹ đưa vào phiên bản cuối cùng của dự luật ngân sách quốc phòng.
   https://vnexpress.net/y-tuong-doi-ten-bo-quoc-phong-my-thanh-bo-chien-tranh-chet-yeu-5154064.html
@@ -57,21 +75,3 @@
 - **[4] Lãnh tụ tối cao Mojtaba Khamenei cáo buộc Mỹ, Israel tìm cách chia rẽ người dân Iran** – Tuổi Trẻ Thế giới · 12/9/2026 9:48:0
   Lãnh tụ tối cao Iran Mojtaba Khamenei cho rằng Mỹ và Israel đang tìm cách gây bất hòa giữa các cộng đồng sắc tộc ở Iran.
   https://tuoitre.vn/lanh-tu-toi-cao-mojtaba-khamenei-cao-buoc-my-israel-tim-cach-chia-re-nguoi-dan-iran-100261209182150601.htm
-- **[4] Fed tăng lãi suất nhưng chứng khoán Việt Nam có thể khởi sắc trong năm 2027?** – Tuổi Trẻ Kinh doanh · 12/10/2026 12:39
-  Fed tăng lãi suất thêm 0,25 điểm phần trăm lên 4-4,25% như dự báo. Lãi suất năm 2027 dự báo cao hơn kỳ vọng của thị trường. Tuy nhiên, các chuyên gia cho rằng điều này đã được phản ánh vào giá cổ phiếu.
-  https://tuoitre.vn/fed-tang-lai-suat-nhung-chung-khoan-viet-nam-co-the-khoi-sac-trong-nam-2027-10026121011165343.htm
-- **[4] Doanh nghiệp Mỹ tham gia phát triển hạ tầng trí tuệ nhân tạo AI ở Đà Nẵng** – Tuổi Trẻ Kinh doanh · 12/10/2026 10:41
-  Đà Nẵng đề nghị đẩy nhanh tiến độ triển khai dự án trung tâm dữ liệu phục vụ trí tuệ nhân tạo tại Khu công nghệ cao Đà Nẵng, đồng thời nghiên cứu mở rộng dự án với tổng vốn đầu tư dự kiến khoảng 1,2 tỉ USD.
-  https://tuoitre.vn/doanh-nghiep-my-tham-gia-phat-trien-ha-tang-tri-tue-nhan-tao-ai-o-da-nang-10026121009475017.htm
-- **[3] Nghị sĩ Mỹ chỉ trích 'thảm họa phản gián' sau phiên điều trần kín với Jensen Huang** – VnExpress Thế giới · Fri, 11 Dec 2026
-  Nhiều thành viên Ủy ban Tình báo Hạ viện bày tỏ thất vọng sau gần ba giờ chất vấn CEO Nvidia, cho rằng ông thiếu nhận thức về an ninh quốc gia.
-  https://vnexpress.net/nghi-si-my-chi-trich-tham-hoa-phan-gian-sau-phien-dieu-tran-kin-voi-jensen-huang-5154848.html
-- **[3] Chó robot Trung Quốc có thể xả 'mưa đạn' chống drone** – VnExpress Thế giới · Thu, 10 Dec 2026
-  Trung Quốc giới thiệu chó robot có biệt danh "kẻ hủy diệt drone" với tốc độ khai hỏa khoảng 150 viên đạn ghém mỗi phút.
-  https://vnexpress.net/cho-robot-trung-quoc-co-the-xa-mua-dan-chong-drone-5154694.html
-- **[3] Ngoại trưởng Mỹ: Phát ngôn của ông Zelensky 'vô ơn'** – VnExpress Thế giới · Thu, 10 Dec 2026
-  Ngoại trưởng Mỹ Rubio nói ông Zelensky "vô ơn" khi phát biểu rằng chính quyền Trump không muốn Ukraine chiến thắng Nga trong cuộc xung đột.
-  https://vnexpress.net/ngoai-truong-my-phat-ngon-cua-ong-zelensky-vo-on-5154545.html
-- **[3] Người Syria thất vọng sau hai năm lật đổ chính quyền Assad** – VnExpress Thế giới · Thu, 10 Dec 2026
-  Người dân Syria từng rất kỳ vọng sau khi lật đổ ông Assad, nhưng thực tế nghèo đói, bất ổn và khủng hoảng kinh tế đang bào mòn dần hy vọng của họ.
-  https://vnexpress.net/nguoi-syria-that-vong-sau-hai-nam-lat-do-chinh-quyen-assad-5153985.html
