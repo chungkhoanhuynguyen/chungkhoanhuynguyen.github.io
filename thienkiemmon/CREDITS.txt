@@ -28,3 +28,7 @@ Bổ sung 11/12: thần binh (wmodel/*.glb), tải từ Sketchfab, giấy phép 
 - "Raven Scythe" by Mighty.Pinecone — https://sketchfab.com/3d-models/raven-scythe-35ab76c41cab4dee92c8d93f54dbf80a — CC BY 4.0 (wmodel/q_raven.glb)
 - "FREE - Desolate Devil Scythe (GameReady)" by nodgerty — https://sketchfab.com/3d-models/free-desolate-devil-scythe-gameready-476cab8e624a4875a8d722b8578ffc93 — CC BY 4.0 (wmodel/q_devil.glb)
 - "Crimson_FOX" by Matics_0456 — https://sketchfab.com/3d-models/crimson-fox-22fa0e1fc6d64c05bb34129e82ed2cde — CC BY 4.0 (chars/cf, skin Hồ Ly Xích Diễm, thêm váy)
+- "Silver-Haired Exorcist - Image to 3D - Snapshapy" by Tessa Okafor — https://sketchfab.com/3d-models/silver-haired-exorcist-image-to-3d-snapshapy-f2f61139e56c43d586f5d4b7a06ba925 — CC BY 4.0 (chars/se, skin Ngân Phát Trừ Tà Sư; giảm tam giác, gắn xương)
+- "Blue-Haired Qilin Archer - Image to 3D" by Jara Ahmed — https://sketchfab.com/3d-models/blue-haired-qilin-archer-image-to-3d-430f772cf58142b292ea13ade508b1ac — CC BY 4.0 (chars/qa, skin Lam Phát Kỳ Lân Cung Thủ; giảm tam giác, gắn xương)
+- "NYXARION NEMESIS // The Violet Eclipse" by Atahan3D — https://sketchfab.com/3d-models/nyxarion-nemesis-the-violet-eclipse-e6c60be90b8c48b9b8d45b38aa71f9cf — CC BY 4.0 (chars/nx, skin Nyx Phán Quan; giảm tam giác, gắn xương)
+- "DRAGON NEMESIS // The Infernal Wyrm" by Atahan3D — https://sketchfab.com/3d-models/dragon-nemesis-the-infernal-wyrm-e2d20f8953f244bdb9df97e1b5ae1f1c — CC BY 4.0 (chars/dn, skin Long Báo Ứng; giảm tam giác, gắn xương)
