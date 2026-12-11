@@ -11400,7 +11400,7 @@ try{(function(){if(/[?&]no4chieu\b/.test(location.search))return;const MOB=match
  const ease=u=>1-Math.pow(1-u,3),fade=(u,a,b)=>Math.min(1,u/a)*(u>b?Math.max(0,1-(u-b)/(1-b)):1);
  const KS=()=>window.__khoiSH,SH=()=>KS()&&KS().SH;const C=x=>new T.Color(x);
  const fb=v=>{try{window.__fxFb&&__fxFb(v)}catch(e){}};
- const sh=(fn)=>{try{const k=KS();if(!k)return;k.add();fn(k.SH)}catch(e){console.warn('4chieu sh',e)}};
+ const DIM={palm:.5,dome:.35,pillar:.5,crack:.75,dragon:.6};let SHD=null;const sh=(fn)=>{try{const k=KS();if(!k)return;k.add();if(!SHD){SHD={};for(const n in k.SH)SHD[n]=(h,f,c,...r)=>k.SH[n](h,f,c&&c.clone?c.clone().multiplyScalar(DIM[n]||.6):c,...r)}fn(SHD)}catch(e){console.warn('4chieu sh',e)}};/* 11/12: khối năng lượng cũ cộng sáng, giữa ban ngày thành trắng → dịu lại cho chiêu mới */
  const spark=(x,y,z,c,n,sp,up,life,sz)=>{const L=MOB?Math.ceil(n*.6):n;for(let i=0;i<L;i++){const a=R()*6.283,s=sp*(.4+R()*.6);emit(x,y,z,Math.cos(a)*s,up*(.3+R()),Math.sin(a)*s,c.r*2.2,c.g*2.2,c.b*2.2,sz||.9,life*(.6+R()*.6),-6,.8)}};
  /* sát thương */
  const zone=(c,r,d0,d1,max,on)=>{let n=0;for(const e of ents){if(n>=max)break;if(!e||!foe(e)||!e.c||!e.c.g)continue;const p=e.c.g.position;if(Math.hypot(p.x-c.x,p.z-c.z)>r)continue;n++;const cr=R()<.3,d=Math.floor((cr?2:1)*(d0+R()*(d1-d0)));try{hit(hero,e,d,cr)}catch(x){}on&&on(e,d)}return n};
