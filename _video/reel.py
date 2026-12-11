@@ -52,6 +52,10 @@ def ve_dau(im, hook, nhan, a=1.0):
         y += int(f.size * 1.16)
     return y
 
+def _nay_dau(x):   # ease-out-back: vượt quá 1 rồi dội về
+    x = max(0.0, min(1.0, x)); c = 1.70158
+    return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2
+
 def anh_khung(ph, t, T, bw, bh, k=0):
     """Cắt 1 khung ảnh: Ken Burns đổi hướng theo k (phóng vào / lùi ra / lia trái-phải)."""
     if ph.info.get("the"):  # thẻ số liệu CHẠY: cột mọc, số đếm lên (anh Huy 7/11)
@@ -239,7 +243,13 @@ def khung(R, i, t, T, ph, tong_t, tong_T):
             q_ = q_.crop(((q_.width - 108) // 2, (q_.height - 192) // 2, (q_.width - 108) // 2 + 108, (q_.height - 192) // 2 + 192)).filter(ImageFilter.GaussianBlur(5))
             b_.info["_mo"] = Image.blend(q_.resize((W, H), Image.BILINEAR), NEN, 0.55)
         im = b_.info["_mo"].copy()
-    yb = ve_dau(im, R.get("hook"), R.get("nhan"))
+    if R.get("hook_nay") and i == 0 and t < 0.45:   # R&D 11/12: HOOK NẢY (pattern interrupt giây đầu, đọc được khi tắt tiếng) – bật bằng "hook_nay": 1
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); yb = ve_dau(lay, R.get("hook"), R.get("nhan"))
+        k_ = t / 0.45; s_ = 0.78 + 0.22 * _nay_dau(k_); wl, hl = int(W * s_), int((yb + 24) * s_)
+        pic = lay.crop((0, 0, W, yb + 24)).resize((wl, hl), Image.BILINEAR)
+        pic.putalpha(pic.getchannel("A").point(lambda v: int(v * min(1.0, t / 0.12))))
+        im.paste(pic, ((W - wl) // 2, 92 - int(92 * s_)), pic)
+    else: yb = ve_dau(im, R.get("hook"), R.get("nhan"))
     if hu: ve_tien_do(im, i, len(R["canh"]), t, T)
     y0 = max(yb + 24, 430); y1 = 1360
     seq = ph if isinstance(ph, list) else ([ph] if ph is not None else [])

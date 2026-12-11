@@ -1,0 +1,151 @@
+[
+ {
+  "key": "SP1112VANGNGAY",
+  "kenh_phu": "chungkhoanhuynguyen6",
+  "ngach": "vàng + tiết kiệm",
+  "phu_de_tu": 1,
+  "hook_nay": 1,
+  "tieu_de": "Giá vàng hôm nay 11/12: SJC bán 135,3 triệu/lượng – đắt hơn thế giới 20,2 triệu",
+  "hook": [
+   "GIÁ VÀNG HÔM NAY",
+   "11/12: 135,3 TRIỆU"
+  ],
+  "nhan": "GIÁ VÀNG · 11/12/2026",
+  "short_caption": "Chiều 11/12/2026 (13:13), SJC mua vào 131,3 triệu, bán ra 135,3 triệu đồng/lượng; vàng thế giới khoảng 3.675 USD/ounce, quy đổi theo tỷ giá 25.977 đồng ra khoảng 115,1 triệu/lượng (chưa thuế phí). Chênh khoảng 20,2 triệu/lượng (17,5%); 4/12 là 18,7 triệu, 25/11 là 25,4 triệu (số liệu SJC qua webgia.com, tự tính). Bảng chênh lệch cập nhật 4 lần mỗi ngày: chungkhoanhuynguyen.com. Video đầy đủ ở kênh chính @chungkhoanhuynguyen",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "A HAY B?",
+   "loi": "Trước khi mua vàng hôm nay, anh chị A: có so với giá thế giới, hay B: chỉ nhìn giá trong nước?",
+   "loi_doc": "Trước khi mua vàng hôm nay, anh chị A: có so với giá thế giới, hay B: chỉ nhìn giá trong nước?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "TRƯỚC KHI MUA VÀNG",
+    "dong": [
+     [
+      "A: SO THẾ GIỚI",
+      76,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHỈ GIÁ NƯỚC MÌNH",
+      64,
+      "tim2"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "VÀNG MIẾNG HÔM NAY BAO NHIÊU?",
+    "loi": "Anh chị có biết hôm nay một lượng vàng miếng đang bán giá bao nhiêu không? Chiều nay 11/12, SJC bán ra 135,3 triệu đồng mỗi lượng, mua vào 131,3 triệu.",
+    "loi_doc": "Anh chị có biết hôm nay một lượng vàng miếng đang bán giá bao nhiêu không? Chiều nay mười một tháng mười hai, SJC bán ra một trăm ba mươi lăm phẩy ba triệu đồng mỗi lượng, mua vào một trăm ba mươi mốt phẩy ba triệu.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "1 LƯỢNG VÀNG MIẾNG · 11/12",
+     "dong": [
+      [
+       "SJC BÁN RA",
+       64,
+       "trang"
+      ],
+      [
+       "135,3 TRIỆU",
+       120,
+       "vang"
+      ],
+      [
+       "MUA VÀO 131,3",
+       64,
+       "tim2"
+      ]
+     ]
+    }
+   },
+   {
+    "chu_to": "135,3 TRIỆU VS 115,1 TRIỆU",
+    "loi": "Vàng thế giới khoảng 3.675 đô mỗi ounce, quy đổi theo tỷ giá hôm nay ra khoảng 115,1 triệu mỗi lượng, chưa tính thuế phí. Anh chị trả đắt hơn khoảng 20,2 triệu đồng, tức 17,5 phần trăm.",
+    "loi_doc": "Vàng thế giới khoảng ba nghìn sáu trăm bảy mươi lăm đô mỗi ounce, quy đổi theo tỷ giá hôm nay ra khoảng một trăm mười lăm phẩy một triệu mỗi lượng, chưa tính thuế phí. Anh chị trả đắt hơn khoảng hai mươi phẩy hai triệu đồng, tức mười bảy phẩy năm phần trăm.",
+    "anh": [],
+    "the": {
+     "loai": "vs",
+     "tieu": "1 LƯỢNG VÀNG · 13:13 NGÀY 11/12",
+     "trai": [
+      "SJC BÁN RA",
+      135.3,
+      "vang"
+     ],
+     "phai": [
+      "THẾ GIỚI QUY ĐỔI",
+      115.11,
+      "tim2"
+     ],
+     "nd": 1,
+     "don_vi": "triệu/lượng",
+     "dau": "ĐẮT HƠN 20,2 TRIỆU",
+     "nguon": "SJC (webgia.com) 11/12/2026, tự tính"
+    }
+   },
+   {
+    "chu_to": "CHÊNH 3 MỐC GẦN ĐÂY",
+    "loi": "Mức chênh này là 25,4 triệu ngày 25/11, hẹp còn 18,7 triệu ngày 4/12, và hôm nay rộng lại lên 20,2 triệu mỗi lượng.",
+    "loi_doc": "Mức chênh này là hai mươi lăm phẩy tư triệu ngày hai mươi lăm tháng mười một, hẹp còn mười tám phẩy bảy triệu ngày mùng bốn tháng mười hai, và hôm nay rộng lại lên hai mươi phẩy hai triệu mỗi lượng.",
+    "anh": [],
+    "the": {
+     "loai": "thang",
+     "tieu": "CHÊNH TRONG NƯỚC – THẾ GIỚI · TRIỆU/LƯỢNG",
+     "hang": [
+      [
+       "25/11",
+       25.4,
+       "tim"
+      ],
+      [
+       "4/12",
+       18.7,
+       "tim2"
+      ],
+      [
+       "11/12",
+       20.2,
+       "vang"
+      ]
+     ],
+     "dv": " triệu",
+     "nguon": "SJC (webgia.com), tự tính",
+     "nd": 1
+    }
+   },
+   {
+    "chu_to": "CHÊNH LỆCH VÀNG MỖI NGÀY",
+    "loi": "Chênh lệch vàng trong nước và thế giới được tự tính 4 lần mỗi ngày trên chungkhoanhuynguyen.com. Video đầy đủ về vàng và tiết kiệm em làm ở kênh chính Chứng Khoán Huy Nguyễn.",
+    "loi_doc": "Chênh lệch vàng trong nước và thế giới được tự tính bốn lần mỗi ngày trên chứng khoán Huy Nguyễn chấm com. Video đầy đủ về vàng và tiết kiệm em làm ở kênh chính Chứng Khoán Huy Nguyễn.",
+    "anh": [],
+    "the": {
+     "loai": "chuoi",
+     "tieu": "TRƯỚC KHI MUA VÀNG",
+     "buoc": [
+      "XEM GIÁ TRONG NƯỚC",
+      "SO VỚI THẾ GIỚI",
+      "BIẾT MÌNH TRẢ THÊM BAO NHIÊU"
+     ],
+     "mau": [
+      "tim",
+      "vang",
+      "do"
+     ]
+    }
+   }
+  ]
+ }
+]

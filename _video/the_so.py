@@ -64,7 +64,7 @@ def thang(sp, t):
         d.text((70, y), lab, font=F("Bold", 34), fill=MO)
         w = max(18, (W - 140) * v / mx * a); col = MAU.get(c, MAU["tim"])
         d.rounded_rectangle([70, y + 50, 70 + w, y + 130], 18, fill=col)
-        s = so(v * a, sp.get("dv", " USD"), 0); fs = F("Black", 48)
+        s = so(v * a, sp.get("dv", " USD"), sp.get("nd", 0)); fs = F("Black", 48)
         if w < d.textlength(s, font=fs) + 50: d.text((70 + w + 20, y + 64), s, font=fs, fill=MAU["trang"])
         else: d.text((90, y + 64), s, font=fs, fill=(20, 10, 30) if c == "vang" else MAU["trang"])
         y += 190
