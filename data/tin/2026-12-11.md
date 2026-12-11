@@ -48,9 +48,12 @@
 - **[4] Mỹ lập hạm đội chuyên răn đe hạt nhân** – VnExpress Thế giới · Fri, 11 Dec 2026
   Hải quân Mỹ thành lập Hạm đội 9, với nhiệm vụ vận hành tàu ngầm hạt nhân chiến lược, máy bay "ngày tận thế" và lực lượng hỗ trợ.
   https://vnexpress.net/my-lap-ham-doi-chuyen-ran-de-hat-nhan-5154949.html
-- **[4] Ý tưởng đổi tên Bộ Quốc phòng Mỹ thành Bộ Chiến tranh 'chết yểu'** – VnExpress Thế giới · Wed, 09 Dec 2026
-  Kế hoạch đổi tên Bộ Quốc phòng thành Bộ Chiến tranh "chết yểu" khi không được quốc hội Mỹ đưa vào phiên bản cuối cùng của dự luật ngân sách quốc phòng.
-  https://vnexpress.net/y-tuong-doi-ten-bo-quoc-phong-my-thanh-bo-chien-tranh-chet-yeu-5154064.html
+- **[4] Giá USD ngân hàng cao hơn thị trường tự do** – VnExpress Kinh doanh · Fri, 11 Dec 2026
+  Ngân hàng ngày thứ hai liên tiếp nâng giá bán USD, chiều nay lên sát 26.300 đồng, cao hơn giá đôla Mỹ trên thị trường tự do.
+  https://vnexpress.net/gia-usd-ngan-hang-cao-hon-thi-truong-tu-do-5155108.html
+- **[4] Giá dầu thế giới giảm mạnh** – VnExpress Kinh doanh · Fri, 11 Dec 2026
+  Giá mỗi thùng dầu giảm gần 6% khi diễn biến mới tại Mỹ và Israel làm dấy lên hy vọng xung đột với Iran sẽ hạ nhiệt.
+  https://vnexpress.net/gia-dau-the-gioi-giam-manh-5155126.html
 - **[4] Ngân hàng được phép đóng tài khoản không giao dịch từ 3 năm trở lên** – VnExpress Kinh doanh · Fri, 11 Dec 2026
   Ngân hàng được đóng tài khoản không giao dịch từ 3 năm nếu chưa sinh trắc học hoặc thông tin hết hạn, số dư còn lại sẽ trả khi có yêu cầu.
   https://vnexpress.net/ngan-hang-duoc-phep-dong-tai-khoan-khong-giao-dich-tu-3-nam-tro-len-5154928.html
@@ -60,18 +63,15 @@
 - **[4] Nhiều ngân hàng vẫn trả lãi trái phiếu hơn 9,6% một năm** – VnExpress Kinh doanh · Wed, 09 Dec 2026
   Các ngân hàng vừa huy động gần một tỷ USD trái phiếu từ nhà đầu tư nội địa với lãi suất phổ biến lên tới 9,6% một năm.
   https://vnexpress.net/nhieu-ngan-hang-van-tra-lai-trai-phieu-hon-9-6-mot-nam-5154132.html
+- **[4] Tổng Bí thư, Chủ tịch Trung Quốc Tập Cận Bình sẽ tham dự hội nghị G20 tại Mỹ** – Tuổi Trẻ Thế giới · 12/11/2026 3:47:
+  Bộ Ngoại giao Trung Quốc xác nhận Tổng Bí thư, Chủ tịch Trung Quốc Tập Cận Bình sẽ đến thành phố Miami (bang Florida, Mỹ) để dự hội nghị thượng đỉnh G20.
+  https://tuoitre.vn/tong-bi-thu-chu-tich-trung-quoc-tap-can-binh-se-tham-du-hoi-nghi-g20-tai-my-100261211153457488.htm
+- **[4] Robot Trung Quốc đấu võ MMA khiến hàng ngàn kỹ sư SpaceX phải mắt tròn, mắt dẹt** – Tuổi Trẻ Thế giới · 12/11/2026 3:37:
+  Hai robot hình người liên tục đấm, đá, thậm chí bật nhảy tung cú đá vào đối thủ trong màn trình diễn trước hàng ngàn nhân viên SpaceX tại Texas, Mỹ.
+  https://tuoitre.vn/robot-trung-quoc-dau-vo-mma-khien-hang-ngan-ky-su-spacex-phai-mat-tron-mat-det-100261211152631171.htm
 - **[4] Triều Tiên nghi phóng loạt tên lửa đạn đạo ngay sau tuyên bố phi hạt nhân hóa của Mỹ - Hàn** – Tuổi Trẻ Thế giới · 12/10/2026 5:26:
   Hàn Quốc cho biết Triều Tiên đã phóng nhiều tên lửa đạn đạo tầm ngắn ra vùng biển Nhật Bản.
   https://tuoitre.vn/trieu-tien-nghi-phong-loat-ten-lua-dan-dao-ngay-sau-tuyen-bo-phi-hat-nhan-hoa-cua-my-han-100261210163952619.htm
 - **[4] Greenland muốn NATO triển khai phái bộ, đợi Mỹ làm rõ kế hoạch xây căn cứ** – Tuổi Trẻ Thế giới · 12/10/2026 3:50:
   Thủ hiến Greenland Jens-Frederik Nielsen cho biết chính quyền của ông đang nỗ lực thiết lập một phái bộ NATO trên hòn đảo.
   https://tuoitre.vn/greenland-muon-nato-trien-khai-phai-bo-doi-my-lam-ro-ke-hoach-xay-can-cu-100261210153343119.htm
-- **[4] Triều Tiên quyết không bỏ vũ khí hạt nhân, Mỹ và Hàn Quốc ra tuyên bố mới** – Tuổi Trẻ Thế giới · 12/10/2026 11:24
-  Mỹ và Hàn Quốc quyết tâm phi hạt nhân hóa Triều Tiên, bất chấp việc giới lãnh đạo Triều Tiên nhiều lần tuyên bố kho vũ khí hạt nhân của Bình Nhưỡng là vĩnh viễn và không thể đảo ngược.
-  https://tuoitre.vn/trieu-tien-quyet-khong-bo-vu-khi-hat-nhan-my-va-han-quoc-ra-tuyen-bo-moi-100261210103947386.htm
-- **[4] Ông Rubio: Mỹ không dư tên lửa đánh chặn để gửi Ukraine, chỉ có 2 cách chấm dứt cuộc chiến** – Tuổi Trẻ Thế giới · 12/10/2026 9:41:
-  Ngoại trưởng Mỹ Marco Rubio vừa đưa ra những bình luận đáng chú ý về xung đột Nga - Ukraine tại cuộc họp báo cuối năm của ông ở Bộ Ngoại giao Mỹ.
-  https://tuoitre.vn/ong-rubio-my-khong-du-ten-lua-danh-chan-de-gui-ukraine-chi-co-2-cach-cham-dut-cuoc-chien-10026121008301697.htm
-- **[4] Fed tăng lãi suất nhưng chứng khoán Việt Nam có thể khởi sắc trong năm 2027?** – Tuổi Trẻ Kinh doanh · 12/10/2026 12:39
-  Fed tăng lãi suất thêm 0,25 điểm phần trăm lên 4-4,25% như dự báo. Lãi suất năm 2027 dự báo cao hơn kỳ vọng của thị trường. Tuy nhiên, các chuyên gia cho rằng điều này đã được phản ánh vào giá cổ phiếu.
-  https://tuoitre.vn/fed-tang-lai-suat-nhung-chung-khoan-viet-nam-co-the-khoi-sac-trong-nam-2027-10026121011165343.htm
