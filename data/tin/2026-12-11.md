@@ -27,12 +27,12 @@
 - **[5] Fed tăng lãi suất** – VnExpress Kinh doanh · Thu, 10 Dec 2026
   Cục Dự trữ Liên bang Mỹ (Fed) vừa nâng lãi suất thêm 25 điểm cơ bản lần thứ 2 trong năm nay, theo đúng dự báo của thị trường.
   https://vnexpress.net/fed-tang-lai-suat-5154410.html
+- **[5] Iran lại cho cả nước nghỉ một ngày vì thiếu khí đốt** – Tuổi Trẻ Thế giới · 12/11/2026 7:33:
+  Sau ngày nghỉ 9-12, Iran quyết định cho cả nước nghỉ thêm ngày 12-12 để tiết kiệm nhiên liệu và hạn chế dịch cúm lây lan.
+  https://tuoitre.vn/iran-lai-cho-ca-nuoc-nghi-mot-ngay-vi-thieu-khi-dot-100261211190807477.htm
 - **[5] Hạ viện Mỹ thông qua nghị quyết yêu cầu chấm dứt cuộc chiến với Iran** – Tuổi Trẻ Thế giới · 12/11/2026 12:01
   Ngày 10-12, Hạ viện Mỹ đã thông qua một dự thảo nghị quyết về quyền lực chiến tranh nhằm hạn chế các hành động quân sự của Tổng thống Mỹ Donald Trump đối với Iran.
   https://tuoitre.vn/ha-vien-my-thong-qua-nghi-quyet-yeu-cau-cham-dut-cuoc-chien-voi-iran-100261211115046841.htm
-- **[5] Vì sao Fed tiếp tục tăng lãi suất?** – Tuổi Trẻ Thế giới · 12/10/2026 12:18
-  Dù đối mặt sức ép yêu cầu hạ lãi suất từ Tổng thống Trump, Fed vẫn phát tín hiệu tiếp tục tăng lãi suất trong năm 2027 để kiềm chế lạm phát.
-  https://tuoitre.vn/vi-sao-fed-tiep-tuc-tang-lai-suat-100261210113003698.htm
 - **[5] Tổng thống Putin gửi thông điệp cho Mỹ, Ukraine** – Thanh Niên Thế giới · Thu, 10 Dec 26 2
   Trong cuộc họp báo cuối năm thường niên kết hợp chương trình hỏi đáp ở Moscow hôm nay 10.12, Tổng thống Nga Vladimir Putin đã đề cập nhiều vấn đề, trong đó có xung đột với Ukraine và vũ khí hạt nhân.
   https://thanhnien.vn/tong-thong-putin-gui-thong-diep-cho-my-ukraine-185261210204732108.htm
