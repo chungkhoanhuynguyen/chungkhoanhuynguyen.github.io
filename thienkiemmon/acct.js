@@ -114,19 +114,67 @@ var TKACCT = (function () {
   function lbTick() { if (lbT) return; lbT = setInterval(function () { var t = document.getElementById('albt'), i = document.getElementById('albi'); if (!t || !box || box.style.display === 'none') { clearInterval(lbT); lbT = 0; return; } var txt = (typeof window.loadTxt === 'function') ? window.loadTxt() : ''; var pc = parseInt(txt) || 0; var ready = !!document.querySelector('#cgo:not([disabled])') || !document.getElementById('load'); if (ready) pc = 100; i.style.width = Math.max(3, pc) + '%'; t.textContent = pc >= 100 ? '✓ Thế giới đã tải xong — đăng nhập là vào ngay' : 'Đang tải thế giới ' + txt + ' — đăng nhập trong lúc chờ'; }, 400); }
   function hide() { if (box) box.style.display = 'none'; }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  /* 12/12 anh Huy: MẬT KHẨU CẤP 2 — tài khoản phụ <id>@c2.tkm.game (mật khẩu = MK cấp 2) giữ MK đăng nhập đã mã hóa AES-GCM bằng khóa suy ra từ MK cấp 2 (tkm_players/<uid phụ>.c2). Quên MK: nhập ID + MK cấp 2 → lấy lại MK. */
+  var IT = 'https://identitytoolkit.googleapis.com/v1/accounts:';
+  function c2Key(p2, id) { var e = new TextEncoder(); return crypto.subtle.importKey('raw', e.encode(p2), 'PBKDF2', false, ['deriveKey']).then(function (k) { return crypto.subtle.deriveKey({ name: 'PBKDF2', salt: e.encode('tkm-c2-' + id), iterations: 150000, hash: 'SHA-256' }, k, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']); }); }
+  function c2b(a) { return btoa(String.fromCharCode.apply(null, new Uint8Array(a))); }
+  function c2u(x) { return Uint8Array.from(atob(x), function (c) { return c.charCodeAt(0); }); }
+  function c2Auth(id, p2, reg) { return post(IT + (reg ? 'signUp' : 'signInWithPassword') + '?key=' + KEY, { email: id + '@c2.tkm.game', password: p2, returnSecureToken: true }); }
+  function c2Save(id, p1, p2) {
+    return c2Auth(id, p2, false).catch(function () { return c2Auth(id, p2, true).catch(function (e) { throw e.code === 'EMAIL_EXISTS' ? err('C2_WRONG') : e; }); }).then(function (j) {
+      var iv = crypto.getRandomValues(new Uint8Array(12));
+      return c2Key(p2, id).then(function (k) { return crypto.subtle.encrypt({ name: 'AES-GCM', iv: iv }, k, new TextEncoder().encode(p1)); }).then(function (ct) {
+        return fetch(FS + '/tkm_players/' + j.localId, { method: 'PATCH', headers: { 'Authorization': 'Bearer ' + j.idToken, 'Content-Type': 'application/json' }, body: JSON.stringify({ fields: { c2: { stringValue: c2b(iv) + '.' + c2b(ct) }, t: { integerValue: String(Date.now()) } } }) }).then(function (r) { if (!r.ok) throw err('permission-denied'); });
+      });
+    });
+  }
+  function c2Get(id, p2) {
+    return c2Auth(id, p2, false).catch(function (e) { throw err(e.code === 'NETWORK' ? 'NETWORK' : 'C2_BAD', e.message); }).then(function (j) {
+      return fetch(FS + '/tkm_players/' + j.localId, { headers: { 'Authorization': 'Bearer ' + j.idToken } }).then(function (r) { return r.ok ? r.json() : null; });
+    }).then(function (d) {
+      var v = d && d.fields && d.fields.c2 && d.fields.c2.stringValue; if (!v) throw err('C2_BAD'); var a = v.split('.');
+      return c2Key(p2, id).then(function (k) { return crypto.subtle.decrypt({ name: 'AES-GCM', iv: c2u(a[0]) }, k, c2u(a[1])); }).then(function (b) { return new TextDecoder().decode(b); });
+    });
+  }
+  function c2View() {
+    var v = (prof && prof.id) || (user && user.email || '').split('@')[0];
+    var b = show('<h2>🔐 Mật khẩu cấp 2</h2><div class="sub">Tài khoản ' + esc(v) + '. Quên mật khẩu đăng nhập thì bấm "Quên mật khẩu" ở màn đăng nhập, nhập ID + mật khẩu cấp 2 để lấy lại.</div>' +
+      '<div class="col"><input id="c2a" type="password" placeholder="Mật khẩu đăng nhập hiện tại" autocomplete="current-password"><input id="c2b" type="password" placeholder="Mật khẩu cấp 2 (ít nhất 6 ký tự)" autocomplete="off"></div>' +
+      '<div class="msg" id="c2m"></div><div class="links"><button id="c2ok" class="go">Lưu</button><button id="c2x" class="alt">Quay lại</button></div>');
+    var a = b.querySelector('#c2a'), c = b.querySelector('#c2b'), m = b.querySelector('#c2m');
+    [a, c].forEach(function (x) { x.onkeydown = function (e) { e.stopPropagation(); }; });
+    b.querySelector('#c2x').onclick = function () { charView(); };
+    b.querySelector('#c2ok').onclick = function () {
+      if (c.value.length < 6 || c.value === a.value) { m.style.color = '#ff9a7a'; m.textContent = 'Mật khẩu cấp 2 cần ít nhất 6 ký tự và khác mật khẩu đăng nhập'; return; }
+      m.style.color = '#ffe9b0'; m.textContent = 'Đang lưu…';
+      post(IT + 'signInWithPassword?key=' + KEY, { email: mail(v), password: a.value, returnSecureToken: true }).then(function () { return c2Save(v, a.value, c.value); })
+        .then(function () { m.style.color = '#9fe0a0'; m.textContent = '✓ Đã lưu mật khẩu cấp 2.'; })
+        .catch(function (e) { m.style.color = '#ff9a7a'; m.textContent = e.code === 'C2_WRONG' ? 'Tài khoản đã có mật khẩu cấp 2 khác — nhập đúng mật khẩu cấp 2 cũ' : /LOGIN|PASSWORD/.test(e.code || '') ? 'Sai mật khẩu đăng nhập hiện tại' : viErr(e); });
+    };
+  }
   function loginView(msg) {
     var b = show('<h2>Chọn máy chủ</h2>' + srvHtml() +
       '<div class="fr"><div class="col"><input id="aid" placeholder="Tài khoản (3–16 ký tự không dấu)" autocomplete="username" maxlength="16" autocapitalize="none" spellcheck="false">' +
-      '<input id="apw" type="password" placeholder="Mật khẩu (ít nhất 6 ký tự)" autocomplete="current-password"></div><button id="alog" class="go">Vào<br>game</button></div>' +
-      '<div class="msg" id="amsg">' + (msg || '') + '</div><div class="links"><button id="areg" class="alt">Tạo tài khoản</button><button id="aoff" class="alt">Chơi thử ngay</button></div>');
-    var id = b.querySelector('#aid'), pw = b.querySelector('#apw'), m = b.querySelector('#amsg');
+      '<input id="apw" type="password" placeholder="Mật khẩu (ít nhất 6 ký tự)" autocomplete="current-password"><input id="apw2" type="password" placeholder="Mật khẩu cấp 2 (để lấy lại mật khẩu khi quên)" autocomplete="off" style="display:none"></div><button id="alog" class="go">Vào<br>game</button></div>' +
+      '<div class="msg" id="amsg">' + (msg || '') + '</div><div class="links"><button id="areg" class="alt">Tạo tài khoản</button><button id="aoff" class="alt">Chơi thử ngay</button><button id="afg" class="alt">Quên mật khẩu</button></div>');
+    var id = b.querySelector('#aid'), pw = b.querySelector('#apw'), pw2 = b.querySelector('#apw2'), m = b.querySelector('#amsg');
+    function need2(t) { if (pw2.style.display !== 'none') return false; pw2.style.display = ''; pw2.focus(); m.style.color = '#ffe9b0'; m.textContent = t; return true; }
+    pw2.onkeydown = function (e) { e.stopPropagation(); };
+    b.querySelector('#afg').onclick = function () {
+      if (need2('Nhập ID và mật khẩu cấp 2, rồi bấm "Quên mật khẩu" lần nữa')) return;
+      var v = id.value.trim().toLowerCase(); if (!/^[a-z0-9_.]{3,16}$/.test(v) || pw2.value.length < 6) { m.style.color = '#ff9a7a'; m.textContent = 'Nhập ID và mật khẩu cấp 2 (ít nhất 6 ký tự)'; return; }
+      m.style.color = '#ffe9b0'; m.textContent = 'Đang tìm lại mật khẩu…';
+      c2Get(v, pw2.value).then(function (p1) { pw.value = p1; pw.type = 'text'; m.style.color = '#9fe0a0'; m.textContent = 'Mật khẩu của bạn là: ' + p1 + ' — đang vào game…'; setTimeout(function () { go(false); }, 1500); })
+        .catch(function (e) { m.style.color = '#ff9a7a'; m.textContent = e.code === 'NETWORK' ? viErr(e) : 'Sai mật khẩu cấp 2, hoặc tài khoản này chưa đặt mật khẩu cấp 2'; });
+    };
     id.value = ls('tkm_lastid') || '';
     function go(reg) {
       var v = id.value.trim().toLowerCase(); if (!/^[a-z0-9_.]{3,16}$/.test(v)) { m.textContent = 'ID 3–16 ký tự: chữ không dấu, số, _ hoặc .'; return; }
       if (pw.value.length < 6) { m.textContent = 'Mật khẩu cần ít nhất 6 ký tự'; return; }
+      if (reg) { if (need2('Đặt thêm mật khẩu cấp 2 (dùng để lấy lại mật khẩu khi quên), rồi bấm "Tạo tài khoản" lần nữa')) return; if (pw2.value.length < 6 || pw2.value === pw.value) { m.style.color = '#ff9a7a'; m.textContent = 'Mật khẩu cấp 2 cần ít nhất 6 ký tự và khác mật khẩu đăng nhập'; return; } }
       m.style.color = '#ffe9b0'; m.textContent = 'Đang kết nối máy chủ…'; b.querySelectorAll('button').forEach(function (x) { x.disabled = true; });
       post('https://identitytoolkit.googleapis.com/v1/accounts:' + (reg ? 'signUp' : 'signInWithPassword') + '?key=' + KEY, { email: mail(v), password: pw.value, returnSecureToken: true })
-        .then(function (j) { setTok(j); ls('tkm_lastid', v); return readProf(); }).then(function () { if (!prof.id) prof.id = v; charView(); })
+        .then(function (j) { setTok(j); ls('tkm_lastid', v); if (reg) c2Save(v, pw.value, pw2.value).catch(function () { }); return readProf(); }).then(function () { if (!prof.id) prof.id = v; charView(); })
         .catch(function (e) { m.style.color = '#ff9a7a'; m.textContent = viErr(e); b.querySelectorAll('button').forEach(function (x) { x.disabled = false; }); });
     }
     b.querySelector('#alog').onclick = function () { go(false); }; b.querySelector('#areg').onclick = function () { go(true); };
@@ -137,11 +185,12 @@ var TKACCT = (function () {
     var cs = prof.chars || [], n = cs.filter(Boolean).length, h = '<h2>Chọn máy chủ</h2>' + srvHtml() + '<h2>Chọn nhân vật</h2><div class="sub">' + esc(prof.id || '') + ' · ' + n + '/' + MAXC + ' nhân vật</div>';
     cs.forEach(function (c, i) { if (c) h += '<div class="ch" data-i="' + i + '"><div><b>' + esc(c.name || 'Nhân vật ' + (i + 1)) + '</b><br><small>' + esc(c.lv || '') + '</small></div><button class="x" data-del="' + i + '">Xóa</button></div>'; });
     if (n < MAXC) h += '<button id="anew">+ Tạo nhân vật mới</button>';
-    h += (denied ? '<div class="msg">Máy chủ chưa mở quyền lưu — nhân vật chỉ lưu trên máy này.</div>' : '') + '<button id="aout" class="alt">Đăng xuất</button>';
+    h += (denied ? '<div class="msg">Máy chủ chưa mở quyền lưu — nhân vật chỉ lưu trên máy này.</div>' : '') + '<button id="ac2" class="alt">🔐 Mật khẩu cấp 2</button><button id="aout" class="alt">Đăng xuất</button>';
     var b = show(h);
     b.querySelectorAll('.ch').forEach(function (el) { el.onclick = function (ev) { if (ev.target.dataset.del) return; pick(+el.dataset.i); }; });
     b.querySelectorAll('[data-del]').forEach(function (el) { el.onclick = function (ev) { ev.stopPropagation(); var i = +el.dataset.del; /* 11/12 anh Huy: nút xóa nhân vật tạo thử — bấm lần 2 trong 4 giây mới xóa */ if (!el.dataset.ok) { el.dataset.ok = '1'; el.textContent = 'Bấm lần nữa để xóa vĩnh viễn'; el.style.background = '#8a1f1f'; el.style.color = '#fff'; setTimeout(function () { if (el.isConnected) { el.dataset.ok = ''; el.textContent = 'Xóa'; el.style.background = ''; el.style.color = ''; } }, 4000); return; } cs[i] = null; while (cs.length && !cs[cs.length - 1]) cs.pop(); writeProf(); charView(); }; });
     var nb = b.querySelector('#anew'); if (nb) nb.onclick = function () { var i = cs.findIndex(function (c) { return !c; }); if (i < 0) i = cs.length; ss('tkm_slot', user.uid + ':' + i); ss('tkm_new', '1'); ss('tkm_auto', '1'); ss('tkm_pend', 'wipe'); restore(null); acctBank(); acctShop(); location.reload(); };
+    b.querySelector('#ac2').onclick = function () { c2View(); };
     b.querySelector('#aout').onclick = function () { ls('tkm_auth', null); user = null; prof = null; tok = null; ss('tkm_slot', null); loginView(); };
   }
   function pick(i) { ss('tkm_slot', user.uid + ':' + i); ss('tkm_new', null); ss('tkm_auto', '1'); ss('tkm_pend', 'L' + (prof.chars[i].save || '')); restore(prof.chars[i].save); acctBank(); acctShop(); location.reload(); }
