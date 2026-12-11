@@ -1,0 +1,715 @@
+[
+ {
+  "tags": [],
+  "toc": 1.05,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "key": "SN1112LAITK",
+  "tieu_de": "Gửi tiết kiệm được 9,1% một năm cuối năm nay: tiền nhà mình có thật sự được mức đó???",
+  "hook": [
+   "LÃI 9,1%?",
+   "ĐỌC KỸ ĐIỀU KIỆN"
+  ],
+  "nhan": "LÃI TIẾT KIỆM · 12/2026",
+  "short_caption": "Đầu tháng 12/2026 lãi tiết kiệm phổ biến 4,75%–7,5%/năm; Cake by VPBank niêm yết 6,9% kỳ 12 tháng, cộng 2,2 điểm cho khách mới thành 9,1%; PGBank 7% kỳ 12 tháng gửi online. Nguồn: CafeF 7/12/2026, DNSE 9/1/2026.",
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "vietnam bank counter money",
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ CHỌN GÌ?",
+   "loi": "Cuối năm có khoản tiền nhàn rỗi, anh chị A: gửi chỗ niêm yết cao nhất, hay B: chọn ngân hàng quen dù lãi thấp hơn một chút?",
+   "loi_doc": "Cuối năm có khoản tiền nhàn rỗi, anh chị A: gửi chỗ niêm yết cao nhất, hay B: chọn ngân hàng quen dù lãi thấp hơn một chút?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ CHỌN GÌ?",
+    "dong": [
+     [
+      "A: LÃI CAO NHẤT",
+      64,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: NGÂN HÀNG QUEN",
+      64,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "LÃI 9,1%?",
+    "loi": "Anh chị thấy quảng cáo gửi tiết kiệm được 9,1% một năm, liệu tiền nhà mình có thật sự được mức đó? Xem đến cuối, vì điều thứ hai mới bất ngờ.",
+    "loi_doc": "Anh chị thấy quảng cáo gửi tiết kiệm được chín phẩy một phần trăm mỗi năm, liệu tiền nhà mình có thật sự được mức đó? Xem đến cuối, vì điều thứ hai mới bất ngờ.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "LÃI TIẾT KIỆM · 12/2026",
+     "dong": [
+      [
+       "9,1%/NĂM?",
+       100,
+       "vang"
+      ],
+      [
+       "ĐỌC KỸ ĐIỀU KIỆN",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 7/12/2026"
+    },
+    "tu_khoa": [
+     "9,1%",
+     "điều thứ hai"
+    ],
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "LÃI 9,1%",
+      "CÓ THẬT?"
+     ],
+     "lat": "XEM ĐẾN CUỐI",
+     "tu": "điều thứ hai",
+     "phu": "CafeF 7/12/2026"
+    }
+   },
+   {
+    "chu_to": "4,75% ĐẾN 7,5%",
+    "loi": "Bài CafeF vừa đăng chiều 7/12/2026 cho biết đầu tháng 12 này lãi tiết kiệm phổ biến chỉ từ 4,75% đến 7,5% một năm, tùy kỳ hạn và cách gửi. Chỉ vài chương trình đặc biệt mới lên 8,2% đến 9,1%.",
+    "loi_doc": "Bài CafeF vừa đăng chiều bảy tháng mười hai năm hai nghìn không trăm hai mươi sáu cho biết đầu tháng mười hai này lãi tiết kiệm phổ biến chỉ từ khoảng bốn phẩy tám phần trăm đến bảy phẩy năm phần trăm mỗi năm, tùy kỳ hạn và cách gửi. Chỉ vài chương trình đặc biệt mới lên tám phẩy hai phần trăm đến chín phẩy một phần trăm.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "LÃI TIẾT KIỆM ĐẦU 12/2026 (%/NĂM)",
+     "nguon": "CafeF 7/12/2026",
+     "hang": [
+      [
+       "PHỔ BIẾN THẤP",
+       4.75
+      ],
+      [
+       "PHỔ BIẾN CAO",
+       7.5
+      ],
+      [
+       "ĐẶC BIỆT",
+       9.1
+      ]
+     ],
+     "noi": [
+      2
+     ],
+     "dv": "%",
+     "max": 10,
+     "nd": 2
+    },
+    "tu_khoa": [
+     "4,75%",
+     "7,5%"
+    ]
+   },
+   {
+    "chu_to": "ĐẦU NĂM SO VỚI CUỐI NĂM",
+    "loi": "Nhìn lại cả năm cho dễ so. Ngày 9/1/2026, PGBank trả 7,2% cho kỳ hạn 12 tháng. Gần một năm sau, đầu tháng 12, PGBank trả 7% cho kỳ hạn 12 tháng gửi online. Cake by VPBank cũng từ 7,1% xuống mức niêm yết 6,9%.",
+    "loi_doc": "Nhìn lại cả năm cho dễ so. Ngày chín tháng một năm hai nghìn không trăm hai mươi sáu, PGBank trả bảy phẩy hai phần trăm cho kỳ hạn mười hai tháng. Gần một năm sau, đầu tháng mười hai, PGBank trả bảy phần trăm cho kỳ hạn mười hai tháng gửi online. Cake by VPBank cũng từ bảy phẩy một phần trăm xuống mức niêm yết sáu phẩy chín phần trăm.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "KỲ HẠN 12 THÁNG (%/NĂM)",
+     "nguon": "DNSE 9/1/2026; CafeF 7/12/2026",
+     "hang": [
+      [
+       "PGB 1/2026",
+       7.2
+      ],
+      [
+       "PGB 12/2026",
+       7.0
+      ],
+      [
+       "CAKE 1/2026",
+       7.1
+      ],
+      [
+       "CAKE 12/2026",
+       6.9
+      ]
+     ],
+     "noi": [
+      1,
+      3
+     ],
+     "dv": "%",
+     "max": 8,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "7,2%",
+     "6,9%"
+    ]
+   },
+   {
+    "chu_to": "100 TRIỆU, 1 NĂM",
+    "loi": "Đổi ra tiền cho dễ hình dung. Với 100 triệu gửi 12 tháng, mức 7% cho khoảng 7 triệu tiền lãi. Mức 6,9% cho khoảng 6,9 triệu. Khoảng cách giữa hai nơi chỉ vào khoảng 100 nghìn đồng một năm.",
+    "loi_doc": "Đổi ra tiền cho dễ hình dung. Với một trăm triệu gửi mười hai tháng, mức bảy phần trăm cho khoảng bảy triệu tiền lãi. Mức sáu phẩy chín phần trăm cho khoảng sáu triệu chín trăm nghìn đồng. Khoảng cách giữa hai nơi chỉ vào khoảng một trăm nghìn đồng mỗi năm.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "LÃI 100 TRIỆU · 12 THÁNG (TRIỆU ĐỒNG)",
+     "nguon": "Tính từ lãi niêm yết – CafeF 7/12/2026",
+     "hang": [
+      [
+       "MỨC 6,9%",
+       6.9
+      ],
+      [
+       "MỨC 7%",
+       7.0
+      ],
+      [
+       "MỨC 9,1%",
+       9.1
+      ]
+     ],
+     "noi": [
+      2
+     ],
+     "dv": "",
+     "max": 10,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "7 triệu",
+     "100 nghìn"
+    ]
+   },
+   {
+    "chu_to": "NHƯNG KHOAN",
+    "loi": "Nhưng khoan, điều thứ hai mới đáng chú ý. Mức 9,1% của Cake là 6,9% niêm yết cộng thêm 2,2 điểm ưu đãi tháng 12, và chỉ dành cho khách mới, gửi từ kỳ hạn 6 tháng. Khách cũ gửi tiếp vẫn nhận mức niêm yết.",
+    "loi_doc": "Nhưng khoan, điều thứ hai mới đáng chú ý. Mức chín phẩy một phần trăm của Cake là sáu phẩy chín phần trăm niêm yết cộng thêm hai phẩy hai điểm ưu đãi tháng mười hai, và chỉ dành cho khách mới, gửi từ kỳ hạn sáu tháng. Khách cũ gửi tiếp vẫn nhận mức niêm yết.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CAKE BY VPBANK · 12/2026",
+     "dong": [
+      [
+       "6,9% + 2,2 = 9,1%",
+       80,
+       "vang"
+      ],
+      [
+       "CHỈ KHÁCH MỚI",
+       70,
+       "do"
+      ]
+     ],
+     "nguon": "CafeF 7/12/2026"
+    },
+    "tu_khoa": [
+     "Nhưng khoan",
+     "khách mới"
+    ],
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "KỲ 12 THÁNG · %/NĂM",
+     "a": [
+      "NIÊM YẾT",
+      6.9
+     ],
+     "b": [
+      "KHÁCH MỚI",
+      9.1
+     ],
+     "dv": "%",
+     "tu_b": "9,1",
+     "max": 10,
+     "nguon": "CafeF 7/12/2026"
+    }
+   },
+   {
+    "chu_to": "7,1% CÓ ĐIỀU KIỆN",
+    "loi": "PGBank cũng có điều kiện tương tự. Mức 7,1% áp dụng cho sản phẩm cam kết không rút gốc trước hạn. Nếu nhà mình cần tiền gấp giữa chừng, khoản lãi có thể thấp hơn nhiều so với con số trên quảng cáo.",
+    "loi_doc": "PGBank cũng có điều kiện tương tự. Mức bảy phẩy một phần trăm áp dụng cho sản phẩm cam kết không rút gốc trước hạn. Nếu nhà mình cần tiền gấp giữa chừng, khoản lãi có thể thấp hơn nhiều so với con số trên quảng cáo.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "PGBANK · KỲ 12 THÁNG",
+     "dong": [
+      [
+       "7,1%",
+       100,
+       "vang"
+      ],
+      [
+       "KHÔNG RÚT TRƯỚC HẠN",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 7/12/2026"
+    },
+    "tu_khoa": [
+     "không rút gốc"
+    ]
+   },
+   {
+    "chu_to": "VÌ SAO KHÓ GIẢM?",
+    "loi": "Vậy lãi tiết kiệm sắp tới đi đâu? Bài báo nêu đến 30/11, tín dụng tăng gần 14,7%, nhanh hơn tốc độ huy động. Chi phí huy động bình quân quý 4 năm 2026 khoảng 6,3% một năm. Ngân hàng vẫn cần giữ tiền gửi của dân.",
+    "loi_doc": "Vậy lãi tiết kiệm sắp tới đi đâu? Bài báo nêu đến ba mươi tháng mười một, tín dụng tăng gần mười bốn phẩy bảy phần trăm, nhanh hơn tốc độ huy động. Chi phí huy động bình quân quý bốn năm hai nghìn không trăm hai mươi sáu khoảng sáu phẩy ba phần trăm mỗi năm. Ngân hàng vẫn cần giữ tiền gửi của dân.",
+    "anh": [],
+    "the": {
+     "loai": "duong",
+     "tieu": "CHI PHÍ HUY ĐỘNG BÌNH QUÂN (%/NĂM)",
+     "nguon": "AAS Research qua CafeF 7/12/2026",
+     "diem": [
+      6.2,
+      6.3,
+      6.29
+     ],
+     "nhan": [
+      "Q3/2026",
+      "Q4/2026",
+      "Q1/2027"
+     ],
+     "dv": "%",
+     "nd": 2,
+     "nhan_so": "27 NGÂN HÀNG"
+    },
+    "tu_khoa": [
+     "14,7%",
+     "6,3%"
+    ]
+   },
+   {
+    "chu_to": "MẶT CHƯA VUI",
+    "loi": "Mặt chưa vui là ngân hàng đã giảm khoảng 0,5 điểm lãi niêm yết cho kỳ hạn từ 6 tháng trở lên. Người gửi bình thường, không đủ điều kiện ưu đãi, đang nhận mức thấp hơn đầu năm.",
+    "loi_doc": "Mặt chưa vui là ngân hàng đã giảm khoảng không phẩy năm điểm lãi niêm yết cho kỳ hạn từ sáu tháng trở lên. Người gửi bình thường, không đủ điều kiện ưu đãi, đang nhận mức thấp hơn đầu năm.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "KỲ HẠN TỪ 6 THÁNG",
+     "dong": [
+      [
+       "GIẢM ~0,5 ĐIỂM",
+       90,
+       "do"
+      ],
+      [
+       "LÃI NIÊM YẾT",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 7/12/2026"
+    },
+    "tu_khoa": [
+     "0,5 điểm"
+    ]
+   }
+  ]
+ },
+ {
+  "tags": [],
+  "toc": 1.05,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "key": "SN1112NOXH",
+  "tieu_de": "Nhà ở xã hội Hà Nội đang nhận hồ sơ: căn rẻ nhất cần khoảng bao nhiêu tiền???",
+  "hook": [
+   "NHÀ XÃ HỘI",
+   "CẦN BAO NHIÊU?"
+  ],
+  "nhan": "NHÀ Ở XÃ HỘI · 12/2026",
+  "short_caption": "Tháng 12/2026 Hà Nội có nhiều dự án nhà ở xã hội nhận hồ sơ: Đồng Trúc và Tân Xã khoảng 23,5 triệu/m², Rice City Long Châu đợt 2 trung bình 29,4 triệu/m², dự án Lê Trọng Tấn khoảng 32 triệu/m². Nguồn: Tiền Phong 28/11/2026, 21/11/2026.",
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Studio_Ocho_Ocho_Construction_Timelapse.webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline_(time_lapse).webm",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "hanoi apartment buildings construction",
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ CHỌN GÌ?",
+   "loi": "Nếu đủ điều kiện, anh chị A: nộp hồ sơ nhà ở xã hội và chờ đến năm 2027, 2028, hay B: mua căn thương mại cũ để ở ngay?",
+   "loi_doc": "Nếu đủ điều kiện, anh chị A: nộp hồ sơ nhà ở xã hội và chờ đến năm hai nghìn không trăm hai mươi bảy, hai nghìn không trăm hai mươi tám, hay B: mua căn thương mại cũ để ở ngay?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ CHỌN GÌ?",
+    "dong": [
+     [
+      "A: NỘP HỒ SƠ, CHỜ",
+      62,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: MUA CĂN CŨ",
+      66,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "NHÀ XÃ HỘI",
+    "loi": "Anh chị đang ở trọ ở Hà Nội và tự hỏi bao giờ mới có căn nhà của mình? Tháng 12 này Hà Nội vừa mở nhiều đợt nhận hồ sơ nhà ở xã hội. Xem đến cuối, vì điều thứ hai mới bất ngờ.",
+    "loi_doc": "Anh chị đang ở trọ ở Hà Nội và tự hỏi bao giờ mới có căn nhà của mình? Tháng mười hai này Hà Nội vừa mở nhiều đợt nhận hồ sơ nhà ở xã hội. Xem đến cuối, vì điều thứ hai mới bất ngờ.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "HÀ NỘI · THÁNG 12/2026",
+     "dong": [
+      [
+       "NHÀ Ở XÃ HỘI",
+       88,
+       "vang"
+      ],
+      [
+       "ĐANG NHẬN HỒ SƠ",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "Tiền Phong 28/11/2026"
+    },
+    "tu_khoa": [
+     "nhận hồ sơ",
+     "điều thứ hai"
+    ],
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "NHÀ XÃ HỘI",
+      "CẦN BAO NHIÊU?"
+     ],
+     "lat": "XEM ĐẾN CUỐI",
+     "tu": "điều thứ hai",
+     "phu": "Tiền Phong 28/11/2026"
+    }
+   },
+   {
+    "chu_to": "23,5 TRIỆU/M²",
+    "loi": "Theo Tiền Phong ngày 28/11/2026, hai dự án Đồng Trúc và Tân Xã ở xã Hạ Bằng có giá khoảng 23,5 triệu đồng mỗi mét vuông. Hai dự án này nhận hồ sơ từ 2/12 đến 31/12, căn thấp nhất khoảng 880 triệu đồng.",
+    "loi_doc": "Theo Tiền Phong ngày hai mươi tám tháng mười một năm hai nghìn không trăm hai mươi sáu, hai dự án Đồng Trúc và Tân Xã ở xã Hạ Bằng có giá khoảng hai mươi ba phẩy năm triệu đồng mỗi mét vuông. Hai dự án này nhận hồ sơ từ hai tháng mười hai đến ba mươi mốt tháng mười hai, căn thấp nhất khoảng tám trăm tám mươi triệu đồng.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐỒNG TRÚC · TÂN XÃ",
+     "dong": [
+      [
+       "23,5 TRIỆU/M²",
+       90,
+       "vang"
+      ],
+      [
+       "CĂN TỪ ~880 TRIỆU",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "Tiền Phong 28/11/2026"
+    },
+    "tu_khoa": [
+     "23,5",
+     "880 triệu"
+    ]
+   },
+   {
+    "chu_to": "TỪ 23,5 ĐẾN 32",
+    "loi": "Gần trung tâm hơn thì đắt hơn. Rice City Long Châu đợt 2 có giá trung bình 29,4 triệu đồng mỗi mét vuông, mỗi căn cần khoảng 950 triệu đến 1,1 tỷ đồng. Dự án cho lực lượng công an ở Lê Trọng Tấn khoảng 32 triệu, căn nhỏ nhất khoảng 2 tỷ đồng.",
+    "loi_doc": "Gần trung tâm hơn thì đắt hơn. Rice City Long Châu đợt hai có giá trung bình hai mươi chín phẩy bốn triệu đồng mỗi mét vuông, mỗi căn cần khoảng chín trăm năm mươi triệu đến một tỷ một trăm triệu đồng. Dự án cho lực lượng công an ở Lê Trọng Tấn khoảng ba mươi hai triệu, căn nhỏ nhất khoảng hai tỷ đồng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "NHÀ Ở XÃ HỘI HÀ NỘI (TRIỆU ĐỒNG/M²)",
+     "nguon": "Tiền Phong 28/11/2026",
+     "hang": [
+      [
+       "ĐỒNG TRÚC",
+       23.5
+      ],
+      [
+       "RICE CITY",
+       29.4
+      ],
+      [
+       "PHÚC THỊNH",
+       29.8
+      ],
+      [
+       "LÊ TRỌNG TẤN",
+       32
+      ]
+     ],
+     "noi": [
+      3
+     ],
+     "dv": "",
+     "max": 36,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "29,4",
+     "32 triệu"
+    ]
+   },
+   {
+    "chu_to": "SO VỚI THƯƠNG MẠI",
+    "loi": "So với nhà thương mại thì sao? Quý 3 năm 2026, căn hộ mới mở bán ở Hà Nội khoảng 108 triệu đồng mỗi mét vuông. Căn hộ đã qua sử dụng khoảng 83 triệu, thấp hơn khoảng 13% so với đỉnh quý 4 năm 2025.",
+    "loi_doc": "So với nhà thương mại thì sao? Quý ba năm hai nghìn không trăm hai mươi sáu, căn hộ mới mở bán ở Hà Nội khoảng một trăm linh tám triệu đồng mỗi mét vuông. Căn hộ đã qua sử dụng khoảng tám mươi ba triệu, thấp hơn khoảng mười ba phần trăm so với đỉnh quý bốn năm hai nghìn không trăm hai mươi lăm.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "HÀ NỘI QUÝ 3/2026 (TRIỆU ĐỒNG/M²)",
+     "nguon": "Cushman & Wakefield, One Mount qua Tiền Phong 21/11/2026; Tiền Phong 28/11/2026",
+     "hang": [
+      [
+       "NHÀ XÃ HỘI",
+       23.5
+      ],
+      [
+       "CĂN CŨ",
+       83
+      ],
+      [
+       "CĂN MỚI",
+       108
+      ]
+     ],
+     "noi": [
+      0
+     ],
+     "dv": "",
+     "max": 120,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "108",
+     "83 triệu"
+    ]
+   },
+   {
+    "chu_to": "NHƯNG KHOAN",
+    "loi": "Nhưng khoan, điều thứ hai mới đáng chú ý. Rẻ hơn nhưng phải chờ rất lâu. Đợt 1 của Rice City cuối năm 2025 có 1.951 căn phải bốc thăm trực tuyến, đến quý 3 năm 2027 mới bàn giao. Dự án Lê Trọng Tấn đến quý 4 năm 2028.",
+    "loi_doc": "Nhưng khoan, điều thứ hai mới đáng chú ý. Rẻ hơn nhưng phải chờ rất lâu. Đợt một của Rice City cuối năm hai nghìn không trăm hai mươi lăm có một nghìn chín trăm năm mươi mốt căn phải bốc thăm trực tuyến, đến quý ba năm hai nghìn không trăm hai mươi bảy mới bàn giao. Dự án Lê Trọng Tấn đến quý bốn năm hai nghìn không trăm hai mươi tám.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "RICE CITY LONG CHÂU · ĐỢT 1",
+     "dong": [
+      [
+       "1.951 CĂN BỐC THĂM",
+       76,
+       "vang"
+      ],
+      [
+       "BÀN GIAO QUÝ 3/2027",
+       62,
+       "do"
+      ]
+     ],
+     "nguon": "Tiền Phong 28/11/2026"
+    },
+    "tu_khoa": [
+     "Nhưng khoan",
+     "bốc thăm"
+    ],
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "TRIỆU ĐỒNG/M² · QUÝ 3/2026",
+     "a": [
+      "NHÀ XÃ HỘI",
+      23.5
+     ],
+     "b": [
+      "CĂN CŨ",
+      83
+     ],
+     "dv": "",
+     "tu_b": "83",
+     "max": 100,
+     "nguon": "Tiền Phong 21/11/2026"
+    }
+   },
+   {
+    "chu_to": "THUÊ MUA",
+    "loi": "Nếu chưa đủ tiền mua, Rice City có hình thức thuê mua khoảng 347 nghìn đồng mỗi mét vuông. Tính ra mỗi tháng nhà mình trả từ khoảng 11 triệu đến 26,7 triệu đồng, không nhẹ với thu nhập bình thường.",
+    "loi_doc": "Nếu chưa đủ tiền mua, Rice City có hình thức thuê mua khoảng ba trăm bốn mươi bảy nghìn đồng mỗi mét vuông. Tính ra mỗi tháng nhà mình trả từ khoảng mười một triệu đến hai mươi sáu triệu bảy trăm nghìn đồng, không nhẹ với thu nhập bình thường.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "THUÊ MUA RICE CITY (TRIỆU ĐỒNG/THÁNG)",
+     "nguon": "Tiền Phong 28/11/2026",
+     "hang": [
+      [
+       "THẤP NHẤT",
+       11
+      ],
+      [
+       "CAO NHẤT",
+       26.7
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 30,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "347 nghìn",
+     "26,7"
+    ]
+   },
+   {
+    "chu_to": "MẶT CHƯA VUI",
+    "loi": "Mặt chưa vui nữa là lãi vay. Theo One Mount Group được Tiền Phong dẫn, lãi suất thả nổi bình quân đang khoảng 12% đến 15% một năm. Vay càng nhiều, tiền trả hàng tháng càng nặng.",
+    "loi_doc": "Mặt chưa vui nữa là lãi vay. Theo One Mount Group được Tiền Phong dẫn, lãi suất thả nổi bình quân đang khoảng mười hai phần trăm đến mười lăm phần trăm mỗi năm. Vay càng nhiều, tiền trả hàng tháng càng nặng.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "LÃI THẢ NỔI BÌNH QUÂN",
+     "dong": [
+      [
+       "12% – 15%/NĂM",
+       96,
+       "do"
+      ],
+      [
+       "THEO ONE MOUNT GROUP",
+       50,
+       "trang"
+      ]
+     ],
+     "nguon": "Tiền Phong 21/11/2026"
+    },
+    "tu_khoa": [
+     "12%",
+     "15%"
+    ]
+   },
+   {
+    "chu_to": "HẠN CHÓT 31/12",
+    "loi": "Nếu nhà mình đủ điều kiện, hai dự án ở Hạ Bằng nhận hồ sơ đến hết ngày 31/12/2026. Rice City đợt 2 có 126 căn, nhận hồ sơ từ 28/12/2026 đến 3/2/2027. Anh chị nên xem kỹ điều kiện trước khi nộp.",
+    "loi_doc": "Nếu nhà mình đủ điều kiện, hai dự án ở Hạ Bằng nhận hồ sơ đến hết ngày ba mươi mốt tháng mười hai năm hai nghìn không trăm hai mươi sáu. Rice City đợt hai có một trăm hai mươi sáu căn, nhận hồ sơ từ hai mươi tám tháng mười hai năm hai nghìn không trăm hai mươi sáu đến ba tháng hai năm hai nghìn không trăm hai mươi bảy. Anh chị nên xem kỹ điều kiện trước khi nộp.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "LỊCH NHẬN HỒ SƠ",
+     "dong": [
+      [
+       "HẠ BẰNG: ĐẾN 31/12",
+       64,
+       "vang"
+      ],
+      [
+       "RICE CITY: 28/12 – 3/2",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "Tiền Phong 28/11/2026"
+    },
+    "tu_khoa": [
+     "31/12",
+     "126 căn"
+    ]
+   }
+  ]
+ }
+]
