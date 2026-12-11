@@ -27,3 +27,4 @@ Bổ sung 11/12: thần binh (wmodel/*.glb), tải từ Sketchfab, giấy phép 
 - "Khakkhara" by Dark_Matrix (Nothing Works Studio) — https://sketchfab.com/3d-models/khakkhara-1736ee862f5541199eec0123fc036976 — CC BY 4.0 (wmodel/q_khak.glb)
 - "Raven Scythe" by Mighty.Pinecone — https://sketchfab.com/3d-models/raven-scythe-35ab76c41cab4dee92c8d93f54dbf80a — CC BY 4.0 (wmodel/q_raven.glb)
 - "FREE - Desolate Devil Scythe (GameReady)" by nodgerty — https://sketchfab.com/3d-models/free-desolate-devil-scythe-gameready-476cab8e624a4875a8d722b8578ffc93 — CC BY 4.0 (wmodel/q_devil.glb)
+- "Crimson_FOX" by Matics_0456 — https://sketchfab.com/3d-models/crimson-fox-22fa0e1fc6d64c05bb34129e82ed2cde — CC BY 4.0 (chars/cf, skin Hồ Ly Xích Diễm, thêm váy)
