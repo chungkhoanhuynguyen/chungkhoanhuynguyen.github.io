@@ -58,9 +58,9 @@ if __name__ == '__main__':
         nghe_duoc = so(' '.join(l.split(' ', 1)[1] for l in open(wf, encoding='utf-8') if ' ' in l))
     else:
         nghe_duoc = so(nghe(mp4, wf))
-    lech = []
+    lech = []; tong = 0
     for t, line in srt_dong(srt):
-        so_dong = so(line)
+        so_dong = so(line); tong += sum(1 for v in so_dong if not (v < 10 and float(v).is_integer()))
         lon = {x for x in so_dong if x >= 1000 and x == int(x)}
         for v in sorted(so_dong):
             if v in nghe_duoc or (v < 10 and float(v).is_integer()):   # bỏ số nhỏ 0–9 (hay bị viết bằng chữ)
@@ -71,6 +71,8 @@ if __name__ == '__main__':
                 pass
             lech.append('%s %s | %s' % (t, ('{:,.0f}'.format(v).replace(',', '.') if v >= 1000 else ('%g' % v).replace('.', ',')), line[:90]))
     with open(os.path.join(d, k + '_qc.txt'), 'a', encoding='utf-8') as q:
+        if tong >= 10 and len(lech) > 0.5 * tong:   # 12/12: giọng bị đảo ngược (3 lần areverse) → whisper không nghe ra hơn nửa số
+            q.write('\nLỖI whisper: %d/%d số không nghe ra – giọng đọc hỏng/đảo ngược, KHÔNG ĐĂNG, kiểm chuỗi lọc âm (areverse phải chẵn)\n' % (len(lech), tong))
         if lech:
             q.write('\nCẢNH BÁO whisper: %d số trên phụ đề không nghe ra – nghe lại từng đoạn:\n' % len(lech))
             for x in lech[:40]: q.write('  ' + x + '\n')

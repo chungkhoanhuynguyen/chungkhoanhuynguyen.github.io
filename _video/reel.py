@@ -363,7 +363,7 @@ def main():
         tts.save(np.asarray(tts.infer((bo_mien_tru(c.get("loi_doc") or c.get("loi")) or ".").strip(), voice=VOICE, temperature=0.7), dtype=np.float32), src)
         pad = 0.18 + (0.9 if i == len(R["canh"]) - 1 else 0)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af",
-            "silenceremove=start_periods=1:start_threshold=-40dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-32dB:start_silence=0.06,areverse,afade=t=in:d=0.05,areverse,atempo=%.2f,apad=pad_dur=%.2f" % (float(R.get("toc", 1.08)), pad),
+            "silenceremove=start_periods=1:start_threshold=-40dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-32dB:start_silence=0.06,afade=t=in:d=0.05,areverse,atempo=%.2f,apad=pad_dur=%.2f" % (float(R.get("toc", 1.08)), pad),
             "-ar", "44100", "-ac", "1", dst])
         with wave.open(dst) as w: b.append(b[-1] + w.getnframes() / w.getframerate())
         parts.append(dst)

@@ -400,7 +400,7 @@ def _giong_ghep(key, ns, wav_dir, gap=0.28, tail=1.2, tempo=1.0):
         src = os.path.join(wav_dir, "%02d.wav" % i); dst = os.path.join(tmpd, "%02d.wav" % i)
         pad = gap + (tail if i == len(scenes)-1 else 0)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af",
-            "silenceremove=start_periods=1:start_threshold=-40dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-32dB:start_silence=0.06,areverse,afade=t=in:d=0.05,areverse,atempo=%.3f,apad=pad_dur=%.2f" % (tempo, pad),
+            "silenceremove=start_periods=1:start_threshold=-40dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-32dB:start_silence=0.06,afade=t=in:d=0.05,areverse,atempo=%.3f,apad=pad_dur=%.2f" % (tempo, pad),
             "-ar", "44100", "-ac", "1", dst])
         with wave.open(dst) as w: dd = w.getnframes()/w.getframerate()
         b.append(b[-1] + dd); parts.append(dst)
