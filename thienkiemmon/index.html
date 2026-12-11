@@ -10526,21 +10526,23 @@ try{(function(){if(/[?&]noskyfall\b/.test(location.search))return;const MOB=type
  /* hạc: thân + 2 cánh, vỗ cánh và bay vòng bằng shader */
  /* 11/12: hạc có khối (thân tròn, cổ đen vươn trước, đầu đỏ, mỏ, chân duỗi sau, cánh 2 đoạn đầu cánh đen) + đàn chim nhỏ bay thấp quanh thành */
  const mkG=TR=>{const P=[],W=[],C=[];TR.forEach(([a,b,c,col,wa,wb,wc])=>{P.push(...a,...b,...c);W.push(wa||0,wb||0,wc||0);C.push(col,col,col)});const g=new T.InstancedBufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(P,3));g.setAttribute('wg',new T.Float32BufferAttribute(W,1));g.setAttribute('hd',new T.Float32BufferAttribute(C,1));return g};
- const hacT=(()=>{const N=[0,.05,.7],Tl=[0,0,-.9],Tp=[0,.27,0],B=[0,-.2,0],L=[-.3,0,0],R=[.3,0,0],H=[0,.12,1.55],R4=[Tp,R,B,L],t=[];
-  for(let i=0;i<4;i++){const a=R4[i],b=R4[(i+1)%4];t.push([N,a,b,0],[Tl,b,a,0])}
-  t.push([[-.07,.04,.6],[.07,.04,.6],H,2],[[0,.12,.6],[0,-.04,.6],H,2]);/* cổ đen */
-  t.push([H,[-.06,.1,1.45],[0,.2,1.5],1],[H,[.06,.1,1.45],[0,.2,1.5],1],[[-.05,.1,1.5],[.05,.1,1.5],[0,.08,1.95],3]);/* đầu đỏ, mỏ */
-  t.push([[-.25,0,-.8],[.25,0,-.8],[0,.02,-1.25],2]);/* đuôi đen */
-  for(const s of[-1,1])t.push([[s*.05,-.08,-.6],[s*.09,-.08,-.6],[s*.08,-.1,-1.9],3]);/* chân */
-  for(const s of[-1,1]){const r0=[s*.15,.05,.3],r1=[s*.15,.05,-.35],e0=[s*1.25,.08,.3],e1=[s*1.25,.08,-.6],tp=[s*2.5,.05,-.25],t1=[s*2.3,.05,-.8];
-   t.push([r0,e0,r1,0,0,.45,0],[r1,e0,e1,2,0,.45,.45],[e0,tp,e1,0,.45,1,.45],[e1,tp,t1,2,.45,1,1])/* mép sau cánh đen, mép trước trắng */}
-  return t})();
  const chimT=(()=>{const t=[[[0,.04,.35],[-.1,0,0],[0,-.05,-.1],4],[[0,.04,.35],[.1,0,0],[0,-.05,-.1],4],[[-.1,0,0],[.1,0,0],[0,0,-.45],4]];
   for(const s of[-1,1])t.push([[s*.08,0,.15],[s*.9,.05,-.1],[s*.08,0,-.15],4,0,1,0]);return t})();
  const VS='attribute float wg;attribute float hd;attribute vec4 pr;uniform float t;uniform float sc;uniform float fq;varying float vh;void main(){vh=hd;vec3 p=position*sc;float fl=sin(t*fq+pr.w*7.);p.y+=wg*wg*fl*sc;float a=t*pr.z+pr.w;vec3 c=vec3(cos(a)*pr.x,pr.y+sin(t*.4+pr.w)*6.,sin(a)*pr.x);float s=sign(pr.z);vec3 fw=normalize(vec3(-sin(a)*s,0.,cos(a)*s));vec3 rt=normalize(cross(vec3(0,1,0),fw));vec3 w=c+rt*p.x+vec3(0,1,0)*p.y+fw*p.z;gl_Position=projectionMatrix*viewMatrix*vec4(w,1.);}';
  const FS='varying float vh;void main(){vec3 c=vec3(.95,.95,.92);if(vh>3.5)c=vec3(.22,.17,.13);else if(vh>2.5)c=vec3(.35,.3,.25);else if(vh>1.5)c=vec3(.07);else if(vh>.5)c=vec3(.85,.1,.1);gl_FragColor=vec4(c,1.);}';
  const flock=(TR,N,pf,sc,fq)=>{const g=mkG(TR),ip=new Float32Array(N*4);for(let i=0;i<N;i++)pf(ip,i);g.setAttribute('pr',new T.InstancedBufferAttribute(ip,4));g.instanceCount=N;const m=new T.Mesh(g,new T.ShaderMaterial({uniforms:{t:U.t,sc:{value:sc},fq:{value:fq}},side:T.DoubleSide,vertexShader:VS,fragmentShader:FS}));m.frustumCulled=false;add(m);return ip};
- const NB=MOB?8:14;const ip=flock(hacT,NB,(ip,i)=>{ip[i*4]=120+Math.random()*160;ip[i*4+1]=45+Math.random()*40;ip[i*4+2]=(.035+Math.random()*.03)*(Math.random()<.5?-1:1);ip[i*4+3]=Math.floor(i/3)*1.9+(i%3)*.06},1.6,5.);
+ /* 11/12 b: hạc lấy đúng mẫu hạc anh Huy đã duyệt ở Thiên Cung võ đài (thân cầu, cổ dài, đầu đỏ, mỏ vàng, chân, đuôi đen, mỗi cánh 7 lông vũ vỗ) */
+ const hacG=(()=>{const P=[],N=[],F=[],C=[],cl=new T.Color(),M=(x,y,z,rx,ry,rz,sx,sy,sz)=>new T.Matrix4().compose(new T.Vector3(x,y,z),new T.Quaternion().setFromEuler(new T.Euler(rx||0,ry||0,rz||0)),new T.Vector3(sx||1,sy||1,sz||1));
+  const part=(g,col,flap,m)=>{g=g.index?g.toNonIndexed():g;g.applyMatrix4(m);g.computeVertexNormals();const p=g.attributes.position,n=g.attributes.normal;cl.set(col);for(let i=0;i<p.count;i++){P.push(p.getX(i),p.getY(i),p.getZ(i));N.push(n.getX(i),n.getY(i),n.getZ(i));F.push(flap?Math.abs(p.getX(i)):0);C.push(cl.r,cl.g,cl.b)}g.dispose()};
+  const W=0xfbfbf8,K=0x1d1d22;part(new T.SphereGeometry(1,10,8),W,0,M(0,0,0,0,0,0,.9,.8,2));part(new T.CylinderGeometry(.18,.28,2.6,6),W,0,M(0,.9,2.6,1.1));part(new T.SphereGeometry(.35,8,6),W,0,M(0,1.5,3.7));part(new T.SphereGeometry(.16,6,4),0xe82020,0,M(0,1.8,3.7));part(new T.ConeGeometry(.1,1.2,4),0xd8c060,0,M(0,1.45,4.4,Math.PI/2));
+  for(const sd of[-1,1]){part(new T.CylinderGeometry(.05,.05,3.2,4),0x2a2a2a,0,M(sd*.3,-.4,-3,1.5));for(let f=0;f<7;f++)part(new T.PlaneGeometry(1.1,3.4-f*.25).rotateX(-Math.PI/2),f>4?K:W,1,M(sd*(1.1+f*.95),.2,.3-f*.12,0,sd*(.08+f*.08)))}
+  part(new T.ConeGeometry(.45,1.6,4),K,0,M(0,.1,-2.4,-Math.PI/2));
+  const g=new T.InstancedBufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(P,3));g.setAttribute('nm',new T.Float32BufferAttribute(N,3));g.setAttribute('fl',new T.Float32BufferAttribute(F,1));g.setAttribute('cc',new T.Float32BufferAttribute(C,3));return g})();
+ const NB=MOB?8:14,ip=new Float32Array(NB*4);for(let i=0;i<NB;i++){ip[i*4]=120+Math.random()*160;ip[i*4+1]=45+Math.random()*40;ip[i*4+2]=(.035+Math.random()*.03)*(Math.random()<.5?-1:1);ip[i*4+3]=Math.floor(i/3)*1.9+(i%3)*.06}
+ hacG.setAttribute('pr',new T.InstancedBufferAttribute(ip,4));hacG.instanceCount=NB;
+ add(new T.Mesh(hacG,new T.ShaderMaterial({uniforms:{t:U.t},side:T.DoubleSide,
+  vertexShader:'attribute vec3 nm;attribute float fl;attribute vec3 cc;attribute vec4 pr;uniform float t;varying vec3 vc;varying float sh;void main(){vec3 l=position,n=nm;if(fl>0.){float an=sin(t*4.+pr.w*3.)*.85*sign(l.x)*min(1.,fl*.25);float c=cos(an),s=sin(an);l.xy=vec2(l.x*c-l.y*s,l.x*s+l.y*c);n.xy=vec2(n.x*c-n.y*s,n.x*s+n.y*c);}l*=.55;float a=t*pr.z+pr.w;vec3 ce=vec3(cos(a)*pr.x,pr.y+sin(t*.4+pr.w)*6.,sin(a)*pr.x);float sg=sign(pr.z);vec3 fw=normalize(vec3(-sin(a)*sg,0.,cos(a)*sg));vec3 rt=normalize(cross(vec3(0,1,0),fw));vec3 w=ce+rt*l.x+vec3(0,1,0)*l.y+fw*l.z;vec3 nw=normalize(rt*n.x+vec3(0,1,0)*n.y+fw*n.z);sh=.55+.6*abs(dot(nw,normalize(vec3(.4,.8,.3))));vc=cc;gl_Position=projectionMatrix*viewMatrix*vec4(w,1.);}',
+  fragmentShader:'varying vec3 vc;varying float sh;void main(){gl_FragColor=vec4(vc*min(sh,1.05),1.);}'})));
  const NC=MOB?24:40;flock(chimT,NC,(q,i)=>{const f=Math.floor(i/8);q[i*4]=55+f*22+Math.random()*6;q[i*4+1]=16+f*4+Math.random()*3;q[i*4+2]=(.07+f*.01)*(f%2?-1:1);q[i*4+3]=f*2.3+(i%8)*.035},.9,16.);
  /* đom đóm dọc sông + ven thành */const RP=(window.__RIV&&__RIV.P)||[],FN=MOB?220:500,fp=new Float32Array(FN*3),fs=new Float32Array(FN);
  for(let i=0;i<FN;i++){let x,z;if(i%2&&RP.length){const q=RP[Math.floor(Math.random()*Math.min(RP.length,140))];x=q[0]+(Math.random()-.5)*26;z=q[1]+(Math.random()-.5)*26}else{const a=Math.random()*6.28,r=175+Math.random()*40;x=Math.cos(a)*r;z=Math.sin(a)*r}let y=0;try{y=H(x,z)}catch(e){}fp[i*3]=x;fp[i*3+1]=y+.6+Math.random()*2.5;fp[i*3+2]=z;fs[i]=Math.random()}
