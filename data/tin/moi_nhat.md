@@ -1,8 +1,11 @@
-# Tin nóng 2026-12-11 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-12 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[8] Giá USD ngân hàng đảo chiều tăng khi Fed nâng lãi suất** – VnExpress Kinh doanh · Thu, 10 Dec 2026
   Sau nhiều phiên giảm liên tiếp từ khi lập kỷ lục, giá USD hôm nay đảo chiều tăng theo quyết định nâng lãi suất thêm 25 điểm cơ bản của Cục Dự trữ Liên bang Mỹ (Fed).
   https://vnexpress.net/gia-usd-ngan-hang-dao-chieu-tang-khi-fed-nang-lai-suat-5154704.html
+- **[7] Giá USD ngân hàng tăng trở lại sau khi Fed nâng lãi suất** – Tuổi Trẻ Kinh doanh · 12/11/2026 10:11
+  Giá USD ngân hàng hôm nay, 11-12, đã tăng trở lại sau khi Cục Dự trữ Liên bang Mỹ (Fed) nâng lãi suất thêm 0,25%, đồng thời phát tín hiệu về khả năng tiếp tục thắt chặt chính sách tiền tệ trong năm tới.
+  https://tuoitre.vn/gia-usd-ngan-hang-tang-tro-lai-sau-khi-fed-nang-lai-suat-100261211214805519.htm
 - **[7] Giá vàng mất tới 113 USD/ounce sau khi Mỹ công bố CPI tháng 11** – Tuổi Trẻ Kinh doanh · 12/11/2026 5:02:
   Báo cáo CPI tháng 11 của Mỹ công bố tối 10-12 cho thấy lạm phát Mỹ vẫn còn dai dẳng, buộc Fed phải hành động quyết liệt trong năm tới. Giá vàng thế giới đã giảm 113 USD/ounce, xóa sạch thành quả những ngày gần đây.
   https://tuoitre.vn/gia-vang-mat-toi-113-usd-ounce-sau-khi-my-cong-bo-cpi-thang-11-10026121100475317.htm
@@ -72,6 +75,3 @@
 - **[4] Triều Tiên nghi phóng loạt tên lửa đạn đạo ngay sau tuyên bố phi hạt nhân hóa của Mỹ - Hàn** – Tuổi Trẻ Thế giới · 12/10/2026 5:26:
   Hàn Quốc cho biết Triều Tiên đã phóng nhiều tên lửa đạn đạo tầm ngắn ra vùng biển Nhật Bản.
   https://tuoitre.vn/trieu-tien-nghi-phong-loat-ten-lua-dan-dao-ngay-sau-tuyen-bo-phi-hat-nhan-hoa-cua-my-han-100261210163952619.htm
-- **[4] Greenland muốn NATO triển khai phái bộ, đợi Mỹ làm rõ kế hoạch xây căn cứ** – Tuổi Trẻ Thế giới · 12/10/2026 3:50:
-  Thủ hiến Greenland Jens-Frederik Nielsen cho biết chính quyền của ông đang nỗ lực thiết lập một phái bộ NATO trên hòn đảo.
-  https://tuoitre.vn/greenland-muon-nato-trien-khai-phai-bo-doi-my-lam-ro-ke-hoach-xay-can-cu-100261210153343119.htm
