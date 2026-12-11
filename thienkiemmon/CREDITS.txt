@@ -15,3 +15,9 @@ Texture nén KTX2 (texk/): mã hóa bằng ktx2-encoder (MIT) dùng Basis Univer
 Bổ sung 25/11: nhân vật VRoid AvatarSample A, B (VRoid Project/pixiv, CC0). Hoạt ảnh: Universal Animation Library 1 & 2 của Quaternius (CC0).
 
 - Hiệu ứng chiêu (lib/vfx_kiem.js, lib/vfx_chung.js): 00GameDevs (https://00gamedevs.com), MIT License — giữ nguyên ghi chú giấy phép trong tệp.
+
+Bổ sung 11/12: thần binh (wmodel/*.glb), tải từ Sketchfab, giấy phép CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), đã thu nhỏ ảnh và nén lưới:
+- "Jade Sword" — Ole Gunnar Isager — https://sketchfab.com/3d-models/jade-sword-e17b04ace1f6446a9d7080ffd327fb4b
+- "Willow Leaf Saber (Liu Ye Dao)" — Arnold Konrad — https://sketchfab.com/3d-models/willow-leaf-saber-liu-ye-dao-fcab57f916cc456f8d114f7027644033
+- "Fangtian Ji spear of Flame (version 1)" — DaveTse — https://sketchfab.com/3d-models/fangtian-ji-spear-of-flame-version-1-8e20aa4ed03049ecaa692230417083a1
+- "Holy Greatsword of the Ancient Kingdom" — Bl4ckGh0st — https://sketchfab.com/3d-models/holy-greatsword-of-the-ancient-kingdom-d3a1f493ed4d4d0aa5ad63da7a16bd33
