@@ -1,34 +1,34 @@
-# Xu hướng YouTube tài chính tiếng Việt – tuần tới 2026-12-10 (yt-dlp, miễn phí)
+# Xu hướng YouTube tài chính tiếng Việt – tuần tới 2026-12-11 (yt-dlp, miễn phí)
 
 | view | kênh | tiêu đề | dài (s) | từ khoá |
 |---|---|---|---|---|
-| 901770 | Dòng Máu Việt - Kể Chuyện | Top 10 Doanh Nghiệp Nộp Ngân Sách Lớn Nhất 2025 | 176 | kinh tế việt nam |
-| 300625 | Dòng Máu Việt - Xã Hội | 10 Địa Phương Bứt Phá Kinh Tế Mạnh Nhất Việt Nam Năm 2026 | 152 | kinh tế việt nam |
-| 206225 | Báo Điện tử Tiếng nói Việt Nam | 🔴 TRỰC TIẾP: Lễ khai mạc Triển lãm Quốc phòng quốc tế Việt Nam 2026 / VOV | 4735 | kinh tế việt nam |
-| 176504 | VTV8 - ĐÀI TRUYỀN HÌNH VIỆT NA | Chuyện lạ từ 1 triệu tấn vỏ trấu, chỉ Việt Nam mới làm được / Tự hào Việt Nam | 820 | kinh tế việt nam |
-| 170030 | Cuộc Sống VN | Live Gold Price Update for Noon, December 9, 2026 - Unbelievable Prices for 9999, SJC, PNJ | 6512 | giá vàng |
-| 170025 | Minh FAT | Giá vàng hôm nay ngày 07/12/2026 - giá vàng 9999, vàng sjc, vàng nhẫn 9999,... | 8080 | giá vàng |
-| 163097 | Tiệm Vàng Ngọc Hạnh MPT | Gold Price Update 12/04/2026 Ngoc Hanh Jewelry Store MPT | 26 | giá vàng |
-| 151261 | Minh FAT | Giá vàng hôm nay ngày 04/12/2026 - giá vàng 9999, vàng sjc, vàng nhẫn 9999,... | 7664 | giá vàng |
-| 139306 | Tiệm Vàng Ngọc Hạnh MPT | Gold Price Update 12/05/2026 Ngoc Hanh Jewelry Store MPT | 26 | giá vàng |
-| 124606 | Tiệm Vàng Ngọc Hạnh MPT | Gold Price Update 12/06/2026 Ngoc Hanh MPT Jewelry Store | 25 | giá vàng |
-| 122789 | Cuộc Sống VN | Trực tiếp giá vàng Tối hôm nay ngày 3/12/2026 - Quay đầu tăng tốc giá vàng 9999, vàng Sjc, | 8782 | giá vàng |
-| 114675 | Cuộc Sống VN | Live Gold Price Update Noon 12/8/2026 - Latest Trends for 9999, SJC, Doji, and PNJ Gold | 4866 | giá vàng |
-| 100946 | Cuộc Sống VN | Live Gold Prices This Afternoon, December 8, 2026 - Latest Updates on 9999, SJC, PNJ, and  | 5140 | giá vàng |
-| 100814 | BCNN - BƯỚC CHUYỂN NGHỀ NGHIỆP | Why Did the U.S. Propose a 35% Tariff on Vietnam, Higher Than China’s? Who Will Suffer the | 1329 | kinh tế việt nam |
-| 98917 | Thai Pham | BITCOIN MẤT 30% TRONG 1 TUẦN, NVIDIA LAO DỐC. VN-INDEX CÓ GIỮ ĐƯỢC NHỊP HỒI? | 3048 | chứng khoán |
-| 97145 | Báo Tuổi Trẻ | Trực tiếp: Triển lãm Quốc phòng quốc tế Việt Nam 2026 | 7026 | kinh tế việt nam |
-| 92457 | VNAMEDIA - TRUNG TÂM NỘI DUNG  | 🔴 TRỰC TIẾP: Lễ khai mạc Triển lãm Quốc phòng quốc tế Việt Nam 2026 | 4734 | kinh tế việt nam |
-| 89644 | Tất tật cuộc sống | Việt Nam dự G20 tại Mỹ: cơ hội ngoại giao hay bài toán thuế 35%? | 176 | kinh tế việt nam |
-| 75931 | VTV24 | The ripple effect from Nvidia's stock plunge / VTV24 | 493 | cổ phiếu |
-| 75811 | thoibao.de | Mass Business Dissolutions in 2026: What Lies Ahead for the Private Sector? | 268 | vĩ mô việt nam |
-| 71405 | Cuộc Sống VN | Live Gold Price Update Tonight 12/7/2026 - Should you buy or sell 9999, SJC, Doji, and PNJ | 7182 | giá vàng |
-| 63339 | VTC NEWS | DR. BUI NGOC SON: WHY DO VIETNAMESE PEOPLE HAVE TO PAY MORE FOR GOLD THAN THE REST OF THE  | 4061 | kinh tế việt nam |
-| 63323 | Nước Úc Channel | SÂN BAY LONG THÀNH (TẬP 3) : TẠI SAO 34 HÃNG NGOẠI VÀ 3 HÃNG BAY VIỆT PHẢI DỜI NĂM SAU ? | 1245 | vĩ mô việt nam |
-| 62650 | Chuyện Không Gọi Tên | Cú Đảo Chiều Gia Lâm 2026: Bị Cấm Vận 40 Năm, Nay 36 Nước Chờ Cái Gật Đầu! | 1258 | vĩ mô việt nam |
-| 53648 | Thai Pham | FED TĂNG LÃI SUẤT 25 ĐIỂM CƠ BẢN. VÀNG, BITCOIN VÀ VN-INDEX SẼ RA SAO? | 1254 | lãi suất ngân hàng |
-| 50806 | VTC NEWS | Dr. Nguyen Tri Hieu: Fed Finalizes New Interest Rates, Gold Prices Brace for Turbulence –  | 3728 | giá vàng |
-| 50293 |  Kinh Tế Chiến Lược | Latest International News: A 40-Year Embargo Reversed—Global Powers Now Lining Up to Sign  | 1201 | kinh tế việt nam |
-| 48453 | VTC NEWS | The World Enters an Era of Capital Scarcity: How Is the Global Economy Coping with FED Rat | 1926 | lãi suất ngân hàng |
-| 44976 | VTV24 | World Panorama 12/10: How Does the Fed's Interest Rate Hike Pressure the U.S. Economy and  | 1329 | lãi suất ngân hàng |
-| 44282 | LUẬN BÀN 24H | TS BÙI NGỌC SƠN: VÌ SAO TIỀN TRONG NGÂN HÀNG VẪN TĂNG NHƯNG CHÚNG TA CÓ THỂ NGHÈO ĐI? | 4473 | lãi suất ngân hàng |
+| 417350 | VTV8 - ĐÀI TRUYỀN HÌNH VIỆT NA | Chuyện lạ từ 1 triệu tấn vỏ trấu, chỉ Việt Nam mới làm được / Tự hào Việt Nam | 820 | kinh tế việt nam |
+| 307390 | Dòng Máu Việt - Xã Hội | 10 Địa Phương Bứt Phá Kinh Tế Mạnh Nhất Việt Nam Năm 2026 | 152 | kinh tế việt nam |
+| 170493 | Cuộc Sống VN | Live Gold Price Update for Noon, December 9, 2026 - Unbelievable Prices for 9999, SJC, PNJ | 6512 | giá vàng |
+| 153231 | Tất tật cuộc sống | Việt Nam dự G20 tại Mỹ: cơ hội ngoại giao hay bài toán thuế 35%? | 176 | kinh tế việt nam |
+| 152456 | NHÀ TỐT  | Vì Sao Trung Quốc Chấp Nhận Để Bất Động Sản Sụp Đổ? Bài Học Gì Cho Hà Nội Và Việt Nam / NH | 2593 | bất động sản |
+| 150965 | Tiệm Vàng Ngọc Hạnh MPT | Gold Price Update 12/08/2026 Ngoc Hanh MPT Jewelry Store | 24 | giá vàng |
+| 140087 | Tiệm Vàng Ngọc Hạnh MPT | Gold Price Update 12/05/2026 Ngoc Hanh Jewelry Store MPT | 26 | giá vàng |
+| 138852 | Minh FAT | Giá vàng hôm nay ngày 07/12/2026 - giá vàng 9999, vàng sjc, vàng nhẫn 9999,... | 7721 | giá vàng |
+| 125660 | Tiệm Vàng Ngọc Hạnh MPT | Gold Price Update 12/06/2026 Ngoc Hanh MPT Jewelry Store | 25 | giá vàng |
+| 116143 | VTV24 | World Panorama 12/10: How Does the Fed's Interest Rate Hike Pressure the U.S. Economy and  | 1329 | lãi suất ngân hàng |
+| 115172 | Cuộc Sống VN | Live Gold Price Update Noon 12/8/2026 - Latest Trends for 9999, SJC, Doji, and PNJ Gold | 4866 | giá vàng |
+| 99453 | Thai Pham | BITCOIN MẤT 30% TRONG 1 TUẦN, NVIDIA LAO DỐC. VN-INDEX CÓ GIỮ ĐƯỢC NHỊP HỒI? | 3048 | chứng khoán |
+| 97469 | Tuấn Tiền Tỉ | FED tăng lãi suất. Mua bất động sản bằng tiền vay chỉ còn nước cắt lỗ. | 766 | lãi suất ngân hàng |
+| 96898 | Cuộc Sống VN | Live Gold Price Update for Noon, December 6, 2026 - Latest Trends for 9999, SJC, DOJI, and | 4155 | giá vàng |
+| 95885 | VTC NEWS | DR. BUI NGOC SON: FED HIKES RATES BY 0.25%, HOW DESPERATE IS THE WORLD FOR CAPITAL? | 3043 | lãi suất ngân hàng |
+| 86524 | Thai Pham | FED TĂNG LÃI SUẤT 25 ĐIỂM CƠ BẢN. VÀNG, BITCOIN VÀ VN-INDEX SẼ RA SAO? | 1254 | lãi suất ngân hàng |
+| 79173 | VTV24 | The ripple effect from Nvidia's stock plunge / VTV24 | 493 | cổ phiếu |
+| 77944 | thoibao.de | Mass Business Dissolutions in 2026: What Lies Ahead for the Private Sector? | 268 | kinh tế việt nam |
+| 72101 | Tiệm Vàng Ngọc Hạnh MPT | Gold Price Update 12/11/2026 Ngoc Hanh MPT Jewelry Store | 24 | giá vàng |
+| 65945 | Tuyền Văn Hóa | UNPRECEDENTED 30-YEAR RECORD: VIETNAM'S 2026 GDP TO GROW 9.2%, 4 TIMES HIGHER THAN THAILAN | 569 | kinh tế việt nam |
+| 54692 | VTC NEWS | Dr. Nguyen Tri Hieu: Fed Finalizes New Interest Rates, Gold Prices Brace for Turbulence –  | 3728 | giá vàng |
+| 38468 | Tài chính & Kinh doanh | BÀI HỌC TỪ NHỮNG CUỘC KHỦNG HOẢNG BẤT ĐỘNG SẢN TRÊN THẾ GIỚI / Tài chính BĐS | 1781 | bất động sản |
+| 37171 | Hanoi in my eyes | Trực tiếp Giá Vàng Chiều 11/12/2026 / Giá vàng hôm nay. Vàng 99,99, SJC, Phú Quý, BTMC, DO | 16838 | giá vàng |
+| 36304 | VTC NEWS | SAVINGS RATES HIT 9%/YEAR, FORECAST TO REMAIN HIGH IN 2027: SHOULD YOU DEPOSIT NOW? | 1717 | lãi suất ngân hàng |
+| 34960 | Tự Hào Dòng Máu Việt  and Mê Đ | Vietnam's GDP Approaches $600 Billion, Is ASEAN "Disbelieving" It's Real? | 2758 | kinh tế việt nam |
+| 34631 | Minh FAT | Gold Price Today December 9, 2026 - 9999 gold price, SJC gold, 9999 gold rings, and more | 905 | giá vàng |
+| 33381 | Điểm Tin 365 | [TRỰC TIẾP] LÃI SUẤT NGÂN HÀNG THÁNG 12/2026, GỬI TIỀN Ở ĐÂU ĐỂ VỪA CÓ LÃI CAO, VỪA AN TOÀ | 15004 | lãi suất ngân hàng |
+| 30548 | Truyền Hình Đồng Tháp | Gold Price Today, 12/7/2026 / THDT | 101 | giá vàng |
+| 29455 | Báo Quân đội nhân dân | Giá vàng hôm nay (5-12): Vàng miếng quay đầu giảm | 103 | giá vàng |
+| 27967 | Kênh Đầu Tư | Giá vàng hôm nay 9999 SÁNG ngày 8 tháng 12 năm 2026- GIÁ VÀNG NHẪN 9999-Bảng giá vàng sjc, | 613 | giá vàng |
