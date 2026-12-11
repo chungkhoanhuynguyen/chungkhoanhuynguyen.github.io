@@ -11270,7 +11270,7 @@ try{(function(){const TT=window.__tlthu;if(!TT)return;
  const DOT=cv(g=>{const r=g.createRadialGradient(128,128,0,128,128,128);r.addColorStop(0,'rgba(255,255,255,1)');r.addColorStop(.25,'rgba(255,255,255,.55)');r.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=r;g.fillRect(0,0,256,256)});
  const N=70,pg=new T.BufferGeometry(),pa=new Float32Array(N*3),ps=new Float32Array(N);for(let i=0;i<N;i++){const a=Math.random()*6.283,r=.2+Math.random()*.7;pa[i*3]=Math.cos(a)*r;pa[i*3+1]=0;pa[i*3+2]=Math.sin(a)*r;ps[i]=Math.random()}pg.setAttribute('position',new T.BufferAttribute(pa,3));pg.setAttribute('ph',new T.BufferAttribute(ps,1));pg.boundingSphere=new T.Sphere(new T.Vector3(0,1,0),3);
  let FX=null,key='',t0=performance.now();
- function make(p){const c=new T.Color(colOf(p)),q=p.q|0,big=tierOf(p)>=3&&q>=5?1.25:1;const G=new T.Group();G.userData.lm=1;G.renderOrder=3;
+ function make(p){const c=new T.Color(colOf(p)),q=p.q|0,big=tierOf(p)>=3&&q>=5?1.25:(tierOf(p)>=3||q>=5)?1:.8;const G=new T.Group();G.userData.lm=1;G.renderOrder=3;
   const U={t:{value:0},c:{value:c},s:{value:150*big}};
   const rm=new T.Mesh(new T.PlaneGeometry(2.2*big,2.2*big),new T.MeshBasicMaterial({map:RUNE,color:c.clone().multiplyScalar(.8),transparent:true,opacity:.55,blending:T.AdditiveBlending,depthWrite:false,fog:false}));rm.rotation.x=-Math.PI/2;rm.position.y=.04;G.add(rm);G.userData.rm=rm;
   const pm=new T.ShaderMaterial({uniforms:U,transparent:true,depthWrite:false,blending:T.AdditiveBlending,fog:false,vertexShader:'uniform float t,s;attribute float ph;varying float a;void main(){float k=fract(ph+t*.35);vec3 p=position*(1.-k*.4);p.y=k*2.2;a=sin(k*3.1416);vec4 mv=modelViewMatrix*vec4(p,1.);gl_PointSize=s*(.5+ph*.6)/-mv.z;gl_Position=projectionMatrix*mv;}',fragmentShader:'uniform vec3 c;varying float a;void main(){vec2 d=gl_PointCoord-.5;float f=smoothstep(.5,0.,length(d));gl_FragColor=vec4(c*.75,f*a*.8);}'});
@@ -11279,7 +11279,7 @@ try{(function(){const TT=window.__tlthu;if(!TT)return;
   const halo=new T.Sprite(new T.SpriteMaterial({map:DOT,color:c.clone().multiplyScalar(.35),transparent:true,blending:T.AdditiveBlending,depthWrite:false,fog:false}));halo.scale.setScalar(2.6*big);halo.position.y=.7;G.add(halo);const r2=new T.Mesh(new T.RingGeometry(.9*big,1.25*big,48),new T.MeshBasicMaterial({color:c.clone().multiplyScalar(.5),transparent:true,opacity:.5,blending:T.AdditiveBlending,depthWrite:false,fog:false,side:T.DoubleSide}));r2.rotation.x=-Math.PI/2;r2.position.y=.06;G.add(r2);G.userData.r2=r2;G.userData.c=c;
   G.userData.U=U;return G}
  const box=new T.Box3();
- function tick(){requestAnimationFrame(tick);try{const P=window.__pet2;if(!P)return;const pg2=P.G(),d=P.D(),p=d.L[d.a];const want=pg2&&p&&(tierOf(p)>=3||(p.q|0)>=5)&&!(typeof creating!=='undefined'&&creating);const k=want?p.sp+'|'+p.q:'';
+ function tick(){requestAnimationFrame(tick);try{const P=window.__pet2;if(!P)return;const pg2=P.G(),d=P.D(),p=d.L[d.a];const want=pg2&&p&&(tierOf(p)>=2||(p.q|0)>=3)&&!(typeof creating!=='undefined'&&creating);const k=want?p.sp+'|'+p.q:'';
   if(k!==key){if(FX){FX.parent&&FX.parent.remove(FX);FX=null}key=k;if(want){FX=make(p);scene.add(FX)}}
   if(!FX)return;const t=(performance.now()-t0)/1000;FX.userData.U.value=t;FX.userData.U.t.value=t;FX.position.copy(pg2.position);FX.visible=pg2.visible!==false;FX.userData.rm.rotation.z=t*.6;const r2=FX.userData.r2,k2=(t*.7)%1;r2.scale.setScalar(.6+k2*1.2);r2.material.opacity=.55*(1-k2);
   if(!FX.userData.h){box.setFromObject(pg2);FX.userData.h=Math.max(.6,box.max.y-box.min.y);FX.userData.w=Math.max(.8,box.max.x-box.min.x,box.max.z-box.min.z);}const w=FX.userData.w;const h=FX.userData.h;FX.userData.orb.forEach((s,i)=>{const a=t*1.6+i*2.094;s.position.set(Math.cos(a)*w*.6,h*.55+Math.sin(t*2+i)*.2,Math.sin(a)*w*.6)})}catch(e){}}
@@ -11320,6 +11320,57 @@ try{(function(){if(/nomattoc/.test(location.search))return;const TL=window.__TL;
  for(const g of ['nam','nu']){let n=TL[g].f.length;ex(R[g+'_mat']).forEach(i=>{const id='tl_'+g+'_mat5'+String(i).padStart(3,'0');if(TL[g].f.indexOf(id)<0){TL[g].f.push(id);MODELS[id]='Mặt '+(++n);MG[id]=g}});
   n=TL[g].h.length;ex(R[g+'_toc']).forEach(i=>{const id='tl_'+g+'_toc5'+String(i).padStart(3,'0');if(TL[g].h.indexOf(id)<0){TL[g].h.push(id);MODELS[id]='Tóc '+(++n);MG[id]=g}})}
 })()}catch(e){console.warn('mat toc nghien',e)}
+/* ===== THẦN BINH NGHIÊN TLBB (12/12, anh Huy: "tự bổ sung vũ khí vào đồ đạc, vũ khí to đẹp hiệu ứng nhiều nhất"): 73 mẫu binh khí tách từ client NghienTLBB (đã soát ảnh từng mẫu, quay sẵn chuôi ở gốc, mũi +z, nén webp 256) vào kiếm/đao/đại kiếm/thương/côn. Phẩm 1–2: mẫu mộc mạc; phẩm 3+: mẫu hoa mỹ; phẩm càng cao càng sáng (tự phát sáng theo màu mẫu), phẩm 5+ thêm quầng sáng dọc lưỡi. Món nào ra mẫu nào theo tên món. Tắt: ?nongwp ===== */
+try{(function(){if(/[?&]nongwp\b/.test(location.search)||typeof WEAPONS==='undefined'||!T.GLTFLoader)return;
+ const NG={"jian":["a035ff6f3f","a041ffcf3f","a069ffcf3f","a083ff6f3f","a118ffcf3f","a2466f3fff","a2493f6fff","a2516f3fff","a2533f6fff","a268ff3f6f","a302ff3fcf","a3063f6fff","a324cf3fff","a3253fcfff","a3283fcfff","a341ffcf3f","a3523f6fff","a358ff3f6f","b016cf3fff","b0603f6fff","b0613f6fff","b0623f6fff"],"dao":["a043ff6f3f","a062ff6f3f","a080ffcf3f","a0863f6fff","a2506f3fff","a2523f6fff","b046ffcf3f","b047ff6f3f","b049ff6f3f","b027ff6f3f","b081ff6f3f","b1359fc8ff"],"great":["a0343fcfff","a0423fffcf","a084ff6f3f","a0859fc8ff","a113ffcf3f","a304ff6f3f"],"spear":["a030ff6f3f","a031ff6f3f","a0363fcfff","a0593fcfff","a0633fffcf","a071ffcf3f","a073ff3f6f","a0823f6fff","a1043fcfff","a105ffcf3f","a106ffcf3f","a107ff6f3f","a110ffcf3f","a2646f3fff","a282ff3f6f","a296ffcf3f","a3033fcfff","a3196fff3f","a323ffcf3f","a331ffcf3f","a3433f6fff","a3563f6fff","b005cf3fff","b006ffcf3f","b036ff6f3f","b057ff6f3f","b058ff6f3f","a2556f3fff","a2566f3fff"],"con":["a0663fcfff","a068ffcf3f","a339ffcf3f","a3673f6fff","a117ffcf3f","a070ffcf3f"]};
+ const PLAIN=new Set('b016 b027 b081 b135 a071 a036 b057 a264 a070 a117 a085'.split(' '));
+ const RDY={},ST={},VAR={};
+ function load(id){if(ST[id])return;ST[id]=1;gzLoad(new T.GLTFLoader(),'wmodel/ng/'+id+'.glb',gl=>{const r=gl.scene;r.traverse(o=>{if(o.isMesh){o.castShadow=true;o.geometry.userData.keep=1;const M=o.material;if(M&&M.isMeshStandardMaterial){M.metalness=Math.min(M.metalness,.45);M.roughness=Math.max(M.roughness,.35)}}});RDY[id]=r;
+  try{const w=(typeof INV!=='undefined'&&INV.eq&&INV.eq.weapon);if(w&&pick(w.kind,wvOf(w))===id)equipWeapon(w.kind,true)}catch(e){}},null,e=>console.warn('ngwp',id,e))}
+ function pick(kind,v){const L=NG[kind];if(!L||!v)return null;const t=v.t|0;if(t<1)return null;const pool=L.filter(x=>PLAIN.has(x.slice(0,4))===(t<=2));const P=pool.length?pool:L;return P[(v.s>>>3)%P.length].slice(0,4)}
+ function col(kind,id){const x=NG[kind].find(s=>s.startsWith(id));return new T.Color('#'+x.slice(4))}
+ const auraMat=c=>new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,side:T.DoubleSide,uniforms:{c:{value:c},t:{value:0}},
+  vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+  fragmentShader:'uniform vec3 c;uniform float t;varying vec2 u;void main(){float x=abs(u.x-.5)*2.;float a=(1.-x*x)*smoothstep(0.,.15,u.y)*smoothstep(1.,.8,u.y);a*=.55+.25*sin(t*6.+u.y*14.);gl_FragColor=vec4(c*1.1,a*.55);}'});
+ const AM=[];setInterval(()=>{const t=performance.now()/1000;for(const m of AM)m.uniforms.t.value=t},50);
+ function build(kind,id,t){const k=id+'|'+t;if(VAR[k])return VAR[k].clone();const g=RDY[id].clone(),c=col(kind,id);
+  if(t>=3){const mm=new Map();g.traverse(o=>{if(!o.isMesh)return;let m=mm.get(o.material);if(!m){m=o.material.clone();if(m.map){m.emissiveMap=m.map;m.emissive=c.clone();m.emissiveIntensity=[0,0,0,.22,.32,.42,.52][Math.min(6,t)]}else{m.emissive=c.clone().multiplyScalar(.15)}mm.set(o.material,m)}o.material=m})}
+  if(t>=5){const bb=new T.Box3().setFromObject(g),z0=Math.max(.15,bb.min.z+.1),z1=bb.max.z+.15,wd=Math.min(.6,Math.max(.22,(bb.max.x-bb.min.x)*1.3))*(t>=6?1.35:1);
+   const hw=wd/2,P=[],U=[];for(const[ax,ay]of[[1,0],[0,1]])for(const[zz,vv]of[[z0,0],[z1,1]])for(const sx of[-1,1]){P.push(sx*hw*ax,sx*hw*ay,zz);U.push(sx<0?0:1,vv)}const geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute(P,3));geo.setAttribute('uv',new T.Float32BufferAttribute(U,2));geo.setIndex([0,1,2,1,3,2,4,5,6,5,7,6]);
+   const m=auraMat(c.clone().multiplyScalar(t>=6?1:.8));AM.push(m);const a=new T.Mesh(geo,m);a.renderOrder=60;a.userData.nomerge=1;a.geometry.userData.keep=1;g.add(a)}
+  VAR[k]=g;return g.clone()}
+ for(const kind in NG){const W=WEAPONS[kind];if(!W||W.__ng)continue;const o=W[1];W[1]=function(v){const id=pick(kind,v);if(!id)return o.apply(this,arguments);if(!RDY[id]){load(id);return o.apply(this,arguments)}try{return build(kind,id,v.t|0)}catch(e){console.warn('ngwp b',e);return o.apply(this,arguments)}};W.__ng=1}
+ window.__ngWp={NG,RDY,pick,load,build};
+})()}catch(e){console.warn('thần binh nghiên',e)}
+/* ===== HÀO QUANG ÁO GIÁP THEO PHẨM (12/12, anh Huy: "quần áo nào cũng phải có hiệu ứng nhất là đồ cao"): áo đang mặc tỏa linh quang quanh người theo màu phẩm — Phàm vài đốm nhỏ; Lam/Lục thêm vòng sáng dưới chân; Tím/Hoàng đốm bay xoáy lên dày hơn; Xích/Bạch Ngân thêm cột linh khí mờ + vòng phù văn quay. Chạy hết trên card đồ họa (không tạo vật mỗi khung), tối đa 3 lần vẽ. Tắt: ?noaoaura ===== */
+try{(function(){if(/[?&]noaoaura\b/.test(location.search))return;const MOB=matchMedia('(pointer:coarse)').matches;
+ const COL=['#d8c89a','#4aa3ff','#3fd46a','#b46bff','#ffc83a','#ff5a3a','#9fdcff'];
+ const NMAX=MOB?56:90,seed=new Float32Array(NMAX*3);for(let i=0;i<NMAX*3;i++)seed[i]=Math.random();
+ const pg=new T.BufferGeometry();pg.setAttribute('position',new T.BufferAttribute(new Float32Array(NMAX*3),3));pg.setAttribute('sd',new T.BufferAttribute(seed,3));pg.boundingSphere=new T.Sphere(new T.Vector3(0,1,0),3);
+ const U={t:{value:0},c:{value:new T.Color()},n:{value:10},sp:{value:.5},k:{value:MOB?380:480}};
+ const pm=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,uniforms:U,
+  vertexShader:'attribute vec3 sd;uniform float t,n,sp,k;varying float a;void main(){float id=float(gl_VertexID);if(id>=n){gl_Position=vec4(2.,2.,2.,1.);return;}float f=fract(sd.y+t*(.12+.18*sd.z)*(.6+sp));float an=sd.x*6.2832+t*(.4+sp)*(sd.z>.5?1.:-1.);float r=.35+.45*sd.z+.15*sin(t+sd.x*9.);vec3 p=vec3(cos(an)*r,.05+f*2.1,sin(an)*r);vec4 mv=modelViewMatrix*vec4(p,1.);a=sin(f*3.1416)*(.5+.5*sin(t*5.+sd.x*20.));gl_PointSize=min(40.,(.07+.06*sd.z)*k/max(1.,-mv.z));gl_Position=projectionMatrix*mv;}',
+  fragmentShader:'uniform vec3 c;varying float a;void main(){vec2 d=gl_PointCoord-.5;float r=dot(d,d)*4.;if(r>1.)discard;float g=exp(-r*3.);gl_FragColor=vec4(c*(.8+g*.6),a*g*.85);}'});
+ const pts=new T.Points(pg,pm);pts.frustumCulled=false;pts.renderOrder=58;pts.userData.nomerge=1;pts.userData.lm=1;
+ const RU={t:U.t,c:U.c,lv:{value:1}};
+ const ring=new T.Mesh(new T.PlaneGeometry(2.6,2.6),new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,uniforms:RU,
+  vertexShader:'varying vec2 u;void main(){u=uv*2.-1.;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+  fragmentShader:'uniform vec3 c;uniform float t,lv;varying vec2 u;void main(){float r=length(u);float an=atan(u.y,u.x);float a=smoothstep(.06,0.,abs(r-.62))*.55;a+=exp(-r*r*5.)*.18*(.7+.3*sin(t*2.));if(lv>1.5){a+=smoothstep(.04,0.,abs(r-.85))*.5*step(.5,fract(an*3.8197+t*.25));float g=fract(an*1.909-t*.15);a+=smoothstep(.05,0.,abs(r-.74))*.35*step(.35,g);}a*=smoothstep(1.,.92,r);gl_FragColor=vec4(c,a*(.6+.4*sin(t*3.)*.5+.2));}'}));
+ ring.geometry.rotateX(-Math.PI/2);ring.position.y=.04;ring.renderOrder=57;ring.frustumCulled=false;ring.userData.nomerge=1;ring.userData.lm=1;
+ const col=new T.Mesh(new T.CylinderGeometry(.7,.85,2.6,24,1,true),new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,side:T.DoubleSide,uniforms:RU,
+  vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+  fragmentShader:'uniform vec3 c;uniform float t;varying vec2 u;void main(){float s=.5+.5*sin(u.x*37.7+t*3.+u.y*6.);float a=pow(1.-u.y,1.6)*smoothstep(0.,.08,u.y)*(.25+.35*s)*.45;gl_FragColor=vec4(c,a);}'}));
+ col.position.y=1.3;col.renderOrder=56;col.frustumCulled=false;col.userData.nomerge=1;col.userData.lm=1;
+ const G=new T.Group();G.add(pts,ring,col);G.userData.lm=1;let cur=-2,par=null;
+ pts.onBeforeRender=()=>{U.t.value=performance.now()/1000};
+ function tierNow(){try{const r=INV&&INV.eq&&INV.eq.robe;return r?Math.min(6,r.tier|0):-1}catch(e){return -1}}
+ setInterval(()=>{try{if(typeof hero==='undefined'||!hero||!hero.c||!hero.c.g)return;const off=(typeof creating!=='undefined'&&creating);const t=off?-1:tierNow();
+  if(par!==hero.c.g){if(G.parent)G.parent.remove(G);par=hero.c.g;par.add(G)}
+  if(t===cur)return;cur=t;G.visible=t>=0;if(t<0)return;U.c.value.set(COL[t]);
+  U.n.value=Math.round(NMAX*[.12,.22,.3,.5,.65,.85,1][t]);pg.setDrawRange(0,U.n.value);U.sp.value=[.2,.3,.35,.5,.6,.8,.9][t];ring.visible=t>=1;RU.lv.value=t>=5?2:1;col.visible=t>=5;
+  const s=1/(Math.abs(par.scale.x)||1);G.scale.setScalar(s)}catch(e){}},700);
+ window.__aoAura=()=>({cur,vis:G.visible,n:U.n.value});
+})()}catch(e){console.warn('hào quang áo',e)}
 window.__wp={renderer,T,WEAPONS,fabaoModel,TIERS,FBE,RT,VB:()=>VB,hero:()=>hero,TD:{tdKiem,tdXuan,tdBang,tdAn,swordRain,phoenix,tornado,maVortex,dQi:()=>dragonE('qi'),dTh:()=>dragonE('thunder'),dFi:()=>dragonE('fire'),dBl:()=>dragonE('blood'),vortex:()=>{const T0=performance.now();maVortex();return performance.now()-T0},ice:()=>{const t=TU.tong,r=TU.realm,l=TU.learned;TU.tong='thuy';TU.realm=4;TU.learned=['Huyền Băng Trảm','Băng Phong Vạn Lý'];hero.mp=100;P.cds[1]=0;try{_useSkill(1+'')}finally{TU.tong=t;TU.realm=r;TU.learned=l}}},TU:()=>TU};setTimeout(()=>{if(typeof TKACCT!=='undefined')TKACCT.boot()},0);
 window.__demo={closeInv:()=>closeInv(),castAt:(id,x,z)=>{const h=heroPos(),o=h.clone(),f=hero.face;h.x=x;h.z=z;hero.face=Math.random()*6.28;try{castCP(id,true)}catch(e){}h.copy(o);hero.face=f},BF,bfJoin,bfBuild,allEnts:()=>ents,ICL:()=>ICL,equipWeapon:(a,b)=>equipWeapon(a,b),wearBest,equip:i=>{equip.silent=1;try{equip(i)}finally{equip.silent=0}},heroPos,TRIB:()=>TRIB,addCorpse,deathDrop,ents:()=>ents,foe:e=>foe(e),castCP,CP,mkBook,learnBook,P2P,NET,itemCard,optHTML,onHunt,rankTick,RANK,WFALL,castFX,VILLC:()=>window.__vc,tribGo,tribReady,needXp,bankPanel,CG,titles,leaveBC,zoneStream,ZPOP,GANGS,PARTY,ptInvite,hit,NET,netUpd,CORPSE,goInt,toggleFly,updFabao,GARR,WFIX,spawnMon,EV,EVT,npcAct,openInv,SQUADS:()=>SQUADS,CIT:()=>CIT,MUS,PK,togglePK,callReinf,maAct,gainXp,realmText,updPK,INV,BC,mkItem,dropItem,enterBC,TU,refreshTL,bloom:()=>bloom,LOOK,buildAvatar,setSW:(a,b,c)=>{hero.vw&&hero.vw.rotation.set(a,b,c)},hero,P,useSkill,ents,setView:(y,p,d)=>{yaw=y;pitch=p;dist=d}};
 }
