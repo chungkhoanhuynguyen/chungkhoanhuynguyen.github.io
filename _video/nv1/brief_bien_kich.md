@@ -88,3 +88,9 @@ Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D
 - Mốc dự kiến chưa có quyết định (ngày mở sân bay…) không đưa lên bìa như sự thật; ghi "mốc cũ/đề xuất".
 - Ô "giống 2 khác 2": điểm "giống" phải CÙNG thước đo cả hai lần (không ghép % trong số DN giải thể với % trong số DN đang hoạt động).
 - Mọi nhãn checklist ≤32 ký tự TÍNH CẢ "Giống: "/"Khác: ".
+
+## Bổ sung 12/12 01:00 (NV1 – lượt 12/12, 5 video 16/12 thứ Tư)
+- HÔM NAY 12/12/2026 (thứ Bảy). Video đăng 16/12/2026 (thứ Tư). Mốc truyện ≤ 15/12 và sau ngày ra tin.
+- Engine giọng vừa sửa (giọng đảo ngược 10/12) – không cần làm gì.
+- Không trùng 7 ngày: giải thể DN, cà phê, Long Thành, GRDP tỉnh, Fed–tỷ giá (15/12); sinh con, trả góp nhà, Vân Phong, già hoá Thái Lan, vàng SJC (14/12); lãi tiết kiệm 3,5%, lừa đảo tài khoản, thuế Mỹ 35%, chi tiêu chợ, nhà mua 2022 rao giảm (13/12); sổ đỏ, đáo hạn, xăng Thái, lúa gạo, kiều hối (12/12).
+- WiData: dùng được (tin news_feed + vĩ mô), nhưng mọi số vẫn phải mở bài gốc.
