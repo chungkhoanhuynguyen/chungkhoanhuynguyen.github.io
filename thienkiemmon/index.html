@@ -11031,6 +11031,8 @@ try{(function(){if(/nobh/.test(location.search))return;
   const bw=t.closest('[data-bhw]');if(bw){e.stopImmediatePropagation();wear(bw.dataset.bhw||null);rf();return}},true);
  const rf=()=>{const P=document.getElementById('npcp');const l=P&&P.querySelector('[data-bhlist]');if(l)l.innerHTML=list();try{const h=P.querySelector('b[style*="9fe0ff"]');if(h)h.textContent='◇ '+(SHP().ngk|0)}catch(_){}try{window.__tlRedraw&&__tlRedraw()}catch(_){}try{const w=document.getElementById('invw');if(w&&w.style.display==='block')renderInv()}catch(_){}};
  window.__bhList=list;
+ /* 11/12 anh Huy: Hồ Ly đứng thủ thế chân gập cong lạ (mẫu chân dài, giày cao gót, khớp gối lệch so với khung xương) → dịu bớt độ gập chân + độ hạ hông */
+ try{const LG=['J_Bip_L_UpperLeg','J_Bip_R_UpperLeg','J_Bip_L_LowerLeg','J_Bip_R_LowerLeg','J_Bip_L_Foot','J_Bip_R_Foot'];const _rd=rtDrive;rtDrive=function(I,V,root,g,st,dt){const r=_rd.apply(this,arguments);try{if(root&&BH.some(b=>b.id===root.userData.mid)){const k=st&&st.sp>1.2?.35:.85;LG.forEach(n=>{const b=V[n];if(b&&b.userData.rest)b.quaternion.slerp(b.userData.rest,k)});const h=V.J_Bip_C_Hips,R=root.userData.rtRest;if(h&&R)h.position.y+=(R.__hy-h.position.y)*k}}catch(_){}return r}}catch(_){}
  /* bảng Y phục (nút Y): hàng Biến hình — mặc/bỏ skin đã mua */
  const bst='min-height:40px;padding:0 12px;border-radius:10px;border:1px solid #c99a3e;background:linear-gradient(#3a2410,#1c1208);color:#ffd36b;font:700 12.5px "Noto Serif",serif;margin:0 6px 6px 0';
  const row=()=>{const W=document.getElementById('tlw');const w=W&&W.querySelector('.w');if(!w||w.querySelector('[data-bhrow]'))return;const d=document.createElement('div');d.dataset.bhrow='1';d.style.cssText='padding:4px 10px 10px;border-top:1px solid #5a4422';
