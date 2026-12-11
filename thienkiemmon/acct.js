@@ -135,12 +135,12 @@ var TKACCT = (function () {
   }
   function charView() {
     var cs = prof.chars || [], n = cs.filter(Boolean).length, h = '<h2>Chọn máy chủ</h2>' + srvHtml() + '<h2>Chọn nhân vật</h2><div class="sub">' + esc(prof.id || '') + ' · ' + n + '/' + MAXC + ' nhân vật</div>';
-    cs.forEach(function (c, i) { if (c) h += '<div class="ch" data-i="' + i + '"><div><b>' + esc(c.name || 'Nhân vật ' + (i + 1)) + '</b><br><small>' + esc(c.lv || '') + '</small></div></div>'; });
+    cs.forEach(function (c, i) { if (c) h += '<div class="ch" data-i="' + i + '"><div><b>' + esc(c.name || 'Nhân vật ' + (i + 1)) + '</b><br><small>' + esc(c.lv || '') + '</small></div><button class="x" data-del="' + i + '">Xóa</button></div>'; });
     if (n < MAXC) h += '<button id="anew">+ Tạo nhân vật mới</button>';
     h += (denied ? '<div class="msg">Máy chủ chưa mở quyền lưu — nhân vật chỉ lưu trên máy này.</div>' : '') + '<button id="aout" class="alt">Đăng xuất</button>';
     var b = show(h);
     b.querySelectorAll('.ch').forEach(function (el) { el.onclick = function (ev) { if (ev.target.dataset.del) return; pick(+el.dataset.i); }; });
-    b.querySelectorAll('[data-del]').forEach(function (el) { el.onclick = function () { var i = +el.dataset.del; if (!confirm('Xóa vĩnh viễn nhân vật "' + (cs[i].name || '') + '"?')) return; cs[i] = null; while (cs.length && !cs[cs.length - 1]) cs.pop(); writeProf(); charView(); }; });
+    b.querySelectorAll('[data-del]').forEach(function (el) { el.onclick = function (ev) { ev.stopPropagation(); var i = +el.dataset.del; /* 11/12 anh Huy: nút xóa nhân vật tạo thử — bấm lần 2 trong 4 giây mới xóa */ if (!el.dataset.ok) { el.dataset.ok = '1'; el.textContent = 'Bấm lần nữa để xóa vĩnh viễn'; el.style.background = '#8a1f1f'; el.style.color = '#fff'; setTimeout(function () { if (el.isConnected) { el.dataset.ok = ''; el.textContent = 'Xóa'; el.style.background = ''; el.style.color = ''; } }, 4000); return; } cs[i] = null; while (cs.length && !cs[cs.length - 1]) cs.pop(); writeProf(); charView(); }; });
     var nb = b.querySelector('#anew'); if (nb) nb.onclick = function () { var i = cs.findIndex(function (c) { return !c; }); if (i < 0) i = cs.length; ss('tkm_slot', user.uid + ':' + i); ss('tkm_new', '1'); ss('tkm_auto', '1'); ss('tkm_pend', 'wipe'); restore(null); acctBank(); acctShop(); location.reload(); };
     b.querySelector('#aout').onclick = function () { ls('tkm_auth', null); user = null; prof = null; tok = null; ss('tkm_slot', null); loginView(); };
   }
