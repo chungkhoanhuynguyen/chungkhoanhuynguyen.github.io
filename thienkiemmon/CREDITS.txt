@@ -16,8 +16,11 @@ Bổ sung 25/11: nhân vật VRoid AvatarSample A, B (VRoid Project/pixiv, CC0).
 
 - Hiệu ứng chiêu (lib/vfx_kiem.js, lib/vfx_chung.js): 00GameDevs (https://00gamedevs.com), MIT License — giữ nguyên ghi chú giấy phép trong tệp.
 
-Bổ sung 11/12: thần binh (wmodel/*.glb), tải từ Sketchfab, giấy phép CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), đã thu nhỏ ảnh và nén lưới:
-- "Jade Sword" — Ole Gunnar Isager — https://sketchfab.com/3d-models/jade-sword-e17b04ace1f6446a9d7080ffd327fb4b
-- "Willow Leaf Saber (Liu Ye Dao)" — Arnold Konrad — https://sketchfab.com/3d-models/willow-leaf-saber-liu-ye-dao-fcab57f916cc456f8d114f7027644033
-- "Fangtian Ji spear of Flame (version 1)" — DaveTse — https://sketchfab.com/3d-models/fangtian-ji-spear-of-flame-version-1-8e20aa4ed03049ecaa692230417083a1
-- "Holy Greatsword of the Ancient Kingdom" — Bl4ckGh0st — https://sketchfab.com/3d-models/holy-greatsword-of-the-ancient-kingdom-d3a1f493ed4d4d0aa5ad63da7a16bd33
+Bổ sung 11/12: thần binh (wmodel/*.glb), tải từ Sketchfab, giấy phép CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), đã thu nhỏ ảnh, giản lược và nén lưới:
+- "Golden demonic greatsword" — Vicotr — https://sketchfab.com/3d-models/golden-demonic-greatsword-8de04a4e36cc414e983b3b3f0cff80a5
+- "Ice Hearted two-hand Sword - evolution stage 3" — MartinMaH — https://sketchfab.com/3d-models/ice-hearted-two-hand-sword-evolution-stage-3-d64e77531c6342538163ef46be76e478
+- "Draconic Halberd Concept" — Zgon — https://sketchfab.com/3d-models/draconic-halberd-concept-856bb3408c3142408797a55d7d01cda0
+- "AS-Vulcan Scarlet Lance - 3D Model Stylized" — IGANIX_ART — https://sketchfab.com/3d-models/as-vulcan-scarlet-lance-3d-model-stylized-655eb45f8e964f8b8ae3bc453ae58be6
+- "Dragon Fang Sword" — MMKH — https://sketchfab.com/3d-models/dragon-fang-sword-eb951f43b42c485daefe63c0008b76d3
+- "ARTIFACTS - Moon's Tear" — Portal.Studio — https://sketchfab.com/3d-models/artifacts-moon-s-tear-a99b51cf513d4d4ba5b02567f6dede2b
+- "Obsidian Sword" — Fabian Espinosa — https://sketchfab.com/3d-models/obsidian-sword-18f882ae991f4360b4d499c8a38bcea0
