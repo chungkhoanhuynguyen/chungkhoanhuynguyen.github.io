@@ -9,12 +9,6 @@
 - **[6] Ngân hàng thứ ba giảm lãi suất trong hai tuần** – VnExpress Kinh doanh · Thu, 10 Dec 2026
   Sau gần nửa năm duy trì lãi suất niêm yết 7% một năm, VIB lần đầu hạ 0,5 điểm phần trăm tiền gửi trực tuyến với kỳ hạn từ 6 tháng trở lên.
   https://vnexpress.net/ngan-hang-thu-ba-giam-lai-suat-trong-hai-tuan-5154565.html
-- **[6] Loạt ngân hàng hạ chỉ tiêu lợi nhuận vì giảm lãi suất** – VnExpress Kinh doanh · Tue, 08 Dec 2026
-  VietABank, Vietbank và SeABank hạ mục tiêu lợi nhuận năm nay từ vài trăm đến nghìn tỷ đồng sau gần hai tháng giảm lãi suất theo chỉ đạo của Ngân hàng Nhà nước.
-  https://vnexpress.net/loat-ngan-hang-ha-chi-tieu-loi-nhuan-vi-giam-lai-suat-5153492.html
-- **[6] Tin tức thế giới 10-12: Fed tăng lãi suất, Tổng thống Trump chỉ trích gắt; Trực thăng chở Tổng thống Colombia bị tấn công** – Tuổi Trẻ Thế giới · 12/10/2026 5:53:
-  Ngoại trưởng Mỹ nói Tổng thống Zelensky “không biết ơn”; Trung Quốc xử tử cựu quan chức Nam Kinh tham nhũng 330 triệu USD.
-  https://tuoitre.vn/tin-tuc-the-gioi-10-12-fed-tang-lai-suat-tong-thong-trump-chi-trich-gat-truc-thang-cho-tong-thong-colombia-bi-tan-cong-100261210052959842.htm
 - **[6] Rộ tin CIA tiết lộ bí mật AI cho doanh nghiệp Mỹ, Trung Quốc phản ứng** – Thanh Niên Thế giới · Thu, 10 Dec 26 1
   Trung Quốc bày tỏ quan ngại trước thông tin Cơ quan Tình báo Trung ương Mỹ (CIA) chia sẻ thông tin tình báo mật về hoạt động trí tuệ nhân tạo (AI) của Trung Quốc với các tập đoàn công nghệ Mỹ nhằm duy trì lợi thế cạnh tr
   https://thanhnien.vn/ro-tin-cia-tiet-lo-bi-mat-ai-cho-doanh-nghiep-my-trung-quoc-phan-ung-185261210122504978.htm
@@ -33,6 +27,9 @@
 - **[5] Fed tăng lãi suất** – VnExpress Kinh doanh · Thu, 10 Dec 2026
   Cục Dự trữ Liên bang Mỹ (Fed) vừa nâng lãi suất thêm 25 điểm cơ bản lần thứ 2 trong năm nay, theo đúng dự báo của thị trường.
   https://vnexpress.net/fed-tang-lai-suat-5154410.html
+- **[5] Hạ viện Mỹ thông qua nghị quyết yêu cầu chấm dứt cuộc chiến với Iran** – Tuổi Trẻ Thế giới · 12/11/2026 12:01
+  Ngày 10-12, Hạ viện Mỹ đã thông qua một dự thảo nghị quyết về quyền lực chiến tranh nhằm hạn chế các hành động quân sự của Tổng thống Mỹ Donald Trump đối với Iran.
+  https://tuoitre.vn/ha-vien-my-thong-qua-nghi-quyet-yeu-cau-cham-dut-cuoc-chien-voi-iran-100261211115046841.htm
 - **[5] Vì sao Fed tiếp tục tăng lãi suất?** – Tuổi Trẻ Thế giới · 12/10/2026 12:18
   Dù đối mặt sức ép yêu cầu hạ lãi suất từ Tổng thống Trump, Fed vẫn phát tín hiệu tiếp tục tăng lãi suất trong năm 2027 để kiềm chế lạm phát.
   https://tuoitre.vn/vi-sao-fed-tiep-tuc-tang-lai-suat-100261210113003698.htm
@@ -54,6 +51,9 @@
 - **[4] Ý tưởng đổi tên Bộ Quốc phòng Mỹ thành Bộ Chiến tranh 'chết yểu'** – VnExpress Thế giới · Wed, 09 Dec 2026
   Kế hoạch đổi tên Bộ Quốc phòng thành Bộ Chiến tranh "chết yểu" khi không được quốc hội Mỹ đưa vào phiên bản cuối cùng của dự luật ngân sách quốc phòng.
   https://vnexpress.net/y-tuong-doi-ten-bo-quoc-phong-my-thanh-bo-chien-tranh-chet-yeu-5154064.html
+- **[4] Ngân hàng được phép đóng tài khoản không giao dịch từ 3 năm trở lên** – VnExpress Kinh doanh · Fri, 11 Dec 2026
+  Ngân hàng được đóng tài khoản không giao dịch từ 3 năm nếu chưa sinh trắc học hoặc thông tin hết hạn, số dư còn lại sẽ trả khi có yêu cầu.
+  https://vnexpress.net/ngan-hang-duoc-phep-dong-tai-khoan-khong-giao-dich-tu-3-nam-tro-len-5154928.html
 - **[4] WGC: 'Giá vàng khó giảm mạnh năm tới, trừ khi có cú sốc lớn'** – VnExpress Kinh doanh · Fri, 11 Dec 2026
   Hội đồng Vàng thế giới cho rằng giá vàng có thể phục hồi 10-20% nếu kinh tế xấu đi, hoặc cũng có thể giảm trong biên độ 10% nếu lạm phát dai dẳng.
   https://vnexpress.net/wgc-gia-vang-kho-giam-manh-nam-toi-tru-khi-co-cu-soc-lon-5154729.html
