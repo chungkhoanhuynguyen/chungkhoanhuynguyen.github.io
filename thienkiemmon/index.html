@@ -10906,11 +10906,19 @@ try{(function(){if(/notl/.test(location.search))return;
  const SER={b:'Bố Y',p:'Phi Phong',t:'Thiên Y'};const p2=n=>String(n).padStart(2,'0');
  const TL={};for(const g in L){const o=L[g].o.split(',');TL[g]={o:o.map(c=>'tl_'+g+'_'+c),f:[...Array(L[g].f)].map((_,i)=>'tl_'+g+'_mat'+p2(i)),h:[...Array(L[g].h)].map((_,i)=>'tl_'+g+'_toc'+p2(i)),d:'tl_'+g+'_'+L[g].d};
   o.forEach(c=>{const id='tl_'+g+'_'+c;MODELS[id]=SER[c[0]]+' '+(+c.slice(1,3))+(c.slice(3,4)==='5'?'+':'');MG[id]=g});TL[g].f.forEach((id,i)=>{MODELS[id]='Mặt '+(i+1);MG[id]=g});TL[g].h.forEach((id,i)=>{MODELS[id]='Tóc '+(i+1);MG[id]=g})}
- window.__TL=TL;const isTL=v=>/^tl_/.test(String(v||''));const G=()=>LOOK.gender==='nam'?'nam':'nu';const on=()=>LOOK.style==='tl';
+ window.__TL=TL;const isTL=v=>/^tl_/.test(String(v||''));
+ /* 11/12: tư thế gốc xương tay Thiên Long không duỗi ngang như mẫu chuyển động → khi đứng tay gập trước bụng. Căn lại hướng gốc của từng đốt tay về chữ T rồi mới ghép chuyển động */
+ try{const _rr=rtRest;rtRest=function(root,V,g){const had=root.userData.rtRest;const R=_rr(root,V,g);if(had||!isTL(root.userData.mid))return R;try{
+  const CH=[['J_Bip_L_UpperArm','J_Bip_L_LowerArm'],['J_Bip_L_LowerArm','J_Bip_L_Hand'],['J_Bip_R_UpperArm','J_Bip_R_LowerArm'],['J_Bip_R_LowerArm','J_Bip_R_Hand']];
+  const sv={};Object.keys(V).forEach(k=>{const b=V[k];if(b&&b.isObject3D&&b.userData.rest){sv[k]=b.quaternion.clone();b.quaternion.copy(b.userData.rest)}});g.updateMatrixWorld(true);
+  const gi=g.getWorldQuaternion(new T.Quaternion()).invert(),a=new T.Vector3(),b2=new T.Vector3(),q=new T.Quaternion(),qh={};
+  CH.forEach(([t,c])=>{const B=V[t],C=V[c];if(!B||!C||!R[t])return;B.getWorldPosition(a);C.getWorldPosition(b2);b2.sub(a).applyQuaternion(gi).normalize();const S=V[t.replace(/(Upper|Lower)Arm/,'Shoulder')]||B,hp=V.J_Bip_C_Hips;const sx=S.getWorldPosition(new T.Vector3()).sub(hp.getWorldPosition(new T.Vector3())).applyQuaternion(gi).x;const tg=new T.Vector3(sx>=0?1:-1,0,0);q.setFromUnitVectors(b2,tg);R[t].premultiply(q);if(/LowerArm/.test(t))qh[t.replace('LowerArm','Hand')]=q.clone()});
+  Object.keys(qh).forEach(h=>{if(R[h])R[h].premultiply(qh[h])});
+  Object.keys(sv).forEach(k=>V[k].quaternion.copy(sv[k]));g.updateMatrixWorld(true)}catch(e){console.warn('tl rest',e)}return R}}catch(_){}const G=()=>LOOK.gender==='nam'?'nam':'nu';const on=()=>LOOK.style==='tl';
  /* bộ lọc khuôn người: kiểu Thiên Long chỉ nhận mẫu tl_, kiểu Anime giữ nguyên */
  const S0=window.__ADULT_NATIVE;if(S0){const has0=S0.has.bind(S0);S0.has=v=>isTL(v)?on():has0(v)}
  const save=()=>{try{localStorage.setItem('tkm_look2',JSON.stringify(LOOK))}catch(_){}};
- const rebuild=()=>{try{buildAvatar()}catch(_){}save()};
+ const rebuild=()=>{/* 11/12: ngoài xưởng tạo, loadModel bị chặn tải mẫu mới → đổi đồ không hiện; cho phép tải khi tự đổi */window.__allowLoad=1;Promise.resolve().then(()=>buildAvatar()).catch(_=>0).finally(()=>{window.__allowLoad=0});save()};
  function setStyle(s){if(s==='tl'){LOOK.style='tl';const d=TL[G()];if(!isTL(LOOK.body)||MG[LOOK.body]!==G()){LOOK.body=LOOK.face=LOOK.hair=d.d}LOOK.top=LOOK.bot=LOOK.shoe=null;LOOK.tt=null}
   else{LOOK.style='';if(isTL(LOOK.body)){const d=G()==='nam'?'nm4':'tn7';LOOK.body=LOOK.face=LOOK.hair=d;LOOK.top=LOOK.bot=LOOK.shoe=null}}rebuild()}
  window.__tlStyle=setStyle;
@@ -10920,6 +10928,8 @@ try{(function(){if(/notl/.test(location.search))return;
  function qw(b){let q=QW.get(b);if(q)return q;const ch=[];let o=b;while(o&&o!==vrmRoot){ch.unshift(o);o=o.parent}q=new T.Quaternion();ch.forEach(c=>q.multiply(c.userData.rest||c.quaternion));QW.set(b,q);return q}
  const _pose=pose;pose=function(name,x,y,z){if(!tlNow())return _pose.apply(this,arguments);const b=VB[name];if(!b||!b.userData.rest)return;const Q=qw(b);te.set(x,y,z);tq.setFromEuler(te);tq2.copy(Q).invert().multiply(tq).multiply(Q);b.quaternion.copy(b.userData.rest).multiply(tq2)};
  const _eqw=equipWeapon;equipWeapon=function(){const r=_eqw.apply(this,arguments);try{const w=hero.c.w,hd=w&&w.parent;if(tlNow()&&hd&&/^J_Bip_[LR]_Hand$/.test(hd.name)){let g=hd.getObjectByName('tlGrip');if(!g){g=new T.Group();g.name='tlGrip';hd.add(g)}let sc=1,o=hd;while(o&&o!==vrmRoot){sc*=o.scale.x;o=o.parent}g.quaternion.copy(qw(hd)).invert();g.scale.setScalar(1/sc);g.add(w)}}catch(e){console.warn('tl grip',e)}return r};
+ /* 11/12: rút/vác vũ khí (weaponBack) gắn thẳng vào xương thu nhỏ 1/100 → vũ khí tí hon, mất hình. Bọc vào nhóm bù tỉ lệ + hướng như tay */
+ const _wbk=weaponBack;weaponBack=function(){const r=_wbk.apply(this,arguments);try{const w=hero.vw,b=w&&w.parent;if(tlNow()&&b&&b.isBone){const nm=/Hand$/.test(b.name)?'tlGrip':'tlBack';let g=b.getObjectByName(nm);if(!g){g=new T.Group();g.name=nm;b.add(g)}let sc=1,o=b;while(o&&o!==vrmRoot){sc*=o.scale.x;o=o.parent}g.quaternion.copy(qw(b)).invert();g.scale.setScalar(1/sc);g.add(w)}}catch(e){console.warn('tl back',e)}return r};
  /* xương hông nằm trong nút thu nhỏ (đơn vị cm) → nhân độ nhún hông theo tỉ lệ để nhảy/ngồi đúng tầm */
  const _rdT=rtDrive;rtDrive=function(I,V,root,g,st,dt){const r=_rdT.apply(this,arguments);try{if(root&&isTL(root.userData.mid)){const h=V.J_Bip_C_Hips,R=root.userData.rtRest;if(h&&R&&h.parent&&h.parent.scale.y<.5){const k=1/h.parent.scale.y;h.position.y=R.__hy+(h.position.y-R.__hy)*k}}}catch(_){}return r};
  /* lỡ lưu kiểu tl mà thiếu mẫu → sửa ngay */
@@ -10942,7 +10952,7 @@ try{(function(){if(/notl/.test(location.search))return;
  window.__tlOpen=()=>{wdraw();W.style.display='flex'};
  W.addEventListener('click',e=>{if(e.target===W||e.target.closest('[data-c]')){W.style.display='none';return}const t=e.target.closest('[data-wt]');if(t){if(t.dataset.wt==='x')setStyle(on()?'':'tl');else wt=t.dataset.wt;wdraw();return}},false);
  /* nút mở bảng: gắn vào thanh công cụ cạnh túi đồ nếu có, không thì nút nhỏ góc phải */
- const addBtn=()=>{if(document.getElementById('tlwb'))return;const b=document.createElement('button');b.id='tlwb';b.title='Y phục Thiên Long';b.dataset.lb='Y phục';b.textContent='Y';b.style.cssText='position:fixed;right:8px;top:46%;z-index:40;width:38px;height:38px;border-radius:50%;border:1px solid #c99a3e;background:rgba(30,22,12,.85);color:#ffd36b;font:800 15px "Noto Serif",serif';b.onclick=e=>{e.stopPropagation();window.__tlOpen()};document.body.appendChild(b)};
+ const addBtn=()=>{/* 11/12 anh Huy: bỏ nút Y — đổi đồ ở màn tạo nhân vật */return;const b=document.createElement('button');b.id='tlwb';b.title='Y phục Thiên Long';b.dataset.lb='Y phục';b.textContent='Y';b.style.cssText='position:fixed;right:8px;top:46%;z-index:40;width:38px;height:38px;border-radius:50%;border:1px solid #c99a3e;background:rgba(30,22,12,.85);color:#ffd36b;font:800 15px "Noto Serif",serif';b.onclick=e=>{e.stopPropagation();window.__tlOpen()};document.body.appendChild(b)};
  const iv=setInterval(()=>{try{if(typeof creating!=='undefined'&&!creating&&window.__demo&&__demo.hero){addBtn();clearInterval(iv)}}catch(_){}},1500);
 })()}catch(e){console.warn('nhan vat thien long',e)}
 /* ===== MÀN TẠO NHÂN VẬT TIÊN CẢNH (11/12, anh Huy: "chưa chọn tên đã tạo được rất vô lý, không gian xấu chưa có cảnh quan, chọn phái không thấy cầm vũ khí đẹp nhất"): nền = ảnh 6 mặt Thiên Cung Vân Hải anh đã duyệt (0 lần vẽ thêm), đài bạch ngọc viền vàng + vòng phù văn màu tông; chọn tông là cầm thần binh phẩm cao nhất của tông + cột sáng màu hệ; bắt buộc nhập tên mới vào game ===== */
@@ -10967,7 +10977,7 @@ try{(function(){if(/nocrfx/.test(location.search))return;
  const prev=k=>{try{if(typeof creating==='undefined'||!creating||INV.eq.weapon)return;const kind=best(k);if(!kind||!WEAPONS[kind])return;INV.eq.weapon={kind,tier:7,name:(TONG[k]&&TONG[k].n||'')+' Thần Binh',tong:k};try{equipWeapon(kind,true)}finally{INV.eq.weapon=null}}catch(er){console.warn('crwp',er)}};
  let pk=null;document.addEventListener('click',e=>{const c=e.target.closest&&e.target.closest('[data-sp]');if(!c)return;pk=c.dataset.sp;window.__crShowW=1;const k=pk;[60,1500,4000].forEach(d=>setTimeout(()=>{if(pk===k)prev(k)},d));setTimeout(()=>{try{window.__crGlow&&__crGlow(NH[k]&&NH[k].c||'#ffd36b')}catch(_){}},60)},false);
  /* trong xưởng tạo, vũ khí mặc định vác lưng + ẩn → khi đang xem tông thì cầm tay, rút kiếm */
- const _av=animVRM;animVRM=function(){if(creating&&window.__crShowW){const c=creating;creating=false;sheathT=0;try{return _av.apply(this,arguments)}finally{creating=c}}return _av.apply(this,arguments)};
+ const _av=animVRM;animVRM=function(){if(creating&&(window.__crShowW||LOOK.style==='tl')){const c=creating;creating=false;sheathT=LOOK.style==='tl'?9:0;try{return _av.apply(this,arguments)}finally{creating=c}}return _av.apply(this,arguments)};
  const iv=setInterval(()=>{try{if(typeof creating!=='undefined'&&creating)return;window.__crShowW=0;if(pk&&!INV.eq.weapon){try{equipWeapon(LOOK.weapon,true)}catch(_){}}clearInterval(iv)}catch(_){}},800);
  /* bắt buộc nhập tên */
  const cn=()=>document.getElementById('cn');
@@ -10977,7 +10987,9 @@ try{(function(){if(/nocrfx/.test(location.search))return;
 /* ===== SKIN BIẾN HÌNH (11/12, anh Huy: "skin bán trong Thương Thành, mặc vào là biến thành luôn"): Hồ Ly Xích Diễm — mẫu "Crimson_FOX" của Matics_0456 (CC BY, ghi công trong CREDITS.txt), giảm còn ~40k tam giác, gắn xương chung của game, thêm váy đồng phục. Thương Thành có thẻ "Biến hình" bán bằng Ngọc Khóa; bảng Y phục có mục bật/tắt ===== */
 try{(function(){if(/nobh/.test(location.search))return;
  const BH=[{id:'cf',n:'Hồ Ly Xích Diễm',en:'Crimson Fox',g:'nu',p:990}];window.__BH=BH;
- const SHP=()=>window.__SHOP||{};const own=id=>!!((SHP().bh||{})[id]);const svS=()=>{try{localStorage.setItem('tkm_shop',JSON.stringify(window.__SHOP))}catch(_){}};
+ const SHP=()=>window.__SHOP||{};/* 11/12: SH.bh là số Bùa Bảo Hộ — bản trước lỡ ghi skin vào đó. Skin nay lưu riêng 'tkm_skin'; sửa SH.bh bị hỏng thành số */
+ const SK=()=>{try{return JSON.parse(localStorage.getItem('tkm_skin')||'{}')||{}}catch(_){return {}}};const own=id=>!!SK()[id];const give=id=>{const o=SK();o[id]=1;try{localStorage.setItem('tkm_skin',JSON.stringify(o))}catch(_){}};
+ const fixBh=()=>{try{const S=window.__SHOP;if(!S)return;if(S.bh&&typeof S.bh==='object'){Object.keys(S.bh).forEach(give);S.bh=0;svS()}else if(typeof S.bh==='string'){S.bh=parseInt(S.bh)||0;svS()}}catch(_){}};setTimeout(fixBh,1500);setTimeout(fixBh,8000);const svS=()=>{try{localStorage.setItem('tkm_shop',JSON.stringify(window.__SHOP))}catch(_){}};
  BH.forEach(b=>{MODELS[b.id]=b.n;MG[b.id]=b.g});
  const S0=window.__ADULT_NATIVE;if(S0){const h0=S0.has.bind(S0);S0.has=v=>BH.some(b=>b.id===v)?own(v):h0(v)}
  const EN=()=>window.__LANG==='en';const tt=(a,b)=>EN()?b:a;
@@ -10992,7 +11004,7 @@ try{(function(){if(/nobh/.test(location.search))return;
  function buy(id){const b=BH.find(x=>x.id===id),S=SHP();if(!b||own(id))return;const k=(S.ngk|0)>=b.p?'ngk':(S.ng|0)>=b.p?'ng':null;
   if(!k){try{banner(tt('Không đủ Ngọc','Not enough Jade'),tt('Cần ','Need ')+b.p+tt(' Ngọc Khóa hoặc Tiên Ngọc',' Bound Jade or Jade'))}catch(_){}return}
   const cur=k==='ngk'?tt('Ngọc Khóa','Bound Jade'):tt('Tiên Ngọc','Jade');
-  ask(tt('Mua <b style="color:#ffb0b0">','Buy <b style="color:#ffb0b0">')+tt(b.n,b.en)+'</b> '+tt('giá','for')+' <b style="color:#9fe0ff">'+b.p+' '+cur+'</b>?'+(k==='ng'?'<br><small style="color:#ffb070">'+tt('Không đủ Ngọc Khóa — sẽ trừ Tiên Ngọc.','Not enough Bound Jade — Jade will be used.')+'</small>':''),()=>{if(own(id)||(S[k]|0)<b.p)return;S[k]-=b.p;S.bh=S.bh||{};S.bh[id]=1;svS();try{banner(tt('Đã vào Hành trang: ','Added to bag: ')+tt(b.n,b.en),tt('Mở Hành trang, mặc vào ô Thời trang','Open your bag and wear it in the Fashion slot'))}catch(_){}try{sfx('magic')}catch(_){}rf()})}
+  ask(tt('Mua <b style="color:#ffb0b0">','Buy <b style="color:#ffb0b0">')+tt(b.n,b.en)+'</b> '+tt('giá','for')+' <b style="color:#9fe0ff">'+b.p+' '+cur+'</b>?'+(k==='ng'?'<br><small style="color:#ffb070">'+tt('Không đủ Ngọc Khóa — sẽ trừ Tiên Ngọc.','Not enough Bound Jade — Jade will be used.')+'</small>':''),()=>{if(own(id)||(S[k]|0)<b.p)return;S[k]-=b.p;give(id);svS();try{banner(tt('Đã vào Hành trang: ','Added to bag: ')+tt(b.n,b.en),tt('Mở Hành trang, mặc vào ô Thời trang','Open your bag and wear it in the Fashion slot'))}catch(_){}try{sfx('magic')}catch(_){}rf()})}
  /* Hành trang: thêm ô Thời trang cạnh các ô trang bị + món thời trang đã mua (chưa mặc) ở đầu túi */
  try{const _ri=renderInv;renderInv=function(){const r=_ri.apply(this,arguments);try{deco()}catch(e){console.warn('bh inv',e)}return r}}catch(_){}
  const ic='<span style="font-size:22px;line-height:1">🦊</span>';
