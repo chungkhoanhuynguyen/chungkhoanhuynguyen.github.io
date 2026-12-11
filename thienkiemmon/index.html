@@ -8988,13 +8988,13 @@ try{(function(){
 /* ===== MÃ QUÀ (2/12): bảng Nhập mã trong Thương Thành. Mã chữ (ALPHATEST, CODE1331) lưu dạng băm SHA-256; mã do admin tạo được ký ECDSA P-256 — game chỉ giữ khóa công khai nên không ai tự chế mã được. Mỗi mã 1 lần / nhân vật (SH.codes). Ủng hộ hiện USD ===== */
 try{(function(){
  const EN=()=>window.__LANG==='en',t=(a,b)=>EN()?b:a;
- const PUB={kty:'EC',crv:'P-256',x:'fy9slIqj1MYriME0jM5zUwPxziHprcnMI-ovClaU4k8',y:'Mfk6szHETJPfhrTnmyfa5NpLfpBr47HHpaiyW4rYurI',ext:true};
+ const PUB={kty:'EC',crv:'P-256',x:'fy9slIqj1MYriME0jM5zUwPxziHprcnMI-ovClaU4k8',y:'Mfk6szHETJPfhrTnmyfa5NpLfpBr47HHpaiyW4rYurI',ext:true};/* 11/12: khóa GM mới (trang thienkiemmon/gm.html) — khóa cũ vẫn nhận */const PUB2={kty:'EC',crv:'P-256',x:'pj9XzFH-_6P6yrTCd2roP1UAVgodtSCBkPmLDoUjL-I',y:'CvS4_xUYwGQZqPTfMNhufvRPzqQwf4aGOv3ilsQzrrs',ext:true};
  const NAMED={'0a89234ab3d5bd4ad7c0d84146e9fc8b2c41b8da480ad9006f2a2c771ef44243':{i:'alphatest',g:1000},'b1ff428db59fd06f94c955c15dc7911fbdafa9ab5200ac1fd0c43d28bb28f528':{i:'code1331',j:10000,m:30}};
  const S=()=>window.__SHOP,sv=()=>{try{localStorage.setItem('tkm_shop',JSON.stringify(S()))}catch(e){}};
  const b64u=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')+'==='.slice((s.length+3)%4)),c=>c.charCodeAt(0));
  const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
  async function parse(code){code=code.trim();if(!code)return null;
-  if(code.includes('.')){const [p,sg]=code.split('.');try{const key=await crypto.subtle.importKey('jwk',PUB,{name:'ECDSA',namedCurve:'P-256'},false,['verify']);const ok=await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},key,b64u(sg),new TextEncoder().encode(p));if(!ok)return null;return JSON.parse(new TextDecoder().decode(b64u(p)))}catch(e){return null}}
+  if(code.includes('.')){const [p,sg]=code.split('.');try{let ok=false;for(const J of [PUB,PUB2]){const key=await crypto.subtle.importKey('jwk',J,{name:'ECDSA',namedCurve:'P-256'},false,['verify']);if(await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},key,b64u(sg),new TextEncoder().encode(p))){ok=true;break}}if(!ok)return null;return JSON.parse(new TextDecoder().decode(b64u(p)))}catch(e){return null}}
   const h=hex(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(code.toUpperCase())));/* 6/12 anh Huy: mã thử nghiệm (ALPHATEST, CODE1331) chỉ cho bản web alpha, CrazyGames là bản đã mở chính thức */if(window.__ONCG&&NAMED[h])return {cg:1};return NAMED[h]||null}
  async function redeem(code){const s=S();if(!s)return t('Chưa vào game.','Not in game yet.');const r=await parse(code);if(r&&r.cg)return t('Mã thử nghiệm chỉ dùng ở bản web alpha.','This test code only works on the alpha website version.');if(!r||!r.i)return t('Mã không đúng.','Invalid code.');
   if(r.e&&Date.now()>r.e)return t('Mã đã hết hạn.','Code expired.');s.codes=s.codes||[];if(s.codes.includes(r.i))return t('Nhân vật này đã dùng mã này rồi.','This code was already used on this character.');
@@ -9010,6 +9010,13 @@ try{(function(){
   if(r.m){s.mc=Math.max(s.mc||0,Date.now())+r.m*864e5;s.mcDay='';got.push(t('Thẻ tháng ',' Monthly Card ')+r.m+t(' ngày',' days'))}
   if(r.x){s.x5=Math.max(s.x5||0,Date.now())+r.x*3600e3;got.push(t('Tu vi x5 ','x5 Cultivation ')+r.x+t(' giờ','h'))}
   if(r.s){try{TU.stone+=r.s;saveTU&&saveTU()}catch(e){}got.push(r.s+t(' linh thạch',' Spirit Stones'))}
+  /* 11/12 GM: c đá cường hóa, xp tu vi, lv {r,t} đặt cảnh giới/tầng (cảnh giới 0: t = cấp 1–10), pp điểm tiềm năng thêm, sk 1 = học hết tuyệt kỹ tông */
+  if(r.c){try{TU.cuong=(TU.cuong|0)+r.c}catch(e){}got.push(r.c+t(' đá cường hóa',' Upgrade Stones'))}
+  if(r.xp){try{TU.xp=(TU.xp||0)+r.xp}catch(e){}got.push(r.xp+t(' tu vi',' cultivation'))}
+  if(r.lv){try{const R=Math.max(0,Math.min(REALMS.length-1,r.lv.r|0)),T=Math.max(1,Math.min(10,r.lv.t|0||1));TU.realm=R;if(R){TU.tang=T;TU.lv=10}else TU.lv=T;TU.xp=0;got.push(t('Cảnh giới ','Realm ')+REALMS[R]+(R?t(' tầng ',' stage ')+T:t(' cấp ',' lv ')+T))}catch(e){}}
+  if(r.pp){try{TU.ppB=(TU.ppB|0)+r.pp}catch(e){}got.push(r.pp+t(' điểm tiềm năng',' build points'))}
+  if(r.sk){try{if(TU.tong){skillsUnlocked();TU.learned=TU.learned||[];TONG[TU.tong].s.forEach(x=>{if(!TU.learned.includes(x[1]))TU.learned.push(x[1])});got.push(t('Học hết tuyệt kỹ tông','All sect skills learned'))}else got.push(t('(chưa vào tông nên chưa học được tuyệt kỹ)','(join a sect first for skills)'))}catch(e){}}
+  if(r.lv||r.c||r.sk||r.pp){try{hero.max=heroMax();hero.hp=hero.max;cpBar&&cpBar()}catch(e){}}
   sv();try{saveTL();refreshTL();banner('🎁 '+t('Nhận quà mã','Code redeemed'),got.join(' · '));sfx('magic');chat('🎁 '+t('Mã quà: ','Gift code: ')+got.join(', '),'s')}catch(e){}return '✓ '+got.join(' · ')}
  function box(){let o=document.getElementById('codebox');if(o){o.remove();return}o=document.createElement('div');o.id='codebox';o.style.cssText='position:fixed;left:50%;top:30%;transform:translateX(-50%);z-index:60;width:min(420px,90vw);padding:12px;border-radius:12px;background:linear-gradient(#2a1608,#140a04);border:1px solid #ffcf6a;color:#fff3d0;font:600 13px sans-serif;box-shadow:0 0 20px #000a';
   o.innerHTML='<b style="color:#ffd77a">🎁 '+t('Nhập mã quà','Enter gift code')+'</b>'+((window.tkAcctId&&tkAcctId())?'<div style="font-size:11.5px;margin-top:4px;opacity:.9">'+t('ID tài khoản (gửi NPH khi ủng hộ): ','Account ID (send to the team when supporting): ')+'<b id="accid" data-notr style="color:#9fe0ff;user-select:all">'+tkAcctId()+'</b> <u id="acccp" style="cursor:pointer;color:#ffd77a">'+t('Chép','Copy')+'</u></div>':'<div style="font-size:11.5px;margin-top:4px;opacity:.8">'+t('Đăng nhập để có ID tài khoản (nhận quà nạp).','Log in to get an account ID (for top-up rewards).')+'</div>')+'<input id="codein" autocomplete="off" spellcheck="false" style="display:block;width:100%;box-sizing:border-box;margin:8px 0;min-height:36px;padding:0 8px;border-radius:8px;border:1px solid #6a5230;background:#120a04;color:#fff;font-size:14px" placeholder="'+t('Dán mã vào đây','Paste code here')+'"><div id="codemsg" style="min-height:18px;font-size:12px;color:#9fe0ff"></div><div style="display:flex;gap:6px;margin-top:6px"><button id="codeok" style="flex:1;min-height:36px;border-radius:9px;border:0;font-weight:800;background:linear-gradient(#ffdf80,#c8861a);color:#2a1206">'+t('Nhận quà','Redeem')+'</button><button id="codex" style="min-height:36px;padding:0 14px;border-radius:9px;border:0;background:#3a2a20;color:#ddd">'+t('Đóng','Close')+'</button></div>';
@@ -9195,7 +9202,7 @@ try{(function(){const EN=()=>window.__LANG==='en';
  const REC={kim:['str','agi'],moc:['spi','vit'],thuy:['agi','vit'],hoa:['str','spi'],tho:['bud','vit'],ma:['mag','str'],kc:['bud','vit'],hh:['spi','vit'],qv:['mag','str']};
  const PS=()=>{TU.ps=TU.ps||{};K.forEach(k=>TU.ps[k]=TU.ps[k]||0);return TU.ps};
  const lv=()=>{try{return lvOf(TU.realm,TU.realm?TU.tang:TU.lv)}catch(e){return TU.lv||1}};
- const total=()=>Math.max(0,(lv()-1)*1)/* 5/12: 1 điểm mỗi cấp (trước 3) */,spent=()=>K.reduce((a,k)=>a+PS()[k],0),free=()=>Math.max(0,total()-spent());
+ const total=()=>Math.max(0,(lv()-1)*1)+(TU.ppB|0)/* 5/12: 1 điểm mỗi cấp (trước 3) */,spent=()=>K.reduce((a,k)=>a+PS()[k],0),free=()=>Math.max(0,total()-spent());
  window.__ppFree=free;
  const WK={jian:.88,dao:1,spear:1.12,great:1.22,phien:1.1,bow:1.05,fan:.95};
  const WD={jian:.95,dao:1.03,spear:1.08,great:1.2,phien:1.05,bow:1,fan:1};

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>HKTĐ · Tool GM</title>
+<style>
+body{margin:0;background:#140a04;color:#fff3d0;font:14px/1.45 system-ui,sans-serif}
+main{max-width:640px;margin:auto;padding:14px}
+h1{font-size:19px;color:#ffd77a;margin:6px 0 2px}
+fieldset{border:1px solid #6b4a1e;border-radius:10px;margin:10px 0;padding:8px 10px}
+legend{color:#ffd77a;font-weight:700;padding:0 4px}
+label{display:inline-flex;flex-direction:column;font-size:12px;margin:4px 8px 4px 0;opacity:.95}
+input,select,textarea{background:#24140a;color:#fff3d0;border:1px solid #6b4a1e;border-radius:6px;padding:6px;font:inherit;width:120px}
+textarea{width:100%;box-sizing:border-box;height:70px;font:12px monospace}
+button{background:linear-gradient(#ffcf6a,#c58a2a);color:#2a1608;border:0;border-radius:8px;padding:8px 14px;font-weight:700;margin:4px 6px 4px 0;cursor:pointer}
+button.s{background:#3a2412;color:#ffd77a;border:1px solid #6b4a1e}
+.it{display:flex;flex-wrap:wrap;align-items:flex-end;border-top:1px dashed #4a3016;padding-top:4px}
+small{opacity:.75}#st{color:#9fe0ff}
+#out div{background:#24140a;border-radius:6px;padding:6px;margin:4px 0;word-break:break-all;font:11px monospace}
+</style></head><body><main>
+<h1>⚔ Huyền Kiếm Tiên Đồ · Tool GM</h1>
+<small>Tạo mã quà có chữ ký. Người chơi nhập mã ở nút 🎁 trong game. Khóa bí mật chỉ lưu trong máy này, không gửi đi đâu.</small>
+
+<fieldset><legend>1. Khóa GM</legend>
+<div id="st">Chưa có khóa.</div>
+<button class="s" onclick="kf.click()">Mở file khóa (.json)</button><input type="file" id="kf" accept=".json,application/json" hidden>
+<button class="s" onclick="forget()">Quên khóa trên máy này</button>
+</fieldset>
+
+<fieldset><legend>2. Loại mã</legend>
+<label>Loại<select id="kind"><option value="1">1 lần toàn server</option><option value="0">Sự kiện (mỗi tài khoản 1 lần)</option></select></label>
+<label>ID tài khoản (bỏ trống = ai cũng dùng)<input id="a" style="width:220px"></label>
+<label>Hạn (ngày, 0 = không hạn)<input id="e" type="number" value="0" min="0"></label>
+<label>Số mã<input id="n" type="number" value="1" min="1" max="200"></label>
+</fieldset>
+
+<fieldset><legend>3. Ngọc / tiền</legend>
+<label>◆ Tiên Ngọc<input id="j" type="number" min="0"></label>
+<label>◇ Ngọc Khóa<input id="g" type="number" min="0"></label>
+<label>Linh thạch<input id="s" type="number" min="0"></label>
+<label>Đá cường hóa<input id="c" type="number" min="0"></label>
+<label>Nạp VNĐ (lên VIP)<input id="v" type="number" min="0" step="1000"></label>
+<label>Thẻ tháng (ngày)<input id="m" type="number" min="0"></label>
+<label>Tu vi x5 (giờ)<input id="x" type="number" min="0"></label>
+</fieldset>
+
+<fieldset><legend>4. Đồ</legend>
+<div id="items"></div>
+<button class="s" onclick="addIt()">+ Thêm món</button>
+</fieldset>
+
+<fieldset><legend>5. Skill &amp; nhân vật</legend>
+<label>Học hết tuyệt kỹ tông<select id="sk"><option value="">Không</option><option value="1">Có</option></select></label>
+<label>Đặt cảnh giới<select id="lr"><option value="">Giữ nguyên</option><option value="0">Phàm Nhân</option><option value="1">Luyện Khí</option><option value="2">Trúc Cơ</option><option value="3">Kết Đan</option><option value="4">Nguyên Anh</option><option value="5">Hóa Thần</option></select></label>
+<label>Tầng (Phàm Nhân: cấp) 1–10<input id="lt" type="number" min="1" max="10" value="1"></label>
+<label>Cộng tu vi (xp)<input id="xp" type="number" min="0"></label>
+<label>Điểm tiềm năng thêm<input id="pp" type="number" min="0"></label>
+</fieldset>
+
+<button onclick="gen()">Tạo mã</button> <button class="s" onclick="cpAll()">Chép tất cả</button>
+<div id="sum"></div><div id="out"></div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const SL=[['weapon','Vũ khí'],['robe','Áo'],['pants','Quần'],['boots','Giày'],['belt','Đai'],['neck','Dây chuyền'],['ring','Nhẫn'],['fabao','Pháp bảo']];
+const TI=['Phàm','Lam','Lục','Tím','Hoàng','Xích','Bạch Ngân'];
+let KEY=null;
+const b64u=b=>btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+async function useJwk(j,save){try{KEY=await crypto.subtle.importKey('jwk',j,{name:'ECDSA',namedCurve:'P-256'},false,['sign']);if(save)localStorage.setItem('hktd_gm_key',JSON.stringify(j));$('st').textContent='✓ Đã nạp khóa GM ('+j.x.slice(0,8)+'…)'}catch(e){$('st').textContent='✗ File khóa không đúng'}}
+$('kf').onchange=async e=>{const f=e.target.files[0];if(f)useJwk(JSON.parse(await f.text()),1)};
+function forget(){localStorage.removeItem('hktd_gm_key');KEY=null;$('st').textContent='Đã quên khóa.'}
+try{const j=localStorage.getItem('hktd_gm_key');if(j)useJwk(JSON.parse(j))}catch(e){}
+function addIt(){const d=document.createElement('div');d.className='it';
+ d.innerHTML='<label>Phẩm<select class="t">'+TI.map((n,i)=>'<option value="'+i+'">'+n+'</option>').join('')+'</select></label><label>Vị trí<select class="sl">'+SL.map(x=>'<option value="'+x[0]+'">'+x[1]+'</option>').join('')+'</select></label><label>Sao 1–10<input class="st" type="number" min="1" max="10" value="1" style="width:60px"></label><label>Khóa<select class="b"><option value="1">Khóa</option><option value="0">Không khóa</option></select></label><label>SL<input class="q" type="number" min="1" max="20" value="1" style="width:50px"></label><button class="s" onclick="this.parentNode.remove()">✕</button>';
+ $('items').appendChild(d)}
+const num=id=>Math.max(0,Math.floor(+$(id).value||0));
+function payload(){const p={};['j','g','s','c','v','m','x','xp','pp'].forEach(k=>{const v=num(k);if(v)p[k]=v});
+ if($('sk').value)p.sk=1;if($('lr').value!=='')p.lv={r:+$('lr').value,t:Math.min(10,Math.max(1,num('lt')||1))};
+ const it=[];document.querySelectorAll('.it').forEach(d=>{const o={t:+d.querySelector('.t').value,s:d.querySelector('.sl').value,st:Math.min(10,Math.max(1,+d.querySelector('.st').value||1)),b:+d.querySelector('.b').value};for(let i=0;i<Math.min(20,+d.querySelector('.q').value||1);i++)it.push(o)});if(it.length)p.it=it;
+ const a=$('a').value.trim();if(a)p.a=a;if($('kind').value==='1')p.u=1;const e=num('e');if(e)p.e=Date.now()+e*864e5;return p}
+async function gen(){if(!KEY)return alert('Mở file khóa GM trước.');const base=payload();const keys=Object.keys(base).filter(k=>!['a','u','e'].includes(k));if(!keys.length)return alert('Chưa chọn quà nào.');
+ const n=Math.min(200,num('n')||1),out=[];
+ for(let i=0;i<n;i++){const p=Object.assign({i:'gm'+Date.now().toString(36)+Math.random().toString(36).slice(2,6)},base);const ps=b64u(new TextEncoder().encode(JSON.stringify(p)));const sg=await crypto.subtle.sign({name:'ECDSA',hash:'SHA-256'},KEY,new TextEncoder().encode(ps));out.push(ps+'.'+b64u(sg))}
+ $('out').innerHTML=out.map(c=>'<div>'+c+'</div>').join('');
+ $('sum').innerHTML='<small>'+n+' mã · '+JSON.stringify(base).replace(/</g,'&lt;')+'</small>';window._codes=out}
+function cpAll(){if(window._codes)navigator.clipboard.writeText(window._codes.join('\n')).then(()=>alert('Đã chép '+_codes.length+' mã'))}
+</script></body></html>
