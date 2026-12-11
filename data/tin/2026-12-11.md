@@ -15,9 +15,6 @@
 - **[6] Tin tức thế giới 10-12: Fed tăng lãi suất, Tổng thống Trump chỉ trích gắt; Trực thăng chở Tổng thống Colombia bị tấn công** – Tuổi Trẻ Thế giới · 12/10/2026 5:53:
   Ngoại trưởng Mỹ nói Tổng thống Zelensky “không biết ơn”; Trung Quốc xử tử cựu quan chức Nam Kinh tham nhũng 330 triệu USD.
   https://tuoitre.vn/tin-tuc-the-gioi-10-12-fed-tang-lai-suat-tong-thong-trump-chi-trich-gat-truc-thang-cho-tong-thong-colombia-bi-tan-cong-100261210052959842.htm
-- **[6] Trung Quốc: CIA đang làm suy yếu cạnh tranh công bằng về AI giữa doanh nghiệp Mỹ và Trung Quốc** – Tuổi Trẻ Thế giới · 12/9/2026 10:11:
-  Bắc Kinh cho rằng CIA đang làm suy yếu cạnh tranh công bằng giữa các doanh nghiệp Mỹ và Trung Quốc trên cuộc đua AI.
-  https://tuoitre.vn/trung-quoc-cia-dang-lam-suy-yeu-canh-tranh-cong-bang-ve-ai-giua-doanh-nghiep-my-va-trung-quoc-100261209215509603.htm
 - **[6] Rộ tin CIA tiết lộ bí mật AI cho doanh nghiệp Mỹ, Trung Quốc phản ứng** – Thanh Niên Thế giới · Thu, 10 Dec 26 1
   Trung Quốc bày tỏ quan ngại trước thông tin Cơ quan Tình báo Trung ương Mỹ (CIA) chia sẻ thông tin tình báo mật về hoạt động trí tuệ nhân tạo (AI) của Trung Quốc với các tập đoàn công nghệ Mỹ nhằm duy trì lợi thế cạnh tr
   https://thanhnien.vn/ro-tin-cia-tiet-lo-bi-mat-ai-cho-doanh-nghiep-my-trung-quoc-phan-ung-185261210122504978.htm
@@ -51,6 +48,9 @@
 - **[5] Iran từng suýt nhắm vào tàu chiến Mỹ giữa lúc đàm phán căng thẳng** – Thanh Niên Thế giới · Wed, 09 Dec 26 1
   Chủ tịch Quốc hội Iran Mohammad Bagher Ghalibaf cho biết ông đã ra lệnh cho quân đội nước này tấn công nếu các tàu chiến của Mỹ tiếp tục tiến lên giữa lúc hai bên đang đàm phán ở Pakistan.
   https://thanhnien.vn/iran-tung-suyt-nham-vao-tau-chien-my-giua-luc-dam-phan-cang-thang-185261209100132301.htm
+- **[4] Mỹ lập hạm đội chuyên răn đe hạt nhân** – VnExpress Thế giới · Fri, 11 Dec 2026
+  Hải quân Mỹ thành lập Hạm đội 9, với nhiệm vụ vận hành tàu ngầm hạt nhân chiến lược, máy bay "ngày tận thế" và lực lượng hỗ trợ.
+  https://vnexpress.net/my-lap-ham-doi-chuyen-ran-de-hat-nhan-5154949.html
 - **[4] Ý tưởng đổi tên Bộ Quốc phòng Mỹ thành Bộ Chiến tranh 'chết yểu'** – VnExpress Thế giới · Wed, 09 Dec 2026
   Kế hoạch đổi tên Bộ Quốc phòng thành Bộ Chiến tranh "chết yểu" khi không được quốc hội Mỹ đưa vào phiên bản cuối cùng của dự luật ngân sách quốc phòng.
   https://vnexpress.net/y-tuong-doi-ten-bo-quoc-phong-my-thanh-bo-chien-tranh-chet-yeu-5154064.html
@@ -72,6 +72,6 @@
 - **[4] Ông Rubio: Mỹ không dư tên lửa đánh chặn để gửi Ukraine, chỉ có 2 cách chấm dứt cuộc chiến** – Tuổi Trẻ Thế giới · 12/10/2026 9:41:
   Ngoại trưởng Mỹ Marco Rubio vừa đưa ra những bình luận đáng chú ý về xung đột Nga - Ukraine tại cuộc họp báo cuối năm của ông ở Bộ Ngoại giao Mỹ.
   https://tuoitre.vn/ong-rubio-my-khong-du-ten-lua-danh-chan-de-gui-ukraine-chi-co-2-cach-cham-dut-cuoc-chien-10026121008301697.htm
-- **[4] Lãnh tụ tối cao Mojtaba Khamenei cáo buộc Mỹ, Israel tìm cách chia rẽ người dân Iran** – Tuổi Trẻ Thế giới · 12/9/2026 9:48:0
-  Lãnh tụ tối cao Iran Mojtaba Khamenei cho rằng Mỹ và Israel đang tìm cách gây bất hòa giữa các cộng đồng sắc tộc ở Iran.
-  https://tuoitre.vn/lanh-tu-toi-cao-mojtaba-khamenei-cao-buoc-my-israel-tim-cach-chia-re-nguoi-dan-iran-100261209182150601.htm
+- **[4] Fed tăng lãi suất nhưng chứng khoán Việt Nam có thể khởi sắc trong năm 2027?** – Tuổi Trẻ Kinh doanh · 12/10/2026 12:39
+  Fed tăng lãi suất thêm 0,25 điểm phần trăm lên 4-4,25% như dự báo. Lãi suất năm 2027 dự báo cao hơn kỳ vọng của thị trường. Tuy nhiên, các chuyên gia cho rằng điều này đã được phản ánh vào giá cổ phiếu.
+  https://tuoitre.vn/fed-tang-lai-suat-nhung-chung-khoan-viet-nam-co-the-khoi-sac-trong-nam-2027-10026121011165343.htm
