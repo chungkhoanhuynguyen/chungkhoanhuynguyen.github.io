@@ -1,0 +1,702 @@
+[
+ {
+  "key": "SN1112XANG",
+  "tieu_de": "Xăng vừa quay đầu tăng sau 7 lần giảm: đổ đầy bình cuối năm tốn hơn bao nhiêu???",
+  "hook": [
+   "XĂNG TĂNG LẠI",
+   "SAU 7 LẦN GIẢM"
+  ],
+  "nhan": "GIÁ XĂNG · 10/12/2026",
+  "short_caption": "Từ 15 giờ 10/12/2026 xăng E10 RON95-III tăng 151 đồng lên 18.733 đồng/lít, E5 RON92 tăng 84 đồng lên 17.928 đồng; dầu diesel giảm 982 đồng còn 23.805 đồng. Nguồn: Doanh nghiệp & Hội nhập 10/12/2026, Báo Lâm Đồng 3/12/2026.",
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ CHỌN GÌ?",
+   "loi": "Xăng vừa tăng nhẹ trở lại, anh chị A: vẫn đi lại như cũ, hay B: tính lại chi phí xăng xe dịp cuối năm?",
+   "loi_doc": "Xăng vừa tăng nhẹ trở lại, anh chị A: vẫn đi lại như cũ, hay B: tính lại chi phí xăng xe dịp cuối năm?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ CHỌN GÌ?",
+    "dong": [
+     [
+      "A: NHƯ CŨ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: TÍNH LẠI",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pumpjack_at_the_Kern_River_Oil_Field.webm",
+    "tu": 0,
+    "den": 12
+   }
+  ],
+  "broll_tim": "gas station fuel pump",
+  "canh": [
+   {
+    "chu_to": "XĂNG TĂNG LẠI",
+    "loi": "Anh chị vừa quen cảnh xăng giảm liên tục, giờ đổ đầy bình lại tốn hơn? Xem đến cuối, vì điều thứ hai mới bất ngờ.",
+    "loi_doc": "Anh chị vừa quen cảnh xăng giảm liên tục, giờ đổ đầy bình lại tốn hơn? Xem đến cuối, vì điều thứ hai mới bất ngờ.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "KỲ ĐIỀU HÀNH 10/12/2026",
+     "dong": [
+      [
+       "XĂNG TĂNG LẠI",
+       88,
+       "do"
+      ],
+      [
+       "SAU 7 LẦN GIẢM",
+       64,
+       "trang"
+      ]
+     ],
+     "nguon": "Doanh nghiệp & Hội nhập 10/12/2026"
+    },
+    "tu_khoa": [
+     "điều thứ hai"
+    ],
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "XĂNG TĂNG LẠI",
+      "TỐN HƠN?"
+     ],
+     "lat": "XEM ĐẾN CUỐI",
+     "tu": "điều thứ hai",
+     "phu": "Doanh nghiệp & Hội nhập 10/12/2026"
+    }
+   },
+   {
+    "chu_to": "E10 TĂNG 151 ĐỒNG",
+    "loi": "Từ 15 giờ ngày 10/12/2026, giá xăng vừa được điều chỉnh. Xăng E10 RON95 tăng 151 đồng, lên 18.733 đồng một lít. Xăng E5 RON92 tăng 84 đồng, lên 17.928 đồng một lít.",
+    "loi_doc": "Từ mười lăm giờ ngày mười tháng mười hai năm hai nghìn không trăm hai mươi sáu, giá xăng vừa được điều chỉnh. Xăng E mười RON chín lăm tăng một trăm năm mươi mốt đồng, lên mười tám nghìn bảy trăm ba mươi ba đồng một lít. Xăng E năm RON chín hai tăng tám mươi tư đồng, lên mười bảy nghìn chín trăm hai mươi tám đồng một lít.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "GIÁ MỚI TỪ 15H 10/12 (ĐỒNG/LÍT)",
+     "nguon": "Doanh nghiệp & Hội nhập 10/12/2026",
+     "hang": [
+      [
+       "E5 RON92",
+       17928
+      ],
+      [
+       "E10 RON95",
+       18733
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 21000
+    },
+    "tu_khoa": [
+     "151 đồng",
+     "18.733"
+    ]
+   },
+   {
+    "chu_to": "TỪ ĐỈNH 33.840",
+    "loi": "Nhìn lại cả năm cho dễ hình dung. Ngày 24/3/2026, xăng E10 lên đỉnh 33.840 đồng một lít. Đến ngày 5/11, giá còn 21.150 đồng. Đến 3/12, sau 7 kỳ giảm liên tiếp, chỉ còn 18.582 đồng.",
+    "loi_doc": "Nhìn lại cả năm cho dễ hình dung. Ngày hai mươi tư tháng ba năm hai nghìn không trăm hai mươi sáu, xăng E mười lên đỉnh ba mươi ba nghìn tám trăm bốn mươi đồng một lít. Đến ngày năm tháng mười một, giá còn hai mươi mốt nghìn một trăm năm mươi đồng. Đến ba tháng mười hai, sau bảy kỳ giảm liên tiếp, chỉ còn mười tám nghìn năm trăm tám mươi hai đồng.",
+    "anh": [],
+    "the": {
+     "loai": "duong",
+     "tieu": "XĂNG E10 RON95-III (ĐỒNG/LÍT)",
+     "nguon": "Báo Lâm Đồng 3/12/2026; Doanh nghiệp & Hội nhập 10/12/2026",
+     "diem": [
+      33840,
+      21150,
+      18582,
+      18733
+     ],
+     "nhan": [
+      "24/3",
+      "5/11",
+      "3/12",
+      "10/12"
+     ],
+     "dv": "",
+     "nd": 0,
+     "nhan_so": "GIÁ BÁN LẺ TỐI ĐA"
+    },
+    "tu_khoa": [
+     "33.840",
+     "7 kỳ"
+    ]
+   },
+   {
+    "chu_to": "BÌNH 50 LÍT",
+    "loi": "Với bình 50 lít xăng E10, hôm nay nhà mình trả khoảng 936.650 đồng. Như vậy là nhiều hơn tuần trước khoảng 7.550 đồng, nhưng vẫn nhẹ hơn cuối tháng 3 hơn 755.000 đồng.",
+    "loi_doc": "Với bình năm mươi lít xăng E mười, hôm nay nhà mình trả khoảng chín trăm ba mươi sáu nghìn sáu trăm năm mươi đồng. Như vậy là nhiều hơn tuần trước khoảng bảy nghìn năm trăm năm mươi đồng, nhưng vẫn nhẹ hơn cuối tháng ba hơn bảy trăm năm mươi lăm nghìn đồng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "ĐỔ 50 LÍT E10 (NGHÌN ĐỒNG)",
+     "nguon": "Tính từ giá bán lẻ tối đa – Báo Lâm Đồng 3/12/2026; Doanh nghiệp & Hội nhập 10/12/2026",
+     "hang": [
+      [
+       "24/3",
+       1692
+      ],
+      [
+       "3/12",
+       929.1
+      ],
+      [
+       "10/12",
+       936.65
+      ]
+     ],
+     "noi": [
+      2
+     ],
+     "dv": "",
+     "max": 1900,
+     "nd": 0
+    },
+    "tu_khoa": [
+     "936.650",
+     "7.550"
+    ]
+   },
+   {
+    "chu_to": "NHƯNG KHOAN",
+    "loi": "Nhưng khoan, điều thứ hai mới đáng chú ý. Cùng kỳ này, dầu diesel lại giảm 982 đồng, còn 23.805 đồng một lít. Xăng tăng mà dầu giảm, hai chiều ngược nhau.",
+    "loi_doc": "Nhưng khoan, điều thứ hai mới đáng chú ý. Cùng kỳ này, dầu diesel lại giảm chín trăm tám mươi hai đồng, còn hai mươi ba nghìn tám trăm linh năm đồng một lít. Xăng tăng mà dầu giảm, hai chiều ngược nhau.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "DẦU DIESEL 0,05S · 10/12",
+     "dong": [
+      [
+       "GIẢM 982 ĐỒNG",
+       90,
+       "vang"
+      ],
+      [
+       "CÒN 23.805 Đ/LÍT",
+       70,
+       "trang"
+      ]
+     ],
+     "nguon": "Doanh nghiệp & Hội nhập 10/12/2026"
+    },
+    "tu_khoa": [
+     "Nhưng khoan",
+     "982"
+    ],
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "KỲ 10/12 · ĐỒNG/LÍT",
+     "a": [
+      "E10 TĂNG",
+      151
+     ],
+     "b": [
+      "DIESEL GIẢM",
+      982
+     ],
+     "dv": "",
+     "tu_b": "982",
+     "max": 1100,
+     "nguon": "Doanh nghiệp & Hội nhập 10/12/2026"
+    }
+   },
+   {
+    "chu_to": "GIÁ THẾ GIỚI",
+    "loi": "Lý do nằm ở giá thế giới. Kỳ từ 3 đến 10/12, xăng RON92 bình quân 96,502 USD một thùng, tăng 4,20%. Diesel bình quân 131,818 USD một thùng, giảm 4,41%.",
+    "loi_doc": "Lý do nằm ở giá thế giới. Kỳ từ ba đến mười tháng mười hai, xăng RON chín hai bình quân khoảng chín mươi sáu phẩy năm đô một thùng, tăng khoảng bốn phẩy hai phần trăm. Diesel bình quân khoảng một trăm ba mươi mốt phẩy tám đô một thùng, giảm khoảng bốn phẩy bốn phần trăm.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "BÌNH QUÂN THẾ GIỚI 3–10/12 (USD/THÙNG)",
+     "nguon": "Doanh nghiệp & Hội nhập 10/12/2026",
+     "hang": [
+      [
+       "RON92 +4,20%",
+       96.502
+      ],
+      [
+       "DIESEL −4,41%",
+       131.818
+      ]
+     ],
+     "noi": [
+      0
+     ],
+     "dv": "",
+     "max": 150,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "4,20%",
+     "4,41%"
+    ]
+   },
+   {
+    "chu_to": "DIESEL VẪN ĐẮT",
+    "loi": "Mặt chưa vui là diesel vẫn đắt hơn xăng E5 gần 5.900 đồng một lít. Ai chạy xe tải, xe khách bằng dầu vẫn chịu chi phí nhiên liệu cao hơn người đi xe máy.",
+    "loi_doc": "Mặt chưa vui là diesel vẫn đắt hơn xăng E năm gần năm nghìn chín trăm đồng một lít. Ai chạy xe tải, xe khách bằng dầu vẫn chịu chi phí nhiên liệu cao hơn người đi xe máy.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "GIÁ TỪ 15H 10/12 (ĐỒNG/LÍT)",
+     "nguon": "Doanh nghiệp & Hội nhập 10/12/2026",
+     "hang": [
+      [
+       "E5 RON92",
+       17928
+      ],
+      [
+       "DIESEL",
+       23805
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 26000
+    },
+    "tu_khoa": [
+     "5.900"
+    ]
+   },
+   {
+    "chu_to": "SO VỚI HÀNG XÓM",
+    "loi": "Còn so với nước láng giềng, bài báo nêu giá xăng ở Campuchia 24.206 đồng, Trung Quốc 32.612 đồng, Lào 43.344 đồng một lít. Kỳ này quỹ bình ổn không trích lập, không chi sử dụng, nên giá trong nước đi sát giá thế giới.",
+    "loi_doc": "Còn so với nước láng giềng, bài báo nêu giá xăng ở Campuchia hai mươi tư nghìn hai trăm linh sáu đồng, Trung Quốc ba mươi hai nghìn sáu trăm mười hai đồng, Lào bốn mươi ba nghìn ba trăm bốn mươi bốn đồng một lít. Kỳ này quỹ bình ổn không trích lập, không chi sử dụng, nên giá trong nước đi sát giá thế giới.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "GIÁ XĂNG KHU VỰC (ĐỒNG/LÍT)",
+     "nguon": "Doanh nghiệp & Hội nhập 10/12/2026",
+     "hang": [
+      [
+       "VIỆT NAM",
+       18733
+      ],
+      [
+       "CAMPUCHIA",
+       24206
+      ],
+      [
+       "TRUNG QUỐC",
+       32612
+      ],
+      [
+       "LÀO",
+       43344
+      ]
+     ],
+     "noi": [
+      0
+     ],
+     "dv": "",
+     "max": 48000
+    },
+    "tu_khoa": [
+     "quỹ bình ổn"
+    ]
+   }
+  ],
+  "tags": [],
+  "toc": 1.05,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "kieu": "dieu_tra",
+  "theo_doi_som": true
+ },
+ {
+  "key": "SN1112VANG",
+  "tieu_de": "Mỹ tăng lãi suất mà vàng lại bật tăng: cầm vàng miếng lúc này đang ở thế nào???",
+  "hook": [
+   "FED TĂNG LÃI",
+   "VÀNG LẠI TĂNG?"
+  ],
+  "nhan": "ĐỌC BẢNG GIÁ · 10/12/2026",
+  "short_caption": "Fed tăng lãi suất thêm 0,25 điểm phần trăm lên 4–4,25%, vàng thế giới lại tăng 2,08% lên 3.832 USD/ounce ngày 10/12/2026; vàng miếng SJC đứng ở 132,5–136,5 triệu đồng/lượng, cao hơn thế giới khoảng 16,4 triệu. Nguồn: Báo Lào Cai, Người Đưa Tin 10/12/2026.",
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ CHỌN GÌ?",
+   "loi": "Mỹ tăng lãi mà vàng vẫn lên, anh chị A: tiếp tục giữ vàng miếng, hay B: đợi chênh lệch với thế giới thu hẹp rồi mới tính?",
+   "loi_doc": "Mỹ tăng lãi mà vàng vẫn lên, anh chị A: tiếp tục giữ vàng miếng, hay B: đợi chênh lệch với thế giới thu hẹp rồi mới tính?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ CHỌN GÌ?",
+    "dong": [
+     [
+      "A: GIỮ VÀNG",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: ĐỢI THÊM",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_crystallization_phenomenon_when_liquid_gold_solidifies_is_full_of_dendrites..webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wolframbarren_erkennen_-_how_to_detect_tungsten_filled_gold_bars.ogv",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "gold bullion bars",
+  "canh": [
+   {
+    "chu_to": "FED TĂNG LÃI",
+    "loi": "Anh chị đang cầm vàng miếng, nghe tin Mỹ tăng lãi suất là lo vàng sắp giảm? Xem đến cuối, vì điều thứ hai mới bất ngờ.",
+    "loi_doc": "Anh chị đang cầm vàng miếng, nghe tin Mỹ tăng lãi suất là lo vàng sắp giảm? Xem đến cuối, vì điều thứ hai mới bất ngờ.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "FED · 10/12/2026",
+     "dong": [
+      [
+       "TĂNG LÃI SUẤT",
+       88,
+       "do"
+      ],
+      [
+       "VÀNG THÌ SAO?",
+       70,
+       "vang"
+      ]
+     ],
+     "nguon": "Báo Lào Cai 10/12/2026"
+    },
+    "tu_khoa": [
+     "điều thứ hai"
+    ],
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "FED TĂNG LÃI",
+      "VÀNG GIẢM?"
+     ],
+     "lat": "XEM ĐẾN CUỐI",
+     "tu": "điều thứ hai",
+     "phu": "Báo Lào Cai 10/12/2026"
+    }
+   },
+   {
+    "chu_to": "LÊN 4–4,25%",
+    "loi": "Theo tin sáng 10/12, Fed vừa tăng lãi suất thêm 25 điểm cơ bản, lên khoảng 4 đến 4,25% một năm. Thông thường, lãi suất Mỹ tăng thì vàng chịu sức ép, vì cầm vàng không sinh ra tiền lãi.",
+    "loi_doc": "Theo tin sáng mười tháng mười hai, Fed vừa tăng lãi suất thêm hai mươi lăm điểm cơ bản, lên khoảng bốn đến bốn phẩy hai lăm phần trăm mỗi năm. Thông thường, lãi suất Mỹ tăng thì vàng chịu sức ép, vì cầm vàng không sinh ra tiền lãi.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "LÃI SUẤT ĐIỀU HÀNH CỦA FED",
+     "dong": [
+      [
+       "4 – 4,25%",
+       110,
+       "vang"
+      ],
+      [
+       "+25 ĐIỂM CƠ BẢN",
+       60,
+       "do"
+      ]
+     ],
+     "nguon": "Báo Lào Cai 10/12/2026"
+    },
+    "tu_khoa": [
+     "25 điểm cơ bản",
+     "4,25%"
+    ]
+   },
+   {
+    "chu_to": "SJC ĐI XUỐNG",
+    "loi": "Trong nước, mấy ngày trước đó vàng miếng đã đi xuống. Giá bán SJC ngày 6 và 7/12 là 138 triệu mỗi lượng. Ngày 8/12 còn 137 triệu, ngày 9/12 còn 136,5 triệu.",
+    "loi_doc": "Trong nước, mấy ngày trước đó vàng miếng đã đi xuống. Giá bán SJC ngày sáu và bảy tháng mười hai là một trăm ba mươi tám triệu mỗi lượng. Ngày tám tháng mười hai còn một trăm ba mươi bảy triệu, ngày chín tháng mười hai còn một trăm ba mươi sáu phẩy năm triệu.",
+    "anh": [],
+    "the": {
+     "loai": "duong",
+     "tieu": "GIÁ BÁN VÀNG MIẾNG SJC (TRIỆU/LƯỢNG)",
+     "nguon": "Báo Lào Cai 10/12/2026",
+     "diem": [
+      138,
+      138,
+      137,
+      136.5
+     ],
+     "nhan": [
+      "6/12",
+      "7/12",
+      "8/12",
+      "9/12"
+     ],
+     "dv": "",
+     "nd": 1,
+     "nhan_so": "GIÁ BÁN RA"
+    },
+    "tu_khoa": [
+     "138",
+     "136,5"
+    ]
+   },
+   {
+    "chu_to": "NHƯNG KHOAN",
+    "loi": "Nhưng khoan, vàng thế giới lại làm ngược. Ngày 9/12 vàng ở 3.754 USD một ounce. Sau quyết định của Fed, có lúc lên 3.854 USD, rồi đứng ở 3.832 USD, tăng 2,08%, cao nhất khoảng ba tuần.",
+    "loi_doc": "Nhưng khoan, vàng thế giới lại làm ngược. Ngày chín tháng mười hai vàng ở ba nghìn bảy trăm năm mươi tư đô một ounce. Sau quyết định của Fed, có lúc lên ba nghìn tám trăm năm mươi tư đô, rồi đứng ở ba nghìn tám trăm ba mươi hai đô, tăng khoảng hai phẩy một phần trăm, cao nhất khoảng ba tuần.",
+    "anh": [],
+    "the": {
+     "loai": "duong",
+     "tieu": "VÀNG THẾ GIỚI (USD/OUNCE)",
+     "nguon": "Báo Lào Cai 10/12/2026",
+     "diem": [
+      3795,
+      3754,
+      3854,
+      3832
+     ],
+     "nhan": [
+      "6–7/12",
+      "9/12",
+      "ĐỈNH 10/12",
+      "10/12"
+     ],
+     "dv": "",
+     "nd": 0,
+     "nhan_so": "TĂNG 2,08% SAU QUYẾT ĐỊNH FED"
+    },
+    "tu_khoa": [
+     "Nhưng khoan",
+     "2,08%"
+    ]
+   },
+   {
+    "chu_to": "VÌ SAO TĂNG?",
+    "loi": "Bài báo giải thích, phát biểu của Chủ tịch Fed Kevin Warsh được đánh giá ít cứng rắn hơn dự kiến. Lợi suất trái phiếu Mỹ kỳ hạn 10 năm giảm xuống thấp nhất hơn một tuần, nên giữ vàng đỡ thiệt hơn.",
+    "loi_doc": "Bài báo giải thích, phát biểu của Chủ tịch Fed Kevin Warsh được đánh giá ít cứng rắn hơn dự kiến. Lợi suất trái phiếu Mỹ kỳ hạn mười năm giảm xuống thấp nhất hơn một tuần, nên giữ vàng đỡ thiệt hơn.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÌ SAO VÀNG TĂNG?",
+     "dong": [
+      [
+       "FED ÍT CỨNG RẮN",
+       70,
+       "vang"
+      ],
+      [
+       "LỢI SUẤT MỸ GIẢM",
+       70,
+       "trang"
+      ]
+     ],
+     "nguon": "Báo Lào Cai 10/12/2026"
+    },
+    "tu_khoa": [
+     "Kevin Warsh",
+     "lợi suất"
+    ]
+   },
+   {
+    "chu_to": "SJC ĐỨNG YÊN",
+    "loi": "Điều thứ hai mới bất ngờ. Vàng thế giới tăng hơn 2%, nhưng sáng 10/12 vàng miếng SJC vẫn đứng yên, mua vào 132,5 triệu, bán ra 136,5 triệu mỗi lượng.",
+    "loi_doc": "Điều thứ hai mới bất ngờ. Vàng thế giới tăng hơn hai phần trăm, nhưng sáng mười tháng mười hai vàng miếng SJC vẫn đứng yên, mua vào một trăm ba mươi hai phẩy năm triệu, bán ra một trăm ba mươi sáu phẩy năm triệu mỗi lượng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "VÀNG MIẾNG SJC SÁNG 10/12 (TRIỆU/LƯỢNG)",
+     "nguon": "Người Đưa Tin 10/12/2026",
+     "hang": [
+      [
+       "MUA VÀO",
+       132.5
+      ],
+      [
+       "BÁN RA",
+       136.5
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 145
+    },
+    "tu_khoa": [
+     "đứng yên",
+     "136,5"
+    ],
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "VÀNG MIẾNG SJC · TRIỆU/LƯỢNG",
+     "a": [
+      "TIỆM MUA LẠI",
+      132.5
+     ],
+     "b": [
+      "TIỆM BÁN RA",
+      136.5
+     ],
+     "dv": "",
+     "tu_b": "136,5",
+     "max": 145,
+     "nguon": "Người Đưa Tin 10/12/2026"
+    }
+   },
+   {
+    "chu_to": "CAO HƠN 16,4 TRIỆU",
+    "loi": "Quy đổi theo tỷ giá 26.140 đồng một đô, vàng thế giới chỉ khoảng 120,1 triệu mỗi lượng, chưa gồm thuế phí. Như vậy vàng miếng trong nước đang cao hơn khoảng 16,4 triệu mỗi lượng.",
+    "loi_doc": "Quy đổi theo tỷ giá hai mươi sáu nghìn một trăm bốn mươi đồng một đô, vàng thế giới chỉ khoảng một trăm hai mươi phẩy một triệu mỗi lượng, chưa gồm thuế phí. Như vậy vàng miếng trong nước đang cao hơn khoảng mười sáu phẩy bốn triệu mỗi lượng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "CÙNG 1 LƯỢNG VÀNG (TRIỆU ĐỒNG)",
+     "nguon": "Người Đưa Tin 10/12/2026",
+     "hang": [
+      [
+       "THẾ GIỚI QUY ĐỔI",
+       120.1
+      ],
+      [
+       "SJC BÁN RA",
+       136.5
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 145
+    },
+    "tu_khoa": [
+     "16,4 triệu"
+    ]
+   },
+   {
+    "chu_to": "MẤT 4 TRIỆU",
+    "loi": "Mặt rủi ro cần nói thẳng. Mua một lượng rồi bán ngay, nhà mình mất 4 triệu vì chênh hai chiều giá. Còn khoản cao hơn thế giới 16,4 triệu, nếu thu hẹp lại, người mua giá cao sẽ chịu thiệt trước.",
+    "loi_doc": "Mặt rủi ro cần nói thẳng. Mua một lượng rồi bán ngay, nhà mình mất bốn triệu vì chênh hai chiều giá. Còn khoản cao hơn thế giới mười sáu phẩy bốn triệu, nếu thu hẹp lại, người mua giá cao sẽ chịu thiệt trước.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "MUA 1 LƯỢNG RỒI BÁN NGAY",
+     "dong": [
+      [
+       "MẤT 4 TRIỆU",
+       110,
+       "do"
+      ],
+      [
+       "CHÊNH MUA – BÁN",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Tính từ giá SJC sáng 10/12/2026 – Người Đưa Tin 10/12/2026"
+    },
+    "tu_khoa": [
+     "4 triệu",
+     "16,4 triệu"
+    ]
+   }
+  ],
+  "tags": [],
+  "toc": 1.05,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "kieu": "dieu_tra",
+  "theo_doi_som": true
+ }
+]
