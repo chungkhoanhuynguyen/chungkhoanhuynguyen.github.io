@@ -660,7 +660,7 @@ async function buildAvatar(){const my=++building;const ids=[...new Set([LOOK.bod
  faceBS=M[LOOK.face].userData.bs;
  partMats={HAIR:[],EYE:[],SKIN:[],CLOTH:[]};const seen=new Set();root.traverse(o=>{if(o.isMesh&&o.visible){(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>{if(m.userData.role&&!seen.has(m)){seen.add(m);partMats[m.userData.role].push(m)}})}});
  added.forEach(o=>(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>{if(m.userData.role&&!seen.has(m)){seen.add(m);partMats[m.userData.role].push(m)}}));
- if(vrmRoot!==root){root.scale.setScalar(1);root.position.set(0,0,0);root.updateMatrixWorld(true);const bb=new T.Box3().setFromObject(root),h=bb.max.y-bb.min.y;vrmBase=1.85/h;root.userData.base=vrmBase;root.userData.minY=bb.min.y;
+ if(vrmRoot!==root){root.scale.setScalar(1);root.position.set(0,0,0);root.updateMatrixWorld(true);/* 11/12: không tính mặt/tóc ghép từ mẫu khác (added) — mẫu Thiên Long đơn vị cm làm nhân vật teo 1/100 */const bb=new T.Box3();root.traverse(o=>{if(o.isMesh&&!added.includes(o)&&o.geometry){if(!o.geometry.boundingBox)o.geometry.computeBoundingBox();bb.union(o.geometry.boundingBox.clone().applyMatrix4(o.matrixWorld))}});if(bb.isEmpty())bb.setFromObject(root);const h=bb.max.y-bb.min.y;vrmBase=1.85/h;root.userData.base=vrmBase;root.userData.minY=bb.min.y;
   hero.c.b.children.forEach(ch=>{if(ch!==root)ch.visible=false});hero.c.b.add(root);vrmRoot=root}
  vrmBase=root.userData.base;vrmReady=true;equipWeapon(LOOK.weapon,true);applyLook()}
 const qd=new T.Quaternion(),eu=new T.Euler();
@@ -10957,8 +10957,8 @@ try{(function(){if(/nocrfx/.test(location.search))return;
   const U={c:{value:new T.Color('#ffd36b')},t:{value:0},a:{value:.55}};
   const rm=new T.Mesh(new T.PlaneGeometry(4.4,4.4),new T.MeshBasicMaterial({map:rune,color:U.c.value,transparent:true,opacity:.5,blending:T.AdditiveBlending,depthWrite:false,fog:false}));rm.rotation.x=-Math.PI/2;rm.position.y=.02;ST.add(rm);
   /* cột sáng màu tông (dịu, không trắng chói) */
-  const pm=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,side:T.DoubleSide,fog:false,uniforms:U,vertexShader:'varying vec2 v;void main(){v=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'uniform vec3 c;uniform float t,a;varying vec2 v;void main(){float f=(1.-v.y)*(.55+.45*sin(v.y*18.-t*4.+v.x*31.4));gl_FragColor=vec4(c*.8,f*a*.6);}'});
-  const pil=new T.Mesh(new T.CylinderGeometry(1.1,1.5,6,32,1,true),pm);pil.position.y=3;ST.add(pil);
+  const pm=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,side:T.DoubleSide,fog:false,uniforms:U,vertexShader:'varying vec2 v;void main(){v=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'uniform vec3 c;uniform float t,a;varying vec2 v;void main(){float f=(1.-v.y)*(.55+.45*sin(v.y*18.-t*4.+v.x*31.4));gl_FragColor=vec4(c*.7,f*a*.22);}'});
+  const pil=new T.Mesh(new T.CylinderGeometry(.8,1.1,5,32,1,true),pm);pil.position.y=2.5;ST.add(pil);
   let fl=0;window.__crGlow=(col)=>{U.c.value.set(col);fl=1};
   const tick=()=>{requestAnimationFrame(tick);if(!ST.visible&&!(typeof creating!=='undefined'&&creating))return;U.t.value=performance.now()/1000;rm.rotation.z+=.004;fl=Math.max(0,fl-.008);U.a.value=.35+fl*.9;rm.material.opacity=.35+fl*.5;pil.scale.set(1+fl*.25,1,1+fl*.25)};tick()}
  /* chọn tông: cầm thần binh phẩm cao nhất của tông + cột sáng màu hệ */
