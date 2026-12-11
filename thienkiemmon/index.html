@@ -11082,6 +11082,7 @@ try{(function(){if(/noaotl/.test(location.search))return;
  const R=(a,b,pre)=>{const o=[];for(let i=a;i<=b;i++)o.push(pre+String(i).padStart(2,'0')+'001');return o};
  const P={nu:[R(1,6,'b'),R(7,12,'b'),R(1,6,'p'),R(7,12,'p').concat(['p07501']),R(1,6,'t'),R(7,12,'t').concat(['t08501']),['s01','s11','s12','s21','s24','s25','s26','s27','s28']],
   nam:[R(1,6,'b'),R(7,12,'b'),R(1,6,'p'),R(7,12,'p').concat(['p07501']),R(1,6,'t'),R(7,12,'t').concat(['t08501']),['s01','s02','t10001','t11001','t12001']]};
+ /* 12/12 anh Huy: "đồ NghienTLBB đẹp hơn đồ cũ, bổ sung vào item" → 438 bộ thời trang trải đều phẩm 1-6 */if(!/nottn/.test(location.search))for(const g of ['nam','nu']){const n=g==='nam'?218:220;for(let i=1;i<=n;i++)P[g][1+(i-1)%6].push('n'+String(i).padStart(3,'0'))}
  const NM={nu:{s01:'Tiên Lữ Kỳ Duyên',s11:'Cung Trang',s12:'Xạ Điêu',s21:'Bạch Ma Chiến Giáp',s24:'Huyết Sắc Chiến Giáp',s25:'Thiết Giáp',s26:'A Châu',s27:'Vũ Yên',s28:'Hoàng Kim Giáp'},nam:{s01:'Kiều Phong',s02:'Tiên Lữ Kỳ Duyên'}};
  for(const g in NM)for(const c in NM[g]){const id='tl_'+g+'_'+c;MODELS[id]=NM[g][c];MG[id]=g}
  const hs=s=>{let h=0;for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))|0;return Math.abs(h)};
