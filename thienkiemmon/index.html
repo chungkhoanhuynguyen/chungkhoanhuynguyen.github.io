@@ -11040,7 +11040,9 @@ try{(function(){if(/nobh/.test(location.search))return;
 })()}catch(e){console.warn('skin bien hinh',e)}
 /* ===== LUẬN KIẾM GIỮA THÀNH (11/12, anh Huy: "map võ đài giật quá … cho chạy ra giữa sân trong thành để solo là được"): không dịch chuyển lên Thiên Cung Võ Đài nữa; trận 1v1 diễn ra ngay giữa đường lớn trước Luận Kiếm Sứ, vòng giới hạn giữ nguyên. ?lkcu = bản cũ ===== */
 try{(function(){if(/lkcu/.test(location.search))return;const AR=window.__lkArena;if(!AR)return;const A=AR.A,P=window.__lkNPC||[-9,24];
- A.x=P[0]*.45;A.z=P[1]*.45;try{if(window.__Hground){H=window.__Hground;A.y=H(A.x,A.z)}}catch(_){}
+ const put=()=>{const N=window.__lkNPC||P,d=Math.hypot(N[0],N[1])||1;A.x=N[0]-N[0]/d*9;A.z=N[1]-N[1]/d*9;try{A.y=H(A.x,A.z)}catch(_){}};try{if(window.__Hground)H=window.__Hground}catch(_){}put();
+ /* đặt vòng đấu 9 m trước mặt Luận Kiếm Sứ (giữa đường lớn) ngay lúc vào trận */
+ const tv=window.__tpVeil;if(tv)window.__tpVeil=function(title){try{if(/Luận Kiếm Đài|Duel Arena/.test(String(title)))put()}catch(_){}return tv.apply(this,arguments)};
  AR.show=function(){};
 })()}catch(e){console.warn('luan kiem giua thanh',e)}
 window.__wp={renderer,T,WEAPONS,fabaoModel,TIERS,FBE,RT,VB:()=>VB,hero:()=>hero,TD:{tdKiem,tdXuan,tdBang,tdAn,swordRain,phoenix,tornado,maVortex,dQi:()=>dragonE('qi'),dTh:()=>dragonE('thunder'),dFi:()=>dragonE('fire'),dBl:()=>dragonE('blood'),vortex:()=>{const T0=performance.now();maVortex();return performance.now()-T0},ice:()=>{const t=TU.tong,r=TU.realm,l=TU.learned;TU.tong='thuy';TU.realm=4;TU.learned=['Huyền Băng Trảm','Băng Phong Vạn Lý'];hero.mp=100;P.cds[1]=0;try{_useSkill(1+'')}finally{TU.tong=t;TU.realm=r;TU.learned=l}}},TU:()=>TU};setTimeout(()=>{if(typeof TKACCT!=='undefined')TKACCT.boot()},0);
