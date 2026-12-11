@@ -11105,14 +11105,15 @@ try{(function(){if(/notlthu/.test(location.search))return;const X=window.__petSP
  /* id, tên, tên Anh, màu, cỡ, giá Ngọc Khóa, phẩm khi mua */
  const PETS=[['soi','Ngân Lang','Silver Wolf',0xc8d4e8,1.15,300,1],['ho','Mãnh Hổ','Fierce Tiger',0xf0a040,1.2,300,1],['bao','Liệp Báo','Hunting Leopard',0xe0c060,1.15,300,1],['bc','Độc Hạt','Venom Scorpion',0x8a5030,1.0,300,1],['cs','Ngạc Ngư','Crocodile',0x5a7a40,1.25,300,1],['chuot','Đường Trang Thử','Tang Robe Mouse',0xe06060,.75,300,1],
   ['dh','Đương Hỗ','Danghu Bird',0x7fd8ff,1.2,600,2],['kt','Khổng Tước','Peacock',0x4ad6c8,1.5,600,2],['bh','Bạch Hồ','White Fox',0xf4f4f8,1.1,600,2],['tdd','Tỉ Dực Điểu','Twin-Wing Bird',0xff9ab8,1.3,600,2],['htn','Hỏa Toan Nghê','Fire Lion',0xff6a2a,1.2,600,2],['ac','Anh Chiêu','Yingzhao',0xffd36b,1.35,600,2],
-  ['kl','Kỳ Lân','Qilin',0xffc84a,1.45,1200,3],['ck','Cùng Kỳ','Qiongqi',0x9a7aff,1.45,1200,3],['nt','Niên Thú','Nian Beast',0xff4a4a,1.6,1200,3]];
+  ['kl','Kỳ Lân','Qilin',0xffc84a,1.45,1200,3],['ck','Cùng Kỳ','Qiongqi',0x9a7aff,1.45,1200,3],['nt','Niên Thú','Nian Beast',0xff4a4a,1.6,1200,3],
+  /* 12/12 anh Huy: thú cưỡi đẹp chuyển sang làm linh thú */['m_hpm','Hoàng Phiêu Mã','Golden Steed',0xe0b060,1.5,800,2],['m_lv','Bạch Lang Vương','White Wolf King',0xe8f0ff,1.4,800,2],['m_bdh','Bạch Ngạch Hổ','White-Brow Tiger',0xf4f4f8,1.5,800,2],['m_su','Bạch Sư','White Lion',0xf0e0c0,1.5,1000,3],['m_hq','Huyền Quy','Black Tortoise',0x5a8a6a,1.5,1000,3],['m_lng','Lục Ngô','Luwu',0xff7a3a,1.6,1200,3],['m_tml1','Tầm Mộng Long','Dream Dragon',0xbfe8ff,1.8,1500,3],['m_tml2','Tầm Mộng Long · Dị Sắc','Dream Dragon · Rare',0xd6a3ff,1.8,1500,3]];
  const MOUNTS=[['hpm','Hoàng Phiêu Mã','Golden Steed',400,1.8,1],['lv','Bạch Lang Vương','White Wolf King',600,1.9,1.5],['bdh','Bạch Ngạch Hổ','White-Brow Tiger',600,1.9,1.3],['su','Bạch Sư','White Lion',800,2.0,1],['hq','Huyền Quy','Black Tortoise',800,1.8,1],['lng','Lục Ngô','Luwu',1200,2.1,1],['tml1','Tầm Mộng Long','Dream Dragon',1500,2.2,1],['tml2','Tầm Mộng Long · Dị Sắc','Dream Dragon · Rare',1500,2.2,1]];
  /* 12/12 anh Huy: "đừng cho thú cưỡi vào nữa, không làm được chuyển động" → tắt hẳn thú cưỡi (bật lại để thử: ?ride) */if(!/[?&]ride/.test(location.search))MOUNTS.length=0;
  const WINGS=[['thien','Thiên Sứ Bạch Vũ','Angel Feather Wings',500],['phuong','Hỏa Phượng Dực','Fire Phoenix Wings',800],['bang','Băng Tinh Dực','Ice Crystal Wings',800],['ma','U Minh Ma Dực','Netherworld Demon Wings',1200]];
  PETS.forEach(([id,n,en,c,fl])=>{const k='tl_'+id;X.SP[k]=[n,c,c];X.FB[k]=k;X.FL[k]=fl*1.3;BFX[k]={len:2,walk:'跑步',idle:'站立'}});
  const GL=new T.GLTFLoader(),PS={};
  const src=f=>PS[f]||(PS[f]=new Promise(r=>gzLoad(GL,'tlthu/'+f+'.glb',g=>{try{const o=g.scene;o.animations=g.animations;o.updateMatrixWorld(true);const bb=new T.Box3().setFromObject(o),sz=bb.getSize(new T.Vector3());o.userData.len=Math.max(sz.x,sz.y,sz.z);o.userData.y0=bb.min.y;o.userData.bb=bb;o.traverse(m=>{if(m.isMesh){m.castShadow=false;m.frustumCulled=false}});r(o)}catch(e){console.warn('tlthu',e);r(null)}},undefined,()=>r(null))));
- window.__tlPetSrc=k=>src('p_'+k.slice(3));
+ window.__tlPetSrc=k=>src(/^tl_m_/.test(k)?k.slice(3):'p_'+k.slice(3));
  /* ---------- sở hữu ---------- */
  const DM=()=>TU.tlm||(TU.tlm={L:[],a:''}),DW=()=>TU.tlw||(TU.tlw={L:[],a:''});
  const P2=()=>window.__pet2&&window.__pet2.D();
