@@ -24,3 +24,6 @@ Bổ sung 11/12: thần binh (wmodel/*.glb), tải từ Sketchfab, giấy phép 
 - "Dragon Fang Sword" — MMKH — https://sketchfab.com/3d-models/dragon-fang-sword-eb951f43b42c485daefe63c0008b76d3
 - "ARTIFACTS - Moon's Tear" — Portal.Studio — https://sketchfab.com/3d-models/artifacts-moon-s-tear-a99b51cf513d4d4ba5b02567f6dede2b
 - "Obsidian Sword" — Fabian Espinosa — https://sketchfab.com/3d-models/obsidian-sword-18f882ae991f4360b4d499c8a38bcea0
+- "Khakkhara" by Dark_Matrix (Nothing Works Studio) — https://sketchfab.com/3d-models/khakkhara-1736ee862f5541199eec0123fc036976 — CC BY 4.0 (wmodel/q_khak.glb)
+- "Raven Scythe" by Mighty.Pinecone — https://sketchfab.com/3d-models/raven-scythe-35ab76c41cab4dee92c8d93f54dbf80a — CC BY 4.0 (wmodel/q_raven.glb)
+- "FREE - Desolate Devil Scythe (GameReady)" by nodgerty — https://sketchfab.com/3d-models/free-desolate-devil-scythe-gameready-476cab8e624a4875a8d722b8578ffc93 — CC BY 4.0 (wmodel/q_devil.glb)

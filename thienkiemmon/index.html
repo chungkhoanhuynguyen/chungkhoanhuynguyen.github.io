@@ -10841,7 +10841,7 @@ try{(function(){if(/[?&]nowmodel\b/.test(location.search)||typeof WEAPONS==='und
   const cz=a,cx=b,cy=new T.Vector3().crossVectors(cz,cx);const R=new T.Matrix4().makeBasis(cx,cy,cz).invert();
   const g=new T.Group();root.position.sub(hand);const p0=new T.Group();p0.add(root);p0.applyMatrix4(R);const s0=new T.Group();s0.scale.setScalar(s);s0.add(p0);g.add(s0);
   g.traverse(o=>{if(o.isMesh){o.castShadow=true;o.geometry.userData.keep=1;const M=o.material;if(M&&M.isMeshStandardMaterial){M.envMapIntensity=1;M.metalness=Math.min(M.metalness,.45);M.roughness=Math.max(M.roughness,.35);if(M.map)M.emissiveMap=M.emissiveMap||null}}});return g}
- function load(k){if(ST[k])return;ST[k]=1;new T.GLTFLoader().load('wmodel/'+CF[k].f,gl=>{try{RDY[k]=prep(k,gl.scene);const w=(typeof INV!=='undefined'&&INV.eq&&INV.eq.weapon);if(w&&KIND[w.kind]&&KIND[w.kind].includes(k)&&(w.tier|0)>=4)equipWeapon(w.kind,true)}catch(e){console.warn('wmodel',k,e)}},null,e=>console.warn('wmodel tải',k,e))}
+ function load(k){if(ST[k])return;ST[k]=1;new T.GLTFLoader().load('wmodel/'+CF[k].f,gl=>{try{RDY[k]=prep(k,gl.scene);const w=(typeof INV!=='undefined'&&INV.eq&&INV.eq.weapon);if(w&&KIND[w.kind]&&KIND[w.kind].includes(k)&&((w.tier|0)>=4||w.kind==='con'||w.kind==='liem'))equipWeapon(w.kind,true)}catch(e){console.warn('wmodel',k,e)}},null,e=>console.warn('wmodel tải',k,e))}
  for(const wk in KIND){const W=WEAPONS[wk];if(!W||W.__wm)continue;const o=W[1];W[1]=function(v){if(!v||(v.t|0)<4)return o.apply(this,arguments);const L=KIND[wk],k=L[(v.s>>>3)%L.length];if(!RDY[k]){load(k);return o.apply(this,arguments)}return RDY[k].clone()};W.__wm=1}
  window.__wModel={RDY,load,CF,KIND};
 })()}catch(e){console.warn('thần binh mẫu',e)}
@@ -10891,6 +10891,9 @@ try{(function(){
    const aura=new T.Mesh(new T.RingGeometry(.9,1.15,40),add2(new T.Color(NH[k].c).multiplyScalar(1.5)));aura.rotation.x=-Math.PI/2;aura.position.set(n.pos[0],H(n.pos[0],n.pos[1])+.08,n.pos[1]);aura.userData.lm=1;scene.add(aura);n.aura=aura;
    try{Promise.resolve(loadModel(dress)).then(()=>dressBot(e,dress,wp==='none'?undefined:wp))}catch(_){}NPCS.push(n);made.push(n)});
   flag(k,P1[0],P1[1])}catch(err){console.warn('tong moi',k,err)}})},2100);
+ /* 11/12 b: anh Huy chê binh khí tự dựng → Côn & Huyết Liêm dùng mô hình Sketchfab (CC BY) ở MỌI phẩm */
+ try{const WM=window.__wModel;if(WM&&!/[?&]nowmodel\b/.test(location.search)){Object.assign(WM.CF,{raven:{f:'q_raven.glb',tip:(A,B)=>A.x>B.x,hand:.08,reach:3.3},devil:{f:'q_devil.glb',tip:(A,B)=>A.y>B.y,hand:.08,reach:3.4},khak:{f:'q_khak.glb',tip:(A,B)=>A.y>B.y,hand:.35,reach:2.6}});
+  const K2={con:['khak'],liem:['raven','devil']};for(const wk in K2){const W=WEAPONS[wk];if(!W||W.__wm2)continue;const o=W[1];W[1]=function(v){const L=K2[wk],k=L[((v&&v.s)>>>3)%L.length];if(!WM.RDY[k]){WM.load(k);return o.apply(this,arguments)}return WM.RDY[k].clone()};W.__wm2=1;WM.KIND[wk]=K2[wk]}}}catch(e){console.warn('wm2',e)}
  window.__WEAPONS=WEAPONS;window.__tongMoi=()=>made.map(n=>[n.tong,n.id,n.pos.map(Math.round)]);
  try{const _D=DIRS;DIRS=function(){const L=_D.apply(this,arguments);try{['kc','hh','qv'].forEach(k=>{const n=made.find(m=>m.tong===k&&m.id==='su');if(n&&!L.some(x=>x[2]===n.name))L.push([k==='kc'?'🔱':'☯',TONG[k].n,n.name,[n.pos[0]+1.5,n.pos[1]+1.5]])})}catch(e){}return L}}catch(e){}
  /* Sứ Giả Tà Tông giới thiệu cả 3 tà tông */
