@@ -63,9 +63,6 @@
 - **[4] Robot Trung Quốc đấu võ MMA khiến hàng ngàn kỹ sư SpaceX phải mắt tròn, mắt dẹt** – Tuổi Trẻ Thế giới · 12/11/2026 3:37:
   Hai robot hình người liên tục đấm, đá, thậm chí bật nhảy tung cú đá vào đối thủ trong màn trình diễn trước hàng ngàn nhân viên SpaceX tại Texas, Mỹ.
   https://tuoitre.vn/robot-trung-quoc-dau-vo-mma-khien-hang-ngan-ky-su-spacex-phai-mat-tron-mat-det-100261211152631171.htm
-- **[4] Triều Tiên nghi phóng loạt tên lửa đạn đạo ngay sau tuyên bố phi hạt nhân hóa của Mỹ - Hàn** – Tuổi Trẻ Thế giới · 12/10/2026 5:26:
-  Hàn Quốc cho biết Triều Tiên đã phóng nhiều tên lửa đạn đạo tầm ngắn ra vùng biển Nhật Bản.
-  https://tuoitre.vn/trieu-tien-nghi-phong-loat-ten-lua-dan-dao-ngay-sau-tuyen-bo-phi-hat-nhan-hoa-cua-my-han-100261210163952619.htm
 - **[4] 'Xung đột' giữa AI và lãi suất đối với tăng trưởng kinh tế** – Thanh Niên Thế giới · Sat, 12 Dec 26 0
   Trong khi sự bùng nổ của ngành trí tuệ nhân tạo (AI) giúp thúc đẩy tăng trưởng kinh tế thế giới, thì lãi suất tăng cao tạo ra cản trở, đồng thời việc đầu tư lớn cho AI lại khiến lãi suất tăng cao.
   https://thanhnien.vn/xung-dot-giua-ai-va-lai-suat-doi-voi-tang-truong-kinh-te-185261211225119635.htm
@@ -75,3 +72,6 @@
 - **[4] Triều Tiên phóng tên lửa, Mỹ - Hàn tái khẳng định mục tiêu 'phi hạt nhân hóa'** – Thanh Niên Thế giới · Thu, 10 Dec 26 1
   Hàn Quốc và Nhật Bản đã cáo buộc CHDCND Triều Tiên tiến hành vụ phóng vật thể nghi là tên lửa đạn đạo ra vùng biển phía đông ngày 10.12.
   https://thanhnien.vn/trieu-tien-phong-ten-lua-my-han-tai-khang-dinh-muc-tieu-phi-hat-nhan-hoa-18526121016432769.htm
+- **[3] Mẹ đầu bếp gốc Hoa chưa biết con bị đánh chết ở Mỹ** – VnExpress Thế giới · Fri, 11 Dec 2026
+  Mẹ của đầu bếp gốc Hoa Jacky Liang vẫn thường ngồi ở đầu làng tại quê nhà Quảng Đông, chờ anh trở về mà chưa biết con trai đã bị đánh chết ở New York.
+  https://vnexpress.net/me-dau-bep-goc-hoa-chua-biet-con-bi-danh-chet-o-my-5155062.html
