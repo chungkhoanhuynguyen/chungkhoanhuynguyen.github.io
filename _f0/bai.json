@@ -8273,7 +8273,73 @@
 "rsi-la-gi",
 "cach-xem-bieu-do-chung-khoan",
 "phan-tich-co-ban-va-ky-thuat"
+],
+"add": [
+[
+"h2",
+"Thử trên VN-Index: MACD cắt lên rồi giá đi đâu?"
+],
+[
+"p",
+"Nhiều anh chị nghe \"MACD cắt lên là tín hiệu mua\". Em đếm lại trên chính VN-Index từ 1/1/2025 đến 11/12/2026, thông số mặc định 12, 26, 9, khung ngày. Có <b>16 lần</b> đường MACD cắt lên đường tín hiệu. 15 lần đã đủ 20 phiên để xem kết quả."
+],
+[
+"table",
+[
+[
+"Sau 20 phiên",
+"Số lần"
+],
+[
+"VN-Index cao hơn lúc cắt",
+"8"
+],
+[
+"VN-Index thấp hơn lúc cắt",
+"7"
+],
+[
+"Thay đổi bình quân",
+"+1,1%"
 ]
+]
+],
+[
+"p",
+"Gần như chia đôi. Lần tốt: cắt lên ngày 31/3/2026 ở 1.674,49 điểm, 20 phiên sau (29/4) lên 1.854,10 điểm. Lần xấu: cắt lên ngày 23/2/2026 ở 1.860,14 điểm, 20 phiên sau (23/3) còn 1.591,17 điểm, giảm khoảng 14,5%. Cùng một tín hiệu, hai kết cục ngược nhau."
+],
+[
+"p",
+"Nguồn: tính từ giá đóng cửa VN-Index trong dữ liệu của chungkhoanhuynguyen.com, đến phiên 11/12/2026. Đây là thống kê quá khứ để hiểu cách chỉ báo hoạt động, không dùng để đoán thị trường sắp tới."
+],
+[
+"h2",
+"Bẫy hay gặp khi dùng MACD"
+],
+[
+"ul",
+[
+"<b>Mua ngay khi cắt lên:</b> như bảng trên, giao cắt đơn lẻ chỉ đúng khoảng một nửa số lần trên VN-Index.",
+"<b>Quên rằng MACD đi sau giá:</b> MACD tính từ EMA 12 và 26 phiên, nên khi nó cắt lên thì giá thường đã hồi một đoạn.",
+"<b>Đọc MACD trong vùng đi ngang:</b> tháng 11/2026 VN-Index có 2 lần cắt lên cách nhau 4 phiên (4/11 và 10/11), cả hai đều thấp hơn sau 20 phiên. Thị trường đi ngang làm MACD cắt qua lại liên tục."
+]
+],
+[
+"h2",
+"Checklist trước khi tin một lần MACD cắt lên"
+],
+[
+"ol",
+[
+"MACD đang ở trên hay dưới đường 0? Dưới 0 nghĩa là xu hướng chung vẫn yếu.",
+"Khung tuần có cùng hướng với khung ngày không?",
+"Khối lượng phiên cắt có tăng so với trung bình 20 phiên không?",
+"Giá có vượt được vùng <a href=\"/f0/ho-tro-khang-cu.html\">kháng cự</a> gần nhất không?",
+"Doanh nghiệp có kết quả kinh doanh đỡ cho giá không?"
+]
+]
+],
+"mod": "2026-12-12"
 },
 {
 "slug": "mo-hinh-nen-nhat-co-ban",
@@ -8557,7 +8623,77 @@
 "etf-la-gi",
 "cach-doc-bang-gia-chung-khoan",
 "vn-index-la-gi"
+],
+"add": [
+[
+"h2",
+"Ví dụ: một phiên thỏa thuận làm méo số mua ròng"
+],
+[
+"p",
+"Tin \"khối ngoại mua ròng 800 tỷ\" nghe rất mạnh. Nhưng con số này cộng cả khớp lệnh và giao dịch thỏa thuận. Thử một phiên giả định:"
+],
+[
+"table",
+[
+[
+"Khoản",
+"Mua",
+"Bán",
+"Ròng"
+],
+[
+"Khớp lệnh trên sàn",
+"1.200 tỷ",
+"1.500 tỷ",
+"−300 tỷ"
+],
+[
+"Thỏa thuận 1 mã",
+"1.100 tỷ",
+"0",
+"+1.100 tỷ"
+],
+[
+"Tổng phiên",
+"2.300 tỷ",
+"1.500 tỷ",
+"+800 tỷ"
 ]
+]
+],
+[
+"p",
+"Tiêu đề ghi mua ròng 800 tỷ. Thực tế trên bảng khớp lệnh, khối ngoại bán ròng 300 tỷ. Phần mua ròng đến từ một thương vụ chuyển nhượng cổ phần đã thỏa thuận trước, không phải dòng tiền đổ vào nhiều mã. Số liệu trên là ví dụ giả định để minh họa cách đọc."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Đọc tổng mà không tách khớp lệnh và thỏa thuận:</b> như ví dụ trên, hai phần có thể ngược chiều nhau.",
+"<b>Nhầm quỹ ETF cơ cấu với quan điểm của khối ngoại:</b> kỳ cơ cấu danh mục, các quỹ ETF mua bán theo bộ chỉ số, không phải vì đánh giá doanh nghiệp.",
+"<b>Đuổi theo mã khối ngoại mua 1–2 phiên:</b> một vài phiên chưa nói lên xu hướng. Nên nhìn tổng 20 phiên hoặc cả tháng."
+]
+],
+[
+"h2",
+"Checklist đọc số khối ngoại"
+],
+[
+"ol",
+[
+"Tách khớp lệnh và thỏa thuận.",
+"Xem lũy kế 20 phiên, không chỉ 1 phiên.",
+"Kiểm tra có kỳ cơ cấu ETF hay thương vụ lớn không.",
+"Mã còn room ngoại không? Hết room thì số mua ròng khớp lệnh thường thấp.",
+"So với dòng tiền trong nước: tự doanh và cá nhân đang làm gì."
+]
+]
+],
+"mod": "2026-12-12"
 },
 {
 "slug": "dai-hoi-co-dong-la-gi",
@@ -8861,7 +8997,81 @@
 "duong-ma-la-gi",
 "rsi-la-gi",
 "macd-la-gi"
+],
+"add": [
+[
+"h2",
+"Dải Bollinger của VN-Index năm 2026 nói gì?"
+],
+[
+"p",
+"Dải co hẹp được nói là \"báo trước biến động mạnh\". Em kiểm trên VN-Index năm 2026 (233 phiên, tính đến 11/12/2026), dùng MA20 và 2 độ lệch chuẩn."
+],
+[
+"table",
+[
+[
+"Chỉ tiêu",
+"Kết quả"
+],
+[
+"Phiên đóng cửa trên dải trên",
+"6"
+],
+[
+"Phiên đóng cửa dưới dải dưới",
+"17"
+],
+[
+"Dải hẹp nhất (độ rộng so với MA20)",
+"3,7% ngày 23/9/2026"
+],
+[
+"Dải rộng nhất",
+"19,8% ngày 24/3/2026"
 ]
+]
+],
+[
+"p",
+"Ngày 23/9/2026 dải hẹp nhất năm, VN-Index ở 1.801,65 điểm. Ngay phiên sau (24/9) chỉ số đóng cửa dưới dải dưới, và trong 20 phiên tiếp theo có lúc xuống 1.689,84 điểm, thấp hơn khoảng 6%. Dải co hẹp đúng là báo trước một nhịp mạnh, nhưng hướng của nhịp đó thì dải không cho biết."
+],
+[
+"p",
+"Từ 13/7 đến 22/7/2026 VN-Index đóng cửa dưới dải dưới 5 lần trong 8 phiên. Đây là ví dụ \"giá bám dải dưới\": ai mua vì nghĩ \"chạm dải dưới là rẻ\" ở lần đầu tiên thì vẫn phải chịu thêm mấy phiên giảm."
+],
+[
+"p",
+"Nguồn: tính từ giá đóng cửa VN-Index trong dữ liệu của chungkhoanhuynguyen.com, đến phiên 11/12/2026. Đây là thống kê quá khứ để hiểu chỉ báo, không phải dự báo."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Chạm dải dưới là mua:</b> trong xu hướng giảm, giá có thể bám dải dưới nhiều phiên như tháng 7/2026.",
+"<b>Dải co hẹp là sắp tăng:</b> dải hẹp chỉ báo biến động sắp lớn, ví dụ tháng 9/2026 nhịp sau đó là nhịp giảm.",
+"<b>Dùng một thông số cho mọi mã:</b> cổ phiếu thanh khoản thấp có giá nhảy cóc, dải Bollinger dễ cho tín hiệu giả."
+]
+],
+[
+"h2",
+"Checklist khi nhìn dải Bollinger"
+],
+[
+"ol",
+[
+"Xác định xu hướng trước: giá trên hay dưới MA20, MA50?",
+"Dải đang co hay mở? Co hẹp thì chuẩn bị cho biến động, chưa chọn hướng.",
+"Giá chạm dải có kèm khối lượng lớn không?",
+"So với <a href=\"/f0/rsi-la-gi.html\">RSI</a>: RSI có xác nhận cùng hướng không?",
+"Đặt sẵn mức cắt lỗ trước khi vào lệnh."
+]
+]
+],
+"mod": "2026-12-12"
 },
 {
 "slug": "mo-hinh-hai-day-la-gi",

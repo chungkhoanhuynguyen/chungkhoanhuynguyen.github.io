@@ -408,7 +408,7 @@ for f in os.listdir(os.path.join(ROOT, "chu-de")):
 today = now.strftime("%Y-%m-%d")
 U = [(B + "/", today, "daily", "1.0"), (B + "/hoc/", today, "daily", "0.9"), (B + "/bao-cao-2026.html", today, "weekly", "0.7")]
 U += [(f"{B}/hoc/{v['slug']}.html", v["d"], "monthly", "0.8") for v in R if v["slug"] not in GOP]
-U += [(B + "/f0/", today, "weekly", "0.9"), (B + "/f0/tu-dien-thuat-ngu-chung-khoan.html", today, "weekly", "0.9")] + [(B + HP(g), today, "weekly", "0.9") for g in GN] + [(B + "/chu-de/", today, "weekly", "0.9")] + [(u, today, "daily", "0.9") for u, _, _, _ in CDU] + [(B + FP(x), FDATE, "monthly", "0.9" if x.get("root") else "0.8") for x in F if not x.get("canon")]
+U += [(B + "/f0/", today, "weekly", "0.9"), (B + "/f0/tu-dien-thuat-ngu-chung-khoan.html", today, "weekly", "0.9")] + [(B + HP(g), today, "weekly", "0.9") for g in GN] + [(B + "/chu-de/", today, "weekly", "0.9")] + [(u, today, "daily", "0.9") for u, _, _, _ in CDU] + [(B + FP(x), x.get("mod") or x.get("date") or FDATE, "monthly", "0.9" if x.get("root") else "0.8") for x in F if not x.get("canon")]
 open(os.path.join(ROOT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join(f"<url><loc>{u}</loc><lastmod>{d}</lastmod><changefreq>{c}</changefreq><priority>{pr}</priority></url>\n" for u, d, c, pr in U) + "</urlset>\n")
 print("hoc:", len(R), "bai")
