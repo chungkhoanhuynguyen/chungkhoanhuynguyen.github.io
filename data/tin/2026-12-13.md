@@ -60,6 +60,9 @@
 - **[4] WGC: 'Giá vàng khó giảm mạnh năm tới, trừ khi có cú sốc lớn'** – VnExpress Kinh doanh · Fri, 11 Dec 2026
   Hội đồng Vàng thế giới cho rằng giá vàng có thể phục hồi 10-20% nếu kinh tế xấu đi, hoặc cũng có thể giảm trong biên độ 10% nếu lạm phát dai dẳng.
   https://vnexpress.net/wgc-gia-vang-kho-giam-manh-nam-toi-tru-khi-co-cu-soc-lon-5154729.html
+- **[4] 'Nổ như bom hạt nhân' ở Serbia: Mỹ phát cảnh báo an ninh; Nga, châu Âu đồng loạt lên tiếng** – Tuổi Trẻ Thế giới · 12/12/2026 11:48
+  Thị trấn nhỏ Barić gần thủ đô Belgrade của Serbia gần như bị san phẳng sau loạt vụ nổ chết người tại nhà máy thuốc nổ.
+  https://tuoitre.vn/no-nhu-bom-hat-nhan-o-serbia-my-phat-canh-bao-an-ninh-nga-chau-au-dong-loat-len-tieng-100261212234155123.htm
 - **[4] Mỹ mất 5 năm, tốn hơn 1,4 tỉ USD để lần đầu tháo dỡ một tàu sân bay hạt nhân** – Tuổi Trẻ Thế giới · 12/12/2026 6:39:
   Tàu sân bay USS Enterprise sau hơn 50 năm phục vụ sẽ mất 5 năm để tháo dỡ, với chi phí lên tới 1,43 tỉ USD.
   https://tuoitre.vn/my-mat-5-nam-ton-hon-14-ti-usd-de-lan-dau-thao-do-mot-tau-san-bay-hat-nhan-100261212182256427.htm
@@ -70,8 +73,5 @@
   Hai robot hình người liên tục đấm, đá, thậm chí bật nhảy tung cú đá vào đối thủ trong màn trình diễn trước hàng ngàn nhân viên SpaceX tại Texas, Mỹ.
   https://tuoitre.vn/robot-trung-quoc-dau-vo-mma-khien-hang-ngan-ky-su-spacex-phai-mat-tron-mat-det-100261211152631171.htm
 - **[4] Ông lớn ngành điều thế giới nhưng doanh nghiệp Việt vẫn lo với thị trường Mỹ, Trung Quốc** – Tuổi Trẻ Kinh doanh · 12/12/2026 11:35
-  Chiếm khoảng 75% lượng cung điều nhân cho thị trường thế giới, kim nghạch xuất khẩu cả năm dự báo đạt 5,5 tỉ USD nhưng ngành điều Việt vẫn lo đối mặt với nhiều khó khăn năm 2027.
+  Chiếm khoảng 75% lượng cung điều nhân cho thị trường thế giới, kim ngạch xuất khẩu cả năm dự báo đạt 5,5 tỉ USD nhưng ngành điều Việt vẫn lo đối mặt với nhiều khó khăn năm 2027.
   https://tuoitre.vn/ong-lon-nganh-dieu-the-gioi-nhung-doanh-nghiep-viet-van-lo-voi-thi-truong-my-trung-quoc-100261212220815675.htm
-- **[4] 'Xung đột' giữa AI và lãi suất đối với tăng trưởng kinh tế** – Thanh Niên Thế giới · Sat, 12 Dec 26 0
-  Trong khi sự bùng nổ của ngành trí tuệ nhân tạo (AI) giúp thúc đẩy tăng trưởng kinh tế thế giới, thì lãi suất tăng cao tạo ra cản trở, đồng thời việc đầu tư lớn cho AI lại khiến lãi suất tăng cao.
-  https://thanhnien.vn/xung-dot-giua-ai-va-lai-suat-doi-voi-tang-truong-kinh-te-185261211225119635.htm
