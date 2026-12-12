@@ -6,9 +6,6 @@
 - **[7] Giá USD ngân hàng tăng trở lại sau khi Fed nâng lãi suất** – Tuổi Trẻ Kinh doanh · 12/11/2026 10:11
   Giá USD ngân hàng hôm nay, 11-12, đã tăng trở lại sau khi Cục Dự trữ Liên bang Mỹ (Fed) nâng lãi suất thêm 0,25%, đồng thời phát tín hiệu về khả năng tiếp tục thắt chặt chính sách tiền tệ trong năm tới.
   https://tuoitre.vn/gia-usd-ngan-hang-tang-tro-lai-sau-khi-fed-nang-lai-suat-100261211214805519.htm
-- **[7] Giá vàng mất tới 113 USD/ounce sau khi Mỹ công bố CPI tháng 11** – Tuổi Trẻ Kinh doanh · 12/11/2026 5:02:
-  Báo cáo CPI tháng 11 của Mỹ công bố tối 10-12 cho thấy lạm phát Mỹ vẫn còn dai dẳng, buộc Fed phải hành động quyết liệt trong năm tới. Giá vàng thế giới đã giảm 113 USD/ounce, xóa sạch thành quả những ngày gần đây.
-  https://tuoitre.vn/gia-vang-mat-toi-113-usd-ounce-sau-khi-my-cong-bo-cpi-thang-11-10026121100475317.htm
 - **[6] Ngân hàng thứ ba giảm lãi suất trong hai tuần** – VnExpress Kinh doanh · Thu, 10 Dec 2026
   Sau gần nửa năm duy trì lãi suất niêm yết 7% một năm, VIB lần đầu hạ 0,5 điểm phần trăm tiền gửi trực tuyến với kỳ hạn từ 6 tháng trở lên.
   https://vnexpress.net/ngan-hang-thu-ba-giam-lai-suat-trong-hai-tuan-5154565.html
@@ -60,9 +57,6 @@
 - **[4] WGC: 'Giá vàng khó giảm mạnh năm tới, trừ khi có cú sốc lớn'** – VnExpress Kinh doanh · Fri, 11 Dec 2026
   Hội đồng Vàng thế giới cho rằng giá vàng có thể phục hồi 10-20% nếu kinh tế xấu đi, hoặc cũng có thể giảm trong biên độ 10% nếu lạm phát dai dẳng.
   https://vnexpress.net/wgc-gia-vang-kho-giam-manh-nam-toi-tru-khi-co-cu-soc-lon-5154729.html
-- **[4] Nhiều ngân hàng vẫn trả lãi trái phiếu hơn 9,6% một năm** – VnExpress Kinh doanh · Wed, 09 Dec 2026
-  Các ngân hàng vừa huy động gần một tỷ USD trái phiếu từ nhà đầu tư nội địa với lãi suất phổ biến lên tới 9,6% một năm.
-  https://vnexpress.net/nhieu-ngan-hang-van-tra-lai-trai-phieu-hon-9-6-mot-nam-5154132.html
 - **[4] Tổng Bí thư, Chủ tịch Trung Quốc Tập Cận Bình sẽ tham dự hội nghị G20 tại Mỹ** – Tuổi Trẻ Thế giới · 12/11/2026 3:47:
   Bộ Ngoại giao Trung Quốc xác nhận Tổng Bí thư, Chủ tịch Trung Quốc Tập Cận Bình sẽ đến thành phố Miami (bang Florida, Mỹ) để dự hội nghị thượng đỉnh G20.
   https://tuoitre.vn/tong-bi-thu-chu-tich-trung-quoc-tap-can-binh-se-tham-du-hoi-nghi-g20-tai-my-100261211153457488.htm
@@ -72,6 +66,12 @@
 - **[4] Triều Tiên nghi phóng loạt tên lửa đạn đạo ngay sau tuyên bố phi hạt nhân hóa của Mỹ - Hàn** – Tuổi Trẻ Thế giới · 12/10/2026 5:26:
   Hàn Quốc cho biết Triều Tiên đã phóng nhiều tên lửa đạn đạo tầm ngắn ra vùng biển Nhật Bản.
   https://tuoitre.vn/trieu-tien-nghi-phong-loat-ten-lua-dan-dao-ngay-sau-tuyen-bo-phi-hat-nhan-hoa-cua-my-han-100261210163952619.htm
-- **[4] Greenland muốn NATO triển khai phái bộ, đợi Mỹ làm rõ kế hoạch xây căn cứ** – Tuổi Trẻ Thế giới · 12/10/2026 3:50:
-  Thủ hiến Greenland Jens-Frederik Nielsen cho biết chính quyền của ông đang nỗ lực thiết lập một phái bộ NATO trên hòn đảo.
-  https://tuoitre.vn/greenland-muon-nato-trien-khai-phai-bo-doi-my-lam-ro-ke-hoach-xay-can-cu-100261210153343119.htm
+- **[4] 'Xung đột' giữa AI và lãi suất đối với tăng trưởng kinh tế** – Thanh Niên Thế giới · Sat, 12 Dec 26 0
+  Trong khi sự bùng nổ của ngành trí tuệ nhân tạo (AI) giúp thúc đẩy tăng trưởng kinh tế thế giới, thì lãi suất tăng cao tạo ra cản trở, đồng thời việc đầu tư lớn cho AI lại khiến lãi suất tăng cao.
+  https://thanhnien.vn/xung-dot-giua-ai-va-lai-suat-doi-voi-tang-truong-kinh-te-185261211225119635.htm
+- **[4] Tổng thống Trump nói sẽ gia hạn đình chiến thương mại với Trung Quốc** – Thanh Niên Thế giới · Fri, 11 Dec 26 0
+  Thỏa thuận đình chiến thương mại giữa Mỹ và Trung Quốc, với nội dung tạm dừng một số thuế suất và hạn chế xuất khẩu hàng hóa, dự kiến hết hạn vào tháng tới.
+  https://thanhnien.vn/tong-thong-trump-noi-se-gia-han-dinh-chien-thuong-mai-voi-trung-quoc-185261211074643229.htm
+- **[4] Triều Tiên phóng tên lửa, Mỹ - Hàn tái khẳng định mục tiêu 'phi hạt nhân hóa'** – Thanh Niên Thế giới · Thu, 10 Dec 26 1
+  Hàn Quốc và Nhật Bản đã cáo buộc CHDCND Triều Tiên tiến hành vụ phóng vật thể nghi là tên lửa đạn đạo ra vùng biển phía đông ngày 10.12.
+  https://thanhnien.vn/trieu-tien-phong-ten-lua-my-han-tai-khang-dinh-muc-tieu-phi-hat-nhan-hoa-18526121016432769.htm
