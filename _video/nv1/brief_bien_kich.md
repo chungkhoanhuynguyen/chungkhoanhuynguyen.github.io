@@ -94,3 +94,18 @@ Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D
 - Engine giọng vừa sửa (giọng đảo ngược 10/12) – không cần làm gì.
 - Không trùng 7 ngày: giải thể DN, cà phê, Long Thành, GRDP tỉnh, Fed–tỷ giá (15/12); sinh con, trả góp nhà, Vân Phong, già hoá Thái Lan, vàng SJC (14/12); lãi tiết kiệm 3,5%, lừa đảo tài khoản, thuế Mỹ 35%, chi tiêu chợ, nhà mua 2022 rao giảm (13/12); sổ đỏ, đáo hạn, xăng Thái, lúa gạo, kiều hối (12/12).
 - WiData: dùng được (tin news_feed + vĩ mô), nhưng mọi số vẫn phải mở bài gốc.
+
+## Bổ sung 13/12 01:00 (NV1 – lượt 13/12, 5 video 17/12 thứ Năm)
+- HÔM NAY 13/12/2026 (Chủ nhật). Video đăng 17/12/2026 (thứ Năm). Mốc truyện ≤ 16/12 và sau ngày ra tin.
+- KHÔNG nói/ghi câu "nhân vật hư cấu, số liệu thật" ở lời đọc hay chữ trên màn (chỉ trong MT). Mô tả MT cũng KHÔNG dùng câu "không khuyến nghị" (NV3 lọc, QL1 12/12).
+- Không trùng 7 ngày (10–16/12): bảo hiểm liên kết, hộ kinh doanh thuế, lương tối thiểu, thuốc lá, xe điện, bảng giá đất, rút BHXH, căn hộ bán lại, xuất khẩu lao động Nhật, giỏ quà Tết, sổ đỏ, đáo hạn, xăng Thái, lúa gạo, kiều hối, lãi tiết kiệm 3,5%, lừa đảo tài khoản, thuế Mỹ 35%, chi tiêu chợ, nhà mua 2022, sinh con, trả góp nhà, Vân Phong, già hoá Thái Lan, vàng SJC, giải thể DN, cà phê, Long Thành, thu nhập tỉnh, Fed–tỷ giá, Thủ Thiêm đấu giá, đóng tài khoản, Nvidia, nhà Trung Quốc, vỏ trấu.
+- Video kênh chính nay có 2 đoạn mời Zalo do engine tự chèn – không viết thêm CTA trong lời.
+
+## Bổ sung 13/12 02:40 (lỗi người chấm bắt lượt 13/12 – 5 video 17/12)
+- Ví dụ "tiết kiệm" phải so với mức nhân vật ĐANG trả (tiệm chưa có công tơ 3 giá trả 1 giá giờ bình thường; điện sinh hoạt tính theo bậc, không theo giờ – TT 60/2025).
+- Hai giá trên tiêu đề phải cùng ĐỊA BÀN (giá Vĩnh Long tháng 8 vs "một số nơi miền Tây" tháng 11 = ghép) – không có thì tiêu đề 1 số.
+- Cảnh "lần trước" của nước khác (Sri Lanka…) dùng thẻ giấy dấu "LẦN TRƯỚC/Tin cũ", KHÔNG dùng noti ngày hiện tại (người xem tưởng tin VN).
+- Câu hỏi lõi của nhân vật ("tiền của bác có sao không") phải được trả lời thẳng trước phép thử.
+- Số năm trước dùng trả lời câu hỏi về năm tương lai phải ghi rõ năm trên thẻ + nói "chưa ai công bố, em không đoán".
+- Kiểm số "lần trước" có bị cơ quan điều chỉnh sau không (GDP 2022: ước 8,02%, sau sửa 8,54%).
+- MT KHÔNG còn câu "X là nhân vật hư cấu; số liệu là thật" (QL1 12/12).
