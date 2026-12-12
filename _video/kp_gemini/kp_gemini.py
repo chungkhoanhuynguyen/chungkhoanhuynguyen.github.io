@@ -36,16 +36,32 @@ for d in sorted(glob.glob(f"{Q}/2026*"))[-40:]:
         nguon.append((k, sc, m, d))
 print("nguon", len(nguon))
 
-def gemini(prompt):
-    key = os.environ["GEMINI_API_KEY"]
-    for model in [os.environ.get("GEMINI_MODEL") or "gemini-flash-latest", "gemini-2.5-flash"]:
+_MD = None
+def _models(key):
+    global _MD
+    if _MD is None:
         try:
-            rq = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                data=json.dumps({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseMimeType": "application/json", "temperature": 0.8}}).encode(),
-                headers={"Content-Type": "application/json", "x-goog-api-key": key})
-            r = json.load(urllib.request.urlopen(rq, timeout=180))
-            return json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
-        except Exception as e: print("gemini loi", model, e)
+            rq = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers={"x-goog-api-key": key})
+            ms = [m["name"].split("/")[-1] for m in json.load(urllib.request.urlopen(rq, timeout=60)).get("models", [])
+                  if "generateContent" in m.get("supportedGenerationMethods", []) and "flash" in m["name"] and not re.search(r"image|tts|live|audio|preview|exp", m["name"])]
+        except Exception as e: print("list loi", e); ms = []
+        _MD = [os.environ.get("GEMINI_MODEL") or "gemini-flash-latest"] + sorted(ms, reverse=True)[:4]
+        print("models", _MD)
+    return _MD
+
+def gemini(prompt):
+    import time
+    key = os.environ["GEMINI_API_KEY"]
+    for lan in range(3):
+        for model in _models(key):
+            try:
+                rq = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                    data=json.dumps({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseMimeType": "application/json", "temperature": 0.8}}).encode(),
+                    headers={"Content-Type": "application/json", "x-goog-api-key": key})
+                r = json.load(urllib.request.urlopen(rq, timeout=240))
+                return json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
+            except Exception as e: print("gemini loi", model, e)
+        time.sleep(30 * (lan + 1))
     return None
 
 so = lambda t: set(re.findall(r"\d+(?:[.,]\d+)*", t or ""))
