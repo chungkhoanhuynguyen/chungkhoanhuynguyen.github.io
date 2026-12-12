@@ -1,0 +1,606 @@
+[
+ {
+  "tags": [],
+  "toc": 1.05,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "key": "SN1212BOMHUT",
+  "tieu_de": "Ngân hàng Nhà nước vừa bơm tiền kỷ lục rồi quay sang hút: lãi vay cuối năm của nhà mình có rẻ đi???",
+  "hook": [
+   "BƠM KỶ LỤC",
+   "RỒI HÚT LẠI?"
+  ],
+  "nhan": "TIỀN TỆ · 11/12/2026",
+  "short_caption": "Cuối tháng 11/2026 NHNN bơm ròng mạnh nhất từ 2017, nhưng hai tuần đầu tháng 12 lại hút ròng; tuần 7–11/12 hút ròng hơn 25.000 tỷ đồng. Nguồn: Thời báo Tài chính VN 11/12/2026, CafeF 7/12/2026.",
+  "broll": [],
+  "broll_tim": "State Bank of Vietnam building",
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ CHỌN GÌ?",
+   "loi": "Cuối năm nếu cần vay, anh chị A: vay ngay trước Tết, hay B: chờ sau Tết xem lãi suất thế nào?",
+   "loi_doc": "Cuối năm nếu cần vay, anh chị A: vay ngay trước Tết, hay B: chờ sau Tết xem lãi suất thế nào?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ CHỌN GÌ?",
+    "dong": [
+     [
+      "A: VAY TRƯỚC TẾT",
+      64,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHỜ SAU TẾT",
+      64,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "TIỀN RẺ CÒN KHÔNG?",
+    "loi": "Cuối năm anh chị định vay mua nhà, vay làm ăn, liệu lãi vay có rẻ đi khi Ngân hàng Nhà nước vừa bơm tiền kỷ lục? Xem đến cuối, điều thứ hai mới bất ngờ. Chỉ sau hai tuần, Ngân hàng Nhà nước đã quay sang hút tiền về.",
+    "loi_doc": "Cuối năm anh chị định vay mua nhà, vay làm ăn, liệu lãi vay có rẻ đi khi Ngân hàng Nhà nước vừa bơm tiền kỷ lục? Xem đến cuối, điều thứ hai mới bất ngờ. Chỉ sau hai tuần, Ngân hàng Nhà nước đã quay sang hút tiền về.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "NGÂN HÀNG NHÀ NƯỚC",
+     "dong": [
+      [
+       "BƠM KỶ LỤC",
+       90,
+       "vang"
+      ],
+      [
+       "RỒI HÚT LẠI",
+       72,
+       "do"
+      ]
+     ],
+     "nguon": "Thời báo Tài chính VN 11/12/2026"
+    },
+    "tu_khoa": [
+     "kỷ lục"
+    ],
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "TIỀN RẺ",
+      "CÒN KHÔNG?"
+     ],
+     "lat": "NHÌN 3 TUẦN QUA",
+     "tu": "bất ngờ",
+     "phu": "Thời báo Tài chính VN · 11/12/2026"
+    }
+   },
+   {
+    "chu_to": "27/11: CAO NHẤT TỪ 2017",
+    "loi": "Em lùi lại cuối tháng 11. Hệ thống ngân hàng thiếu tiền, lãi suất cho vay qua đêm giữa các ngân hàng vượt 7%. Riêng ngày 27/11, Ngân hàng Nhà nước bơm ròng 76.363 tỷ đồng, cao nhất một phiên kể từ năm 2017.",
+    "loi_doc": "Em lùi lại cuối tháng mười một. Hệ thống ngân hàng thiếu tiền, lãi suất cho vay qua đêm giữa các ngân hàng vượt bảy phần trăm. Riêng ngày hai mươi bảy tháng mười một, Ngân hàng Nhà nước bơm ròng bảy mươi sáu nghìn ba trăm sáu mươi ba tỷ đồng, cao nhất một phiên kể từ năm hai nghìn không trăm mười bảy.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "PHIÊN 27/11/2026",
+     "dong": [
+      [
+       "76.363 TỶ",
+       100,
+       "vang"
+      ],
+      [
+       "CAO NHẤT TỪ 2017",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Diễn đàn Doanh nghiệp 6/12/2026"
+    },
+    "tu_khoa": [
+     "76.363",
+     "2017"
+    ]
+   },
+   {
+    "chu_to": "TỪ BƠM SANG HÚT",
+    "loi": "Cả tuần cuối tháng 11, tiền bơm ròng hơn 120 nghìn tỷ đồng. Nhưng tuần đầu tháng 12, Ngân hàng Nhà nước hút ròng hơn 11 nghìn tỷ. Tuần 7 đến 11/12, con số hút ròng tăng lên hơn 25 nghìn tỷ đồng.",
+    "loi_doc": "Cả tuần cuối tháng mười một, tiền bơm ròng hơn một trăm hai mươi nghìn tỷ đồng. Nhưng tuần đầu tháng mười hai, Ngân hàng Nhà nước hút ròng hơn mười một nghìn tỷ. Tuần bảy đến mười một tháng mười hai, con số hút ròng tăng lên hơn hai mươi lăm nghìn tỷ đồng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "BƠM (+) / HÚT (−) RÒNG QUA OMO (NGHÌN TỶ)",
+     "nguon": "CafeF 7/12/2026 (theo Thời báo Ngân hàng); Thời báo Tài chính VN 11/12/2026",
+     "hang": [
+      [
+       "TUẦN CUỐI T11",
+       120.2
+      ],
+      [
+       "30/11–4/12",
+       -11.2
+      ],
+      [
+       "7–11/12",
+       -25.1
+      ]
+     ],
+     "noi": [
+      2
+     ],
+     "dv": "",
+     "max": 130,
+     "min": -30,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "120 nghìn tỷ",
+     "25 nghìn tỷ"
+    ]
+   },
+   {
+    "chu_to": "DƯ NỢ CẦM CỐ GIẢM",
+    "loi": "Nhìn vào lượng tiền các ngân hàng đang cầm cố vay của Ngân hàng Nhà nước. Cuối tháng 11 là 224,5 nghìn tỷ đồng. Ngày 4/12 còn 192,2 nghìn tỷ. Đến ngày 11/12 chỉ còn khoảng 167 nghìn tỷ đồng.",
+    "loi_doc": "Nhìn vào lượng tiền các ngân hàng đang cầm cố vay của Ngân hàng Nhà nước. Cuối tháng mười một là hai trăm hai mươi bốn phẩy năm nghìn tỷ đồng. Ngày bốn tháng mười hai còn một trăm chín mươi hai phẩy hai nghìn tỷ. Đến ngày mười một tháng mười hai chỉ còn khoảng một trăm sáu mươi bảy nghìn tỷ đồng.",
+    "anh": [],
+    "the": {
+     "loai": "duong",
+     "tieu": "DƯ NỢ OMO (NGHÌN TỶ ĐỒNG)",
+     "nguon": "Diễn đàn Doanh nghiệp 6/12/2026; CafeF 7/12/2026 (theo Thời báo Ngân hàng); Thời báo Tài chính VN 11/12/2026",
+     "diem": [
+      224.5,
+      192.2,
+      167.0
+     ],
+     "nhan": [
+      "30/11",
+      "4/12",
+      "11/12"
+     ],
+     "dv": "",
+     "nd": 1,
+     "nhan_so": "DƯ NỢ"
+    },
+    "tu_khoa": [
+     "224,5",
+     "167"
+    ]
+   },
+   {
+    "chu_to": "NHƯNG KHOAN",
+    "loi": "Nhưng khoan, hút ở cửa này lại bơm ở cửa khác. Ngày 3/12, Ngân hàng Nhà nước hoán đổi 2 tỷ đô la kỳ hạn 180 ngày, đưa 48.896 tỷ đồng vào hệ thống. Tính cả hai đợt hoán đổi, tổng cộng khoảng 97.694 tỷ đồng.",
+    "loi_doc": "Nhưng khoan, hút ở cửa này lại bơm ở cửa khác. Ngày ba tháng mười hai, Ngân hàng Nhà nước hoán đổi hai tỷ đô la kỳ hạn một trăm tám mươi ngày, đưa bốn mươi tám nghìn tám trăm chín mươi sáu tỷ đồng vào hệ thống. Tính cả hai đợt hoán đổi, tổng cộng khoảng chín mươi bảy nghìn sáu trăm chín mươi tư tỷ đồng.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "HOÁN ĐỔI NGOẠI TỆ 3/12",
+     "dong": [
+      [
+       "2 TỶ USD",
+       90,
+       "vang"
+      ],
+      [
+       "= 48.896 TỶ ĐỒNG",
+       60,
+       "xanh"
+      ],
+      [
+       "2 ĐỢT: 97.694 TỶ",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 7/12/2026 (theo Thời báo Ngân hàng); Diễn đàn Doanh nghiệp 6/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "2 tỷ đô la"
+    ],
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "HÚT TIỀN",
+      "LÀ THẮT CHẶT?"
+     ],
+     "lat": "BƠM CỬA KHÁC",
+     "tu": "khoan",
+     "phu": "CafeF · 7/12/2026"
+    }
+   },
+   {
+    "chu_to": "ĐIỀU THỨ HAI",
+    "loi": "Còn điều thứ hai, mới thật bất ngờ. Tiền vay qua đêm đã rẻ lại, từ 6,1% còn khoảng 4,5% mỗi năm. Nhưng tiền vay một tháng lại đắt lên, từ 5,5% lên 7,28% mỗi năm tính đến ngày 9/12. Kỳ hạn ba tháng lên 8%.",
+    "loi_doc": "Còn điều thứ hai, mới thật bất ngờ. Tiền vay qua đêm đã rẻ lại, từ sáu phẩy một phần trăm còn khoảng bốn phẩy năm phần trăm mỗi năm. Nhưng tiền vay một tháng lại đắt lên, từ năm phẩy năm phần trăm lên khoảng bảy phẩy ba phần trăm mỗi năm tính đến ngày chín tháng mười hai. Kỳ hạn ba tháng lên tám phần trăm.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "LÃI SUẤT LIÊN NGÂN HÀNG 9/12 (%/NĂM)",
+     "nguon": "Thời báo Tài chính VN 11/12/2026",
+     "hang": [
+      [
+       "QUA ĐÊM",
+       4.52
+      ],
+      [
+       "1 TUẦN",
+       4.67
+      ],
+      [
+       "2 TUẦN",
+       5.04
+      ],
+      [
+       "1 THÁNG",
+       7.28
+      ],
+      [
+       "3 THÁNG",
+       8.0
+      ]
+     ],
+     "noi": [
+      3,
+      4
+     ],
+     "dv": "%",
+     "max": 9,
+     "nd": 2
+    },
+    "tu_khoa": [
+     "7,28%",
+     "8%"
+    ]
+   },
+   {
+    "chu_to": "MẶT TRÁI CUỐI NĂM",
+    "loi": "Nghĩa là các ngân hàng vẫn khát vốn dài hơn cho mùa Tết. Đến 30/11, tín dụng tăng 14,67% so với đầu năm, nhanh hơn huy động là 14,12%. Lãi huy động mười hai tháng ở nhóm ngân hàng lớn vẫn cao hơn đầu năm khoảng 2,5 điểm phần trăm.",
+    "loi_doc": "Nghĩa là các ngân hàng vẫn khát vốn dài hơn cho mùa Tết. Đến ba mươi tháng mười một, tín dụng tăng khoảng mười bốn phẩy bảy phần trăm so với đầu năm, nhanh hơn huy động là khoảng mười bốn phẩy một phần trăm. Lãi huy động mười hai tháng ở nhóm ngân hàng lớn vẫn cao hơn đầu năm khoảng hai phẩy năm điểm phần trăm.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "TĂNG TỪ ĐẦU NĂM ĐẾN 30/11 (%)",
+     "nguon": "Diễn đàn Doanh nghiệp 6/12/2026",
+     "hang": [
+      [
+       "TÍN DỤNG",
+       14.67
+      ],
+      [
+       "HUY ĐỘNG",
+       14.12
+      ]
+     ],
+     "noi": [
+      0
+     ],
+     "dv": "%",
+     "max": 16,
+     "nd": 2
+    },
+    "tu_khoa": [
+     "14,67%",
+     "2,5 điểm"
+    ]
+   }
+  ]
+ },
+ {
+  "tags": [],
+  "toc": 1.05,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "key": "SN1212FED",
+  "tieu_de": "Mỹ lại tăng lãi suất, đô la thế giới cao nhất 21 tháng: sao đô la tự do ở Việt Nam lại giảm???",
+  "hook": [
+   "MỸ TĂNG LÃI",
+   "ĐÔ VN LẠI GIẢM?"
+  ],
+  "nhan": "TỶ GIÁ · 12/12/2026",
+  "short_caption": "Fed tăng thêm 25 điểm cơ bản, chỉ số DXY chốt tuần 105,51 điểm cao nhất 21 tháng; trong nước giá bán USD tự do giảm tổng 340 đồng sau hai tuần. Nguồn: Thời báo Tài chính VN 12/12/2026.",
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 8
+   }
+  ],
+  "broll_tim": "Federal Reserve building",
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ NGHĨ SAO?",
+   "loi": "Mỹ còn có thể tăng lãi suất trong năm tới, anh chị nghĩ đô la ở Việt Nam sẽ A: đứng yên, hay B: tăng trở lại?",
+   "loi_doc": "Mỹ còn có thể tăng lãi suất trong năm tới, anh chị nghĩ đô la ở Việt Nam sẽ A: đứng yên, hay B: tăng trở lại?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ĐÔ LA VIỆT NAM SẼ…",
+    "dong": [
+     [
+      "A: ĐỨNG YÊN",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: TĂNG LẠI",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "MỸ TĂNG LÃI",
+    "loi": "Anh chị đang giữ tiền đồng, nghe Mỹ vừa tăng lãi suất và đô la thế giới mạnh nhất gần hai năm, có lo tiền nhà mình mất giá không? Xem đến cuối, điều thứ hai mới bất ngờ. Tuần này, Cục Dự trữ Liên bang Mỹ tăng lãi suất thêm 25 điểm cơ bản.",
+    "loi_doc": "Anh chị đang giữ tiền đồng, nghe Mỹ vừa tăng lãi suất và đô la thế giới mạnh nhất gần hai năm, có lo tiền nhà mình mất giá không? Xem đến cuối, điều thứ hai mới bất ngờ. Tuần này, Cục Dự trữ Liên bang Mỹ tăng lãi suất thêm hai mươi lăm điểm cơ bản.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "FED TĂNG LÃI SUẤT",
+     "dong": [
+      [
+       "+0,25 ĐIỂM %",
+       96,
+       "do"
+      ],
+      [
+       "ĐÔ MẠNH NHẤT 21 THÁNG",
+       52,
+       "trang"
+      ]
+     ],
+     "nguon": "Thời báo Tài chính VN 12/12/2026"
+    },
+    "tu_khoa": [
+     "25 điểm cơ bản"
+    ],
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "MỸ TĂNG LÃI",
+      "ĐÔ VN TĂNG?"
+     ],
+     "lat": "NGƯỢC LẠI",
+     "tu": "bất ngờ",
+     "phu": "Thời báo Tài chính VN · 12/12/2026"
+    }
+   },
+   {
+    "chu_to": "VÌ SAO MỸ TĂNG",
+    "loi": "Lý do là giá cả ở Mỹ vẫn nóng. Chỉ số giá tiêu dùng tháng 11 của Mỹ tăng 3,7% so với cùng kỳ. Lạm phát lõi, đã bỏ xăng dầu và thực phẩm, từ 2,6% lên 2,9%.",
+    "loi_doc": "Lý do là giá cả ở Mỹ vẫn nóng. Chỉ số giá tiêu dùng tháng mười một của Mỹ tăng ba phẩy bảy phần trăm so với cùng kỳ. Lạm phát lõi, đã bỏ xăng dầu và thực phẩm, từ hai phẩy sáu phần trăm lên hai phẩy chín phần trăm.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "LẠM PHÁT MỸ T11/2026 (%)",
+     "nguon": "Thời báo Tài chính VN 12/12/2026",
+     "hang": [
+      [
+       "CPI CHUNG",
+       3.7
+      ],
+      [
+       "LÕI KỲ TRƯỚC",
+       2.6
+      ],
+      [
+       "LÕI T11",
+       2.9
+      ]
+     ],
+     "noi": [
+      0
+     ],
+     "dv": "%",
+     "max": 4.5,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "3,7%",
+     "2,9%"
+    ]
+   },
+   {
+    "chu_to": "ĐÔ THẾ GIỚI LÊN ĐỈNH",
+    "loi": "Chỉ số đô la thế giới chốt tuần ở 105,51 điểm, tăng 0,58% so với tuần trước. Đây là vùng cao nhất trong 21 tháng, và là tuần tăng thứ bảy liên tiếp.",
+    "loi_doc": "Chỉ số đô la thế giới chốt tuần ở một trăm lẻ năm phẩy năm điểm, tăng khoảng nửa phần trăm so với tuần trước. Đây là vùng cao nhất trong hai mươi mốt tháng, và là tuần tăng thứ bảy liên tiếp.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CHỈ SỐ DXY CHỐT TUẦN",
+     "dong": [
+      [
+       "105,51 ĐIỂM",
+       100,
+       "vang"
+      ],
+      [
+       "7 TUẦN TĂNG LIỀN",
+       56,
+       "do"
+      ]
+     ],
+     "nguon": "Thời báo Tài chính VN 12/12/2026"
+    },
+    "tu_khoa": [
+     "105,51",
+     "21 tháng"
+    ]
+   },
+   {
+    "chu_to": "NHƯNG KHOAN",
+    "loi": "Nhưng khoan, ở Việt Nam đồng đô lại hạ nhiệt. Sáng 12/12, tỷ giá trung tâm là 25.689 đồng, giảm 11 đồng trong tuần. Đô la tự do bán ra 26.220 đồng, giảm 120 đồng trong tuần, sau khi đã giảm 220 đồng tuần trước.",
+    "loi_doc": "Nhưng khoan, ở Việt Nam đồng đô lại hạ nhiệt. Sáng mười hai tháng mười hai, tỷ giá trung tâm là hai mươi lăm nghìn sáu trăm tám mươi chín đồng, giảm mười một đồng trong tuần. Đô la tự do bán ra hai mươi sáu nghìn hai trăm hai mươi đồng, giảm một trăm hai mươi đồng trong tuần, sau khi đã giảm hai trăm hai mươi đồng tuần trước.",
+    "anh": [],
+    "the": {
+     "loai": "duong",
+     "tieu": "ĐÔ LA TỰ DO BÁN RA (ĐỒNG)",
+     "nguon": "Thời báo Tài chính VN 12/12/2026",
+     "diem": [
+      26560,
+      26340,
+      26220
+     ],
+     "nhan": [
+      "2 TUẦN TRƯỚC",
+      "TUẦN TRƯỚC",
+      "12/12"
+     ],
+     "dv": "",
+     "nd": 0,
+     "nhan_so": "GIÁ BÁN"
+    },
+    "tu_khoa": [
+     "khoan",
+     "340 đồng"
+    ],
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "ĐÔ TỰ DO BÁN RA · ĐỒNG",
+     "a": [
+      "2 TUẦN TRƯỚC",
+      26560
+     ],
+     "b": [
+      "12/12",
+      26220
+     ],
+     "dv": "",
+     "nd": 0
+    }
+   },
+   {
+    "chu_to": "ĐIỀU THỨ HAI",
+    "loi": "Còn điều thứ hai, mới thật bất ngờ. Đằng sau là Ngân hàng Nhà nước đã ra tay. Ngày 3/12 hoán đổi 2 tỷ đô la để đưa tiền đồng vào hệ thống. Tuần 7 đến 11/12 lại hút ròng hơn 25 nghìn tỷ đồng qua thị trường mở, giữ cho tiền đồng không quá thừa.",
+    "loi_doc": "Còn điều thứ hai, mới thật bất ngờ. Đằng sau là Ngân hàng Nhà nước đã ra tay. Ngày ba tháng mười hai hoán đổi hai tỷ đô la để đưa tiền đồng vào hệ thống. Tuần bảy đến mười một tháng mười hai lại hút ròng hơn hai mươi lăm nghìn tỷ đồng qua thị trường mở, giữ cho tiền đồng không quá thừa.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "NHNN ĐIỀU TIẾT",
+     "dong": [
+      [
+       "HOÁN ĐỔI 2 TỶ USD",
+       64,
+       "vang"
+      ],
+      [
+       "HÚT RÒNG 25.139 TỶ",
+       64,
+       "xanh"
+      ]
+     ],
+     "nguon": "CafeF 7/12/2026; Thời báo Tài chính VN 11/12/2026"
+    },
+    "tu_khoa": [
+     "2 tỷ đô la",
+     "25 nghìn tỷ"
+    ]
+   },
+   {
+    "chu_to": "MẶT TRÁI",
+    "loi": "Mặt trái là chuyện chưa xong. Theo biểu đồ dự báo của Fed, 17 trên 19 thành viên dự báo năm 2027 tăng thêm ít nhất 50 điểm cơ bản. Có 8 người dự báo tăng ba lần. Nếu vậy, sức ép lên tỷ giá và lãi suất trong nước vẫn còn.",
+    "loi_doc": "Mặt trái là chuyện chưa xong. Theo biểu đồ dự báo của Fed, mười bảy trên mười chín thành viên dự báo năm hai nghìn không trăm hai mươi bảy tăng thêm ít nhất năm mươi điểm cơ bản. Có tám người dự báo tăng ba lần. Nếu vậy, sức ép lên tỷ giá và lãi suất trong nước vẫn còn.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "FED DỰ BÁO 2027",
+     "dong": [
+      [
+       "17/19 THÀNH VIÊN",
+       72,
+       "vang"
+      ],
+      [
+       "TĂNG ÍT NHẤT 0,5 ĐIỂM %",
+       52,
+       "do"
+      ]
+     ],
+     "nguon": "Thời báo Tài chính VN 12/12/2026"
+    },
+    "tu_khoa": [
+     "17 trên 19",
+     "ba lần"
+    ]
+   }
+  ]
+ }
+]
