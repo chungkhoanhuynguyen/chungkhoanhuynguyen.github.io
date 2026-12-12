@@ -11885,6 +11885,44 @@ try{(function(){if(/[?&]nohopchinh\b/.test(location.search))return;const EN=()=>
  window.__hdMain=it=>{main=it;panel()};window.__hdGo=go;
 })()}catch(e){console.warn('hopchinh',e)}
 
+/* ===== THÀNH ĐÔNG NGƯỜI + CHAT THẾ GIỚI ĐA DẠNG (12/12, anh Huy: "đồ họa siêu cao sao không thấy bot người chơi nào, đông nghịt vào mới vui"; "bot chat thế giới lặp lại nhiều từ quá, phải tự nhiên, nhiều kiểu lạ, đông đúc hơn"): trước 208 tu sĩ ảo gần hết ở bãi quái ngoài thành, trong thành chỉ 1 người. Giờ một phần tu sĩ ảo dạo phố trong thành, đi lại quanh các NPC/cửa hàng (Siêu cao/Cao 60 người, Vừa 30, Thấp 12 — mỗi người dáng Thiên Long chỉ 1 lần vẽ). Chat thế giới ghép câu ngẫu nhiên từ nhiều kiểu (mua bán, rủ tổ đội, khoe đồ, hỏi đường, than thở, đùa, sự kiện, PK), không lặp câu gần đây, dày hơn khi đồ họa cao. ?nocrowd / ?nochat2 để tắt ===== */
+try{(function(){
+ const gm=()=>{try{return (JSON.parse(localStorage.getItem('tkm_gfx')||'{}').m)||'auto'}catch(_){return 'auto'}};
+ const NC=()=>{const m=gm();return m==='full'||m==='cao'?60:m==='thap'?12:LITE?14:30};
+ const R=a=>a[Math.floor(Math.random()*a.length)];
+ if(!/nocrowd/.test(location.search)){const C=new Set();let spots=[];
+  const pickSpot=()=>{if(!spots.length||Math.random()<.02){try{spots=ents.filter(e=>e&&e.team==='npc'&&e.c&&e.c.g&&Math.max(Math.abs(e.c.g.position.x),Math.abs(e.c.g.position.z))<CITY-15).map(e=>[e.c.g.position.x,e.c.g.position.z])}catch(_){}}let sp=spots;try{const h=heroPos();if(Math.max(Math.abs(h.x),Math.abs(h.z))<CITY){const n=spots.filter(q=>Math.hypot(q[0]-h.x,q[1]-h.z)<55);if(n.length>=2)sp=n}}catch(_){}/* tụ quanh chỗ mình đang đứng trong thành cho đông */const s=sp.length?R(sp):[(Math.random()-.5)*60,(Math.random()-.5)*40];const a=Math.random()*6.283,r=3+Math.random()*7;return [s[0]+Math.cos(a)*r,s[1]+Math.sin(a)*r]};
+  const go=(e,first)=>{const [x,z]=pickSpot();if(first){const p=e.c.g.position;p.set(x+(Math.random()-.5)*6,0,z+(Math.random()-.5)*6);try{p.y=H(p.x,p.z)}catch(_){}}e.home.set(x,z);e.wp=new T.Vector3(x,0,z);e.trav=true;e.roamT=1e9;e._cw=performance.now()+8000+Math.random()*20000};
+  setInterval(()=>{try{if(typeof creating!=='undefined'&&creating||typeof ents==='undefined')return;if(window.__LKin||(typeof BF!=='undefined'&&BF.in)||window.__DGin)return;const want=NC();
+   for(const e of C){if(!e||e.dead||!e.c||!e.c.g.parent||e.pt||e.gank){C.delete(e);continue}}
+   if(C.size<want){const hp=heroPos();const cand=ents.filter(e=>e&&e.team==='bot'&&!e.dead&&!C.has(e)&&!e.pt&&!e.gank&&!e.pk&&!e.stall&&!e.net&&e.home&&e.c&&e.c.g&&Math.hypot(e.c.g.position.x-hp.x,e.c.g.position.z-hp.z)>60);for(let i=0;i<Math.min(want-C.size,cand.length,6);i++){const e=cand.splice(Math.floor(Math.random()*cand.length),1)[0];C.add(e);e._city=1;go(e,true)}}
+   else if(C.size>want+4){let k=C.size-want;for(const e of C){if(k--<=0)break;C.delete(e);e._city=0;e.roamT=0}}
+   const now=performance.now(),hp2=heroPos(),inC=Math.max(Math.abs(hp2.x),Math.abs(hp2.z))<CITY;for(const e of C){if(e.target)e.target=null;const p=e.c.g.position;if(inC&&Math.hypot(p.x-hp2.x,p.z-hp2.z)>90&&Math.random()<.25){const a=Math.random()*6.283,r=30+Math.random()*18;p.set(hp2.x+Math.cos(a)*r,0,hp2.z+Math.sin(a)*r);if(Math.max(Math.abs(p.x),Math.abs(p.z))>CITY-8)p.set(hp2.x*.8,0,hp2.z*.8);try{p.y=H(p.x,p.z)}catch(_){}go(e,false);continue}if(now>e._cw||Math.hypot(p.x-e.home.x,p.z-e.home.y)<1.5){if(Math.random()<.5&&now<e._cw+6000){e.wp=null;e.trav=false;continue}go(e,false)}else if(!e.wp){e.wp=new T.Vector3(e.home.x,0,e.home.y);e.trav=true}}
+   window.__crowd=C.size}catch(er){console.warn('crowd',er)}},1500);
+ }
+ if(!/nochat2/.test(location.search)){
+  const MON=['Hoang Dã Lang','Xích Diễm Hổ','Thanh Bối Linh Dịch','Huyết Lang Vương','Thiết Giáp Ngưu','Cửu Vĩ Thiên Hồ','Kim Sí Điêu','Huyết Ma Nhện','Băng Tinh Mãng','Hắc Hùng Vương'];
+  const ITEM=['kiếm Tử phẩm','đạo bào Hoàng Kim','nhẫn Xích','dây chuyền +9','giáp Lam 6 dòng','đá cường hóa','Đột Phá Đan','bình máu lớn','ngọc kim 7','vé phó bản','trứng linh thú','sách công pháp','thẻ tự luyện 8h','cánh tay Bạch Ngân'];
+  const PLACE=['cổng Nam','cổng Bắc','Thương Thành','Tửu Lâu','Thợ Rèn','Bảo Khố','Luận Kiếm Sứ','Đột Phá Điện','bãi sói','bãi hổ lửa','Bí Cảnh','Chiến Trường Tiên Ma'];
+  const SECT=()=>{try{return R(Object.values(TONG)).n}catch(_){return 'Thiên Kiếm'}};
+  const N=()=>Math.floor(1+Math.random()*9)*(Math.random()<.5?10:100);
+  const L=()=>Math.floor(10+Math.random()*190);
+  const T_=[
+   ()=>`bán ${R(ITEM)} giá ${N()}k linh thạch ib`,()=>`thu ${R(ITEM)} ai có pm`,()=>`cần mua ${R(ITEM)} gấp trả giá cao`,()=>`đổi ${R(ITEM)} lấy ${R(ITEM)} ko`,()=>`ai bán ${R(ITEM)} rẻ ko`,
+   ()=>`pt đi ${R(MON)} thiếu ${1+Math.floor(Math.random()*3)} slot`,()=>`tuyển ae đi phó bản lv${L()}+`,()=>`ai đi ${R(PLACE)} ko cho đi ké với`,()=>`pt farm ${R(MON)} ai vào ko, ko cần mạnh`,()=>`bang ${R(['Thiên Hạ','Long Môn','Huyết Sát','Tiêu Dao','Bất Diệt'])} tuyển thành viên hoạt động`,
+   ()=>`vừa đập ${R(ITEM)} lên +${7+Math.floor(Math.random()*6)} vui vl`,()=>`${R(MON)} rớt ${R(ITEM)} kìa ae`,()=>`lên ${R(['Trúc Cơ','Kết Đan','Nguyên Anh','Hóa Thần'])} rồi hehe`,()=>`ra ${R(ITEM)} 2 lần liền ai tin`,()=>`đánh ${R(MON)} cả buổi ko rớt cái gì chán`,
+   ()=>`${R(PLACE)} đi đường nào ae`,()=>`newbie hỏi chút ${R(PLACE)} ở đâu vậy`,()=>`phái ${SECT()} có mạnh ko ae`,()=>`lv${L()} nên đi bãi nào`,()=>`làm sao để có ${R(ITEM)} vậy`,
+   ()=>`độ kiếp xịt ${1+Math.floor(Math.random()*4)} lần rồi huhu`,()=>`bị cướp ở ${R(PLACE)} mất sạch`,()=>`đập vỡ ${R(ITEM)} rồi cay thật`,()=>`lag quá ae ơi`,()=>`cày từ sáng tới giờ mới lên ${1+Math.floor(Math.random()*3)} cấp`,
+   ()=>`ai ${R(['solo','luận kiếm','pk'])} ko`,()=>`thằng ${R(botNames||['ai đó'])} vừa giết tôi ở ${R(PLACE)}`,()=>`ai vào chiến trường tối nay ko`,()=>`đứa nào bật đồ sát ở ${R(PLACE)} đấy`,
+   ()=>`${R(['haha','kkk','=))',':v','hihi'])} ${R(['ngủ gật trên bãi quái','quên bật tự luyện','bấm nhầm bán đồ xịn','đi lạc ra biển'])}`,()=>`${R(['ăn cơm xong','tan làm','vừa thức dậy'])} lên cày tiếp`,()=>`${R(['chào','hello','hi'])} cả nhà`,()=>`${R(['gn','đi ngủ đây','off nhé'])} ae`,()=>`ae ở đâu ${R(['hn','sg','đà nẵng','cần thơ','hải phòng'])} điểm danh`,
+   ()=>`${R(['bí cảnh','chiến trường','boss thế giới'])} sắp mở ae chuẩn bị`,()=>`giờ vàng x2 tu vi kìa`,()=>`boss ${R(MON)} vừa xuất hiện ở ${R(PLACE)}`,()=>`có ai đang online ko`,()=>`game này đông vui ghê`];
+  const plain=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D');
+  const recent=[];const gen=()=>{for(let i=0;i<12;i++){let s=R(T_)();if(Math.random()<.3)s=plain(s);if(Math.random()<.15)s+=R([' :))',' ae',' nhé',' đi',' :D','!!']);if(!recent.includes(s)){recent.push(s);if(recent.length>60)recent.shift();return s}}return null};
+  try{for(let i=0;i<40;i++){const s=gen();if(s)chatLines.push(s)}}catch(_){}
+  let nx=0;const who=()=>{try{return R(botNames)}catch(_){return 'tu sĩ'}};
+  setInterval(()=>{try{if(typeof creating!=='undefined'&&creating)return;const now=performance.now();if(now<nx)return;const m=gm();nx=now+(m==='full'||m==='cao'?3500:m==='thap'?9000:5500)*(.6+Math.random()*.9);const s=gen();if(s)chat('<span class="n">'+esc(who())+'</span>: '+esc(s))}catch(_){}},1000);
+ }
+})()}catch(e){console.warn('crowd',e)}
 window.__wp={renderer,T,WEAPONS,fabaoModel,TIERS,FBE,RT,VB:()=>VB,hero:()=>hero,TD:{tdKiem,tdXuan,tdBang,tdAn,swordRain,phoenix,tornado,maVortex,dQi:()=>dragonE('qi'),dTh:()=>dragonE('thunder'),dFi:()=>dragonE('fire'),dBl:()=>dragonE('blood'),vortex:()=>{const T0=performance.now();maVortex();return performance.now()-T0},ice:()=>{const t=TU.tong,r=TU.realm,l=TU.learned;TU.tong='thuy';TU.realm=4;TU.learned=['Huyền Băng Trảm','Băng Phong Vạn Lý'];hero.mp=100;P.cds[1]=0;try{_useSkill(1+'')}finally{TU.tong=t;TU.realm=r;TU.learned=l}}},TU:()=>TU};setTimeout(()=>{if(typeof TKACCT!=='undefined')TKACCT.boot()},0);
 window.__demo={closeInv:()=>closeInv(),castAt:(id,x,z)=>{const h=heroPos(),o=h.clone(),f=hero.face;h.x=x;h.z=z;hero.face=Math.random()*6.28;try{castCP(id,true)}catch(e){}h.copy(o);hero.face=f},BF,bfJoin,bfBuild,allEnts:()=>ents,ICL:()=>ICL,equipWeapon:(a,b)=>equipWeapon(a,b),wearBest,equip:i=>{equip.silent=1;try{equip(i)}finally{equip.silent=0}},heroPos,TRIB:()=>TRIB,addCorpse,deathDrop,ents:()=>ents,foe:e=>foe(e),castCP,CP,mkBook,learnBook,P2P,NET,itemCard,optHTML,onHunt,rankTick,RANK,WFALL,castFX,VILLC:()=>window.__vc,tribGo,tribReady,needXp,bankPanel,CG,titles,leaveBC,zoneStream,ZPOP,GANGS,PARTY,ptInvite,hit,NET,netUpd,CORPSE,goInt,toggleFly,updFabao,GARR,WFIX,spawnMon,EV,EVT,npcAct,openInv,SQUADS:()=>SQUADS,CIT:()=>CIT,MUS,PK,togglePK,callReinf,maAct,gainXp,realmText,updPK,INV,BC,mkItem,dropItem,enterBC,TU,refreshTL,bloom:()=>bloom,LOOK,buildAvatar,setSW:(a,b,c)=>{hero.vw&&hero.vw.rotation.set(a,b,c)},hero,P,useSkill,ents,setView:(y,p,d)=>{yaw=y;pitch=p;dist=d}};
 }
