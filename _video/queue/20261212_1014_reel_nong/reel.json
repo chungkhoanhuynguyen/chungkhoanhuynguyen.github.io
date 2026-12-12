@@ -1,0 +1,703 @@
+[
+ {
+  "tags": [],
+  "toc": 1.05,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "key": "SN1212USD",
+  "tieu_de": "Giá đô ở ngân hàng vừa nhích lên lại: đổi 1.000 đô cuối năm tốn thêm bao nhiêu???",
+  "hook": [
+   "ĐÔ LA NHÍCH LÊN",
+   "ĐỔI ĐÔ CUỐI NĂM?"
+  ],
+  "nhan": "TỶ GIÁ · 12/12/2026",
+  "short_caption": "Sáng 12/12/2026 Agribank bán USD 26.300 đồng, cao hơn 100 đồng so với mức 26.200 đồng ngày 9/12; chênh mua – bán khoảng 380 đồng mỗi đô. Nguồn: CafeF 9/12/2026, Thời báo Tài chính Việt Nam.",
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%24100_Note_Unveiling_Video_2010.ogv",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flick_Cash_with_fingers.webm",
+    "tu": 0,
+    "den": 8
+   }
+  ],
+  "broll_tim": "dollar banknotes",
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ CHỌN GÌ?",
+   "loi": "Cuối năm cần đô la, anh chị A: đổi dần từng ít, hay B: chờ lúc cần mới đổi một lần?",
+   "loi_doc": "Cuối năm cần đô la, anh chị A: đổi dần từng ít, hay B: chờ lúc cần mới đổi một lần?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ CHỌN GÌ?",
+    "dong": [
+     [
+      "A: ĐỔI DẦN",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: ĐỔI 1 LẦN",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "ĐỔI ĐÔ CUỐI NĂM",
+    "loi": "Cuối năm anh chị cần đô la cho con đi học, đi du lịch hay trả tiền hàng, đổi lúc này đắt hay rẻ? Xem đến cuối, điều thứ hai mới bất ngờ. Giá đô ở ngân hàng vừa nhích lên lại: sáng 12/12, Agribank bán ra 26.300 đồng một đô.",
+    "loi_doc": "Cuối năm anh chị cần đô la cho con đi học, đi du lịch hay trả tiền hàng, đổi lúc này đắt hay rẻ? Xem đến cuối, điều thứ hai mới bất ngờ. Giá đô ở ngân hàng vừa nhích lên lại: sáng mười hai tháng mười hai, Agribank bán ra hai mươi sáu nghìn ba trăm đồng một đô.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "AGRIBANK BÁN RA · 10H 12/12",
+     "dong": [
+      [
+       "26.300 Đ/USD",
+       100,
+       "vang"
+      ],
+      [
+       "CẦN ĐÔ CUỐI NĂM?",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Thời báo Tài chính VN 9/12/2026 (giá NH lúc 10h 12/12)"
+    },
+    "tu_khoa": [
+     "26.300"
+    ],
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "ĐỔI ĐÔ",
+      "LÚC NÀY?"
+     ],
+     "lat": "NHÌN 3 NGÀY QUA",
+     "tu": "bất ngờ",
+     "phu": "Thời báo Tài chính VN · 12/12/2026"
+    }
+   },
+   {
+    "chu_to": "NGÀY 9/12 HẠ NHIỆT",
+    "loi": "Em lùi lại ba ngày trước. Bài CafeF sáng 9/12 cho biết giá đô ở ngân hàng hạ nhiệt. Vietcombank, Agribank và ACB cùng bán ra 26.200 đồng. Giá bán ra giảm phổ biến từ 18 đến 40 đồng mỗi đô so với hôm trước.",
+    "loi_doc": "Em lùi lại ba ngày trước. Bài CafeF sáng chín tháng mười hai cho biết giá đô ở ngân hàng hạ nhiệt. Vietcombank, Agribank và ACB cùng bán ra hai mươi sáu nghìn hai trăm đồng. Giá bán ra giảm phổ biến từ mười tám đến bốn mươi đồng mỗi đô so với hôm trước.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "GIÁ BÁN RA USD SÁNG 9/12 (ĐỒNG)",
+     "nguon": "CafeF 9/12/2026",
+     "hang": [
+      [
+       "VIETCOMBANK",
+       26200
+      ],
+      [
+       "AGRIBANK",
+       26200
+      ],
+      [
+       "ACB",
+       26200
+      ],
+      [
+       "BIDV",
+       26205
+      ],
+      [
+       "VIETINBANK",
+       26212
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 26300,
+     "min": 26100,
+     "nd": 0
+    },
+    "tu_khoa": [
+     "26.200",
+     "hạ nhiệt"
+    ]
+   },
+   {
+    "chu_to": "NHÍCH LẠI 100 ĐỒNG",
+    "loi": "Nhưng khoan, chỉ ba ngày sau, sáng 12/12, Agribank đã bán ra 26.300 đồng, cao hơn 100 đồng. BIDV từ 26.205 lên 26.285 đồng. Cái gọi là hạ nhiệt chỉ kéo dài rất ngắn.",
+    "loi_doc": "Nhưng khoan, chỉ ba ngày sau, sáng mười hai tháng mười hai, Agribank đã bán ra hai mươi sáu nghìn ba trăm đồng, cao hơn một trăm đồng. BIDV từ hai mươi sáu nghìn hai trăm lẻ năm lên hai mươi sáu nghìn hai trăm tám mươi lăm đồng. Cái gọi là hạ nhiệt chỉ kéo dài rất ngắn.",
+    "anh": [],
+    "the": {
+     "loai": "duong",
+     "tieu": "AGRIBANK BÁN RA USD (ĐỒNG)",
+     "nguon": "CafeF 9/12/2026; Thời báo Tài chính VN 9/12/2026 (giá NH lúc 10h 12/12)",
+     "diem": [
+      26200,
+      26300
+     ],
+     "nhan": [
+      "9/12",
+      "12/12"
+     ],
+     "dv": "",
+     "nd": 0,
+     "nhan_so": "GIÁ BÁN RA"
+    },
+    "tu_khoa": [
+     "khoan",
+     "100 đồng"
+    ],
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "AGRIBANK BÁN RA · ĐỒNG/USD",
+     "a": [
+      "9/12",
+      26200
+     ],
+     "b": [
+      "12/12",
+      26300
+     ],
+     "dv": "",
+     "tu_b": "26.300",
+     "max": 26400,
+     "nguon": "Thời báo Tài chính VN 9/12/2026 (giá NH lúc 10h 12/12)"
+    }
+   },
+   {
+    "chu_to": "1.000 ĐÔ TỐN THÊM",
+    "loi": "Đổi ra tiền cho dễ hình dung. Mua 1.000 đô ở Agribank hôm 9/12 hết 26,2 triệu đồng. Sáng 12/12 hết 26,3 triệu đồng. Chỉ sau ba ngày, nhà mình trả thêm 100 nghìn đồng.",
+    "loi_doc": "Đổi ra tiền cho dễ hình dung. Mua một nghìn đô ở Agribank hôm chín tháng mười hai hết hai mươi sáu triệu hai trăm nghìn đồng. Sáng mười hai tháng mười hai hết hai mươi sáu triệu ba trăm nghìn đồng. Chỉ sau ba ngày, nhà mình trả thêm một trăm nghìn đồng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "MUA 1.000 USD Ở AGRIBANK (TRIỆU ĐỒNG)",
+     "nguon": "Tính từ giá bán ra – CafeF 9/12/2026; Thời báo Tài chính VN 9/12/2026 (giá NH lúc 10h 12/12)",
+     "hang": [
+      [
+       "9/12",
+       26.2
+      ],
+      [
+       "12/12",
+       26.3
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 26.5,
+     "min": 26,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "100 nghìn"
+    ]
+   },
+   {
+    "chu_to": "CẢ THÁNG 11",
+    "loi": "Giờ anh chị nhìn rộng hơn. Theo Thời báo Tài chính, tỷ giá liên ngân hàng cuối tháng 11 vẫn thấp hơn đầu năm 1,7%, chốt ở 25.852 đồng. Nhưng từ 30/11 đến 4/12, tỷ giá đã tăng thêm 1,4%.",
+    "loi_doc": "Giờ anh chị nhìn rộng hơn. Theo Thời báo Tài chính, tỷ giá liên ngân hàng cuối tháng mười một vẫn thấp hơn đầu năm một phẩy bảy phần trăm, chốt ở hai mươi lăm nghìn tám trăm năm mươi hai đồng. Nhưng từ ba mươi tháng mười một đến bốn tháng mười hai, tỷ giá đã tăng thêm một phẩy bốn phần trăm.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "TỶ GIÁ LIÊN NGÂN HÀNG",
+     "dong": [
+      [
+       "CUỐI 11: 25.852 Đ",
+       80,
+       "vang"
+      ],
+      [
+       "THẤP HƠN ĐẦU NĂM 1,7%",
+       52,
+       "trang"
+      ],
+      [
+       "30/11–4/12: TĂNG 1,4%",
+       60,
+       "do"
+      ]
+     ],
+     "nguon": "Thời báo Tài chính VN 9/12/2026"
+    },
+    "tu_khoa": [
+     "1,7%",
+     "1,4%"
+    ]
+   },
+   {
+    "chu_to": "VÌ SAO ĐÔ MẠNH",
+    "loi": "Lý do nằm ở bên ngoài. Ngày 9/12, chỉ số đô la Mỹ quanh 104,75 điểm, gần mức cao nhất trong 21 tháng, khi thị trường chờ quyết định lãi suất của Fed.",
+    "loi_doc": "Lý do nằm ở bên ngoài. Ngày chín tháng mười hai, chỉ số đô la Mỹ quanh một trăm lẻ bốn phẩy tám điểm, gần mức cao nhất trong hai mươi mốt tháng, khi thị trường chờ quyết định lãi suất của Fed.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CHỈ SỐ ĐÔ LA MỸ · 9/12",
+     "dong": [
+      [
+       "104,75 ĐIỂM",
+       100,
+       "vang"
+      ],
+      [
+       "GẦN ĐỈNH 21 THÁNG",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 9/12/2026"
+    },
+    "tu_khoa": [
+     "104,75",
+     "Fed"
+    ]
+   },
+   {
+    "chu_to": "MẶT KIA CỦA ĐỒNG ĐÔ",
+    "loi": "Công bằng mà nói, tin không chỉ có một chiều. Tỷ giá trung tâm ngày 9/12 là 25.694 đồng, còn giảm 1 đồng so với phiên trước. Cả năm, tỷ giá liên ngân hàng vẫn đang thấp hơn đầu năm.",
+    "loi_doc": "Công bằng mà nói, tin không chỉ có một chiều. Tỷ giá trung tâm ngày chín tháng mười hai là hai mươi lăm nghìn sáu trăm chín mươi bốn đồng, còn giảm một đồng so với phiên trước. Cả năm, tỷ giá liên ngân hàng vẫn đang thấp hơn đầu năm.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "TỶ GIÁ TRUNG TÂM · 9/12",
+     "dong": [
+      [
+       "25.694 Đ/USD",
+       96,
+       "vang"
+      ],
+      [
+       "GIẢM 1 ĐỒNG",
+       60,
+       "xanh"
+      ]
+     ],
+     "nguon": "CafeF 9/12/2026"
+    },
+    "tu_khoa": [
+     "25.694"
+    ]
+   },
+   {
+    "chu_to": "CHÊNH 380 ĐỒNG",
+    "loi": "Còn điều thứ hai, mới thật bất ngờ. Sáng 12/12, Agribank mua vào 25.920 đồng nhưng bán ra 26.300 đồng. Mua 1.000 đô rồi bán lại ngay, nhà mình mất khoảng 380 nghìn đồng, nhiều gấp gần bốn lần khoản tăng ba ngày qua.",
+    "loi_doc": "Còn điều thứ hai, mới thật bất ngờ. Sáng mười hai tháng mười hai, Agribank mua vào hai mươi lăm nghìn chín trăm hai mươi đồng nhưng bán ra hai mươi sáu nghìn ba trăm đồng. Mua một nghìn đô rồi bán lại ngay, nhà mình mất khoảng ba trăm tám mươi nghìn đồng, nhiều gấp gần bốn lần khoản tăng ba ngày qua.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "AGRIBANK SÁNG 12/12 (ĐỒNG/USD)",
+     "nguon": "Thời báo Tài chính VN 9/12/2026 (giá NH lúc 10h 12/12)",
+     "hang": [
+      [
+       "MUA VÀO",
+       25920
+      ],
+      [
+       "BÁN RA",
+       26300
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 26400,
+     "min": 25800,
+     "nd": 0
+    },
+    "tu_khoa": [
+     "380 nghìn",
+     "bất ngờ"
+    ],
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "1.000 USD · NGHÌN ĐỒNG",
+     "a": [
+      "TĂNG 3 NGÀY",
+      100
+     ],
+     "b": [
+      "CHÊNH MUA–BÁN",
+      380
+     ],
+     "dv": "",
+     "tu_b": "380",
+     "max": 400,
+     "nguon": "Tính từ Thời báo Tài chính VN 9/12/2026 (giá NH lúc 10h 12/12)"
+    }
+   }
+  ]
+ },
+ {
+  "tags": [],
+  "toc": 1.05,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "key": "SN1212LUADAO",
+  "tieu_de": "Cuộc gọi video chỉ 24 giây thấy đúng mặt người quen: vì sao vẫn có thể là lừa đảo???",
+  "hook": [
+   "THẤY ĐÚNG MẶT",
+   "VẪN BỊ LỪA?"
+  ],
+  "nhan": "CẢNH BÁO · 9/12/2026",
+  "short_caption": "Công an TP Hà Nội cảnh báo kẻ gian chiếm tài khoản nhắn tin, dựng mặt và giọng giả rồi gọi video khoảng 24 giây xin chuyển tiền; ba nạn nhân giả danh công an đều sinh từ 1954 đến 1962. Nguồn: CafeF 9/12/2026.",
+  "broll": [],
+  "broll_tim": "online scam smartphone",
+  "cau_hoi": {
+   "chu_to": "NHÀ MÌNH THÌ SAO?",
+   "loi": "Người thân gọi video xin chuyển tiền gấp, anh chị A: cúp máy gọi lại số thường, hay B: hỏi một chuyện riêng chỉ hai người biết?",
+   "loi_doc": "Người thân gọi video xin chuyển tiền gấp, anh chị A: cúp máy gọi lại số thường, hay B: hỏi một chuyện riêng chỉ hai người biết?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "NHÀ MÌNH THÌ SAO?",
+    "dong": [
+     [
+      "A: GỌI LẠI",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: HỎI CHUYỆN RIÊNG",
+      64,
+      "do"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "THẤY MẶT LÀ THẬT?",
+    "loi": "Người thân gọi video Zalo, thấy đúng mặt, đúng giọng, xin chuyển tiền gấp, anh chị có chuyển không? Xem đến cuối, điều thứ hai mới bất ngờ. Công an TP Hà Nội vừa cảnh báo chiêu này.",
+    "loi_doc": "Người thân gọi video Zalo, thấy đúng mặt, đúng giọng, xin chuyển tiền gấp, anh chị có chuyển không? Xem đến cuối, điều thứ hai mới bất ngờ. Công an thành phố Hà Nội vừa cảnh báo chiêu này.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CÔNG AN TP HÀ NỘI CẢNH BÁO",
+     "dong": [
+      [
+       "GỌI VIDEO ZALO",
+       80,
+       "vang"
+      ],
+      [
+       "XIN CHUYỂN TIỀN GẤP",
+       60,
+       "do"
+      ]
+     ],
+     "nguon": "CafeF 9/12/2026 (theo Thanh Niên Việt)"
+    },
+    "tu_khoa": [
+     "Zalo"
+    ],
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "THẤY ĐÚNG MẶT",
+      "LÀ THẬT?"
+     ],
+     "lat": "CHƯA CHẮC",
+     "tu": "bất ngờ",
+     "phu": "CafeF · 9/12/2026"
+    }
+   },
+   {
+    "chu_to": "BƯỚC 1: CHIẾM ZALO",
+    "loi": "Chiêu bắt đầu rất nhẹ nhàng. Kẻ gian gửi đường link mời bình chọn, nhận quà hay xác thực tài khoản. Người nhận nhập mật khẩu hoặc mã OTP, thế là Zalo rơi vào tay kẻ gian.",
+    "loi_doc": "Chiêu bắt đầu rất nhẹ nhàng. Kẻ gian gửi đường link mời bình chọn, nhận quà hay xác thực tài khoản. Người nhận nhập mật khẩu hoặc mã OTP, thế là Zalo rơi vào tay kẻ gian.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "BƯỚC 1",
+     "dong": [
+      [
+       "LINK BÌNH CHỌN, NHẬN QUÀ",
+       60,
+       "vang"
+      ],
+      [
+       "NHẬP OTP = MẤT ZALO",
+       64,
+       "do"
+      ]
+     ],
+     "nguon": "CafeF 9/12/2026 (theo Thanh Niên Việt)"
+    },
+    "tu_khoa": [
+     "OTP"
+    ]
+   },
+   {
+    "chu_to": "BƯỚC 2: DỰNG MẶT GIẢ",
+    "loi": "Sau đó kẻ gian gom ảnh, video công khai để dựng khuôn mặt và giọng nói giả. Rồi gọi video cho người trong danh bạ. Trong một vụ được phân tích, cuộc gọi chỉ dài khoảng 24 giây.",
+    "loi_doc": "Sau đó kẻ gian gom ảnh, video công khai để dựng khuôn mặt và giọng nói giả. Rồi gọi video cho người trong danh bạ. Trong một vụ được phân tích, cuộc gọi chỉ dài khoảng hai mươi tư giây.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CUỘC GỌI VIDEO GIẢ",
+     "dong": [
+      [
+       "KHOẢNG 24 GIÂY",
+       100,
+       "do"
+      ],
+      [
+       "ĐỦ ĐỂ XIN TIỀN",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 9/12/2026 (theo Thanh Niên Việt)"
+    },
+    "tu_khoa": [
+     "24 giây"
+    ]
+   },
+   {
+    "chu_to": "GIẢ CẢ CÔNG AN",
+    "loi": "Chiêu thứ hai còn táo bạo hơn. Kẻ gian xưng cán bộ công an, nói anh chị dính vào vụ án, rồi gọi video có người mặc sắc phục tự xưng đại tá, ép chuyển tiền tiết kiệm để chứng minh trong sạch.",
+    "loi_doc": "Chiêu thứ hai còn táo bạo hơn. Kẻ gian xưng cán bộ công an, nói anh chị dính vào vụ án, rồi gọi video có người mặc sắc phục tự xưng đại tá, ép chuyển tiền tiết kiệm để chứng minh trong sạch.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "GIẢ DANH CÔNG AN",
+     "dong": [
+      [
+       "NGƯỜI MẶC SẮC PHỤC",
+       60,
+       "vang"
+      ],
+      [
+       "ÉP CHUYỂN TIẾT KIỆM",
+       64,
+       "do"
+      ]
+     ],
+     "nguon": "CafeF 9/12/2026 (theo Thanh Niên Việt)"
+    },
+    "tu_khoa": [
+     "đại tá"
+    ]
+   },
+   {
+    "chu_to": "BA VỤ GẦN ĐÂY",
+    "loi": "Bài báo kể lại ba vụ đáng chú ý. Trước đó ở Hà Nội, một ông bị ép rút hai sổ tiết kiệm hơn 2 tỷ đồng. Ngày 1/12 ở Hà Tĩnh, một bà bị nói nợ 96 triệu đồng. Ngày 4/12 ở Hưng Yên, một cụ bà bị đòi 100 triệu đồng.",
+    "loi_doc": "Bài báo kể lại ba vụ đáng chú ý. Trước đó ở Hà Nội, một ông bị ép rút hai sổ tiết kiệm hơn hai tỷ đồng. Ngày một tháng mười hai ở Hà Tĩnh, một bà bị nói nợ chín mươi sáu triệu đồng. Ngày bốn tháng mười hai ở Hưng Yên, một cụ bà bị đòi một trăm triệu đồng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "SỐ TIỀN BỊ NHẮM TỚI (TRIỆU ĐỒNG)",
+     "nguon": "CafeF 9/12/2026 (theo Thanh Niên Việt)",
+     "hang": [
+      [
+       "HÀ TĨNH 1/12",
+       96
+      ],
+      [
+       "HƯNG YÊN 4/12",
+       100
+      ],
+      [
+       "HÀ NỘI",
+       2000
+      ]
+     ],
+     "noi": [
+      2
+     ],
+     "dv": "",
+     "max": 2100,
+     "nd": 0
+    },
+    "tu_khoa": [
+     "2 tỷ",
+     "96 triệu"
+    ]
+   },
+   {
+    "chu_to": "NHƯNG KHOAN",
+    "loi": "Nhưng khoan, cả ba vụ đều giữ được tiền. Bà ở Hà Tĩnh không chuyển mà đến công an xã. Ở Hưng Yên, công an phối hợp HDBank chặn giao dịch. Ông ở Hà Nội ghé công an xã trên đường ra ngân hàng.",
+    "loi_doc": "Nhưng khoan, cả ba vụ đều giữ được tiền. Bà ở Hà Tĩnh không chuyển mà đến công an xã. Ở Hưng Yên, công an phối hợp HDBank chặn giao dịch. Ông ở Hà Nội ghé công an xã trên đường ra ngân hàng.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CẢ 3 VỤ",
+     "dong": [
+      [
+       "GIỮ ĐƯỢC TIỀN",
+       96,
+       "xanh"
+      ],
+      [
+       "NHỜ HỎI CÔNG AN XÃ",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 9/12/2026 (theo Thanh Niên Việt)"
+    },
+    "tu_khoa": [
+     "khoan",
+     "giữ được"
+    ],
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "BA VỤ LỪA",
+      "MẤT TIỀN?"
+     ],
+     "lat": "GIỮ ĐƯỢC CẢ BA",
+     "tu": "khoan",
+     "phu": "CafeF · 9/12/2026"
+    }
+   },
+   {
+    "chu_to": "ĐIỀU THỨ HAI",
+    "loi": "Còn điều thứ hai, mới thật bất ngờ. Cả ba nạn nhân đều sinh từ năm 1954 đến 1962. Người bị nhắm tới nhiều là ông bà, cha mẹ mình, những người ít quen gọi video và có sẵn sổ tiết kiệm.",
+    "loi_doc": "Còn điều thứ hai, mới thật bất ngờ. Cả ba nạn nhân đều sinh từ năm một nghìn chín trăm năm mươi tư đến một nghìn chín trăm sáu mươi hai. Người bị nhắm tới nhiều là ông bà, cha mẹ mình, những người ít quen gọi video và có sẵn sổ tiết kiệm.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CẢ 3 NẠN NHÂN SINH",
+     "dong": [
+      [
+       "1954 – 1962",
+       100,
+       "vang"
+      ],
+      [
+       "CHA MẸ, ÔNG BÀ MÌNH",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF 9/12/2026 (theo Thanh Niên Việt)"
+    },
+    "tu_khoa": [
+     "1954",
+     "1962"
+    ]
+   },
+   {
+    "chu_to": "CÁCH TỰ BẢO VỆ",
+    "loi": "Công an dặn mấy điều. Công an không bao giờ bắt chuyển tiền vào tài khoản cá nhân để chứng minh vô tội. Hình đứng yên, khẩu hình không khớp lời là dấu hiệu giả. Bị hỏi vay tiền thì cúp máy, gọi lại bằng số thường.",
+    "loi_doc": "Công an dặn mấy điều. Công an không bao giờ bắt chuyển tiền vào tài khoản cá nhân để chứng minh vô tội. Hình đứng yên, khẩu hình không khớp lời là dấu hiệu giả. Bị hỏi vay tiền thì cúp máy, gọi lại bằng số thường.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "NHỚ 3 ĐIỀU",
+     "dong": [
+      [
+       "KHÔNG GỬI OTP",
+       60,
+       "vang"
+      ],
+      [
+       "CÚP MÁY, GỌI LẠI",
+       60,
+       "trang"
+      ],
+      [
+       "ĐẾN CÔNG AN XÃ",
+       60,
+       "xanh"
+      ]
+     ],
+     "nguon": "CafeF 9/12/2026 (theo Thanh Niên Việt)"
+    },
+    "tu_khoa": [
+     "gọi lại"
+    ]
+   }
+  ]
+ }
+]
