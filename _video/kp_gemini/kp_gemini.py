@@ -76,13 +76,16 @@ for i, (h, ten, ngach, tk) in enumerate(KENH):
          "xưng 'mình' gọi 'bạn', giọng kể tự nhiên, câu mới hoàn toàn (không chép nguyên câu). BẮT BUỘC: giữ đúng mọi con số, ngày, tên như bản gốc, "
          "số vẫn VIẾT BẰNG CHỮ như bản gốc; KHÔNG thêm số hay sự kiện mới; không hô mua bán, không dự báo giá, không khuyến nghị, không dùng các từ "
          "'môi giới', 'MBS', 'hư cấu'; cảnh cuối kết bằng một câu hỏi mở và mời xem video đầy đủ trên kênh chính Chứng Khoán Huy Nguyễn. "
-         "Trả JSON: {\"title\": tiêu đề ≤70 ký tự MỞ ĐẦU bằng cụm từ người ta hay tìm, chỉ dùng số có trong tiêu đề gốc, "
+         "Trả JSON: {\"title\": tiêu đề ≤70 ký tự, câu tiếng Việt tự nhiên, MỞ ĐẦU bằng cụm từ người ta hay tìm (vd 'Giá vàng', 'Lãi suất tiết kiệm', 'Giá đất'), số viết bằng CHỮ SỐ và chỉ dùng số có trong tiêu đề gốc, "
          "\"chuong\": [tên chương mỗi cảnh], \"loi\": [lời đọc mỗi cảnh], \"tags\": [6 thẻ], \"mo_ta2\": 2 câu tóm tắt có từ khoá}.\n"
          + json.dumps(ds, ensure_ascii=False))
     r = gemini(p); import time; time.sleep(20)
     if not r or len(r.get("loi", [])) != len(sc): print("bo kenh", h, "gemini sai"); continue
     txt = " ".join(r["loi"]) + r.get("title", "")
     la = so(r.get("title", "")) - so(m0.get("title", "") + " " + m0.get("mo_ta", "") + " " + json.dumps(sc, ensure_ascii=False))
+    tt = r.get("title", "")
+    if not re.search(r"\d", tt) and re.search(r"\b(phẩy|nghìn|mươi|trăm)\b", tt, re.I): la = la | {"tieu_de_so_bang_chu"}
+    if tt.istitle() and len(tt.split()) > 6: r["title"] = tt[0] + tt[1:].lower()
     if CAM.search(txt) or la:
         print("bo kenh", h, "vi pham luat", CAM.findall(txt)[:3], la); continue
     sc2 = copy.deepcopy(sc)
