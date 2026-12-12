@@ -11795,9 +11795,9 @@ try{(function(){if(/[?&]notuitt\b/.test(location.search))return;const EN=()=>win
  const iv=setInterval(()=>{try{if(creating||!hero)return;clearInterval(iv);if(TU.tnBox||INV.bag.some(i=>i&&i.tnBox))return;if(TU.realm>1||TU.tang>2||(TU.tut!=null&&TU.tut>=TUTS.length))return;give()}catch(e){console.warn('tuitt',e)}},1500);
 })()}catch(e){console.warn('tuitt',e)}
 
-/* ===== CÂN BẰNG RƠI ĐỒ v2 (12/12, anh Huy: "quái cùi rơi tím là ẩu, trắng xanh hiếm thì tím — cân bằng lại tỉ lệ rơi đồ"): phẩm đồ rơi theo loại quái (trước boss cũng rơi phẩm y như quái thường). Quái thường: Phàm 62%, Lam 28%, Lục 8,5%, Tím 1,3%, Hoàng 0,2%. Tinh anh: Phàm 35%, Lam 38%, Lục 19%, Tím 6,5%, Hoàng 1,3%, Xích 0,2% + chắc chắn rơi thêm 1 món. Boss: Lam 25%, Lục 40%, Tím 25%, Hoàng 8%, Xích 1,7%, Bạch Ngân 0,3%. Trần phẩm theo cấp giữ nguyên cho quái thường (dưới cấp 30 chỉ Phàm/Lam), tinh anh +1, boss +2. Hoàng trở lên vẫn qua lớp giảm của CÂN BẰNG BOSS 3/12. Bí Cảnh, rương giữ nguyên. Tắt: ?norodo2 ===== */
+/* ===== CÂN BẰNG RƠI ĐỒ v2 (12/12, anh Huy: "quái cùi rơi tím là ẩu, trắng xanh hiếm thì tím — cân bằng lại tỉ lệ rơi đồ"): phẩm đồ rơi theo loại quái (trước boss cũng rơi phẩm y như quái thường). Quái thường: Phàm 62%, Lam 28%, Lục 8,5%, Tím 1,3%, Hoàng 0,2%. Tinh anh: Phàm 35%, Lam 38%, Lục 19%, Tím 6,5%, Hoàng 1,3%, Xích 0,2% + chắc chắn rơi thêm 1 món. Boss: Lam 25%, Lục 40%, Tím 25%, Hoàng 8%, Xích 1,95%, Bạch Ngân 0,05% (12/12 tối: Bạch Ngân là đồ cuối, khó nhất). Trần phẩm theo cấp giữ nguyên cho quái thường (dưới cấp 30 chỉ Phàm/Lam), tinh anh +1, boss +2. Hoàng trở lên vẫn qua lớp giảm của CÂN BẰNG BOSS 3/12. Bí Cảnh, rương giữ nguyên. Tắt: ?norodo2 ===== */
 try{(function(){if(/[?&]norodo2\b/.test(location.search))return;
- const W={mob:[62,28,8.5,1.3,.2,0,0],elite:[35,38,19,6.5,1.3,.2,0],boss:[0,25,40,25,8,1.7,.3]};let K='mob';
+ const W={mob:[62,28,8.5,1.3,.2,0,0],elite:[35,38,19,6.5,1.3,.2,0],boss:[0,25,40,25,8,1.95,.05]};let K='mob';
  const roll=w=>{let r=Math.random()*w.reduce((a,b)=>a+b,0);for(let i=0;i<w.length;i++){r-=w[i];if(r<0)return i}return 0};
  const _tl=tierForLv;tierForLv=function(lv){const k=K,cap=Math.min(6,Math.floor((lv||1)/30)+1+(k==='boss'?2:k==='elite'?1:0));return Math.min(cap,roll(W[k]))};
  const isE=e=>e&&(e.elite||/Tinh Anh/.test(e.name||''));
