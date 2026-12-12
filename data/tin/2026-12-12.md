@@ -60,6 +60,9 @@
 - **[4] WGC: 'Giá vàng khó giảm mạnh năm tới, trừ khi có cú sốc lớn'** – VnExpress Kinh doanh · Fri, 11 Dec 2026
   Hội đồng Vàng thế giới cho rằng giá vàng có thể phục hồi 10-20% nếu kinh tế xấu đi, hoặc cũng có thể giảm trong biên độ 10% nếu lạm phát dai dẳng.
   https://vnexpress.net/wgc-gia-vang-kho-giam-manh-nam-toi-tru-khi-co-cu-soc-lon-5154729.html
+- **[4] Mỹ mất 5 năm, tốn hơn 1,4 tỉ USD để lần đầu tháo dỡ một tàu sân bay hạt nhân** – Tuổi Trẻ Thế giới · 12/12/2026 6:39:
+  Tàu sân bay USS Enterprise sau hơn 50 năm phục vụ sẽ mất 5 năm để tháo dỡ, với chi phí lên tới 1,43 tỉ USD.
+  https://tuoitre.vn/my-mat-5-nam-ton-hon-14-ti-usd-de-lan-dau-thao-do-mot-tau-san-bay-hat-nhan-100261212182256427.htm
 - **[4] Tổng Bí thư, Chủ tịch Trung Quốc Tập Cận Bình sẽ tham dự hội nghị G20 tại Mỹ** – Tuổi Trẻ Thế giới · 12/11/2026 3:47:
   Bộ Ngoại giao Trung Quốc xác nhận Tổng Bí thư, Chủ tịch Trung Quốc Tập Cận Bình sẽ đến thành phố Miami (bang Florida, Mỹ) để dự hội nghị thượng đỉnh G20.
   https://tuoitre.vn/tong-bi-thu-chu-tich-trung-quoc-tap-can-binh-se-tham-du-hoi-nghi-g20-tai-my-100261211153457488.htm
@@ -72,6 +75,3 @@
 - **[4] Tổng thống Trump nói sẽ gia hạn đình chiến thương mại với Trung Quốc** – Thanh Niên Thế giới · Fri, 11 Dec 26 0
   Thỏa thuận đình chiến thương mại giữa Mỹ và Trung Quốc, với nội dung tạm dừng một số thuế suất và hạn chế xuất khẩu hàng hóa, dự kiến hết hạn vào tháng tới.
   https://thanhnien.vn/tong-thong-trump-noi-se-gia-han-dinh-chien-thuong-mai-voi-trung-quoc-185261211074643229.htm
-- **[4] Triều Tiên phóng tên lửa, Mỹ - Hàn tái khẳng định mục tiêu 'phi hạt nhân hóa'** – Thanh Niên Thế giới · Thu, 10 Dec 26 1
-  Hàn Quốc và Nhật Bản đã cáo buộc CHDCND Triều Tiên tiến hành vụ phóng vật thể nghi là tên lửa đạn đạo ra vùng biển phía đông ngày 10.12.
-  https://thanhnien.vn/trieu-tien-phong-ten-lua-my-han-tai-khang-dinh-muc-tieu-phi-hat-nhan-hoa-18526121016432769.htm
