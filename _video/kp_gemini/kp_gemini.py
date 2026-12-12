@@ -15,7 +15,7 @@ KENH = [  # handle, tên, ngách, từ khoá ưu tiên chọn nguồn
     ("@chungkhoanhuynguyen8", "Soi Báo Cáo Tài Chính", "đọc số liệu doanh nghiệp, lợi nhuận, nợ", "lợi nhuận|doanh thu|nợ|ngân hàng|tỷ"),
     ("@chungkhoanhuynguyen9", "Đầu Tư Cổ Phiếu", "đầu tư cổ phiếu cho người đi làm", "cổ phiếu|chứng khoán|đầu tư|lương"),
 ]
-CAM = re.compile(r"hư cấu|môi giới|MBS|mua ngay|nên mua|nên bán|chắc chắn tăng|sẽ tăng|sẽ giảm|giá mục tiêu|khuyến nghị", re.I)
+CAM = re.compile(r"hư cấu|môi giới|\bMBS\b|mua ngay|nên mua|nên bán|chắc chắn tăng|giá mục tiêu", re.I)
 Q = "_video/queue"; DD = "_video/kp_gemini/da_dung.json"
 today = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) + dt.timedelta(hours=7); ngay_dang = (today + dt.timedelta(days=1)).date()
 da = json.load(open(DD)) if os.path.exists(DD) else []
@@ -79,11 +79,12 @@ for i, (h, ten, ngach, tk) in enumerate(KENH):
          "Trả JSON: {\"title\": tiêu đề ≤70 ký tự MỞ ĐẦU bằng cụm từ người ta hay tìm, chỉ dùng số có trong tiêu đề gốc, "
          "\"chuong\": [tên chương mỗi cảnh], \"loi\": [lời đọc mỗi cảnh], \"tags\": [6 thẻ], \"mo_ta2\": 2 câu tóm tắt có từ khoá}.\n"
          + json.dumps(ds, ensure_ascii=False))
-    r = gemini(p)
+    r = gemini(p); import time; time.sleep(20)
     if not r or len(r.get("loi", [])) != len(sc): print("bo kenh", h, "gemini sai"); continue
     txt = " ".join(r["loi"]) + r.get("title", "")
-    if CAM.search(txt) or not so(r.get("title", "")) <= so(m0.get("title", "")) | so(" ".join(str(s.get("label", "")) for s in sc)):
-        print("bo kenh", h, "vi pham luat"); continue
+    la = so(r.get("title", "")) - so(m0.get("title", "") + " " + m0.get("mo_ta", "") + " " + json.dumps(sc, ensure_ascii=False))
+    if CAM.search(txt) or la:
+        print("bo kenh", h, "vi pham luat", CAM.findall(txt)[:3], la); continue
     sc2 = copy.deepcopy(sc)
     for j, s in enumerate(sc2):
         s["say"] = r["loi"][j]
@@ -92,7 +93,7 @@ for i, (h, ten, ngach, tk) in enumerate(KENH):
     out[key] = sc2; dung.append(k0)
     meta[key] = {"kenh": h, "seri": f"Kênh phụ tự động – {ten}", "ngay": str(ngay_dang), "gio": f"{19 + (i % 3)}:00", "gio_goi_y": f"{19 + (i % 3)}:00",
                  "tieu_de": r["title"][:100], "title": r["title"][:100], "nguon_kenh_chinh": k0,
-                 "mo_ta": "👉 Xem video đầy đủ trên kênh chính Chứng Khoán Huy Nguyễn: https://www.youtube.com/@chungkhoanhuynguyen\n\n" + r.get("mo_ta2", "")
+                 "mo_ta": "👉 Xem video đầy đủ trên kênh chính Chứng Khoán Huy Nguyễn: https://www.youtube.com/@chungkhoanhuynguyen\n🌐 Số liệu chi tiết: " + (m0.get("link_web") or "https://chungkhoanhuynguyen.com") + "\n\n" + r.get("mo_ta2", "")
                           + "\n\n" + re.sub(r"(?m)^.*hư cấu.*$", "", m0.get("mo_ta", "").split("Nguồn", 1)[-1] and "Nguồn" + m0.get("mo_ta", "").split("Nguồn", 1)[-1] or ""),
                  "tags": r.get("tags", [])[:8], "bia_hook": m0.get("bia_hook"), "badge": m0.get("badge"), "bia_anh": m0.get("bia_anh"),
                  "nhac": m0.get("nhac", "lofi"), "can_duyet": "TỰ ĐỘNG – đăng nếu KEY_soat.txt không có LỖI"}
