@@ -12054,17 +12054,21 @@ try{(function(){if(/[?&]nosgd\b/.test(location.search))return;const t=(a,b)=>win
  // ---- giao dịch
  const own=gi=>G[gi].g();
  function q(){return Math.max(1,Math.min(999,qty|0))}
- function slip(gi,n){return Math.min(.3,n/250)}
- function ask(gi,n){return live(gi)*Math.exp(slip(gi,n)/2)*(1+SP/2)}
- function bid(gi,n){return live(gi)*Math.exp(-slip(gi,n)/2)*(1-SP/2)}
+ const DEP={da:300,nkn:60,dpd:20,lk:90,dml:120,hoa:600};/* 12/12 anh Huy: sàn có thanh khoản — lệnh nhỏ khớp ngay ở giá thị trường, không đẩy giá; chỉ phần vượt lượng hàng chờ khớp mới trượt giá. Lượng chờ hồi lại nửa đời 60 giây */
+ function used(k,sd){const s=st();s.liq=s.liq||{};const o=s.liq[k+sd];if(!o)return 0;return o.v*Math.pow(.5,(Date.now()-o.t)/60000)}
+ function eat(k,sd,n){const s=st();s.liq=s.liq||{};s.liq[k+sd]={v:used(k,sd)+n,t:Date.now()}}
+ const dep=gi=>DEP[G[gi].k]||100,free=(gi,sd)=>Math.max(0,Math.floor(dep(gi)-used(G[gi].k,sd)));
+ function slip(gi,n,sd){const over=Math.max(0,n-free(gi,sd||'a'));return Math.min(.15,over/(dep(gi)*4))}
+ function ask(gi,n){return live(gi)*Math.exp(slip(gi,n,'a')/2)*(1+SP/2)}
+ function bid(gi,n){return live(gi)*Math.exp(-slip(gi,n,'b')/2)*(1-SP/2)}
  const margin=()=>Object.values(st().sh).reduce((a,o)=>a+(o.m||0),0);
  function act(a){const g=G[cur],n=q(),s=st();msg='';
-  if(a==='buy'){const cost=Math.ceil(ask(cur,n)*n*(1+FEE));if(TU.stone<cost){msg=t('Không đủ linh thạch.','Not enough spirit stones.');return}TU.stone-=cost;g.s(own(cur)+n);addImp(g.k,slip(cur,n));msg=t('Đã mua ','Bought ')+n+' '+GN(g)+' · -💎'+cost.toLocaleString('vi-VN');try{sfx('coin')}catch(e){}}
-  else if(a==='sell'){if(own(cur)<n){msg=t('Không đủ hàng trong túi.','Not enough in your bag.');return}const gain=Math.floor(bid(cur,n)*n*(1-FEE));g.s(own(cur)-n);TU.stone+=gain;addImp(g.k,-slip(cur,n));msg=t('Đã bán ','Sold ')+n+' '+GN(g)+' · +💎'+gain.toLocaleString('vi-VN');try{sfx('coin')}catch(e){}}
-  else if(a==='short'){const p=bid(cur,n),m=Math.ceil(p*n);if(margin()+m>SCAP()){msg=t('Vượt hạn mức ký quỹ khống (','Short margin limit (')+SCAP().toLocaleString('vi-VN')+')';return}if(TU.stone<m){msg=t('Cần ký quỹ ','Need margin ')+'💎'+m.toLocaleString('vi-VN');return}TU.stone-=m;const o=s.sh[g.k]||{q:0,avg:0,m:0};o.avg=(o.avg*o.q+p*n)/(o.q+n);o.q+=n;o.m+=m;s.sh[g.k]=o;addImp(g.k,-slip(cur,n));msg=t('Bán khống ','Shorted ')+n+' '+GN(g)+' @'+fmt(p)}
+  if(a==='buy'){const cost=Math.ceil(ask(cur,n)*n*(1+FEE));if(TU.stone<cost){msg=t('Không đủ linh thạch.','Not enough spirit stones.');return}TU.stone-=cost;g.s(own(cur)+n);addImp(g.k,slip(cur,n,'a'));eat(g.k,'a',n);msg=t('Đã mua ','Bought ')+n+' '+GN(g)+' · -💎'+cost.toLocaleString('vi-VN');try{sfx('coin')}catch(e){}}
+  else if(a==='sell'){if(own(cur)<n){msg=t('Không đủ hàng trong túi.','Not enough in your bag.');return}const gain=Math.floor(bid(cur,n)*n*(1-FEE));g.s(own(cur)-n);TU.stone+=gain;addImp(g.k,-slip(cur,n,'b'));eat(g.k,'b',n);msg=t('Đã bán ','Sold ')+n+' '+GN(g)+' · +💎'+gain.toLocaleString('vi-VN');try{sfx('coin')}catch(e){}}
+  else if(a==='short'){const p=bid(cur,n),m=Math.ceil(p*n);if(margin()+m>SCAP()){msg=t('Vượt hạn mức ký quỹ khống (','Short margin limit (')+SCAP().toLocaleString('vi-VN')+')';return}if(TU.stone<m){msg=t('Cần ký quỹ ','Need margin ')+'💎'+m.toLocaleString('vi-VN');return}TU.stone-=m;const o=s.sh[g.k]||{q:0,avg:0,m:0};o.avg=(o.avg*o.q+p*n)/(o.q+n);o.q+=n;o.m+=m;s.sh[g.k]=o;addImp(g.k,-slip(cur,n,'b'));eat(g.k,'b',n);msg=t('Bán khống ','Shorted ')+n+' '+GN(g)+' @'+fmt(p)}
   else if(a==='cover'){const o=s.sh[g.k];if(!o||o.q<=0){msg=t('Chưa có lệnh khống.','No short position.');return}const k=Math.min(n,o.q);cover(cur,k,false)}
   saveTL();try{refreshTL()}catch(e){}ui()}
- function cover(gi,k,burn){const g=G[gi],s=st(),o=s.sh[g.k],p=ask(gi,k),mm=o.m*k/o.q,pnl=(o.avg-p)*k,back=Math.max(0,Math.floor(mm+pnl-p*k*FEE));TU.stone+=back;s.pnl+=back-mm;o.m-=mm;o.q-=k;if(o.q<=0)delete s.sh[g.k];addImp(g.k,slip(gi,k));
+ function cover(gi,k,burn){const g=G[gi],s=st(),o=s.sh[g.k],p=ask(gi,k),mm=o.m*k/o.q,pnl=(o.avg-p)*k,back=Math.max(0,Math.floor(mm+pnl-p*k*FEE));TU.stone+=back;s.pnl+=back-mm;o.m-=mm;o.q-=k;if(o.q<=0)delete s.sh[g.k];addImp(g.k,slip(gi,k,'a'));eat(g.k,'a',k);
   msg=(burn?'🔥 '+t('Cháy khống ','Short liquidated ')+GN(g)+' · ':t('Mua bù ','Covered ')+k+' '+GN(g)+' · ')+(back-mm>=0?'+':'')+Math.round(back-mm).toLocaleString('vi-VN')+' '+t('linh thạch','stones');if(burn)try{chat('🔥 '+msg,'s')}catch(e){}}
  function liq(){const s=st();let ch=false;G.forEach((g,gi)=>{const o=s.sh[g.k];if(o&&o.q>0&&(ask(gi,o.q)-o.avg)*o.q>=o.m*.8){cover(gi,o.q,true);ch=true}});if(ch){saveTL();try{refreshTL()}catch(e){}}}
  function ui(){if(!open)return;const s=st();$q('.bal').innerHTML='💎 <b>'+Math.floor(TU.stone||0).toLocaleString('vi-VN')+'</b>';
@@ -12072,7 +12076,7 @@ try{(function(){if(/[?&]nosgd\b/.test(location.search))return;const t=(a,b)=>win
   $q('.ls').innerHTML=G.map((g,i)=>{const c=chg(i);return '<div class="it'+(i===cur?' on':'')+'" data-a="g'+i+'"><span>'+g.ic+'</span><span>'+GN(g)+'<small style="opacity:.6"> ×'+own(i)+'</small></span><b class="'+(c>=0?'up':'dn')+'">'+fmt(live(i))+'</b><i class="'+(c>=0?'up':'dn')+'">'+(c>=0?'▲':'▼')+Math.abs(c).toFixed(1)+'%</i></div>'}).join('');
   const n=q();$q('.q span').textContent=n;const o=s.sh[G[cur].k];
   const bt=R.querySelectorAll('.bt button');bt[0].innerHTML=t('MUA','BUY')+'<br><small style="font-weight:600">💎'+Math.ceil(ask(cur,n)*n*(1+FEE)).toLocaleString('vi-VN')+'</small>';bt[1].innerHTML=t('BÁN','SELL')+'<br><small style="font-weight:600">💎'+Math.floor(bid(cur,n)*n*(1-FEE)).toLocaleString('vi-VN')+'</small>';bt[1].disabled=own(cur)<n;bt[3].disabled=!o;
-  let ps=t('Trong túi: ','In bag: ')+'<b>'+own(cur)+'</b>';if(o){const pl=(o.avg-ask(cur,o.q))*o.q;ps+=' · '+t('Khống ','Short ')+'<b>'+o.q+'</b> @'+fmt(o.avg)+' · '+t('Lãi/lỗ ','P/L ')+'<b class="'+(pl>=0?'up':'dn')+'">'+(pl>=0?'+':'')+Math.round(pl).toLocaleString('vi-VN')+'</b>'}
+  let ps=t('Trong túi: ','In bag: ')+'<b>'+own(cur)+'</b>';ps+=' · '+t('Chờ bán ','Asks ')+'<b>'+free(cur,'a')+'</b> · '+t('Chờ mua ','Bids ')+'<b>'+free(cur,'b')+'</b>';if(o){const pl=(o.avg-ask(cur,o.q))*o.q;ps+=' · '+t('Khống ','Short ')+'<b>'+o.q+'</b> @'+fmt(o.avg)+' · '+t('Lãi/lỗ ','P/L ')+'<b class="'+(pl>=0?'up':'dn')+'">'+(pl>=0?'+':'')+Math.round(pl).toLocaleString('vi-VN')+'</b>'}
   ps+='<br>'+(msg?'<span style="color:#ffe9a8">'+msg+'</span>':'<span style="opacity:.65">'+t('Phí sàn 0,5% · chênh mua bán 1,2% · khống ký quỹ 100%, lỗ 80% thì cháy','Fee 0.5% · spread 1.2% · shorts need 100% margin, liquidated at 80% loss')+'</span>');$q('.ps').innerHTML=ps;draw()}
  R.addEventListener('click',e=>{const el=e.target.closest('[data-a]');if(!el)return;const a=el.dataset.a;
   if(a==='x')return close();if(a.startsWith('tf')){tf=+a.slice(2);return ui()}if(a.startsWith('g')&&a.length<3){cur=+a.slice(1);msg='';qty=1;return ui()}
