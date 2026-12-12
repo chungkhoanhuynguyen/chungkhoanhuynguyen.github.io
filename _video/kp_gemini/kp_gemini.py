@@ -1,0 +1,96 @@
+# -*- coding: utf-8 -*-
+"""Video dài kênh YouTube phụ – TỰ ĐỘNG trên GitHub, 0 token Claude (anh Huy 13/12).
+Lấy video dài kênh chính đã DAT (số liệu đã đối chiếu) → Gemini (miễn phí) viết LẠI lời đọc theo ngách từng kênh phụ,
+GIỮ NGUYÊN hình/thẻ/biểu đồ và mọi con số → lô _video/queue/<ngày>_kpg → dispatch video.yml dựng.
+Luật: không thêm số mới, không hô mua bán, không dự báo, không 'môi giới'/'MBS', không 'hư cấu'."""
+import os, re, json, glob, datetime as dt, urllib.request, copy
+
+KENH = [  # handle, tên, ngách, từ khoá ưu tiên chọn nguồn
+    ("@chungkhoanhuynguyen2", "Cổ Phiếu Mỗi Ngày", "doanh nghiệp niêm yết, cổ phiếu, kết quả kinh doanh", "cổ phiếu|doanh nghiệp|lợi nhuận|nvidia|ngân hàng"),
+    ("@chungkhoanhuynguyen3", "Huy Invest", "đầu tư cá nhân, quản lý tiền, so sánh kênh đầu tư", "đầu tư|tiết kiệm|lãi|vàng|đất"),
+    ("@chungkhoanhuynguyen4", "Chứng Khoán Lướt Sóng Thần", "tâm lý thị trường, dòng tiền, khối ngoại", "VN-Index|khối ngoại|dòng tiền|chứng khoán"),
+    ("@chungkhoanhuynguyen5", "Vĩ Mô Nóng", "tin vĩ mô nóng chạm túi tiền", "lãi suất|tỷ giá|xăng|giá|thuế|nhà"),
+    ("@chungkhoanhuynguyen6", "Đầu Tư Tích Sản", "tích luỹ tài sản dài hạn, góp đều, giữ tiền", "vàng|tiết kiệm|tích|lương|nhà"),
+    ("@chungkhoanhuynguyen7", "Vĩ Mô Chứng Khoán Dễ Hiểu", "giải thích vĩ mô thật dễ hiểu cho người mới", "GDP|lạm phát|xuất khẩu|Trung Quốc|Mỹ"),
+    ("@chungkhoanhuynguyen8", "Soi Báo Cáo Tài Chính", "đọc số liệu doanh nghiệp, lợi nhuận, nợ", "lợi nhuận|doanh thu|nợ|ngân hàng|tỷ"),
+    ("@chungkhoanhuynguyen9", "Đầu Tư Cổ Phiếu", "đầu tư cổ phiếu cho người đi làm", "cổ phiếu|chứng khoán|đầu tư|lương"),
+]
+CAM = re.compile(r"hư cấu|môi giới|MBS|mua ngay|nên mua|nên bán|chắc chắn tăng|sẽ tăng|sẽ giảm|giá mục tiêu|khuyến nghị", re.I)
+Q = "_video/queue"; DD = "_video/kp_gemini/da_dung.json"
+today = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) + dt.timedelta(hours=7); ngay_dang = (today + dt.timedelta(days=1)).date()
+da = json.load(open(DD)) if os.path.exists(DD) else []
+
+def load_S(p):
+    g = {}; exec(open(p, encoding="utf-8").read(), g); return g.get("S", {}), g.get("META", {})
+
+nguon = []  # (key, scenes, meta, lô)
+for d in sorted(glob.glob(f"{Q}/2026*"))[-40:]:
+    if not os.path.exists(f"{d}/DAT.txt") or not os.path.exists(f"{d}/video_dai.py"): continue
+    dat = open(f"{d}/DAT.txt", encoding="utf-8").read()
+    try: S, M = load_S(f"{d}/video_dai.py")
+    except Exception as e: print("bo", d, e); continue
+    mj = json.load(open(f"{d}/meta.json")) if os.path.exists(f"{d}/meta.json") else M
+    for k, sc in S.items():
+        m = mj.get(k, {})
+        if k in da or k not in dat or m.get("kenh") != "@chungkhoanhuynguyen" or str(m.get("ngay", "9")) >= str(ngay_dang): continue  # kênh chính phải đăng trước
+        nguon.append((k, sc, m, d))
+print("nguon", len(nguon))
+
+def gemini(prompt):
+    key = os.environ["GEMINI_API_KEY"]
+    for model in [os.environ.get("GEMINI_MODEL") or "gemini-flash-latest", "gemini-2.5-flash"]:
+        try:
+            rq = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                data=json.dumps({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseMimeType": "application/json", "temperature": 0.8}}).encode(),
+                headers={"Content-Type": "application/json", "x-goog-api-key": key})
+            r = json.load(urllib.request.urlopen(rq, timeout=180))
+            return json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
+        except Exception as e: print("gemini loi", model, e)
+    return None
+
+so = lambda t: set(re.findall(r"\d+(?:[.,]\d+)*", t or ""))
+out, meta, px, dung = {}, {}, {}, []
+for i, (h, ten, ngach, tk) in enumerate(KENH):
+    ung = [n for n in nguon if n[0] not in dung and re.search(tk, n[2].get("title", ""), re.I)] or [n for n in nguon if n[0] not in dung]
+    if not ung: break
+    k0, sc, m0, d0 = ung[0]
+    ds = [{"i": j, "chuong": s.get("ch", ""), "loi": s.get("say", "")} for j, s in enumerate(sc)]
+    p = (f"Bạn viết lời đọc video YouTube tiếng Việt cho kênh \"{ten}\" (ngách: {ngach}). Dưới đây là kịch bản đã kiểm chứng của kênh chính "
+         f"\"{m0.get('title','')}\". Viết LẠI lời đọc TỪNG CẢNH (cùng số cảnh, cùng thứ tự, độ dài mỗi cảnh tương đương) theo góc nhìn của ngách, "
+         "xưng 'mình' gọi 'bạn', giọng kể tự nhiên, câu mới hoàn toàn (không chép nguyên câu). BẮT BUỘC: giữ đúng mọi con số, ngày, tên như bản gốc, "
+         "số vẫn VIẾT BẰNG CHỮ như bản gốc; KHÔNG thêm số hay sự kiện mới; không hô mua bán, không dự báo giá, không khuyến nghị, không dùng các từ "
+         "'môi giới', 'MBS', 'hư cấu'; cảnh cuối kết bằng một câu hỏi mở và mời xem video đầy đủ trên kênh chính Chứng Khoán Huy Nguyễn. "
+         "Trả JSON: {\"title\": tiêu đề ≤70 ký tự MỞ ĐẦU bằng cụm từ người ta hay tìm, chỉ dùng số có trong tiêu đề gốc, "
+         "\"chuong\": [tên chương mỗi cảnh], \"loi\": [lời đọc mỗi cảnh], \"tags\": [6 thẻ], \"mo_ta2\": 2 câu tóm tắt có từ khoá}.\n"
+         + json.dumps(ds, ensure_ascii=False))
+    r = gemini(p)
+    if not r or len(r.get("loi", [])) != len(sc): print("bo kenh", h, "gemini sai"); continue
+    txt = " ".join(r["loi"]) + r.get("title", "")
+    if CAM.search(txt) or not so(r.get("title", "")) <= so(m0.get("title", "")) | so(" ".join(str(s.get("label", "")) for s in sc)):
+        print("bo kenh", h, "vi pham luat"); continue
+    sc2 = copy.deepcopy(sc)
+    for j, s in enumerate(sc2):
+        s["say"] = r["loi"][j]
+        if s.get("ch") and j < len(r.get("chuong", [])): s["ch"] = r["chuong"][j]
+    key = f"KP{h[-1]}{ngay_dang:%d%m}"
+    out[key] = sc2; dung.append(k0)
+    meta[key] = {"kenh": h, "seri": f"Kênh phụ tự động – {ten}", "ngay": str(ngay_dang), "gio": f"{19 + (i % 3)}:00", "gio_goi_y": f"{19 + (i % 3)}:00",
+                 "tieu_de": r["title"][:100], "title": r["title"][:100], "nguon_kenh_chinh": k0,
+                 "mo_ta": "👉 Xem video đầy đủ trên kênh chính Chứng Khoán Huy Nguyễn: https://www.youtube.com/@chungkhoanhuynguyen\n\n" + r.get("mo_ta2", "")
+                          + "\n\n" + re.sub(r"(?m)^.*hư cấu.*$", "", m0.get("mo_ta", "").split("Nguồn", 1)[-1] and "Nguồn" + m0.get("mo_ta", "").split("Nguồn", 1)[-1] or ""),
+                 "tags": r.get("tags", [])[:8], "bia_hook": m0.get("bia_hook"), "badge": m0.get("badge"), "bia_anh": m0.get("bia_anh"),
+                 "nhac": m0.get("nhac", "lofi"), "can_duyet": "TỰ ĐỘNG – đăng nếu KEY_soat.txt không có LỖI"}
+    pf = f"{d0}/px_tuan.json"
+    if os.path.exists(pf):
+        x = json.load(open(pf)); px.update(x) if isinstance(x, dict) else px.setdefault("_ds", x)
+
+if not out: print("khong co video"); raise SystemExit(0)
+lo = f"{today:%Y%m%d}_kpg"; os.makedirs(f"{Q}/{lo}", exist_ok=True)
+with open(f"{Q}/{lo}/video_dai.py", "w", encoding="utf-8") as f:
+    f.write("# -*- coding: utf-8 -*-\n# Lô kênh phụ TỰ ĐỘNG (kp_gemini.py, Gemini viết lại lời từ video kênh chính đã DAT).\nS = {}\n")
+    for k, v in out.items(): f.write(f"S[{k!r}] = {v!r}\n")
+json.dump(meta, open(f"{Q}/{lo}/meta.json", "w"), ensure_ascii=False, indent=1)
+if px: json.dump(px.get("_ds", px) if list(px) == ["_ds"] else px, open(f"{Q}/{lo}/px_tuan.json", "w"))
+json.dump(da + dung, open(DD, "w"))
+open(os.environ.get("GITHUB_OUTPUT", "/dev/null"), "a").write(f"lo={lo}\n")
+print("xong", lo, list(out))

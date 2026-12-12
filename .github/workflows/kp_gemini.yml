@@ -1,0 +1,30 @@
+name: Video dai kenh phu tu dong (Gemini, 0 token Claude)
+on:
+  schedule:
+    - cron: "5 17 * * 0,2,4"   # 00:05 VN thứ 2, 4, 6 → đăng ngày hôm đó 19–21h
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: data-push
+jobs:
+  viet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - id: g
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python _video/kp_gemini/kp_gemini.py
+      - if: steps.g.outputs.lo != ''
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          git config user.name "hn-bot"; git config user.email "hn-bot@users.noreply.github.com"
+          git add _video/queue/${{ steps.g.outputs.lo }} _video/kp_gemini/da_dung.json
+          git commit -m "Kenh phu tu dong ${{ steps.g.outputs.lo }} [skip ci]"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push && break; sleep 5; done
+          sleep 15; gh workflow run video.yml -f batch=${{ steps.g.outputs.lo }}
