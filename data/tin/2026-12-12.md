@@ -45,9 +45,6 @@
 - **[5] Ukraine lo thiếu sự hỗ trợ từ phương Tây** – Thanh Niên Thế giới · Thu, 10 Dec 26 0
   Tổng thống Ukraine Volodymyr Zelensky ráo riết vận động sự ủng hộ từ Mỹ và châu Âu giữa mùa đông khắc nghiệt, sau khi Washington nêu khả năng tạm ngừng viện trợ.
   https://thanhnien.vn/ukraine-lo-thieu-su-ho-tro-tu-phuong-tay-185261209231719758.htm
-- **[5] Iran từng suýt nhắm vào tàu chiến Mỹ giữa lúc đàm phán căng thẳng** – Thanh Niên Thế giới · Wed, 09 Dec 26 1
-  Chủ tịch Quốc hội Iran Mohammad Bagher Ghalibaf cho biết ông đã ra lệnh cho quân đội nước này tấn công nếu các tàu chiến của Mỹ tiếp tục tiến lên giữa lúc hai bên đang đàm phán ở Pakistan.
-  https://thanhnien.vn/iran-tung-suyt-nham-vao-tau-chien-my-giua-luc-dam-phan-cang-thang-185261209100132301.htm
 - **[4] Mỹ lập hạm đội chuyên răn đe hạt nhân** – VnExpress Thế giới · Fri, 11 Dec 2026
   Hải quân Mỹ thành lập Hạm đội 9, với nhiệm vụ vận hành tàu ngầm hạt nhân chiến lược, máy bay "ngày tận thế" và lực lượng hỗ trợ.
   https://vnexpress.net/my-lap-ham-doi-chuyen-ran-de-hat-nhan-5154949.html
@@ -75,3 +72,6 @@
 - **[4] Triều Tiên nghi phóng loạt tên lửa đạn đạo ngay sau tuyên bố phi hạt nhân hóa của Mỹ - Hàn** – Tuổi Trẻ Thế giới · 12/10/2026 5:26:
   Hàn Quốc cho biết Triều Tiên đã phóng nhiều tên lửa đạn đạo tầm ngắn ra vùng biển Nhật Bản.
   https://tuoitre.vn/trieu-tien-nghi-phong-loat-ten-lua-dan-dao-ngay-sau-tuyen-bo-phi-hat-nhan-hoa-cua-my-han-100261210163952619.htm
+- **[4] Greenland muốn NATO triển khai phái bộ, đợi Mỹ làm rõ kế hoạch xây căn cứ** – Tuổi Trẻ Thế giới · 12/10/2026 3:50:
+  Thủ hiến Greenland Jens-Frederik Nielsen cho biết chính quyền của ông đang nỗ lực thiết lập một phái bộ NATO trên hòn đảo.
+  https://tuoitre.vn/greenland-muon-nato-trien-khai-phai-bo-doi-my-lam-ro-ke-hoach-xay-can-cu-100261210153343119.htm
