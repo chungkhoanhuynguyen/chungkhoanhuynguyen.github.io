@@ -1,4 +1,4 @@
-# Tin nóng 2026-12-12 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-13 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[8] Giá USD ngân hàng đảo chiều tăng khi Fed nâng lãi suất** – VnExpress Kinh doanh · Thu, 10 Dec 2026
   Sau nhiều phiên giảm liên tiếp từ khi lập kỷ lục, giá USD hôm nay đảo chiều tăng theo quyết định nâng lãi suất thêm 25 điểm cơ bản của Cục Dự trữ Liên bang Mỹ (Fed).
@@ -69,9 +69,9 @@
 - **[4] Robot Trung Quốc đấu võ MMA khiến hàng ngàn kỹ sư SpaceX phải mắt tròn, mắt dẹt** – Tuổi Trẻ Thế giới · 12/11/2026 3:37:
   Hai robot hình người liên tục đấm, đá, thậm chí bật nhảy tung cú đá vào đối thủ trong màn trình diễn trước hàng ngàn nhân viên SpaceX tại Texas, Mỹ.
   https://tuoitre.vn/robot-trung-quoc-dau-vo-mma-khien-hang-ngan-ky-su-spacex-phai-mat-tron-mat-det-100261211152631171.htm
+- **[4] Ông lớn ngành điều thế giới nhưng doanh nghiệp Việt vẫn lo với thị trường Mỹ, Trung Quốc** – Tuổi Trẻ Kinh doanh · 12/12/2026 11:35
+  Chiếm khoảng 75% lượng cung điều nhân cho thị trường thế giới, kim nghạch xuất khẩu cả năm dự báo đạt 5,5 tỉ USD nhưng ngành điều Việt vẫn lo đối mặt với nhiều khó khăn năm 2027.
+  https://tuoitre.vn/ong-lon-nganh-dieu-the-gioi-nhung-doanh-nghiep-viet-van-lo-voi-thi-truong-my-trung-quoc-100261212220815675.htm
 - **[4] 'Xung đột' giữa AI và lãi suất đối với tăng trưởng kinh tế** – Thanh Niên Thế giới · Sat, 12 Dec 26 0
   Trong khi sự bùng nổ của ngành trí tuệ nhân tạo (AI) giúp thúc đẩy tăng trưởng kinh tế thế giới, thì lãi suất tăng cao tạo ra cản trở, đồng thời việc đầu tư lớn cho AI lại khiến lãi suất tăng cao.
   https://thanhnien.vn/xung-dot-giua-ai-va-lai-suat-doi-voi-tang-truong-kinh-te-185261211225119635.htm
-- **[4] Tổng thống Trump nói sẽ gia hạn đình chiến thương mại với Trung Quốc** – Thanh Niên Thế giới · Fri, 11 Dec 26 0
-  Thỏa thuận đình chiến thương mại giữa Mỹ và Trung Quốc, với nội dung tạm dừng một số thuế suất và hạn chế xuất khẩu hàng hóa, dự kiến hết hạn vào tháng tới.
-  https://thanhnien.vn/tong-thong-trump-noi-se-gia-han-dinh-chien-thuong-mai-voi-trung-quoc-185261211074643229.htm
