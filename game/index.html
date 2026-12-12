@@ -19,7 +19,7 @@ header nav{display:flex;gap:16px;margin-left:auto;overflow-x:auto;font-size:14px
 .hplay{padding:8px 16px!important;font-size:14px}
 .hero{position:relative;min-height:min(86vh,720px);display:flex;align-items:flex-end;background:url(hktd-hero.jpg?v=2) center/cover}
 .hero:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,6,10,.05) 35%,rgba(7,6,10,.95) 94%)}
-.hero .w{position:relative;padding-bottom:40px;width:100%}.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(42px,7.5vw,84px);line-height:1;margin:0;color:#fbe3a2;text-shadow:0 2px 22px rgba(0,0,0,.7)}
+.hero .hv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.hero:before{z-index:1}.hero .w{z-index:2;padding-bottom:40px;width:100%}.hemb{position:absolute;right:16px;bottom:40px;width:clamp(150px,22vw,260px);height:auto;filter:drop-shadow(0 0 24px rgba(110,150,255,.45)) drop-shadow(0 8px 14px rgba(0,0,0,.8))}@media (max-width:760px){.hemb{position:static;display:block;width:120px;margin:0 0 6px}.hero h1{font-size:36px}}.hero h1{background:linear-gradient(180deg,#fff6d8,#f6d27a 45%,#c08a2a 80%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 2px 14px rgba(0,0,0,.75));font-family:'Cormorant Garamond',serif;font-size:clamp(42px,7.5vw,84px);line-height:1;margin:0;color:#fbe3a2;text-shadow:0 2px 22px rgba(0,0,0,.7)}
 .hero .sub{font-family:'Cormorant Garamond',serif;font-size:clamp(20px,2.6vw,28px);color:#f6d995;margin:6px 0 4px}
 .hero p{max-width:600px;font-size:16px;color:#f0e4cc;margin:6px 0 20px}
 .dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:760px}
@@ -29,7 +29,7 @@ header nav{display:flex;gap:16px;margin-left:auto;overflow-x:auto;font-size:14px
 .btn.p{background:linear-gradient(#f0cd7c,var(--gd2));color:#1a0e04}.btn.s{border:1px solid var(--ln);color:var(--tx);background:rgba(20,14,8,.6)}
 section{padding:48px 0 8px}h2.t{font-family:'Cormorant Garamond',serif;font-size:34px;color:#f3d48a;margin:0 0 16px;display:flex;align-items:center;gap:12px}h2.t:after{content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--ln),transparent)}
 .news{display:grid;grid-template-columns:1.15fr 1fr;gap:16px}
-.feat{position:relative;border-radius:14px;overflow:hidden;min-height:300px;background:url(hktd-key.jpg) center/cover;border:1px solid var(--ln);display:flex;align-items:flex-end;text-decoration:none}
+.feat{position:relative;border-radius:14px;overflow:hidden;min-height:300px;background:url(anh/hktd-luankiem.webp) center/cover;border:1px solid var(--ln);display:flex;align-items:flex-end;text-decoration:none}
 .feat:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(7,6,10,.92))}.feat div{position:relative;padding:18px}.feat b{display:block;font-size:20px;color:#fbe3a2}.feat span{color:var(--tx);font-size:14px}
 .tabs{background:var(--pa);border:1px solid var(--ln);border-radius:14px;padding:6px 16px 14px}
 .tb{display:flex;gap:4px;border-bottom:1px solid var(--ln);margin-bottom:6px}.tb button{flex:1;background:none;border:0;border-bottom:2px solid transparent;color:var(--mu);font:600 15px 'Be Vietnam Pro';padding:10px 4px;cursor:pointer}.tb button.on{color:var(--gd);border-color:var(--gd)}
@@ -93,7 +93,7 @@ footer{margin-top:56px;padding:24px 0 100px;border-top:1px solid var(--ln);font-
 })();
 </script>
 <header><div class="w"><a class="logo" href="/game/"><b>Huyền Kiếm Tiên Đồ</b><small>Game tu tiên 3D · chơi trên web</small></a><nav><a href="#tin-tuc">Tin tức</a><a href="#hanh-trinh">Tân thủ</a><a href="#tinh-nang">Tính năng</a><a href="#thanh-dia">Thánh địa</a><a href="/game/huong-dan-huyen-kiem-tien-do.html">Cẩm nang</a><a href="#cong-dong">Cộng đồng</a><a class="btn p hplay" href="/thienkiemmon/">Chơi ngay</a></nav></div></header>
-<div class="hero"><div class="w">
+<div class="hero"><video class="hv" autoplay muted loop playsinline preload="metadata" poster="hktd-hero.jpg?v=2" aria-hidden="true"><source src="/thienkiemmon/login_bg.mp4?v=3" type="video/mp4"></video><div class="w"><img class="hemb" src="/thienkiemmon/emblem.webp?v=1" alt="" width="240" height="240">
 <h1>Huyền Kiếm Tiên Đồ</h1>
 <div class="sub">Ngự kiếm biển mây · Đột phá thành tiên</div>
 <p>Nhập vai tu tiên 3D miễn phí, chơi ngay trên điện thoại và máy tính, không cần cài. Một thế giới chung cho mọi người chơi.</p>
@@ -106,9 +106,11 @@ footer{margin-top:56px;padding:24px 0 100px;border-top:1px solid var(--ln);font-
 <main class="w">
 <section id="video" style="max-width:1100px;margin:28px auto;padding:0 16px"><h2 class="t">Video giới thiệu</h2><video controls playsinline preload="none" poster="hktd-trailer.jpg?v=1" style="width:100%;border-radius:14px;border:1px solid rgba(232,192,106,.45);background:#000" aria-label="Video giới thiệu Huyền Kiếm Tiên Đồ"><source src="hktd-trailer.mp4?v=1" type="video/mp4"></video><p style="font-size:14px;opacity:.8;margin-top:8px">Cảnh quay thật trong game: săn thần thú, tuyệt kỹ thánh địa, đột phá cảnh giới và Tiên Thành. Nhạc: bài hát chủ đề Huyền Kiếm Tiên Đồ.</p></section>
 <section id="tin-tuc"><h2 class="t">Tin tức & sự kiện</h2><div class="news">
-<a class="feat" href="#su-kien"><div><b>Bí Cảnh Huyết Nguyệt mở mỗi 2 giờ</b><span>Giờ chẵn giờ Việt Nam. Tu vi và đồ rơi cao hơn nhiều, tranh rương với tu sĩ khác.</span></div></a>
+<a class="feat" href="#su-kien"><div><b>Sàn Giao Dịch Tu Tiên mở giữa quảng trường</b><span>Giá đồ lên xuống theo người mua bán, tu sĩ tụ quanh sàn trả giá. Bí Cảnh Huyết Nguyệt vẫn mở mỗi giờ chẵn.</span></div></a>
 <div class="tabs"><div class="tb"><button class="on" data-t="t1">Tin nóng</button><button data-t="t2">Sự kiện</button><button data-t="t3">Hướng dẫn</button></div>
 <ul class="tp on" id="t1">
+<li><time>12/12</time><span>Sàn Giao Dịch Tu Tiên dời ra quảng trường chính; thành về đêm lên đèn vàng.</span></li>
+<li><time>12/12</time><span>Màn đăng nhập mới: vừa khít điện thoại ngang, chọn nhân vật gọn một màn.</span></li>
 <li><time>01/12</time><span>Bản tiếng Anh dịch đầy đủ: danh hiệu, tên quái, đồ, NPC, thông báo.</span></li>
 <li><time>01/12</time><span>Chính phái giết người không còn được tu vi, chỉ nhận công đức.</span></li>
 <li><time>01/12</time><span>Điện thoại chạy nhẹ hơn: bớt vật nhỏ ở xa, bớt đồ trang trí.</span></li>
@@ -152,7 +154,7 @@ footer{margin-top:56px;padding:24px 0 100px;border-top:1px solid var(--ln);font-
 <section id="thanh-dia"><h2 class="t">Thánh địa</h2><div class="sects">
 <div class="sico" id="sico"></div><div class="sinfo" id="sinfo"></div></div></section>
 <section id="hinh-anh"><h2 class="t">Hình ảnh tiên giới</h2><div class="gal">
-<img src="hktd-key.jpg" alt="Huyền Kiếm Tiên Đồ" loading="lazy"><img src="/thienkiemmon/cover.jpg" alt="" loading="lazy"><img src="hktd-hero.jpg?v=2" alt="" loading="lazy"><img src="/thienkiemmon/login_bg.jpg" alt="" loading="lazy"><img src="/thienkiemmon/load_bg.jpg" alt="" loading="lazy"></div></section>
+<img src="anh/hktd-luankiem.webp" alt="Lục Mạch Thần Kiếm giữa thành ban đêm" loading="lazy"><img src="anh/hktd-boss.webp" alt="Đánh boss ngoài thành" loading="lazy"><img src="hktd-hero.jpg?v=2" alt="" loading="lazy"><img src="/thienkiemmon/login_bg.jpg" alt="" loading="lazy"><img src="/thienkiemmon/load_bg.jpg" alt="" loading="lazy"></div></section>
 <section id="cach-choi"><h2 class="t">Cách chơi</h2><div class="grid hw">
 <details class="card" open><summary><h3>⚔ Train quái</h3></summary><p>Bấm <b>Tự luyện</b>: nhân vật tự chạy ra bãi quái hợp cấp, tự đánh, tự tung chiêu và nhặt đồ trong vòng 120 m quanh chỗ bạn chọn. Đánh liên tục được cộng <b>liên sát</b>, tăng sát thương tới +30%. Đi tổ đội được thêm tu vi. Bãi cấp thấp ở gần thành, bãi cấp cao ở xa và trên tầng mây (bay bằng pháp bảo). Thỉnh thoảng một con hóa <b>Tinh Anh</b>: to hơn, tên vàng, rơi đồ tốt hơn.</p></details>
 <details class="card" open><summary><h3>🎯 Săn đồ</h3></summary><p>Đồ xịn rơi từ <b>Yêu Vương</b> (sự kiện ngoài thành), quái <b>Tinh Anh</b>, rương trong <b>Bí Cảnh Huyết Nguyệt</b> và bảo rương sự kiện. Đồ rơi có cột sáng theo phẩm, phẩm càng cao càng lấp lánh. Đặt <b>lọc nhặt</b> theo phẩm để túi khỏi đầy đồ rác. Ngoài thành có PK: người chết rơi một phần đồ, ai nhanh tay thì nhặt được.</p></details>
