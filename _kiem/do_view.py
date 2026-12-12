@@ -95,3 +95,9 @@ for v, ch, t, du, kw in X[:30]:
     M.append(f"| {v} | {ch[:30]} | {t[:90].replace('|', '/')} | {du or ''} | {kw} |")
 open(f"{D}/xu_huong.md", "w").write("\n".join(M) + "\n")
 print("xong", dem, len(X))
+
+# 12/12 (anh Huy duyệt): kiểm lịch đăng kênh chính miễn phí. Chạy 06:37 VN → video dài MỚI xuất hiện hôm nay = đăng hôm qua.
+moi = [h["t"] for h in hist.values() if h["k"] == "chinh" and h["l"] == "dai" and h["first"] == hom_nay]
+ok = len(moi) >= 5 or len([h for h in hist.values() if h["k"] == "chinh"]) < 50
+open(f"{D}/lich_dang.md", "w").write(f"# Lịch đăng kênh chính {hom_nay}\n{'ĐỦ' if ok else 'THIẾU'}: {len(moi)} video dài mới (cần 5)\n" + "".join(f"- {t[:90]}\n" for t in moi))
+open(f"{D}/lich_dang_thieu.txt", "w").write("" if ok else str(len(moi)))

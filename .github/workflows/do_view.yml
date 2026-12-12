@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  issues: write
 concurrency:
   group: data-push
 jobs:
@@ -18,6 +19,11 @@ jobs:
           python-version: "3.12"
       - run: pip install -q -U yt-dlp
       - run: python _kiem/do_view.py
+      - name: Bao anh Huy neu thieu video
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          N=$(cat data/view/lich_dang_thieu.txt 2>/dev/null)
+          if [ -n "$N" ]; then gh issue create -t "THIẾU LỊCH ĐĂNG: hôm qua kênh chính chỉ lên $N/5 video dài" -F data/view/lich_dang.md -a "${{ github.repository_owner }}" || true; fi
       - run: python _hoc/dien_id.py && python hoc.py && python ma.py
       - run: python _ads.py
       - run: |
