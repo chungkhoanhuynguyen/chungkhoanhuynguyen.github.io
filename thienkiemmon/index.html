@@ -9647,7 +9647,7 @@ try{(function(){const EN=()=>window.__LANG==='en',t=(a,b)=>EN()?b:a,TU=()=>__dem
   b.target=h;if(dd>14){bp.x+=dx/dd*.3;bp.z+=dz/dd*.3}})();
  const _h=hit;hit=function(att,e,d){if(D&&performance.now()<D.ready&&(e===D.bot||e===H()))return;if(D&&typeof d==='number'){const h=H(),B=D.bot;
    if(e===B&&att!==h)return; if(e===h&&att!==B)return;
-   if(e===B)arguments[2]=Math.min(d*.45,B.max*.12);else if(e===h){const now=performance.now(),big=now>D.sk;if(big)D.sk=now+6000;arguments[2]=h.max*(big?.18:.09)*(D.pw||1)*(.85+Math.random()*.3)}
+   if(e===B)arguments[2]=Math.min(d*.45,B.max*.12);else if(e===h&&window.__bsk)arguments[2]=h.max*.08*(D.pw||1)*(.85+Math.random()*.3);/* chiêu bot: mỗi lần trúng ~8% máu, ngang chiêu mình đánh bot (trần 12%) */else if(e===h){const now=performance.now(),big=now>D.sk;if(big)D.sk=now+6000;arguments[2]=h.max*(big?.18:.09)*(D.pw||1)*(.85+Math.random()*.3)}
    if(e===h||e===B){arguments[2]=Math.min(arguments[2],Math.max(0,e.hp-1));/* không chết thật trong luận kiếm */const r=_h.apply(this,arguments);if(D&&e.hp<=1)end(e===B);return r}}
   return _h.apply(this,arguments)};
  function panel(){const P=document.getElementById('npcp'),s=st(),r=rk(s.tot);P.style.display='block';P.dataset.src='lk';
@@ -11442,7 +11442,7 @@ try{(function(){if(/[?&]no4chieu\b/.test(location.search))return;const MOB=match
  const M=new T.Matrix4(),Q=new T.Quaternion(),E=new T.Euler(),VS=new T.Vector3(),VP=new T.Vector3(),tc=new T.Color();
  const GS=/[?&]nokhoito\b/.test(location.search)?1:1.5;function put(k,x,y,z,rx,ry,rz,sx,sy,sz,c,al){const im=IM[k],n=Lst[k];if(n>=MAXI)return;VP.set(x,y,z);E.set(rx,ry,rz,'YXZ');Q.setFromEuler(E);VS.set(sx*GS,sy*GS,sz*GS);M.compose(VP,Q,VS);im.setMatrixAt(n,M);im.setColorAt(n,c);im.geometry.attributes.ia.array[n]=Math.min(1,Math.max(0,al)*GI);Lst[k]=n+1}
  const GI=.9;const AN=[];let CA=null;const anim=(life,fn,delay)=>{AN.push({t:-(delay||0),life,fn,ca:CA})};const later=(d,fn)=>AN.push({t:-d,life:1,once:fn,ca:CA});
- /* 12/12: bot đấu (Luận Kiếm/PK) dùng chung chiêu: CA={e:người tung,t:mục tiêu} */const foeX=e=>CA?(e===CA.t&&!e.dead):foe(e),hitX=(e,d,cr)=>{if(CA){CA.n=(CA.n||0)+1;if(CA.n>(window.__LKin?1:3))return;d=Math.floor((e.max||1000)*(CA.k||.03)*(cr?1.5:1)*(.8+R()*.4));return hit(CA.e,e,d,cr)}return hit(hero,e,d,cr)};
+ /* 12/12: bot đấu (Luận Kiếm/PK) dùng chung chiêu: CA={e:người tung,t:mục tiêu} */const foeX=e=>CA?(e===CA.t&&!e.dead):foe(e),hitX=(e,d,cr)=>{if(CA){/* 12/12 anh Huy: công bằng — chiêu bot trúng bao nhiêu lần tính bấy nhiêu, sát thương như chiêu người chơi */window.__bsk=1;try{return hit(CA.e,e,d,cr)}finally{window.__bsk=0}}return hit(hero,e,d,cr)};
  const ease=u=>1-Math.pow(1-u,3),fade=(u,a,b)=>Math.min(1,u/a)*(u>b?Math.max(0,1-(u-b)/(1-b)):1);
  const KS=()=>window.__khoiSH,SH=()=>KS()&&KS().SH;const C=x=>new T.Color(x);
  const fb=v=>{if(CA)return;try{window.__fxFb&&__fxFb(v)}catch(e){}};
