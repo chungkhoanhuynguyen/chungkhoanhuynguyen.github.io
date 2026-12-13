@@ -1,4 +1,4 @@
-# Tin nóng 2026-12-13 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-14 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[8] Giá USD ngân hàng đảo chiều tăng khi Fed nâng lãi suất** – VnExpress Kinh doanh · Thu, 10 Dec 2026
   Sau nhiều phiên giảm liên tiếp từ khi lập kỷ lục, giá USD hôm nay đảo chiều tăng theo quyết định nâng lãi suất thêm 25 điểm cơ bản của Cục Dự trữ Liên bang Mỹ (Fed).
