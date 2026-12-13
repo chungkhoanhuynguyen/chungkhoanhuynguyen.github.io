@@ -55,7 +55,10 @@ def chuan_bi(R, WORK):
     cl = [c["clip"] for c in R["canh"] if c.get("clip")]
     if cl and not R.get("broll"): R["broll"] = [{"url": cl[0]["file"], "tu": cl[0].get("tu", 0), "den": cl[0].get("den", 13), "nguon": R.get("nn_nguon", "")}]
     R.setdefault("nguon_nen_ngan", "clip gốc – " + R.get("nn_nguon", "")[:40])
-    return dieu_tra.chuan_bi(R, WORK)
+    out = dieu_tra.chuan_bi(R, WORK)
+    if cl and R.get("_clips"):   # chỉ giữ nền = clip người nói (bỏ b-roll cảng dự phòng của dieu_tra – lạc đề, soát 13/12)
+        R["_clips"] = R["_clips"][:1]; R["_nguon_nen"] = (R.get("_nguon_nen") or [])[:1]
+    return out
 
 def kiem(R, b):
     """Luật clip gốc: ≤15s/clip, tổng ≤50%, có nguồn. Trả danh sách LỖI."""
