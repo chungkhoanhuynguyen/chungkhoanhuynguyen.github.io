@@ -33,9 +33,6 @@
 - **[5] Iran lại cho cả nước nghỉ một ngày vì thiếu khí đốt** – Tuổi Trẻ Thế giới · 12/11/2026 7:33:
   Sau ngày nghỉ 9-12, Iran quyết định cho cả nước nghỉ thêm ngày 12-12 để tiết kiệm nhiên liệu và hạn chế dịch cúm lây lan.
   https://tuoitre.vn/iran-lai-cho-ca-nuoc-nghi-mot-ngay-vi-thieu-khi-dot-100261211190807477.htm
-- **[5] Hạ viện Mỹ thông qua nghị quyết yêu cầu chấm dứt cuộc chiến với Iran** – Tuổi Trẻ Thế giới · 12/11/2026 12:01
-  Ngày 10-12, Hạ viện Mỹ đã thông qua một dự thảo nghị quyết về quyền lực chiến tranh nhằm hạn chế các hành động quân sự của Tổng thống Mỹ Donald Trump đối với Iran.
-  https://tuoitre.vn/ha-vien-my-thong-qua-nghi-quyet-yeu-cau-cham-dut-cuoc-chien-voi-iran-100261211115046841.htm
 - **[5] Tổng thống Putin gửi thông điệp cho Mỹ, Ukraine** – Thanh Niên Thế giới · Thu, 10 Dec 26 2
   Trong cuộc họp báo cuối năm thường niên kết hợp chương trình hỏi đáp ở Moscow hôm nay 10.12, Tổng thống Nga Vladimir Putin đã đề cập nhiều vấn đề, trong đó có xung đột với Ukraine và vũ khí hạt nhân.
   https://thanhnien.vn/tong-thong-putin-gui-thong-diep-cho-my-ukraine-185261210204732108.htm
@@ -75,3 +72,6 @@
 - **[4] 'Xung đột' giữa AI và lãi suất đối với tăng trưởng kinh tế** – Thanh Niên Thế giới · Sat, 12 Dec 26 0
   Trong khi sự bùng nổ của ngành trí tuệ nhân tạo (AI) giúp thúc đẩy tăng trưởng kinh tế thế giới, thì lãi suất tăng cao tạo ra cản trở, đồng thời việc đầu tư lớn cho AI lại khiến lãi suất tăng cao.
   https://thanhnien.vn/xung-dot-giua-ai-va-lai-suat-doi-voi-tang-truong-kinh-te-185261211225119635.htm
+- **[4] Tổng thống Trump nói sẽ gia hạn đình chiến thương mại với Trung Quốc** – Thanh Niên Thế giới · Fri, 11 Dec 26 0
+  Thỏa thuận đình chiến thương mại giữa Mỹ và Trung Quốc, với nội dung tạm dừng một số thuế suất và hạn chế xuất khẩu hàng hóa, dự kiến hết hạn vào tháng tới.
+  https://thanhnien.vn/tong-thong-trump-noi-se-gia-han-dinh-chien-thuong-mai-voi-trung-quoc-185261211074643229.htm
