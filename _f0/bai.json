@@ -7058,7 +7058,7 @@
 [
 "ul",
 [
-"Lọc dầu (<a href=\"/ma/BSR.html\">BSR</a>) hưởng lợi từ chênh lệch giữa giá xăng dầu thành phẩm và giá dầu thô (crack spread), cùng lãi hàng tồn kho khi giá tăng. Biên lợi nhuận gộp BSR quý 3/2026 lên 16,2% (cùng kỳ 2,9%).",
+"Lọc dầu (BSR) hưởng lợi từ chênh lệch giữa giá xăng dầu thành phẩm và giá dầu thô (crack spread), cùng lãi hàng tồn kho khi giá tăng. Biên lợi nhuận gộp BSR quý 3/2026 lên 16,2% (cùng kỳ 2,9%).",
 "Bán lẻ xăng dầu (<a href=\"/ma/PLX.html\">PLX</a>) bị chi phối bởi giá điều hành; giá tăng nhanh có thể có lãi tồn kho, nhưng giá đảo chiều giảm thì dễ lỗ tồn kho."
 ]
 ],
@@ -7256,7 +7256,7 @@
 [
 "ul",
 [
-"<a href=\"/ma/BMP.html\">BMP</a> quý 3/2026: biên lợi nhuận gộp 40,3%, giảm mạnh từ 47,9% cùng kỳ; lợi nhuận sau thuế 319 tỷ, giảm 8,9%.",
+"BMP quý 3/2026: biên lợi nhuận gộp 40,3%, giảm mạnh từ 47,9% cùng kỳ; lợi nhuận sau thuế 319 tỷ, giảm 8,9%.",
 "NTP đặt kế hoạch lợi nhuận trước thuế 2026 khoảng 900 tỷ, giảm hơn 20% so với 2025, dù sản lượng dự kiến tăng 11%.",
 "Doanh nghiệp đã tăng giá bán (NTP tăng khoảng 25% từ cuối tháng 3), nhưng chưa bù hết chi phí."
 ]
@@ -7407,7 +7407,7 @@
 ],
 [
 "p",
-"Biểu đồ lợi nhuận 12 quý và định giá BMP: <a href=\"/ma/BMP.html\">chungkhoanhuynguyen.com/ma/BMP.html</a>. Nguồn: BCTC hợp nhất BMP, dữ liệu thị trường 31/10/2026, VietnamFinance (10/4/2026). Bài viết mang tính kiến thức, không phải khuyến nghị mua bán."
+"Biểu đồ lợi nhuận 12 quý và định giá BMP: chungkhoanhuynguyen.com/ma/BMP.html. Nguồn: BCTC hợp nhất BMP, dữ liệu thị trường 31/10/2026, VietnamFinance (10/4/2026). Bài viết mang tính kiến thức, không phải khuyến nghị mua bán."
 ]
 ]
 },
@@ -16202,6 +16202,16 @@
 ]
 ],
 [
+"p",
+"Đọc thêm:"
+],
+[
+"ul",
+[
+"<a href=\"/f0/ho-tro-sinh-con-ha-noi-2027-4-trieu.html\">Hỗ trợ sinh con Hà Nội 2027: 4 triệu, không cộng 2 triệu NĐ 168</a>"
+]
+],
+[
 "h2",
 "5. Sai lầm thường gặp"
 ],
@@ -16238,12 +16248,14 @@
 ]
 ],
 "rel": [
+"ho-tro-sinh-con-ha-noi-2027-4-trieu",
 "tich-san-chung-khoan-la-gi",
 "lai-kep-trong-dau-tu",
 "tich-san-cho-nguoi-luong-10-trieu",
 "tai-dau-tu-co-tuc"
 ],
-"add": []
+"add": [],
+"mod": "2026-12-13"
 },
 {
 "slug": "tich-san-co-phieu-ngan-hang-bao-nhieu-ma",
@@ -18503,6 +18515,16 @@
 "Ví dụ giả định: cần 10 triệu/tháng (120 triệu/năm). Nếu danh mục 3 tỷ, mức rút là 4%/năm. Mức rút thấp giúp tài sản có cơ hội tiếp tục tăng; rút trên 6–7%/năm trong khi danh mục chủ yếu là cổ phiếu làm rủi ro cạn tiền tăng mạnh nếu gặp vài năm giảm liên tiếp."
 ],
 [
+"p",
+"Đọc thêm:"
+],
+[
+"ul",
+[
+"<a href=\"/f0/tuoi-nghi-huu-nu-2028-cach-tinh-luong-huu.html\">Tuổi nghỉ hưu nữ 2028: 57 tuổi 8 tháng, lương hưu được bao nhiêu?</a>"
+]
+],
+[
 "h2",
 "6. Thông điệp không đổi"
 ],
@@ -18530,6 +18552,7 @@
 ]
 ],
 "rel": [
+"tuoi-nghi-huu-nu-2028-cach-tinh-luong-huu",
 "de-danh-bao-nhieu-cho-tuoi-gia",
 "tich-san-chung-khoan-la-gi",
 "rui-ro-khi-tich-san",
@@ -18537,7 +18560,7 @@
 "cach-phan-bo-ty-trong-co-phieu"
 ],
 "add": [],
-"mod": "2026-11-28"
+"mod": "2026-12-13"
 },
 {
 "slug": "trai-phieu-chinh-phu-la-gi",
@@ -25344,7 +25367,7 @@
 ],
 [
 "p",
-"Cùng thời gian, Đầu tư Hạ tầng Kỹ thuật TP.HCM (<a href=\"/ma/CII.html\">CII</a>) phải trả <b>81 đồng</b> trên mỗi 100 đồng lời. Cùng là \"có vay\", nhưng hai mức này là hai câu chuyện khác hẳn."
+"Cùng thời gian, Đầu tư Hạ tầng Kỹ thuật TP.HCM (CII) phải trả <b>81 đồng</b> trên mỗi 100 đồng lời. Cùng là \"có vay\", nhưng hai mức này là hai câu chuyện khác hẳn."
 ],
 [
 "h2",
@@ -25441,12 +25464,12 @@
 "60%"
 ],
 [
-"<a href=\"/ma/CII.html\">CII</a>",
+"CII",
 "1.529 / 1.895",
 "81%"
 ],
 [
-"<a href=\"/ma/BAF.html\">BAF</a>",
+"BAF",
 "455 / 532",
 "<b>85%</b>"
 ]
@@ -29328,19 +29351,19 @@
 "Nên có"
 ],
 [
-"Hai vợ chồng cùng có lương ổn định",
+"Hai vợ chồng cùng có<br>lương ổn định",
 "3–4 tháng chi tiêu"
 ],
 [
-"Một người kiếm tiền chính, có con nhỏ",
+"Một người kiếm tiền<br>chính, có con nhỏ",
 "6 tháng"
 ],
 [
-"Làm ở doanh nghiệp nhỏ, ngành đang khó (bán lẻ, xây dựng, bất động sản)",
+"Doanh nghiệp nhỏ,<br>ngành đang khó (bán lẻ,<br>xây dựng, bất động sản)",
 "6–9 tháng"
 ],
 [
-"Tự kinh doanh, hưởng hoa hồng, làm tự do",
+"Tự kinh doanh, hoa hồng,<br>làm tự do",
 "9–12 tháng"
 ]
 ]
@@ -29419,6 +29442,16 @@
 ]
 ],
 [
+"p",
+"Đọc thêm:"
+],
+[
+"ul",
+[
+"<a href=\"/f0/doanh-nghiep-giai-the-2026-nguoi-lao-dong-duoc-gi.html\">Doanh nghiệp giải thể 2026: 62.500 công ty, nhân viên được gì?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -29480,6 +29513,7 @@
 ]
 ],
 "rel": [
+"doanh-nghiep-giai-the-2026-nguoi-lao-dong-duoc-gi",
 "huy-hop-dong-bao-hiem-nhan-tho-gia-tri-hoan-lai",
 "thue-ho-kinh-doanh-2027-nguong-10-ty",
 "xuat-khau-det-may-2026-luong-cong-nhan",
@@ -29489,7 +29523,7 @@
 "doanh-nghiep-rut-lui-khoi-thi-truong-la-gi",
 "mua-vang-dinh-lo-bao-nhieu"
 ],
-"mod": "2026-12-06"
+"mod": "2026-12-13"
 },
 {
 "slug": "rui-ro-he-thong-va-phi-he-thong",
@@ -38351,38 +38385,32 @@
 "table",
 [
 [
-"Khoản chi",
-"Mỗi tháng",
+"Khoản chi<br>(mỗi tháng)",
 "Giá tăng",
 "Tốn thêm"
 ],
 [
-"Ăn uống",
-"3,5 triệu",
+"Ăn uống<br>(3,5 triệu)",
 "+3,6%",
 "126 nghìn"
 ],
 [
-"Nhà trọ, điện nước",
-"2,5 triệu",
+"Nhà trọ, điện nước<br>(2,5 triệu)",
 "+6,5%",
 "163 nghìn"
 ],
 [
-"Xăng, đi lại",
-"0,8 triệu",
+"Xăng, đi lại<br>(0,8 triệu)",
 "+15,6%",
 "125 nghìn"
 ],
 [
-"Học của con",
-"0,7 triệu",
+"Học của con<br>(0,7 triệu)",
 "+2,7%",
 "19 nghìn"
 ],
 [
-"Cộng",
-"7,5 triệu",
+"Cộng<br>(7,5 triệu)",
 "+5,8%",
 "432 nghìn"
 ]
@@ -38483,6 +38511,16 @@
 ]
 ],
 [
+"p",
+"Đọc thêm:"
+],
+[
+"ul",
+[
+"<a href=\"/f0/thu-nhap-binh-quan-bac-ninh-vi-sao-thua-ninh-binh.html\">Thu nhập bình quân Bắc Ninh 6,02 triệu: vì sao thua Ninh Bình?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp khi đọc tin GDP"
 ],
@@ -38539,6 +38577,7 @@
 ]
 ],
 "rel": [
+"thu-nhap-binh-quan-bac-ninh-vi-sao-thua-ninh-binh",
 "luong-toi-thieu-vung-2027",
 "ve-may-bay-tet-2027",
 "thuong-tet-2027",
@@ -38548,7 +38587,7 @@
 "tich-san-co-phieu-hay-gui-tiet-kiem",
 "lai-kep-trong-dau-tu"
 ],
-"mod": "2026-12-06"
+"mod": "2026-12-13"
 },
 {
 "slug": "ty-le-tra-no-tren-thu-nhap-la-gi",
@@ -38856,6 +38895,16 @@
 ]
 ],
 [
+"p",
+"Đọc thêm:"
+],
+[
+"ul",
+[
+"<a href=\"/f0/ho-tro-sinh-con-ha-noi-2027-4-trieu.html\">Hỗ trợ sinh con Hà Nội 2027: 4 triệu, không cộng 2 triệu NĐ 168</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -38893,6 +38942,7 @@
 ]
 ],
 "rel": [
+"ho-tro-sinh-con-ha-noi-2027-4-trieu",
 "de-danh-bao-nhieu-cho-tuoi-gia",
 "luong-thuc-te-la-gi",
 "viet-nam-dang-no-bao-nhieu",
@@ -38900,7 +38950,7 @@
 "lam-phat-va-chung-khoan",
 "lai-kep-trong-dau-tu"
 ],
-"mod": "2026-11-28"
+"mod": "2026-12-13"
 },
 {
 "slug": "luong-cao-van-het-tien",
@@ -39110,6 +39160,17 @@
 ]
 ],
 [
+"p",
+"Đọc thêm:"
+],
+[
+"ul",
+[
+"<a href=\"/f0/san-bay-long-thanh-khai-thac-lui-2027.html\">Sân bay Long Thành khai thác: 34 hãng ngoại, sớm nhất cuối 2027</a>",
+"<a href=\"/f0/dac-khu-van-phong-2026-vay-mua-dat-nen.html\">Đặc khu Vân Phong 2026: vay 800 triệu mua đất nền, khác 2018?</a>"
+]
+],
+[
 "h2",
 "Ví dụ có số thật"
 ],
@@ -39129,6 +39190,8 @@
 ]
 ],
 "rel": [
+"san-bay-long-thanh-khai-thac-lui-2027",
+"dac-khu-van-phong-2026-vay-mua-dat-nen",
 "gia-dat-nen-2026-giu-dat-hay-ban",
 "du-an-ao-suat-noi-bo-dat-coc",
 "thue-dat-bo-hoang-0-2-phan-tram",
@@ -39136,7 +39199,7 @@
 "apec-2027-phu-quoc-dat-co-sot-lai",
 "duong-sat-toc-do-cao-bac-nam-ai-tra-tien"
 ],
-"mod": "2026-12-12"
+"mod": "2026-12-13"
 },
 {
 "slug": "ly-thuyet-tro-choi-la-gi",
@@ -40517,147 +40580,308 @@
 "kw": "chênh lệch giá vàng trong nước và thế giới",
 "grp": 8,
 "date": "2026-11-17",
-"title": "Chênh lệch giá vàng trong nước và thế giới: cách tính, rủi ro",
-"desc": "Sáng 16/11/2026 vàng miếng bán 137,5 triệu/lượng, giá thế giới quy đổi chỉ khoảng 121,1 triệu. Cách tự tính khoản chênh và vì sao người mua chịu thiệt 2 lần.",
+"title": "Chênh lệch giá vàng trong nước và thế giới: 16,74 triệu/lượng",
+"desc": "Sáng 4/12/2026 SJC bán 136 triệu, thế giới quy đổi 119,26 triệu: chênh 16,74 triệu/lượng. Cách tự quy đổi, chênh mua–bán, Nghị định 232.",
 "body": [
 [
 "p",
-"Sáng 16/11/2026, tiệm bán vàng miếng giá <b>137,5 triệu đồng/lượng</b> và mua lại 134,5 triệu. Cùng lúc, vàng thế giới khoảng 3.875,65 USD/ounce; quy ra tiền Việt, một lượng chỉ khoảng 121,1 triệu đồng."
-],
-[
-"ul",
-[
-"Người mua vàng miếng hôm đó trả thêm khoảng <b>16,4 triệu đồng mỗi lượng</b> so với giá thế giới – phần này nhiều người không để ý."
-]
-],
-[
-"h2",
-"Chênh lệch giá vàng trong nước và thế giới tính thế nào?"
+"Chị Oanh (chuyện giả định), 39 tuổi, bán quần áo online ở Biên Hòa, định đổi 300 triệu tiết kiệm ra 2 lượng vàng miếng để mua Tết. Sáng 4/12/2026, SJC bán ra <b>136 triệu đồng/lượng</b>, trong khi vàng thế giới quy đổi chỉ khoảng <b>119,26 triệu</b> (Báo Lào Cai)."
 ],
 [
 "p",
-"Một lượng vàng nặng 37,5 gram, một ounce nặng 31,1035 gram, nên <b>1 lượng ≈ 1,2057 ounce</b>. Công thức tự tính:"
+"Đọc xong, anh chị biết: cách tự quy đổi giá thế giới ra triệu đồng/lượng; mua xong bán lại ngay thì mất bao nhiêu; và Nghị định 232 đổi gì, vì sao khoảng chênh vẫn còn."
 ],
 [
 "ul",
 [
-"<b>Giá thế giới quy đổi</b> = giá vàng (USD/ounce) × 1,2057 × tỷ giá bán USD của ngân hàng.",
-"Ví dụ 16/11/2026: 3.875,65 × 1,2057 × 25.910 ≈ <b>121,1 triệu đồng/lượng</b> (chưa tính thuế, phí nhập khẩu, gia công).",
-"<b>Chênh lệch</b> = giá bán vàng miếng − giá thế giới quy đổi = 137,5 − 121,1 ≈ <b>16,4 triệu</b>, khoảng 12% giá bán."
+"<b>Thế giới quy đổi</b>: giá vàng thế giới (USD/ounce) đổi ra triệu đồng/lượng theo tỷ giá, chưa gồm thuế, phí.",
+"<b>Tỷ giá bán</b>: giá ngân hàng bán ra 1 USD.",
+"<b>Vàng nguyên liệu</b>: vàng thô nhập về để đúc thành vàng miếng."
 ]
-],
-[
-"h2",
-"Hai khoản chênh người mua vàng phải trả"
 ],
 [
 "table",
 [
 [
-"Khoản chênh",
+"Kế hoạch nhà Oanh (giả định)",
+"Số tiền"
+],
+[
+"Tiền tiết kiệm",
+"300 triệu"
+],
+[
+"2 lượng SJC × 136 triệu",
+"272 triệu"
+],
+[
+"Còn lại sắm Tết",
+"28 triệu"
+],
+[
+"Trả cao hơn thế giới",
+"khoảng 33,48 triệu"
+],
+[
+"Nếu bán lại ngay",
+"mất 8 triệu"
+]
+]
+],
+[
+"h2",
+"Chênh lệch giá vàng trong nước và thế giới hiện là bao nhiêu?"
+],
+[
+"p",
+"Sáng 4/12/2026, vàng miếng SJC bán ra cao hơn giá thế giới quy đổi khoảng <b>16,74 triệu đồng/lượng</b>, bằng khoảng 12,3% giá bán. Chênh lệch ở đây là giá bán ra trong nước trừ giá thế giới quy đổi, chưa gồm thuế, phí."
+],
+[
+"table",
+[
+[
+"Loại vàng, sáng 4/12/2026",
+"Giá bán ra<br>(triệu đồng/lượng)"
+],
+[
+"Thế giới quy đổi",
+"119,26"
+],
+[
+"Nhẫn trơn 9999<br>(một thương hiệu)",
+"132"
+],
+[
+"Nhẫn tròn 9999<br>(thương hiệu khác)",
+"135"
+],
+[
+"Vàng miếng SJC",
+"136"
+]
+]
+],
+[
+"p",
+"Với 2 lượng của chị Oanh, phần trả cao hơn thế giới là 2 × 16,74 ≈ <b>33,48 triệu</b>, nhiều hơn cả 28 triệu chị để sắm Tết. Nhẫn cũng cao hơn thế giới, nhưng thấp hơn vàng miếng."
+],
+[
+"h2",
+"Quy đổi giá vàng thế giới ra triệu đồng/lượng thế nào?"
+],
+[
+"p",
+"Lấy giá USD/ounce × <b>1,2057</b> × tỷ giá bán USD. Ounce là đơn vị cân vàng quốc tế, nặng 31,1035 gam; 1 lượng (1 cây) nặng 37,5 gam, nên 1 lượng ≈ 1,2057 ounce."
+],
+[
+"table",
+[
+[
+"Bước",
+"Sáng 4/12/2026",
 "Sáng 16/11/2026"
 ],
 [
-"Giá bán − giá mua lại<br>ở tiệm",
-"3 triệu/lượng (miếng),<br>4 triệu (nhẫn SJC).<br>Mua xong bán ngay<br>đã lỗ chừng đó"
+"Thế giới, USD/ounce",
+"3.734",
+"3.875,65"
 ],
 [
-"Giá trong nước −<br>thế giới quy đổi",
-"Khoảng 16,4 triệu/lượng.<br>Có thể co lại khi nguồn<br>cung tăng, kể cả khi giá<br>thế giới đứng yên"
+"Nhân số ounce/lượng",
+"× 1,2057",
+"× 1,2057"
+],
+[
+"Tỷ giá bán",
+"26.490",
+"25.910"
+],
+[
+"Thế giới quy đổi",
+"≈ 119,26 triệu",
+"≈ 121,1 triệu"
+],
+[
+"SJC bán ra",
+"136 triệu",
+"137,5 triệu"
+],
+[
+"Chênh lệch",
+"16,74 triệu",
+"16,4 triệu"
 ]
 ]
 ],
 [
 "p",
-"Khoản thứ hai là rủi ro ẩn: nếu chênh lệch co từ 16 triệu về vài triệu, người cầm vàng miếng lỗ thêm dù giá thế giới không giảm. Ngược lại, khi chênh lệch nới rộng, giá trong nước có thể tăng nhanh hơn thế giới."
+"Hai cột là hai ngày, hai nguồn, đừng ghép chéo số. Báo Lào Cai 5/12/2026 đổi sang tỷ giá tự do 26.193 đồng/USD để quy đổi: đổi tỷ giá là đổi kết quả, nên chỉ so các ngày tính cùng một cách."
 ],
 [
 "h2",
-"Năm 2026 vàng đã đi bao xa?"
+"Mua vàng xong bán lại ngay thì mất bao nhiêu?"
+],
+[
+"p",
+"Mất đúng khoản chênh mua–bán: sáng 4/12/2026 SJC mua vào 132, bán ra 136 triệu, mỗi lượng mất <b>4 triệu</b> (khoảng 2,9%). Giá bán ra là giá tiệm bán cho mình; giá mua vào là giá tiệm mua lại từ mình."
 ],
 [
 "table",
 [
 [
-"Mốc",
-"Thế giới<br>(USD/ounce)",
-"Vàng miếng<br>(triệu đ/lượng)"
+"Sáng 4/12/2026",
+"Mua vào – bán ra"
 ],
 [
-"Đỉnh cuối tháng 1/2026",
-"5.594,82 (29/1)",
-"191,3"
+"Vàng miếng SJC",
+"132 – 136<br>chênh 4 triệu"
 ],
 [
-"Sáng 16/11/2026",
-"3.875,65",
-"134,5 mua – 137,5 bán"
+"Nhẫn tròn 9999",
+"130 – 135<br>chênh 5 triệu"
 ],
 [
-"Thay đổi",
-"−30,7%",
-"Bán ra −53,8 tr<br>(−28,1%)"
+"Nhẫn trơn 9999",
+"127 – 132<br>chênh 5 triệu"
+],
+[
+"2 lượng SJC bán lại ngay",
+"mất 8 triệu"
 ]
 ]
 ],
 [
 "p",
-"Lần trước, vàng miếng lập đỉnh <b>49 triệu</b> cuối tháng 8/2011, rồi về khoảng <b>33 triệu</b> năm 2016; vàng thế giới từ 1.920 USD (9/2011) về khoảng 1.050 USD cuối 2015 (−45%) và tới năm 2020 mới vượt đỉnh cũ. Người mua đỉnh lỗ bao nhiêu và phải chờ bao lâu, xem <a href=\"/f0/mua-vang-dinh-lo-bao-nhieu.html\">mua vàng đỉnh lỗ bao nhiêu</a>; so với cổ phiếu, xem <a href=\"/f0/gia-vang-va-chung-khoan.html\">giá vàng và chứng khoán</a>."
+"Nhẫn chênh với thế giới ít hơn, nhưng chênh mua–bán lại rộng hơn vàng miếng 1 triệu/lượng. Chị Oanh chỉ nhìn cột bán ra; cột bên cạnh mới là số tiền chị nhận về nếu cần tiền gấp."
 ],
 [
 "h2",
-"Sai lầm thường gặp"
+"Nghị định 232 thay đổi gì với vàng miếng?"
+],
+[
+"p",
+"Nghị định 232/2025, hiệu lực từ <b>10/10/2025</b>, chấm dứt cơ chế Ngân hàng Nhà nước độc quyền sản xuất vàng miếng SJC theo Nghị định 24/2012, kéo dài hơn 13 năm (VTC News 25/8/2026). Độc quyền cộng kiểm soát chặt nhập vàng nguyên liệu làm nguồn cung hạn chế."
 ],
 [
 "ul",
 [
-"<b>Chỉ so giá hôm nay với hôm qua.</b> Nên so thêm với giá thế giới quy đổi để biết mình đang trả thêm bao nhiêu.",
-"<b>Tính lãi lỗ theo giá bán ra.</b> Khi bán, anh chị nhận giá mua vào của tiệm, thấp hơn 3–4 triệu/lượng.",
-"<b>Vay tiền mua vàng.</b> Vàng không sinh lãi; lãi vay cộng với hai khoản chênh khiến khoản lỗ khó chờ được."
-]
-],
-[
-"ul",
-[
-"Đọc thêm: <a href=\"/f0/kieu-hoi-tp-hcm-2026-phi-chuyen-tien-tu-my.html\">Kiều hối TP.HCM 2026: quý 3 tăng 3,6%, 9 tháng giảm 13,8%</a>"
-]
-],
-[
-"h2",
-"Checklist trước khi mua vàng"
-],
-[
-"ul",
-[
-"Tự tính giá thế giới quy đổi theo công thức trên, ghi lại khoản chênh.",
-"Xem chênh giá mua – bán ở tiệm; chênh nới rộng thường là lúc tiệm cũng không chắc giá.",
-"Giữ vàng dưới khoảng 20% tổng tài sản nếu chưa có quỹ dự phòng đủ dày (mốc tự soi, không phải quy định) – xem <a href=\"/f0/ty-trong-vang-bitcoin-trong-danh-muc.html\">tỷ trọng vàng trong danh mục</a>.",
-"Không dùng tiền sắp cần chi hoặc tiền vay."
+"Doanh nghiệp, ngân hàng đủ điều kiện được xin sản xuất vàng miếng; có phép sản xuất rồi mới xét nhập vàng nguyên liệu, thường vào mốc 15/12 hằng năm (VnBusiness 29/12/2025).",
+"Với người mua: từ 13/1/2026 đã có hai ngân hàng bán vàng miếng 9999 thương hiệu riêng (VnEconomy), tức có thêm lựa chọn ngoài SJC."
 ]
 ],
 [
 "p",
-"<small>Nguồn: MarketTimes 16/11/2026 (giá thế giới, SJC, nhẫn); 1thegioi 16/11/2026 (SJC giảm 53,8 triệu, 28,1%); Znews 28/5/2026 (đỉnh 191,3 triệu); Stockbiz 7/2026 (đỉnh 5.594,82 USD ngày 29/1/2026); Hà Nội Mới 14/11/2026 (Vietcombank bán USD 25.910); Tinnhanhchungkhoan 2/6/2016; USAGOLD. Giá quy đổi và chênh lệch là số tự tính, chưa tính thuế phí. Bài chia sẻ kiến thức, không phải khuyến nghị.</small>"
+"Em hiểu là cửa đã mở nhưng hàng chưa về nhiều: cuối 2025, chuyên gia được báo hỏi vẫn nói nguồn cung hạn chế, thị trường tập trung. Vì sao sáng 4/12/2026 khoảng chênh vẫn 16,74 triệu, các bài em đọc chưa nói rõ."
+],
+[
+"h2",
+"Khoảng chênh với thế giới có mất đi không?"
+],
+[
+"p",
+"Có, và từng mất nhanh. Mẹ chồng chị Oanh (giả định mua 28/3/2026) trả <b>172,8 triệu</b> khi vàng miếng cao hơn thế giới khoảng 30 triệu; trong ngày 24/8, tiệm mua lại 147 triệu, dù vàng thế giới tính bằng USD tăng 3,2% (4.493 → 4.638)."
+],
+[
+"table",
+[
+[
+"Thời điểm",
+"Vàng miếng cao hơn<br>thế giới quy đổi"
+],
+[
+"10/5/2024 (đỉnh)",
+"18–20 triệu"
+],
+[
+"3/6/2024 (bán bình ổn)",
+"10 triệu"
+],
+[
+"6/6/2024",
+"hơn 4 triệu"
+],
+[
+"28/3/2026",
+"khoảng 30 triệu"
+],
+[
+"Cuối tháng 8/2026",
+"gần 0 (báo không nói rõ<br>so giá mua hay bán;<br>các báo lệch vài triệu)"
+],
+[
+"Sáng 4/12/2026",
+"16,74 triệu"
+]
+]
+],
+[
+"p",
+"Năm 2024, người mua lúc đỉnh hơn 92 triệu, đến 6/6/2024 bán lại 74,98 triệu, mất khoảng <b>17 triệu/lượng</b> chưa tới một tháng. Trong ngày 24/8/2026, SJC mua vào 147, bán ra 150 triệu; theo một chuyên gia được VTC News dẫn, chênh co lại vì người bán tăng mà sức mua yếu."
 ],
 [
 "ul",
 [
-"Vàng giảm sâu, có nên bắt đáy? Chênh mua–bán 5 triệu/lượng và bài học năm 2013: <a href=\"/f0/co-nen-bat-day-vang.html\">có nên bắt đáy vàng</a>."
+"Từ đỉnh 29/1/2026 đến 16/11/2026, vàng thế giới giảm 30,7% (5.594,82 → 3.875,65 USD), vàng miếng bán ra giảm 53,8 triệu, tức 28,1% (từ 191,3 triệu).",
+"Lần trước, vàng miếng đỉnh 49 triệu cuối tháng 8/2011, về khoảng 33 triệu năm 2016; xem <a href=\"/f0/mua-vang-dinh-lo-bao-nhieu.html\">mua vàng đỉnh lỗ bao nhiêu</a> và <a href=\"/f0/gia-vang-va-chung-khoan.html\">giá vàng và chứng khoán</a>."
 ]
+],
+[
+"h2",
+"Bẫy hay gặp khi mua vàng Tết"
+],
+[
+"ul",
+[
+"<b>Tưởng cả 16,74 triệu là thuế, phí.</b> Giá quy đổi đúng là chưa gồm thuế, phí, nhưng cuối tháng 8/2026 chênh từng về gần 0, nên thuế phí không giải thích hết.",
+"<b>Tính lãi lỗ theo giá bán ra.</b> Khi bán, anh chị nhận giá mua vào, thấp hơn 4–5 triệu/lượng (sáng 4/12/2026).",
+"<b>Vay tiền hoặc lấy vốn kinh doanh mua vàng.</b> Vàng không sinh lãi; lãi vay cộng hai khoản chênh khiến khoản lỗ khó chờ được."
+]
+],
+[
+"h2",
+"Phép thử 5 phút trước khi mua vàng"
+],
+[
+"ol",
+[
+"Hôm định mua, ghi giá bán ra của đúng loại vàng định chọn (miếng hay nhẫn).",
+"Lấy giá thế giới quy đổi báo đưa cùng ngày, hoặc tự tính theo công thức trên, ghi rõ tỷ giá dùng.",
+"Trừ ra khoản chênh, xếp mức: A dưới 5 triệu/lượng, B 5–15 triệu, C trên 15 triệu. Đây là mốc em tự đặt để soi, không phải lời khuyên chung.",
+"Nhân chênh mua vào – bán ra với số lượng định mua để biết bán lại ngay mất bao nhiêu.",
+"Tách tiền cần trong năm (vốn nhập hàng, học phí) khỏi tiền mua vàng; tỷ lệ tham khảo ở bài <a href=\"/f0/ty-trong-vang-bitcoin-trong-danh-muc.html\">tỷ trọng vàng trong danh mục</a>."
+]
+],
+[
+"p",
+"Nhà chị Oanh chọn mua vài chỉ nhẫn biếu mẹ, giữ phần lớn làm vốn nhập hàng; đó là việc riêng nhà họ. Đường này giữ được tiền mặt, trả ít phần chênh, nhưng nếu giá vàng lên thì hưởng ít; mua đủ 2 lượng thì hưởng trọn khi giá lên, đổi lại chịu cả hai khoản chênh."
+],
+[
+"p",
+"Muốn tính khoảng chênh cho món tiền nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"ul",
+[
+"Đọc thêm: chênh mua–bán và bài học năm 2013 ở bài <a href=\"/f0/co-nen-bat-day-vang.html\">có nên bắt đáy vàng</a>."
+]
+],
+[
+"p",
+"<small>Nguồn: Báo Lào Cai 4/12/2026 (thế giới 3.734 USD, tỷ giá 26.490, SJC 132–136, nhẫn), 5/12/2026 và 28/3/2026; VTC News 25/8/2026; VnBusiness 17/12/2025, 29/12/2025; VnEconomy 13/1/2026; VnExpress 6/6/2024; MarketTimes, 1thegioi 16/11/2026; Hà Nội Mới 14/11/2026; Znews 28/5/2026; Stockbiz 7/2026. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
 ]
 ],
 "faq": [
 [
-"Chênh lệch giá vàng trong nước và thế giới là gì?",
-"Là phần giá vàng miếng bán ra cao hơn giá vàng thế giới quy đổi theo tỷ giá. Sáng 16/11/2026 khoảng 16,4 triệu đồng/lượng (137,5 so với 121,1 triệu)."
+"Chênh lệch giá vàng trong nước và thế giới hiện bao nhiêu?",
+"Sáng 4/12/2026, vàng miếng SJC bán ra 136 triệu, giá thế giới quy đổi khoảng 119,26 triệu (Báo Lào Cai), chênh khoảng 16,74 triệu đồng/lượng, chưa gồm thuế, phí. Khoảng chênh đổi theo ngày, nên so số cùng ngày."
 ],
 [
 "Quy đổi giá vàng thế giới ra triệu đồng/lượng thế nào?",
-"Lấy giá USD/ounce × 1,2057 (số ounce trong 1 lượng) × tỷ giá bán USD. Ví dụ 3.875,65 × 1,2057 × 25.910 ≈ 121,1 triệu."
+"Lấy giá USD/ounce × 1,2057 (số ounce trong 1 lượng) × tỷ giá bán USD. Ví dụ 4/12/2026: 3.734 × 1,2057 × 26.490 ≈ 119,26 triệu đồng/lượng."
 ],
 [
-"Chênh lệch lớn có rủi ro gì?",
-"Nếu chênh lệch co lại, người cầm vàng miếng lỗ thêm dù giá thế giới không giảm."
+"Nghị định 232 thay đổi gì với giá vàng miếng?",
+"Nghị định 232/2025, hiệu lực 10/10/2025, chấm dứt độc quyền sản xuất vàng miếng SJC hơn 13 năm (VTC News 25/8/2026). Dù vậy, sáng 4/12/2026 vàng miếng vẫn cao hơn thế giới quy đổi khoảng 16,74 triệu/lượng."
 ]
 ],
 "rel": [
@@ -40668,7 +40892,7 @@
 "ty-trong-vang-bitcoin-trong-danh-muc",
 "lai-suat-thuc-la-gi"
 ],
-"mod": "2026-12-12"
+"mod": "2026-12-13"
 },
 {
 "slug": "doanh-nghiep-rut-lui-khoi-thi-truong-la-gi",
@@ -42043,6 +42267,16 @@
 ]
 ],
 [
+"p",
+"Đọc thêm:"
+],
+[
+"ul",
+[
+"<a href=\"/f0/gia-ca-phe-giam-2026-xuat-khau-11-thang.html\">Giá cà phê giảm 2026: xuất nhiều hơn 18,3%, tiền về ít hơn 5,4%</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -42092,6 +42326,7 @@
 ]
 ],
 "rel": [
+"gia-ca-phe-giam-2026-xuat-khau-11-thang",
 "nhap-khau-rau-qua-2026-gio-qua-tet",
 "thang-du-thuong-mai-viet-nam-my",
 "co-phieu-chu-ky-la-gi",
@@ -42099,7 +42334,7 @@
 "chenh-lech-gia-vang-trong-nuoc-va-the-gioi",
 "da-dang-hoa-danh-muc-bao-nhieu-ma"
 ],
-"mod": "2026-12-12"
+"mod": "2026-12-13"
 },
 {
 "slug": "duong-sat-toc-do-cao-bac-nam-ai-tra-tien",
@@ -44995,7 +45230,7 @@
 "58%"
 ],
 [
-"<a href=\"/ma/ABS.html\">ABS</a>",
+"ABS",
 "442 / 800",
 "55%"
 ],
@@ -46156,6 +46391,16 @@
 ]
 ],
 [
+"p",
+"Đọc thêm:"
+],
+[
+"ul",
+[
+"<a href=\"/f0/tuoi-nghi-huu-nu-2028-cach-tinh-luong-huu.html\">Tuổi nghỉ hưu nữ 2028: 57 tuổi 8 tháng, lương hưu được bao nhiêu?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -46205,6 +46450,7 @@
 ]
 ],
 "rel": [
+"tuoi-nghi-huu-nu-2028-cach-tinh-luong-huu",
 "rut-bao-hiem-xa-hoi-mot-lan-2026",
 "huy-hop-dong-bao-hiem-nhan-tho-gia-tri-hoan-lai",
 "dan-so-vang-la-gi",
@@ -46214,7 +46460,7 @@
 "mua-trung-binh-gia-dca",
 "quy-du-phong-truoc-khi-dau-tu"
 ],
-"mod": "2026-12-12"
+"mod": "2026-12-13"
 },
 {
 "slug": "dau-gia-dat-tien-dat-truoc-bo-coc",
@@ -49822,6 +50068,7 @@
 ]
 ],
 "rel": [
+"san-bay-long-thanh-khai-thac-lui-2027",
 "thuong-tet-2027",
 "luong-thuc-te-la-gi",
 "quy-du-phong-truoc-khi-dau-tu",
@@ -50060,6 +50307,16 @@
 "Đây là mốc em tự đặt để soi, không phải lời khuyên chung. Nhà nào ở C, ba đường ở trên là chỗ để thử trước khi tính tới chuyện vay."
 ],
 [
+"p",
+"Đọc thêm:"
+],
+[
+"ul",
+[
+"<a href=\"/f0/san-bay-long-thanh-khai-thac-lui-2027.html\">Sân bay Long Thành khai thác: 34 hãng ngoại, sớm nhất cuối 2027</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -50094,7 +50351,8 @@
 "<small>Nguồn: CafeF 28/11/2026 (VTC News); Cục Thống kê qua VietnamPlus 3/10/2026; VnBusiness 27/10/2026; Báo Văn hóa 6/9, 28/10/2026; Tiền Phong 5/9/2026; VnExpress 10/2/2026; Tuổi Trẻ 24/11/2023, 26/1/2026, 21/2/2024; Báo Lào Cai 8/1/2024; Thông tư 23/2026/TT-BXD. Nhà Khải là giả định; phép chia em tự tính. Bài không nhằm quảng cáo hay đánh giá hãng bay, nhà xe nào.</small>"
 ]
 ],
-"date": "2026-12-05"
+"date": "2026-12-05",
+"mod": "2026-12-13"
 },
 {
 "slug": "thu-ngan-sach-2026-boi-chi",
@@ -51275,6 +51533,7 @@
 ]
 ],
 "rel": [
+"cam-xe-may-xang-ha-noi-ho-tro-doi-xe-may-dien",
 "gia-dien-va-co-phieu-dien",
 "el-nino-2027-mua-kho-thieu-dien-han-man",
 "lam-phat-va-chung-khoan",
@@ -51498,6 +51757,16 @@
 "Mốc 100 số là hết bậc 1; mốc 900 số theo số liệu EVN. Giá điện tác động tới doanh nghiệp ngành điện thế nào, xem <a href=\"/f0/gia-dien-va-co-phieu-dien.html\">giá điện và cổ phiếu điện</a>."
 ],
 [
+"p",
+"Đọc thêm:"
+],
+[
+"ul",
+[
+"<a href=\"/f0/cam-xe-may-xang-ha-noi-ho-tro-doi-xe-may-dien.html\">Cấm xe máy xăng Hà Nội: lộ trình ra sao, ai được hỗ trợ 20 triệu?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -51532,7 +51801,8 @@
 "<small>Nguồn: Tiền Phong 31/10, 4/11/2026; Nhân Dân 1/11/2026; VietnamPlus 31/10/2026 (Quyết định 1305/QĐ-EVN); CafeF 4/11/2026 (VTV, EVN), 5/11/2026 (VTC News); SGGP 5/11/2026; Bộ Công Thương, Báo Đấu thầu 21/11/2026; VnEconomy 30/11/2024, 1/11/2026; Người Quan Sát 22/11/2026; Tin nhanh chứng khoán 9/11/2023; Bộ Công Thương 14/10/2024; Tuổi Trẻ 9/5/2025. Nhà Loan là giả định; hóa đơn từng bậc em tự tính lại.</small>"
 ]
 ],
-"date": "2026-12-05"
+"date": "2026-12-05",
+"mod": "2026-12-13"
 },
 {
 "slug": "du-an-ao-suat-noi-bo-dat-coc",
@@ -54444,6 +54714,7 @@
 ]
 ],
 "rel": [
+"thu-nhap-binh-quan-bac-ninh-vi-sao-thua-ninh-binh",
 "chi-phi-di-xuat-khau-lao-dong-nhat-ban-2026",
 "rut-bao-hiem-xa-hoi-mot-lan-2026",
 "luong-thuc-te-la-gi",
@@ -54738,6 +55009,16 @@
 ]
 ],
 [
+"p",
+"Đọc thêm:"
+],
+[
+"ul",
+[
+"<a href=\"/f0/thu-nhap-binh-quan-bac-ninh-vi-sao-thua-ninh-binh.html\">Thu nhập bình quân Bắc Ninh 6,02 triệu: vì sao thua Ninh Bình?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -54773,7 +55054,7 @@
 ]
 ],
 "date": "2026-12-06",
-"mod": "2026-12-12"
+"mod": "2026-12-13"
 },
 {
 "slug": "bang-gia-dat-ha-noi-2026-chuyen-dat-vuon-len-dat-o",
@@ -55045,6 +55326,7 @@
 ]
 ],
 "rel": [
+"doanh-nghiep-giai-the-2026-nguoi-lao-dong-duoc-gi",
 "de-danh-bao-nhieu-cho-tuoi-gia",
 "huy-hop-dong-bao-hiem-nhan-tho-gia-tri-hoan-lai",
 "quy-du-phong-truoc-khi-dau-tu",
@@ -55227,6 +55509,16 @@
 ]
 ],
 [
+"p",
+"Đọc thêm:"
+],
+[
+"ul",
+[
+"<a href=\"/f0/doanh-nghiep-giai-the-2026-nguoi-lao-dong-duoc-gi.html\">Doanh nghiệp giải thể 2026: 62.500 công ty, nhân viên được gì?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp khi tính rút BHXH một lần"
 ],
@@ -55261,7 +55553,8 @@
 "<small>Nguồn: An ninh Thủ đô 27/11/2026; VnEconomy 25/12/2025, 9/10/2026; SGGP 8/10/2026, 5/7/2025, 10/11/2025; Luật BHXH 2024 (41/2024/QH15) Điều 70; Doanh nghiệp & Hội nhập 15/1/2025; Người Quan Sát 4/1/2026, 11/10/2024; VnExpress 30/3/2023; Thư viện Pháp luật (Nghị quyết 93/2015/QH13). Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
 ]
 ],
-"date": "2026-12-12"
+"date": "2026-12-12",
+"mod": "2026-12-13"
 },
 {
 "slug": "gia-chung-cu-ha-noi-cuoi-2026",
@@ -56587,6 +56880,7 @@
 ]
 ],
 "rel": [
+"cam-xe-may-xang-ha-noi-ho-tro-doi-xe-may-dien",
 "gia-dau-tang-anh-huong-kinh-te-viet-nam",
 "nguon-cung-dau-gian-doan-nha-dau-tu-can-biet",
 "gia-dau-brent-wti-la-gi",
@@ -56802,6 +57096,16 @@
 ]
 ],
 [
+"p",
+"Đọc thêm:"
+],
+[
+"ul",
+[
+"<a href=\"/f0/cam-xe-may-xang-ha-noi-ho-tro-doi-xe-may-dien.html\">Cấm xe máy xăng Hà Nội: lộ trình ra sao, ai được hỗ trợ 20 triệu?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp khi so giá xăng"
 ],
@@ -56838,7 +57142,8 @@
 "<small>Nguồn: Báo Chính phủ, Tuổi Trẻ, Công an Nhân dân 3/12/2026 (Bộ Công Thương); index.vn 5/12/2026; The Nation Thailand 2/12, 3/12/2026; VietnamBiz (tỷ giá Vietcombank 2/12/2026); Tạp chí Công Thương, VietnamPlus 8/1/2026; MekongASEAN, LuatVietnam 3/12/2026; Nhân Dân 25/3/2026; VnExpress 27/3/2026, 3/2026; Dân trí 17/10/2025, 31/10/2026; VietnamPlus 1/11/2026; Báo Văn hóa, Tin nhanh Chứng khoán 1/10/2026; lsvn.vn 10/7/2022; Tin nhanh Chứng khoán 11/7/2022; LuatVietnam 3/1/2023. Giá là số tại kỳ điều hành nguồn nêu. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
 ]
 ],
-"date": "2026-12-12"
+"date": "2026-12-12",
+"mod": "2026-12-13"
 },
 {
 "slug": "gia-lua-hom-nay-nong-dan-loi-bao-nhieu",
@@ -56861,6 +57166,7 @@
 ]
 ],
 "rel": [
+"gia-ca-phe-giam-2026-xuat-khau-11-thang",
 "gia-heo-hoi-va-gia-thit-heo-cho",
 "vang-nha-giam-sao-chi-tieu-van-tang",
 "co-phieu-phan-bon-la-gi",
@@ -57094,6 +57400,16 @@
 "Với người ở phố, giá gạo lên xuống chỉ vài trăm đồng một tháng; với người trồng, đó là cả một vụ. Vì sao giá chợ đi chậm hơn giá tại ruộng, tại trại, anh chị xem thêm chuyện <a href=\"/f0/gia-heo-hoi-va-gia-thit-heo-cho.html\">giá heo hơi và giá thịt heo chợ</a>."
 ],
 [
+"p",
+"Đọc thêm:"
+],
+[
+"ul",
+[
+"<a href=\"/f0/gia-ca-phe-giam-2026-xuat-khau-11-thang.html\">Giá cà phê giảm 2026: xuất nhiều hơn 18,3%, tiền về ít hơn 5,4%</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp khi đọc tin giá lúa, giá gạo"
 ],
@@ -57131,7 +57447,8 @@
 "p",
 "<small>Nguồn: Báo Tin tức – TTXVN 2/12/2026; Thời báo Tài chính Việt Nam 4/12/2026 (và 3/12/2026, 6/12/2025, 10/12/2025); Nhân Dân 15/11/2026; Báo Chính phủ 29/2/2016 (TT 04/2016/TT-BTC); VTV 1/12/2026; Báo Văn hóa; Dân trí 11/9/2026; Trung tâm WTO – VCCI 19/12/2025. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
 ]
-]
+],
+"mod": "2026-12-13"
 },
 {
 "slug": "kieu-hoi-tp-hcm-2026-phi-chuyen-tien-tu-my",
@@ -58098,6 +58415,7 @@
 ]
 ],
 "rel": [
+"dac-khu-van-phong-2026-vay-mua-dat-nen",
 "vay-mua-dat-nen-rui-ro",
 "thien-kien-neo-gia-la-gi",
 "lai-suat-thuc-la-gi",
@@ -58301,6 +58619,16 @@
 ]
 ],
 [
+"p",
+"Đọc thêm:"
+],
+[
+"ul",
+[
+"<a href=\"/f0/dac-khu-van-phong-2026-vay-mua-dat-nen.html\">Đặc khu Vân Phong 2026: vay 800 triệu mua đất nền, khác 2018?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp khi bàn giữ hay bán đất"
 ],
@@ -58335,7 +58663,8 @@
 "<small>Nguồn: VnExpress 12/5/2026, 16/4/2026, 26/9/2024; VTC News 12/10/2026, 10/6/2013; VOV 21/8/2026; Người Quan Sát 7/7/2025; Dân trí 30/6/2026; SGGP 26/6/2025; VCCI 2/2/2026; VietnamPlus 10/11/2026; VnEconomy 6/7/2025, 6/1/2026; Báo Pháp luật Việt Nam 3/12/2026; Kinh doanh và Phát triển 11/8/2026. Nhân vật, giá 10 tỷ, 7,5 tỷ và các phép tính là giả định, em tự tính. Bài chỉ đặt các phương án cạnh nhau, không dự báo giá.</small>"
 ]
 ],
-"date": "2026-12-12"
+"date": "2026-12-12",
+"mod": "2026-12-13"
 },
 {
 "slug": "thue-my-35-viet-nam-thue-do-go-tu-bep",
@@ -58799,5 +59128,1986 @@
 ]
 ],
 "date": "2026-12-12"
+},
+{
+"slug": "cam-xe-may-xang-ha-noi-ho-tro-doi-xe-may-dien",
+"kw": "cấm xe máy xăng Hà Nội",
+"grp": 7,
+"title": "Cấm xe máy xăng Hà Nội: lộ trình ra sao, ai được hỗ trợ 20 triệu?",
+"desc": "Cấm xe máy xăng Hà Nội đi từng bước; hỗ trợ đổi xe máy điện 20 triệu chỉ cho hộ nghèo. Xe điện tiết kiệm bao nhiêu? Nhà 2 xe bớt 837 nghìn/tháng.",
+"faq": [
+[
+"Hà Nội cấm xe máy xăng trong Vành đai 1 từ khi nào?",
+"Từ 1/7/2026 mới thí điểm vùng phát thải thấp ở phường Hoàn Kiếm; năm 2027 dự kiến cấm xe xăng chạy công nghệ ở Hoàn Kiếm, Cửa Nam; từ 2028 xe cá nhân không đạt khí thải mức 3 không vào Vành đai 1 (VTV 15/6/2026)."
+],
+[
+"Ai được hỗ trợ 20 triệu đổi xe máy điện ở Hà Nội?",
+"Người thuộc hộ nghèo, được hỗ trợ 100% giá xe mới, tối đa 20 triệu, với xe xăng đăng ký trước 1/7/2026 (NQ 68/2026/NQ-HĐND, Sức khỏe & Đời sống 4/11/2026). Hộ không nghèo không thuộc diện."
+],
+[
+"Xe máy điện tiết kiệm bao nhiêu so với xe xăng?",
+"Theo ví dụ em tự tính, chạy 3.200 km/tháng tốn khoảng 1,07 triệu tiền xăng (18.582 đ/lít, 3/12/2026) nhưng chỉ khoảng 233.000 đồng tiền sạc, bớt khoảng 837.000 đồng. Chưa trừ tiền thay pin 4–10 triệu sau 3–5 năm."
+]
+],
+"rel": [
+"gia-xang-viet-nam-so-thai-lan",
+"gia-dien-5-bac-2026",
+"quy-du-phong-truoc-khi-dau-tu",
+"chi-phi-sinh-hoat-viet-nam-re-hay-dat",
+"ke-hoach-tai-chinh-gia-dinh-khi-co-bien"
+],
+"body": [
+[
+"p",
+"Hai chiếc xe máy xăng của nhà chị Mai (chuyện giả định) ở phường Cửa Nam, Hà Nội ngốn <b>hơn 1 triệu đồng</b> tiền xăng mỗi tháng. Chị đọc tin Hà Nội hỗ trợ tới 20 triệu khi đổi sang xe điện, rồi đọc tiếp: chỉ dành cho hộ nghèo. Nhà chị được <b>0 đồng</b>."
+],
+[
+"p",
+"Đọc xong, anh chị biết: lộ trình hạn chế xe máy xăng trong Vành đai 1 đi từng bước ra sao; ai được hỗ trợ đổi xe máy điện; và xe điện tiết kiệm bao nhiêu, bao lâu hòa vốn khi đã tính cả tiền pin."
+],
+[
+"h2",
+"Hà Nội cấm xe máy xăng trong Vành đai 1 từ khi nào?"
+],
+[
+"p",
+"Chưa cấm hẳn: từ 1/7/2026 Hà Nội mới <b>thí điểm</b> vùng phát thải thấp ở phường Hoàn Kiếm, xe cá nhân chỉ bị chặn từ 2028 nếu không đạt chuẩn khí thải. Vành đai 1 là vòng đường trong cùng, bao quanh lõi trung tâm thành phố."
+],
+[
+"table",
+[
+[
+"Mốc",
+"Điều gì xảy ra"
+],
+[
+"Chỉ thị 20/CT-TTg<br>(12/7/2025)",
+"1/7/2026 không còn xe máy<br>xăng trong Vành đai 1;<br>2028 Vành đai 1, 2;<br>2030 Vành đai 3"
+],
+[
+"1/7–31/12/2026",
+"Thí điểm phường Hoàn<br>Kiếm, chưa cấm hẳn"
+],
+[
+"Năm 2027<br>(đang xét duyệt)",
+"Mở rộng Hoàn Kiếm, Cửa<br>Nam; cấm xe xăng chạy<br>xe công nghệ"
+],
+[
+"1/7/2027",
+"Bắt đầu kiểm định<br>khí thải xe máy"
+],
+[
+"Từ 2028",
+"Toàn Vành đai 1: xe cá<br>nhân dưới mức 3 không vào"
+]
+]
+],
+[
+"p",
+"Vùng phát thải thấp là khu vực hạn chế xe xả nhiều khói. Đề án thông qua tháng 6/2026 (VTV 15/6/2026) chia giai đoạn; \"mức 3\" là ngưỡng khói xả theo quy chuẩn quốc gia, mức càng cao xe càng sạch."
+],
+[
+"p",
+"Phương án mở rộng năm 2027 (tới Nguyễn Du, Trần Hưng Đạo, Lê Duẩn…) được Sở Xây dựng trình ngày 11/11/2026 và <b>vẫn đang xét duyệt</b> (Ngôi Sao 18/11/2026). Anh Thắng, chồng chị Mai, chạy xe ôm công nghệ quanh hồ Gươm nên là người chịu mốc sớm nhất."
+],
+[
+"h2",
+"Hỗ trợ đổi xe máy điện 20 triệu dành cho ai?"
+],
+[
+"p",
+"Chỉ người thuộc <b>hộ nghèo</b>: Nghị quyết 68/2026/NQ-HĐND hỗ trợ 100% giá xe mới, tối đa 20 triệu, cho xe xăng đăng ký trước 1/7/2026; hộ không nghèo không thuộc diện (Sức khỏe & Đời sống 4/11/2026). Thủ tục chi trả còn là dự thảo."
+],
+[
+"ul",
+[
+"<b>Dự thảo cũ:</b> mọi người được 20% giá xe, tối đa 5 triệu/xe (Thời báo Tài chính VN 18/5/2026); sau thu hẹp vì khó cân đối nguồn lực (An ninh Thủ đô 12/6/2026).",
+"<b>Ai thật sự nhận 20 triệu:</b> đầu 2026 Hà Nội không còn hộ nghèo, chỉ còn 7.565 hộ cận nghèo, mà hộ cận nghèo không thuộc diện (Tiền Phong 15/6/2026).",
+"Theo chuẩn nghèo mới năm 2026, có thể phát sinh khoảng 10.000 hộ nghèo; em hiểu là chỉ các hộ này mới thuộc diện nhận khoản hỗ trợ.",
+"<b>TP.HCM (dự thảo):</b> hộ nghèo 20 triệu, cận nghèo 14 triệu; hộ thường ở vùng trung tâm chỉ được đỡ khoảng 1,77 triệu/xe, đủ trả các khoản phí khi đăng ký xe mới (VnExpress 26/8/2026)."
+]
+],
+[
+"h2",
+"Xe máy điện tiết kiệm bao nhiêu tiền xăng mỗi tháng?"
+],
+[
+"p",
+"Em tính nhà chị Mai bớt khoảng <b>837.000 đồng/tháng</b>: tiền xăng 1,07 triệu, tiền sạc chỉ khoảng 233.000 đồng. Giả định anh Thắng chạy 100 km/ngày × 26 ngày, chị Mai 20 km/ngày × 30 ngày, cả hai sạc ở nhà."
+],
+[
+"table",
+[
+[
+"Xe (km/tháng)",
+"Tiền xăng",
+"Tiền sạc"
+],
+[
+"Anh Thắng (2.600)",
+"≈ 869.600 đ",
+"≈ 189.300 đ"
+],
+[
+"Chị Mai (600)",
+"≈ 200.700 đ",
+"≈ 43.700 đ"
+],
+[
+"Cả nhà (3.200)",
+"≈ 1.070.000 đ",
+"≈ 233.000 đ"
+]
+]
+],
+[
+"p",
+"Định mức theo bảng minh họa của VnEconomy 10/11/2026: xe tay ga khoảng 1,8 lít/100 km, xe điện khoảng 2,33 kWh/100 km. Xăng E10 RON95-III (xăng pha 10% cồn sinh học) 18.582 đ/lít từ chiều 3/12/2026 (Thanh Niên 4/12/2026; VnExpress ghi 18.580, 2 báo lệch 2 đồng)."
+],
+[
+"p",
+"Điện tính giá bậc 3 (201–400 kWh) 2.894 đ/kWh từ 1/11/2026 (Báo Chính phủ 4/11/2026), cộng thuế GTGT 8% vì NQ 204/2025/QH15 giảm 2% đến hết 2026. Giá điện chia bậc thế nào, xem <a href=\"/f0/gia-dien-5-bac-2026.html\">giá điện 5 bậc 2026</a>."
+],
+[
+"h2",
+"Đổi xe máy điện bao lâu thì hòa vốn?"
+],
+[
+"p",
+"Đổi cả hai xe, nhà chị Mai tự bỏ khoảng <b>28 triệu</b> và mất gần 3 năm mới hòa vốn. Em giả định xe mới 30 và 18 triệu (giá phổ thông, tầm trung khoảng 13–43 triệu, VnEconomy 4/12/2026), bán mỗi xe cũ 10 triệu."
+],
+[
+"table",
+[
+[
+"Phương án",
+"Tự bỏ ra",
+"Hòa vốn<br>(chưa tính pin)"
+],
+[
+"Đổi cả hai xe",
+"28 triệu",
+"≈ 33 tháng"
+],
+[
+"Chỉ xe anh Thắng",
+"20 triệu",
+"≈ 29 tháng<br>(pin 1,6–2,6 năm)"
+],
+[
+"Chỉ xe chị Mai",
+"8 triệu",
+"≈ 51 tháng"
+]
+]
+],
+[
+"p",
+"Tiền xăng xe anh Thắng gấp khoảng <b>4,3 lần</b> xe chị Mai, nên khoản bớt được nằm gần hết ở chiếc chạy cả ngày. Chưa kể phí trước bạ và tiền pin."
+],
+[
+"h2",
+"Pin xe máy điện bao lâu phải thay, tốn bao nhiêu?"
+],
+[
+"p",
+"Pin lithium dùng khoảng <b>3–5 năm</b> hoặc 500–800 chu kỳ sạc (mỗi lần sạc đầy tính là 1 chu kỳ), thay mới khoảng 4–10 triệu đồng (Báo Xây dựng 13/8/2026)."
+],
+[
+"ul",
+[
+"Xe anh Thắng sạc gần như mỗi ngày, khoảng 310 lần/năm: em tính 500–800 chu kỳ chỉ đủ <b>1,6–2,6 năm</b>.",
+"Tính cả pin, khoản bớt được của xe anh Thắng có thể chỉ vừa đủ bù; em hiểu lợi ích chính khi đó là không bị động nếu mốc 2027 được duyệt."
+]
+],
+[
+"h2",
+"Lần trước Nhà nước bỏ xe công nông năm 2008 ra sao?"
+],
+[
+"p",
+"Năm 2008, xe công nông, xe tự chế bị đình chỉ theo Nghị quyết 32/2007/NQ-CP; sau 5 năm <b>154.220 xe</b> dừng, hỗ trợ hơn 860 tỷ, em chia ra khoảng 5,6 triệu/xe (Công an Nhân dân 7/12/2013). Giống lần này: có mốc bắt buộc, tiền hỗ trợ có hạn."
+],
+[
+"h2",
+"Bẫy hay gặp khi tính chuyện đổi xe điện"
+],
+[
+"ul",
+[
+"<b>Đọc tiêu đề \"hỗ trợ 20 triệu\"</b> rồi tưởng nhà mình có phần: mức này chỉ cho hộ nghèo.",
+"<b>Đổi đồng loạt mọi xe:</b> xe chạy ít hòa vốn rất chậm, có khi chậm hơn tuổi pin.",
+"<b>Quên tiền pin:</b> chỉ so xăng với điện thì hòa vốn trông nhanh hơn thực tế."
+]
+],
+[
+"h2",
+"Phép thử 5 phút cho từng chiếc xe nhà mình"
+],
+[
+"ol",
+[
+"Ghi số km mỗi xe chạy một ngày.",
+"Xếp mức: A trên 50 km/ngày hoặc chạy dịch vụ trong vùng sắp hạn chế; B từ 20 đến 50 km; C dưới 20 km. A/B/C là mốc em tự đặt để soi, không phải lời khuyên chung.",
+"Mức A cần xem: lộ trình vùng hạn chế chốt ra sao, hòa vốn có kịp trước lần thay pin đầu tiên không.",
+"Mức B cần xem: cộng tiền pin 4–10 triệu vào tiền tự bỏ rồi tính lại. Xe chị Mai 20 km/ngày nằm ở đây: cộng pin thì hòa vốn chậm hơn tuổi pin.",
+"Mức C cần xem: năm đăng ký xe và kết quả kiểm định khí thải từ 1/7/2027."
+]
+],
+[
+"p",
+"Vợ chồng chị Mai chọn đổi xe anh Thắng trước, giữ xe chị chờ kiểm định; đó là việc riêng nhà họ. Đường nào cũng có rủi ro riêng:"
+],
+[
+"ul",
+[
+"<b>Đổi sớm:</b> bỏ ra 20–28 triệu, có thể phải thay pin trước khi hòa vốn.",
+"<b>Chờ:</b> nếu phương án 2027 được duyệt, xe xăng chạy công nghệ phải ra ngoài vùng đón khách.",
+"Nếu tiền đổi xe lấy từ quỹ để dành, anh chị xem thêm <a href=\"/f0/quy-du-phong-truoc-khi-dau-tu.html\">quỹ dự phòng bao nhiêu tháng là đủ</a>."
+]
+],
+[
+"p",
+"Vì sao xăng đang rẻ, xem <a href=\"/f0/gia-xang-viet-nam-so-thai-lan.html\">giá xăng Việt Nam so Thái Lan</a>. Muốn tính bài toán đổi xe của nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Tiền Phong 13/7/2025, 15/6/2026; VTV 15/6/2026; Ngôi Sao 18/11/2026; Sức khỏe & Đời sống 4/11/2026; Thời báo Tài chính VN 18/5/2026; An ninh Thủ đô 12/6/2026; VnExpress 26/8/2026, 3/12/2026 (ghi 18.580 đ/lít); VnEconomy 10/11/2026, 4/12/2026; CafeF 14/7/2025; Thanh Niên 4/12/2026; Nhân Dân 17/6/2025; Báo Chính phủ 4/11/2026; Báo Xây dựng 13/8/2026; Công an Nhân dân 7/12/2013. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-13"
+},
+{
+"slug": "dac-khu-van-phong-2026-vay-mua-dat-nen",
+"kw": "đặc khu Vân Phong",
+"grp": 8,
+"title": "Đặc khu Vân Phong 2026: vay 800 triệu mua đất nền, khác 2018?",
+"desc": "Đặc khu Vân Phong mới là chủ trương (Kết luận 128-KL/TW). Vay 800 triệu mua đất nền trả lãi 192 triệu sau 2 năm; sốt đất 2018 kết thúc ra sao?",
+"faq": [
+[
+"Đặc khu Vân Phong đã có quyết định thành lập chưa?",
+"Chưa. Ngày 20/11/2026, Kết luận 128-KL/TW của Bộ Chính trị mới đồng ý chủ trương thành lập Khu kinh tế đặc biệt Vân Phong và giao tiếp tục hoàn thiện đề án (Bnews 26/11/2026); báo chưa nêu diện tích, ranh giới khu mới."
+],
+[
+"Vay 800 triệu mua đất nền mỗi tháng trả lãi bao nhiêu?",
+"Em tính với lãi 10% năm đầu là khoảng 6,67 triệu/tháng, lãi 14% năm hai khoảng 9,33 triệu/tháng, cộng hai năm 192 triệu. Mốc lãi lấy từ vay mua nhà quý III/2026: 8,5–11,5% năm đầu, thả nổi 13–15% (CafeF 11/11/2026)."
+],
+[
+"Sốt đất đặc khu Vân Phong 2018 giá giảm bao nhiêu?",
+"Giữa 6/2018, đất thôn Vĩnh Yên chào khoảng 10 triệu/m² đã giảm gần một nửa, không ai mua (VnExpress 16/6/2018). Cuối 2019, đất Vạn Thạnh, Vạn Thọ, Vạn Khánh từ 25 triệu còn khoảng 7 triệu/m² (Người Lao Động 17/12/2019)."
+]
+],
+"rel": [
+"vay-mua-dat-nen-rui-ro",
+"gia-dat-nen-2026-giu-dat-hay-ban",
+"apec-2027-phu-quoc-dat-co-sot-lai",
+"het-uu-dai-lai-suat-vay-mua-nha",
+"ty-le-tra-no-tren-thu-nhap-la-gi"
+],
+"body": [
+[
+"p",
+"Vay <b>800 triệu</b> để mua một lô đất nền 1,2 tỷ, chỉ vì tin đặc khu sắp về: đó là bài toán của Vinh (chuyện giả định), 29 tuổi, lương 20 triệu/tháng, có 400 triệu tiết kiệm, con ông Lộc ở Vạn Ninh, Khánh Hòa. Anh Bình, người dắt mối mua bán đất, hẹn cọc trước 13/12."
+],
+[
+"p",
+"Đọc xong, anh chị biết: điều gì về đặc khu Vân Phong đã quyết thật, điều gì chưa; vay mua đất nền 800 triệu thì mỗi tháng trả bao nhiêu; và cơn sốt đất đặc khu 2018 ở chính vùng này đã kết thúc ra sao."
+],
+[
+"h2",
+"Đặc khu Vân Phong 2026 đã được thành lập chưa?"
+],
+[
+"p",
+"Chưa: ngày 20/11/2026, Bộ Chính trị ra <b>Kết luận 128-KL/TW</b> đồng ý chủ trương thành lập Khu kinh tế đặc biệt Vân Phong, và giao tiếp tục rà soát, hoàn thiện đề án (Bnews 26/11/2026). Quyết định thành lập vẫn ở phía trước."
+],
+[
+"ul",
+[
+"<b>Đã có:</b> chủ trương; ưu đãi tối đa như Khu kinh tế Dung Quất; tỉnh phải công khai, minh bạch chính sách.",
+"<b>Chưa có:</b> quyết định thành lập; báo chưa nêu diện tích, ranh giới khu mới (Tuổi Trẻ 22/11/2026).",
+"<b>Còn phải làm:</b> tỉnh đề xuất cơ chế, chính sách lên cấp trên; rồi mới đến quy hoạch, tức bản đồ Nhà nước định mảnh đất nào dùng làm gì."
+]
+],
+[
+"p",
+"Khu kinh tế là vùng doanh nghiệp vào đầu tư được ưu đãi; đặc khu áp cơ chế riêng, cao hơn khung chung. Ưu đãi ở đây là giảm thuế, giảm tiền thuê đất <b>cho doanh nghiệp</b> vào khu, không phải cho người mua lô đất."
+],
+[
+"h2",
+"Đặc khu Vân Phong rộng bao nhiêu héc ta?"
+],
+[
+"p",
+"Báo chưa nêu diện tích khu mới; con số \"80.000 ha\" anh Bình hay nhắc là phần mặt biển của Khu kinh tế Vân Phong cũ: khu lập năm 2006, hơn 150.000 ha, trong đó khoảng <b>80.000 ha mặt biển</b> (Thanh Niên 21/11/2026)."
+],
+[
+"p",
+"Phường Vân Phong dự kiến gần 797 km², em đổi ra 79.700 ha, khoảng 240.000 dân, gộp Đại Lãnh, Tu Bông, Vạn Thắng, Vạn Ninh, Vạn Hưng và một phần Ninh Hòa (Tuổi Trẻ 1/12/2026). Đây là phường mới lấy ý kiến xong, chưa thành lập, không phải đặc khu."
+],
+[
+"h2",
+"Vay 800 triệu mua đất nền mỗi tháng trả bao nhiêu?"
+],
+[
+"p",
+"Em tính năm đầu khoảng <b>6,67 triệu/tháng</b> tiền lãi, năm hai lên 9,33 triệu, gần nửa lương 20 triệu của Vinh. Mốc lãi lấy từ vay mua nhà quý III/2026: năm đầu 8,5–11,5%, thả nổi (đổi theo thị trường) 13–15% (CafeF 11/11/2026); áp cho đất nền là giả định của em."
+],
+[
+"table",
+[
+[
+"Kỳ (giả định)",
+"Lãi cả năm",
+"Lãi mỗi tháng"
+],
+[
+"Năm 1, lãi 10%",
+"80 triệu",
+"≈ 6,67 triệu"
+],
+[
+"Năm 2, lãi 14%",
+"112 triệu",
+"≈ 9,33 triệu"
+],
+[
+"Cộng 2 năm",
+"192 triệu",
+"–"
+]
+]
+],
+[
+"p",
+"Đó là khi hai năm đầu chỉ trả lãi. Nếu ngân hàng đòi trả gốc ngay, vay 10 năm thì thêm khoảng 6,67 triệu/tháng, năm hai thành <b>16 triệu/tháng</b>, bằng 80% lương. Vay mua đất nền em chưa thấy số công bố; thường khó vay hơn, lãi có thể cao hơn."
+],
+[
+"h2",
+"Sốt đất đặc khu 2018 ở Vân Phong kết thúc thế nào?"
+],
+[
+"p",
+"Giá đất ven biển xã Vạn Thạnh từng được báo tăng <b>10–100 lần</b> so với đầu 2017 (SGGP 14/5/2018), rồi đóng băng gần một năm khi tỉnh tạm dừng chuyển nhượng, tách thửa (chia mảnh lớn thành lô nhỏ) vùng Bắc Vân Phong từ 9/5/2018."
+],
+[
+"ul",
+[
+"<b>11/6/2018:</b> Quốc hội lùi thông qua luật đặc khu sang tháng 10; cuối tháng 8 lại hoãn tiếp (VnEconomy, Tin nhanh chứng khoán).",
+"<b>Giữa 6/2018:</b> hồ sơ đất đai ở Vạn Ninh giảm gần 80%; đất thôn Vĩnh Yên chào khoảng 10 triệu/m² đã giảm gần một nửa, không ai mua (VnExpress 16/6/2018).",
+"<b>Cuối 2019:</b> đất Vạn Thạnh, Vạn Thọ, Vạn Khánh từ 25 triệu còn khoảng 7 triệu/m², em tính giảm 72%; nhiều người vay ngân hàng đổ nợ (Người Lao Động 17/12/2019)."
+]
+],
+[
+"h2",
+"Đặc khu Vân Phong lần này khác 2018 ở đâu?"
+],
+[
+"p",
+"Khác ở chỗ lần này mức ưu đãi đã được nêu (tối đa như Dung Quất, cho doanh nghiệp vào khu); giống ở chỗ vẫn chưa có quyết định thành lập. Bảng dưới đặt hai lần cạnh nhau theo những gì báo đã đăng."
+],
+[
+"table",
+[
+[
+"Điểm so",
+"Năm 2018",
+"Năm 2026"
+],
+[
+"Văn bản",
+"Dự luật đặc khu,<br>Quốc hội lùi, hoãn",
+"Kết luận 128-KL/TW,<br>mới là chủ trương"
+],
+[
+"Ưu đãi",
+"Dự luật chưa qua",
+"Đã nêu: tối đa<br>như Dung Quất"
+],
+[
+"Dừng tách thửa",
+"Có, từ 9/5/2018",
+"Em chưa thấy văn bản"
+]
+]
+],
+[
+"p",
+"Em hiểu chữ \"chủ trương\" là đồng ý hướng đi, chưa phải lệnh khởi công. Từ chủ trương tới quy hoạch có thể mất thời gian, và tiền lãi chạy từng tháng. Đòn bẩy là dùng tiền vay để mua tài sản lớn hơn số tiền mình có; rủi ro của nó có ở <a href=\"/f0/vay-mua-dat-nen-rui-ro.html\">vay mua đất nền lúc sốt</a>."
+],
+[
+"h2",
+"Nếu giá đất giảm một nửa, người vay mất bao nhiêu?"
+],
+[
+"p",
+"Theo giả định của em, Vinh mất khoảng <b>792 triệu</b>, gần gấp đôi 400 triệu dành dụm sáu năm. Mức giảm một nửa em lấy theo đất thôn Vĩnh Yên năm 2018; đây là giả định để so, không phải dự báo."
+],
+[
+"ul",
+[
+"Lô 1,2 tỷ còn 600 triệu: bán đi vẫn thiếu 200 triệu để trả nợ 800 triệu.",
+"400 triệu tiền tự có mất trắng.",
+"Cộng 192 triệu tiền lãi hai năm: 400 + 200 + 192 = 792 triệu."
+]
+],
+[
+"p",
+"Một chi tiết đáng để ý: cùng một tuần, anh Bình vừa chào bán lô đất cho Vinh, vừa hỏi mua vườn của ông Lộc. Em hiểu là khi tin nóng, giá chào bán chưa chắc là giá đã có người mua thật."
+],
+[
+"h2",
+"Bẫy hay gặp khi vay mua đất theo tin đặc khu"
+],
+[
+"ul",
+[
+"<b>Đọc \"đồng ý chủ trương\" thành \"đã thành lập\":</b> quyết định thành lập, diện tích, ranh giới vẫn chưa có.",
+"<b>Tính lãi theo mức ưu đãi năm đầu:</b> hết ưu đãi, lãi thả nổi có thể 13–15%.",
+"<b>Trông vào bán lại để trả nợ:</b> năm 2018, đất giảm gần nửa mà không ai mua."
+]
+],
+[
+"h2",
+"Phép thử 5 phút trước khi vay mua đất nền"
+],
+[
+"ol",
+[
+"Lấy khoản định vay nhân 15%, chia 12, ra tiền lãi mỗi tháng (800 triệu ra 10 triệu/tháng). Em dùng 15%, mức cao nhất của khoảng thả nổi 13–15%, để soi kịch bản xấu; ví dụ Vinh ở trên dùng 14%, giữa khoảng.",
+"Giả sử một năm liền lô đất chưa bán được.",
+"Mức A: trả lãi xong, chi tiêu vẫn đủ. Mức B: trả được nhưng phải cắt chi tiêu. Mức C: phải vay thêm hoặc bán tài sản khác.",
+"Lên xã hỏi quy hoạch của chính mảnh đất định mua hay bán, đừng chỉ nghe con số cả vùng.",
+"A/B/C là mốc em tự đặt để soi, không phải lời khuyên chung."
+]
+],
+[
+"p",
+"Vinh chọn chưa cọc, chờ quyết định thành lập và quy hoạch; đó là việc riêng nhà họ. Đường nào cũng có rủi ro:"
+],
+[
+"ul",
+[
+"<b>Mua sớm:</b> lãi vay chạy mỗi tháng; quy hoạch, ranh giới khu chưa rõ nên pháp lý mảnh đất còn ẩn số.",
+"<b>Chờ:</b> lúc có quyết định, giá có thể đã khác, lô đất có thể đã có người đặt.",
+"Bài toán giữ hay bán đất nền ở nơi khác có tại <a href=\"/f0/gia-dat-nen-2026-giu-dat-hay-ban.html\">giá đất nền 2026</a>."
+]
+],
+[
+"p",
+"Hết năm ưu đãi trả thêm bao nhiêu, xem <a href=\"/f0/het-uu-dai-lai-suat-vay-mua-nha.html\">hết ưu đãi lãi vay mua nhà</a>. Muốn tính thử khoản vay của nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Bnews (TTXVN) 26/11/2026; Thanh Niên 21/11/2026; Tuổi Trẻ 22/11/2026, 1/12/2026; CafeF 11/11/2026 (theo Hà Nội Mới, số quý III/2026); SGGP 14/5/2018; VnExpress 16/6/2018; VnEconomy 11/6/2018; Tin nhanh chứng khoán 25/8/2018; VietNamNet 4/5/2019; Dân trí 20/6/2019; Người Lao Động 17/12/2019. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-13"
+},
+{
+"slug": "ho-tro-sinh-con-ha-noi-2027-4-trieu",
+"kw": "hỗ trợ sinh con Hà Nội 2027",
+"grp": 7,
+"title": "Hỗ trợ sinh con Hà Nội 2027: 4 triệu, không cộng 2 triệu NĐ 168",
+"desc": "Hỗ trợ sinh con Hà Nội 2027 là 4 triệu, chỉ nhận mức cao nhất. Cộng trợ cấp thai sản một lần 5,06 triệu được khoảng 9 triệu, bù 1,4 tháng nuôi con.",
+"faq": [
+[
+"Hỗ trợ sinh con Hà Nội 2027 được bao nhiêu tiền?",
+"4 triệu đồng/người cho phụ nữ cư trú tại Hà Nội sinh đủ hai con trước 35 tuổi, dự kiến từ 1/1/2027 (VietnamPlus 29/10/2026). Nghị quyết chỉ cho nhận mức cao nhất, nên em hiểu khoản này không cộng thêm 2 triệu theo Nghị định 168/2026."
+],
+[
+"Trợ cấp thai sản một lần khi sinh con là bao nhiêu?",
+"Bằng 2 lần lương cơ sở tại tháng sinh (Luật sư Việt Nam 20/8/2026). Với lương cơ sở 2,53 triệu đồng từ 1/7/2026, em tính ra 5,06 triệu đồng."
+],
+[
+"Mức sinh Việt Nam 2025 là bao nhiêu?",
+"Khoảng 1,93 con/phụ nữ theo điều tra biến động dân số 1/4/2025 của Cục Thống kê (VnExpress 21/11/2026), dưới mức thay thế 2,1. Tính từ khai sinh đã đăng ký năm 2025 là 1,66, nhưng dữ liệu đăng ký chưa đầy đủ nên có thể thấp hơn thực tế."
+]
+],
+"rel": [
+"tich-san-cho-con",
+"dan-so-vang-la-gi",
+"chi-phi-sinh-hoat-viet-nam-re-hay-dat",
+"ke-hoach-tai-chinh-gia-dinh-khi-co-bien",
+"luong-cao-van-het-tien"
+],
+"body": [
+[
+"p",
+"Chị Trâm (chuyện giả định), 31 tuổi, kế toán ở Hà Đông, có bé 3 tuổi, đang tính sinh con thứ hai, chưa mang thai. Đọc tin Hà Nội hỗ trợ <b>4 triệu</b> cho phụ nữ sinh đủ hai con trước 35 tuổi, anh Duy, chồng chị, cộng thêm 2 triệu thành 6 triệu. Trâm hỏi: 6 triệu nuôi được mấy tháng?"
+],
+[
+"p",
+"Đọc xong, anh chị biết: hỗ trợ sinh con Hà Nội 2027 thực nhận bao nhiêu và vì sao không cộng với 2 triệu; trợ cấp thai sản một lần cùng tiền 7 tháng nghỉ sinh tính thế nào; chi phí nuôi con ở thành phố mỗi tháng so với tiền hỗ trợ."
+],
+[
+"ul",
+[
+"Mức sinh Việt Nam 2025: khoảng 1,93 con/phụ nữ, dưới mức thay thế 2,1.",
+"Hà Nội: 4 triệu một lần từ 1/1/2027, chỉ nhận mức cao nhất.",
+"Khoản đỡ lớn nhất: 7 tháng thu nhập thai sản, không phải tiền thưởng."
+]
+],
+[
+"h2",
+"Hỗ trợ sinh con Hà Nội 2027 được bao nhiêu tiền?"
+],
+[
+"p",
+"Là <b>4 triệu đồng/người</b>, cho phụ nữ cư trú tại Hà Nội sinh đủ hai con trước 35 tuổi, dự kiến hiệu lực từ 1/1/2027 (HĐND Hà Nội thông qua 28/10, VietnamPlus 29/10/2026). Nghị quyết ghi: chỉ nhận mức cao nhất, không nhận đồng thời nhiều khoản hỗ trợ cho cùng một lần sinh."
+],
+[
+"p",
+"Nghị định 168/2026 có khoản <b>2 triệu</b> cho đúng trường hợp này (Báo Văn hóa 22/6/2026); hai khoản cùng là tiền hỗ trợ sinh con cho một lần sinh, nên Trâm chỉ nhận 4 triệu. Còn trợ cấp thai sản do quỹ bảo hiểm xã hội (BHXH) trả, là chế độ khác; em hiểu là vẫn nhận thêm."
+],
+[
+"h2",
+"Trợ cấp thai sản một lần và tiền nghỉ sinh tính thế nào?"
+],
+[
+"p",
+"Trợ cấp một lần khi sinh bằng 2 lần lương cơ sở tại tháng sinh; theo mức 2,53 triệu đang áp dụng từ 1/7/2026, em tính ra <b>5,06 triệu</b>. Lương cơ sở là mức Nhà nước dùng để tính các khoản trợ cấp, không phải lương anh chị nhận."
+],
+[
+"p",
+"Từ 1/7/2026, Luật Dân số cho mẹ sinh con thứ hai nghỉ thai sản <b>7 tháng</b>, chồng nghỉ 10 ngày làm việc. Mỗi tháng nghỉ nhận bằng bình quân tiền lương đóng BHXH 6 tháng liền trước, nếu đủ điều kiện hưởng."
+],
+[
+"table",
+[
+[
+"Khoản khi sinh",
+"Nhà Trâm (em tính)"
+],
+[
+"Hỗ trợ Hà Nội",
+"4 triệu"
+],
+[
+"Trợ cấp một lần BHXH",
+"5,06 triệu"
+],
+[
+"Cộng tiền một lần",
+"<b>≈ 9 triệu</b>"
+],
+[
+"7 tháng thai sản<br>(lương đóng 12 triệu)",
+"≈ 84 triệu"
+]
+]
+],
+[
+"p",
+"Lương đóng 12 triệu là số giả định. Khoản 84 triệu không phải tiền thưởng mà là thu nhập giữ lại trong 7 tháng mẹ không đi làm; đó mới là phần đỡ lớn nhất của nhà Trâm."
+],
+[
+"h2",
+"Chi phí nuôi con ở thành phố mỗi tháng bao nhiêu?"
+],
+[
+"p",
+"Không có con số chung; với nhà Trâm, em giả định hai trường hợp sau khi chị đi làm lại. Có bà nội trông thì khoảng <b>2,5 triệu/tháng</b>; phải gửi nhóm trẻ tư thục thì lên <b>6,5 triệu/tháng</b>, hơn một nửa lương 12 triệu."
+],
+[
+"table",
+[
+[
+"Mỗi tháng (giả định)",
+"Bà trông / Gửi trẻ"
+],
+[
+"Sữa, bỉm, khám",
+"2,5 / 2,5 triệu"
+],
+[
+"Nhóm trẻ tư thục",
+"0 / 4 triệu"
+],
+[
+"Cộng",
+"2,5 / 6,5 triệu"
+],
+[
+"9,06 triệu một lần<br>bù được",
+"≈ 3,6 / 1,4 tháng"
+]
+]
+],
+[
+"p",
+"Cả năm gửi trẻ, em tính 6,5 × 12 = 78 triệu. Năm 2023, một bà mẹ ở Hà Nội kể năm đầu nuôi con khoảng 150 triệu (VietNamNet 16/3/2023), cao hơn vì gồm cả thuê giúp việc 6,5 triệu/tháng; đó là chuyện một gia đình, không phải mức chung."
+],
+[
+"p",
+"Hà Nội miễn học phí trường công lập từ năm học 2025-2026, hỗ trợ trẻ mầm non tư thục 155.000–217.000 đồng/tháng (VnExpress 14/11/2025). Nhưng khoảng 31% trẻ vẫn học mầm non ngoài công lập (Sở GD&ĐT Hà Nội, 1/10/2026); quỹ dài hạn cho con xem bài <a href=\"/f0/tich-san-cho-con.html\">tích sản cho con</a>."
+],
+[
+"h2",
+"Mức sinh Việt Nam 2025 là bao nhiêu, thấp đến đâu?"
+],
+[
+"p",
+"Khoảng <b>1,93 con/phụ nữ</b>, theo điều tra biến động dân số 1/4/2025 của Cục Thống kê (VnExpress 21/11/2026). Tổng tỷ suất sinh là số con bình quân một phụ nữ sinh trong đời; mức thay thế để dân số giữ ổn định lâu dài là 2,1."
+],
+[
+"table",
+[
+[
+"Cách đo / nước",
+"Mức sinh"
+],
+[
+"Việt Nam, điều tra<br>1/4/2025",
+"1,93 (2024: 1,91)"
+],
+[
+"Việt Nam, từ khai sinh<br>đăng ký năm 2025",
+"1,66 (2024: 1,84)"
+],
+[
+"Hàn Quốc 2025",
+"0,8"
+],
+[
+"Mức thay thế",
+"2,1"
+]
+]
+],
+[
+"p",
+"Số 1,66 tính từ giấy khai sinh đã đăng ký, dữ liệu chưa đầy đủ nên có thể thấp hơn thực tế; hai cách đo khác nhau, đừng ghép hay trừ cho nhau. Bối cảnh già hóa có ở bài <a href=\"/f0/dan-so-vang-la-gi.html\">dân số vàng là gì</a>."
+],
+[
+"h2",
+"Hàn Quốc chi 200 tỷ USD, mức sinh có tăng không?"
+],
+[
+"p",
+"Mới nhích nhẹ: từ <b>0,72</b> năm 2023 (Japan Times 28/2/2024) lên 0,8 năm 2025 (Korea Times 26/8/2026), sau khoảng 200 tỷ USD chi trong 16 năm (Diễn đàn Kinh tế Thế giới 3/4/2023). Em đọc ra: tiền không phải lý do duy nhất, nhưng nhà mình vẫn phải tính bằng tiền trước."
+],
+[
+"h2",
+"Bẫy hay gặp khi tính tiền sinh con thứ hai"
+],
+[
+"ul",
+[
+"Cộng dồn mọi khoản hỗ trợ: 4 triệu Hà Nội và 2 triệu Nghị định 168 cùng là hỗ trợ cho một lần sinh, chỉ nhận mức cao nhất.",
+"Chỉ nhìn tiền một lần: 9 triệu bù khoảng 1,4 tháng nếu gửi trẻ; phải tính cả 3 năm đầu, nhất là ai trông bé sau 7 tháng thai sản.",
+"Quên điều kiện BHXH: muốn có tiền thai sản phải đóng đủ điều kiện, nên hỏi phòng nhân sự trước khi mang thai."
+]
+],
+[
+"h2",
+"Phép thử 5 phút cho nhà mình"
+],
+[
+"ol",
+[
+"Ước chi phí một tháng cho bé nhỏ theo giá nơi mình ở: sữa, bỉm, khám, gửi trẻ.",
+"Lấy thu nhập hai vợ chồng trừ chi tiêu hiện tại, ra phần dư mỗi tháng.",
+"Hỏi rõ ai trông bé và trông được bao lâu: ông bà, nhóm trẻ hay trường công.",
+"Cộng tiền một lần (hỗ trợ địa phương mức cao nhất + 2 lần lương cơ sở), chia cho chi phí tháng để biết bù được mấy tháng.",
+"Xếp mức: A – phần dư hơn gấp đôi chi phí; B – vừa đủ nhưng cần ông bà trông; C – chưa đủ và chưa rõ ai trông. Mốc em tự đặt, không phải lời khuyên chung."
+]
+],
+[
+"p",
+"Nhà Trâm sau một tuần: bà nội ở được hết năm đầu, nên 7 tháng đầu Trâm nghỉ thai sản, đến hết năm có bà, sau đó mới tính gửi trẻ. Hai vợ chồng chưa quyết, nhưng giờ cùng nhìn một bảng tính; sinh thêm hay dừng ở một con đều là lựa chọn đáng tôn trọng."
+],
+[
+"p",
+"Muốn tính chi phí nuôi con của nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết. So giá sống với lương, anh chị xem bài <a href=\"/f0/chi-phi-sinh-hoat-viet-nam-re-hay-dat.html\">sống ở Việt Nam rẻ hay đắt</a>."
+],
+[
+"p",
+"<small>Nguồn: VnExpress 21/11/2026 (Cục Thống kê); CafeF 2/12/2026; VietnamPlus 29/10/2026; Báo Văn hóa 22/6/2026; Luật sư Việt Nam 20/8/2026; VnEconomy 19/5/2026; VnExpress 14/11/2025; Thương hiệu và Công luận 1/10/2026; VietNamNet 16/3/2023; Japan Times 28/2/2024; Korea Times 26/8/2026; Diễn đàn Kinh tế Thế giới 3/4/2023. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-13"
+},
+{
+"slug": "tuoi-nghi-huu-nu-2028-cach-tinh-luong-huu",
+"kw": "tuổi nghỉ hưu nữ 2028",
+"grp": 7,
+"title": "Tuổi nghỉ hưu nữ 2028: 57 tuổi 8 tháng, lương hưu được bao nhiêu?",
+"desc": "Tuổi nghỉ hưu nữ 2028 là 57 tuổi 8 tháng. Đóng BHXH 23 năm được 61% lương bình quân; Thái Lan 21,6% dân từ 60 tuổi đã già trước khi giàu.",
+"faq": [
+[
+"Tuổi nghỉ hưu của lao động nữ năm 2028 là bao nhiêu?",
+"57 tuổi 8 tháng. Em tính từ lộ trình: năm 2027 nữ nghỉ hưu ở 57 tuổi 4 tháng, mỗi năm thêm 4 tháng, đến năm 2035 đủ 60 tuổi (CafeF 18/11/2026)."
+],
+[
+"Cách tính lương hưu lao động nữ theo Luật BHXH 2024?",
+"Đóng 15 năm được 45% bình quân tiền lương làm căn cứ đóng BHXH, thêm mỗi năm 2%, tối đa 75% (SGGP 5/7/2025). Ví dụ giả định đóng 23 năm, bình quân 6 triệu: 61%, khoảng 3,66 triệu/tháng."
+],
+[
+"Bao nhiêu người cao tuổi Việt Nam có lương hưu?",
+"Chỉ khoảng 1/4 người cao tuổi có lương hưu hoặc trợ cấp (Thanh Niên 10/12/2025, dẫn UNFPA, World Bank, Cục Thống kê). Đến 27/9/2025, Việt Nam có 16,5 triệu người từ 60 tuổi, 16% dân số."
+]
+],
+"rel": [
+"de-danh-bao-nhieu-cho-tuoi-gia",
+"dan-so-vang-la-gi",
+"tich-san-sau-nghi-huu",
+"rut-bao-hiem-xa-hoi-mot-lan-2026",
+"bay-thu-nhap-trung-binh-la-gi",
+"luong-toi-thieu-vung-2027"
+],
+"body": [
+[
+"p",
+"Bà Xuân (chuyện giả định), 55 tuổi, công nhân may ở khu Bình Dương cũ, đã đóng bảo hiểm xã hội (BHXH) tròn <b>22 năm</b>. Con gái là Mỹ gọi về: cuối tháng này mẹ nghỉ đi, tiền con gửi. Nhưng theo luật hiện hành, bà phải tới khoảng 10/2028, lúc <b>57 tuổi 8 tháng</b>, mới đủ tuổi hưu."
+],
+[
+"p",
+"Đọc xong, anh chị biết: tuổi nghỉ hưu nữ 2027, 2028 là bao nhiêu và tự tra cho mẹ mình thế nào; cách tính lương hưu theo Luật BHXH 2024 bằng một phép nhân; vì sao Thái Lan, nơi 21,6% dân số từ 60 tuổi, bị gọi là già trước khi giàu."
+],
+[
+"h2",
+"Tuổi nghỉ hưu nữ 2028 là bao nhiêu?"
+],
+[
+"p",
+"Là <b>57 tuổi 8 tháng</b>. Theo Bộ luật Lao động 2019 và Nghị định 135/2020 (CafeF 18/11/2026), tuổi hưu nữ năm 2021 là 55 tuổi 4 tháng, mỗi năm thêm 4 tháng, đến năm 2035 đủ 60 tuổi; nam năm 2027 là 61 tuổi 9 tháng."
+],
+[
+"table",
+[
+[
+"Năm nghỉ hưu",
+"Tuổi nghỉ hưu nữ"
+],
+[
+"2021",
+"55 tuổi 4 tháng"
+],
+[
+"2027",
+"57 tuổi 4 tháng"
+],
+[
+"2028 (em tính)",
+"<b>57 tuổi 8 tháng</b>"
+],
+[
+"2035 trở đi",
+"60 tuổi"
+]
+]
+],
+[
+"p",
+"Bà Xuân sinh 2/1971 (giả định), cộng 57 tuổi 8 tháng thì đủ tuổi khoảng 10/2028. Nếu nghỉ cuối 12/2026, bà có 22 tháng không lương, tính từ tháng 1/2027 đến hết tháng 10/2028 (em tự tính). Chị Hai cùng tổ về hưu năm 2019 đúng 55 tuổi; mốc ấy đã qua."
+],
+[
+"h2",
+"Cách tính lương hưu theo Luật BHXH 2024 thế nào?"
+],
+[
+"p",
+"Lao động nữ đóng 15 năm được <b>45%</b> bình quân tiền lương làm căn cứ đóng BHXH, thêm mỗi năm 2%, tối đa 75% (SGGP 5/7/2025). Tiền lương làm căn cứ đóng là dòng lương ghi để trích BHXH, thường thấp hơn thực nhận; bình quân lấy cả quá trình đóng."
+],
+[
+"p",
+"Lương các năm cũ được nhân hệ số trượt giá, tức hệ số Nhà nước công bố để quy tiền năm cũ về giá hiện nay, rồi mới lấy bình quân. Phiếu lương giả định của bà: thực nhận <b>8,5 triệu</b> có tăng ca, lương đóng BHXH 6,2 triệu; bình quân cả quá trình sau điều chỉnh em giả định 6 triệu."
+],
+[
+"table",
+[
+[
+"Phương án",
+"Năm đóng<br>→ tỷ lệ",
+"Lương hưu<br>(BQ 6 triệu)"
+],
+[
+"Nghỉ cuối 12/2026",
+"22 năm → 59%",
+"≈ 3,54 triệu<br>(nhận từ 10/2028)"
+],
+[
+"Làm tới 10/2028",
+"≥ 23 năm → 61%",
+"≈ 3,66 triệu"
+],
+[
+"Mức trần",
+"30 năm → 75%",
+"4,5 triệu"
+]
+]
+],
+[
+"p",
+"Làm tới 10/2028, bà có 23 năm 10 tháng; em chỉ tính phần tròn 23 năm nên ghi “ít nhất” 61%. Nghỉ sớm, 22 tháng chờ với chi tiêu 5 triệu/tháng (giả định) cần khoảng <b>110 triệu</b>; có lương hưu rồi vẫn hụt khoảng 1,34 triệu/tháng (5 − 3,66), chưa tính điều chỉnh lương hưu sau này."
+],
+[
+"h2",
+"Vì sao Thái Lan bị gọi là già trước khi giàu?"
+],
+[
+"p",
+"Vì Thái Lan thành xã hội già khi GDP mỗi người mới khoảng <b>7.000 USD</b> (năm 2021, SGGP 20/2/2024 dẫn IMF); Nhật lúc già cỡ ấy giàu hơn khoảng 5 lần. Xã hội già là khi người từ 65 tuổi chiếm trên 14% dân số; Thái Lan khi đó 16%."
+],
+[
+"table",
+[
+[
+"Chỉ số",
+"Thái Lan",
+"Việt Nam"
+],
+[
+"Dân từ 60 tuổi",
+"21,6% (giữa 2026)",
+"16% (9/2025)"
+],
+[
+"Dân từ 65 tuổi",
+"16% (SGGP 2024)",
+"Tới 14%: dự báo 2034"
+],
+[
+"GDP mỗi người",
+"7.000 USD (2021)",
+"5.026 USD (2025)"
+]
+]
+],
+[
+"p",
+"Hai dòng đầu khác ngưỡng tuổi (60 và 65), đừng so chéo; hai số GDP khác năm, chỉ để thấy khoảng cách. Thanh Niên 10/12/2025 ghi thu nhập bình quân Việt Nam khoảng 4.900 USD, cách đo khác số 5.026 USD của Cục Thống kê (VnExpress 5/1/2026)."
+],
+[
+"h2",
+"Người cao tuổi không có lương hưu sống bằng gì?"
+],
+[
+"p",
+"Ở Việt Nam, chỉ khoảng <b>1/4 người cao tuổi</b> có lương hưu hoặc trợ cấp (Thanh Niên 10/12/2025); phần đông sống bằng đi làm, tiền để dành, tiền con. Ở Thái Lan, gần một nửa người cao tuổi không có tiết kiệm, gần một nửa mang nợ (Nation Thailand 28/9/2025)."
+],
+[
+"table",
+[
+[
+"Nguồn sống chính<br>người già Thái Lan",
+"Tỷ lệ"
+],
+[
+"Con cái",
+"35,7%"
+],
+[
+"Đi làm",
+"33,9%"
+],
+[
+"Trợ cấp nhà nước",
+"13,3%"
+]
+]
+],
+[
+"p",
+"Trợ cấp tuổi già Thái Lan cho người 60–69 tuổi chỉ 600 baht/tháng (Nhân Dân 5/9/2026). Ở nước mình, hơn 3,5 triệu người nhận lương hưu, trợ cấp BHXH hằng tháng được tăng 8% từ 1/7/2026 (VOV 3/7/2026). Bối cảnh dân số có ở bài <a href=\"/f0/dan-so-vang-la-gi.html\">dân số vàng là gì</a>."
+],
+[
+"h2",
+"Bẫy hay gặp khi tính lương hưu cho bố mẹ"
+],
+[
+"ul",
+[
+"Lấy mốc tuổi của người đi trước: năm 2019 nữ nghỉ ở 55 tuổi, năm 2028 đã là 57 tuổi 8 tháng.",
+"Tính theo lương thực nhận có tăng ca (8,5 triệu trong ví dụ) thay vì bình quân lương đóng BHXH cả quá trình (6 triệu).",
+"Nghĩ đóng đủ năm là nhận ngay: nghỉ trước tuổi vẫn phải chờ, khoảng trống ấy phải tự lo (với bà Xuân khoảng 110 triệu)."
+]
+],
+[
+"h2",
+"Phép thử 5 phút cho lương hưu của bố mẹ"
+],
+[
+"ol",
+[
+"Mở VssID, ứng dụng của BHXH Việt Nam để xem quá trình đóng, xem số năm đã đóng và lương đóng của bố mẹ (hoặc của mình).",
+"Tra tuổi nghỉ hưu theo năm sinh: nữ năm 2027 là 57 tuổi 4 tháng, mỗi năm sau thêm 4 tháng.",
+"Tính tỷ lệ: nữ 45% cho 15 năm, thêm 2% mỗi năm, tối đa 75%; nhân với bình quân lương đóng ước tính.",
+"So với chi tiêu một tháng: A – đủ cả chi tiêu; B – từ một nửa tới chưa đủ; C – dưới một nửa hoặc chưa có lương hưu.",
+"Theo dõi lương tối thiểu vùng I lên 5,7 triệu từ 1/1/2027 (hiện 5,31 triệu); lương đóng BHXH không được thấp hơn mức này.",
+"Mốc A/B/C là mốc em tự đặt để soi, không phải lời khuyên chung; số thật của từng người hỏi cơ quan BHXH."
+]
+],
+[
+"p",
+"Hai đường đều có được, có mất: làm tiếp tới tuổi thì thêm tỷ lệ hưởng và không phải chờ, đổi lại thêm gần hai năm ngồi máy; nghỉ ngay thì đỡ sức, nhưng cần khoảng 110 triệu và lương hưu thấp hơn. Nhà bà Xuân chọn làm tiếp và Mỹ góp phần hụt; đó là việc riêng của nhà họ."
+],
+[
+"p",
+"Muốn ước lương hưu cho bố mẹ, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết. Tự lo phần hụt thì xem bài <a href=\"/f0/de-danh-bao-nhieu-cho-tuoi-gia.html\">để dành bao nhiêu cho tuổi già</a> và <a href=\"/f0/tich-san-sau-nghi-huu.html\">tích sản sau nghỉ hưu</a>."
+],
+[
+"p",
+"<small>Nguồn: Nhân Dân 5/9/2026; VnExpress 5/1/2026 (Cục Thống kê); Thanh Niên 10/12/2025; SGGP 20/2/2024; Tuổi Trẻ 27/1/2026; VOV 3/7/2026; Nation Thailand 28/9/2025; CafeF 18/11/2026; SGGP 5/7/2025; Giáo dục Việt Nam 3/11/2026. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-13"
+},
+{
+"slug": "doanh-nghiep-giai-the-2026-nguoi-lao-dong-duoc-gi",
+"kw": "doanh nghiệp giải thể 2026",
+"grp": 7,
+"title": "Doanh nghiệp giải thể 2026: 62.500 công ty, nhân viên được gì?",
+"desc": "11 tháng 2026 có hơn 62.500 doanh nghiệp giải thể (+102,7%). Công ty giải thể người lao động được gì: lương, chốt sổ BHXH, trợ cấp thất nghiệp 2026.",
+"faq": [
+[
+"Công ty giải thể người lao động được gì?",
+"Nợ lương, trợ cấp thôi việc, tiền BHXH, BHYT, BHTN được trả trước thuế và nợ khác (Điều 208 Luật Doanh nghiệp 2020), không quá 30 ngày (Điều 48 Bộ luật Lao động 2019). Đóng BHTN đủ điều kiện thì nhận thêm trợ cấp thất nghiệp từ quỹ."
+],
+[
+"Trợ cấp thất nghiệp 2026 được bao nhiêu?",
+"Theo Luật Việc làm 2025 (hiệu lực 1/1/2026): 60% bình quân lương đóng BHTN 6 tháng, tối đa 5 lần lương tối thiểu vùng; đóng 12–36 tháng được 3 tháng, mỗi 12 tháng thêm được thêm 1 tháng, tối đa 12 tháng (The Leader 21/1/2026)."
+],
+[
+"Năm 2026 có bao nhiêu doanh nghiệp giải thể?",
+"11 tháng 2026 có hơn 62,5 nghìn doanh nghiệp hoàn tất giải thể, tăng 102,7%; cùng kỳ hơn 261,5 nghìn doanh nghiệp thành lập mới và quay lại hoạt động (Cục Thống kê, Thời báo Tài chính Việt Nam 3/12/2026)."
+]
+],
+"rel": [
+"doanh-nghiep-rut-lui-khoi-thi-truong-la-gi",
+"quy-du-phong-truoc-khi-dau-tu",
+"rut-bao-hiem-xa-hoi-mot-lan-2026",
+"luong-toi-thieu-vung-2027",
+"phai-tra-nguoi-lao-dong-la-gi",
+"luong-cao-van-het-tien"
+],
+"body": [
+[
+"p",
+"Sáng thứ Bảy, chị Thoa (chuyện giả định), kế toán 9 năm ở xưởng in bao bì tại TP.HCM, nghe ông Bảy giám đốc báo xưởng giải thể cuối tháng 12. Cùng tuần, báo đưa tin 11 tháng 2026 có hơn <b>62.500 doanh nghiệp giải thể</b> hẳn, gấp đôi cùng kỳ. Câu đầu tiên chị hỏi: mình được nhận gì?"
+],
+[
+"p",
+"Đọc xong, anh chị biết: con số 62.500 đo gì và vì sao nó chỉ là nửa bức tranh; công ty giải thể thì người lao động được trả những khoản nào, theo thứ tự nào; trợ cấp thất nghiệp 2026 tính ra sao và hạn nộp hồ sơ."
+],
+[
+"h2",
+"Doanh nghiệp giải thể 2026: 62.500 công ty gồm những gì?"
+],
+[
+"p",
+"Đó là số doanh nghiệp <b>hoàn tất giải thể</b>, tức đã đóng cửa hẳn và xong thủ tục, trong 11 tháng 2026 (+102,7%). Cùng kỳ, số thành lập mới cộng quay lại hoạt động (từng tạm nghỉ nay mở lại) là hơn <b>261,5 nghìn</b>, gấp khoảng 4,2 lần (em tính)."
+],
+[
+"table",
+[
+[
+"Chỉ tiêu 11 tháng 2026",
+"Số · so cùng kỳ"
+],
+[
+"Thành lập mới",
+"Hơn 172,7 nghìn<br>−3,0%"
+],
+[
+"Quay lại hoạt động",
+"Hơn 88,8 nghìn"
+],
+[
+"Tạm ngừng có thời hạn",
+"Hơn 93,2 nghìn<br>−15,3%"
+],
+[
+"Ngừng chờ giải thể",
+"Hơn 39,2 nghìn<br>−39,2%"
+],
+[
+"Hoàn tất giải thể",
+"Hơn 62,5 nghìn<br>+102,7%"
+],
+[
+"Lao động đăng ký mới",
+"854,5 nghìn người<br>−18,7%"
+]
+]
+],
+[
+"ul",
+[
+"<b>Tạm ngừng có thời hạn</b>: doanh nghiệp đăng ký nghỉ một thời gian, hết hạn có thể mở lại.",
+"<b>Ngừng chờ giải thể</b>: đã dừng kinh doanh, đang làm thủ tục giải thể, chưa xong.",
+"Lao động đăng ký mới giảm 18,7%: chỗ làm mới ít hơn năm ngoái."
+]
+],
+[
+"p",
+"Chia theo ngày, 62.500 ÷ 334 ngày ≈ 187 công ty mỗi ngày (em tính)."
+],
+[
+"h2",
+"Vì sao số doanh nghiệp giải thể tăng gấp đôi?"
+],
+[
+"p",
+"Một phần lớn là đóng sổ hồ sơ cũ, không phải công ty mới đóng cửa. Lãnh đạo Cục Thuế nói nhiều doanh nghiệp đã làm thủ tục giải thể từ trước nhưng chưa xong nghĩa vụ; cơ quan thuế làm sạch dữ liệu từ giữa tháng 5/2026 (Tiền Phong 5/9/2026)."
+],
+[
+"ul",
+[
+"Hoàn tất giải thể tăng gấp đôi, nhưng ngừng chờ giải thể lại giảm 39,2%: hàng người chờ ngắn lại vì nhiều hồ sơ được gọi tên cùng lúc.",
+"6 tháng 2026 đã có 23.980 doanh nghiệp giải thể hẳn (+94,7%), cao nhất từ trước đến nay (Nhà đầu tư 5/7/2026).",
+"Doanh nghiệp nhỏ và siêu nhỏ chiếm hơn 90% số đang hoạt động (Cục Thống kê), như xưởng 32 công nhân của Thoa."
+]
+],
+[
+"p",
+"Năm 2021, mùa Covid, số hoàn tất giải thể cả năm lại giảm 4,1% (VnEconomy 29/12/2021). Em hiểu là con số này đo việc đóng sổ, chưa chắc đo đúng lúc nỗi đau bắt đầu."
+],
+[
+"h2",
+"Công ty giải thể người lao động được gì?"
+],
+[
+"p",
+"Người lao động được trả <b>trước thuế và các khoản nợ khác</b>: nợ lương, trợ cấp thôi việc, BHXH, BHYT, BHTN (bảo hiểm xã hội, y tế, thất nghiệp) theo Điều 208 Luật Doanh nghiệp 2020. Hạn trả không quá 30 ngày khi doanh nghiệp chấm dứt hoạt động (Điều 48 Bộ luật Lao động 2019)."
+],
+[
+"table",
+[
+[
+"Khoản",
+"Ai trả · tính thế nào"
+],
+[
+"Lương còn nợ",
+"Công ty, trả trước<br>thuế và nợ khác"
+],
+[
+"Trợ cấp thôi việc",
+"Công ty: ½ tháng lương<br>mỗi năm chưa đóng BHTN"
+],
+[
+"Đóng bù BHXH,<br>chốt sổ",
+"Công ty đóng đủ<br>rồi mới chốt sổ"
+],
+[
+"Trợ cấp thất nghiệp",
+"Quỹ BHTN: 60%<br>lương đóng BHTN"
+]
+]
+],
+[
+"p",
+"Chốt sổ BHXH là xác nhận người lao động đã đóng bảo hiểm bao nhiêu tháng; công ty chậm đóng thì sổ chưa chốt gọn, trợ cấp sau này cũng vướng. Riêng Hà Nội, đến cuối 2025 các đơn vị đã giải thể, bỏ trốn, dừng hoạt động còn nợ <b>1.981 tỷ đồng</b> BHXH (Nhân Dân 18/9/2026)."
+],
+[
+"p",
+"Trợ cấp thôi việc chỉ tính cho phần thời gian chưa đóng BHTN (Điều 46). Đây là thông tin chung, không phải tư vấn pháp lý cho từng trường hợp; hợp đồng và sổ của mỗi người mới quyết định con số cuối."
+],
+[
+"h2",
+"Trợ cấp thất nghiệp 2026 được bao nhiêu tiền, mấy tháng?"
+],
+[
+"p",
+"Mức hưởng bằng <b>60%</b> bình quân lương đóng BHTN 6 tháng gần nhất, tối đa 5 lần lương tối thiểu vùng (vùng I khoảng 26,55 triệu). Đóng 12–36 tháng được 3 tháng, mỗi 12 tháng đóng thêm được thêm 1 tháng, tối đa 12 tháng (Luật Việc làm 2025, hiệu lực 1/1/2026)."
+],
+[
+"ul",
+[
+"Điều kiện: đóng BHTN đủ 12 tháng trong 24 tháng trước khi nghỉ.",
+"Hạn: nộp hồ sơ trong 3 tháng kể từ ngày chấm dứt hợp đồng.",
+"Tiền về: hưởng từ ngày làm việc thứ 11 (VOH 2/1/2026); báo không nói rõ mốc đếm, em hiểu là đếm từ ngày nộp đủ hồ sơ."
+]
+],
+[
+"p",
+"Nhà Thoa (giả định): lương đóng bảo hiểm 12 triệu, ký hợp đồng cuối 2017, đóng BHTN từ 1/2018 đến hết 12/2026 là 108 tháng, nên trợ cấp thôi việc gần như bằng 0. Bù lại trợ cấp thất nghiệp 7,2 triệu × 9 tháng ≈ <b>64,8 triệu</b> (em tính)."
+],
+[
+"p",
+"Cả nhà tiêu 18 triệu/tháng, anh Lực lương 10 triệu, tiền để dành <b>40 triệu</b>. Mất lương Thoa, mỗi tháng hụt 8 triệu:"
+],
+[
+"table",
+[
+[
+"Sổ nhà Thoa<br>(giả định, em tính)",
+"Số"
+],
+[
+"Chi tiêu cả nhà",
+"18 triệu/tháng"
+],
+[
+"Lương chồng (anh Lực)",
+"10 triệu/tháng"
+],
+[
+"Hụt khi mất lương Thoa",
+"8 triệu/tháng"
+],
+[
+"Hụt khi có trợ cấp",
+"0,8 triệu/tháng<br>(9 tháng ≈ 7,2 triệu)"
+],
+[
+"Tiền để dành còn lại",
+"40 − 7,2 = 32,8 triệu<br>≈ 4 tháng hụt 8 triệu"
+],
+[
+"Trụ được",
+"Hơn 1 năm"
+]
+]
+],
+[
+"h2",
+"Bẫy hay gặp khi công ty giải thể"
+],
+[
+"ul",
+[
+"<b>“Ra Giêng hẵng tính”.</b> Nghỉ 31/12, Tết Đinh Mùi rơi vào 6/2/2027; ra Giêng, qua giữa tháng 2, là đã mất hơn 1,5 tháng trong 3 tháng hạn nộp hồ sơ (em tính).",
+"<b>Nhầm hai loại trợ cấp.</b> Thôi việc do công ty trả, thất nghiệp do quỹ BHTN trả.",
+"<b>Chỉ nhìn số 62.500.</b> Câu hỏi đúng là sổ bảo hiểm của mình đã đủ chưa."
+]
+],
+[
+"h2",
+"Phép thử 5 phút: sổ bảo hiểm nhà anh chị ở mức nào?"
+],
+[
+"ol",
+[
+"Mở ứng dụng bảo hiểm xã hội, xem công ty đã đóng cho mình đến tháng nào.",
+"Đếm số tháng đóng BHTN: 12–36 tháng được 3 tháng hưởng, mỗi 12 tháng thêm được thêm 1 tháng.",
+"Nhân 60% lương đóng BHTN để ra mức trợ cấp mỗi tháng.",
+"Cộng tiền để dành với tiền trợ cấp, chia cho số tiền nhà hụt mỗi tháng.",
+"Xếp mức: A – đóng đủ đến tháng gần nhất và có quỹ đủ 3 tháng chi tiêu; B – đóng đủ nhưng chưa có quỹ; C – công ty chậm đóng từ 2 tháng trở lên.",
+"Ghi lên tủ lạnh: ngày nhận quyết định nghỉ cộng 3 tháng, gạch chân hạn cuối nộp hồ sơ."
+]
+],
+[
+"p",
+"Mốc A/B/C là mốc em tự đặt để soi, không phải lời khuyên chung; anh chị điều chỉnh theo nhà mình. Ai ở mức C thì nên theo dõi danh sách đơn vị chậm đóng mà cơ quan BHXH phải công khai theo Luật BHXH 2024."
+],
+[
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/doanh-nghiep-rut-lui-khoi-thi-truong-la-gi.html\">Doanh nghiệp rút lui khỏi thị trường là gì? Đọc đúng số 182.000</a>",
+"Đọc thêm: <a href=\"/f0/quy-du-phong-truoc-khi-dau-tu.html\">Quỹ dự phòng bao nhiêu tháng là đủ?</a>",
+"Đọc thêm: <a href=\"/f0/rut-bao-hiem-xa-hoi-mot-lan-2026.html\">Rút bảo hiểm xã hội một lần 2026: được bao nhiêu?</a>"
+]
+],
+[
+"p",
+"Muốn tính quỹ đệm và số tháng trợ cấp của nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Thời báo Tài chính Việt Nam 3/12/2026, Thị trường Tài chính Tiền tệ 4/12/2026 (Cục Thống kê); Nhà đầu tư 5/7/2026; Tiền Phong 5/9/2026; Nhân Dân 18/9/2026; LuatVietnam, Thư viện Pháp luật 1/7/2025; The Leader 21/1/2026; VOH 2/1/2026; VnEconomy 29/12/2021. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-13"
+},
+{
+"slug": "thu-nhap-binh-quan-bac-ninh-vi-sao-thua-ninh-binh",
+"kw": "thu nhập bình quân Bắc Ninh",
+"grp": 8,
+"title": "Thu nhập bình quân Bắc Ninh 6,02 triệu: vì sao thua Ninh Bình?",
+"desc": "Thu nhập bình quân đầu người 2025: Bắc Ninh 6,02 triệu/tháng, Ninh Bình 6,57 triệu. Vì sao khác GRDP/người, lương 11 triệu, và GRDP 2026 các tỉnh.",
+"faq": [
+[
+"Thu nhập bình quân đầu người Bắc Ninh là bao nhiêu?",
+"Năm 2025 khoảng 6,02 triệu đồng/người/tháng, theo Khảo sát mức sống dân cư 2025 của Cục Thống kê (CafeF 30/7/2026); Ninh Bình mới 6,572 triệu, Quảng Ninh 6,917 triệu, cả nước 6,0 triệu."
+],
+[
+"GRDP bình quân đầu người khác thu nhập bình quân thế nào?",
+"GRDP/người là giá trị làm ra trên địa bàn chia dân số, gồm cả lợi nhuận chủ đầu tư, hao mòn và thuế; thu nhập bình quân là tiền các hộ thu về chia toàn bộ dân số. Bắc Ninh 2025: GRDP/người ước 5.852 USD/năm, thu nhập 6,02 triệu/tháng, không ghép được."
+],
+[
+"GRDP 9 tháng 2026 tỉnh nào tăng nhanh nhất?",
+"Quảng Ninh 12,54%, Hà Tĩnh 12,36%, Hải Phòng 12,08%, Bắc Ninh 11,81%, Ninh Bình 11,31%; cả nước GDP tăng 9,01% (Cục Thống kê, Thời báo Tài chính Việt Nam 3/10/2026)."
+]
+],
+"rel": [
+"luong-toi-thieu-vung-2027",
+"luong-thuc-te-la-gi",
+"viet-nam-vuot-thai-lan-gdp",
+"bay-thu-nhap-trung-binh-la-gi",
+"chi-phi-sinh-hoat-viet-nam-re-hay-dat",
+"xuat-khau-det-may-2026-luong-cong-nhan"
+],
+"body": [
+[
+"p",
+"Chị Hằng (chuyện giả định), công nhân điện tử ở Yên Phong, Bắc Ninh, quê Nam Định cũ nay thuộc Ninh Bình, vừa đọc một bảng số lạ. Năm 2025, thu nhập bình quân đầu người Bắc Ninh chỉ <b>6,02 triệu</b>/tháng, còn quê chị <b>6,57 triệu</b>. Nơi nhiều nhà máy thế, sao lại thua quê?"
+],
+[
+"p",
+"Đọc xong, anh chị biết: thu nhập bình quân Bắc Ninh và các tỉnh 2025 là bao nhiêu; GRDP bình quân đầu người, thu nhập bình quân và lương bình quân khác nhau thế nào, vì sao không ghép được; và cách tự tính nhà mình ở đâu còn lại nhiều hơn."
+],
+[
+"h2",
+"Thu nhập bình quân đầu người theo tỉnh 2025: Bắc Ninh đứng đâu?"
+],
+[
+"p",
+"Bắc Ninh <b>6,02 triệu</b> đồng/người/tháng, ngang mức cả nước 6,0 triệu, theo Khảo sát mức sống dân cư (KSMS) 2025 của Cục Thống kê (CafeF 30/7/2026). Bảng xếp hạng này không tính các thành phố trực thuộc Trung ương:"
+],
+[
+"table",
+[
+[
+"Địa phương (2025)",
+"Thu nhập bình quân<br>đầu người/tháng"
+],
+[
+"Quảng Ninh",
+"6,917 triệu"
+],
+[
+"Ninh Bình<br>(gồm Nam Định, Hà Nam cũ)",
+"6,572 triệu"
+],
+[
+"Hưng Yên",
+"6,551 triệu"
+],
+[
+"Bắc Ninh",
+"6,020 triệu"
+],
+[
+"Cả nước",
+"6,0 triệu"
+]
+]
+],
+[
+"p",
+"Lúc khảo sát, Quảng Ninh và Bắc Ninh còn là tỉnh; cả hai trở thành thành phố trực thuộc Trung ương từ tháng 9/2026 (Luật sư Việt Nam 25/8/2026)."
+],
+[
+"h2",
+"Thu nhập bình quân đầu người khác GRDP bình quân đầu người thế nào?"
+],
+[
+"p",
+"Khác hẳn: GRDP/người Bắc Ninh 2025 ước <b>5.852 USD/năm</b> (khoảng 12 triệu đồng/tháng, em quy đổi để hình dung), gần gấp đôi thu nhập bình quân 6,02 triệu. Đây là ba thước đo khác nhau, anh chị đừng ghép hay trừ chúng cho nhau:"
+],
+[
+"table",
+[
+[
+"Thước đo (Bắc Ninh)",
+"Số · kỳ · nguồn"
+],
+[
+"GRDP bình quân<br>đầu người",
+"5.852 USD/năm<br>2025, tỉnh công bố"
+],
+[
+"Thu nhập bình quân<br>đầu người",
+"6,02 triệu/tháng<br>2025, KSMS"
+],
+[
+"Lương bình quân<br>người lao động",
+"Hơn 11 triệu/tháng<br>2026, Sở Nội vụ"
+]
+]
+],
+[
+"ul",
+[
+"<b>GRDP</b> (tổng sản phẩm trên địa bàn) là giá trị một địa phương làm thêm ra trong năm, sau khi trừ tiền nguyên liệu; gồm lương, lợi nhuận chủ đầu tư, hao mòn máy móc và thuế.",
+"<b>Thu nhập bình quân đầu người</b> là tổng thu nhập các hộ dân cư trong năm chia toàn bộ dân số, kể cả trẻ con, người già, rồi chia 12 tháng (Cục Thống kê).",
+"Lương bình quân chỉ tính người đi làm: Bắc Ninh 2026 có hơn 677.600 lao động (Tiền Phong 28/11/2026)."
+]
+],
+[
+"h2",
+"GRDP 2026: tỉnh nào tăng nhanh nhất?"
+],
+[
+"p",
+"Quảng Ninh đứng đầu, GRDP 9 tháng 2026 tăng <b>12,54%</b>; 12/34 địa phương tăng từ 10% trở lên (Cục Thống kê, Thời báo Tài chính Việt Nam 3/10/2026). Cục trưởng Cục Thống kê nhắc: tốc độ tăng khác quy mô, tức độ lớn của cả nền kinh tế (Tiền Phong 4/10/2026)."
+],
+[
+"table",
+[
+[
+"Địa phương",
+"GRDP 9 tháng 2026"
+],
+[
+"Quảng Ninh (thứ 1)",
+"+12,54%"
+],
+[
+"Bắc Ninh (thứ 4)",
+"+11,81%"
+],
+[
+"Ninh Bình (thứ 5)",
+"+11,31%"
+],
+[
+"Hà Nội",
+"+8,85%"
+],
+[
+"Cả nước (GDP)",
+"+9,01%"
+]
+]
+],
+[
+"h2",
+"Vì sao GRDP bình quân đầu người cao mà thu nhập người dân thấp?"
+],
+[
+"p",
+"Vì một phần lớn giá trị làm ra không vào túi hộ dân ở đó: lợi nhuận thuộc chủ đầu tư, nhiều nhà máy vốn nước ngoài, cộng hao mòn máy móc và thuế. Năm 2025, GRDP/người Quảng Ninh gấp khoảng <b>1,78 lần</b> Bắc Ninh, nhưng thu nhập bình quân chỉ cao hơn khoảng 15% (em tính)."
+],
+[
+"h2",
+"Vì sao thu nhập bình quân thấp hơn lương công nhân?"
+],
+[
+"p",
+"Vì thu nhập bình quân chia cho cả người không đi làm. Mâm cơm quê nhà Hằng có 4 người mà chỉ bà còn làm ra tiền; nên 6 triệu thấp hơn lương 11 triệu ở nơi nào cũng vậy."
+],
+[
+"h2",
+"Công nhân ngoại tỉnh gửi tiền về quê có làm thu nhập quê cao hơn?"
+],
+[
+"p",
+"Báo không nói vậy, em không khẳng định. Em chỉ thấy khoảng 64% trong 568.000 công nhân khu công nghiệp Bắc Ninh là người ngoại tỉnh (Tạp chí Quản lý nhà nước 27/8/2026): lương nhận ở Bắc Ninh, tiền gửi về tiêu ở quê."
+],
+[
+"h2",
+"Lương công nhân Bắc Ninh cuối tháng còn lại bao nhiêu?"
+],
+[
+"p",
+"Lương bình quân Bắc Ninh 2026 hơn <b>11 triệu</b>/tháng; một công nhân điện tử kể với Tiền Phong 30/11/2026 rằng trừ trọ, ăn ở còn khoảng 6 triệu. Với nhà Hằng, em đặt hai phương án bằng số giả định, chưa tính tăng lương hay rủi ro:"
+],
+[
+"table",
+[
+[
+"Khoản (triệu/tháng)",
+"Ở lại Bắc Ninh",
+"Về quê"
+],
+[
+"Lương",
+"11",
+"8 (lời tuyển dụng)"
+],
+[
+"Trọ / góp với mẹ",
+"2",
+"4 (ăn, nuôi con)"
+],
+[
+"Ăn, đi lại",
+"2,5",
+"0,5"
+],
+[
+"Gửi về nuôi con",
+"4",
+"0"
+],
+[
+"Còn lại (em tính)",
+"2,5",
+"3,5"
+]
+]
+],
+[
+"ul",
+[
+"Ở lại: lương cao hơn, nhiều khu công nghiệp; nhưng xa con, tốn trọ, và lương phụ thuộc đơn hàng nhà máy. Nhà ở xã hội Yên Phong 12,32 triệu/m², căn 50 m² khoảng 616 triệu, bằng 56 tháng lương bình quân (CafeF 29/10/2026, em tính).",
+"Về quê: gần con, cuối tháng có thể còn thêm 1 triệu; nhưng lương 8 triệu mới là lời hỏi, tăng lương, bảo hiểm chưa rõ, khoản góp với mẹ có thể đổi.",
+"Lên Hà Nội ở cùng chồng là đường thứ ba, phải tính tiền thuê nhà trước. Chọn đường nào là việc riêng của nhà Hằng."
+]
+],
+[
+"h2",
+"Bẫy hay gặp khi so thu nhập giữa các tỉnh"
+],
+[
+"ul",
+[
+"<b>Ghép GRDP/người với thu nhập/người.</b> Một số đo giá trị làm ra trên địa bàn, một số đo tiền hộ dân thu về; trừ nhau ra “phần bị mất” là sai.",
+"<b>Lấy tốc độ tăng trưởng thay túi tiền.</b> Tăng 11–12% cho biết nơi ấy nhiều việc, không trả hộ tiền trọ.",
+"<b>So lương bình quân 11 triệu với thu nhập bình quân 6 triệu.</b> Một số chia cho người đi làm, một số chia cho cả nhà."
+]
+],
+[
+"h2",
+"Phép thử 5 phút: nhà anh chị ở đâu còn lại nhiều hơn?"
+],
+[
+"ol",
+[
+"Lấy lương thực nhận cả nhà mỗi tháng.",
+"Trừ tiền nhà, ăn uống, đi lại, nuôi con và tiền gửi về quê.",
+"Chia phần còn lại cho lương để ra phần trăm.",
+"Xếp mức: A – còn từ 30% trở lên; B – từ 10% đến dưới 30%; C – dưới 10% hoặc phải vay thêm.",
+"Làm lại cho nơi định chuyển đến, hỏi kỹ lương thật, tăng lương, bảo hiểm."
+]
+],
+[
+"p",
+"Mốc A/B/C là mốc em tự đặt, không phải lời khuyên chung. Lương tối thiểu vùng là mức thấp nhất doanh nghiệp được trả, cả nước chia 4 vùng; xã Yên Phong thuộc vùng II, từ 1/1/2027 lên 5,08 triệu (từ 4,73 triệu)."
+],
+[
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/luong-toi-thieu-vung-2027.html\">Lương tối thiểu vùng 2027: công nhân dư bao nhiêu?</a>",
+"Đọc thêm: <a href=\"/f0/luong-thuc-te-la-gi.html\">Lương thực tế là gì? GDP tăng, lương thật tăng bao nhiêu?</a>",
+"Đọc thêm: <a href=\"/f0/viet-nam-vuot-thai-lan-gdp.html\">Việt Nam vượt Thái Lan? GDP tăng gần 10%, sao lương vẫn thua</a>"
+]
+],
+[
+"p",
+"Muốn tính xem nhà mình ở đâu còn lại nhiều hơn, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: CafeF 30/7/2026 (KSMS 2025, Cục Thống kê); Thời báo Tài chính Việt Nam 3/10/2026, 8/1/2026; Tin nhanh chứng khoán 4/10/2026; Tiền Phong 4/10, 28/11, 30/11/2026; Cổng TTĐT Bắc Ninh 15/1/2026; Đại Đoàn Kết 5/1/2026; Tạp chí Quản lý nhà nước 27/8/2026; CafeF 29/10/2026; Luật sư Việt Nam 25/8/2026; VietnamPlus 3/11/2026. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-13"
+},
+{
+"slug": "gia-ca-phe-giam-2026-xuat-khau-11-thang",
+"kw": "giá cà phê giảm 2026",
+"grp": 8,
+"title": "Giá cà phê giảm 2026: xuất nhiều hơn 18,3%, tiền về ít hơn 5,4%",
+"desc": "Giá cà phê giảm 2026: Đắk Lắk 72.800đ/kg ngày 5/12; xuất khẩu cà phê 11 tháng 2026 lượng +18,3%, kim ngạch −5,4%. Vì sao, EUDR là gì?",
+"faq": [
+[
+"Giá cà phê hôm nay ở Đắk Lắk bao nhiêu?",
+"Giá công bố ngày 5/12/2026: cà phê nhân Đắk Lắk 72.800 đồng/kg, Gia Lai 72.800, Lâm Đồng 71.700 (Báo Văn hóa 7/12/2026). Đầu tháng 12/2025 Đắk Lắk là 101.100 đồng/kg, em tính thấp hơn khoảng 28%."
+],
+[
+"Xuất khẩu cà phê 11 tháng 2026 được bao nhiêu?",
+"Khoảng 1,7 triệu tấn, 7,54 tỷ USD; lượng tăng 18,3%, giá trị giảm 5,4%, giá xuất khẩu bình quân 4.524 USD/tấn, giảm 20,1% (Bộ NN&MT, Thời báo Tài chính Việt Nam 2/12/2026)."
+],
+[
+"EUDR áp dụng với cà phê từ khi nào?",
+"Từ 30/12/2026 với doanh nghiệp lớn và vừa, từ 30/6/2027 với doanh nghiệp nhỏ và siêu nhỏ (Trung tâm WTO và Hội nhập – VCCI 25/11/2026). Cà phê bán vào EU phải chứng minh không trồng trên đất rừng bị phá."
+]
+],
+"rel": [
+"gia-lua-hom-nay-nong-dan-loi-bao-nhieu",
+"xuat-khau-sau-rieng-2026",
+"nhap-khau-rau-qua-2026-gio-qua-tet",
+"quy-du-phong-truoc-khi-dau-tu",
+"vay-mua-dat-nen-rui-ro",
+"vang-nha-giam-sao-chi-tieu-van-tang"
+],
+"body": [
+[
+"p",
+"Anh Phúc (chuyện giả định) có 2 ha cà phê ở Đắk Lắk; vợ là chị Mai, con gái Ngân học đại học, mỗi tháng nhà gửi Ngân 5 triệu và đang tính vay 500 triệu mua thêm vườn. Nếu bán 6 tấn ở giá ngày 5/12/2026, <b>72.800 đồng/kg</b>, nhà anh thu ít hơn kế hoạch <b>163,2 triệu</b>."
+],
+[
+"p",
+"Đọc xong, anh chị biết: vì sao xuất khẩu cà phê 11 tháng 2026 bán nhiều hơn mà tiền về ít hơn; giá cà phê ở Tây Nguyên đầu tháng 12 đứng ở đâu; và EUDR, luật chống phá rừng của châu Âu, chạm tới nhà vườn thế nào."
+],
+[
+"h2",
+"Giá cà phê hôm nay ở Tây Nguyên bao nhiêu?"
+],
+[
+"p",
+"Giá công bố ngày 5/12/2026: Đắk Lắk và Gia Lai cùng <b>72.800 đồng/kg</b>, Lâm Đồng thấp nhất 71.700 đồng/kg (Báo Văn hóa 7/12/2026). Cà phê nhân là hạt đã bóc vỏ, phơi khô, chưa rang."
+],
+[
+"table",
+[
+[
+"Tỉnh (giá 5/12/2026)",
+"Cà phê nhân"
+],
+[
+"Đắk Lắk",
+"72.800 đồng/kg"
+],
+[
+"Gia Lai",
+"72.800 đồng/kg"
+],
+[
+"Lâm Đồng",
+"71.700 đồng/kg"
+],
+[
+"Đắk Nông (cũ)",
+"73.000 đồng/kg"
+]
+]
+],
+[
+"p",
+"Đắk Nông (cũ), em hiểu là vùng của tỉnh Đắk Nông trước khi sáp nhập tỉnh. Cùng thời điểm năm ngoái, giá Đắk Lắk là 101.100 đồng/kg (Tạp chí Công Thương 9/12/2025); em tính mỗi ký ít hơn <b>28.300 đồng</b>, khoảng 28%."
+],
+[
+"h2",
+"Xuất khẩu cà phê 11 tháng 2026: vì sao bán nhiều mà thu ít?"
+],
+[
+"p",
+"Vì giá mỗi tấn giảm mạnh: giá xuất khẩu bình quân <b>4.524 USD/tấn</b>, giảm 20,1%. Lượng xuất khoảng 1,7 triệu tấn, tăng 18,3%, nhưng kim ngạch, tức tổng tiền thu về, chỉ 7,54 tỷ USD, giảm 5,4% (Bộ NN&MT, Thời báo Tài chính Việt Nam 2/12/2026)."
+],
+[
+"table",
+[
+[
+"11 tháng 2026",
+"Số liệu"
+],
+[
+"Lượng xuất khẩu",
+"≈1,7 triệu tấn<br>tăng 18,3%"
+],
+[
+"Kim ngạch",
+"7,54 tỷ USD<br>giảm 5,4%"
+],
+[
+"Giá bình quân",
+"4.524 USD/tấn<br>giảm 20,1%"
+]
+]
+],
+[
+"p",
+"Em hiểu đơn giản: tiền về bằng lượng nhân giá. Lượng tăng gần một phần năm, giá mỗi tấn giảm đúng một phần năm, em tính 1,183 × 0,799 ≈ <b>0,945</b>, tức tiền về hụt khoảng 5,5%, khớp với mức giảm 5,4% báo đưa."
+],
+[
+"h2",
+"Vì sao giá cà phê giảm 2026?"
+],
+[
+"p",
+"Lý do báo nêu nhiều nhất là hàng nhiều lên. USDA, tức Bộ Nông nghiệp Mỹ, dự báo Việt Nam niên vụ 2026–2027 (một mùa thu hoạch, vắt qua hai năm) đạt kỷ lục <b>33,2 triệu bao</b> loại 60 kg, tăng 5% (Thương hiệu và Công luận 7/12/2026)."
+],
+[
+"ul",
+[
+"Việt Nam, Brazil và nhiều nước được mùa, nguồn cung phục hồi (CafeF 28/11/2026, theo Tiền Phong).",
+"Sau thời giá cao, nông dân mở rộng sản xuất, sản lượng toàn cầu tăng.",
+"Robusta (cà phê vối, loại Tây Nguyên trồng nhiều) giao dịch ở sàn London: hợp đồng kỳ hạn 1/2027, tức giao hàng tháng 1/2027, ngày 5/12/2026 là 2.903 USD/tấn.",
+"Vì sao thấp hơn giá xuất khẩu bình quân 4.524? Em hiểu là 4.524 là bình quân 11 tháng, gồm cả tháng đầu năm giá còn cao và nhiều loại cà phê; 2.903 là giá một ngày của một hợp đồng, nên không so trực tiếp."
+]
+],
+[
+"p",
+"Nhà vườn không quyết giá: thương lái báo giá theo sàn mỗi sáng. Còn chi phí thì tăng, tiền công hái khoảng <b>400.000 đồng/người/ngày</b>, cao hơn năm ngoái; phân bón, xăng dầu cũng tăng (CafeF 28/11/2026)."
+],
+[
+"h2",
+"Nhà Phúc thu ít hơn kế hoạch bao nhiêu khi giá về 72.800?"
+],
+[
+"p",
+"Em tính thu ít hơn kế hoạch <b>163,2 triệu đồng</b>, bằng gần 3 năm tiền gửi Ngân. Đây là phần thu hụt so với kế hoạch, không phải lỗ: theo một doanh nghiệp xuất khẩu ở Đắk Lắk, quanh <b>69.000–70.000 đồng/kg</b> nông dân vẫn có lãi, và 72.800 còn trên mức đó."
+],
+[
+"table",
+[
+[
+"Mốc giá (6 tấn)",
+"Tiền thu"
+],
+[
+"100.000 đồng/kg<br>(kế hoạch cũ)",
+"600 triệu"
+],
+[
+"72.800 đồng/kg<br>(giá 5/12/2026)",
+"436,8 triệu"
+],
+[
+"60.000 đồng/kg<br>(mốc khó)",
+"360 triệu"
+]
+]
+],
+[
+"p",
+"Riêng tiền công, em giả định 6 người hái 20 ngày, tức 120 ngày công, đã <b>48 triệu đồng</b>. Cùng doanh nghiệp ấy nói giá xuống khoảng 60.000 đồng/kg thì người trồng khó hơn, nên em lấy 60.000 làm mốc khó; giả định để so, không phải dự báo."
+],
+[
+"h2",
+"Hạt rẻ đi, sao ly cà phê không rẻ theo?"
+],
+[
+"p",
+"Vì giá ly còn gồm tiền thuê, công pha, sữa, đá; em chưa có số tách riêng phần tiền hạt. Lúc giá hạt tăng mạnh tháng 4/2024, quán vỉa hè TP.HCM cũng chỉ tăng <b>1.000–2.000 đồng/ly</b> (Tuổi Trẻ 9/4/2024)."
+],
+[
+"p",
+"Em hiểu là giá ly đi chậm theo giá hạt cả lúc lên lẫn lúc xuống, còn giá hạt nhà vườn đi theo giá Việt Nam bán ra thế giới."
+],
+[
+"h2",
+"Lần trước giá cà phê giảm sâu là khi nào?"
+],
+[
+"p",
+"Năm 2019: cuối tháng 1, giá quanh <b>33.000 đồng/kg</b>, thấp nhất 10 năm; một chủ vườn 4 ha ở Krông Năng chặt dần cà phê trồng sầu riêng (VietNamNet 29/1/2019). Sầu riêng giờ ra sao, có bài <a href=\"/f0/xuat-khau-sau-rieng-2026.html\">xuất khẩu sầu riêng 2026</a>."
+],
+[
+"table",
+[
+[
+"Kỳ (nguồn)",
+"Lượng xuất",
+"Kim ngạch"
+],
+[
+"6 tháng 2019<br>(VnEconomy 9/7/2019)",
+"giảm 9,2%",
+"giảm 19,9%"
+],
+[
+"11 tháng 2026<br>(TBTCVN 2/12/2026)",
+"tăng 18,3%",
+"giảm 5,4%"
+]
+]
+],
+[
+"p",
+"Hai kỳ dài khác nhau, đừng cộng trừ hay ghép; em đặt cạnh để thấy khác biệt: năm 2019 bán ít đi, năm nay bán nhiều hơn. Tháng 3/2025 giá Đắk Lắk lên 135.000 đồng/kg, cao nhất đến lúc ấy (VOH 6/3/2025), em tính gấp khoảng <b>4,1 lần</b> giá đầu 2019."
+],
+[
+"h2",
+"EUDR áp dụng từ khi nào, nhà vườn cần theo dõi gì?"
+],
+[
+"p",
+"EUDR là Quy định chống phá rừng của EU: cà phê bán vào châu Âu phải chứng minh vườn không nằm trên đất rừng bị phá. Áp dụng từ <b>30/12/2026</b> với doanh nghiệp lớn và vừa, từ 30/6/2027 với doanh nghiệp nhỏ và siêu nhỏ (VCCI 25/11/2026)."
+],
+[
+"ul",
+[
+"Nhà vườn có thể hỏi nơi thu mua cần giấy tờ gì để chứng minh vườn không phá rừng.",
+"Số xuất khẩu cả năm, nhất là giá xuất khẩu bình quân.",
+"Sản lượng thật của vụ này, vì 33,2 triệu bao mới là dự báo."
+]
+],
+[
+"h2",
+"Bẫy hay gặp khi đọc tin giá cà phê"
+],
+[
+"ul",
+[
+"Lấy giá đỉnh 135.000 hay giá 100.000 năm ngoái làm dòng đầu kế hoạch.",
+"Thấy kim ngạch giảm 5,4% rồi nghĩ cả nước bán ít đi; thật ra lượng tăng 18,3%, chỗ giảm là giá mỗi tấn.",
+"Coi giá ly ngoài quán là thước đo giá hạt."
+]
+],
+[
+"h2",
+"Phép thử 5 phút: thu giảm 28%, nhà mình trụ mấy tháng?"
+],
+[
+"ol",
+[
+"Viết khoản thu lớn nhất của nhà mình trong một năm: bán nông sản, lương hay buôn bán.",
+"Nhân với 28%: đó là phần hụt nếu khoản thu giảm như giá cà phê nhân năm nay.",
+"Lấy tiền để dành hiện có chia cho chi tiêu một tháng của cả nhà.",
+"Xếp nhóm: A từ 6 tháng trở lên; B từ 2 đến 6 tháng; C dưới 2 tháng, hoặc đang có khoản vay tính theo thu nhập lúc cao nhất.",
+"Đây là mốc em tự đặt để soi, không phải lời khuyên chung."
+]
+],
+[
+"p",
+"Nhà Phúc chọn viết lại kế hoạch ở mốc 60.000 đồng/kg, tức <b>360 triệu</b>; vay thêm hay không là việc riêng nhà họ, mỗi nhà một hoàn cảnh. Cách tính tiền để dành cho từng nhà, em có bài <a href=\"/f0/quy-du-phong-truoc-khi-dau-tu.html\">quỹ dự phòng bao nhiêu tháng là đủ</a>."
+],
+[
+"p",
+"Muốn tính kế hoạch chi tiêu nhà mình theo mốc giá khó, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Thời báo Tài chính Việt Nam 2/12/2026 (Bộ NN&MT); Báo Văn hóa 7/12/2026 (giá công bố 5/12/2026); Tạp chí Công Thương 9/12/2025; Thương hiệu và Công luận 7/12/2026; CafeF 28/11/2026 (theo Tiền Phong); VOH 6/3/2025; Tuổi Trẻ 9/4/2024; VietNamNet 29/1/2019; VnEconomy 9/7/2019; Trung tâm WTO và Hội nhập – VCCI 25/11/2026. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-13"
+},
+{
+"slug": "san-bay-long-thanh-khai-thac-lui-2027",
+"kw": "sân bay Long Thành khai thác",
+"grp": 8,
+"title": "Sân bay Long Thành khai thác: 34 hãng ngoại, sớm nhất cuối 2027",
+"desc": "Sân bay Long Thành khai thác khi nào? Giai đoạn 1 cho 25 triệu khách, 34 hãng ngoại hẹn từ mùa đông 2027 trở đi; vé Tết 2027, đất, khoản vay.",
+"faq": [
+[
+"Sân bay Long Thành khi nào khai thác?",
+"Chưa chốt. Mốc 0h 24/12/2026 từng được dự kiến; theo Báo Đấu thầu 10/12/2026, chủ đầu tư đề xuất bay nội địa ở Long Thành từ lịch bay mùa đông 2027–2028, mới là kiến nghị, cần cấp có thẩm quyền chấp thuận."
+],
+[
+"Bao nhiêu hãng bay chuyển sang Long Thành?",
+"34 hãng quốc tế được lấy ý kiến: 24 hãng hẹn từ lịch bay mùa đông 2027, 10 hãng từ hè 2028 hoặc muộn hơn (Người Quan Sát 2/12/2026). Ba hãng bay nội cũng đề xuất lùi (VnExpress 2/12/2026)."
+],
+[
+"Sân bay Long Thành giai đoạn 1 bao nhiêu khách?",
+"Thiết kế 25 triệu khách và 1,2 triệu tấn hàng mỗi năm (VnExpress 2/12/2026). Khối lượng dự án gần 90%, nhưng nhà ga hành khách đến 6/2027 mới hoàn thành hoặc chạy thử xong (Dân Việt 3/12/2026)."
+]
+],
+"rel": [
+"ve-may-bay-tet-2027",
+"vay-mua-dat-nen-rui-ro",
+"ty-le-tra-no-tren-thu-nhap-la-gi",
+"gia-dat-nen-2026-giu-dat-hay-ban",
+"apec-2027-phu-quoc-dat-co-sot-lai",
+"dau-tu-cong-co-phieu-huong-loi"
+],
+"body": [
+[
+"p",
+"Anh Thuận (chuyện giả định), tài xế xe công nghệ quê Long Thành, định vay <b>400 triệu</b> đổi xe 7 chỗ, chỉ chờ sân bay mở. Rồi tin ra: 34 hãng bay quốc tế được hỏi ý kiến, không hãng nào chọn chuyển sang Long Thành trước <b>lịch bay mùa đông 2027</b>."
+],
+[
+"p",
+"Đọc xong, anh chị biết: sân bay Long Thành khai thác theo lộ trình nào và vì sao lùi; vé máy bay Tết 2027 nhiều khả năng bay từ đâu; và phép thử 5 phút cho khoản vay đang treo vào một ngày dự kiến."
+],
+[
+"h2",
+"Sân bay Long Thành khai thác khi nào?"
+],
+[
+"p",
+"Chưa chốt. Mốc khai thác thương mại, tức bán vé, chở khách thật, từng dự kiến 0h 24/12/2026; theo Báo Đấu thầu 10/12/2026, chủ đầu tư đề xuất bay nội địa ở Long Thành từ <b>lịch bay mùa đông 2027–2028</b>, mới là kiến nghị chờ cấp có thẩm quyền."
+],
+[
+"table",
+[
+[
+"Mốc đề xuất",
+"Chuyến chuyển sang"
+],
+[
+"Đến 27/3/2027",
+"Hãng nào có nhu cầu"
+],
+[
+"Đến 29/10/2027",
+"Quốc tế đường dài,<br>hàng hóa"
+],
+[
+"Đến 25/3/2028",
+"Phần lớn quốc tế còn lại;<br>TSN chủ yếu nội địa"
+]
+]
+],
+[
+"p",
+"Em hiểu đây là hai đề xuất khác nhau: lộ trình trên (Dân trí 9/12/2026) cho hãng nào muốn thì chuyển từ 27/3/2027, còn đề xuất mới hơn (Báo Đấu thầu 10/12/2026) dời chuyến nội địa sang mùa đông 2027–2028; cả hai đều chờ duyệt. Giai đoạn 1 thiết kế <b>25 triệu khách</b>/năm."
+],
+[
+"p",
+"Mục tiêu từng đặt là đầu năm 2026 (CafeF 9/12/2025), rồi 24/12/2026, nay lại có đề xuất lùi. Em hiểu lịch bay mùa đông bắt đầu từ cuối tháng 10."
+],
+[
+"h2",
+"Vì sao sân bay Long Thành lùi khai thác?"
+],
+[
+"p",
+"Vì phần quan trọng nhất chưa xong và thời gian chạy thử quá ngắn. Khối lượng cả dự án gần <b>90%</b>, nhưng 4 gói thầu đường găng còn chậm: nhà ga hành khách, hạ tầng nội cảng, thiết bị nhà ga hàng hóa 1, nhà để xe (Người Quan Sát 2/12/2026)."
+],
+[
+"ul",
+[
+"Bốn hạng mục trên nằm ở \"đường găng\", tức chậm hạng mục nào thì cả dự án chậm theo.",
+"Nhà ga hành khách, nhà ga hàng hóa số 1, nhà để xe, hệ thống quản lý sân bay đến 6/2027 mới hoàn thành hoặc chạy thử xong (Dân Việt 3/12/2026).",
+"Chạy thử như thật trước khi đón khách (ngành gọi là ORAT): thông lệ 6–12 tháng, Long Thành khoảng 3 tháng (VnExpress 2/12/2026).",
+"Khảo sát của một hãng: tỷ lệ khách sẵn lòng chọn Long Thành giai đoạn 12/2026–6/2027 \"rất thấp\" (VnExpress 2/12/2026)."
+]
+],
+[
+"h2",
+"Hãng bay nào chuyển sang Long Thành, khi nào?"
+],
+[
+"p",
+"Em tính chưa hãng quốc tế nào chọn chuyển ngay: trong 34 hãng được lấy ý kiến, <b>24 hãng</b> hẹn từ lịch bay mùa đông 2027, 10 hãng từ hè 2028 hoặc muộn hơn (Người Quan Sát 2/12/2026; An ninh Thủ đô 19/11/2026). Ba hãng bay nội cũng đề xuất lùi (VnExpress 2/12/2026)."
+],
+[
+"table",
+[
+[
+"Nhóm hãng",
+"Mốc hẹn"
+],
+[
+"24 hãng quốc tế",
+"Lịch bay mùa đông 2027"
+],
+[
+"10 hãng quốc tế",
+"Hè 2028 hoặc muộn hơn"
+],
+[
+"Cộng: 34 hãng",
+"0 hãng chuyển ngay<br>(em tính)"
+],
+[
+"3 hãng bay nội",
+"Đề xuất lùi"
+]
+]
+],
+[
+"p",
+"Lý do các hãng quốc tế muốn cuối 2027: cần 6–12 tháng chuẩn bị, doanh nghiệp chuyển phát cần khoảng <b>12 tháng</b> (Báo Văn hóa 19/11/2026)."
+],
+[
+"h2",
+"Vé máy bay Tết 2027 bay từ sân bay nào?"
+],
+[
+"p",
+"Nếu đề xuất mới được duyệt, em hiểu chuyến nội địa dịp Tết 2027 vẫn bay ở <b>Tân Sơn Nhất</b>, vì Mùng 1 Tết Đinh Mùi là thứ Bảy 6/2/2027, trước lịch bay mùa đông 2027. Giá vé Tết em đã soi ở bài <a href=\"/f0/ve-may-bay-tet-2027.html\">vé máy bay Tết 2027</a>."
+],
+[
+"table",
+[
+[
+"Sân bay, kỳ (nguồn)",
+"Số chuyến"
+],
+[
+"Long Thành, Tết 2027<br>(dự kiến, VCCI 23/11/2026)",
+"30–40 chuyến/ngày<br>(số trước tin lùi)"
+],
+[
+"Tân Sơn Nhất, Tết 2026<br>(VnEconomy 10/2/2026)",
+"≈940 chuyến/ngày;<br>10/2/2026: 1.015"
+]
+]
+],
+[
+"p",
+"Số 30–40 chuyến/ngày đưa ra trước tin lùi, theo mốc cũ 24/12/2026, nay không còn đúng nếu đề xuất lùi được duyệt. Các số khác kỳ, khác nguồn, đừng ghép; Long Thành cách Tân Sơn Nhất khoảng <b>40–43 km</b> (CafeF 24/11/2026)."
+],
+[
+"h2",
+"Lần trước sân bay mới chuyển hãng bay ra sao?"
+],
+[
+"p",
+"Sân bay mới Istanbul (Thổ Nhĩ Kỳ) mở gần <b>6 tháng</b> trước cuộc chuyển lớn, lúc đầu dưới 20 chuyến/ngày, mốc chuyển dời nhiều lần (Euronews 6/4/2019). Khác ở ta: Istanbul chuyển gần hết trong hơn 24 giờ ngày 6/4/2019, còn Long Thành dự kiến chuyển từng bước đến 2028."
+],
+[
+"h2",
+"Đất Long Thành đã chạy theo tin sân bay thế nào?"
+],
+[
+"p",
+"Theo Hội VARS, đất Long Thành khoảng 8–15 triệu đồng/m² năm 2018 và <b>15–30 triệu</b> cuối 2019 (Dân trí 7/11/2020), khi sân bay chưa có chuyến nào. Em không đoán giá đất; nhà tính vay theo tin có thể đọc <a href=\"/f0/vay-mua-dat-nen-rui-ro.html\">vay mua đất nền lúc sốt</a>."
+],
+[
+"h2",
+"Vay đổi xe chờ sân bay: lùi một năm thì sao?"
+],
+[
+"p",
+"Em tính khoản vay giả định 400 triệu, 5 năm, lãi 12%/năm, trả đều cả gốc lẫn lãi khoảng <b>8,9 triệu/tháng</b>. Cuốc xe sân bay đến chậm 12 tháng thì nhà Thuận vẫn trả khoảng <b>106,8 triệu</b>, bằng khoảng 3 tháng chi tiêu."
+],
+[
+"table",
+[
+[
+"Khoản (giả định)",
+"Số tiền"
+],
+[
+"Khoản vay",
+"400 triệu, 5 năm"
+],
+[
+"Lãi giả định",
+"12%/năm"
+],
+[
+"Trả mỗi tháng",
+"≈8,9 triệu"
+],
+[
+"12 tháng chờ",
+"≈106,8 triệu"
+],
+[
+"Chi tiêu nhà Thuận",
+"35 triệu/tháng"
+],
+[
+"106,8 triệu bằng",
+"≈3 tháng chi tiêu"
+]
+]
+],
+[
+"p",
+"Đây là giả định để so, không phải dự báo. Cách đo khoản trả nợ so với thu nhập, em có bài <a href=\"/f0/ty-le-tra-no-tren-thu-nhap-la-gi.html\">tỷ lệ trả nợ trên thu nhập</a>."
+],
+[
+"h2",
+"Bẫy hay gặp khi đọc tin sân bay Long Thành"
+],
+[
+"ul",
+[
+"Đọc \"gần 90%\" thành \"sắp đón khách\"; đó là khối lượng cả dự án, nhà ga hành khách hẹn 6/2027 mới xong.",
+"Coi ngày dự kiến là ngày chốt; mốc đã đi từ đầu 2026 sang 24/12/2026, nay lại có đề xuất lùi chờ duyệt.",
+"Treo khoản trả góp hàng tháng vào ngày sân bay mở; chậm một năm, khoản vay vẫn chạy đều mỗi tháng."
+]
+],
+[
+"h2",
+"Phép thử 5 phút cho kế hoạch treo vào một ngày dự kiến"
+],
+[
+"ol",
+[
+"Viết ra một kế hoạch tiền đang trông vào một mốc dự kiến: sân bay, con đường, khu công nghiệp.",
+"Ghi khoản phải trả mỗi tháng gắn với kế hoạch đó.",
+"Nhân với 12: đó là số tiền nhà mình tự gánh nếu mốc lùi một năm.",
+"Xếp nhóm: A không ảnh hưởng gì; B có hụt nhưng tự bù được bằng thu nhập hiện có; C lùi một năm thì không trả nổi nợ hàng tháng.",
+"Đây là mốc em tự đặt để soi, không phải lời khuyên chung."
+]
+],
+[
+"p",
+"Nhà Thuận chọn chờ, chưa ký vay; đó là việc riêng nhà họ. Ký ngay thì gánh 8,9 triệu/tháng khi cuốc sân bay chưa có; chờ thì xe cũ có thể tốn thêm sửa chữa và chậm có xe 7 chỗ nếu sân bay mở sớm hơn đề xuất."
+],
+[
+"p",
+"Muốn tính lại khoản vay đang trông vào một mốc dự kiến của nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: VnExpress 2/12/2026; Người Quan Sát 2/12/2026; An ninh Thủ đô 19/11/2026; VCCI 23/11/2026; VnEconomy 10/2/2026; Dân Việt 3/12/2026; Báo Văn hóa 19/11/2026; Dân trí 9/12/2026 và 7/11/2020; Báo Đấu thầu 10/12/2026; CafeF 24/11/2026 và 9/12/2025; Euronews 6/4/2019; Daily Sabah 11/3/2019; ch-aviation (dẫn Hürriyet). Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-13"
 }
 ]
