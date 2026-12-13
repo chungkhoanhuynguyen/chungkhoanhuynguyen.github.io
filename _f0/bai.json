@@ -1481,6 +1481,75 @@
 "add": [
 [
 "h2",
+"Ví dụ thật: HPG và FPT phiên 11/12/2026"
+],
+[
+"p",
+"Giá tham chiếu là giá đóng cửa phiên trước. Giá trần, sàn tính bằng tham chiếu ±7% (HOSE), rồi làm tròn theo bước giá: dưới 10.000đ bước 10đ, từ 10.000đ đến dưới 50.000đ bước 50đ, từ 50.000đ trở lên bước 100đ. Trần làm tròn xuống, sàn làm tròn lên."
+],
+[
+"table",
+[
+[
+"Mã",
+"Tham chiếu",
+"Trần",
+"Sàn",
+"Đóng cửa 11/12"
+],
+[
+"HPG",
+"20.200đ",
+"21.600đ",
+"18.800đ",
+"19.800đ (-1,98%)"
+],
+[
+"FPT",
+"48.300đ",
+"51.600đ",
+"45.000đ",
+"47.600đ (-1,45%)"
+]
+]
+],
+[
+"p",
+"HPG: 20.200 × 1,07 = 21.614, làm tròn xuống bước 50đ thành 21.600đ; 20.200 × 0,93 = 18.786, làm tròn lên thành 18.800đ. Phiên đó HPG cao nhất 20.150đ, thấp nhất 19.800đ và đóng cửa đúng ở giá thấp nhất, nên trên bảng giá cột giá khớp hiện màu đỏ. Khối lượng khớp khoảng 14 triệu cổ phiếu."
+],
+[
+"p",
+"Nguồn: giá đóng cửa HOSE trong dữ liệu của chungkhoanhuynguyen.com, phiên 10/12 và 11/12/2026."
+],
+[
+"h2",
+"Bẫy hay gặp khi đọc bảng giá"
+],
+[
+"ul",
+[
+"<b>Quên giá hiển thị theo nghìn đồng:</b> 19,8 là 19.800đ một cổ phiếu, không phải 19,8 đồng.",
+"<b>Đặt giá lẻ bước:</b> HPG không đặt được 19.820đ vì bước giá là 50đ; lệnh sẽ bị từ chối.",
+"<b>Nhìn dư mua lớn rồi yên tâm:</b> lệnh chờ có thể hủy bất cứ lúc nào, dư mua không phải tiền đã vào.",
+"<b>Đặt giá ngoài trần sàn:</b> lệnh LO ngoài khoảng trần, sàn của phiên sẽ không được nhận."
+]
+],
+[
+"h2",
+"Checklist 5 giây trước khi đặt lệnh"
+],
+[
+"ol",
+[
+"Giá tham chiếu hôm nay là bao nhiêu, mã đang xanh hay đỏ?",
+"Giá định đặt có nằm trong trần, sàn và đúng bước giá không?",
+"Bên bán tốt nhất đang ở giá nào, khối lượng bao nhiêu?",
+"Khối lượng khớp hôm nay cao hay thấp so với các phiên trước?",
+"Khối ngoại đang mua hay bán ròng mã này?"
+]
+],
+[
+"h2",
 "Ví dụ thực tế"
 ],
 [
@@ -1499,7 +1568,8 @@
 "Dư mua, dư bán giúp ước lượng giá có thể khớp."
 ]
 ]
-]
+],
+"mod": "2026-12-13"
 },
 {
 "slug": "pe-la-gi",
@@ -11588,7 +11658,118 @@
 "tam-ly-fomo-va-hoang-loan",
 "phi-giao-dich-va-thue-chung-khoan",
 "ty-le-thang-va-ty-le-loi-lo"
+],
+"add": [
+[
+"h2",
+"Thử trên VN-Index năm 2026: ra vào liên tục thì dễ lỡ phiên nào?"
+],
+[
+"p",
+"Lý do lớn nhất khiến mua bán nhiều bị thiệt là các phiên tăng mạnh nhất thường nằm sát các phiên giảm mạnh nhất. Ai bán vì hoảng rồi đứng ngoài vài phiên rất dễ lỡ đúng phiên hồi. Em tính lại trên VN-Index từ 31/12/2025 (1.784,49 điểm) đến 11/12/2026 (1.660,10 điểm), 233 phiên."
+],
+[
+"table",
+[
+[
+"Trường hợp (giả định)",
+"Kết quả VN-Index"
+],
+[
+"Cầm suốt 233 phiên",
+"-7,0%"
+],
+[
+"Lỡ 10 phiên tăng mạnh nhất",
+"-28,3%"
+],
+[
+"Lỡ 10 phiên giảm mạnh nhất",
+"+27,9%"
+],
+[
+"Lỡ cả 20 phiên đó",
+"-1,4%"
 ]
+]
+],
+[
+"p",
+"Ví dụ: phiên 9/3/2026 VN-Index giảm 6,51%, nặng nhất năm. Chỉ hai phiên sau, ngày 11/3, chỉ số tăng 3,08%. Phiên tăng mạnh nhất năm là 8/4/2026 (+4,71%, từ 1.677,54 lên 1.756,55 điểm), đến sau chuỗi giảm của tháng 3. Trong 10 phiên tăng mạnh nhất, 3 phiên nằm trong vòng 5 phiên sau một phiên giảm mạnh nhất."
+],
+[
+"p",
+"Không ai biết trước phiên nào sẽ tăng hay giảm mạnh. Bảng trên chỉ cho thấy: mỗi lần ra vào vội là thêm một lần đặt cược vào việc đoán đúng thời điểm."
+],
+[
+"h2",
+"Phí và thuế cộng dồn ra sao?"
+],
+[
+"p",
+"Khi bán cổ phiếu, nhà đầu tư cá nhân nộp thuế thu nhập cá nhân 0,1% trên giá trị bán. Phí giao dịch mỗi công ty chứng khoán một khác; bảng dưới <b>giả định</b> phí 0,15% mỗi chiều, vốn 100 triệu đồng, mỗi vòng mua rồi bán hết."
+],
+[
+"table",
+[
+[
+"Số vòng mua bán mỗi tháng",
+"Chi phí mỗi tháng",
+"Chi phí 12 tháng"
+],
+[
+"2 vòng",
+"0,8 triệu (0,8%)",
+"9,6 triệu"
+],
+[
+"5 vòng",
+"2 triệu (2%)",
+"24 triệu"
+],
+[
+"10 vòng",
+"4 triệu (4%)",
+"48 triệu"
+]
+]
+],
+[
+"p",
+"Mỗi vòng tốn khoảng 0,4% (0,15% + 0,15% + 0,1%). Mua bán 10 vòng một tháng thì cần lãi 4% mỗi tháng chỉ để hòa vốn phí. Xem thêm <a href=\"/f0/phi-giao-dich-va-thue-chung-khoan.html\">phí giao dịch và thuế chứng khoán</a>."
+],
+[
+"h2",
+"Bẫy hay gặp"
+],
+[
+"ul",
+[
+"<b>Bán vì hoảng, mua lại vì sợ lỡ:</b> như tháng 3/2026, bán ở phiên giảm sâu rồi mua lại sau phiên hồi là trả giá hai lần.",
+"<b>Tính lãi không trừ phí:</b> lãi 1% một vòng nhưng phí và thuế đã ăn 0,4%.",
+"<b>Gỡ lỗ bằng lệnh mới:</b> lệnh sau thường to hơn và vội hơn lệnh trước."
+]
+],
+[
+"h2",
+"Checklist trước khi đặt lệnh mới"
+],
+[
+"ol",
+[
+"Lệnh này có trong kế hoạch viết sẵn không?",
+"Tháng này đã mua bán bao nhiêu vòng, có vượt giới hạn tự đặt không?",
+"Lãi kỳ vọng có lớn hơn nhiều lần mức phí khoảng 0,4% mỗi vòng không?",
+"Mình đang vào lệnh vì lý do, hay vì vừa lỗ, vừa thấy người khác lãi?",
+"Nếu sai, điểm cắt lỗ ở đâu?"
+]
+],
+[
+"p",
+"Nguồn: tính từ giá đóng cửa VN-Index trong dữ liệu của chungkhoanhuynguyen.com, đến phiên 11/12/2026. Thống kê quá khứ, không dùng để dự báo thị trường."
+]
+],
+"mod": "2026-12-13"
 },
 {
 "slug": "ky-luat-dau-tu",
