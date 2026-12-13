@@ -102,7 +102,10 @@ def bat_dau_cau(src, a):
 def cat(src, out, a, dmax, hook, cta):
     a = max(0.0, bat_dau_cau(src, a))
     d = ngat(src, a, dmax, float(os.environ.get("DMIN", 30))); png = out + ".png"; lop(hook, cta, png)
-    fc = ("[0:v]split=2[b][f];[b]scale=-2:1920,crop=1080:1920,boxblur=28:2,eq=brightness=-0.18[bg];"
+    # 14/12 NV1: khung 0 hay rơi vào lúc 2 cảnh hoà nhau (CH1712DU_S1 chữ đè) – giữ khung sạch ở giây K0 cho K0 giây đầu, sau đó khớp tiếng như cũ
+    k0 = float(os.environ.get("KHUNG0", 0.6))
+    fc = ("[0:v]trim=start=%.2f,setpts=PTS-STARTPTS,tpad=start_duration=%.2f:start_mode=clone[v0];[v0]split=2[b][f];" % (k0, k0) +
+          "[b]scale=-2:1920,crop=1080:1920,boxblur=28:2,eq=brightness=-0.18[bg];"
           "[f]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2+40[v1];[v1][1:v]overlay=0:0,format=yuv420p[v]")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a), "-t", "%.2f" % d, "-i", src, "-i", png,
                     "-filter_complex", fc, "-map", "[v]", "-map", "0:a", "-af", "afade=t=out:st=%.2f:d=0.4,loudnorm=I=-13:TP=-1.0:LRA=9" % (d - 0.4),
