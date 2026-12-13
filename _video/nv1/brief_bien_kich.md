@@ -109,3 +109,10 @@ Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D
 - Số năm trước dùng trả lời câu hỏi về năm tương lai phải ghi rõ năm trên thẻ + nói "chưa ai công bố, em không đoán".
 - Kiểm số "lần trước" có bị cơ quan điều chỉnh sau không (GDP 2022: ước 8,02%, sau sửa 8,54%).
 - MT KHÔNG còn câu "X là nhân vật hư cấu; số liệu là thật" (QL1 12/12).
+
+## Bổ sung 14/12 01:00 (NV1 – lượt 14/12, 5 video 18/12 thứ Sáu)
+- HÔM NAY 14/12/2026 (thứ Hai). Video đăng 18/12/2026 (thứ Sáu). Mốc truyện ≤ 17/12 và sau ngày ra tin.
+- WiData HẾT CREDIT tới 18/12 – KHÔNG gọi. Số liệu bằng WebSearch/WebFetch bài gốc (ghi báo + ngày); giá vàng/dầu/DXY thế giới đọc từ data/wm.bin, data/hh_ohlc.json (lib trong repo).
+- Tiêu đề ≤60 ký tự (kiem_goi LỖI >70, cảnh báo 61–70), MỞ BẰNG CỤM NGƯỜI TA GÕ TÌM ("Thưởng Tết 2027", "Shark Phú", "Giá vàng", "Lương", "Xuất khẩu lao động Đài Loan") rồi mới tới 2 số đối lập; có số trong 40 ký tự đầu.
+- Không trùng 7 ngày (11–17/12): ngoài danh sách 13/12 thêm GDP 9% vs túi tiền, nợ công 2035, điện khí LNG, giá dừa, Đức phá sản – hàng Việt sang EU.
+- Video có lời người thật (Shark Phú): trích NGUYÊN VĂN đã nghe lại từ clip, ghi "Shark Phú – Diễn đàn Kinh tế tư nhân Việt Nam 2026, Hà Nội 2/10/2026" trên màn + MT; KHÔNG ảnh/mặt người đó (thẻ giấy/chữ); nêu cả điểm ĐỒNG Ý và điểm CHƯA ĐỦ DỮ LIỆU bằng số chính thức; không cắt làm sai ý, không công kích.
