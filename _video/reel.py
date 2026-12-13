@@ -326,40 +326,51 @@ def main():
     if R.get("kieu") == "meme" or lo.endswith("_reel_meme"):   # QL1 2/12 (ql1_giao_viec_0212): MEME BỊ CẤM (PPC v46) – vi phạm lần 3 → chặn bằng code
         sys.exit("LỖI: kiểu MEME đã bị cấm (PPC Sáng tạo v46, QL1 2/12) – %s/%s không dựng. Làm reel kể chuyện the_so/dieu_tra." % (lo, key))
     DT = R.get("kieu") == "dieu_tra"   # Studio 26/11: kiểu ĐIỀU TRA (nền video thật, bản gốc, bản đồ) – chỉ thay khung hình, kiểu cũ không đổi
-    if DT: import dieu_tra
-    KH = dieu_tra.khung if DT else khung
+    NN = R.get("kieu") == "nguoi_noi"   # R&D 13/12 (kieu_nguoi_noi_1312): clip gốc giữ tiếng thật + phụ đề, xen cảnh giải thích dieu_tra
+    if DT or NN: import dieu_tra
+    if NN: import nguoi_noi
+    KH = nguoi_noi.khung if NN else (dieu_tra.khung if DT else khung)
     ket_cau_hoi(R)
     try:
-        import kiem_loi; QC = kiem_loi.kiem([c for c in R["canh"] if not c.get("web") and not c.get("hoi")], R.get("cau_hoi"), True)
+        import kiem_loi; QC = kiem_loi.kiem([c for c in R["canh"] if not c.get("web") and not c.get("hoi") and not c.get("clip")], R.get("cau_hoi"), True)
     except Exception as e: QC = ["CẢNH BÁO không tự kiểm được văn phong: %s" % e]
     os.makedirs(os.path.join(HERE, "out"), exist_ok=True)
     open(os.path.join(HERE, "out", key + "_qc.txt"), "w", encoding="utf-8").write(("\n".join(QC) or "ĐẠT văn phong") + "\n")
     print(key, "van phong:", QC or "dat", flush=True)
     import xung_ho                      # xưng em – anh chị (anh Huy chốt 6/11)
     for c in R["canh"]:
+        if c.get("clip"): continue      # lời người nói giữ nguyên văn, không sửa xưng hô
         for k_ in ("loi", "loi_doc", "chu_to"): c[k_] = xung_ho.le_phep(c.get(k_, ""))
     for k_ in ("short_caption", "tieu_de"): R[k_] = xung_ho.le_phep(R.get(k_, ""))
     if R.get("cau_hoi"): R["cau_hoi"] = {k_: xung_ho.le_phep(v_) for k_, v_ in R["cau_hoi"].items()}
     try:
-        if DT: raise RuntimeError("dieu_tra: khong dung anh Commons tinh")
+        if DT or NN: raise RuntimeError("dieu_tra: khong dung anh Commons tinh")
         import anh; kho = anh.Kho(WORK + "/anh")
     except Exception: kho = None
-    if DT: phs = dieu_tra.chuan_bi(R, WORK)
+    if NN: phs = nguoi_noi.chuan_bi(R, WORK)
+    elif DT: phs = dieu_tra.chuan_bi(R, WORK)
     else: phs = anh_canh(R, kho, QD) if "--khong-anh" not in sys.argv else [None] * len(R["canh"])
     if "--khung" in sys.argv:
         for i in (0, len(R["canh"]) // 2, len(R["canh"]) - 1):
             KH(R, i, 1.2, 4, phs[i], i * 4 + 1.2, len(R["canh"]) * 4).save(os.path.join(OUT, "%s_khung%d.png" % (key, i)))
         return
     # giọng chốt (miễn phí, như video dài)
-    from vieneu import Vieneu
-    vj = os.environ.get("HN_VOICE_JSON")
-    if vj: v = json.loads(vj)
+    if all(c.get("clip") for c in R["canh"]): tts = None
     else:
-        sys.path.insert(0, os.path.join(HERE, "..")); import hncodec; v = hncodec.load(os.path.join(HERE, "engine", "giong.bin"))
-    VOICE = {"speaker_emb": np.asarray(v["speaker_emb"], dtype=np.float32), "codes": np.asarray(v["codes"], dtype=v.get("codes_dtype", "int64"))}
-    tts = Vieneu(); parts = []; b = [0.0]; t0 = time.time()
+        from vieneu import Vieneu
+        vj = os.environ.get("HN_VOICE_JSON")
+        if vj: v = json.loads(vj)
+        else:
+            sys.path.insert(0, os.path.join(HERE, "..")); import hncodec; v = hncodec.load(os.path.join(HERE, "engine", "giong.bin"))
+        VOICE = {"speaker_emb": np.asarray(v["speaker_emb"], dtype=np.float32), "codes": np.asarray(v["codes"], dtype=v.get("codes_dtype", "int64"))}
+        tts = Vieneu()
+    parts = []; b = [0.0]; t0 = time.time()
     for i, c in enumerate(R["canh"]):
         src = "%s/%02d_raw.wav" % (WORK, i); dst = "%s/%02d.wav" % (WORK, i)
+        if c.get("clip"):   # kiểu người nói: tiếng GỐC của đoạn clip, không đọc TTS
+            nguoi_noi.am_clip(c, dst)
+            with wave.open(dst) as w: b.append(b[-1] + w.getnframes() / w.getframerate())
+            parts.append(dst); continue
         tts.save(np.asarray(tts.infer((bo_mien_tru(c.get("loi_doc") or c.get("loi")) or ".").strip(), voice=VOICE, temperature=0.7), dtype=np.float32), src)
         pad = 0.18 + (0.9 if i == len(R["canh"]) - 1 else 0)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af",
@@ -368,6 +379,9 @@ def main():
         with wave.open(dst) as w: b.append(b[-1] + w.getnframes() / w.getframerate())
         parts.append(dst)
     print(key, "giong %.0fs, dai %.1fs" % (time.time() - t0, b[-1]), flush=True)
+    if NN:
+        _l = nguoi_noi.kiem(R, b); print(key, "clip goc:", _l or "dat", flush=True)
+        if _l: open(os.path.join(OUT, key + "_qc.txt"), "a", encoding="utf-8").write("\n".join(_l) + "\n")
     lst = WORK + "/list.txt"; open(lst, "w").write("".join("file '%s'\n" % p for p in parts)); A = WORK + "/full.wav"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", A])
     tmp = WORK + "/v.mp4"
@@ -383,7 +397,7 @@ def main():
                 if "_f0" not in R: R["_f0"] = KH(R, 0, 0.5, 4, phs[0], 0.5, b[-1])
                 fm = Image.blend(fm, R["_f0"], dx2.ease((j / FPS - (T - 0.4)) / 0.4))
             p.stdin.write(fm.tobytes())
-            if DT and j == min(n - 1, int(n * 0.6)): fm.resize((540, 960), Image.LANCZOS).save(os.path.join(OUT, "%s_k%02d.png" % (key, i)))   # khung soát từng cảnh
+            if (DT or NN) and j == min(n - 1, int(n * 0.6)): fm.resize((540, 960), Image.LANCZOS).save(os.path.join(OUT, "%s_k%02d.png" % (key, i)))   # khung soát từng cảnh
         fr += n
     p.stdin.close(); p.wait()
     out = os.path.join(OUT, key + ".mp4")
@@ -405,6 +419,7 @@ def main():
         cap + "\n\n📌 Huy Nguyễn Chứng Khoán\n🌐 chungkhoanhuynguyen.com\n💬 Zalo tư vấn: 0365 188 286\n" +
         (" ".join("#" + t.lstrip("#") for t in R.get("tags", [])) + "\n"))
     if DT: dieu_tra.ghi_nguon(R, OUT, key)
+    if NN: nguoi_noi.ghi_nguon(R, OUT, key); dieu_tra.ghi_nguon(R, OUT, key)
     if kho is not None and getattr(kho, "credit", None):
         open(os.path.join(OUT, key + "_anh.txt"), "w", encoding="utf-8").write("Ảnh minh hoạ (Wikimedia Commons):\n" + "\n".join(kho.credit) + "\n" + ("Đã bỏ %d ảnh có mặt người: %s\n" % (len(kho.chan_mat), "; ".join(kho.chan_mat)) if getattr(kho, "chan_mat", None) else ""))
     print(key, "xong", out, "%.1fs" % b[-1], flush=True)

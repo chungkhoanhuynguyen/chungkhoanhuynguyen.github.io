@@ -1,0 +1,144 @@
+[
+ {
+  "key": "RD1312NN",
+  "kieu": "nguoi_noi",
+  "nhan": "SHARK PHÚ · VĨ MÔ",
+  "tieu_de": "Shark Phú: Vì Sao Sợ Nhất Lúc Làm Ăn Thuận Lợi?",
+  "short_caption": "Shark Phú sợ nhất lúc kiếm tiền dễ – nhìn lại VN-Index 2022 để hiểu vì sao.",
+  "hook": [
+   "SHARK PHÚ:",
+   "SỢ GIAI ĐOẠN THUẬN LỢI"
+  ],
+  "nn_tieu": [
+   "SHARK PHÚ:",
+   "\"TÔI RẤT SỢ",
+   "GIAI ĐOẠN THUẬN LỢI\""
+  ],
+  "nn_ten": [
+   "ÔNG NGUYỄN XUÂN PHÚ",
+   "Chủ tịch HĐQT Tập đoàn Sunhouse"
+  ],
+  "nn_nguon": "Diễn đàn Kinh tế tư nhân Việt Nam 2026 – Hà Nội, 2/10/2026",
+  "tags": [
+   "SharkPhu",
+   "ViMo",
+   "VNIndex",
+   "BaiHocDauTu"
+  ],
+  "canh": [
+   {
+    "clip": {
+     "file": "nguon/sharkphu_1112/c5_thuanloi.mp4",
+     "tu": 0,
+     "den": 13.0,
+     "pd": [
+      [
+       0.0,
+       4.0,
+       "…tôi chia sẻ, tôi rất sợ giai đoạn thuận lợi"
+      ],
+      [
+       4.0,
+       7.0,
+       "vì trong 1, 2 năm nữa chắc chắn kiếm tiền rất là dễ"
+      ],
+      [
+       7.0,
+       13.2,
+       "vì với lượng đầu tư công nó ra kinh khủng này, tỉnh thành nào chạy đua theo 2 con số"
+      ]
+     ]
+    },
+    "loi": "…tôi chia sẻ, tôi rất sợ giai đoạn thuận lợi vì trong 1, 2 năm nữa chắc chắn kiếm tiền rất là dễ vì với lượng đầu tư công nó ra kinh khủng này, tỉnh thành nào chạy đua theo 2 con số"
+   },
+   {
+    "chu_to": "NGHE THÌ NGƯỢC ĐỜI",
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "DOANH NHÂN LỚN",
+      "SỢ LÚC DỄ KIẾM TIỀN?"
+     ],
+     "lat": "CÓ LÝ DO",
+     "tu": "Nhưng"
+    },
+    "loi": "Anh chị có thấy lạ không, một doanh nhân lớn lại sợ nhất lúc làm ăn dễ? Câu này nghe thì ngược đời. Nhưng nhìn lại chứng khoán mấy năm trước, câu này có lý do rất cụ thể.",
+    "loi_doc": "Anh chị có thấy lạ không, một doanh nhân lớn lại sợ nhất lúc làm ăn dễ? Câu này nghe thì ngược đời. Nhưng nhìn lại chứng khoán mấy năm trước, câu này có lý do rất cụ thể."
+   },
+   {
+    "chu_to": "VN-INDEX 2022",
+    "the": {
+     "loai": "giam",
+     "tieu": "VN-INDEX: ĐẦU 2022 → 11/2022",
+     "a": [
+      "ĐẦU 2022",
+      1536
+     ],
+     "b": [
+      "11/2022",
+      911
+     ],
+     "dv": "",
+     "nd": 0,
+     "dau": "MẤT KHOẢNG 41%",
+     "nguon": "HOSE"
+    },
+    "loi": "Năm 2021 tiền rẻ, mua gì cũng lãi. VN-Index lên khoảng 1.536 điểm đầu năm 2022. Nhưng khoan, chưa đầy 11 tháng sau, chỉ số về khoảng 911 điểm, mất khoảng 41%.",
+    "loi_doc": "Năm hai nghìn không trăm hai mươi mốt tiền rẻ, mua gì cũng lãi. VN-Index lên khoảng một nghìn năm trăm ba mươi sáu điểm đầu năm hai nghìn không trăm hai mươi hai. Nhưng khoan, chưa đầy mười một tháng sau, chỉ số về khoảng chín trăm mười một điểm, mất khoảng bốn mươi mốt phần trăm."
+   },
+   {
+    "chu_to": "DỄ CHỦ QUAN",
+    "the": {
+     "loai": "chuoi",
+     "tieu": "VÒNG LẶP LÚC THUẬN GIÓ",
+     "buoc": [
+      "THỊ TRƯỜNG THUẬN GIÓ",
+      "LÃI NHANH",
+      "TƯỞNG MÌNH GIỎI",
+      "GIÓ ĐỔI CHIỀU"
+     ],
+     "mau": [
+      "trang",
+      "vang",
+      "vang",
+      "do"
+     ]
+    },
+    "loi": "Trong cùng phiên, ông Phú nói tiếp: lúc thuận lợi mình rất dễ chủ quan, tưởng kiếm tiền nhờ năng lực của mình, trong khi thật ra nhờ yếu tố bên ngoài. Yếu tố đó mất đi thì xoay trở không kịp.",
+    "loi_doc": "Trong cùng phiên, ông Phú nói tiếp: lúc thuận lợi mình rất dễ chủ quan, tưởng kiếm tiền nhờ năng lực của mình, trong khi thật ra nhờ yếu tố bên ngoài. Yếu tố đó mất đi thì xoay trở không kịp."
+   },
+   {
+    "chu_to": "TÁCH 2 PHẦN LÃI",
+    "the": {
+     "loai": "lon",
+     "tieu": "KHI ĐANG LÃI, TỰ HỎI",
+     "dong": [
+      [
+       "LÃI NHỜ AI?",
+       96,
+       "vang"
+      ],
+      [
+       "NHỜ CÁCH MÌNH CHỌN",
+       54,
+       "trang"
+      ],
+      [
+       "HAY NHỜ CẢ THỊ TRƯỜNG",
+       54,
+       "tim2"
+      ]
+     ]
+    },
+    "loi": "Bài học cho người đầu tư cá nhân: khi đang lãi, hãy tách xem bao nhiêu phần nhờ cách mình chọn, bao nhiêu phần chỉ vì cả thị trường cùng đi lên.",
+    "loi_doc": "Bài học cho người đầu tư cá nhân: khi đang lãi, hãy tách xem bao nhiêu phần nhờ cách mình chọn, bao nhiêu phần chỉ vì cả thị trường cùng đi lên."
+   }
+  ],
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ NGHĨ SAO?",
+   "loi": "Anh chị đang lãi nhờ năng lực, hay nhờ thị trường thuận gió?",
+   "loi_doc": "Anh chị đang lãi nhờ năng lực, hay nhờ thị trường thuận gió?"
+  },
+  "vong_lap": 1
+ }
+]

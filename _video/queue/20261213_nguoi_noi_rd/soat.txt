@@ -1,0 +1,12 @@
+R&D 13/12 – kiểu reel "nguoi_noi" (lô THỬ, KHÔNG đăng). Ảnh so sánh: SS_truoc_sau.jpg
+TRƯỚC (cách cũ dieu_tra: trích lời bằng thẻ chữ + giọng máy đọc lại):
+ - xung_ho.le_phep đổi lời trích "tôi rất sợ" -> "em rất sợ" trong phụ đề = SAI LỜI người nói (1/1 câu trích bị đổi)
+ - người nói chỉ là nền mờ tím; 0 giây tiếng gốc
+SAU (kieu nguoi_noi):
+ - clip gốc 16:9 1080x608 rõ nét = 32% diện tích khung; 13,0 giây TIẾNG GỐC; 0 chữ trích bị đổi (cảnh clip bỏ qua xung_ho/kiem_loi)
+ - tiêu đề 3 tầng (tên nền vàng / câu nói đắt vàng to) hiện đủ từ khung 0 (hook đọc được khi tắt tiếng)
+ - khung tên + chức danh, dòng nguồn sự kiện + ngày trên màn và trong mô tả
+ - phụ đề theo mốc loi_thoai (whisper) – lật trang 2 dòng theo từ đang nói, từ đang nói tô vàng
+ - tự kiểm luật: clip <=15s, tổng clip <=50% (bản thử ~18%), bắt buộc nn_nguon -> ghi LỖI vào KEY_qc.txt
+ - văn phong kiem_loi: ĐẠT; dựng cảnh clip ~24,6 khung/giây (máy R&D)
+CẦN TRƯỚC KHI DÙNG THẬT: tổ Shorts nghe lại clip để sửa phụ đề pd (loi_thoai là bản máy nghe); số VN-Index 1.536 -> 911 lấy theo video kênh đã đăng, đối chiếu HOSE.
