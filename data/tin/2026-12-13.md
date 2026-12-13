@@ -39,12 +39,6 @@
 - **[5] Tổng thống Putin gửi thông điệp cho Mỹ, Ukraine** – Thanh Niên Thế giới · Thu, 10 Dec 26 2
   Trong cuộc họp báo cuối năm thường niên kết hợp chương trình hỏi đáp ở Moscow hôm nay 10.12, Tổng thống Nga Vladimir Putin đã đề cập nhiều vấn đề, trong đó có xung đột với Ukraine và vũ khí hạt nhân.
   https://thanhnien.vn/tong-thong-putin-gui-thong-diep-cho-my-ukraine-185261210204732108.htm
-- **[5] Tin tức quốc tế ngày 10.12: Fed tăng lãi suất, ông Trump nổi đóa** – Thanh Niên Thế giới · Thu, 10 Dec 26 0
-  Fed tăng lãi suất, quốc hội Mỹ chạy đua ngăn chặn chính phủ đóng cửa, Giám đốc FBI đến Nga là một số tin tức quốc tế nổi bật ngày 10.12.
-  https://thanhnien.vn/tin-tuc-quoc-te-ngay-1012-fed-tang-lai-suat-ong-trump-noi-doa-185261210061059185.htm
-- **[5] Ukraine lo thiếu sự hỗ trợ từ phương Tây** – Thanh Niên Thế giới · Thu, 10 Dec 26 0
-  Tổng thống Ukraine Volodymyr Zelensky ráo riết vận động sự ủng hộ từ Mỹ và châu Âu giữa mùa đông khắc nghiệt, sau khi Washington nêu khả năng tạm ngừng viện trợ.
-  https://thanhnien.vn/ukraine-lo-thieu-su-ho-tro-tu-phuong-tay-185261209231719758.htm
 - **[4] Mỹ lập hạm đội chuyên răn đe hạt nhân** – VnExpress Thế giới · Fri, 11 Dec 2026
   Hải quân Mỹ thành lập Hạm đội 9, với nhiệm vụ vận hành tàu ngầm hạt nhân chiến lược, máy bay "ngày tận thế" và lực lượng hỗ trợ.
   https://vnexpress.net/my-lap-ham-doi-chuyen-ran-de-hat-nhan-5154949.html
@@ -75,3 +69,9 @@
 - **[4] Ông lớn ngành điều thế giới nhưng doanh nghiệp Việt vẫn lo với thị trường Mỹ, Trung Quốc** – Tuổi Trẻ Kinh doanh · 12/12/2026 11:35
   Chiếm khoảng 75% lượng cung điều nhân cho thị trường thế giới, kim ngạch xuất khẩu cả năm dự báo đạt 5,5 tỉ USD nhưng ngành điều Việt vẫn lo đối mặt với nhiều khó khăn năm 2027.
   https://tuoitre.vn/ong-lon-nganh-dieu-the-gioi-nhung-doanh-nghiep-viet-van-lo-voi-thi-truong-my-trung-quoc-100261212220815675.htm
+- **[4] Nhật cam kết góp 260 triệu USD đối phó dịch bệnh tương lai** – Thanh Niên Thế giới · Sun, 13 Dec 26 0
+  Bộ trưởng Y tế, Lao động và Phúc lợi Nhật Bản Kenichiro Ueno vừa thông báo nước này sẽ đóng góp tối đa 260 triệu USD cho Liên minh Đổi mới sáng tạo về chuẩn bị ứng phó dịch bệnh (CEPI), tổ chức toàn cầu đang nỗ lực thay 
+  https://thanhnien.vn/nhat-cam-ket-gop-260-trieu-usd-doi-pho-dich-benh-tuong-lai-185261212213210382.htm
+- **[4] 'Xung đột' giữa AI và lãi suất đối với tăng trưởng kinh tế** – Thanh Niên Thế giới · Sat, 12 Dec 26 0
+  Trong khi sự bùng nổ của ngành trí tuệ nhân tạo (AI) giúp thúc đẩy tăng trưởng kinh tế thế giới, thì lãi suất tăng cao tạo ra cản trở, đồng thời việc đầu tư lớn cho AI lại khiến lãi suất tăng cao.
+  https://thanhnien.vn/xung-dot-giua-ai-va-lai-suat-doi-voi-tang-truong-kinh-te-185261211225119635.htm
