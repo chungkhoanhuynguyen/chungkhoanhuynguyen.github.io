@@ -378,7 +378,11 @@ def main():
     for i in range(len(R["canh"])):
         n = int(round(b[i + 1] * FPS)) - fr; T = n / FPS
         for j in range(n):
-            fm = KH(R, i, j / FPS, T, phs[i], (fr + j) / FPS, b[-1]); p.stdin.write(fm.tobytes())
+            fm = KH(R, i, j / FPS, T, phs[i], (fr + j) / FPS, b[-1])
+            if R.get("vong_lap") and i == len(R["canh"]) - 1 and j / FPS > T - 0.4:   # R&D 13/12: KẾT VÒNG LẶP – 0,4 giây cuối mờ dần về khung mở bài, video tự lặp liền mạch (học ý opus.pro 'loop ending', không chạy mã lạ) – bật bằng "vong_lap": 1
+                if "_f0" not in R: R["_f0"] = KH(R, 0, 0.5, 4, phs[0], 0.5, b[-1])
+                fm = Image.blend(fm, R["_f0"], dx2.ease((j / FPS - (T - 0.4)) / 0.4))
+            p.stdin.write(fm.tobytes())
             if DT and j == min(n - 1, int(n * 0.6)): fm.resize((540, 960), Image.LANCZOS).save(os.path.join(OUT, "%s_k%02d.png" % (key, i)))   # khung soát từng cảnh
         fr += n
     p.stdin.close(); p.wait()

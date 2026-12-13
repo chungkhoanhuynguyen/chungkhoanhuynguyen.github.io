@@ -1,0 +1,145 @@
+[
+ {
+  "key": "SP1312NIKKEI",
+  "kenh_phu": "chungkhoanhuynguyen4",
+  "ngach": "vụ sập, bong bóng, lừa đảo đầu tư",
+  "phu_de_tu": 1,
+  "hook_nay": 1,
+  "vong_lap": 1,
+  "tieu_de": "Mua ở đỉnh Nikkei 29/12/1989: 100 triệu còn 18 triệu, chờ 34 năm mới hòa",
+  "hook": [
+   "NIKKEI 1989",
+   "100 TRIỆU CÒN 18"
+  ],
+  "nhan": "BONG BÓNG · 29/12/1989",
+  "short_caption": "Phiên 29/12/1989 Nikkei 225 đóng cửa ở đỉnh 38.915,87 điểm; tháng 3/2009 chỉ còn 7.054,98 điểm (mất khoảng 81,9%); ngày 22/2/2024 mới đóng cửa trên đỉnh cũ, ở 39.098,68 điểm. Số tiền 100 triệu tính theo tỷ lệ chỉ số, chưa tính cổ tức, phí, tỷ giá (tự tính; nguồn nippon.com). Video đầy đủ ở kênh chính @chungkhoanhuynguyen",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "A HAY B?",
+   "loi": "Theo anh chị, điều khó nhất lúc thị trường đang lên là A: không ham, hay B: không sợ bỏ lỡ?",
+   "loi_doc": "Theo anh chị, điều khó nhất lúc thị trường đang lên là A: không ham, hay B: không sợ bỏ lỡ?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "LÚC THỊ TRƯỜNG ĐANG LÊN",
+    "dong": [
+     [
+      "A: KHÔNG HAM",
+      76,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: KHÔNG SỢ BỎ LỠ",
+      64,
+      "tim2"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "ĐỈNH CUỐI NĂM 1989",
+    "loi": "Anh chị đã bao giờ mua một thứ ở đúng đỉnh chưa? Phiên cuối năm 29/12/1989, chỉ số Nikkei của Nhật đóng cửa ở 38.915 điểm, cao nhất lịch sử lúc đó, và ai cũng nói còn lên nữa.",
+    "loi_doc": "Anh chị đã bao giờ mua một thứ ở đúng đỉnh chưa? Phiên cuối năm, ngày hai mươi chín tháng mười hai năm một nghìn chín trăm tám mươi chín, chỉ số Nikkei của Nhật đóng cửa ở ba mươi tám nghìn chín trăm mười lăm điểm, cao nhất lịch sử lúc đó, và ai cũng nói còn lên nữa.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "NIKKEI · 29/12/1989",
+     "dong": [
+      [
+       "ĐỈNH LỊCH SỬ",
+       64,
+       "trang"
+      ],
+      [
+       "38.915",
+       120,
+       "vang"
+      ],
+      [
+       "ĐIỂM",
+       64,
+       "tim2"
+      ]
+     ]
+    }
+   },
+   {
+    "chu_to": "100 TRIỆU CÒN 18 TRIỆU",
+    "loi": "Giả sử có người bỏ 100 triệu đồng vào đúng ngày đó, theo tỷ lệ của chỉ số. Đến tháng 3 năm 2009, Nikkei rơi về 7.055 điểm, và 100 triệu chỉ còn khoảng 18,1 triệu đồng.",
+    "loi_doc": "Giả sử có người bỏ một trăm triệu đồng vào đúng ngày đó, theo tỷ lệ của chỉ số. Đến tháng ba năm hai nghìn không trăm linh chín, Nikkei rơi về bảy nghìn không trăm năm mươi lăm điểm, và một trăm triệu chỉ còn khoảng mười tám phẩy một triệu đồng.",
+    "anh": [],
+    "the": {
+     "loai": "odo",
+     "tieu": "100 TRIỆU MUA ĐỈNH 1989",
+     "nhan": "GIÁ TRỊ THÁNG 3/2009",
+     "a": 100000000,
+     "b": 18130000,
+     "dv": "Đ",
+     "phu": "Theo tỷ lệ chỉ số, chưa tính cổ tức, phí",
+     "dau": "MẤT 81,9%",
+     "nguon": "Nikkei 225 (nippon.com), tự tính"
+    }
+   },
+   {
+    "chu_to": "34 NĂM MỚI VỀ ĐỈNH CŨ",
+    "loi": "Phải đến ngày 22/2/2024, tức là 34 năm 2 tháng sau, Nikkei mới đóng cửa trên mức đỉnh cũ, ở 39.098 điểm. Người mua năm 1989 đã chờ gần hết một đời đi làm.",
+    "loi_doc": "Phải đến ngày hai mươi hai tháng hai năm hai nghìn không trăm hai mươi bốn, tức là ba mươi bốn năm hai tháng sau, Nikkei mới đóng cửa trên mức đỉnh cũ, ở ba mươi chín nghìn không trăm chín mươi tám điểm. Người mua năm một nghìn chín trăm tám mươi chín đã chờ gần hết một đời đi làm.",
+    "anh": [],
+    "the": {
+     "loai": "thang",
+     "tieu": "NIKKEI 225 · ĐIỂM ĐÓNG CỬA",
+     "hang": [
+      [
+       "29/12/1989",
+       38916,
+       "vang"
+      ],
+      [
+       "3/2009",
+       7055,
+       "do"
+      ],
+      [
+       "22/2/2024",
+       39099,
+       "tim2"
+      ]
+     ],
+     "dv": " điểm",
+     "nguon": "Nikkei 225 (nippon.com)",
+     "nd": 0
+    }
+   },
+   {
+    "chu_to": "BÀI HỌC TỪ NHẬT BẢN",
+    "loi": "Cái khó là đỉnh rất dễ thấy khi nhìn lại, nhưng rất khó thấy lúc mình đang đứng ở đó. Chuyện giá nào, vào lúc nào, quan trọng hơn câu chuyện mà ai cũng nói.",
+    "loi_doc": "Cái khó là đỉnh rất dễ thấy khi nhìn lại, nhưng rất khó thấy lúc mình đang đứng ở đó. Chuyện giá nào, vào lúc nào, quan trọng hơn câu chuyện mà ai cũng nói.",
+    "anh": [],
+    "the": {
+     "loai": "chuoi",
+     "tieu": "BONG BÓNG NHẬT BẢN",
+     "buoc": [
+      "AI CŨNG NÓI CÒN LÊN",
+      "ĐỈNH 1989",
+      "34 NĂM MỚI VỀ ĐỈNH CŨ"
+     ],
+     "mau": [
+      "tim",
+      "vang",
+      "do"
+     ]
+    }
+   }
+  ]
+ }
+]
