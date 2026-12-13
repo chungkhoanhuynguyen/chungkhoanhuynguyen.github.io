@@ -20,25 +20,42 @@ os.makedirs(D, exist_ok=True)
 hom_nay = dt.date.today().isoformat()
 
 
-def ytdlp(url, n=None):
+def ytdlp(url, n=None, full=False):
     cmd = ["yt-dlp", "--flat-playlist", "-J", "--no-warnings", "--extractor-args", "youtubetab:approximate_date"]
     if n:
         cmd += ["--playlist-end", str(n)]
     try:
         out = subprocess.run(cmd + [url], capture_output=True, text=True, timeout=300).stdout
-        return json.loads(out).get("entries") or []
+        d = json.loads(out)
+        return d if full else (d.get("entries") or [])
     except Exception as e:
         print("loi", url, e)
-        return []
+        return {} if full else []
+
+
+def uploads(cid):
+    # 13/12 (NV2): từ ~10/12 tab /shorts trả view_count=None ở chế độ flat → lấy view từ playlist "Tải lên" (UU…), có view + duration.
+    if not cid or not cid.startswith("UC"):
+        return {}
+    return {e["id"]: e for e in ytdlp("https://www.youtube.com/playlist?list=UU" + cid[2:], 1500) if e.get("id")}
 
 
 hist = json.load(open(f"{D}/hist.json")) if os.path.exists(f"{D}/hist.json") else {}
 dem = {}
 for ten, url in KENH.items():
     dem[ten] = 0
+    up = None
     for tab, loai in (("/videos", "dai"), ("/shorts", "short")):
-        for e in ytdlp(url + tab, 300):
+        d = ytdlp(url + tab, 600, full=True)
+        for e in d.get("entries") or []:
             vid, v = e.get("id"), e.get("view_count")
+            if vid and v is None:
+                if up is None:
+                    up = uploads(d.get("channel_id") or url.rsplit("/", 1)[-1])
+                u = up.get(vid) or {}
+                v = u.get("view_count")
+                if u.get("duration") and not e.get("duration"):
+                    e["duration"] = u["duration"]
             if not vid or v is None:
                 continue
             h = hist.setdefault(vid, {"t": e.get("title", ""), "k": ten, "l": loai, "first": hom_nay, "v": {}})
