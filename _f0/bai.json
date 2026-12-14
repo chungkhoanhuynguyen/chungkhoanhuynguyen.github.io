@@ -13152,18 +13152,18 @@
 ],
 [
 "Tỷ giá",
-"USD mạnh lên, VND chịu áp lực",
-"Doanh nghiệp nợ USD, nhập khẩu nhiều"
+"USD mạnh lên,<br>VND chịu áp lực",
+"Doanh nghiệp nợ USD,<br>nhập khẩu nhiều"
 ],
 [
-"Lãi suất trong nước",
-"NHNN khó giảm lãi suất, có lúc phải tăng",
-"Người vay thả nổi, vay ký quỹ"
+"Lãi suất<br>trong nước",
+"NHNN khó giảm,<br>có lúc phải tăng",
+"Người vay thả nổi,<br>vay ký quỹ"
 ],
 [
 "Dòng vốn ngoại",
-"Khối ngoại có xu hướng bán ròng ở thị trường mới nổi",
-"Cổ phiếu vốn hóa lớn, nhiều khối ngoại"
+"Khối ngoại hay<br>bán ròng ở thị<br>trường mới nổi",
+"Cổ phiếu vốn hóa<br>lớn, nhiều<br>khối ngoại"
 ]
 ]
 ],
@@ -13181,37 +13181,51 @@
 [
 "Chỉ tiêu",
 "Năm 2022",
-"Từ 9/2026 tới nay"
+"Từ 9/2026<br>tới nay"
 ],
 [
 "Lãi suất Fed",
-"0–0,25% → 4,25–4,5% (7 lần tăng)",
-"3,5–3,75% → 3,75–4,0% (1 lần)"
+"0–0,25% →<br>4,25–4,5%<br>(7 lần tăng)",
+"3,5–3,75% →<br>3,75–4,0%<br>(1 lần)"
 ],
 [
 "Lạm phát Mỹ",
 "Có lúc trên 9%",
-"CPI tháng 10/2026 +0,4% so tháng trước"
+"CPI 10/2026<br>+0,4% so<br>tháng trước"
 ],
 [
 "DXY (chỉ số USD)",
 "Lên mạnh",
-"100,22 → 103,55 (+3,3%)"
+"100,22 → 103,55<br>(+3,3%)"
 ],
 [
 "VN-Index",
-"1.498,28 → 1.007,09 (−32,8%)",
-"1.810,11 → 1.736,89 (−4,0%)"
+"1.498,28 →<br>1.007,09<br>(−32,8%)",
+"1.810,11 →<br>1.736,89<br>(−4,0%)"
 ]
 ]
 ],
 [
 "p",
-"Chu kỳ 2022 dồn dập hơn nhiều: 7 lần tăng trong một năm, NHNN cũng tăng lãi suất điều hành 2 lần (9 và 10/2022). Lần này mới 1 lần tăng, và dự báo của thị trường là tăng 0,25 điểm ở các cuộc họp 12/2026, 1/2027, 3/2027 (MoneyF 14/11/2026). Pimco nhận định chưa phải lặp lại 2022 (CafeF 12/11/2026). Em so để anh chị thấy quy mô, không để đoán VN-Index sẽ đi đâu."
+"Chu kỳ 2022 dồn dập hơn nhiều: 7 lần tăng trong một năm, NHNN cũng tăng lãi suất điều hành 2 lần (9 và 10/2022). Lần này mới 1 lần tăng."
+],
+[
+"ul",
+[
+"Dự báo của thị trường: tăng 0,25 điểm ở các cuộc họp 12/2026, 1/2027, 3/2027 (MoneyF 14/11/2026).",
+"Một nhận định đăng trên CafeF 12/11/2026: chưa phải lặp lại 2022.",
+"Em so để anh chị thấy quy mô, không để đoán VN-Index sẽ đi đâu."
+]
 ],
 [
 "p",
 "Một điểm ngược trực giác: từ 16/9 đến 16/11/2026, DXY tăng 3,3% nhưng tỷ giá USD/VND trên thị trường quốc tế lại giảm từ 25.990 xuống 25.711 đồng. DXY là “hướng gió” toàn cầu, tỷ giá trong nước còn do cán cân thương mại, dự trữ và điều hành của NHNN. Xem thêm <a href=\"/f0/chi-so-dxy-la-gi.html\">chỉ số DXY là gì</a>."
+],
+[
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/fed-tang-lai-suat-thang-12-2026-ty-gia-usd-mua-do.html\">Fed tăng lãi suất tháng 12/2026: sao giá đô lại giảm 50 đồng?</a>"
+]
 ],
 [
 "h2",
@@ -13259,13 +13273,14 @@
 ]
 ],
 "rel": [
+"fed-tang-lai-suat-thang-12-2026-ty-gia-usd-mua-do",
 "chi-so-dxy-la-gi",
 "lai-suat-thuc-la-gi",
 "ty-gia-tang-anh-huong-co-phieu",
 "lai-suat-tang-anh-huong-chung-khoan",
 "khoi-ngoai-mua-rong-ban-rong-la-gi"
 ],
-"mod": "2026-11-16"
+"mod": "2026-12-14"
 },
 {
 "slug": "tai-dau-tu-co-tuc",
@@ -18731,6 +18746,12 @@
 "Với người cần sự an toàn, đặc biệt người sắp nghỉ hưu, phần tài sản đệm có thể nằm ở quỹ trái phiếu hoặc tiền gửi. Cổ phiếu phù hợp cho phần tiền dài hạn, chấp nhận biến động. Cân bằng hai loại tùy tuổi, mục tiêu và khả năng chịu rủi ro."
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/trai-phieu-chinh-phu-dao-han-2035-no-cong.html\">Trái phiếu Chính phủ đáo hạn 2035: 461.893 tỷ, ai đang cho vay?</a>"
+]
+],
+[
 "h2",
 "6. Ví dụ giá trái phiếu khi lãi suất đổi"
 ],
@@ -18758,6 +18779,7 @@
 ]
 ],
 "rel": [
+"trai-phieu-chinh-phu-dao-han-2035-no-cong",
 "thu-ngan-sach-2026-boi-chi",
 "trai-phieu-la-gi",
 "trai-phieu-doanh-nghiep-rui-ro",
@@ -18765,7 +18787,7 @@
 "dcf-la-gi"
 ],
 "add": [],
-"mod": "2026-12-05"
+"mod": "2026-12-14"
 },
 {
 "slug": "co-phieu-thuong-va-co-phieu-uu-dai",
@@ -25915,6 +25937,12 @@
 "Bài học gần nhất: cơn sốt đất đặc khu 2018 (Vân Đồn 7,2 → 23 triệu/m², Phú Quốc sau đó giảm 30–40%), so với đợt rao đất trước APEC 2027, ở bài <a href=\"/f0/apec-2027-phu-quoc-dat-co-sot-lai.html\">APEC 2027 Phú Quốc</a>."
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/nvidia-giam-co-phieu-ai-ban-thao-dau-tu-theo-hoi-nhom.html\">Nvidia giảm, mất 964 tỷ USD từ khi CEO trở lại: rút sổ còn gì?</a>"
+]
+],
+[
 "h2",
 "Bong bóng nhà đất lớn nhất lịch sử ra sao?"
 ],
@@ -25942,6 +25970,7 @@
 ]
 ],
 "rel": [
+"nvidia-giam-co-phieu-ai-ban-thao-dau-tu-theo-hoi-nhom",
 "bong-bong-bat-dong-san-nhat-ban",
 "apec-2027-phu-quoc-dat-co-sot-lai",
 "xuat-khau-dien-tu-2026-bong-bong-ai",
@@ -25950,7 +25979,7 @@
 "lai-kep-trong-dau-tu"
 ],
 "grp": 5,
-"mod": "2026-11-30"
+"mod": "2026-12-14"
 },
 {
 "slug": "quy-tac-72-la-gi",
@@ -38084,28 +38113,24 @@
 "table",
 [
 [
-"Loại nợ",
-"Quy mô (tỷ đồng)",
-"So với GDP",
-"Ai trả"
+"Loại nợ<br>(ai trả)",
+"Quy mô<br>(tỷ đồng)",
+"So với<br>GDP"
 ],
 [
-"Nợ công 2025",
+"Nợ công 2025<br>(ngân sách, thuế)",
 "4.274.107",
-"33,3%",
-"Ngân sách (thuế)"
+"33,3%"
 ],
 [
-"Nợ nước ngoài quốc gia 2025",
+"Nợ nước ngoài<br>quốc gia 2025<br>(Nhà nước +<br>doanh nghiệp)",
 "3.286.569",
-"25,6%",
-"Nhà nước + doanh nghiệp"
+"25,6%"
 ],
 [
-"Dư nợ cho vay 8/2026",
+"Dư nợ cho vay<br>8/2026 (doanh<br>nghiệp + hộ<br>gia đình)",
 "20.489.434",
-"145,8%",
-"Doanh nghiệp + hộ gia đình"
+"145,8%"
 ]
 ]
 ],
@@ -38144,6 +38169,12 @@
 [
 "p",
 "Tiền gửi không lỗ nhưng gần như đứng yên, nên ngân hàng khó huy động thêm. Muốn thấy rõ hơn tiền gửi so với góp đều cổ phiếu qua nhiều năm, anh chị có thể xem <a href=\"/bao-cao-2026.html#tichsan\">bảng tích sản cổ phiếu ngân hàng 2018–2026</a>."
+],
+[
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/trai-phieu-chinh-phu-dao-han-2035-no-cong.html\">Trái phiếu Chính phủ đáo hạn 2035: 461.893 tỷ, ai đang cho vay?</a>"
+]
 ],
 [
 "h2",
@@ -38202,6 +38233,7 @@
 ]
 ],
 "rel": [
+"trai-phieu-chinh-phu-dao-han-2035-no-cong",
 "thu-ngan-sach-2026-boi-chi",
 "von-dau-tu-38-5-trieu-ty-tien-o-dau-ra",
 "tinh-tien-tra-gop-vay-mua-nha",
@@ -38210,7 +38242,7 @@
 "lai-suat-tang-anh-huong-chung-khoan",
 "tich-san-co-phieu-hay-gui-tiet-kiem"
 ],
-"mod": "2026-12-05"
+"mod": "2026-12-14"
 },
 {
 "slug": "tinh-tien-tra-gop-vay-mua-nha",
@@ -38613,6 +38645,7 @@
 [
 "ul",
 [
+"<a href=\"/f0/gdp-2026-viet-nam-du-bao-9-phan-tram.html\">GDP 2026 Việt Nam: ADB dự báo 9%, lương thực tế cả nước +4,4%</a>",
 "<a href=\"/f0/thu-nhap-binh-quan-bac-ninh-vi-sao-thua-ninh-binh.html\">Thu nhập bình quân Bắc Ninh 6,02 triệu: vì sao thua Ninh Bình?</a>"
 ]
 ],
@@ -38673,6 +38706,7 @@
 ]
 ],
 "rel": [
+"gdp-2026-viet-nam-du-bao-9-phan-tram",
 "thu-nhap-binh-quan-bac-ninh-vi-sao-thua-ninh-binh",
 "luong-toi-thieu-vung-2027",
 "ve-may-bay-tet-2027",
@@ -38683,7 +38717,7 @@
 "tich-san-co-phieu-hay-gui-tiet-kiem",
 "lai-kep-trong-dau-tu"
 ],
-"mod": "2026-12-13"
+"mod": "2026-12-14"
 },
 {
 "slug": "ty-le-tra-no-tren-thu-nhap-la-gi",
@@ -39769,6 +39803,16 @@
 ]
 ],
 [
+"p",
+"Đọc thêm:"
+],
+[
+"ul",
+[
+"<a href=\"/f0/bat-dong-san-trung-quoc-2026-vay-mua-can-ho-thu-hai.html\">Bất động sản Trung Quốc 2026: 68/70 thành phố nhà cũ giảm giá</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -39814,6 +39858,7 @@
 ]
 ],
 "rel": [
+"bat-dong-san-trung-quoc-2026-vay-mua-can-ho-thu-hai",
 "gia-chung-cu-ha-noi-cuoi-2026",
 "bang-gia-dat-ha-noi-2026-chuyen-dat-vuon-len-dat-o",
 "giau-nha-dat-thieu-tien-mat",
@@ -39821,7 +39866,7 @@
 "co-phieu-hay-bat-dong-san",
 "bat-dong-san-dau-tu-la-gi"
 ],
-"mod": "2026-12-12"
+"mod": "2026-12-14"
 },
 {
 "slug": "neo-gia-la-gi",
@@ -41566,6 +41611,16 @@
 ]
 ],
 [
+"p",
+"Đọc thêm:"
+],
+[
+"ul",
+[
+"<a href=\"/f0/bat-dong-san-trung-quoc-2026-vay-mua-can-ho-thu-hai.html\">Bất động sản Trung Quốc 2026: 68/70 thành phố nhà cũ giảm giá</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -41624,6 +41679,7 @@
 ]
 ],
 "rel": [
+"bat-dong-san-trung-quoc-2026-vay-mua-can-ho-thu-hai",
 "nhnn-bom-rong-omo-lai-vay-mua-nha",
 "mua-nha-lai-suat-0-phan-tram",
 "lai-suat-tiet-kiem-qua-dinh-gui-ky-han-nao",
@@ -41631,7 +41687,7 @@
 "no-nhom-2-la-gi",
 "ty-le-tra-no-tren-thu-nhap-la-gi"
 ],
-"mod": "2026-12-12"
+"mod": "2026-12-14"
 },
 {
 "slug": "thang-du-thuong-mai-viet-nam-my",
@@ -42369,6 +42425,7 @@
 [
 "ul",
 [
+"<a href=\"/f0/gia-vo-trau-ai-duoc-loi.html\">Giá vỏ trấu: từng 40 đồng, năm 2025 hơn 1.000 đồng/kg, ai lợi?</a>",
 "<a href=\"/f0/gia-ca-phe-giam-2026-xuat-khau-11-thang.html\">Giá cà phê giảm 2026: xuất nhiều hơn 18,3%, tiền về ít hơn 5,4%</a>"
 ]
 ],
@@ -42422,6 +42479,7 @@
 ]
 ],
 "rel": [
+"gia-vo-trau-ai-duoc-loi",
 "gia-ca-phe-giam-2026-xuat-khau-11-thang",
 "nhap-khau-rau-qua-2026-gio-qua-tet",
 "thang-du-thuong-mai-viet-nam-my",
@@ -42430,7 +42488,7 @@
 "chenh-lech-gia-vang-trong-nuoc-va-the-gioi",
 "da-dang-hoa-danh-muc-bao-nhieu-ma"
 ],
-"mod": "2026-12-13"
+"mod": "2026-12-14"
 },
 {
 "slug": "duong-sat-toc-do-cao-bac-nam-ai-tra-tien",
@@ -43353,6 +43411,16 @@
 ]
 ],
 [
+"p",
+"Đọc thêm:"
+],
+[
+"ul",
+[
+"<a href=\"/f0/nvidia-giam-co-phieu-ai-ban-thao-dau-tu-theo-hoi-nhom.html\">Nvidia giảm, mất 964 tỷ USD từ khi CEO trở lại: rút sổ còn gì?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -43402,6 +43470,7 @@
 ]
 ],
 "rel": [
+"nvidia-giam-co-phieu-ai-ban-thao-dau-tu-theo-hoi-nhom",
 "xuat-khau-dien-tu-fdi-gia-tri-o-lai-viet-nam",
 "thang-du-thuong-mai-viet-nam-my",
 "bong-bong-tai-san-la-gi",
@@ -43409,7 +43478,7 @@
 "chi-so-chung-khoan-the-gioi",
 "quy-du-phong-truoc-khi-dau-tu"
 ],
-"mod": "2026-12-06"
+"mod": "2026-12-14"
 },
 {
 "slug": "chi-so-chung-khoan-the-gioi",
@@ -45719,6 +45788,16 @@
 ]
 ],
 [
+"p",
+"Đọc thêm:"
+],
+[
+"ul",
+[
+"<a href=\"/f0/fed-tang-lai-suat-thang-12-2026-ty-gia-usd-mua-do.html\">Fed tăng lãi suất tháng 12/2026: sao giá đô lại giảm 50 đồng?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -45768,6 +45847,7 @@
 ]
 ],
 "rel": [
+"fed-tang-lai-suat-thang-12-2026-ty-gia-usd-mua-do",
 "chi-phi-di-xuat-khau-lao-dong-nhat-ban-2026",
 "ty-gia-tang-anh-huong-co-phieu",
 "chi-so-dxy-la-gi",
@@ -45776,7 +45856,7 @@
 "co-nen-bat-day-vang",
 "lai-suat-thuc-la-gi"
 ],
-"mod": "2026-12-12"
+"mod": "2026-12-14"
 },
 {
 "slug": "viet-nam-nhap-khau-gi-tu-my",
@@ -46580,6 +46660,7 @@
 ]
 ],
 "rel": [
+"dau-gia-3790-can-ho-thu-thiem-18313-ty",
 "du-an-ao-suat-noi-bo-dat-coc",
 "vay-mua-dat-nen-rui-ro",
 "ty-le-tra-no-tren-thu-nhap-la-gi",
@@ -46870,6 +46951,16 @@
 ]
 ],
 [
+"p",
+"Đọc thêm:"
+],
+[
+"ul",
+[
+"<a href=\"/f0/dau-gia-3790-can-ho-thu-thiem-18313-ty.html\">Đấu giá 3.790 căn hộ Thủ Thiêm 18.313 tỷ: người mua nhà được gì?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -46921,7 +47012,7 @@
 "<small>Nguồn: Công Thương, Tin nhanh chứng khoán, VietnamPlus 20/11/2026; VietnamFinance, Báo Đầu tư 6/1/2026; Báo Đầu tư 14/1/2026, 23/11/2024; Người Quan Sát 23/12/2024; VTC News 19–20/8/2024; 24hmoney 17/8/2026; Tiền Phong 18/8/2026; Báo Đấu thầu 11/6/2026; Tạp chí Kinh tế Tài chính 11/11/2026. Nhân vật là giả định; em tự tính các phép nhân, chia.</small>"
 ]
 ],
-"mod": "2026-12-05"
+"mod": "2026-12-14"
 },
 {
 "slug": "lua-dao-gia-giong-ai",
@@ -46945,6 +47036,7 @@
 ]
 ],
 "rel": [
+"ngan-hang-dong-tai-khoan-khong-giao-dich-3-nam",
 "lua-dao-deepfake-cuoc-goi-video-gia-nguoi-than",
 "cho-muon-so-do-hop-dong-gia-cach",
 "san-tai-san-ma-hoa-thi-diem-lua-dao",
@@ -47167,6 +47259,16 @@
 ]
 ],
 [
+"p",
+"Đọc thêm:"
+],
+[
+"ul",
+[
+"<a href=\"/f0/ngan-hang-dong-tai-khoan-khong-giao-dich-3-nam.html\">Ngân hàng đóng tài khoản không giao dịch 3 năm: cái nào bị đóng?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -47203,7 +47305,7 @@
 "<small>Nguồn: McAfee (BusinessWire 1/5/2023); Fortune 17/5/2024; Tuổi Trẻ 16/12/2024; VietNamNet 7/1/2026; Đại biểu Nhân dân 14/5/2026; VOV 30/12/2025; Tiền Phong 13/11/2026, 12/5/2026; LuatVietnam 27/12/2023 (QĐ 2345/QĐ-NHNN); VietTimes 26/9/2024; CafeF 8/10/2026, 9/6/2026; Đại Đoàn Kết 19/6/2023; Báo Đầu tư 22/9/2020; VTC News 15/3/2023; Công an tỉnh Tây Ninh 13/8/2026. Nhân vật là giả định.</small>"
 ]
 ],
-"mod": "2026-12-12"
+"mod": "2026-12-14"
 },
 {
 "slug": "viet-nam-vuot-thai-lan-gdp",
@@ -47227,6 +47329,7 @@
 ]
 ],
 "rel": [
+"gdp-2026-viet-nam-du-bao-9-phan-tram",
 "bay-thu-nhap-trung-binh-la-gi",
 "luong-thuc-te-la-gi",
 "dan-so-vang-la-gi",
@@ -47445,6 +47548,12 @@
 "Nhóm cuối có ba con đường như anh Cường cân nhắc: học thêm một nghề có chứng chỉ; đi làm nước ngoài nhưng tính đủ tiền nhà, xa gia đình, rủi ro hợp đồng; và để dành đều, cân nhắc kỹ trước khi vay mượn chỉ vì đọc tin vui."
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/gdp-2026-viet-nam-du-bao-9-phan-tram.html\">GDP 2026 Việt Nam: ADB dự báo 9%, lương thực tế cả nước +4,4%</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -47478,7 +47587,7 @@
 "<small>Nguồn: Cục Thống kê (GDP 2025, quý 3/2026, thu nhập lao động, xuất khẩu FDI); Ngân hàng Thế giới (cập nhật 11/2026); IMF WEO 10/2026; Tuổi Trẻ 28/4/2026; Báo Chính phủ 8/1/2026; The Nation 16/11/2026, 15/7/2026, 1/7/2025, 23/1/2026; Cổng TTĐT Hà Tĩnh 11/11/2025; VCCI 21/1/2026. Nhân vật là giả định; các phép chia em tự tính.</small>"
 ]
 ],
-"mod": "2026-11-30"
+"mod": "2026-12-14"
 },
 {
 "slug": "bong-bong-bat-dong-san-nhat-ban",
@@ -55673,6 +55782,7 @@
 ]
 ],
 "rel": [
+"dau-gia-3790-can-ho-thu-thiem-18313-ty",
 "tinh-tien-tra-gop-vay-mua-nha",
 "87-phan-tram-tai-san-nam-o-nha-dat",
 "het-uu-dai-lai-suat-vay-mua-nha",
@@ -55881,6 +55991,12 @@
 "Nguồn cung mới là số căn mới đưa ra chào bán trong quý: quý III/2026 khoảng 6.200 căn, ít hơn cùng kỳ 40%. Giống nhau: căn bán lại giảm trước, số căn bán được sụt mạnh. Số 2013 theo CBRE qua Báo Đầu tư 10/4/2013, số 2026 theo CBRE quý III/2026."
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/dau-gia-3790-can-ho-thu-thiem-18313-ty.html\">Đấu giá 3.790 căn hộ Thủ Thiêm 18.313 tỷ: người mua nhà được gì?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp khi đọc tin chung cư Hà Nội giảm giá"
 ],
@@ -55915,7 +56031,8 @@
 "<small>Nguồn: CafeF 31/10/2026 (dẫn Hà Nội Mới; Batdongsan.com.vn, CBRE); Thời báo Tài chính Việt Nam 16/10/2026 (CBRE, Savills); Người Quan Sát 13/10/2026 (Avison Young); 24hMoney 28/10/2026; Cục Thống kê 3/10/2026; Doanh nhân – Pháp luật Việt Nam 8/8/2026; CafeF 31/8/2026; Báo Đầu tư 10/4/2013; VietTimes 10/10/2024. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
 ]
 ],
-"date": "2026-12-12"
+"date": "2026-12-12",
+"mod": "2026-12-14"
 },
 {
 "slug": "chi-phi-di-xuat-khau-lao-dong-nhat-ban-2026",
@@ -57262,6 +57379,7 @@
 ]
 ],
 "rel": [
+"gia-vo-trau-ai-duoc-loi",
 "gia-ca-phe-giam-2026-xuat-khau-11-thang",
 "gia-heo-hoi-va-gia-thit-heo-cho",
 "vang-nha-giam-sao-chi-tieu-van-tang",
@@ -57502,6 +57620,7 @@
 [
 "ul",
 [
+"<a href=\"/f0/gia-vo-trau-ai-duoc-loi.html\">Giá vỏ trấu: từng 40 đồng, năm 2025 hơn 1.000 đồng/kg, ai lợi?</a>",
 "<a href=\"/f0/gia-ca-phe-giam-2026-xuat-khau-11-thang.html\">Giá cà phê giảm 2026: xuất nhiều hơn 18,3%, tiền về ít hơn 5,4%</a>"
 ]
 ],
@@ -57544,7 +57663,7 @@
 "<small>Nguồn: Báo Tin tức – TTXVN 2/12/2026; Thời báo Tài chính Việt Nam 4/12/2026 (và 3/12/2026, 6/12/2025, 10/12/2025); Nhân Dân 15/11/2026; Báo Chính phủ 29/2/2016 (TT 04/2016/TT-BTC); VTV 1/12/2026; Báo Văn hóa; Dân trí 11/9/2026; Trung tâm WTO – VCCI 19/12/2025. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
 ]
 ],
-"mod": "2026-12-13"
+"mod": "2026-12-14"
 },
 {
 "slug": "kieu-hoi-tp-hcm-2026-phi-chuyen-tien-tu-my",
@@ -58233,6 +58352,7 @@
 ]
 ],
 "rel": [
+"ngan-hang-dong-tai-khoan-khong-giao-dich-3-nam",
 "lai-suat-thuc-la-gi",
 "lai-suat-tiet-kiem-qua-dinh-gui-ky-han-nao",
 "tich-san-co-phieu-hay-gui-tiet-kiem",
@@ -58450,6 +58570,12 @@
 "Cô Nhàn cần khoản này cho đám cưới con vào tháng 9/2027; cách cô chọn là việc riêng nhà cô. Với nhà anh chị, hai câu hỏi đi trước: ngày nào cần tiền, và lãi thật đang dương hay âm."
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/ngan-hang-dong-tai-khoan-khong-giao-dich-3-nam.html\">Ngân hàng đóng tài khoản không giao dịch 3 năm: cái nào bị đóng?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp khi sổ tiết kiệm đáo hạn"
 ],
@@ -58488,7 +58614,8 @@
 "<small>Nguồn: Báo Nghệ An 2/12/2026; Dân trí 5/12/2026; Báo Lâm Đồng 13/11/2026; Cục Thống kê CPI 11/2026 qua VietnamPlus 3/12/2026; Nhân Dân 3/11/2026; Tin nhanh Chứng khoán 4/12/2026; Thời báo Tài chính Việt Nam 4/12/2026; Báo Lào Cai 4/12/2026; Thị trường Tài chính Tiền tệ 1/12/2022; VnEconomy 12/12/2023; Tuổi Trẻ 29/12/2022; SGGP 29/12/2023. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
 ]
 ],
-"date": "2026-12-12"
+"date": "2026-12-12",
+"mod": "2026-12-14"
 },
 {
 "slug": "gia-dat-nen-2026-giu-dat-hay-ban",
@@ -61205,5 +61332,2203 @@
 ]
 ],
 "date": "2026-12-13"
+},
+{
+"slug": "fed-tang-lai-suat-thang-12-2026-ty-gia-usd-mua-do",
+"kw": "Fed tăng lãi suất tháng 12/2026",
+"grp": 7,
+"title": "Fed tăng lãi suất tháng 12/2026: sao giá đô lại giảm 50 đồng?",
+"desc": "Fed tăng 0,25 điểm ngày 9/12/2026, nhưng sáng 10/12 giá bán USD Vietcombank giảm 50 đồng. Mua 9.000 USD ở nơi không được phép thu đổi: phạt 10–20 triệu.",
+"faq": [
+[
+"Fed tăng lãi suất tháng 12/2026 bao nhiêu?",
+"Fed tăng 0,25 điểm phần trăm ngày 9/12/2026, lên vùng 4–4,25%, lần thứ hai trong năm sau đợt tháng 9 (VnExpress 10/12/2026). FOMC dự báo ít nhất 2 đợt tăng nữa trong năm 2027 (VietnamPlus 10/12/2026)."
+],
+[
+"Tỷ giá USD ngày 10/12/2026 bao nhiêu?",
+"Sáng 10/12/2026: tỷ giá trung tâm 25.692 đồng/USD, Vietcombank mua 25.740, bán 26.150 (cùng giảm 50 đồng), tự do khoảng 26.200–26.250 (Thời báo Tài chính Việt Nam 10/12/2026)."
+],
+[
+"Mua đô ở tiệm vàng bị phạt bao nhiêu?",
+"Theo Nghị định 340/2025/NĐ-CP (hiệu lực 9/2/2026): dưới 1.000 USD cảnh cáo; 1.000 đến dưới 10.000 USD phạt 10–20 triệu đồng; 10.000 đến dưới 100.000 USD phạt 20–30 triệu (Báo Văn hóa 29/12/2025). Ngoại tệ có thể bị tịch thu (VnEconomy 12/1/2026)."
+]
+],
+"rel": [
+"fed-tang-giam-lai-suat-tac-dong",
+"ty-gia-trung-tam-la-gi",
+"ty-gia-tang-anh-huong-co-phieu",
+"chi-so-dxy-la-gi",
+"kieu-hoi-tp-hcm-2026-phi-chuyen-tien-tu-my",
+"tich-san-cho-con"
+],
+"body": [
+[
+"p",
+"Sáng 10/12/2026, Fed vừa tăng lãi suất 0,25 điểm phần trăm, nhưng giá bán USD ở Vietcombank lại <b>giảm 50 đồng</b>, còn 26.150 đồng. Chú Bảy (chuyện giả định), chủ tiệm sửa xe ở Cần Thơ, lại định mang <b>236,25 triệu</b> ra tiệm vàng đầu chợ mua một lần 9.000 USD gửi con gái Vy học ở Mỹ."
+],
+[
+"p",
+"Đọc xong, anh chị biết: vì sao Mỹ tăng lãi mà giá đô ở Việt Nam lại giảm; mua đô ở tiệm vàng không có biển thu đổi bị phạt bao nhiêu theo Nghị định 340/2025; và một phép thử 5 phút cho nhà có khoản chi bằng đô, như tiền chuyển cho con du học."
+],
+[
+"h2",
+"Fed tăng lãi suất tháng 12/2026 bao nhiêu?"
+],
+[
+"p",
+"Fed tăng <b>0,25 điểm phần trăm</b> ngày 9/12/2026 (giờ Mỹ), lên vùng 4–4,25%, lần thứ hai trong năm, sau đợt tháng 9 (VnExpress 10/12/2026). Fed là ngân hàng trung ương Mỹ; 1 điểm phần trăm bằng 100 điểm cơ bản, nên lần này là 25 điểm cơ bản."
+],
+[
+"ul",
+[
+"<b>Vì sao tăng:</b> thước đo lạm phát (tốc độ tăng giá cả) mà Fed ưu tiên theo dõi, báo không nêu tên, lên 3,84% tháng 10, cao nhất 3 năm, trong khi mục tiêu là 2% (VietnamPlus 10/12/2026).",
+"<b>Chưa xong:</b> FOMC, ủy ban của Fed quyết lãi suất, dự báo ít nhất 2 đợt tăng nữa trong năm 2027 (VietnamPlus 10/12/2026).",
+"<b>Bối cảnh:</b> tháng 9/2026 là đợt tăng đầu tiên trong 3 năm. Fed tác động chứng khoán ra sao, xem <a href=\"/f0/fed-tang-giam-lai-suat-tac-dong.html\">Fed tăng, giảm lãi suất ảnh hưởng gì</a>."
+]
+],
+[
+"h2",
+"Fed tăng lãi suất, sao tỷ giá USD lại giảm?"
+],
+[
+"p",
+"Em hiểu là vì tin đã được tính trước: từ cuối tháng 10, thị trường đã tính trước một đợt tăng 0,25 điểm vào tháng 12 (Báo Pháp luật Việt Nam 29/10/2026). Giá đô ở ngân hàng lẫn giá tự do (mua bán ngoài ngân hàng) đã cùng giảm từ trước giờ Fed công bố (Dân trí 9/12/2026)."
+],
+[
+"table",
+[
+[
+"Giá USD (đồng)",
+"9/12/2026<br>(Dân trí)",
+"Sáng 10/12/2026<br>(Thời báo Tài chính)"
+],
+[
+"Tỷ giá trung tâm",
+"25.694",
+"25.692"
+],
+[
+"Vietcombank bán ra",
+"26.200",
+"26.150"
+],
+[
+"Tự do bán ra",
+"khoảng 26.360",
+"khoảng 26.200–<br>26.250"
+],
+[
+"Trần ngân hàng<br>được bán (+5%)",
+"26.979",
+"báo không nêu"
+]
+]
+],
+[
+"p",
+"Tỷ giá trung tâm là mức Ngân hàng Nhà nước công bố mỗi sáng; biên độ ±5% nghĩa là ngân hàng bán không cao hơn mức ấy quá 5% (xem <a href=\"/f0/ty-gia-trung-tam-la-gi.html\">tỷ giá trung tâm là gì</a>). Hai cột là hai báo, hai thời điểm: đọc từng cột, đừng cộng trừ chéo; mức giảm 50 đồng là số Thời báo Tài chính Việt Nam nêu."
+],
+[
+"h2",
+"Mua đô ở tiệm vàng bị phạt bao nhiêu?"
+],
+[
+"p",
+"Với 9.000 USD như chú Bảy định mua: <b>10–20 triệu đồng</b>, nếu tiệm không được phép thu đổi ngoại tệ (Nghị định 340/2025/NĐ-CP, hiệu lực 9/2/2026, theo Báo Văn hóa 29/12/2025). Người vi phạm còn có thể bị tịch thu ngoại tệ (VnEconomy 12/1/2026)."
+],
+[
+"table",
+[
+[
+"Mua bán ngoại tệ<br>ở nơi không được phép",
+"Mức xử phạt"
+],
+[
+"Dưới 1.000 USD",
+"Cảnh cáo"
+],
+[
+"1.000 đến dưới<br>10.000 USD",
+"Phạt 10–20 triệu đồng"
+],
+[
+"10.000 đến dưới<br>100.000 USD",
+"Phạt 20–30 triệu đồng"
+]
+]
+],
+[
+"p",
+"Người mua cũng chịu phạt: một vụ ở Đà Nẵng năm 2025, nơi bán bị phạt 30 triệu, người mua 15 triệu, hơn 2 tỷ đồng bị tịch thu, xử theo Nghị định 88/2019 khi ấy (Nhà Đầu tư 21/10/2025). Chi phí gửi tiền từ Mỹ về, xem <a href=\"/f0/kieu-hoi-tp-hcm-2026-phi-chuyen-tien-tu-my.html\">kiều hối TP.HCM 2026</a>."
+],
+[
+"h2",
+"Chuyển tiền du học Mỹ: đổi đô ở đâu, tốn bao nhiêu?"
+],
+[
+"p",
+"Ở ngân hàng, kèm hộ chiếu, thị thực của con và thông báo của cơ sở đào tạo (Thông tư 20/2022/TT-NHNN, theo Thị trường Tài chính Tiền tệ 30/8/2023). Em giả định Vy có học bổng bán phần, nhà gửi <b>1.500 USD</b> mỗi tháng, còn khoảng 30 tháng học."
+],
+[
+"table",
+[
+[
+"Giả định, sáng 10/12",
+"Em tính"
+],
+[
+"1.500 USD/tháng<br>× 26.150 (Vietcombank)",
+"39.225.000 đồng"
+],
+[
+"9.000 USD × 26.150<br>(Vietcombank bán)",
+"235.350.000 đồng"
+],
+[
+"9.000 USD × 26.250<br>(tự do, mức trên)",
+"236.250.000 đồng"
+],
+[
+"Chênh 9.000 USD<br>giá tự do 26.200–<br>26.250 so ngân hàng",
+"450.000–<br>900.000 đồng"
+],
+[
+"Giả định đô +100 đồng<br>(để so, không<br>phải dự báo)",
+"+150.000 đồng/tháng"
+]
+]
+],
+[
+"p",
+"Cùng sáng ấy, 9.000 USD theo giá tự do đắt hơn ngân hàng khoảng 450–900 nghìn đồng, tùy mức 26.200 hay 26.250. Còn tin Fed tăng lãi không tự động làm giá đô ngày mai cao hơn hôm nay; em không đoán tỷ giá."
+],
+[
+"h2",
+"Lần trước, năm 2022, Fed tăng mạnh thì giá đô ra sao?"
+],
+[
+"p",
+"Giá bán USD ở Vietcombank lên 24.874 đồng ngày 7/11/2022, <b>tăng 8,5%</b> so với 1/1/2022, giá các ngân hàng chạm trần (Nhà Đầu tư 7/11/2022). Năm ấy Fed tăng 7 lần liên tiếp, lên 4,25–4,5% (Nhà Đầu tư 15/12/2022)."
+],
+[
+"table",
+[
+[
+"Điểm so",
+"Năm 2022",
+"Tháng<br>12/2026"
+],
+[
+"Số lần<br>Fed tăng",
+"7 lần<br>liên tiếp",
+"2 lần<br>trong năm"
+],
+[
+"Chỉ số DXY",
+"110,79<br>(7/11)",
+"104,58<br>(sáng 10/12)"
+],
+[
+"Giá bán<br>ngân hàng",
+"Chạm trần",
+"Cách trần<br>779 đồng<br>(9/12)"
+]
+]
+],
+[
+"p",
+"DXY là chỉ số đo sức mạnh đồng đô so với 6 đồng tiền lớn; em hiểu là DXY cao thì giá đô trong nước dễ chịu sức ép (<a href=\"/f0/chi-so-dxy-la-gi.html\">chỉ số DXY là gì</a>). Giả định để so, không phải dự báo: mức tăng 8,5% như 2022 rơi vào khoản 39.225.000 đồng/tháng thì nhà chú Bảy thêm khoảng <b>3,33 triệu</b>/tháng."
+],
+[
+"h2",
+"Bẫy hay gặp khi đổi đô cho con du học"
+],
+[
+"ul",
+[
+"<b>Thấy tin Fed tăng là nghĩ đô mai tăng.</b> Giá đô đã giảm từ trước giờ Fed công bố (Dân trí 9/12), sáng 10/12 giá bán ở Vietcombank lùi tiếp 50 đồng.",
+"<b>Không kiểm nơi đổi.</b> Hỏi nơi đó có phải đại lý thu đổi ngoại tệ được phép không; mua 9.000 USD ở nơi không được phép có thể bị phạt 10–20 triệu và tịch thu.",
+"<b>Ghép số hai báo, hai ngày.</b> 26.200 là giá Vietcombank ngày 9/12 (Dân trí), 26.250 là giá tự do sáng 10/12; hai thứ khác nhau."
+]
+],
+[
+"h2",
+"Phép thử 5 phút cho nhà có khoản chi bằng đô"
+],
+[
+"ol",
+[
+"Cộng số đô phải gửi trong 6 tháng tới. Nhà chú Bảy: 9.000 USD, em tính khoảng 235,35 triệu theo giá Vietcombank bán sáng 10/12.",
+"Xem đã để riêng bao nhiêu tiền đồng làm quỹ phòng khi giá đô tăng.",
+"A: từ 10% khoản 6 tháng trở lên (nhà chú Bảy là khoảng 23,5 triệu). B: có, nhưng dưới 10%. C: chưa có gì, hoặc đang định mua ở nơi không có biển thu đổi ngoại tệ.",
+"Ghi hạn đóng học phí từng kỳ và chuẩn bị sẵn giấy tờ ngân hàng cần.",
+"Theo dõi tỷ giá trung tâm, giá bán đô ngân hàng mỗi sáng và cuộc họp kế tiếp của Fed. Mốc 10% em tự đặt để soi, không phải lời khuyên chung."
+]
+],
+[
+"h2",
+"Mua dồn một lần hay chia từng tháng?"
+],
+[
+"p",
+"Cả hai đường đều làm được ở nơi đúng luật, và mỗi đường có rủi ro riêng; chọn đường nào là việc riêng nhà chú Bảy. Em đặt cạnh nhau, giả định để so, không phải dự báo:"
+],
+[
+"table",
+[
+[
+"Cách mua",
+"Được gì",
+"Rủi ro"
+],
+[
+"Mua dồn 9.000 USD<br>một lần",
+"Chốt giá một lần,<br>khỏi đổi hàng tháng",
+"Nếu đô giảm, phần<br>mua sớm đắt hơn;<br>rút sổ sớm"
+],
+[
+"Chia 1.500 USD<br>mỗi tháng",
+"Mua ở nhiều mức giá,<br>lúc cao bù lúc thấp",
+"Nếu đô tăng mạnh<br>như 2022, mỗi tháng<br>tốn thêm"
+]
+]
+],
+[
+"p",
+"Muốn tính khoản chi bằng đô của nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: VnExpress 10/12/2026; VietnamPlus 10/12/2026 và 18/9/2026; Báo Pháp luật Việt Nam 29/10/2026; Thời báo Tài chính Việt Nam 10/12/2026; Dân trí 9/12/2026; Báo Văn hóa 29/12/2025; VnEconomy 12/1/2026; Nhà Đầu tư 21/10/2025, 7/11/2022, 15/12/2022; Thị trường Tài chính Tiền tệ 30/8/2023. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-14"
+},
+{
+"slug": "nvidia-giam-co-phieu-ai-ban-thao-dau-tu-theo-hoi-nhom",
+"kw": "Nvidia giảm",
+"grp": 7,
+"title": "Nvidia giảm, mất 964 tỷ USD từ khi CEO trở lại: rút sổ còn gì?",
+"desc": "Nvidia giảm: riêng phiên 10/12/2026 −5,5%; tính từ khi CEO trở lại mất 964 tỷ USD vốn hóa. Giả định rút 120 triệu mua ở đỉnh 6/10: em tính còn ≈63 triệu.",
+"faq": [
+[
+"Vì sao cổ phiếu Nvidia giảm mạnh tháng 12/2026?",
+"Theo MarketWatch (qua VnEconomy 11/12/2026), việc CEO trở lại chưa khép được các vấn đề quản trị, pháp lý, và làn sóng xây hạ tầng AI chịu sức ép nguồn vốn. Phiên 10/12/2026 Nvidia giảm 5,5%, mất 964 tỷ USD vốn hóa kể từ khi CEO trở lại."
+],
+[
+"Bong bóng dotcom Nasdaq giảm bao nhiêu?",
+"Nasdaq từ đỉnh 5.048,62 điểm (10/3/2000) về 1.114,11 điểm (10/2002), mất gần 78%, và tới 23/4/2015 mới vượt đỉnh cũ, hơn 15 năm (AFP, theo Phys.org 24/4/2015)."
+],
+[
+"Mua cổ phiếu Mỹ qua người quen trong nhóm có bị phạt không?",
+"Cá nhân chỉ được đầu tư gián tiếp ra nước ngoài qua chương trình thưởng cổ phiếu (Nghị định 135/2015). Đổi tiền qua người quen là mua bán ngoại tệ giữa cá nhân, ở nơi không được phép thu đổi: 1.000 đến dưới 10.000 USD phạt 10–20 triệu đồng theo Nghị định 340/2025 (Báo Văn hóa 29/12/2025)."
+]
+],
+"rel": [
+"bong-bong-tai-san-la-gi",
+"hieu-ung-bay-dan-la-gi",
+"xuat-khau-dien-tu-2026-bong-bong-ai",
+"chung-khoan-my-giam-vn-index-co-giam-theo",
+"cach-phan-bo-ty-trong-co-phieu",
+"tam-ly-fomo-va-hoang-loan"
+],
+"body": [
+[
+"p",
+"Phiên 10/12/2026, Dow Jones mất <b>1.587 điểm</b> khi cổ phiếu AI bị bán tháo (nhiều người cùng bán gấp). Khoa (chuyện giả định), kỹ sư 41 tuổi, rút 120 triệu trong sổ chung 200 triệu, mua Nvidia theo một nhóm chat đúng ngày đỉnh 6/10; em tính còn khoảng <b>63 triệu</b>."
+],
+[
+"p",
+"Đọc xong, anh chị biết: Nvidia giảm bao nhiêu và vì sao một phiên tăng 31% vẫn bị xóa gần sạch; lần trước, thời bong bóng dotcom, Nasdaq mất bao lâu mới vượt đỉnh cũ; và ba câu cần hỏi trước khi bỏ tiền theo hội nhóm."
+],
+[
+"h2",
+"Nvidia giảm bao nhiêu trong phiên 10/12/2026?"
+],
+[
+"p",
+"Nvidia giảm <b>5,5%</b> trong phiên và đã mất 964 tỷ USD vốn hóa kể từ khi CEO (tổng giám đốc) trở lại (VnEconomy 11/12/2026, dẫn MarketWatch). Vốn hóa là giá cả công ty trên sàn, bằng giá cổ phiếu nhân số cổ phiếu."
+],
+[
+"table",
+[
+[
+"Phiên 10/12/2026",
+"Mức giảm"
+],
+[
+"Dow Jones<br>(30 công ty lớn Mỹ)",
+"−1.587 điểm (−3,13%),<br>còn 49.149 điểm"
+],
+[
+"S&P 500<br>(500 công ty lớn Mỹ)",
+"−2,91%"
+],
+[
+"Nasdaq",
+"−3,03%,<br>còn 23.334 điểm"
+],
+[
+"Nvidia",
+"−5,5%"
+]
+]
+],
+[
+"p",
+"Cùng phiên, một công ty hạ tầng AI tạm dừng xây trung tâm dữ liệu (tòa nhà đặt máy chủ chạy AI) vì nguồn vốn; CPI (chỉ số giá tiêu dùng) tháng 11 của Mỹ tăng 3,7% so cùng kỳ, và Fed vừa tăng lãi suất thêm 0,25 điểm phần trăm (Doanh nhân Việt Nam 11/12/2026, dẫn CNBC)."
+],
+[
+"h2",
+"Vì sao Nvidia tăng 31% một phiên rồi lại mất hết?"
+],
+[
+"p",
+"Theo MarketWatch (qua VnEconomy 11/12/2026), CEO trở lại chưa khép được các vấn đề quản trị, pháp lý mà báo cáo quý ngày 9/12 đã nêu, và hạ tầng AI chịu sức ép vốn. Giá 10/12 chỉ cao hơn 20/11 <b>0,03%</b>; em hiểu là 964 tỷ USD đo từ mức cao sau cú tăng 31%, hai mốc so khác nhau."
+],
+[
+"table",
+[
+[
+"Mốc (năm 2026)",
+"Chuyện gì xảy ra"
+],
+[
+"6/10",
+"Đỉnh vốn hóa;<br>đóng cửa 239,24 USD"
+],
+[
+"12/11 (giờ Mỹ)",
+"CEO từ chức;<br>vốn hóa xuống dưới<br>4.000 tỷ USD"
+],
+[
+"20/11",
+"Giảm 14% một phiên;<br>đóng cửa 125,53 USD"
+],
+[
+"23/11 (giờ Mỹ)",
+"CEO trở lại sau<br>11 ngày; có phiên<br>tăng 31%"
+],
+[
+"10/12",
+"−5,5%; đóng cửa<br>125,57 USD; mất 964<br>tỷ USD vốn hóa từ<br>khi CEO trở lại"
+]
+]
+],
+[
+"h2",
+"Từ đỉnh 6/10, Nvidia mất bao nhiêu?"
+],
+[
+"p",
+"Gần một nửa giá, và khoảng <b>2,75 nghìn tỷ USD</b> vốn hóa tính tới 10/12 (VnEconomy 11/12/2026). Các nguồn đo ở các kỳ khác nhau, em đặt cạnh nhau; đừng cộng trừ hay ghép thành một phép so."
+],
+[
+"table",
+[
+[
+"Nguồn",
+"Kỳ đo",
+"Mức mất"
+],
+[
+"24HMoney<br>21/11/2026",
+"7 tuần tới 20/11",
+"46% thị giá"
+],
+[
+"Em tính<br>(Yahoo Finance)",
+"Đóng cửa 6/10<br>→ 20/11",
+"≈47,5%"
+],
+[
+"VnEconomy<br>11/12/2026",
+"Đỉnh 6/10 → 10/12",
+"2,75 nghìn tỷ USD<br>vốn hóa"
+]
+]
+],
+[
+"h2",
+"Bong bóng dotcom là gì, Nasdaq mất bao lâu để hồi?"
+],
+[
+"p",
+"Hơn <b>15 năm</b>. Bong bóng dotcom là thời cổ phiếu internet tăng nóng quanh năm 2000: Nasdaq, chỉ số tập trung cổ phiếu công nghệ Mỹ, đỉnh 5.048,62 điểm ngày 10/3/2000, về 1.114,11 tháng 10/2002 (mất gần 78%), tới 23/4/2015 mới vượt đỉnh (AFP, theo Phys.org 24/4/2015)."
+],
+[
+"table",
+[
+[
+"Điểm so",
+"Dotcom 2000",
+"AI tháng 12/2026"
+],
+[
+"Công nghệ mới",
+"Internet",
+"AI"
+],
+[
+"Lãi suất Fed",
+"Lãi mục tiêu<br>lên 6,5% (5/2000)",
+"Vừa tăng<br>0,25 điểm"
+],
+[
+"Giá năng lượng",
+"Rẻ",
+"Vẫn cao"
+],
+[
+"Dòng tiền vào<br>cổ phiếu Mỹ",
+"Ổn định hơn",
+"Dễ biến động hơn"
+],
+[
+"Đồng USD sau khi<br>cổ phiếu công nghệ<br>đảo chiều",
+"Giữ ổn định<br>khoảng 18 tháng",
+"Cao nhất 20 tháng<br>(10/12); chưa rõ"
+]
+]
+],
+[
+"p",
+"Lãi mục tiêu là mức Fed nhắm cho tiền vay qua đêm giữa các ngân hàng; ba dòng cuối theo một nhận định trên Tin nhanh Chứng khoán 11/12/2026. Một cổ phiếu không phải cả chỉ số; bảng để so, không phải dự báo. Xem thêm <a href=\"/f0/bong-bong-tai-san-la-gi.html\">bong bóng tài sản là gì</a>."
+],
+[
+"h2",
+"Rút sổ mua theo nhóm: 120 triệu của Khoa còn bao nhiêu?"
+],
+[
+"p",
+"Giả định Khoa mua đúng giá đóng cửa 6/10, ngày đỉnh vốn hóa; lương anh 18 triệu/tháng, sổ chung hai vợ chồng 200 triệu. Em tính 120 triệu còn khoảng <b>63 triệu</b>, mất khoảng 57 triệu, chưa tính tỷ giá và phí."
+],
+[
+"table",
+[
+[
+"Giả định nhà Khoa",
+"Em tính"
+],
+[
+"Giá 10/12 ÷ giá 6/10<br>125,57 ÷ 239,24",
+"≈0,525<br>(mất gần một nửa)"
+],
+[
+"120 triệu × 0,525",
+"≈63 triệu"
+],
+[
+"Khoản mất tạm tính",
+"≈57 triệu, ≈3,2<br>tháng lương 18 triệu"
+],
+[
+"Phần rút so với<br>sổ chung 200 triệu",
+"60%"
+],
+[
+"Sổ còn 80 triệu",
+"≈4,4 tháng lương"
+],
+[
+"Gửi lại 5 triệu/tháng",
+"≈11,4 tháng mới bù<br>57 triệu"
+]
+]
+],
+[
+"p",
+"Ảnh lãi nào cũng chỉ chụp quãng giá đã đi, không chụp được quãng phía trước; mua khi tin tốt đã lan rộng thì dễ mua gần đỉnh. Vì sao đám đông hay mua đỉnh, xem <a href=\"/f0/hieu-ung-bay-dan-la-gi.html\">hiệu ứng bầy đàn</a>."
+],
+[
+"h2",
+"Đầu tư cổ phiếu Mỹ qua người quen trong nhóm có hợp pháp không?"
+],
+[
+"p",
+"Cá nhân chỉ được đầu tư gián tiếp ra nước ngoài qua chương trình thưởng cổ phiếu (Nghị định 135/2015, Báo Pháp luật 1/1/2016). Ủy ban Chứng khoán từng cảnh báo sàn quốc tế, ứng dụng chưa cấp phép nằm ngoài giám sát của Ủy ban, dễ thiệt khi tranh chấp (VnEconomy 21/11/2021)."
+],
+[
+"ul",
+[
+"<b>Đổi tiền qua người quen</b> là mua bán ngoại tệ giữa cá nhân, ở nơi không được phép thu đổi: từ 1.000 đến dưới 10.000 USD phạt 10–20 triệu đồng (Nghị định 340/2025/NĐ-CP).",
+"120 triệu đồng em tính khoảng 4.600 USD theo giá bán USD 26.150 đồng sáng 10/12/2026, nằm trong khung ấy.",
+"<b>Đổi hết ra đô</b> là đặt khoản tiền lên hai cái cân: giá cổ phiếu và giá đồng đô. Nhận định trên Tin nhanh Chứng khoán 11/12/2026: nếu cơn sốt AI suy yếu, USD có thể giảm nhanh hơn thời dotcom."
+]
+],
+[
+"h2",
+"Bẫy hay gặp khi mua cổ phiếu AI theo hội nhóm"
+],
+[
+"ul",
+[
+"<b>Quyết theo ảnh lãi của người khác.</b> Ảnh chỉ cho thấy quãng đã qua; ví dụ giả định Khoa vào đúng ngày đỉnh vốn hóa 6/10/2026.",
+"<b>Nghĩ một phiên +31% là gỡ.</b> Tới 10/12, giá đóng cửa gần như bằng ngày 20/11, cú tăng bị xóa gần sạch.",
+"<b>“Đằng nào cũng lên lại”.</b> Thời dotcom, Nasdaq mất hơn 15 năm mới vượt đỉnh cũ; quá khứ không bảo đảm tương lai, mỗi giai đoạn mỗi khác."
+]
+],
+[
+"h2",
+"Phép thử 5 phút: tiền nhà mình đặt bao nhiêu vào một câu chuyện nóng?"
+],
+[
+"ol",
+[
+"Cộng hết tiền để dành của cả nhà.",
+"Tính phần đang nằm trong một câu chuyện nóng: một cổ phiếu, một chủ đề cả nhóm đang bàn. Nhà Khoa: 60%.",
+"A: dưới 10%. B: từ 10 đến 30%. C: trên 30%, hoặc có tiền vay.",
+"Hỏi rõ kênh đang nạp tiền có được pháp luật Việt Nam thừa nhận không.",
+"Tự hỏi: nếu khoản này mất một nửa, nhà mình có sao không? Mốc A/B/C em tự đặt để soi, không phải lời khuyên chung."
+]
+],
+[
+"h2",
+"Giữ hay bán: mỗi đường rủi ro gì?"
+],
+[
+"p",
+"Câu đó em không trả lời, vì không ai biết giá ngày mai; giữ hay bán là việc riêng nhà Khoa. Giữ thì tiền vẫn chịu giá cổ phiếu lẫn giá đô, qua kênh em hiểu là nằm ngoài hình thức Nghị định 135 cho phép; bán thì khoản mất tạm tính 57 triệu thành mất thật, giá hồi thì lỡ phần hồi."
+],
+[
+"ul",
+[
+"Ba điều em theo dõi: lạm phát Mỹ và lãi suất Fed; đồng USD sau nhận định ngày 11/12; xuất khẩu máy tính, điện tử, linh kiện của Việt Nam, 11 tháng 2026 vượt 162 tỷ USD (CafeF 3/12/2026).",
+"Em chưa thấy nguồn nào nói cú bán tháo đã chạm tới nhóm hàng này; đọc thêm <a href=\"/f0/xuat-khau-dien-tu-2026-bong-bong-ai.html\">xuất khẩu điện tử 2026 và AI</a>."
+]
+],
+[
+"p",
+"Muốn tính tỷ trọng tiền để dành của nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Doanh nhân Việt Nam 11/12/2026 (dẫn CNBC); VnEconomy 11/12/2026 (dẫn MarketWatch), 21/11/2021, 12/1/2026; EE Times Japan 24/11/2026; Bloomberg Businessweek Việt Nam 12/11/2026; 24HMoney 21/11/2026; Tin nhanh Chứng khoán 11/12/2026; AFP theo Phys.org 24/4/2015; Fed 16/5/2000; Báo Pháp luật 1/1/2016; Báo Văn hóa 29/12/2025; Thời báo Tài chính Việt Nam 10/12/2026; CafeF 3/12/2026; giá đóng cửa Yahoo Finance. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-14"
+},
+{
+"slug": "dau-gia-3790-can-ho-thu-thiem-18313-ty",
+"kw": "đấu giá 3790 căn hộ Thủ Thiêm",
+"grp": 7,
+"title": "Đấu giá 3.790 căn hộ Thủ Thiêm 18.313 tỷ: người mua nhà được gì?",
+"desc": "Đấu giá 3.790 căn hộ Thủ Thiêm bỏ trống hơn 10 năm: trúng 18.313,84 tỷ, hơn khởi điểm 60 tỷ. Vì sao 232 triệu/m² đất không phải giá căn hộ?",
+"faq": [
+[
+"Đấu giá 3.790 căn hộ Thủ Thiêm trúng bao nhiêu tiền?",
+"18.313,84 tỷ đồng, sáng 11/12/2026, lần thứ năm sau 4 lần không thành. Giá khởi điểm 18.253,84 tỷ nên giá trúng hơn 60 tỷ, khoảng 0,33% (Nhà đầu tư 11/12/2026)."
+],
+[
+"Giá căn hộ Thủ Thiêm có phải 232 triệu/m²?",
+"Không. 232 triệu là tổng tiền trúng chia cho m² đất; giá chào bán căn hộ mới khu vực TP.HCM quý III/2026 khoảng 110 triệu/m² sàn (Knight Frank, Tiền Phong 12/10/2026). Báo chưa công bố giá bán từng căn."
+],
+[
+"Người dân có mua được căn hộ Thủ Thiêm trong phiên đấu giá không?",
+"Không mua thẳng được: doanh nghiệp tham gia phải có vốn chủ sở hữu tối thiểu khoảng 7.968,75 tỷ và đặt trước 3.650,76 tỷ (CafeF 11/11/2026). Người mua nhà phải chờ giá bán hoặc cho thuê từng căn."
+]
+],
+"rel": [
+"dau-gia-dat-tien-dat-truoc-bo-coc",
+"ty-le-tra-no-tren-thu-nhap-la-gi",
+"gia-chung-cu-ha-noi-cuoi-2026",
+"tinh-tien-tra-gop-vay-mua-nha",
+"thue-dat-bo-hoang-0-2-phan-tram"
+],
+"body": [
+[
+"p",
+"Tối thứ Bảy, anh Vỹ (chuyện giả định) – chạy xe giao hàng – gửi vợ là chị Quyên một ảnh chụp màn hình: 3.790 căn hộ Thủ Thiêm trúng đấu giá <b>18.313,84 tỷ</b>, quy đổi hơn <b>232 triệu đồng mỗi m² đất</b>. Anh nhắn: gấp đôi giá căn hộ mới, nhà mình thuê cả đời thôi."
+],
+[
+"p",
+"Đọc xong, anh chị biết: người thuê nhà được gì từ phiên này; vì sao 232 triệu/m² không phải giá căn hộ; và một phép thử 5 phút cho căn nhà mình đang nhắm."
+],
+[
+"table",
+[
+[
+"Phiên đấu giá 11/12/2026",
+"Con số"
+],
+[
+"Số căn hộ",
+"3.790 căn, 25 khối nhà"
+],
+[
+"Diện tích đất",
+"hơn 78.822 m²"
+],
+[
+"Giá khởi điểm",
+"18.253,84 tỷ"
+],
+[
+"Trả thêm",
+"60 tỷ (khoảng 0,33%)"
+],
+[
+"Giá trúng",
+"<b>18.313,84 tỷ</b>"
+],
+[
+"Đơn vị tham gia",
+"2"
+]
+]
+],
+[
+"h2",
+"Người mua nhà được gì từ phiên đấu giá Thủ Thiêm?"
+],
+[
+"p",
+"Trước mắt chưa có căn nào được rao bán. Phiên này bán cả khu cho một doanh nghiệp; người mua nhà phải chờ đơn vị trúng hoàn thiện rồi bán hoặc cho thuê từng căn, với giá hiện chưa ai công bố."
+],
+[
+"ul",
+[
+"Doanh nghiệp vào phiên phải có vốn chủ sở hữu – tức tiền của chính doanh nghiệp, không tính tiền vay – tối thiểu khoảng <b>7.968,75 tỷ</b>, và đặt trước 3.650,76 tỷ (CafeF 11/11/2026).",
+"Theo phương án dự kiến, ngoài tiền trúng còn cần gần 21.590 tỷ để xây dựng, hoàn thiện, khai thác (VietnamFinance 11/12/2026).",
+"Tổng vốn đầu tư dự kiến hơn 39.843 tỷ, em tính khoảng 2,2 lần giá trúng. Báo không tách bao nhiêu dành cho sửa chữa.",
+"Cái được: gần 4.000 căn bỏ trống có cơ hội có người ở, và nguồn cung khu này rõ hơn."
+]
+],
+[
+"h2",
+"Đấu giá 3.790 căn hộ Thủ Thiêm trúng bao nhiêu?"
+],
+[
+"p",
+"Trúng <b>18.313,84 tỷ đồng</b> sáng 11/12/2026, ở lần thứ năm sau 4 lần không thành (Nhà đầu tư, SGGP 11/12/2026). Giá khởi điểm – mức thấp nhất để bắt đầu trả giá – là 18.253,84 tỷ. Mỗi lần trả phải thêm ít nhất 30 tỷ (bước giá); giá trúng hơn khởi điểm đúng 2 bước, tức 60 tỷ."
+],
+[
+"table",
+[
+[
+"Lần đấu giá",
+"Giá khởi điểm"
+],
+[
+"2017 (không ai tham gia)",
+"8.800 tỷ"
+],
+[
+"2018",
+"9.100 tỷ"
+],
+[
+"2021 và 2023",
+"9.900 tỷ"
+],
+[
+"11/12/2026 (thành công)",
+"18.253,84 tỷ"
+]
+]
+],
+[
+"p",
+"Báo ghi giá trúng gấp 2,08 lần khởi điểm 2017. Em tính riêng khởi điểm phiên này đã gấp khoảng <b>2,07 lần</b>, nên phần \"gấp đôi\" chủ yếu đến từ khởi điểm được nâng, không phải từ tranh giá. Quyền sử dụng đất chiếm khoảng 62% khởi điểm (Báo Đấu thầu 4/11/2026)."
+],
+[
+"h2",
+"Vì sao căn hộ Thủ Thiêm bỏ trống hơn 10 năm?"
+],
+[
+"p",
+"Khu xây xong từ <b>2015</b>, nhưng phần lớn người dân diện đền bù đã nhận tiền và mua nhà nơi khác; bán nguyên khu thì giá quá lớn, khó có nhà đầu tư (VnExpress 17/5/2021)."
+],
+[
+"ul",
+[
+"Mùa Covid-19, khu này từng làm bệnh viện dã chiến (Tuổi Trẻ 24/9/2025); nhiều hạng mục đã xuống cấp (Tiền Phong 6/10/2026).",
+"Số căn này xây bằng tiền ngân sách. Tháng 8/2025 được chuyển sang nhà ở thương mại; bán xong, Nhà nước lấy lại số vốn đã bỏ ra.",
+"Các báo chưa nêu tên đơn vị trúng; em không đoán."
+]
+],
+[
+"h2",
+"232 triệu/m² có phải giá căn hộ Thủ Thiêm?"
+],
+[
+"p",
+"Không. <b>232 triệu</b> là tổng tiền trúng chia cho m² đất của cả khu – mảnh đất bên dưới các tòa nhà. Còn khoảng 110 triệu/m² là giá chào bán căn hộ mới khu vực TP.HCM trước sáp nhập quý III/2026, tính trên m² sàn – phần diện tích bên trong căn (Knight Frank, Tiền Phong 12/10/2026)."
+],
+[
+"table",
+[
+[
+"Con số",
+"Đo theo thước nào"
+],
+[
+"hơn 232 triệu/m²",
+"m² đất cả khu"
+],
+[
+"khoảng 110 triệu/m²",
+"m² sàn căn hộ mới"
+],
+[
+"khoảng 4,83 tỷ/căn",
+"chia đều, chưa phải<br>giá bán từng căn"
+],
+[
+"khoảng 21 m² đất/căn",
+"em tự tính"
+]
+]
+],
+[
+"p",
+"Trên đất ấy là 25 khối nhà chung cư nhiều tầng; em chia hơn 78.822 m² cho 3.790 căn thì mỗi căn chỉ ứng khoảng 21 m² đất. Hai thước khác nhau, đặt cạnh nhau là so nhầm – nhưng cũng chưa nói được căn ở đây rẻ hay đắt, vì báo chưa công bố diện tích sàn từng căn."
+],
+[
+"h2",
+"Đấu giá đất Thủ Thiêm năm 2021 kết thúc ra sao?"
+],
+[
+"p",
+"Kết quả bị hủy. Tháng 12/2021, 4 lô đất Thủ Thiêm khởi điểm gần 5.300 tỷ được trả tổng 37.346 tỷ, em tính gấp khoảng <b>7 lần</b>; các doanh nghiệp trúng không hoàn thành nghĩa vụ nộp tiền (dân gian gọi là bỏ cọc, tức chịu mất tiền đặt trước), thành phố hủy kết quả."
+],
+[
+"ul",
+[
+"27/11/2026, 4 lô được đấu lại: 3 lô không có người tham gia; 1 lô trúng 1.771,89 tỷ, năm 2021 lô này từng trúng 5.026 tỷ (Tiền Phong 27/11/2026, Báo Pháp luật 28/11/2026).",
+"Khác lần này: năm 2021 bán đất và trả gấp khoảng 7 lần; lần này bán đất kèm nhà, trả thêm khoảng 0,33%.",
+"Tiền đặt trước và chuyện bỏ cọc, em viết ở bài <a href=\"/f0/dau-gia-dat-tien-dat-truoc-bo-coc.html\">đấu giá đất: tiền đặt trước và bỏ cọc</a>."
+]
+],
+[
+"h2",
+"Nhà Quyên có mấy con đường?"
+],
+[
+"p",
+"Ba con đường, và đây là việc riêng nhà họ. Em giả định hai vợ chồng kiếm <b>23 triệu/tháng</b>, tức 276 triệu/năm; 4,83 tỷ chia ra là khoảng <b>17,5 năm</b> thu nhập – nhưng đó là số chia đều, chưa phải giá căn."
+],
+[
+"ol",
+[
+"<b>Chờ giá bán lại từng căn</b> rồi mới tính. Được: biết giá thật trước khi quyết. Rủi ro: chưa biết bao giờ có giá, và giá có thể vượt sức nhà mình.",
+"<b>Nhìn rộng ra căn đã hoàn thiện</b>, vừa túi tiền. Được: không phụ thuộc một dự án. Rủi ro: có thể xa chỗ làm hơn, hoặc phải vay nhiều hơn dự tính.",
+"<b>Tìm hiểu nhà ở xã hội</b> và điều kiện thu nhập. Được: em hiểu là giá thường thấp hơn nhà thương mại. Rủi ro: thủ tục, thời gian chờ và giới hạn chuyển nhượng."
+]
+],
+[
+"p",
+"Đường nào cũng cần vốn tự có. Để dành 7 triệu/tháng, sau 60 tháng nhà Quyên có 420 triệu; thêm 36 tháng nữa là 672 triệu – em tính, chưa tính lãi tiết kiệm."
+],
+[
+"h2",
+"Bẫy hay gặp khi đọc tin đấu giá căn hộ"
+],
+[
+"ul",
+[
+"<b>So m² đất với m² sàn.</b> 232 triệu/m² đất và 110 triệu/m² sàn là hai thước, không so được với nhau.",
+"<b>Coi giá chia đều là giá bán.</b> 4,83 tỷ/căn là phép chia của báo, chưa phải giá rao.",
+"<b>Coi ngày trúng là ngày xong việc.</b> Phiên chỉ hoàn tất khi tiền được nộp đủ theo hạn; năm 2021 kết quả từng bị hủy ở bước này."
+]
+],
+[
+"h2",
+"Phép thử 5 phút cho căn nhà mình nhắm"
+],
+[
+"ol",
+[
+"Ghi giá căn nhà anh chị đang nhắm (giá đã giao dịch thật, không phải giá rao).",
+"Cộng thu nhập cả năm của cả nhà.",
+"Lấy giá căn chia cho thu nhập năm.",
+"A: dưới 10 năm; B: từ 10 đến 15 năm; C: trên 15 năm. Đây là mốc em tự đặt để soi, không phải lời khuyên chung.",
+"Khi đơn vị trúng công bố giá từng căn ở Thủ Thiêm, đem giá ấy vào lại phép thử."
+]
+],
+[
+"p",
+"Muốn biết khoản trả mỗi tháng chiếm bao nhiêu thu nhập, xem <a href=\"/f0/ty-le-tra-no-tren-thu-nhap-la-gi.html\">tỷ lệ trả nợ trên thu nhập</a>. Muốn tính khoản vay vừa sức của nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Nhà đầu tư 11/12/2026 và 10/12/2021; SGGP, VietnamFinance, Markettimes 11/12/2026; Báo Đấu thầu 4/11/2026; CafeF 11/11/2026; Tiền Phong 6/10, 12/10, 27/11/2026; Báo Pháp luật 28/11/2026; Tuổi Trẻ 24/9/2025; VnExpress 17/5/2021. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-14"
+},
+{
+"slug": "bat-dong-san-trung-quoc-2026-vay-mua-can-ho-thu-hai",
+"kw": "bất động sản Trung Quốc 2026",
+"grp": 8,
+"title": "Bất động sản Trung Quốc 2026: 68/70 thành phố nhà cũ giảm giá",
+"desc": "Bất động sản Trung Quốc 2026: tháng 10, 68/70 thành phố có giá nhà cũ thấp hơn cùng kỳ. Vay 2,4 tỷ mua căn thứ hai ở Hà Nội: bù 17,7–24,7 triệu/tháng?",
+"faq": [
+[
+"Giá nhà Trung Quốc tháng 10/2026 thế nào?",
+"68/70 thành phố lớn có giá nhà cũ thấp hơn cùng kỳ, 63/70 với nhà mới (em đếm từ bảng NBS 16/11/2026). So tháng 9, nhà mới giảm 0,15%, nhà bán lại giảm 0,24% (BBW 16/11/2026)."
+],
+[
+"Vay mua căn hộ thứ hai cho thuê ở Hà Nội có tự trả nợ được không?",
+"Theo ví dụ giả định căn 4 tỷ vay 2,4 tỷ: tháng 13 phải bù khoảng 24,7 triệu (lãi 13%, thuê 3%) hoặc 17,7 triệu (lãi 10%, thuê 3,4%). Tỷ suất cho thuê căn hộ Hà Nội khoảng 3–3,4%/năm (CBRE, CafeF 1/10/2026)."
+],
+[
+"Việt Nam có giống bất động sản Trung Quốc không?",
+"Giống: dư nợ bất động sản chiếm 25,6% tổng cho vay (8/2026, Ngân hàng Thế giới), nhà mới bán chậm. Khác: dân số Việt Nam 2025 tăng hơn 1 triệu người, đô thị hoá 38,6%; Trung Quốc dân số giảm 3,39 triệu, đô thị hoá 68%."
+]
+],
+"rel": [
+"87-phan-tram-tai-san-nam-o-nha-dat",
+"het-uu-dai-lai-suat-vay-mua-nha",
+"tinh-tien-tra-gop-vay-mua-nha",
+"gia-chung-cu-ha-noi-cuoi-2026",
+"ba-lan-ranh-do-bat-dong-san-la-gi",
+"giau-nha-dat-thieu-tien-mat"
+],
+"body": [
+[
+"p",
+"Anh Toản (chuyện giả định) muốn vay <b>2,4 tỷ</b> mua căn hộ thứ hai ở Hà Nội: tiền thuê sẽ trả nợ. Cùng tối, vợ anh là chị Quyên, phiên dịch tiếng Trung, nhận tin bạn bên ấy: căn hộ rao ba tháng chưa ai hỏi. Tháng 10/2026, <b>68/70</b> thành phố lớn Trung Quốc có giá nhà cũ thấp hơn cùng kỳ."
+],
+[
+"p",
+"Đọc xong, anh chị biết: giá nhà Trung Quốc tháng 10/2026 nói gì; Hà Nội giống và khác ở đâu; và khoản vay mua căn thứ hai ở tháng thứ 13, khi hết ưu đãi."
+],
+[
+"table",
+[
+[
+"Tháng 10/2026<br>(70 thành phố)",
+"Thấp hơn<br>cùng kỳ",
+"Thấp hơn<br>tháng trước"
+],
+[
+"Nhà cũ (bán lại)",
+"<b>68/70</b>",
+"58/70"
+],
+[
+"Nhà mới",
+"63/70",
+"49/70"
+]
+]
+],
+[
+"p",
+"Em đếm từ bảng giá nhà 70 thành phố của Cục Thống kê Quốc gia Trung Quốc (viết tắt NBS) công bố 16/11/2026. Con số 68/70 là so với cùng tháng năm trước; so với tháng 9 thì 58/70. \"Nhà cũ\" là căn đã có người ở rồi đem bán lại."
+],
+[
+"h2",
+"Giá nhà Trung Quốc tháng 10/2026 giảm bao nhiêu?"
+],
+[
+"p",
+"So với tháng 9, giá nhà mới giảm <b>0,15%</b>, nhà bán lại giảm <b>0,24%</b> (BBW 16/11/2026, số NBS). Mỗi tháng giảm ít nhưng nối dài đà giảm từ hơn 5 năm trước (Doanh Nghiệp & Kinh Doanh 16/11/2026, theo Bloomberg)."
+],
+[
+"ul",
+[
+"Nhà ở mới xây chưa bán được cuối tháng 10 khoảng 392,77 triệu m²; em tính nếu mỗi căn 90 m² thì khoảng 4,4 triệu căn.",
+"Ngân hàng Thanh toán Quốc tế (BIS, tổ chức của các ngân hàng trung ương) có chỉ số giá nhà danh nghĩa – tức chưa trừ lạm phát – của Trung Quốc: 145,9 điểm năm 2021, 114 điểm quý I/2026 (CafeF 15/10/2026). Em tính giảm khoảng <b>22%</b>, bình quân cả nước."
+]
+],
+[
+"h2",
+"Nhà chiếm bao nhiêu tài sản của gia đình Trung Quốc?"
+],
+[
+"p",
+"Gần <b>70%</b>, theo khảo sát của ngân hàng trung ương Trung Quốc tháng 10/2019 (Global Times 29/4/2020). Em hiểu là khi giá nhà xuống, nhiều gia đình thấy mình nghèo đi dù chưa bán gì."
+],
+[
+"p",
+"Hội nghị Công tác Kinh tế Trung ương 9–10/12 đặt mở rộng tiêu dùng trong nước và việc làm lên hàng đầu năm 2027 (VnEconomy 11/12/2026). Hội nghị không nói giá nhà là lý do; em chỉ đặt hai tin cạnh nhau. Tỷ trọng nhà đất trong tài sản gia đình Việt, xem bài <a href=\"/f0/87-phan-tram-tai-san-nam-o-nha-dat.html\">87% tài sản nằm ở nhà đất</a>."
+],
+[
+"h2",
+"Bài học cho Việt Nam: giống và khác Trung Quốc ở đâu?"
+],
+[
+"p",
+"Giống ở hai điểm: ngân hàng cho vay nhà đất nhiều, và nhà mới bán chậm hơn năm trước. Khác ở hai điểm: dân số Việt Nam còn tăng và tỷ lệ dân đô thị còn thấp. Giống không có nghĩa Việt Nam sẽ đi đúng đường Trung Quốc."
+],
+[
+"table",
+[
+[
+"Chỉ tiêu",
+"Trung Quốc",
+"Việt Nam"
+],
+[
+"Dư nợ BĐS/<br>tổng cho vay",
+"gần 18%<br>(quý III/2026)",
+"25,6%<br>(8/2026)"
+],
+[
+"Dư nợ BĐS<br>thay đổi",
+"-5,2%<br>so cùng kỳ",
+"+9,54%<br>so cuối 2025"
+],
+[
+"Nhà mới<br>bán ra",
+"-14,2% diện tích<br>nhà ở, 10 tháng",
+"Hà Nội -66%<br>số căn, quý III"
+],
+[
+"Dân số 2025",
+"giảm 3,39 triệu",
+"tăng 1.001,6 nghìn"
+],
+[
+"Đô thị hoá",
+"68%",
+"38,6%"
+]
+]
+],
+[
+"p",
+"BĐS là bất động sản. \"Dư nợ BĐS/tổng cho vay\" nghĩa là cứ 100 đồng ngân hàng cho vay thì bao nhiêu đồng vào nhà đất; số Việt Nam theo Ngân hàng Thế giới, số Trung Quốc em tính 50,08 ÷ 283,44 nghìn tỷ nhân dân tệ. Mỗi nước đo một kiểu, đừng trừ hay ghép."
+],
+[
+"h2",
+"Vay mua căn hộ thứ hai cho thuê, tiền thuê có đủ trả nợ?"
+],
+[
+"p",
+"Tùy lãi và tiền thuê: với hai giả định của em, căn 4 tỷ vay 2,4 tỷ phải bù từ khoảng <b>17,7 triệu</b> đến <b>24,7 triệu</b> mỗi tháng ở tháng thứ 13. Giả định để so, không phải dự báo."
+],
+[
+"ul",
+[
+"<b>Lãi thả nổi</b>: hết ưu đãi, lãi được tính lại định kỳ bằng lãi tham chiếu (mức ngân hàng tự công bố) cộng biên độ (phần cộng thêm ghi trong hợp đồng). Một báo cáo đăng trên VietnamBiz 11/12/2026 ghi có nơi đã 13–15%/năm, và cuối tháng 11 một số nơi vẫn chào lãi năm đầu hai chữ số.",
+"<b>Tỷ suất (lợi suất) cho thuê</b>: tiền thuê cả năm chia cho giá nhà. Căn hộ Hà Nội giảm từ hơn 5,1% (2023) xuống khoảng 3–3,4%/năm (CBRE, CafeF 1/10/2026)."
+]
+],
+[
+"table",
+[
+[
+"Căn 4 tỷ, vay 2,4 tỷ<br>tháng thứ 13",
+"Lãi 13%,<br>thuê 3%",
+"Lãi 10%,<br>thuê 3,4%"
+],
+[
+"Gốc mỗi tháng",
+"10 triệu",
+"10 triệu"
+],
+[
+"Lãi tháng 13",
+"≈ 24,7 triệu",
+"19 triệu"
+],
+[
+"Tổng phải trả",
+"≈ 34,7 triệu",
+"29 triệu"
+],
+[
+"Tiền thuê",
+"10 triệu",
+"≈ 11,3 triệu"
+],
+[
+"<b>Phải bù</b>",
+"<b>≈ 24,7 triệu</b>",
+"<b>≈ 17,7 triệu</b>"
+]
+]
+],
+[
+"p",
+"Vay 20 năm, trả gốc đều – mỗi tháng trả cùng một phần nợ gốc, lãi tính trên số còn nợ (sau 12 tháng còn 2,28 tỷ). Nhà Quyên để dành 20 triệu/tháng; số bù chưa trừ thuế cho thuê và tháng nhà trống. Cách tính kỹ hơn ở <a href=\"/f0/het-uu-dai-lai-suat-vay-mua-nha.html\">hết ưu đãi lãi vay mua nhà</a>."
+],
+[
+"h2",
+"Hà Nội từng có lúc nhà đất đứng hình chưa?"
+],
+[
+"p",
+"Có. Hết tháng 6/2013, tồn kho bất động sản cả nước gần <b>109.000 tỷ đồng</b>, gần 28.000 căn chung cư; Hà Nội gần 10.000 căn và nhà (Bộ Xây dựng, Tiền Phong 10/8/2013)."
+],
+[
+"ul",
+[
+"Quý III/2026, tỷ lệ hấp thụ (số căn bán được trên số căn chào bán) căn hộ sơ cấp Hà Nội 39%, quý II là 48% (báo cáo đăng trên VietnamBiz 11/12/2026)."
+]
+],
+[
+"h2",
+"Nhà Quyên có mấy con đường?"
+],
+[
+"p",
+"Ba đường, và chọn đường nào là việc riêng nhà họ. Đường nào cũng nên tính bằng lãi sau ưu đãi, không bằng tháng đầu."
+],
+[
+"ol",
+[
+"<b>Chưa mua, để dành thêm</b>, sáu tháng sau tính lại. Được: không thêm nợ, biết rõ lãi hơn. Rủi ro: giá và lãi lúc quay lại có thể khác.",
+"<b>Mua căn nhỏ hơn</b>: căn 2,8 tỷ, vay 1,2 tỷ; ở lãi 13%, thuê 3% thì tháng 13 trả khoảng 17,35 triệu, thuê 7 triệu, bù khoảng 10,35 triệu. Được: nhẹ hơn nửa. Rủi ro: vẫn phải bù, căn nhỏ có thể khó cho thuê.",
+"<b>Mua như dự định</b>. Được: có thêm tài sản cho thuê ngay. Rủi ro: phải bù khoảng 17,7–24,7 triệu/tháng tùy lãi, một tháng hụt thu là căng."
+]
+],
+[
+"h2",
+"Bẫy hay gặp khi vay mua căn hộ thứ hai"
+],
+[
+"ul",
+[
+"<b>Chỉ nhìn kỳ ưu đãi.</b> Tháng 13 mới cho thấy khoản phải gánh khi lãi thả nổi.",
+"<b>Đặt tiền thuê ngang tiền trả nợ.</b> Thuê khoảng 3–3,4% một năm, lãi vay tính trên khoản nợ lớn hơn nhiều; phần chênh đi từ lương.",
+"<b>Mặc định giá nhà luôn giữ.</b> Ở Trung Quốc, chỉ số danh nghĩa giảm khoảng 22% từ 2021; giữ giá hay không còn tùy mua lúc nào, ở đâu."
+]
+],
+[
+"h2",
+"Phép thử 5 phút trước khi vay"
+],
+[
+"ol",
+[
+"Tính gốc cộng lãi tháng thứ 13 ở hai mức lãi: mức ngân hàng báo và mức 13%.",
+"Trừ tiền thuê dự kiến (thử 3% và 3,4% giá nhà mỗi năm).",
+"Ra số phải bù mỗi tháng, so với tiền để dành mỗi tháng.",
+"A: bù dưới 30% tiền để dành; B: từ 30% đến hết; C: bù nhiều hơn cả tiền để dành. Mốc em tự đặt để soi, không phải lời khuyên chung.",
+"Theo dõi: giá nhà Trung Quốc tháng 12 (công bố giữa tháng 1), lãi thả nổi ngân hàng nhà mình, tín dụng bất động sản cả năm."
+]
+],
+[
+"p",
+"Muốn tính khoản vay mua căn thứ hai của nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: NBS 16/11 và 17/11/2026; BBW 16/11/2026; Doanh Nghiệp & Kinh Doanh 16/11/2026; CafeF 15/10, 1/10/2026; Global Times 29/4/2020; VnEconomy 11/12/2026; VietnamFinance, VietnamBiz 11/12/2026; Eastmoney 28/10/2026; The Leader 19/10/2026; Tuổi Trẻ News 19/1/2026; Cục Thống kê 5/1/2026; Tiền Phong 10/8/2013. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-14"
+},
+{
+"slug": "ngan-hang-dong-tai-khoan-khong-giao-dich-3-nam",
+"kw": "ngân hàng đóng tài khoản không giao dịch 3 năm",
+"grp": 7,
+"title": "Ngân hàng đóng tài khoản không giao dịch 3 năm: cái nào bị đóng?",
+"desc": "Ngân hàng đóng tài khoản không giao dịch 3 năm từ 1/3/2027 theo Nghị định 436/2026, nhưng phải kèm giấy tờ hết hạn hoặc chưa quét mặt.",
+"faq": [
+[
+"Ngân hàng đóng tài khoản không giao dịch 3 năm từ khi nào?",
+"Từ 1/3/2027, khi Nghị định 436/2026/NĐ-CP (ký 5/12/2026) có hiệu lực. Ngoài 3 năm không giao dịch, còn phải kèm giấy tờ hết hiệu lực hoặc chưa đối chiếu sinh trắc học, nếu hợp đồng chưa thỏa thuận khác (VCCI, CafeF 8/12/2026)."
+],
+[
+"Tài khoản bị đóng thì tiền có mất không?",
+"Số dư đã thông báo mà người thụ hưởng hợp pháp chưa đến nhận thì ngân hàng tiếp tục theo dõi để trả khi có yêu cầu, hoặc xử lý theo pháp luật (VCCI 8/12/2026). Báo không nói rõ thời hạn theo dõi."
+],
+[
+"Đã quét sinh trắc học ngân hàng thì tài khoản ngủ đông có bị đóng không?",
+"Theo câu chữ báo đưa tin, đã đối chiếu sinh trắc học và giấy tờ còn hạn thì chưa đủ điều kiện thứ hai, dù im lặng trên 3 năm. Đến đầu tháng 10/2026, hơn 174 triệu hồ sơ cá nhân đã đối chiếu (CafeF 9/12/2026)."
+]
+],
+"rel": [
+"lua-dao-deepfake-cuoc-goi-video-gia-nguoi-than",
+"lua-dao-gia-giong-ai",
+"lai-suat-tiet-kiem-thang-12-2026-gui-100-trieu",
+"trai-phieu-ngan-hang-co-duoc-bao-hiem-tien-gui",
+"mua-truoc-tra-sau-va-vay-qua-ung-dung"
+],
+"body": [
+[
+"p",
+"Tối thứ Ba, chị Hiền, 44 tuổi, ở Hà Nội (chuyện giả định) rút ra tấm thẻ lương công ty cũ, im từ <b>tháng 8/2022</b>. Nghị định 436/2026/NĐ-CP vừa cho ngân hàng đóng tài khoản không giao dịch từ <b>3 năm</b> trở lên, bố chị còn tài khoản tiền bán lúa ở quê."
+],
+[
+"p",
+"Đọc xong, anh chị biết: tài khoản nào thật sự bị đóng (cần đủ 2 điều kiện, không chỉ 3 năm); số dư còn lại đi đâu; và phép thử 5 phút cho thẻ, sổ ngân hàng của cả nhà."
+],
+[
+"ul",
+[
+"Tài khoản thanh toán: tài khoản ngân hàng dùng để nhận lương, chuyển khoản, rút tiền qua thẻ ATM.",
+"Tài khoản ngủ đông: cách gọi quen của tài khoản lâu không phát sinh giao dịch nào, không nạp, không rút, không chuyển.",
+"Đối chiếu sinh trắc học: ngân hàng khớp khuôn mặt chủ tài khoản với dữ liệu trên căn cước gắn chip, hay gọi là quét mặt.",
+"Người thụ hưởng hợp pháp: người có quyền nhận số tiền trong tài khoản; trong chuyện này là ông Tư, bố chị Hiền."
+]
+],
+[
+"h2",
+"Ngân hàng đóng tài khoản không giao dịch 3 năm từ khi nào?"
+],
+[
+"p",
+"Từ <b>1/3/2027</b>, ngày Nghị định 436/2026/NĐ-CP có hiệu lực; nghị định ký ngày 5/12/2026, sửa Nghị định 52/2024/NĐ-CP về thanh toán không dùng tiền mặt. Em tính từ 14/12/2026 đến 1/3/2027 còn <b>77 ngày</b>, khoảng 2,5 tháng."
+],
+[
+"p",
+"Theo em đọc Điều 12 bản gốc Nghị định 52/2024 (LuatVietnam), ngân hàng chỉ đóng khi chủ yêu cầu, qua đời, vi phạm hoặc đã thỏa thuận trước, chưa có trường hợp tài khoản chỉ nằm im."
+],
+[
+"h2",
+"Tài khoản ngủ đông nào bị đóng, cái nào không?"
+],
+[
+"p",
+"Phải đủ <b>2 điều kiện</b> cùng lúc nếu hợp đồng chưa thỏa thuận trước bằng văn bản: 3 năm trở lên không phát sinh giao dịch, VÀ giấy tờ trong hồ sơ mở tài khoản hết hiệu lực hoặc chủ chưa đối chiếu sinh trắc học."
+],
+[
+"ul",
+[
+"Thỏa thuận trước bằng văn bản: điều khoản về đóng tài khoản ghi sẵn trong hợp đồng mở; muốn biết, đọc lại hợp đồng hoặc hỏi tổng đài.",
+"Bảng dưới soi 3 tài khoản nhà chị Hiền; Bống, con gái lớp 9, vẫn tự quét mã mua sách hằng tháng."
+]
+],
+[
+"table",
+[
+[
+"Tài khoản",
+"Im lặng 3 năm?",
+"Giấy tờ, sinh trắc"
+],
+[
+"Thẻ lương cũ<br>của Hiền",
+"Có, đủ 3 năm<br>từ 8/2025",
+"Đã quét mặt 12/2024<br>→ chưa đủ điều kiện"
+],
+[
+"Tài khoản tiền lúa<br>của ông Tư",
+"Có, im từ 2021",
+"CMND cũ, chưa quét<br>→ có thể bị đóng"
+],
+[
+"Tài khoản của Bống",
+"Không, dùng<br>hằng tháng",
+"Không thuộc diện"
+]
+]
+],
+[
+"p",
+"Hôm quét mặt tháng 12/2024, ngân hàng đã cập nhật căn cước gắn chip vào hồ sơ thẻ lương của Hiền, nên thiếu cả hai nhánh của điều thứ hai. Chứng minh nhân dân (CMND, thẻ 9 số cũ) đã hết giá trị sau 31/12/2024, nên hồ sơ của ông Tư mới đủ cả hai điều."
+],
+[
+"h2",
+"Tài khoản bị đóng thì tiền còn lại có mất không?"
+],
+[
+"p",
+"Không mất ngay: số dư đã thông báo mà người thụ hưởng hợp pháp chưa đến nhận thì ngân hàng tiếp tục theo dõi để trả lại khi có yêu cầu, <b>hoặc xử lý theo pháp luật</b> (VCCI, CafeF 8/12/2026). Báo không nói rõ ngân hàng theo dõi trong bao lâu."
+],
+[
+"p",
+"Phí quản lý tài khoản cũng có thể làm số dư thật thấp hơn con số anh chị nhớ. Bài này đọc theo câu chữ báo đưa tin, không phải tư vấn pháp lý cho từng trường hợp; điều khoản hợp đồng mỗi nơi có thể khác."
+],
+[
+"h2",
+"Vì sao ngân hàng được đóng tài khoản không giao dịch?"
+],
+[
+"p",
+"Ngân hàng Nhà nước (NHNN) nêu trong thuyết minh dự thảo, tức bản giải thích kèm khi soạn nghị định: có tài khoản nặc danh, mạo danh, mở bằng giấy tờ giả. Lý do này không có nghĩa người giữ tài khoản ngủ làm gì sai (VnEconomy 4/6/2026)."
+],
+[
+"p",
+"Quy mô rất lớn: gần <b>256,7 triệu</b> tài khoản thanh toán cá nhân cuối tháng 6/2026 (VietnamFinance 23/9/2026, số NHNN), trong khi dân số trung bình 2025 là 102,3 triệu người. Em chia ra bình quân khoảng 2,5 tài khoản mỗi người."
+],
+[
+"ul",
+[
+"Mốc 3 năm được tham khảo nước ngoài: ở Mỹ, 3–5 năm không giao dịch có thể bị coi là không hoạt động (VnEconomy 4/6/2026)."
+]
+],
+[
+"h2",
+"Hạn sinh trắc học 1/1/2025 lần trước khác lần này thế nào?"
+],
+[
+"p",
+"Lần trước, từ 1/1/2025, ai chưa cập nhật sinh trắc học, giấy tờ hợp lệ chỉ bị <b>tạm dừng</b> giao dịch trực tuyến, rút tiền ATM (Thông tư 17, 18/2024, tức văn bản hướng dẫn của NHNN; SGGP 25/12/2024); lần này tài khoản có thể bị đóng hẳn."
+],
+[
+"p",
+"Đến đầu 10/2026, hơn <b>174 triệu</b> hồ sơ cá nhân đã đối chiếu (CafeF 9/12/2026); mỗi hồ sơ là một khách ở một ngân hàng, đừng so với số tài khoản. Từ 7/2024, số vụ lừa đảo giảm khoảng 50% (NHNN); kiểu lừa mới em viết ở bài <a href=\"/f0/lua-dao-deepfake-cuoc-goi-video-gia-nguoi-than.html\">lừa đảo deepfake qua video</a>."
+],
+[
+"h2",
+"Bẫy hay gặp với tài khoản ngủ đông"
+],
+[
+"ul",
+[
+"Chỉ đếm năm im lặng. 3 năm mới là điều kiện thứ nhất; còn phải kèm giấy tờ hết hiệu lực hoặc chưa quét mặt.",
+"Tin rằng đóng là mất trắng. Số dư được theo dõi để trả khi có yêu cầu, nhưng còn vế \"xử lý theo pháp luật\".",
+"Quên tài khoản của bố mẹ ở quê mở bằng CMND cũ, và quên báo đổi số điện thoại nhận thông báo."
+]
+],
+[
+"h2",
+"Phép thử 5 phút cho thẻ, sổ ngân hàng của cả nhà"
+],
+[
+"ol",
+[
+"Gom thẻ, sổ ngân hàng của cả nhà, kể cả bố mẹ và con cái.",
+"Ghi ngày giao dịch cuối, giấy tờ trong hồ sơ (CMND cũ hay căn cước) và đã quét mặt chưa.",
+"Xếp mức: A, cái nào cũng có giao dịch trong năm nay; B, có cái im trên 2 năm nhưng đã quét mặt và giấy tờ trong hồ sơ còn hạn; C, có cái im trên 2 năm mà thiếu một trong hai, ví dụ hồ sơ vẫn ghi CMND cũ (dù đã quét mặt) hoặc chưa quét mặt.",
+"Theo dõi 3 thứ: thông báo của ngân hàng, hạn căn cước của bố mẹ, biểu phí quản lý tài khoản."
+]
+],
+[
+"p",
+"Mốc A/B/C và ngưỡng 2 năm là mốc em tự đặt để soi sớm, không phải lời khuyên chung."
+],
+[
+"h2",
+"Nhà chị Hiền chọn gì cho từng tài khoản?"
+],
+[
+"p",
+"Mỗi tài khoản ngủ có 3 đường, đường nào cũng có cái giá, và chọn đường nào là việc riêng của từng nhà. Bảng dưới đặt cái được và cái mất của từng đường cạnh nhau."
+],
+[
+"table",
+[
+[
+"Con đường",
+"Được gì, phải chịu gì"
+],
+[
+"Giữ: cập nhật căn cước,<br>quét mặt, giao dịch nhỏ",
+"Giữ tài khoản quen;<br>vẫn chịu phí quản lý,<br>phải nhớ dùng định kỳ"
+],
+[
+"Chủ động đóng,<br>rút hết số dư",
+"Hết phí, hết lo bị mạo danh;<br>mất tài khoản quen,<br>phải ra quầy làm thủ tục"
+],
+[
+"Để yên",
+"Lúc này không tốn công;<br>bị đóng thì phải mang<br>giấy tờ ra quầy nhận,<br>số dư còn vế xử lý<br>theo pháp luật"
+]
+]
+],
+[
+"p",
+"Muốn soi các tài khoản đang ngủ của nhà mình, anh chị nhắn Zalo 0365.188.286, em xem cùng, anh chị tự quyết."
+],
+[
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/lai-suat-tiet-kiem-thang-12-2026-gui-100-trieu.html\">lãi suất tiết kiệm tháng 12/2026, sổ 3,5% lãi thật dương hay âm</a>.",
+"Đọc thêm: <a href=\"/f0/lua-dao-gia-giong-ai.html\">lừa đảo giả giọng bằng AI và câu mật khẩu cả nhà</a>."
+]
+],
+[
+"p",
+"<small>Nguồn: Thị trường Tài chính Tiền tệ, CafeF, VCCI, An ninh Thủ đô, Báo Lào Cai 8/12/2026; Cổng PBGDPL Cần Thơ 9/12/2026; CafeF 9/12/2026; LuatVietnam (Nghị định 52/2024); VnEconomy 4/6/2026; VietnamFinance 23/9/2026; Nhân Dân 5/3/2026; SGGP 25/12/2024. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-14"
+},
+{
+"slug": "gia-vo-trau-ai-duoc-loi",
+"kw": "giá vỏ trấu",
+"grp": 8,
+"title": "Giá vỏ trấu: từng 40 đồng, năm 2025 hơn 1.000 đồng/kg, ai lợi?",
+"desc": "Giá vỏ trấu từng 40–170 đồng/kg, năm 2025 hơn 1.000 đồng/kg. Số 1,2 tỷ USD xuất khẩu là viên nén gỗ, không phải trấu. Phép thử 5 phút.",
+"faq": [
+[
+"Giá vỏ trấu bao nhiêu một ký?",
+"Người Lao Động 6/10/2025 viết giá trấu hơn 1.000 đồng/kg tùy địa phương, thời điểm; Kinh tế Chứng khoán 23/4/2025 ghi 900–1.150 đồng/kg. Khảo sát trước đây (báo không ghi năm) chỉ 40–170 đồng/kg."
+],
+[
+"Viên nén trấu xuất khẩu được bao nhiêu tiền?",
+"Em chưa tìm thấy số chính thức riêng cho viên nén trấu. Số 1,212 tỷ USD năm 2025 là viên nén gỗ, làm chủ yếu từ mùn cưa, dăm bào (VnEconomy 23/11/2026, Forest Trends)."
+],
+[
+"Viên nén gỗ xuất sang Hàn Quốc, Nhật Bản giá bao nhiêu?",
+"9 tháng 2026, giá bình quân viên nén gỗ xuất khẩu 148,3 USD/tấn (tăng 1,5%), riêng sang Hàn Quốc 114,2 USD/tấn (giảm 12,7%); Nhật Bản chiếm 74,4% lượng (VnEconomy 23/11/2026)."
+]
+],
+"rel": [
+"gia-lua-hom-nay-nong-dan-loi-bao-nhieu",
+"xuat-khau-sau-rieng-2026",
+"gia-ca-phe-giam-2026-xuat-khau-11-thang",
+"dao-han-khoan-vay-ngan-hang-phi-dao-han",
+"vay-mua-dat-nen-rui-ro",
+"da-dang-hoa-gia-la-gi"
+],
+"body": [
+[
+"p",
+"Chú Sáu, 58 tuổi, chủ nhà máy xay nhỏ ở Cần Thơ (chuyện giả định), từng đổ cả ghe trấu xuống sông, khi trấu chỉ <b>40–170 đồng/kg</b>. Tháng 10/2025, báo viết giá đã <b>hơn 1.000 đồng/kg</b>. Một mối mua đề nghị bao tiêu viên nén 1 năm, giá chốt, nếu chú vay tiền mua máy ép."
+],
+[
+"p",
+"Đọc xong, anh chị biết: giá vỏ trấu đã đổi ra sao qua từng nguồn; con số tỷ USD viên nén trên báo là của gỗ hay của trấu; và phép thử 5 phút xem khoản thu thêm của nhà mình dựa vào mấy cửa."
+],
+[
+"ul",
+[
+"Vỏ trấu: lớp vỏ ngoài hạt lúa tách ra khi xay; 100 kg lúa cho khoảng 20 kg trấu (Người Lao Động 6/10/2025).",
+"Phụ phẩm lúa gạo: phần còn lại sau khi lấy hạt gạo, như vỏ trấu, rơm rạ.",
+"Viên nén: chất đốt ép thành từng viên nhỏ; viên nén gỗ làm chủ yếu từ mùn cưa (bột gỗ rơi ra khi cưa) và dăm bào (vỏ gỗ mỏng khi bào).",
+"Điện sinh khối: điện làm từ việc đốt phụ phẩm nông, lâm nghiệp như trấu, thay cho than.",
+"Bao tiêu: người mua cam kết lấy hết hàng theo giá và thời hạn ghi trong hợp đồng; ở đây là hợp đồng 1 năm, giá chốt."
+]
+],
+[
+"h2",
+"Giá vỏ trấu bao nhiêu một ký?"
+],
+[
+"p",
+"Mốc gần nhất em có là <b>hơn 1.000 đồng/kg</b>, tùy địa phương và thời điểm (Người Lao Động 6/10/2025); em chưa thấy nguồn ghi giá riêng năm 2026. Mỗi nguồn ghi một thời điểm, anh chị đọc cạnh nhau, đừng cộng trừ hay ghép:"
+],
+[
+"table",
+[
+[
+"Thời điểm",
+"Giá trấu",
+"Nguồn"
+],
+[
+"Khảo sát trước đây<br>(báo không ghi năm)",
+"40–170 đồng/kg",
+"Người Lao Động<br>6/10/2025"
+],
+[
+"4/2025",
+"900–<br>1.150 đồng/kg",
+"Kinh tế Chứng khoán<br>23/4/2025"
+],
+[
+"10/2025",
+"Hơn 1.000 đồng/kg<br>tùy nơi",
+"Người Lao Động<br>6/10/2025"
+]
+]
+],
+[
+"p",
+"Khoảng 50% trấu ở nhà máy xay đã được bán làm chất đốt dân dụng, phân bón. Riêng Nhà máy Điện sinh khối Hậu Giang 20 MW (Long Mỹ, nay thuộc Cần Thơ) cần khoảng <b>117.000 tấn</b> trấu mỗi năm (Người Lao Động 6/10/2025; Nhân Dân 25/4/2025)."
+],
+[
+"h2",
+"Nhà máy xay nhỏ có bao nhiêu tiền trấu một năm?"
+],
+[
+"p",
+"Với ví dụ của em, từ 24 triệu lên <b>600 triệu đồng</b>/năm tùy giá. Em giả định nhà máy chú Sáu xay 3.000 tấn lúa/năm, nhân 20% ra 600 tấn trấu, rồi nhân với từng mức giá:"
+],
+[
+"table",
+[
+[
+"Giá trấu (giả định)",
+"600 tấn trấu đáng"
+],
+[
+"40 đồng/kg",
+"24 triệu đồng"
+],
+[
+"170 đồng/kg",
+"102 triệu đồng"
+],
+[
+"1.000 đồng/kg",
+"600 triệu đồng"
+],
+[
+"Lò sấy đốt một nửa,<br>bán 300 tấn",
+"300 triệu/năm<br>≈ 25 triệu/tháng"
+]
+]
+],
+[
+"p",
+"Cái lò sấy sau nhà đang đốt chính trấu của chú; em giả định lò dùng một nửa. Ép hết thành viên thì lò phải mua chất đốt khác, nên trấu tự đốt cũng là tiền chú khỏi phải chi."
+],
+[
+"h2",
+"Viên nén trấu xuất khẩu được bao nhiêu tiền?"
+],
+[
+"p",
+"Em chưa tìm thấy số xuất khẩu chính thức riêng cho viên nén trấu. Con số vượt <b>1,2 tỷ USD</b> năm 2025 là của <b>viên nén gỗ</b>, làm chủ yếu từ mùn cưa, dăm bào (VnEconomy 23/11/2026, Forest Trends tổng hợp số Hải quan). Đây là gỗ, em đặt ra để so."
+],
+[
+"table",
+[
+[
+"Kỳ",
+"Viên nén GỖ xuất khẩu"
+],
+[
+"2022",
+"787,1 triệu USD"
+],
+[
+"2023",
+"679,6 triệu USD"
+],
+[
+"2024",
+"6,0 triệu tấn<br>805,2 triệu USD"
+],
+[
+"2025",
+"8,3 triệu tấn<br>1,212 tỷ USD"
+],
+[
+"9 tháng 2026",
+"5,9 triệu tấn<br>874,5 triệu USD"
+]
+]
+],
+[
+"p",
+"Em tính: năm 2023 giảm khoảng 13,7% so với 2022; năm 2025 tăng khoảng 50,5% so với 2024. Chín tháng 2026 lượng giảm 2,2%, tiền giảm 0,7% (Nhà đầu tư 22/11/2026); giá bình quân 148,3 USD/tấn, tăng 1,5%."
+],
+[
+"h2",
+"Viên nén gỗ sang Hàn Quốc, Nhật Bản đang thế nào?"
+],
+[
+"p",
+"Giá viên nén gỗ sang Hàn Quốc 9 tháng 2026 còn 114,2 USD/tấn, giảm <b>12,7%</b>; quý 3 lượng giảm hơn 9,5%, giá trị giảm 17%. Nhật Bản mua <b>74,4%</b> lượng viên nén gỗ 9 tháng 2026 (VnEconomy 23/11/2026)."
+],
+[
+"ul",
+[
+"Năm 2024, Nhật Bản và Hàn Quốc chiếm 94% viên nén xuất khẩu (VietNamNet 23/1/2026); chuyện bán phần lớn cho một khách em đã viết ở bài <a href=\"/f0/xuat-khau-sau-rieng-2026.html\">xuất khẩu sầu riêng 2026</a>.",
+"Chưa có giá riêng viên nén trấu, nên em xem giá viên nén gỗ sang Hàn để biết chiều giá chất đốt ở thị trường ấy; Người Lao Động viết nhiều đơn vị mua trấu ép thành củi bán sang Hàn Quốc, Nhật Bản.",
+"Lần trước: năm 2022 viên nén tăng 67% về giá trị, sang 2023 giá xuống dưới giá vốn (VnEconomy 7/12/2023; The Investor 15/7/2025). Năm 2026, VnEconomy nêu có hiện tượng hạ giá bán để giữ đơn hàng."
+]
+],
+[
+"h2",
+"Rơm rạ ngoài đồng bán được bao nhiêu?"
+],
+[
+"p",
+"Rơm thu gom bán được gần <b>1.000 đồng/kg</b>, nhưng khảo sát 2023–2024 cho thấy khoảng 66% rơm ở ĐBSCL chưa được thu gom, tái sử dụng (VOV 19/10/2026). Cả nước có khoảng 45 triệu tấn rơm, 8–9 triệu tấn trấu mỗi năm (Nhân Dân 13/8/2024)."
+],
+[
+"h2",
+"Bẫy hay gặp khi đọc tin trấu thành tiền"
+],
+[
+"ul",
+[
+"Gộp số tỷ USD của viên nén gỗ vào trấu. Bảng số trên báo ghi chữ \"gỗ\" ngay đầu.",
+"Lấy giá cao làm giá cả năm: giá trấu \"tùy địa phương, thời điểm\", từng chỉ 40–170 đồng/kg.",
+"Chỉ nhìn rủi ro một phía: vay làm lớn thì khoản trả góp nhiều năm dài hơn hợp đồng bao tiêu 1 năm; không làm thì không hưởng phần chênh nếu viên nén giữ giá."
+]
+],
+[
+"h2",
+"Phép thử 5 phút: thu nhập thêm nhà mình dựa vào mấy cửa?"
+],
+[
+"ol",
+[
+"Viết ra mọi khoản thu thêm ngoài lương.",
+"Ghi mỗi khoản đến từ ai: người mua, người thuê, người đặt hàng.",
+"Xếp mức: A, từ 3 nguồn trở lên, không nguồn nào quá một nửa; B, 2 nguồn, chưa vay để mở rộng; C, chỉ một người mua mà đang tính vay để làm lớn. Mức nào cũng có rủi ro riêng: nhiều nguồn thì tốn công giữ mối, ít nguồn thì phụ thuộc một người mua.",
+"Nếu có vay, so thời hạn hợp đồng đầu ra với thời hạn khoản vay.",
+"Theo dõi: số viên nén cả năm 2026 khi có số Hải quan, giá viên nén sang Hàn Quốc, giá trấu và rơm quanh nhà."
+]
+],
+[
+"p",
+"Mốc A/B/C là mốc em tự đặt để soi, không phải lời khuyên chung; anh chị điều chỉnh theo nhà mình."
+],
+[
+"h2",
+"Nhà chú Sáu có mấy con đường?"
+],
+[
+"p",
+"Có 3 đường, đường nào cũng có rủi ro, và chọn đường nào là việc riêng nhà chú. Khoản vay <b>1 tỷ đồng</b> là số em giả định để so."
+],
+[
+"table",
+[
+[
+"Con đường",
+"Có thể được, rủi ro"
+],
+[
+"Vay 1 tỷ mua máy ép<br>(giả định)",
+"Giá giữ được thì lời cao;<br>nợ dài hơn hợp đồng 1 năm"
+],
+[
+"Bán trấu thô<br>cho vài mối",
+"Thu đều, giữ trấu cho lò;<br>không hưởng phần chênh<br>nếu viên nén lên giá"
+],
+[
+"Thuê máy cuộn rơm<br>cho bà con trong xóm",
+"Thêm nguồn, không phụ thuộc<br>giá bên Hàn; tốn công,<br>theo mùa vụ"
+]
+]
+],
+[
+"p",
+"Muốn tính một khoản vay mua máy của nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/gia-lua-hom-nay-nong-dan-loi-bao-nhieu.html\">giá lúa 7.000đ, 3 công ruộng lời bao nhiêu</a>.",
+"Đọc thêm: <a href=\"/f0/dao-han-khoan-vay-ngan-hang-phi-dao-han.html\">đáo hạn khoản vay ngân hàng và phí đáo hạn</a>."
+]
+],
+[
+"p",
+"<small>Nguồn: Người Lao Động 6/10/2025; Kinh tế Chứng khoán 23/4/2025; Nhân Dân 25/4/2025 và 13/8/2024; The Investor 15/7/2025; VOV 19/10/2026; VnEconomy 23/11/2026 và 7/12/2023; Nhà đầu tư 22/11/2026; VietNamNet 23/1/2026. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-14"
+},
+{
+"slug": "gdp-2026-viet-nam-du-bao-9-phan-tram",
+"kw": "GDP 2026 Việt Nam",
+"grp": 8,
+"title": "GDP 2026 Việt Nam: ADB dự báo 9%, lương thực tế cả nước +4,4%",
+"desc": "ADB dự báo GDP 2026 Việt Nam tăng 9%, WB 9,2%. Thu nhập bình quân cả nước 9 tháng +9,1%, trừ giá em tính còn khoảng 4,4%; nhà anh Thịnh chỉ ≈1,4%.",
+"faq": [
+[
+"GDP Việt Nam 2026 được dự báo tăng bao nhiêu?",
+"Ngân hàng Phát triển châu Á (ADB) dự báo 9% (VietnamPlus 9/12/2026), Ngân hàng Thế giới (WB) dự báo 9,2% (CafeF 9/12/2026). Đây là dự báo của hai tổ chức; số thực tế 9 tháng 2026 là GDP tăng 9,01% (Cục Thống kê)."
+],
+[
+"Thu nhập bình quân 2026 của người lao động là bao nhiêu?",
+"9 tháng 2026 khoảng 9,1 triệu đồng/tháng, tăng 9,1%; riêng quý III là 9,2 triệu, tăng 9,9% (Cục Thống kê, VietnamPlus 3/10/2026). Đây là số chưa trừ phần giá tăng."
+],
+[
+"Lương thực tế bình quân cả nước 2026 tăng bao nhiêu?",
+"Em tính cho 9 tháng 2026: 1,091 ÷ 1,0452 − 1 ≈ 4,4%, với CPI bình quân 9 tháng tăng 4,52%. WB cũng nhận xét tiền lương thực tế tăng khiêm tốn (VietnamNet 9/12/2026)."
+]
+],
+"rel": [
+"luong-thuc-te-la-gi",
+"viet-nam-vuot-thai-lan-gdp",
+"xuat-khau-dien-tu-fdi-gia-tri-o-lai-viet-nam",
+"lai-suat-thuc-la-gi",
+"bay-thu-nhap-trung-binh-la-gi",
+"lai-suat-tiet-kiem-thang-12-2026-gui-100-trieu"
+],
+"body": [
+[
+"p",
+"Ngày 9/12/2026, anh Thịnh (chuyện giả định), nhân viên văn phòng ở Hà Nội, đọc tin Ngân hàng Phát triển châu Á (ADB) dự báo GDP Việt Nam 2026 tăng <b>9%</b>. Lương anh đã tăng 1 triệu từ tháng 1, vậy mà em tính phần còn lại sau khi trừ giá chỉ khoảng <b>245 nghìn đồng</b>/tháng."
+],
+[
+"p",
+"Đọc xong, anh chị biết: con số 9% là dự báo của ai và đo cái gì; vì sao thu nhập tăng 9,1% mà trừ giá chỉ còn khoảng 4,4%; và cách tự đo lương thật nhà mình trong 5 phút."
+],
+[
+"h2",
+"GDP 2026 Việt Nam được dự báo tăng bao nhiêu?"
+],
+[
+"p",
+"Khoảng <b>9–9,2%</b>: đó là dự báo của ADB và Ngân hàng Thế giới (WB) công bố ngày 9/12/2026, không phải của em. GDP là tổng giá trị hàng hóa, dịch vụ mới mà cả nước làm ra trong một năm."
+],
+[
+"table",
+[
+[
+"Dự báo năm 2026 của",
+"Mức"
+],
+[
+"ADB (12/2026)",
+"9%<br>(trước đó: 7,8%)"
+],
+[
+"WB (12/2026)",
+"9,2%<br>(10/2026: 7,4%)"
+],
+[
+"Đông Nam Á đang<br>phát triển (theo ADB)",
+"5%"
+]
+]
+],
+[
+"p",
+"WB nói Việt Nam đang trên đà tăng nhanh nhất ba thập kỷ; ADB nêu hai động lực là xuất khẩu tăng mạnh và đầu tư công gia tăng."
+],
+[
+"h2",
+"GDP 9 tháng 2026 thực tế tăng bao nhiêu?"
+],
+[
+"p",
+"Tăng <b>9,01%</b> so với cùng kỳ, nhanh dần qua từng quý (Cục Thống kê, VnExpress 3/10/2026). GDP tính theo giá so sánh, tức giá cố định của một năm gốc, nên đã trừ phần giá cả tăng."
+],
+[
+"table",
+[
+[
+"Kỳ 2026",
+"GDP tăng<br>(so cùng kỳ)"
+],
+[
+"Quý I",
+"8,15%"
+],
+[
+"Quý II",
+"8,81%"
+],
+[
+"Quý III",
+"9,95%"
+],
+[
+"9 tháng",
+"9,01%"
+]
+]
+],
+[
+"h2",
+"Thu nhập bình quân 2026 tăng bao nhiêu, trừ giá còn bao nhiêu?"
+],
+[
+"p",
+"Thu nhập bình quân lao động cả nước 9 tháng 2026 là <b>9,1 triệu đồng</b>/tháng, tăng 9,1%; trừ phần giá tăng, em tính lương thực tế chỉ tăng khoảng <b>4,4%</b>. Lương thực tế là mức tăng lương sau khi trừ mức tăng giá, tức sức mua thật."
+],
+[
+"table",
+[
+[
+"Chỉ số",
+"Kỳ",
+"Tăng"
+],
+[
+"GDP<br>(đã trừ giá)",
+"9 tháng",
+"9,01%"
+],
+[
+"Thu nhập lao động<br>(chưa trừ giá)",
+"9 tháng",
+"9,1%"
+],
+[
+"CPI bình quân",
+"9 tháng",
+"4,52%"
+],
+[
+"Thu nhập thực<br>(em tính)",
+"9 tháng",
+"≈4,4%"
+],
+[
+"Thu nhập lao động",
+"Quý III",
+"9,9%<br>(9,2 triệu)"
+],
+[
+"CPI bình quân",
+"11 tháng",
+"4,44%"
+]
+]
+],
+[
+"p",
+"Phép tính: 1,091 ÷ 1,0452 − 1 ≈ 4,4%. CPI là chỉ số giá tiêu dùng, đo mức tăng giá giỏ hàng bình quân; số 9 tháng, quý III và 11 tháng là các kỳ khác nhau, đừng cộng trừ hay ghép lẫn."
+],
+[
+"p",
+"Đúng như WB nhận xét: tiền lương thực tế tăng khiêm tốn (VietnamNet 9/12/2026). Cách tính chi tiết có ở bài <a href=\"/f0/luong-thuc-te-la-gi.html\">lương thực tế là gì</a>."
+],
+[
+"h2",
+"Vì sao lương anh Thịnh tăng 1 triệu mà chỉ còn khoảng 245 nghìn?"
+],
+[
+"p",
+"Vì lương anh tăng từ 17 lên 18 triệu, tức <b>gần 5,9%</b>, thấp hơn bình quân cả nước, trong khi giỏ đồ cũng đắt thêm. Em ước tính thô, giả định nhà Thịnh tiêu 17 triệu/tháng như năm ngoái và giỏ chi tiêu tăng giá đúng bằng CPI bình quân 11 tháng (4,44%):"
+],
+[
+"table",
+[
+[
+"Mỗi tháng",
+"Số"
+],
+[
+"Lương tăng<br>(17 → 18 triệu)",
+"+1 triệu"
+],
+[
+"Giỏ đồ 17 triệu<br>đắt thêm 4,44%",
+"≈755 nghìn"
+],
+[
+"Phần lương tăng còn<br>lại sau khi trừ giá",
+"≈245 nghìn"
+]
+]
+],
+[
+"p",
+"Lương thực tế của anh em tính: 1,0588 ÷ 1,0444 − 1 ≈ 1,4%. Nhà nào chi nhiều cho nhà ở, điện nước, chất đốt, vật liệu xây dựng (nhóm này tăng giá 6,68% trong 9 tháng, Thanh Tra 10/10/2026) thì phần còn lại mỏng hơn."
+],
+[
+"table",
+[
+[
+"Lương thực tế",
+"Kỳ",
+"Tăng"
+],
+[
+"Bình quân cả nước<br>(em tính)",
+"9 tháng 2026",
+"≈4,4%"
+],
+[
+"Nhà anh Thịnh<br>(giả định)",
+"2026, CPI<br>11 tháng",
+"≈1,4%"
+]
+]
+],
+[
+"p",
+"Hai số khác đối tượng, khác kỳ: đừng lấy số này trừ số kia."
+],
+[
+"h2",
+"Tăng trưởng 9% đang chạy nhanh ở đâu?"
+],
+[
+"p",
+"Ở xuất khẩu của khối FDI và ở đầu tư công. FDI là doanh nghiệp có vốn đầu tư nước ngoài; theo WB, khối này chiếm khoảng <b>80%</b> kim ngạch xuất khẩu, tức tổng tiền hàng bán ra nước ngoài."
+],
+[
+"table",
+[
+[
+"9 tháng 2026",
+"Tăng"
+],
+[
+"Xuất khẩu khối FDI",
+"29,3%"
+],
+[
+"Xuất khẩu doanh<br>nghiệp trong nước",
+"7,3%"
+],
+[
+"Vốn đầu tư từ ngân<br>sách (661.800 tỷ)",
+"19%"
+]
+]
+],
+[
+"p",
+"WB ghi tỷ lệ doanh nghiệp trong nước tham gia chuỗi cung ứng toàn cầu giảm từ 35% (2009) xuống 18% (2023). Công ty anh Thịnh là doanh nghiệp trong nước, không xuất khẩu, nên em hiểu là anh đứng xa hai mảng đang chạy nhanh này."
+],
+[
+"p",
+"Phần giá trị ở lại trong nước của mảng FDI có ở bài <a href=\"/f0/xuat-khau-dien-tu-fdi-gia-tri-o-lai-viet-nam.html\">xuất khẩu điện tử: phần Việt Nam ở đâu</a>."
+],
+[
+"h2",
+"Năm 2022 GDP cũng tăng cao, giống và khác gì?"
+],
+[
+"p",
+"Giống ở tin vui, khác ở lý do: số ước GDP 2022 là <b>8,02%</b>, cao nhất giai đoạn 2011–2022 (Cục Thống kê 29/12/2022, sau đó được điều chỉnh). Thu nhập lao động năm ấy lên 6,7 triệu/tháng, tăng 927 nghìn, em tính khoảng 16%."
+],
+[
+"table",
+[
+[
+"Điểm",
+"Năm 2022",
+"9 tháng 2026"
+],
+[
+"GDP tăng",
+"8,02% (ước)",
+"9,01%"
+],
+[
+"Thu nhập tăng<br>(chưa trừ giá)",
+"≈16%<br>(em tính)",
+"9,1%"
+],
+[
+"Lý do chính",
+"Bật lại sau dịch",
+"Xuất khẩu,<br>đầu tư công (ADB)"
+]
+]
+],
+[
+"p",
+"Năm 2021 nhiều nơi đóng cửa vì dịch nên năm 2022 thu nhập bật lại; năm nay không có cú bật ấy. So với láng giềng, xem bài <a href=\"/f0/viet-nam-vuot-thai-lan-gdp.html\">Việt Nam vượt Thái Lan?</a>."
+],
+[
+"h2",
+"Nhà anh Thịnh có mấy con đường?"
+],
+[
+"p",
+"Ba con đường, chọn đường nào là việc riêng nhà anh Thịnh, và đường nào cũng có cái được, cái giá:"
+],
+[
+"ul",
+[
+"<b>Mỗi năm đo lương thật</b> (tăng lương trừ tăng giá): rõ con số, nhưng tự nó không làm túi dày thêm.",
+"<b>Học thêm kỹ năng, xem ngành đang tuyển:</b> có thể tăng thu nhập, nhưng tốn thời gian, tiền học và không chắc kết quả.",
+"<b>Giữ phần để dành không thua giá:</b> mỗi kỳ đáo hạn, so lãi nhận được với CPI (bình quân 11 tháng 2026: 4,44%); kênh nào cũng có cái được và rủi ro riêng. Cách so có ở bài <a href=\"/f0/lai-suat-thuc-la-gi.html\">lãi suất thực là gì</a>."
+]
+],
+[
+"h2",
+"Phép thử 5 phút: lương nhà mình tăng thật bao nhiêu?"
+],
+[
+"ol",
+[
+"Lấy lương tháng này trừ lương cùng tháng năm ngoái, rồi chia cho lương năm ngoái.",
+"Xếp mức: A dưới 5%, B từ 5% đến 10%, C trên 10%. Mốc em tự đặt, không phải lời khuyên chung.",
+"Trừ mức tăng giá (CPI bình quân 11 tháng 2026: 4,44%), phần còn lại là lương thực tế.",
+"Nếu nhà chi nhiều cho nhà ở, điện nước, dùng mức tăng của nhóm đó (9 tháng: 6,68%) cho sát.",
+"Ghi kết quả vào trang đầu sổ chi tiêu, năm sau đo lại. Nhà Thịnh: tăng gần 5,9% (mức B), trừ giá còn khoảng 1,4%."
+]
+],
+[
+"h2",
+"Bẫy hay gặp khi đọc tin GDP 2026"
+],
+[
+"ul",
+[
+"<b>So GDP với lương chưa trừ giá:</b> GDP đã trừ giá, thu nhập 9,1% thì chưa; đặt cạnh nhau là lệch thước.",
+"<b>Coi dự báo là số chắc:</b> 9% và 9,2% là dự báo của ADB, WB; số cả năm do Cục Thống kê công bố sau.",
+"<b>Nghĩ tốc độ nền kinh tế là tốc độ từng túi tiền:</b> phần chạy nhanh nằm ở xuất khẩu khối FDI và đầu tư công."
+]
+],
+[
+"h2",
+"Từ nay đến cuối năm nên theo dõi số nào?"
+],
+[
+"p",
+"Ba số của Cục Thống kê: GDP cả năm 2026 (xem có khoảng 9% như dự báo), CPI tháng 12, và thu nhập lao động quý IV đem trừ mức tăng giá. Theo dự báo của WB, lạm phát bình quân 2027 có thể lên 5,5%."
+],
+[
+"p",
+"Muốn tính lương thực tế của nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: VietnamPlus 9/12/2026 (ADB, WB); CafeF 9/12/2026; VietnamNet 9/12/2026; VnExpress 3/10/2026 và VietnamPlus 3/10/2026 (Cục Thống kê); Thanh Tra 10/10/2026; Thị trường Tài chính Tiền tệ 3/12/2026 và 19/1/2023; Cục Thống kê 29/12/2022. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-14"
+},
+{
+"slug": "trai-phieu-chinh-phu-dao-han-2035-no-cong",
+"kw": "trái phiếu Chính phủ đáo hạn 2035",
+"grp": 8,
+"title": "Trái phiếu Chính phủ đáo hạn 2035: 461.893 tỷ, ai đang cho vay?",
+"desc": "Trái phiếu Chính phủ đến hạn năm 2035 khoảng 461.893 tỷ, gấp gần 3,2 lần bình quân. Nợ công cuối 2025 là 33,35% GDP, trần 60%. Ai cho Nhà nước vay?",
+"faq": [
+[
+"Nợ công Việt Nam 2026 là bao nhiêu % GDP?",
+"Số mới nhất Kiểm toán Nhà nước nêu là cuối 2025: nợ công hơn 4,28 triệu tỷ đồng, bằng 33,35% GDP, dưới trần 60% (VnExpress 13/12/2026). Dự toán trình Quốc hội dự kiến cuối 2027 khoảng 34–35% GDP."
+],
+[
+"Trái phiếu Chính phủ đáo hạn năm 2035 bao nhiêu?",
+"Khoảng 461.893 tỷ đồng, gấp gần 3,2 lần bình quân hằng năm 2025–2033, vì năm 2025 phát hành chủ yếu kỳ hạn 10 năm (Kiểm toán Nhà nước, VnExpress 13/12/2026)."
+],
+[
+"Việt Nam nợ ai, ai đang nắm trái phiếu Chính phủ?",
+"Chủ yếu trong nước: cuối 2025, BHXH Việt Nam và các doanh nghiệp bảo hiểm nắm 61,6% trái phiếu Chính phủ lưu hành, ngân hàng khoảng 37,1%, khối ngoại khoảng 0,15% (VnExpress 7/9/2026)."
+]
+],
+"rel": [
+"trai-phieu-chinh-phu-la-gi",
+"viet-nam-dang-no-bao-nhieu",
+"thu-ngan-sach-2026-boi-chi",
+"lai-suat-tiet-kiem-thang-12-2026-gui-100-trieu",
+"ty-le-tra-no-tren-thu-nhap-la-gi"
+],
+"body": [
+[
+"p",
+"Bác Hoà (chuyện giả định), 64 tuổi, về hưu, có ba cuốn sổ tiết kiệm cùng đáo hạn ngày 15/3. Đọc tin nợ trái phiếu Chính phủ đến hạn năm 2035 khoảng <b>461.893 tỷ đồng</b>, gấp gần <b>3,2 lần</b> bình quân, bác nhẩm: năm ấy mình 73 tuổi, tiền của mình có sao không?"
+],
+[
+"p",
+"Đọc xong, anh chị biết: vì sao nợ dồn vào năm 2035; nợ công đang cách trần bao xa; và ai đang cho Nhà nước vay, trong đó có cả tiền của nhà mình một cách gián tiếp."
+],
+[
+"h2",
+"Năm 2035 phải trả bao nhiêu nợ trái phiếu Chính phủ?"
+],
+[
+"p",
+"Khoảng <b>461.893 tỷ đồng</b>, gấp gần 3,2 lần bình quân hằng năm giai đoạn 2025–2033 (Kiểm toán Nhà nước, VnExpress 13/12/2026). Em tự chia: bình quân mỗi năm giai đoạn ấy hơn 144 nghìn tỷ."
+],
+[
+"table",
+[
+[
+"Khoản",
+"Số"
+],
+[
+"Đến hạn năm 2035",
+"≈461.893 tỷ"
+],
+[
+"Bình quân/năm<br>2025–2033",
+"hơn 144 nghìn tỷ<br>(em tính)"
+],
+[
+"Phát hành năm 2025",
+"371.500 tỷ<br>(74,3% kế hoạch)"
+]
+]
+],
+[
+"p",
+"Trái phiếu Chính phủ (TPCP) là giấy vay nợ có kỳ hạn, tức thời gian từ lúc vay đến ngày trả gốc: Nhà nước vay tiền, trả lãi đều, đến hạn trả lại gốc. Năm 2025 phát hành chủ yếu kỳ hạn 10 năm, nên gốc dồn về năm 2035, giống ba cuốn sổ gửi cùng ngày thì tiền về cùng ngày."
+],
+[
+"p",
+"Xem thêm <a href=\"/f0/trai-phieu-chinh-phu-la-gi.html\">trái phiếu Chính phủ là gì</a>."
+],
+[
+"h2",
+"Nợ công Việt Nam cách trần 60% bao xa?"
+],
+[
+"p",
+"Cuối 2025, nợ công hơn 4,28 triệu tỷ đồng, bằng <b>33,35% GDP</b>, dưới trần 60% (Kiểm toán Nhà nước). Nợ công gồm nợ Chính phủ, nợ chính quyền địa phương và nợ Chính phủ bảo lãnh, tức khoản vay của đơn vị khác được Chính phủ đứng ra bảo đảm trả."
+],
+[
+"table",
+[
+[
+"Chỉ tiêu",
+"Năm 2025",
+"Trần"
+],
+[
+"Nợ công",
+"33,35% GDP",
+"60% GDP"
+],
+[
+"Trả nợ so với<br>tổng thu",
+"≈16,8%<br>(chi trả nợ)",
+"25% (nghĩa vụ<br>trả nợ trực tiếp)"
+]
+]
+],
+[
+"p",
+"Dòng dưới đo hơi khác nhau: 16,8% là chi trả nợ năm 2025 (hơn 450.291 tỷ), còn trần 25% tính cho nghĩa vụ trả nợ trực tiếp. Tỷ lệ này cho năm 2035 chưa cơ quan nào công bố, em không biết và không đoán."
+],
+[
+"p",
+"Nợ công bình quân 41,88 triệu đồng mỗi người (Kiểm toán Nhà nước); nguồn không nêu dân số dùng để chia, em tính ngược ra khoảng 102 triệu người. Xem thêm <a href=\"/f0/viet-nam-dang-no-bao-nhieu.html\">Việt Nam đang nợ bao nhiêu</a>."
+],
+[
+"h2",
+"Vì sao Nhà nước vẫn phải vay thêm mỗi năm?"
+],
+[
+"p",
+"Vì vừa bù bội chi, tức phần chi nhiều hơn thu, vừa phải vay để trả nợ gốc cũ đến hạn (VnExpress 13/11 và 13/12/2026):"
+],
+[
+"table",
+[
+[
+"Năm 2025",
+"Số"
+],
+[
+"Bội chi",
+"400.163 tỷ<br>(3,1% GDP)"
+],
+[
+"Tổng mức vay (bù<br>bội chi + trả gốc)",
+"hơn 763.900 tỷ"
+],
+[
+"Vay so với bội chi<br>(em tính)",
+"≈1,9 lần"
+]
+]
+],
+[
+"ul",
+[
+"11 tháng 2026, Kho bạc Nhà nước (cơ quan bán trái phiếu thay Chính phủ) phát hành khoảng 392,4 nghìn tỷ, đạt 98,1% kế hoạch đã hạ còn 400.000 tỷ (VnEconomy 12/12/2026).",
+"Tháng 11/2026, kỳ hạn 10 năm vẫn chiếm 72,4% lượng bán được; một tháng chưa nói lên cả năm.",
+"Kiểm toán Nhà nước nhận định gần 1.500 dự án đầu tư công còn chậm tiến độ, dùng nguồn lực chưa hiệu quả tạo thêm áp lực vay nợ. Xem thêm <a href=\"/f0/thu-ngan-sach-2026-boi-chi.html\">thu ngân sách 2026, vì sao vẫn bội chi</a>."
+]
+],
+[
+"h2",
+"Việt Nam nợ ai, ai đang nắm trái phiếu Chính phủ?"
+],
+[
+"p",
+"Chủ yếu là người trong nước: cuối 2025, Bảo hiểm Xã hội (BHXH) Việt Nam và các doanh nghiệp bảo hiểm nắm <b>61,6%</b> TPCP lưu hành, ngân hàng khoảng 37,1% (VnExpress 7/9/2026)."
+],
+[
+"table",
+[
+[
+"Người nắm TPCP<br>(cuối 2025)",
+"Tỷ lệ"
+],
+[
+"BHXH và doanh<br>nghiệp bảo hiểm",
+"61,6%"
+],
+[
+"Ngân hàng",
+"≈37,1%"
+],
+[
+"Khối ngoại<br>(nhà đầu tư nước ngoài)",
+"≈0,15%"
+],
+[
+"Trong nước<br>(em tính)",
+"≈99,85%"
+]
+]
+],
+[
+"p",
+"Em đối chiếu, không phải lời nguồn: lương hưu, phí bảo hiểm, tiền gửi nằm ở quỹ BHXH, quỹ bảo hiểm và ngân hàng. Qua đó, một phần tiền nhà bác Hoà đang gián tiếp cho Nhà nước vay."
+],
+[
+"h2",
+"Năm 2035 có giống Sri Lanka năm 2022 không?"
+],
+[
+"p",
+"Khác ở chỗ quan trọng: Sri Lanka nợ bằng ngoại tệ, còn TPCP Việt Nam vay bằng tiền đồng và năm nay vẫn bán được trong nước gần đủ kế hoạch. Quy mô hai nền kinh tế khác hẳn, nên em không so số nợ."
+],
+[
+"table",
+[
+[
+"Điểm",
+"Sri Lanka 2022",
+"TPCP Việt Nam"
+],
+[
+"Đồng tiền vay",
+"Ngoại tệ",
+"Tiền đồng"
+],
+[
+"Vay mới",
+"Gần như không vay<br>thêm được trên thị<br>trường vốn nước ngoài",
+"11 tháng 2026 bán<br>98,1% kế hoạch"
+],
+[
+"Người dân",
+"Lạm phát 39,1%<br>(5/2022); thuế giá<br>trị gia tăng 8%→12%",
+"Chưa nguồn nào<br>nói tăng thuế<br>để trả nợ này"
+]
+]
+],
+[
+"p",
+"Đầu 2022, Sri Lanka phải trả khoảng 7,3 tỷ USD nợ đến hạn trong 12 tháng (tính cả tư nhân) khi ngoại tệ sẵn có chỉ 1,6 tỷ USD; ngày 19/5/2022 chính thức vỡ nợ (VnExpress)."
+],
+[
+"h2",
+"Sổ tiết kiệm của bác Hoà có bị ảnh hưởng không?"
+],
+[
+"p",
+"Em không biết năm 2035 sẽ ra sao: trong các nguồn em đọc, chưa nguồn nào nói sổ tiết kiệm bị ảnh hưởng, nhưng cũng chưa có số trả nợ năm 2035 để kết luận. Một nhận định đăng trên VnEconomy 12/12/2026 cho rằng ngân hàng đang phải tăng thu hút tiền gửi nên khó mua thêm TPCP."
+],
+[
+"p",
+"Em hiểu là khi người mua ít đi, lợi suất, tức lãi Nhà nước trả khi vay, khó giảm. Bác có ba con đường; chọn đường nào là việc riêng nhà bác, và đường nào cũng có cái được, cái giá:"
+],
+[
+"ul",
+[
+"<b>Rút hết:</b> cầm tiền cho yên tâm, nhưng rút trước hạn thường mất phần lãi, phải hỏi kỹ ngân hàng.",
+"<b>Giữ nguyên:</b> ít việc, nhưng ba sổ vẫn về cùng ngày 15/3, mỗi lần đáo hạn lại quyết một lượt với mức lãi lúc ấy.",
+"<b>Rải kỳ hạn 3, 6, 9 tháng:</b> vài tháng có một sổ đến hạn, nhưng lãi kỳ ngắn có thể khác kỳ dài và phải nhớ nhiều mốc. Xem <a href=\"/f0/lai-suat-tiet-kiem-thang-12-2026-gui-100-trieu.html\">lãi suất tiết kiệm tháng 12/2026</a>."
+]
+],
+[
+"h2",
+"Phép thử 5 phút: tiền nhà mình có dồn về một ngày?"
+],
+[
+"ol",
+[
+"Liệt kê mọi sổ tiết kiệm, khoản gửi, kèm ngày đáo hạn.",
+"Cộng số tiền đáo hạn theo từng tháng, tìm tháng nhiều nhất.",
+"Chia tháng nhiều nhất cho tổng tiền để dành: A dưới 30%, B từ 30% đến 60%, C trên 60%. Mốc em tự đặt, không phải lời khuyên chung.",
+"Ví dụ giả định: ba sổ bằng nhau cùng ngày là 100% (mức C), quyết một lần với mức lãi lúc ấy; rải 3–6–9 tháng thì mỗi lần khoảng 33% (mức B), nhưng lãi kỳ ngắn có thể khác. Cách nào cũng có rủi ro riêng.",
+"Nếu có hợp đồng bảo hiểm, có thể hỏi công ty bảo hiểm quỹ đang đầu tư vào đâu."
+]
+],
+[
+"h2",
+"Bẫy hay gặp khi đọc tin nợ công"
+],
+[
+"ul",
+[
+"<b>So thẳng 461.893 tỷ với Sri Lanka:</b> khác đồng tiền vay, khác quy mô nền kinh tế.",
+"<b>Nghĩ nợ dồn là sắp vỡ nợ:</b> năm 2025 chi trả nợ khoảng 16,8% tổng thu, trần 25%; năm 2035 chưa có số công bố.",
+"<b>Coi kịch bản là dự báo:</b> ví dụ rải sổ ở trên là giả định để so, không phải dự báo."
+]
+],
+[
+"h2",
+"Từ nay nên theo dõi những số nào?"
+],
+[
+"p",
+"Ba số: TPCP phát hành năm tới có chia nhiều kỳ hạn hơn không; lãi trúng thầu kỳ hạn 10 năm (cuối tháng 11/2026 là 4,38%/năm, theo Sở Giao dịch Chứng khoán Hà Nội); và nợ công so với trần, dự toán trình Quốc hội dự kiến cuối 2027 khoảng 34–35% GDP."
+],
+[
+"p",
+"Muốn soát lại kỳ hạn tiền để dành của nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: VnExpress 13/12/2026 (Kiểm toán Nhà nước), 13/11/2026, 7/9/2026; VnEconomy 12/12/2026 (số Hiệp hội Thị trường Trái phiếu Việt Nam); Báo Hải Phòng 9/12/2026 (số Sở Giao dịch Chứng khoán Hà Nội); Tạp chí Kinh tế - Tài chính 17/10/2026; Người Quan Sát 10/11/2026; VnExpress 4/1, 12/4, 19/5, 1/6/2022 (Sri Lanka). Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+]
+],
+"date": "2026-12-14"
 }
 ]
