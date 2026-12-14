@@ -36,15 +36,15 @@
 - **[4] Ngân hàng được phép đóng tài khoản không giao dịch từ 3 năm trở lên** – VnExpress Kinh doanh · Fri, 11 Dec 2026
   Ngân hàng được đóng tài khoản không giao dịch từ 3 năm nếu chưa sinh trắc học hoặc thông tin hết hạn, số dư còn lại sẽ trả khi có yêu cầu.
   https://vnexpress.net/ngan-hang-duoc-phep-dong-tai-khoan-khong-giao-dich-tu-3-nam-tro-len-5154928.html
-- **[4] WGC: 'Giá vàng khó giảm mạnh năm tới, trừ khi có cú sốc lớn'** – VnExpress Kinh doanh · Fri, 11 Dec 2026
-  Hội đồng Vàng thế giới cho rằng giá vàng có thể phục hồi 10-20% nếu kinh tế xấu đi, hoặc cũng có thể giảm trong biên độ 10% nếu lạm phát dai dẳng.
-  https://vnexpress.net/wgc-gia-vang-kho-giam-manh-nam-toi-tru-khi-co-cu-soc-lon-5154729.html
 - **[4] Động đất 5,8 độ tại Trung Quốc, hàng chục người thiệt mạng** – Tuổi Trẻ Thế giới · 12/14/2026 9:58:
   Trận động đất mạnh 5,8 độ tại tỉnh Cam Túc khiến ít nhất 61 người thiệt mạng, nhiều công trình đổ sập.
   https://tuoitre.vn/dong-dat-58-do-tai-trung-quoc-hang-chuc-nguoi-thiet-mang-100261214094813303.htm
 - **[4] Iran cắt khí đốt tại trung tâm thương mại lớn nhất nước giữa khủng hoảng năng lượng** – Tuổi Trẻ Thế giới · 12/13/2026 5:41:
   Ngày 13-12, Iran đã cắt nguồn cung khí đốt của trung tâm thương mại lớn nhất nước này vì tiêu thụ quá mức.
   https://tuoitre.vn/iran-cat-khi-dot-tai-trung-tam-thuong-mai-lon-nhat-nuoc-giua-khung-hoang-nang-luong-100261213171546294.htm
+- **[4] Động đất gây thương vong lớn tại Trung Quốc** – Thanh Niên Thế giới · Tue, 15 Dec 26 0
+  Rạng sáng qua (14.12), một trận động đất mạnh 5,8 độ Richter đã xảy ra tại huyện Hội Ninh (TP.Bạch Ngân, tỉnh Cam Túc, tây bắc Trung Quốc) gây thiệt hại nghiêm trọng về người và tài sản.
+  https://thanhnien.vn/dong-dat-gay-thuong-vong-lon-tai-trung-quoc-185261214191420951.htm
 - **[4] Động đất mạnh tại Trung Quốc, 14 người thiệt mạng, hàng chục người bị thương** – Thanh Niên Thế giới · Mon, 14 Dec 26 0
   Ít nhất 14 người đã thiệt mạng và hàng chục người khác bị thương trong trận động đất mạnh tại tỉnh Cam Túc, tây bắc Trung Quốc vào rạng sáng 14.12.
   https://thanhnien.vn/dong-dat-manh-tai-trung-quoc-14-nguoi-thiet-mang-hang-chuc-nguoi-bi-thuong-185261214091627865.htm
