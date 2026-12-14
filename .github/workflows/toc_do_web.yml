@@ -1,40 +1,67 @@
 name: Do toc do web (Lighthouse, hoc Chrome DevTools)
+# F3 (14/12 Phong Web): co nguong – Toc do < 70 hoac CLS > 0,1 o trang nao thi mo issue.
+# Do 5 trang, moi trang 2 lan lay diem cao hon (may GitHub dao dong +-10 diem giua cac lan).
 on:
   schedule:
     - cron: "41 0 * * 1"
   workflow_dispatch:
 permissions:
   contents: write
+  issues: write
+concurrency:
+  group: toc-do-web
+  cancel-in-progress: false
 jobs:
   lh:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 20 }
-      - name: Lighthouse 3 trang (dien thoai)
+        with: { node-version: 22 }
+      - name: Lighthouse 5 trang (dien thoai), 2 lan moi trang
         run: |
           npm i -g lighthouse@12.2.1 >/dev/null 2>&1
           mkdir -p /tmp/lh
-          for u in "" "dinh-gia-co-phieu.html" "f0/"; do
+          for u in "" "dinh-gia-co-phieu.html" "f0/" "ma/FPT.html" "gia-vang-sjc-hom-nay.html"; do
             n=$(echo "trang_${u:-chu}" | tr '/.' '__')
-            lighthouse "https://chungkhoanhuynguyen.com/$u" --quiet --chrome-flags="--headless=new --no-sandbox" \
-              --only-categories=performance,seo,accessibility,best-practices --output=json --output-path=/tmp/lh/$n.json || true
+            for k in 1 2; do
+              lighthouse "https://chungkhoanhuynguyen.com/$u" --quiet --chrome-flags="--headless=new --no-sandbox" \
+                --only-categories=performance,seo,accessibility,best-practices --output=json --output-path=/tmp/lh/${n}__$k.json || true
+            done
           done
           python3 - <<'PY'
-          import json,glob,datetime
-          out=["# Tốc độ web – Lighthouse điện thoại (%s)"%datetime.date.today(),"","| Trang | Tốc độ | SEO | Dễ dùng | Chuẩn | LCP | CLS | Cần sửa |","|---|---|---|---|---|---|---|---|"]
+          import json,glob,datetime,collections
+          G=collections.defaultdict(list)
           for f in sorted(glob.glob('/tmp/lh/*.json')):
-              try: j=json.load(open(f))
-              except Exception: continue
+              try: G[f.rsplit('__',1)[0]].append(json.load(open(f)))
+              except Exception: pass
+          out=["# Tốc độ web – Lighthouse điện thoại (%s)"%datetime.date.today(),"",
+               "Mỗi trang đo 2 lần, lấy lần tốc độ cao hơn. Ngưỡng báo: tốc độ < 70 hoặc CLS > 0,1.","",
+               "| Trang | Tốc độ | SEO | Dễ dùng | Chuẩn | LCP | TBT | CLS | Cần sửa |","|---|---|---|---|---|---|---|---|---|"]
+          bao=[]
+          for k,js in sorted(G.items()):
+              j=max(js,key=lambda j:(j.get('categories',{}).get('performance',{}).get('score') or 0))
               c=j.get('categories',{}); a=j.get('audits',{})
-              s=lambda k:int((c.get(k,{}).get('score') or 0)*100)
+              s=lambda k:int(round((c.get(k,{}).get('score') or 0)*100))
               bad=[v['title'] for v in a.values() if v.get('score') is not None and v.get('score')<0.5 and v.get('details',{}).get('type') in('opportunity','table')][:3]
-              out.append("| %s | %d | %d | %d | %d | %s | %s | %s |"%(j.get('finalUrl','')[-40:],s('performance'),s('seo'),s('accessibility'),s('best-practices'),a.get('largest-contentful-paint',{}).get('displayValue',''),a.get('cumulative-layout-shift',{}).get('displayValue',''),'; '.join(bad)))
+              cls=a.get('cumulative-layout-shift',{}).get('numericValue') or 0
+              url=j.get('finalUrl','').replace('https://chungkhoanhuynguyen.com','') or '/'
+              out.append("| %s | %d | %d | %d | %d | %s | %s | %s | %s |"%(url,s('performance'),s('seo'),s('accessibility'),s('best-practices'),
+                  a.get('largest-contentful-paint',{}).get('displayValue',''),a.get('total-blocking-time',{}).get('displayValue',''),
+                  a.get('cumulative-layout-shift',{}).get('displayValue',''),'; '.join(bad)))
+              if s('performance')<70 or cls>0.1: bao.append("- %s: tốc độ %d, CLS %.3f"%(url,s('performance'),cls))
           open('_kiem/toc_do.md','w').write("\n".join(out)+"\n")
-          print("\n".join(out))
+          open('/tmp/bao.md','w').write("\n".join(bao))
+          print("\n".join(out)); print("DUOI NGUONG:", len(bao))
           PY
       - name: Luu ket qua
         run: |
           git config user.name "lighthouse-bot"; git config user.email "bot@users.noreply.github.com"
           git add _kiem/toc_do.md && git commit -m "Lighthouse $(date +%F)" && git pull --rebase -q && git push || true
+      - name: Bao khi duoi nguong
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          if [ -s /tmp/bao.md ]; then
+            { echo "Trang dưới ngưỡng (tốc độ < 70 hoặc CLS > 0,1), đo $(date +%F):"; cat /tmp/bao.md; echo; echo "Chi tiết: _kiem/toc_do.md. Phòng Web xử lý lượt kế."; } > /tmp/issue.md
+            gh issue create -t "TỐC ĐỘ WEB dưới ngưỡng $(date +%F)" -F /tmp/issue.md || true
+          fi

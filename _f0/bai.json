@@ -6386,11 +6386,15 @@
 "faq": [
 [
 "Xem biểu đồ chứng khoán miễn phí ở đâu?",
-"Trên ứng dụng của công ty chứng khoán, hoặc mục Soi chart trên chungkhoanhuynguyen.com với hơn 250 mã."
+"Trên ứng dụng của công ty chứng khoán, hoặc mục Soi chart trên chungkhoanhuynguyen.com với khoảng 450 mã và chỉ số sàn HOSE, giá đã điều chỉnh 3 năm."
 ],
 [
 "Chỉ xem biểu đồ có đủ để mua cổ phiếu không?",
 "Không nên. Biểu đồ cho biết thời điểm, còn chọn doanh nghiệp nào cần xem báo cáo tài chính và định giá."
+],
+[
+"Nến xanh nhiều hơn nến đỏ thì chỉ số có chắc tăng không?",
+"Không. Năm 2026 VN-Index có 104 nến xanh và 129 nến đỏ (đến 11/12), nhưng cả năm chỉ giảm khoảng 7%. Số nến chỉ cho biết bao nhiêu phiên đóng cửa cao hơn giá mở cửa, không cho biết mỗi phiên đi được bao xa."
 ]
 ],
 "rel": [
@@ -6401,15 +6405,107 @@
 "add": [
 [
 "h2",
-"Lỗi người mới hay mắc"
+"Đọc thử VN-Index năm 2026 bằng số thật"
+],
+[
+"p",
+"Lý thuyết nghe thì dễ, nhìn vào một năm thật mới thấy biểu đồ \"nói\" gì và không nói gì. Em lấy VN-Index từ phiên đầu năm 5/1/2026 đến 11/12/2026: 233 phiên, chỉ số đi từ 1.784,49 điểm (đóng cửa 31/12/2025) xuống 1.660,10 điểm, tức khoảng -7,0%."
+],
+[
+"table",
+[
+[
+"Cùng một năm, nhìn ở khung",
+"Số nến",
+"Nến xanh",
+"Dao động trung bình"
+],
+[
+"Ngày",
+"233",
+"104 (45%)",
+"0,89%/phiên"
+],
+[
+"Tuần",
+"48",
+"22 (46%)",
+"2,21%/tuần"
+],
+[
+"Cả năm (đến 11/12)",
+"1",
+"Đỏ",
+"-7,0%"
+]
+]
+],
+[
+"p",
+"Khung ngày nhìn rất \"ồn\": gần như phiên nào cũng có tin, có nến dài nến ngắn. Khung tuần lọc bớt nhiễu, mỗi cây nến là một tuần. Người mới nên mở khung tuần trước để biết mình đang ở đoạn nào của năm, rồi mới xem khung ngày."
+],
+[
+"h2",
+"Một cây nến có râu dưới dài nói gì?"
+],
+[
+"p",
+"Phiên 20/5/2026, VN-Index mở cửa 1.907,10 điểm, có lúc rơi xuống 1.859,22 điểm (thấp hơn giá mở gần 48 điểm), rồi đóng cửa 1.913,23 điểm. Trên biểu đồ đó là một cây nến xanh thân ngắn với râu dưới rất dài, khối lượng khớp lệnh gấp khoảng 1,6 lần trung bình năm."
+],
+[
+"p",
+"Cây nến này kể lại một chuyện đã xảy ra: trong phiên có lực bán mạnh, cuối phiên có lực mua kéo giá về. Nó không cho biết phiên sau đi đâu. Đỉnh cao nhất năm của VN-Index vẫn là phiên 19/5/2026 (cao nhất 1.933,11 điểm), ngay trước cây nến đó."
+],
+[
+"h2",
+"Khối lượng lớn không chỉ đi cùng phiên tăng"
+],
+[
+"p",
+"Sách hay viết \"giá tăng kèm khối lượng lớn mới đáng tin\". Số năm 2026 cho thấy cần đọc kỹ hơn: 10 phiên VN-Index tăng mạnh nhất có khối lượng trung bình gấp 1,25 lần mức trung bình năm, và 10 phiên giảm mạnh nhất cũng gấp đúng 1,25 lần. Khối lượng lớn đi cùng phiên biến động mạnh ở cả hai chiều."
+],
+[
+"p",
+"Vì vậy khi thấy cột khối lượng cao, câu hỏi đúng là \"giá đóng cửa ở đâu so với đầu phiên và so với mấy phiên trước?\", chứ không phải \"khối lượng lớn là tốt\"."
+],
+[
+"h2",
+"Đường MA: cắt lên cắt xuống bao nhiêu lần?"
+],
+[
+"p",
+"Năm 2026 (đến 11/12), VN-Index cắt qua đường trung bình 50 phiên (MA50) 15 lần và cắt qua MA200 cũng 15 lần. Khi thị trường đi ngang, đường MA bị cắt qua lại liên tục, nên một lần cắt riêng lẻ ít có ý nghĩa. Ngày 11/12/2026, chỉ số 1.660,10 điểm nằm dưới MA20 (1.678), MA50 (1.712) và MA200 (1.774). Đây là mô tả vị trí hiện tại, không phải tín hiệu mua bán."
+],
+[
+"h2",
+"Bẫy hay gặp"
 ],
 [
 "ul",
 [
-"Thấy nến xanh dài là mua ngay, mua đúng đỉnh ngắn hạn.",
-"Vẽ quá nhiều chỉ báo, rối mắt mà không quyết định được gì.",
+"<b>Đếm nến thay vì đo độ dài:</b> năm 2026 có 104 nến xanh, nhưng 129 nến đỏ cộng lại kéo chỉ số giảm 7%. Nhìn khung tuần và khung năm để biết tổng.",
+"<b>Thấy nến xanh dài là mua ngay:</b> phiên 8/4/2026 VN-Index tăng 4,71%, mạnh nhất năm; người mua đuổi cuối phiên mua đúng giá cao nhất của ngày.",
+"<b>Vẽ quá nhiều chỉ báo:</b> MA, MACD, RSI, Bollinger cùng lúc làm rối mắt. Người mới chỉ cần nến, khối lượng và 1–2 đường MA.",
 "Bỏ qua khối lượng và xu hướng lớn của khung tuần."
 ]
+],
+[
+"h2",
+"Checklist 5 bước tự đọc một biểu đồ"
+],
+[
+"ol",
+[
+"Mở khung tuần: giá đang ở gần đỉnh, gần đáy hay giữa vùng của 1 năm qua?",
+"Mở khung ngày: 10 phiên gần nhất nến xanh hay đỏ nhiều hơn, thân dài hay ngắn?",
+"Xem cột khối lượng: phiên nào cao bất thường, giá đóng cửa phiên đó ở đâu?",
+"Xem giá so với MA50 và MA200, nhớ là đường MA hay bị cắt qua lại khi thị trường đi ngang.",
+"Ghi lại điều mình thấy trước khi đọc nhận định của người khác, rồi đối chiếu với báo cáo tài chính của doanh nghiệp."
+]
+],
+[
+"p",
+"<i>Nguồn số liệu: giá đóng cửa và khối lượng khớp lệnh VN-Index hằng ngày (dữ liệu mục Soi chart của chungkhoanhuynguyen.com, cập nhật đến phiên 11/12/2026); MA và tỷ lệ do em tự tính. Số quá khứ không cho biết trước tương lai.</i>"
 ]
 ]
 },

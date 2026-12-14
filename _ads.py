@@ -1,6 +1,8 @@
 # Gắn mã Google AdSense (ca-pub-1473458130993450) vào <head> mọi trang .html. Chạy sau mọi bước sinh trang.
 import os, re
 ROOT = os.path.dirname(os.path.abspath(__file__))
+# (14/12) Trang chuyển hướng game sang wuxiaplay.com (12/12) không gắn quảng cáo/đo khách: trang chỉ tồn tại để chuyển đi.
+STUB = lambda s: 'wuxiaplay.com' in s and ('location.replace' in s or 'http-equiv="refresh"' in s)
 PUB = "ca-pub-1473458130993450"
 TAG = ('<meta name="google-adsense-account" content="%s">\n'
        '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=%s" crossorigin="anonymous"></script>\n') % (PUB, PUB)
@@ -10,7 +12,7 @@ for d, ds, fs in os.walk(ROOT):
     for f in fs:
         if not f.endswith('.html'): continue
         p = os.path.join(d, f); s = open(p, encoding='utf-8', errors='ignore').read()
-        if PUB in s or '</head>' not in s: continue
+        if PUB in s or '</head>' not in s or STUB(s): continue
         s = s.replace('</head>', TAG + '</head>', 1); open(p, 'w', encoding='utf-8').write(s); n += 1
 open(os.path.join(ROOT, 'ads.txt'), 'w').write("google.com, pub-1473458130993450, DIRECT, f08c47fec0942fa0\n")
 print("gan adsense", n, "trang")
@@ -42,7 +44,7 @@ for d, ds, fs in os.walk(ROOT):
     for f in fs:
         if not f.endswith('.html'): continue
         p = os.path.join(d, f); s = open(p, encoding='utf-8', errors='ignore').read(); s0 = s
-        if '/ph.js' not in s and '</head>' in s: s = s.replace('</head>', PH + '</head>', 1)
+        if '/ph.js' not in s and '</head>' in s and not STUB(s): s = s.replace('</head>', PH + '</head>', 1)
         s = csp_ph(s)
         if s != s0: open(p, 'w', encoding='utf-8').write(s); m += 1
 print("gan posthog", m, "trang")
@@ -74,7 +76,7 @@ for d, ds, fs in os.walk(ROOT):
     for f in fs:
         if not f.endswith('.html'): continue
         p = os.path.join(d, f); s = open(p, encoding='utf-8', errors='ignore').read(); s0 = s
-        if GA_ID not in s and '<head' in s and '</head>' in s:
+        if GA_ID not in s and '<head' in s and '</head>' in s and not STUB(s):
             s = re.sub(r'(<head[^>]*>)', lambda mm: mm.group(1) + '\n' + GA, s, count=1)
         s = csp_ga(s)
         if s != s0: open(p, 'w', encoding='utf-8').write(s); g += 1
@@ -92,7 +94,7 @@ for d, ds, fs in os.walk(ROOT):
     for f in fs:
         if not f.endswith('.html'): continue
         p = os.path.join(d, f); s = open(p, encoding='utf-8', errors='ignore').read(); s0 = s
-        if '</head>' not in s or TAP in s: continue
+        if '</head>' not in s or TAP in s or STUB(s): continue
         s = re.sub(r'<style id="tap24">.*?</style>\n?', '', s, flags=re.S)
         s = s.replace('</head>', TAP + '</head>', 1)
         if s != s0: open(p, 'w', encoding='utf-8').write(s); t += 1
@@ -106,7 +108,7 @@ for d, ds, fs in os.walk(ROOT):
     for f in fs:
         if not f.endswith('.html'): continue
         p = os.path.join(d, f); s = open(p, encoding='utf-8', errors='ignore').read()
-        if '/hnbar.js' in s or '</head>' not in s: continue
+        if '/hnbar.js' in s or '</head>' not in s or STUB(s): continue
         s = s.replace('</head>', BAR + '</head>', 1); open(p, 'w', encoding='utf-8').write(s); nb += 1
 print("gan thanh nut day", nb, "trang")
 
@@ -144,3 +146,27 @@ for d, ds, fs in os.walk(ROOT):
         s2 = csp_ads(s)
         if s2 != s: open(p, 'w', encoding='utf-8').write(s2); na += 1
 print("mo CSP AdSense", na, "trang")
+
+# (14/12 Phòng Web – tốc độ) Lighthouse 7/12: trang chủ 67 điểm, lỗi "Reduce the impact of third-party code" (GA + AdSense
+# tải ngay khi mở trang, chiếm luồng chính). Đổi 2 thẻ <script async src> thành 1 đoạn nạp trễ: tải khi khách chạm/cuộn/gõ
+# phím lần đầu, hoặc 4 giây sau khi trang tải xong. gtag()/adsbygoogle.push() vẫn xếp hàng trong dataLayer nên không mất sự kiện.
+# Chuỗi vẫn chứa GA_ID và PUB nên các bước gắn ở trên coi như đã gắn (không gắn lặp).
+GA_TAG = '<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>' % GA_ID
+AD_TAG = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=%s" crossorigin="anonymous"></script>' % PUB
+TRE = ('<script id="tre3p">(function(w,d){var u=0;function L(){if(u)return;u=1;'
+       '[["https://www.googletagmanager.com/gtag/js?id=%s"],["https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=%s",1]]'
+       '.forEach(function(a){var s=d.createElement("script");s.async=true;s.src=a[0];if(a[1])s.crossOrigin="anonymous";d.head.appendChild(s)})}'
+       '["pointerdown","keydown","touchstart","scroll"].forEach(function(e){w.addEventListener(e,L,{once:true,passive:true})});'
+       'w.addEventListener("load",function(){setTimeout(L,4000)})})(window,document)</script>') % (GA_ID, PUB)
+nt = 0
+for d, ds, fs in os.walk(ROOT):
+    ds[:] = [x for x in ds if not x.startswith(('.', '_')) and x != 'node_modules']
+    for f in fs:
+        if not f.endswith('.html'): continue
+        p = os.path.join(d, f); s = open(p, encoding='utf-8', errors='ignore').read()
+        if GA_TAG not in s and AD_TAG not in s: continue
+        s2 = s
+        if GA_TAG in s2: s2 = s2.replace(GA_TAG, TRE if 'id="tre3p"' not in s2 else '', 1)
+        if AD_TAG in s2: s2 = s2.replace(AD_TAG, TRE if 'id="tre3p"' not in s2 else '', 1)
+        if s2 != s: open(p, 'w', encoding='utf-8').write(s2); nt += 1
+print("nap tre GA+AdSense", nt, "trang")
