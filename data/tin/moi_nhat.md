@@ -1,4 +1,4 @@
-# Tin nóng 2026-12-15 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-16 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[5] Việt Nam lần đầu chi hơn 1 tỷ USD nhập rau quả Mỹ** – VnExpress Kinh doanh · Tue, 15 Dec 2026
   Mỹ trở thành nguồn cung rau quả lớn thứ hai của Việt Nam, với kim ngạch nhập khẩu lần đầu vượt 1 tỷ USD trong 11 tháng, chiếm gần 31% tổng giá trị nhập khẩu.
@@ -42,9 +42,6 @@
 - **[4] Việt Nam - Hoa Kỳ thúc đẩy sửa đổi hiệp định tránh đánh thuế hai lần** – Tuổi Trẻ Thế giới · 12/15/2026 8:18:
   Việt Nam - Hoa Kỳ đã thống nhất về nguyên tắc dự thảo nghị định thư sửa đổi Hiệp định tránh đánh thuế hai lần. Đây là bước tiến quan trọng để sớm đưa hiệp định vào thực thi, tạo thuận lợi cho hoạt động đầu tư, kinh doanh
   https://tuoitre.vn/viet-nam-hoa-ky-thuc-day-sua-doi-hiep-dinh-tranh-danh-thue-hai-lan-10026121519374683.htm
-- **[4] Động đất 5,8 độ tại Trung Quốc, hàng chục người thiệt mạng** – Tuổi Trẻ Thế giới · 12/14/2026 9:58:
-  Trận động đất mạnh 5,8 độ tại tỉnh Cam Túc khiến ít nhất 61 người thiệt mạng, nhiều công trình đổ sập.
-  https://tuoitre.vn/dong-dat-58-do-tai-trung-quoc-hang-chuc-nguoi-thiet-mang-100261214094813303.htm
 - **[4] Thủ tướng Lê Minh Hưng: Mức thuế dành cho Việt Nam sẽ thấp hơn rất nhiều so với mức vừa qua Mỹ công bố** – Tuổi Trẻ Kinh doanh · 12/15/2026 1:02:
   Thủ tướng Lê Minh Hưng đánh giá việc hoàn tất đàm phán Hiệp định thương mại với Mỹ sẽ mang lại mức thuế ưu đãi, thấp hơn rất nhiều so với mức vừa qua Mỹ công bố.
   https://tuoitre.vn/thu-tuong-le-minh-hung-muc-thue-danh-cho-viet-nam-se-thap-hon-rat-nhieu-so-voi-muc-vua-qua-my-cong-bo-100261215120912393.htm
@@ -75,3 +72,6 @@
 - **[3] Ông Trump thông báo đưa gia đình đầu bếp gốc Hoa đến Mỹ dự tang lễ** – VnExpress Thế giới · Mon, 14 Dec 2026
   Gia đình Jacky Liang đã đến Mỹ, chuẩn bị dự tang lễ người đầu bếp bị nhóm thiếu niên hành hung tử vong ở ga tàu New York.
   https://vnexpress.net/ong-trump-thong-bao-dua-gia-dinh-dau-bep-goc-hoa-den-my-du-tang-le-5155724.html
+- **[3] Chính phủ Bỉ sụp đổ sau thất bại đàm phán ngân sách** – VnExpress Thế giới · Sun, 13 Dec 2026
+  Thủ tướng Bỉ xin từ chức sau khi liên minh cầm quyền không thể đạt thỏa thuận ngân sách, khiến khủng hoảng tại nước này thêm trầm trọng.
+  https://vnexpress.net/chinh-phu-bi-sup-do-sau-that-bai-dam-phan-ngan-sach-5155549.html
