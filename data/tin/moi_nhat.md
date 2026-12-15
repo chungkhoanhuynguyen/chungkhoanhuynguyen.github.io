@@ -18,9 +18,9 @@
 - **[5] Nga đề xuất lập quỹ chung với Mỹ để tái thiết Ukraine** – Tuổi Trẻ Thế giới · 12/14/2026 4:12:
   Đề xuất được đưa ra trong bối cảnh Mỹ được cho là cân nhắc dỡ bỏ trừng phạt với quỹ đầu tư quốc gia của Nga.
   https://tuoitre.vn/nga-de-xuat-lap-quy-chung-voi-my-de-tai-thiet-ukraine-100261214144627806.htm
-- **[5] Tin tức thế giới 14-12: Hôm nay diễn ra hội nghị G20; Ukraine có mùa đông chiến sự 'cứng nhất'** – Tuổi Trẻ Thế giới · 12/14/2026 6:14:
-  Hôm nay Hội nghị thượng đỉnh G20 diễn ra tại Mỹ; Động đất tại tỉnh Cam Túc, Trung Quốc; Cựu Thủ tướng Canada Paul Martin qua đời... là một số tin tức thế giới đáng chú ý sáng 14-12.
-  https://tuoitre.vn/tin-tuc-the-gioi-14-12-hom-nay-dien-ra-hoi-nghi-g20-ukraine-co-mua-dong-chien-su-cung-nhat-100261214050139636.htm
+- **[4] Giáo hoàng lo ngại AI được tích hợp vào hệ thống vũ khí hạt nhân** – VnExpress Thế giới · Tue, 15 Dec 2026
+  Giáo hoàng Leo XIV cảnh báo rủi ro từ sử dụng AI trong quân sự, đặc biệt là vũ khí hạt nhân, và kêu gọi phản đối quân sự hóa không gian vũ trụ.
+  https://vnexpress.net/giao-hoang-lo-ngai-ai-duoc-tich-hop-vao-he-thong-vu-khi-hat-nhan-5156531.html
 - **[4] Đảng Cộng hòa thắng thêm hai ghế Hạ viện, khép lại bầu cử giữa kỳ ở Mỹ** – VnExpress Thế giới · Sun, 13 Dec 2026
   Ứng viên đảng Cộng hòa chiến thắng hai cuộc đua giành ghế đại diện bang Louisiana tại Hạ viện, kết thúc mùa bầu cử giữa kỳ Mỹ năm 2026.
   https://vnexpress.net/dang-cong-hoa-thang-them-hai-ghe-ha-vien-khep-lai-bau-cu-giua-ky-o-my-5155643.html
@@ -39,12 +39,18 @@
 - **[4] Vietnam Airlines phát triển đội tàu bay 12 tỷ USD** – VnExpress Kinh doanh · Mon, 14 Dec 2026
   Vietnam Airlines dự kiến tiếp nhận 69 tàu bay Boeing 737 MAX với tổng giá trị hơn 12 tỷ USD, nhằm chủ động năng lực vận chuyển cho thị trường hàng không trong thập kỷ tới.
   https://vnexpress.net/vietnam-airlines-phat-trien-doi-tau-bay-12-ty-usd-5156074.html
+- **[4] Việt Nam - Hoa Kỳ thúc đẩy sửa đổi hiệp định tránh đánh thuế hai lần** – Tuổi Trẻ Thế giới · 12/15/2026 8:18:
+  Việt Nam - Hoa Kỳ đã thống nhất về nguyên tắc dự thảo nghị định thư sửa đổi Hiệp định tránh đánh thuế hai lần. Đây là bước tiến quan trọng để sớm đưa hiệp định vào thực thi, tạo thuận lợi cho hoạt động đầu tư, kinh doanh
+  https://tuoitre.vn/viet-nam-hoa-ky-thuc-day-sua-doi-hiep-dinh-tranh-danh-thue-hai-lan-10026121519374683.htm
 - **[4] Động đất 5,8 độ tại Trung Quốc, hàng chục người thiệt mạng** – Tuổi Trẻ Thế giới · 12/14/2026 9:58:
   Trận động đất mạnh 5,8 độ tại tỉnh Cam Túc khiến ít nhất 61 người thiệt mạng, nhiều công trình đổ sập.
   https://tuoitre.vn/dong-dat-58-do-tai-trung-quoc-hang-chuc-nguoi-thiet-mang-100261214094813303.htm
 - **[4] Thủ tướng Lê Minh Hưng: Mức thuế dành cho Việt Nam sẽ thấp hơn rất nhiều so với mức vừa qua Mỹ công bố** – Tuổi Trẻ Kinh doanh · 12/15/2026 1:02:
   Thủ tướng Lê Minh Hưng đánh giá việc hoàn tất đàm phán Hiệp định thương mại với Mỹ sẽ mang lại mức thuế ưu đãi, thấp hơn rất nhiều so với mức vừa qua Mỹ công bố.
   https://tuoitre.vn/thu-tuong-le-minh-hung-muc-thue-danh-cho-viet-nam-se-thap-hon-rat-nhieu-so-voi-muc-vua-qua-my-cong-bo-100261215120912393.htm
+- **[4] Giáo hoàng Leo XIV cảnh báo nguy cơ vũ khí hạt nhân tích hợp AI** – Thanh Niên Thế giới · Tue, 15 Dec 26 2
+  Giáo hoàng Leo XIV ngày 15.12 cảnh báo về những rủi ro từ việc sử dụng trí tuệ nhân tạo (AI) trong lĩnh vực quân sự, đặc biệt là đối với vũ khí hạt nhân, đồng thời lên tiếng phản đối việc quân sự hóa không gian.
+  https://thanhnien.vn/giao-hoang-leo-xiv-canh-bao-nguy-co-vu-khi-hat-nhan-tich-hop-ai-185261215200939291.htm
 - **[4] Quốc hội Mỹ thông qua dự luật gỡ lệnh cấm máy bay siêu thanh** – Thanh Niên Thế giới · Tue, 15 Dec 26 0
   Sáng nay (15.12 giờ Việt Nam), các nghị sĩ Mỹ cuối cùng đã thông qua dự luật yêu cầu chính phủ hủy lệnh cấm máy bay siêu thanh hoạt động trên đất liền đã được thi hành hơn nửa thế kỷ qua.
   https://thanhnien.vn/quoc-hoi-my-thong-qua-du-luat-go-lenh-cam-may-bay-sieu-thanh-185261215070349366.htm
@@ -69,9 +75,3 @@
 - **[3] Ông Trump thông báo đưa gia đình đầu bếp gốc Hoa đến Mỹ dự tang lễ** – VnExpress Thế giới · Mon, 14 Dec 2026
   Gia đình Jacky Liang đã đến Mỹ, chuẩn bị dự tang lễ người đầu bếp bị nhóm thiếu niên hành hung tử vong ở ga tàu New York.
   https://vnexpress.net/ong-trump-thong-bao-dua-gia-dinh-dau-bep-goc-hoa-den-my-du-tang-le-5155724.html
-- **[3] Chính phủ Bỉ sụp đổ sau thất bại đàm phán ngân sách** – VnExpress Thế giới · Sun, 13 Dec 2026
-  Thủ tướng Bỉ xin từ chức sau khi liên minh cầm quyền không thể đạt thỏa thuận ngân sách, khiến khủng hoảng tại nước này thêm trầm trọng.
-  https://vnexpress.net/chinh-phu-bi-sup-do-sau-that-bai-dam-phan-ngan-sach-5155549.html
-- **[3] Thaco đề xuất làm khu công nghiệp 4,8 tỷ USD ở Đà Nẵng** – VnExpress Kinh doanh · Tue, 15 Dec 2026
-  Tập đoàn Trường Hải đề xuất đầu tư khu công nghiệp gần 800 ha, vốn 4,8 tỷ USD tại Chu Lai.
-  https://vnexpress.net/thaco-de-xuat-lam-khu-cong-nghiep-4-8-ty-usd-o-da-nang-5156335.html
