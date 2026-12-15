@@ -1,11 +1,17 @@
 # Tin nóng 2026-12-15 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
+- **[5] Việt Nam lần đầu chi hơn 1 tỷ USD nhập rau quả Mỹ** – VnExpress Kinh doanh · Tue, 15 Dec 2026
+  Mỹ trở thành nguồn cung rau quả lớn thứ hai của Việt Nam, với kim ngạch nhập khẩu lần đầu vượt 1 tỷ USD trong 11 tháng, chiếm gần 31% tổng giá trị nhập khẩu.
+  https://vnexpress.net/viet-nam-lan-dau-chi-hon-1-ty-usd-nhap-rau-qua-my-5156414.html
 - **[5] Mỹ ký thỏa thuận thương mại 500 tỷ USD với Ấn Độ** – VnExpress Kinh doanh · Tue, 15 Dec 2026
   Sau gần hai năm đàm phán, Mỹ và Ấn Độ ký thỏa thuận thương mại, trong đó New Delhi dự kiến mua 500 tỷ USD từ Washington.
   https://vnexpress.net/my-ky-thoa-thuan-thuong-mai-500-ty-usd-voi-an-do-5156171.html
 - **[5] Doanh nghiệp Việt ký thỏa thuận tỷ USD mua, thuê máy bay Mỹ** – VnExpress Kinh doanh · Mon, 14 Dec 2026
   Vietnam Airlines ký hợp đồng thuê 19 chiếc 737-8 hơn 3 tỷ USD và thỏa thuận hợp tác về động cơ, còn Sun PhuQuoc Airways mua tối đa 20 máy bay Boeing 777X.
   https://vnexpress.net/doanh-nghiep-viet-ky-thoa-thuan-ty-usd-mua-thue-may-bay-my-5155797.html
+- **[5] Reuters: Nvidia bất ngờ ngừng giao một số dòng chip AI cho Trung Quốc** – Tuổi Trẻ Thế giới · 12/15/2026 5:03:
+  Nvidia đã tạm ngừng xuất khẩu một số dòng chip AI sang Trung Quốc, vốn được Mỹ cho phép xuất khẩu sang quốc gia này.
+  https://tuoitre.vn/reuters-nvidia-bat-ngo-ngung-giao-mot-so-dong-chip-ai-cho-trung-quoc-100261215143225231.htm
 - **[5] Tin tặc dùng AI tấn công NASA và gần 80 cơ quan chính quyền Mỹ** – Tuổi Trẻ Thế giới · 12/15/2026 1:20:
   Một chiến dịch tấn công mạng khai thác lỗ hổng phần mềm Microsoft vừa nhắm vào NASA, Bộ Năng lượng và hàng chục cơ quan chính quyền Mỹ.
   https://tuoitre.vn/tin-tac-dung-ai-tan-cong-nasa-va-gan-80-co-quan-chinh-quyen-my-10026121511022503.htm
@@ -33,15 +39,9 @@
 - **[4] Vietnam Airlines phát triển đội tàu bay 12 tỷ USD** – VnExpress Kinh doanh · Mon, 14 Dec 2026
   Vietnam Airlines dự kiến tiếp nhận 69 tàu bay Boeing 737 MAX với tổng giá trị hơn 12 tỷ USD, nhằm chủ động năng lực vận chuyển cho thị trường hàng không trong thập kỷ tới.
   https://vnexpress.net/vietnam-airlines-phat-trien-doi-tau-bay-12-ty-usd-5156074.html
-- **[4] Giá USD ngân hàng cao hơn thị trường tự do** – VnExpress Kinh doanh · Fri, 11 Dec 2026
-  Ngân hàng ngày thứ hai liên tiếp nâng giá bán USD, chiều nay lên sát 26.300 đồng, cao hơn giá đôla Mỹ trên thị trường tự do.
-  https://vnexpress.net/gia-usd-ngan-hang-cao-hon-thi-truong-tu-do-5155108.html
 - **[4] Động đất 5,8 độ tại Trung Quốc, hàng chục người thiệt mạng** – Tuổi Trẻ Thế giới · 12/14/2026 9:58:
   Trận động đất mạnh 5,8 độ tại tỉnh Cam Túc khiến ít nhất 61 người thiệt mạng, nhiều công trình đổ sập.
   https://tuoitre.vn/dong-dat-58-do-tai-trung-quoc-hang-chuc-nguoi-thiet-mang-100261214094813303.htm
-- **[4] Iran cắt khí đốt tại trung tâm thương mại lớn nhất nước giữa khủng hoảng năng lượng** – Tuổi Trẻ Thế giới · 12/13/2026 5:41:
-  Ngày 13-12, Iran đã cắt nguồn cung khí đốt của trung tâm thương mại lớn nhất nước này vì tiêu thụ quá mức.
-  https://tuoitre.vn/iran-cat-khi-dot-tai-trung-tam-thuong-mai-lon-nhat-nuoc-giua-khung-hoang-nang-luong-100261213171546294.htm
 - **[4] Thủ tướng Lê Minh Hưng: Mức thuế dành cho Việt Nam sẽ thấp hơn rất nhiều so với mức vừa qua Mỹ công bố** – Tuổi Trẻ Kinh doanh · 12/15/2026 1:02:
   Thủ tướng Lê Minh Hưng đánh giá việc hoàn tất đàm phán Hiệp định thương mại với Mỹ sẽ mang lại mức thuế ưu đãi, thấp hơn rất nhiều so với mức vừa qua Mỹ công bố.
   https://tuoitre.vn/thu-tuong-le-minh-hung-muc-thue-danh-cho-viet-nam-se-thap-hon-rat-nhieu-so-voi-muc-vua-qua-my-cong-bo-100261215120912393.htm
