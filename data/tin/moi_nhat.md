@@ -6,6 +6,9 @@
 - **[5] Doanh nghiệp Việt ký thỏa thuận tỷ USD mua, thuê máy bay Mỹ** – VnExpress Kinh doanh · Mon, 14 Dec 2026
   Vietnam Airlines ký hợp đồng thuê 19 chiếc 737-8 hơn 3 tỷ USD và thỏa thuận hợp tác về động cơ, còn Sun PhuQuoc Airways mua tối đa 20 máy bay Boeing 777X.
   https://vnexpress.net/doanh-nghiep-viet-ky-thoa-thuan-ty-usd-mua-thue-may-bay-my-5155797.html
+- **[5] Tin tặc dùng AI tấn công NASA và gần 80 cơ quan chính quyền Mỹ** – Tuổi Trẻ Thế giới · 12/15/2026 1:20:
+  Một chiến dịch tấn công mạng khai thác lỗ hổng phần mềm Microsoft vừa nhắm vào NASA, Bộ Năng lượng và hàng chục cơ quan chính quyền Mỹ.
+  https://tuoitre.vn/tin-tac-dung-ai-tan-cong-nasa-va-gan-80-co-quan-chinh-quyen-my-10026121511022503.htm
 - **[5] Nga đề xuất lập quỹ chung với Mỹ để tái thiết Ukraine** – Tuổi Trẻ Thế giới · 12/14/2026 4:12:
   Đề xuất được đưa ra trong bối cảnh Mỹ được cho là cân nhắc dỡ bỏ trừng phạt với quỹ đầu tư quốc gia của Nga.
   https://tuoitre.vn/nga-de-xuat-lap-quy-chung-voi-my-de-tai-thiet-ukraine-100261214144627806.htm
@@ -36,15 +39,15 @@
 - **[4] Giá dầu thế giới giảm mạnh** – VnExpress Kinh doanh · Fri, 11 Dec 2026
   Giá mỗi thùng dầu giảm gần 6% khi diễn biến mới tại Mỹ và Israel làm dấy lên hy vọng xung đột với Iran sẽ hạ nhiệt.
   https://vnexpress.net/gia-dau-the-gioi-giam-manh-5155126.html
-- **[4] Ngân hàng được phép đóng tài khoản không giao dịch từ 3 năm trở lên** – VnExpress Kinh doanh · Fri, 11 Dec 2026
-  Ngân hàng được đóng tài khoản không giao dịch từ 3 năm nếu chưa sinh trắc học hoặc thông tin hết hạn, số dư còn lại sẽ trả khi có yêu cầu.
-  https://vnexpress.net/ngan-hang-duoc-phep-dong-tai-khoan-khong-giao-dich-tu-3-nam-tro-len-5154928.html
 - **[4] Động đất 5,8 độ tại Trung Quốc, hàng chục người thiệt mạng** – Tuổi Trẻ Thế giới · 12/14/2026 9:58:
   Trận động đất mạnh 5,8 độ tại tỉnh Cam Túc khiến ít nhất 61 người thiệt mạng, nhiều công trình đổ sập.
   https://tuoitre.vn/dong-dat-58-do-tai-trung-quoc-hang-chuc-nguoi-thiet-mang-100261214094813303.htm
 - **[4] Iran cắt khí đốt tại trung tâm thương mại lớn nhất nước giữa khủng hoảng năng lượng** – Tuổi Trẻ Thế giới · 12/13/2026 5:41:
   Ngày 13-12, Iran đã cắt nguồn cung khí đốt của trung tâm thương mại lớn nhất nước này vì tiêu thụ quá mức.
   https://tuoitre.vn/iran-cat-khi-dot-tai-trung-tam-thuong-mai-lon-nhat-nuoc-giua-khung-hoang-nang-luong-100261213171546294.htm
+- **[4] Thủ tướng Lê Minh Hưng: Mức thuế dành cho Việt Nam sẽ thấp hơn rất nhiều so với mức vừa qua Mỹ công bố** – Tuổi Trẻ Kinh doanh · 12/15/2026 1:02:
+  Thủ tướng Lê Minh Hưng đánh giá việc hoàn tất đàm phán Hiệp định thương mại với Mỹ sẽ mang lại mức thuế ưu đãi, thấp hơn rất nhiều so với mức vừa qua Mỹ công bố.
+  https://tuoitre.vn/thu-tuong-le-minh-hung-muc-thue-danh-cho-viet-nam-se-thap-hon-rat-nhieu-so-voi-muc-vua-qua-my-cong-bo-100261215120912393.htm
 - **[4] Quốc hội Mỹ thông qua dự luật gỡ lệnh cấm máy bay siêu thanh** – Thanh Niên Thế giới · Tue, 15 Dec 26 0
   Sáng nay (15.12 giờ Việt Nam), các nghị sĩ Mỹ cuối cùng đã thông qua dự luật yêu cầu chính phủ hủy lệnh cấm máy bay siêu thanh hoạt động trên đất liền đã được thi hành hơn nửa thế kỷ qua.
   https://thanhnien.vn/quoc-hoi-my-thong-qua-du-luat-go-lenh-cam-may-bay-sieu-thanh-185261215070349366.htm
@@ -72,6 +75,3 @@
 - **[3] Chính phủ Bỉ sụp đổ sau thất bại đàm phán ngân sách** – VnExpress Thế giới · Sun, 13 Dec 2026
   Thủ tướng Bỉ xin từ chức sau khi liên minh cầm quyền không thể đạt thỏa thuận ngân sách, khiến khủng hoảng tại nước này thêm trầm trọng.
   https://vnexpress.net/chinh-phu-bi-sup-do-sau-that-bai-dam-phan-ngan-sach-5155549.html
-- **[3] T&T Group và đối tác Mỹ hợp tác sản xuất biocarbon tại Việt Nam** – VnExpress Kinh doanh · Mon, 14 Dec 2026
-  T&T và hai đối tác Mỹ dự kiến phát triển nhà máy sản xuất biocarbon và khí tổng hợp giàu hydro từ nguyên liệu gỗ rừng trồng và phụ phẩm nông nghiệp.
-  https://vnexpress.net/t-t-group-va-doi-tac-my-hop-tac-san-xuat-biocarbon-tai-viet-nam-5155926.html
