@@ -1,5 +1,8 @@
 # Tin nóng 2026-12-15 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
+- **[5] Mỹ ký thỏa thuận thương mại 500 tỷ USD với Ấn Độ** – VnExpress Kinh doanh · Tue, 15 Dec 2026
+  Sau gần hai năm đàm phán, Mỹ và Ấn Độ ký thỏa thuận thương mại, trong đó New Delhi dự kiến mua 500 tỷ USD từ Washington.
+  https://vnexpress.net/my-ky-thoa-thuan-thuong-mai-500-ty-usd-voi-an-do-5156171.html
 - **[5] Doanh nghiệp Việt ký thỏa thuận tỷ USD mua, thuê máy bay Mỹ** – VnExpress Kinh doanh · Mon, 14 Dec 2026
   Vietnam Airlines ký hợp đồng thuê 19 chiếc 737-8 hơn 3 tỷ USD và thỏa thuận hợp tác về động cơ, còn Sun PhuQuoc Airways mua tối đa 20 máy bay Boeing 777X.
   https://vnexpress.net/doanh-nghiep-viet-ky-thoa-thuan-ty-usd-mua-thue-may-bay-my-5155797.html
@@ -42,6 +45,12 @@
 - **[4] Iran cắt khí đốt tại trung tâm thương mại lớn nhất nước giữa khủng hoảng năng lượng** – Tuổi Trẻ Thế giới · 12/13/2026 5:41:
   Ngày 13-12, Iran đã cắt nguồn cung khí đốt của trung tâm thương mại lớn nhất nước này vì tiêu thụ quá mức.
   https://tuoitre.vn/iran-cat-khi-dot-tai-trung-tam-thuong-mai-lon-nhat-nuoc-giua-khung-hoang-nang-luong-100261213171546294.htm
+- **[4] Quốc hội Mỹ thông qua dự luật gỡ lệnh cấm máy bay siêu thanh** – Thanh Niên Thế giới · Tue, 15 Dec 26 0
+  Sáng nay (15.12 giờ Việt Nam), các nghị sĩ Mỹ cuối cùng đã thông qua dự luật yêu cầu chính phủ hủy lệnh cấm máy bay siêu thanh hoạt động trên đất liền đã được thi hành hơn nửa thế kỷ qua.
+  https://thanhnien.vn/quoc-hoi-my-thong-qua-du-luat-go-lenh-cam-may-bay-sieu-thanh-185261215070349366.htm
+- **[4] Thương vong tăng sau trận động đất ở tây bắc Trung Quốc** – Thanh Niên Thế giới · Tue, 15 Dec 26 0
+  Trong điều kiện giá rét, lực lượng cứu hộ tiếp tục tìm kiếm người mắc kẹt bên dưới các công trình đổ sập sau một trận động đất khiến ít nhất 62 người chết, gần 150 người bị thương tại khu vực tây bắc Trung Quốc.
+  https://thanhnien.vn/thuong-vong-tang-sau-tran-dong-dat-o-tay-bac-trung-quoc-185261215065718919.htm
 - **[4] Động đất gây thương vong lớn tại Trung Quốc** – Thanh Niên Thế giới · Tue, 15 Dec 26 0
   Rạng sáng qua (14.12), một trận động đất mạnh 5,8 độ Richter đã xảy ra tại huyện Hội Ninh (TP.Bạch Ngân, tỉnh Cam Túc, tây bắc Trung Quốc) gây thiệt hại nghiêm trọng về người và tài sản.
   https://thanhnien.vn/dong-dat-gay-thuong-vong-lon-tai-trung-quoc-185261214191420951.htm
@@ -51,9 +60,6 @@
 - **[4] Nhật cam kết góp 260 triệu USD đối phó dịch bệnh tương lai** – Thanh Niên Thế giới · Sun, 13 Dec 26 0
   Bộ trưởng Y tế, Lao động và Phúc lợi Nhật Bản Kenichiro Ueno vừa thông báo nước này sẽ đóng góp tối đa 260 triệu USD cho Liên minh Đổi mới sáng tạo về chuẩn bị ứng phó dịch bệnh (CEPI), tổ chức toàn cầu đang nỗ lực thay 
   https://thanhnien.vn/nhat-cam-ket-gop-260-trieu-usd-doi-pho-dich-benh-tuong-lai-185261212213210382.htm
-- **[4] 'Xung đột' giữa AI và lãi suất đối với tăng trưởng kinh tế** – Thanh Niên Thế giới · Sat, 12 Dec 26 0
-  Trong khi sự bùng nổ của ngành trí tuệ nhân tạo (AI) giúp thúc đẩy tăng trưởng kinh tế thế giới, thì lãi suất tăng cao tạo ra cản trở, đồng thời việc đầu tư lớn cho AI lại khiến lãi suất tăng cao.
-  https://thanhnien.vn/xung-dot-giua-ai-va-lai-suat-doi-voi-tang-truong-kinh-te-185261211225119635.htm
 - **[3] Động đất rung chuyển Cam Túc, 61 người chết** – VnExpress Thế giới · Mon, 14 Dec 2026
   Ít nhất 61 người thiệt mạng trong trận động đất 5,8 độ tại Cam Túc, khiến Chủ tịch Tập phải ra chỉ thị khẩn giữa chuyến công du Mỹ.
   https://vnexpress.net/dong-dat-rung-chuyen-cam-tuc-61-nguoi-chet-5155840.html
@@ -66,12 +72,6 @@
 - **[3] Chính phủ Bỉ sụp đổ sau thất bại đàm phán ngân sách** – VnExpress Thế giới · Sun, 13 Dec 2026
   Thủ tướng Bỉ xin từ chức sau khi liên minh cầm quyền không thể đạt thỏa thuận ngân sách, khiến khủng hoảng tại nước này thêm trầm trọng.
   https://vnexpress.net/chinh-phu-bi-sup-do-sau-that-bai-dam-phan-ngan-sach-5155549.html
-- **[3] Mẹ đầu bếp gốc Hoa chưa biết con bị đánh chết ở Mỹ** – VnExpress Thế giới · Fri, 11 Dec 2026
-  Mẹ của đầu bếp gốc Hoa Jacky Liang vẫn thường ngồi ở đầu làng tại quê nhà Quảng Đông, chờ anh trở về mà chưa biết con trai đã bị đánh chết ở New York.
-  https://vnexpress.net/me-dau-bep-goc-hoa-chua-biet-con-bi-danh-chet-o-my-5155062.html
-- **[3] Những dấu hỏi quanh vụ F-16 Mỹ rơi ở Hormuz** – VnExpress Thế giới · Fri, 11 Dec 2026
-  Mỹ chưa làm rõ tình huống khiến F-16 rơi ở eo biển Hormuz, còn truyền thông nêu khả năng không có tên lửa nào khai hỏa trong sự việc.
-  https://vnexpress.net/nhung-dau-hoi-quanh-vu-f-16-my-roi-o-hormuz-5155003.html
 - **[3] T&T Group và đối tác Mỹ hợp tác sản xuất biocarbon tại Việt Nam** – VnExpress Kinh doanh · Mon, 14 Dec 2026
   T&T và hai đối tác Mỹ dự kiến phát triển nhà máy sản xuất biocarbon và khí tổng hợp giàu hydro từ nguyên liệu gỗ rừng trồng và phụ phẩm nông nghiệp.
   https://vnexpress.net/t-t-group-va-doi-tac-my-hop-tac-san-xuat-biocarbon-tai-viet-nam-5155926.html
