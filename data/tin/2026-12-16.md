@@ -18,6 +18,9 @@
 - **[5] Nga đề xuất lập quỹ chung với Mỹ để tái thiết Ukraine** – Tuổi Trẻ Thế giới · 12/14/2026 4:12:
   Đề xuất được đưa ra trong bối cảnh Mỹ được cho là cân nhắc dỡ bỏ trừng phạt với quỹ đầu tư quốc gia của Nga.
   https://tuoitre.vn/nga-de-xuat-lap-quy-chung-voi-my-de-tai-thiet-ukraine-100261214144627806.htm
+- **[5] Trung Quốc dốc sức cứu hộ nạn nhân động đất ở Cam Túc** – Thanh Niên Thế giới · Wed, 16 Dec 26 0
+  Truyền thông Trung Quốc ngày 15.12 đưa tin giới chức nước này tiếp tục triển khai công tác cứu hộ và hỗ trợ ổn định cuộc sống cho những người chịu ảnh hưởng bởi trận động đất mạnh 5,8 độ Richter, xảy ra vào sáng 14.12 th
+  https://thanhnien.vn/trung-quoc-doc-suc-cuu-ho-nan-nhan-dong-dat-o-cam-tuc-185261215202735886.htm
 - **[4] Giáo hoàng lo ngại AI được tích hợp vào hệ thống vũ khí hạt nhân** – VnExpress Thế giới · Tue, 15 Dec 2026
   Giáo hoàng Leo XIV cảnh báo rủi ro từ sử dụng AI trong quân sự, đặc biệt là vũ khí hạt nhân, và kêu gọi phản đối quân sự hóa không gian vũ trụ.
   https://vnexpress.net/giao-hoang-lo-ngai-ai-duoc-tich-hop-vao-he-thong-vu-khi-hat-nhan-5156531.html
@@ -72,6 +75,3 @@
 - **[3] Ông Trump thông báo đưa gia đình đầu bếp gốc Hoa đến Mỹ dự tang lễ** – VnExpress Thế giới · Mon, 14 Dec 2026
   Gia đình Jacky Liang đã đến Mỹ, chuẩn bị dự tang lễ người đầu bếp bị nhóm thiếu niên hành hung tử vong ở ga tàu New York.
   https://vnexpress.net/ong-trump-thong-bao-dua-gia-dinh-dau-bep-goc-hoa-den-my-du-tang-le-5155724.html
-- **[3] Chính phủ Bỉ sụp đổ sau thất bại đàm phán ngân sách** – VnExpress Thế giới · Sun, 13 Dec 2026
-  Thủ tướng Bỉ xin từ chức sau khi liên minh cầm quyền không thể đạt thỏa thuận ngân sách, khiến khủng hoảng tại nước này thêm trầm trọng.
-  https://vnexpress.net/chinh-phu-bi-sup-do-sau-that-bai-dam-phan-ngan-sach-5155549.html
