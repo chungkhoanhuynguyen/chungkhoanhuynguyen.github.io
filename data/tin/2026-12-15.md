@@ -36,9 +36,6 @@
 - **[4] Giá USD ngân hàng cao hơn thị trường tự do** – VnExpress Kinh doanh · Fri, 11 Dec 2026
   Ngân hàng ngày thứ hai liên tiếp nâng giá bán USD, chiều nay lên sát 26.300 đồng, cao hơn giá đôla Mỹ trên thị trường tự do.
   https://vnexpress.net/gia-usd-ngan-hang-cao-hon-thi-truong-tu-do-5155108.html
-- **[4] Giá dầu thế giới giảm mạnh** – VnExpress Kinh doanh · Fri, 11 Dec 2026
-  Giá mỗi thùng dầu giảm gần 6% khi diễn biến mới tại Mỹ và Israel làm dấy lên hy vọng xung đột với Iran sẽ hạ nhiệt.
-  https://vnexpress.net/gia-dau-the-gioi-giam-manh-5155126.html
 - **[4] Động đất 5,8 độ tại Trung Quốc, hàng chục người thiệt mạng** – Tuổi Trẻ Thế giới · 12/14/2026 9:58:
   Trận động đất mạnh 5,8 độ tại tỉnh Cam Túc khiến ít nhất 61 người thiệt mạng, nhiều công trình đổ sập.
   https://tuoitre.vn/dong-dat-58-do-tai-trung-quoc-hang-chuc-nguoi-thiet-mang-100261214094813303.htm
@@ -75,3 +72,6 @@
 - **[3] Chính phủ Bỉ sụp đổ sau thất bại đàm phán ngân sách** – VnExpress Thế giới · Sun, 13 Dec 2026
   Thủ tướng Bỉ xin từ chức sau khi liên minh cầm quyền không thể đạt thỏa thuận ngân sách, khiến khủng hoảng tại nước này thêm trầm trọng.
   https://vnexpress.net/chinh-phu-bi-sup-do-sau-that-bai-dam-phan-ngan-sach-5155549.html
+- **[3] Thaco đề xuất làm khu công nghiệp 4,8 tỷ USD ở Đà Nẵng** – VnExpress Kinh doanh · Tue, 15 Dec 2026
+  Tập đoàn Trường Hải đề xuất đầu tư khu công nghiệp gần 800 ha, vốn 4,8 tỷ USD tại Chu Lai.
+  https://vnexpress.net/thaco-de-xuat-lam-khu-cong-nghiep-4-8-ty-usd-o-da-nang-5156335.html
