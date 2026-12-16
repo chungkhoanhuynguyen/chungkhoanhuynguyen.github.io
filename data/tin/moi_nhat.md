@@ -15,9 +15,6 @@
 - **[5] Tin tặc dùng AI tấn công NASA và gần 80 cơ quan chính quyền Mỹ** – Tuổi Trẻ Thế giới · 12/15/2026 1:20:
   Một chiến dịch tấn công mạng khai thác lỗ hổng phần mềm Microsoft vừa nhắm vào NASA, Bộ Năng lượng và hàng chục cơ quan chính quyền Mỹ.
   https://tuoitre.vn/tin-tac-dung-ai-tan-cong-nasa-va-gan-80-co-quan-chinh-quyen-my-10026121511022503.htm
-- **[5] Nga đề xuất lập quỹ chung với Mỹ để tái thiết Ukraine** – Tuổi Trẻ Thế giới · 12/14/2026 4:12:
-  Đề xuất được đưa ra trong bối cảnh Mỹ được cho là cân nhắc dỡ bỏ trừng phạt với quỹ đầu tư quốc gia của Nga.
-  https://tuoitre.vn/nga-de-xuat-lap-quy-chung-voi-my-de-tai-thiet-ukraine-100261214144627806.htm
 - **[5] Trung Quốc dốc sức cứu hộ nạn nhân động đất ở Cam Túc** – Thanh Niên Thế giới · Wed, 16 Dec 26 0
   Truyền thông Trung Quốc ngày 15.12 đưa tin giới chức nước này tiếp tục triển khai công tác cứu hộ và hỗ trợ ổn định cuộc sống cho những người chịu ảnh hưởng bởi trận động đất mạnh 5,8 độ Richter, xảy ra vào sáng 14.12 th
   https://thanhnien.vn/trung-quoc-doc-suc-cuu-ho-nan-nhan-dong-dat-o-cam-tuc-185261215202735886.htm
@@ -63,9 +60,6 @@
 - **[4] Động đất mạnh tại Trung Quốc, 14 người thiệt mạng, hàng chục người bị thương** – Thanh Niên Thế giới · Mon, 14 Dec 26 0
   Ít nhất 14 người đã thiệt mạng và hàng chục người khác bị thương trong trận động đất mạnh tại tỉnh Cam Túc, tây bắc Trung Quốc vào rạng sáng 14.12.
   https://thanhnien.vn/dong-dat-manh-tai-trung-quoc-14-nguoi-thiet-mang-hang-chuc-nguoi-bi-thuong-185261214091627865.htm
-- **[4] Nhật cam kết góp 260 triệu USD đối phó dịch bệnh tương lai** – Thanh Niên Thế giới · Sun, 13 Dec 26 0
-  Bộ trưởng Y tế, Lao động và Phúc lợi Nhật Bản Kenichiro Ueno vừa thông báo nước này sẽ đóng góp tối đa 260 triệu USD cho Liên minh Đổi mới sáng tạo về chuẩn bị ứng phó dịch bệnh (CEPI), tổ chức toàn cầu đang nỗ lực thay 
-  https://thanhnien.vn/nhat-cam-ket-gop-260-trieu-usd-doi-pho-dich-benh-tuong-lai-185261212213210382.htm
 - **[3] Động đất rung chuyển Cam Túc, 61 người chết** – VnExpress Thế giới · Mon, 14 Dec 2026
   Ít nhất 61 người thiệt mạng trong trận động đất 5,8 độ tại Cam Túc, khiến Chủ tịch Tập phải ra chỉ thị khẩn giữa chuyến công du Mỹ.
   https://vnexpress.net/dong-dat-rung-chuyen-cam-tuc-61-nguoi-chet-5155840.html
@@ -75,3 +69,9 @@
 - **[3] Ông Trump thông báo đưa gia đình đầu bếp gốc Hoa đến Mỹ dự tang lễ** – VnExpress Thế giới · Mon, 14 Dec 2026
   Gia đình Jacky Liang đã đến Mỹ, chuẩn bị dự tang lễ người đầu bếp bị nhóm thiếu niên hành hung tử vong ở ga tàu New York.
   https://vnexpress.net/ong-trump-thong-bao-dua-gia-dinh-dau-bep-goc-hoa-den-my-du-tang-le-5155724.html
+- **[3] Chính phủ Bỉ sụp đổ sau thất bại đàm phán ngân sách** – VnExpress Thế giới · Sun, 13 Dec 2026
+  Thủ tướng Bỉ xin từ chức sau khi liên minh cầm quyền không thể đạt thỏa thuận ngân sách, khiến khủng hoảng tại nước này thêm trầm trọng.
+  https://vnexpress.net/chinh-phu-bi-sup-do-sau-that-bai-dam-phan-ngan-sach-5155549.html
+- **[3] Làn sóng tăng lãi suất trên toàn cầu** – VnExpress Kinh doanh · Wed, 16 Dec 2026
+  4 năm sau đợt thắt chặt hậu Covid-19, hàng loạt quốc gia năm nay lại bước vào chu kỳ nâng lãi mới để ghìm lạm phát.
+  https://vnexpress.net/lan-song-tang-lai-suat-tren-toan-cau-5156350.html
