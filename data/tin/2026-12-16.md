@@ -21,9 +21,6 @@
 - **[4] Giáo hoàng lo ngại AI được tích hợp vào hệ thống vũ khí hạt nhân** – VnExpress Thế giới · Tue, 15 Dec 2026
   Giáo hoàng Leo XIV cảnh báo rủi ro từ sử dụng AI trong quân sự, đặc biệt là vũ khí hạt nhân, và kêu gọi phản đối quân sự hóa không gian vũ trụ.
   https://vnexpress.net/giao-hoang-lo-ngai-ai-duoc-tich-hop-vao-he-thong-vu-khi-hat-nhan-5156531.html
-- **[4] Đảng Cộng hòa thắng thêm hai ghế Hạ viện, khép lại bầu cử giữa kỳ ở Mỹ** – VnExpress Thế giới · Sun, 13 Dec 2026
-  Ứng viên đảng Cộng hòa chiến thắng hai cuộc đua giành ghế đại diện bang Louisiana tại Hạ viện, kết thúc mùa bầu cử giữa kỳ Mỹ năm 2026.
-  https://vnexpress.net/dang-cong-hoa-thang-them-hai-ghe-ha-vien-khep-lai-bau-cu-giua-ky-o-my-5155643.html
 - **[4] Niềm tin lung lay, hàng tỷ USD Bitcoin 'thời tiền sử' tìm chỗ trú** – VnExpress Kinh doanh · Mon, 14 Dec 2026
   Hơn 6.100 Bitcoin đời đầu được dịch chuyển trong tuần, sau cú lao dốc thị trường khi các chủ sở hữu tìm cách né nguy cơ máy tính lượng tử.
   https://vnexpress.net/niem-tin-lung-lay-hang-ty-usd-bitcoin-thoi-tien-su-tim-cho-tru-5155819.html
@@ -57,6 +54,9 @@
 - **[4] Động đất mạnh tại Trung Quốc, 14 người thiệt mạng, hàng chục người bị thương** – Thanh Niên Thế giới · Mon, 14 Dec 26 0
   Ít nhất 14 người đã thiệt mạng và hàng chục người khác bị thương trong trận động đất mạnh tại tỉnh Cam Túc, tây bắc Trung Quốc vào rạng sáng 14.12.
   https://thanhnien.vn/dong-dat-manh-tai-trung-quoc-14-nguoi-thiet-mang-hang-chuc-nguoi-bi-thuong-185261214091627865.htm
+- **[3] Ông Putin có thể đã vạch thời hạn đàm phán với Ukraine** – VnExpress Thế giới · Wed, 16 Dec 2026
+  Báo Mỹ dẫn nguồn thạo tin cho biết Tổng thống Putin đã ấn định tháng 6/2027 là thời điểm Nga bắt đầu đàm phán với Ukraine sau khi kiểm soát toàn bộ vùng Donbass.
+  https://vnexpress.net/ong-putin-co-the-da-vach-thoi-han-dam-phan-voi-ukraine-5156648.html
 - **[3] Báo Mỹ: Jensen Huang có quan hệ với nhiều phụ nữ nước ngoài hơn thừa nhận** – VnExpress Thế giới · Wed, 16 Dec 2026
   CEO Nvidia dường như thừa nhận trước quốc hội Mỹ rằng ông có quan hệ với nhiều phụ nữ nước ngoài hơn những gì từng công khai, theo New York Times.
   https://vnexpress.net/bao-my-jensen-huang-co-quan-he-voi-nhieu-phu-nu-nuoc-ngoai-hon-thua-nhan-5156602.html
