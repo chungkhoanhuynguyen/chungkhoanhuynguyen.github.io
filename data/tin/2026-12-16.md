@@ -42,9 +42,6 @@
 - **[4] Việt Nam - Hoa Kỳ thúc đẩy sửa đổi hiệp định tránh đánh thuế hai lần** – Tuổi Trẻ Thế giới · 12/15/2026 8:18:
   Việt Nam - Hoa Kỳ đã thống nhất về nguyên tắc dự thảo nghị định thư sửa đổi Hiệp định tránh đánh thuế hai lần. Đây là bước tiến quan trọng để sớm đưa hiệp định vào thực thi, tạo thuận lợi cho hoạt động đầu tư, kinh doanh
   https://tuoitre.vn/viet-nam-hoa-ky-thuc-day-sua-doi-hiep-dinh-tranh-danh-thue-hai-lan-10026121519374683.htm
-- **[4] Thủ tướng Lê Minh Hưng: Mức thuế dành cho Việt Nam sẽ thấp hơn rất nhiều so với mức vừa qua Mỹ công bố** – Tuổi Trẻ Kinh doanh · 12/15/2026 1:02:
-  Thủ tướng Lê Minh Hưng đánh giá việc hoàn tất đàm phán Hiệp định thương mại với Mỹ sẽ mang lại mức thuế ưu đãi, thấp hơn rất nhiều so với mức vừa qua Mỹ công bố.
-  https://tuoitre.vn/thu-tuong-le-minh-hung-muc-thue-danh-cho-viet-nam-se-thap-hon-rat-nhieu-so-voi-muc-vua-qua-my-cong-bo-100261215120912393.htm
 - **[4] Giáo hoàng Leo XIV cảnh báo nguy cơ vũ khí hạt nhân tích hợp AI** – Thanh Niên Thế giới · Tue, 15 Dec 26 2
   Giáo hoàng Leo XIV ngày 15.12 cảnh báo về những rủi ro từ việc sử dụng trí tuệ nhân tạo (AI) trong lĩnh vực quân sự, đặc biệt là đối với vũ khí hạt nhân, đồng thời lên tiếng phản đối việc quân sự hóa không gian.
   https://thanhnien.vn/giao-hoang-leo-xiv-canh-bao-nguy-co-vu-khi-hat-nhan-tich-hop-ai-185261215200939291.htm
@@ -60,6 +57,9 @@
 - **[4] Động đất mạnh tại Trung Quốc, 14 người thiệt mạng, hàng chục người bị thương** – Thanh Niên Thế giới · Mon, 14 Dec 26 0
   Ít nhất 14 người đã thiệt mạng và hàng chục người khác bị thương trong trận động đất mạnh tại tỉnh Cam Túc, tây bắc Trung Quốc vào rạng sáng 14.12.
   https://thanhnien.vn/dong-dat-manh-tai-trung-quoc-14-nguoi-thiet-mang-hang-chuc-nguoi-bi-thuong-185261214091627865.htm
+- **[3] Báo Mỹ: Jensen Huang có quan hệ với nhiều phụ nữ nước ngoài hơn thừa nhận** – VnExpress Thế giới · Wed, 16 Dec 2026
+  CEO Nvidia dường như thừa nhận trước quốc hội Mỹ rằng ông có quan hệ với nhiều phụ nữ nước ngoài hơn những gì từng công khai, theo New York Times.
+  https://vnexpress.net/bao-my-jensen-huang-co-quan-he-voi-nhieu-phu-nu-nuoc-ngoai-hon-thua-nhan-5156602.html
 - **[3] Động đất rung chuyển Cam Túc, 61 người chết** – VnExpress Thế giới · Mon, 14 Dec 2026
   Ít nhất 61 người thiệt mạng trong trận động đất 5,8 độ tại Cam Túc, khiến Chủ tịch Tập phải ra chỉ thị khẩn giữa chuyến công du Mỹ.
   https://vnexpress.net/dong-dat-rung-chuyen-cam-tuc-61-nguoi-chet-5155840.html
@@ -69,9 +69,9 @@
 - **[3] Ông Trump thông báo đưa gia đình đầu bếp gốc Hoa đến Mỹ dự tang lễ** – VnExpress Thế giới · Mon, 14 Dec 2026
   Gia đình Jacky Liang đã đến Mỹ, chuẩn bị dự tang lễ người đầu bếp bị nhóm thiếu niên hành hung tử vong ở ga tàu New York.
   https://vnexpress.net/ong-trump-thong-bao-dua-gia-dinh-dau-bep-goc-hoa-den-my-du-tang-le-5155724.html
-- **[3] Chính phủ Bỉ sụp đổ sau thất bại đàm phán ngân sách** – VnExpress Thế giới · Sun, 13 Dec 2026
-  Thủ tướng Bỉ xin từ chức sau khi liên minh cầm quyền không thể đạt thỏa thuận ngân sách, khiến khủng hoảng tại nước này thêm trầm trọng.
-  https://vnexpress.net/chinh-phu-bi-sup-do-sau-that-bai-dam-phan-ngan-sach-5155549.html
 - **[3] Làn sóng tăng lãi suất trên toàn cầu** – VnExpress Kinh doanh · Wed, 16 Dec 2026
   4 năm sau đợt thắt chặt hậu Covid-19, hàng loạt quốc gia năm nay lại bước vào chu kỳ nâng lãi mới để ghìm lạm phát.
   https://vnexpress.net/lan-song-tang-lai-suat-tren-toan-cau-5156350.html
+- **[3] Thaco đề xuất làm khu công nghiệp 4,8 tỷ USD ở Đà Nẵng** – VnExpress Kinh doanh · Tue, 15 Dec 2026
+  Tập đoàn Trường Hải đề xuất đầu tư khu công nghiệp gần 800 ha, vốn 4,8 tỷ USD tại Chu Lai.
+  https://vnexpress.net/thaco-de-xuat-lam-khu-cong-nghiep-4-8-ty-usd-o-da-nang-5156335.html
