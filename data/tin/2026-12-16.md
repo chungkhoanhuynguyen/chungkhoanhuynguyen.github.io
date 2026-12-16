@@ -1,14 +1,5 @@
-# Tin nóng 2026-12-16 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-16 (tự động, 210 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
-- **[5] Việt Nam lần đầu chi hơn 1 tỷ USD nhập rau quả Mỹ** – VnExpress Kinh doanh · Tue, 15 Dec 2026
-  Mỹ trở thành nguồn cung rau quả lớn thứ hai của Việt Nam, với kim ngạch nhập khẩu lần đầu vượt 1 tỷ USD trong 11 tháng, chiếm gần 31% tổng giá trị nhập khẩu.
-  https://vnexpress.net/viet-nam-lan-dau-chi-hon-1-ty-usd-nhap-rau-qua-my-5156414.html
-- **[5] Mỹ ký thỏa thuận thương mại 500 tỷ USD với Ấn Độ** – VnExpress Kinh doanh · Tue, 15 Dec 2026
-  Sau gần hai năm đàm phán, Mỹ và Ấn Độ ký thỏa thuận thương mại, trong đó New Delhi dự kiến mua 500 tỷ USD từ Washington.
-  https://vnexpress.net/my-ky-thoa-thuan-thuong-mai-500-ty-usd-voi-an-do-5156171.html
-- **[5] Doanh nghiệp Việt ký thỏa thuận tỷ USD mua, thuê máy bay Mỹ** – VnExpress Kinh doanh · Mon, 14 Dec 2026
-  Vietnam Airlines ký hợp đồng thuê 19 chiếc 737-8 hơn 3 tỷ USD và thỏa thuận hợp tác về động cơ, còn Sun PhuQuoc Airways mua tối đa 20 máy bay Boeing 777X.
-  https://vnexpress.net/doanh-nghiep-viet-ky-thoa-thuan-ty-usd-mua-thue-may-bay-my-5155797.html
 - **[5] Reuters: Nvidia bất ngờ ngừng giao một số dòng chip AI cho Trung Quốc** – Tuổi Trẻ Thế giới · 12/15/2026 5:03:
   Nvidia đã tạm ngừng xuất khẩu một số dòng chip AI sang Trung Quốc, vốn được Mỹ cho phép xuất khẩu sang quốc gia này.
   https://tuoitre.vn/reuters-nvidia-bat-ngo-ngung-giao-mot-so-dong-chip-ai-cho-trung-quoc-100261215143225231.htm
@@ -21,21 +12,9 @@
 - **[4] Giáo hoàng lo ngại AI được tích hợp vào hệ thống vũ khí hạt nhân** – VnExpress Thế giới · Tue, 15 Dec 2026
   Giáo hoàng Leo XIV cảnh báo rủi ro từ sử dụng AI trong quân sự, đặc biệt là vũ khí hạt nhân, và kêu gọi phản đối quân sự hóa không gian vũ trụ.
   https://vnexpress.net/giao-hoang-lo-ngai-ai-duoc-tich-hop-vao-he-thong-vu-khi-hat-nhan-5156531.html
-- **[4] Niềm tin lung lay, hàng tỷ USD Bitcoin 'thời tiền sử' tìm chỗ trú** – VnExpress Kinh doanh · Mon, 14 Dec 2026
-  Hơn 6.100 Bitcoin đời đầu được dịch chuyển trong tuần, sau cú lao dốc thị trường khi các chủ sở hữu tìm cách né nguy cơ máy tính lượng tử.
-  https://vnexpress.net/niem-tin-lung-lay-hang-ty-usd-bitcoin-thoi-tien-su-tim-cho-tru-5155819.html
-- **[4] Tổng Bí thư, Chủ tịch nước gặp loạt doanh nghiệp logistics, hàng không Mỹ** – VnExpress Kinh doanh · Mon, 14 Dec 2026
-  Tổng Bí thư, Chủ tịch nước Tô Lâm đề nghị FedEx, Atlas Air phát triển đầu mối vận tải hàng hóa hàng không, tăng kết nối Việt Nam với mạng lưới toàn cầu.
-  https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-gap-loat-doanh-nghiep-logistics-hang-khong-my-5155816.html
-- **[4] Khó cho vay vì lãi suất cao, nhân viên ngân hàng chật vật chạy KPI** – VnExpress Kinh doanh · Mon, 14 Dec 2026
-  Vay mua nhà, xe ảm đạm vì lãi suất cao, nhân viên tín dụng cá nhân tìm cách xoay xở chạy KPI bằng mở tài khoản hộ kinh doanh, thẻ tín dụng và bảo hiểm.
-  https://vnexpress.net/kho-cho-vay-vi-lai-suat-cao-nhan-vien-ngan-hang-chat-vat-chay-kpi-5154790.html
-- **[4] Chuyên gia dự báo giá vàng có thể tăng tuần này** – VnExpress Kinh doanh · Mon, 14 Dec 2026
-  Sau đà bán tháo tuần trước, giá vàng dự kiến phục hồi tuần này nhờ việc lợi suất trái phiếu giảm, giá dầu đi xuống và tốc độ tăng lãi suất sẽ chậm lại, theo chuyên gia.
-  https://vnexpress.net/chuyen-gia-du-bao-gia-vang-co-the-tang-tuan-nay-5155630.html
-- **[4] Vietnam Airlines phát triển đội tàu bay 12 tỷ USD** – VnExpress Kinh doanh · Mon, 14 Dec 2026
-  Vietnam Airlines dự kiến tiếp nhận 69 tàu bay Boeing 737 MAX với tổng giá trị hơn 12 tỷ USD, nhằm chủ động năng lực vận chuyển cho thị trường hàng không trong thập kỷ tới.
-  https://vnexpress.net/vietnam-airlines-phat-trien-doi-tau-bay-12-ty-usd-5156074.html
+- **[4] Nga nói đã tìm được điểm chung với Mỹ về vấn đề Ukraine** – Tuổi Trẻ Thế giới · 12/16/2026 2:38:
+  Ngoại trưởng Nga cho biết đã tìm được một số điểm chung với Mỹ trong các cuộc thảo luận về xung đột Ukraine.
+  https://tuoitre.vn/nga-noi-da-tim-duoc-diem-chung-voi-my-ve-van-de-ukraine-100261216142143145.htm
 - **[4] Việt Nam - Hoa Kỳ thúc đẩy sửa đổi hiệp định tránh đánh thuế hai lần** – Tuổi Trẻ Thế giới · 12/15/2026 8:18:
   Việt Nam - Hoa Kỳ đã thống nhất về nguyên tắc dự thảo nghị định thư sửa đổi Hiệp định tránh đánh thuế hai lần. Đây là bước tiến quan trọng để sớm đưa hiệp định vào thực thi, tạo thuận lợi cho hoạt động đầu tư, kinh doanh
   https://tuoitre.vn/viet-nam-hoa-ky-thuc-day-sua-doi-hiep-dinh-tranh-danh-thue-hai-lan-10026121519374683.htm
@@ -63,15 +42,36 @@
 - **[3] Động đất rung chuyển Cam Túc, 61 người chết** – VnExpress Thế giới · Mon, 14 Dec 2026
   Ít nhất 61 người thiệt mạng trong trận động đất 5,8 độ tại Cam Túc, khiến Chủ tịch Tập phải ra chỉ thị khẩn giữa chuyến công du Mỹ.
   https://vnexpress.net/dong-dat-rung-chuyen-cam-tuc-61-nguoi-chet-5155840.html
-- **[3] Mỹ điều tiêm kích, drone đảm bảo an ninh cho hội nghị G20** – VnExpress Thế giới · Mon, 14 Dec 2026
-  Mỹ triển khai nhiều biện pháp bảo vệ, tiến hành đợt siết chặt an ninh chưa từng có tại hạt Miami-Dade nhằm chuẩn bị cho hội nghị thượng đỉnh G20.
-  https://vnexpress.net/my-dieu-tiem-kich-drone-dam-bao-an-ninh-cho-hoi-nghi-g20-5155725.html
-- **[3] Ông Trump thông báo đưa gia đình đầu bếp gốc Hoa đến Mỹ dự tang lễ** – VnExpress Thế giới · Mon, 14 Dec 2026
-  Gia đình Jacky Liang đã đến Mỹ, chuẩn bị dự tang lễ người đầu bếp bị nhóm thiếu niên hành hung tử vong ở ga tàu New York.
-  https://vnexpress.net/ong-trump-thong-bao-dua-gia-dinh-dau-bep-goc-hoa-den-my-du-tang-le-5155724.html
-- **[3] Làn sóng tăng lãi suất trên toàn cầu** – VnExpress Kinh doanh · Wed, 16 Dec 2026
-  4 năm sau đợt thắt chặt hậu Covid-19, hàng loạt quốc gia năm nay lại bước vào chu kỳ nâng lãi mới để ghìm lạm phát.
-  https://vnexpress.net/lan-song-tang-lai-suat-tren-toan-cau-5156350.html
-- **[3] Thaco đề xuất làm khu công nghiệp 4,8 tỷ USD ở Đà Nẵng** – VnExpress Kinh doanh · Tue, 15 Dec 2026
-  Tập đoàn Trường Hải đề xuất đầu tư khu công nghiệp gần 800 ha, vốn 4,8 tỷ USD tại Chu Lai.
-  https://vnexpress.net/thaco-de-xuat-lam-khu-cong-nghiep-4-8-ty-usd-o-da-nang-5156335.html
+- **[3] Khoảnh khắc hiếm thấy tại hội nghị G20 cho thấy mối quan hệ đặc biệt giữa lãnh đạo Mỹ - Nhật** – Tuổi Trẻ Thế giới · 12/16/2026 9:22:
+  Ngoài cuộc hội đàm kéo dài 35 phút bên lề hội nghị G20, Thủ tướng Nhật Bản Takaichi Sanae còn được Tổng thống Mỹ Donald Trump dẫn đi tham quan văn phòng làm việc của ông tại khu nghỉ dưỡng ở bang Florida.
+  https://tuoitre.vn/khoanh-khac-hiem-thay-tai-hoi-nghi-g20-cho-thay-moi-quan-he-dac-biet-giua-lanh-dao-my-nhat-100261216080541215.htm
+- **[3] Báo Mỹ: CEO Jensen Huang thừa nhận quan hệ với nhiều phụ nữ nước ngoài, bị nghi nói dối Quốc hội** – Tuổi Trẻ Thế giới · 12/16/2026 8:53:
+  Theo New York Times, CEO Nvidia Jensen Huang thừa nhận từng qua lại với nhiều phụ nữ nước ngoài hơn những gì ông đã khai.
+  https://tuoitre.vn/bao-my-ceo-jensen-huang-thua-nhan-quan-he-voi-nhieu-phu-nu-nuoc-ngoai-bi-nghi-noi-doi-quoc-hoi-100261216084311962.htm
+- **[3] Tổng thống Trump trách cứ Tổng thống Ukraine, kêu gọi tổ chức bầu cử** – Tuổi Trẻ Thế giới · 12/16/2026 7:33:
+  Tổng thống Mỹ Donald Trump kêu gọi Ukraine nên tổ chức bầu cử, cho rằng Tổng thống Volodymyr Zelensky không muốn đạt được thỏa thuận hòa bình với Nga.
+  https://tuoitre.vn/tong-thong-trump-trach-cu-tong-thong-ukraine-keu-goi-to-chuc-bau-cu-100261216072443488.htm
+- **[3] Ngoại trưởng Mỹ lên tiếng về bức ảnh gặp Ngoại trưởng Lavrov do phía Nga công bố** – Tuổi Trẻ Thế giới · 12/16/2026 6:44:
+  Ngoại trưởng Rubio mô tả cuộc trò chuyện với ông Lavrov chỉ mang tính xã giao, đồng thời khẳng định việc Mỹ duy trì tiếp xúc với Nga là cần thiết để chấm dứt cuộc chiến ở Ukraine.
+  https://tuoitre.vn/ngoai-truong-my-len-tieng-ve-buc-anh-gap-ngoai-truong-lavrov-do-phia-nga-cong-bo-100261216060836141.htm
+- **[3] Lãnh đạo các nước chúc mừng Việt Nam kết thúc đàm phán Hiệp định ART với Mỹ** – Tuổi Trẻ Thế giới · 12/16/2026 5:28:
+  Bên lề Hội nghị thượng đỉnh G20 tại Mỹ, Tổng Bí thư, Chủ tịch nước Tô Lâm đã gặp Tổng Bí thư, Chủ tịch nước Trung Quốc; các Thủ tướng Hà Lan, Ấn Độ, Singapore và Bộ trưởng Ngoại giao Nga. Tại các cuộc gặp, lãnh đạo các n
+  https://tuoitre.vn/lanh-dao-cac-nuoc-chuc-mung-viet-nam-ket-thuc-dam-phan-hiep-dinh-art-voi-my-100261216043649233.htm
+- **[3] Kết thúc đàm phán hiệp định ART: Cộng đồng doanh nghiệp Mỹ tại Việt Nam đã yên tâm hơn** – Tuổi Trẻ Thế giới · 12/15/2026 11:49
+  Với việc hai nước kết thúc đàm phán Hiệp định thương mại đối ứng, công bằng và cân bằng (ART), Hội đồng Kinh doanh Hoa Kỳ - ASEAN tại Việt Nam cho rằng các doanh nghiệp Mỹ đã yên tâm hơn.
+  https://tuoitre.vn/ket-thuc-dam-phan-hiep-dinh-art-cong-dong-doanh-nghiep-my-tai-viet-nam-da-yen-tam-hon-100261215093400973.htm
+- **[3] Tin tức thế giới 15-12: Tổng thống Putin phát đi 'tín hiệu Miami'; Cảnh báo về mối nguy AI tại G20** – Tuổi Trẻ Thế giới · 12/15/2026 6:47:
+  Cảnh báo nghiêm trọng về khả năng AI gây ra sự cố lớn; Thiếu niên 17 tuổi không nhận tội sát hại đầu bếp gốc Hoa ở New York.
+  https://tuoitre.vn/tin-tuc-the-gioi-15-12-tong-thong-putin-phat-di-tin-hieu-miami-canh-bao-ve-moi-nguy-ai-tai-g20-100261215063730452.htm
+- **[3] Doanh nghiệp xuất khẩu: Mừng vì tránh được kịch bản bất lợi, tập trung đàm phán giữ chân khách Mỹ** – Tuổi Trẻ Kinh doanh · 12/15/2026 7:39:
+  Mối quan tâm của doanh nghiệp, đặc biệt là doanh nghiệp xuất khẩu Việt Nam sau khi kết thúc đàm phán đó là sớm ký kết Hiệp định thương mại đối ứng, công bằng và cân bằng Việt - Mỹ để khai thác hiệu quả các cơ hội.
+  https://tuoitre.vn/doanh-nghiep-xuat-khau-mung-vi-tranh-duoc-kich-ban-bat-loi-tap-trung-dam-phan-giu-chan-khach-my-100261215155602782.htm
+- **[3] Gần 4.400 tỉ đồng sang tay tại 3 mã ngân hàng, cổ phiếu PNJ 'cháy hàng'** – Tuổi Trẻ Kinh doanh · 12/15/2026 6:07:
+  Thanh khoản chứng khoán tăng gần 28% trong phiên 15-12, với hàng loạt giao dịch thỏa thuận lớn tại nhóm ngân hàng. Cổ phiếu PNJ tăng trần 3 phiên liên tiếp, dư mua gần 5,9 triệu cổ phiếu tại giá trần.
+  https://tuoitre.vn/gan-4400-ti-dong-sang-tay-tai-3-ma-ngan-hang-co-phieu-pnj-chay-hang-100261215154913143.htm
+- **[3] Giá bất động sản điều chỉnh, người mua vẫn chờ cơ hội xuống tiền** – Tuổi Trẻ Kinh doanh · 12/15/2026 5:51:
+  Sau giai đoạn tăng giá nhanh, thị trường bất động sản Hà Nội đang bước vào nhịp điều chỉnh. Dù tâm lý người mua tích cực hơn, khoảng cách giữa lãi suất vay và khả năng chi trả vẫn là rào cản lớn đối với giao dịch.
+  https://tuoitre.vn/gia-rao-ban-dat-nen-ha-noi-giam-18-chung-cu-giam-13-nguoi-mua-nha-con-cho-gi-100261215154529468.htm
+- **[3] OpenAI tuyên bố vừa giải bài toán hóc búa suốt nhiều thập niên** – Thanh Niên Thế giới · Wed, 16 Dec 26 1
+  Công ty công nghệ Mỹ OpenAI tuyên bố trí tuệ nhân tạo (AI) của hãng đã chứng minh được giả thuyết Beal, một trong những bài toán chưa có lời giải được giới toán học nghiên cứu suốt nhiều thập niên.
+  https://thanhnien.vn/openai-tuyen-bo-vua-giai-bai-toan-hoc-bua-suot-nhieu-thap-nien-185261216123258878.htm
