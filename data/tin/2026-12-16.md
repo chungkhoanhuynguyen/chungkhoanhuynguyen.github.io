@@ -18,9 +18,6 @@
 - **[5] Reuters: Nvidia bất ngờ ngừng giao một số dòng chip AI cho Trung Quốc** – Tuổi Trẻ Thế giới · 12/15/2026 5:03:
   Nvidia đã tạm ngừng xuất khẩu một số dòng chip AI sang Trung Quốc, vốn được Mỹ cho phép xuất khẩu sang quốc gia này.
   https://tuoitre.vn/reuters-nvidia-bat-ngo-ngung-giao-mot-so-dong-chip-ai-cho-trung-quoc-100261215143225231.htm
-- **[5] Tin tặc dùng AI tấn công NASA và gần 80 cơ quan chính quyền Mỹ** – Tuổi Trẻ Thế giới · 12/15/2026 1:20:
-  Một chiến dịch tấn công mạng khai thác lỗ hổng phần mềm Microsoft vừa nhắm vào NASA, Bộ Năng lượng và hàng chục cơ quan chính quyền Mỹ.
-  https://tuoitre.vn/tin-tac-dung-ai-tan-cong-nasa-va-gan-80-co-quan-chinh-quyen-my-10026121511022503.htm
 - **[5] Trung Quốc dốc sức cứu hộ nạn nhân động đất ở Cam Túc** – Thanh Niên Thế giới · Wed, 16 Dec 26 0
   Truyền thông Trung Quốc ngày 15.12 đưa tin giới chức nước này tiếp tục triển khai công tác cứu hộ và hỗ trợ ổn định cuộc sống cho những người chịu ảnh hưởng bởi trận động đất mạnh 5,8 độ Richter, xảy ra vào sáng 14.12 th
   https://thanhnien.vn/trung-quoc-doc-suc-cuu-ho-nan-nhan-dong-dat-o-cam-tuc-185261215202735886.htm
@@ -51,6 +48,9 @@
 - **[4] Việt Nam - Hoa Kỳ thúc đẩy sửa đổi hiệp định tránh đánh thuế hai lần** – Tuổi Trẻ Thế giới · 12/15/2026 8:18:
   Việt Nam - Hoa Kỳ đã thống nhất về nguyên tắc dự thảo nghị định thư sửa đổi Hiệp định tránh đánh thuế hai lần. Đây là bước tiến quan trọng để sớm đưa hiệp định vào thực thi, tạo thuận lợi cho hoạt động đầu tư, kinh doanh
   https://tuoitre.vn/viet-nam-hoa-ky-thuc-day-sua-doi-hiep-dinh-tranh-danh-thue-hai-lan-10026121519374683.htm
+- **[4] Eximbank thông báo chuyển địa điểm và đổi tên Phòng giao dịch Hàng Than tại Hà Nội** – Tuổi Trẻ Kinh doanh · 12/16/2026 7:30:
+  Ngân hàng TMCP Xuất Nhập Khẩu Việt Nam (Eximbank - HOSE: EIB) thông báo chuyển địa điểm Phòng giao dịch Hàng Than, trực thuộc Eximbank Chi nhánh Hà Nội, đồng thời đổi tên thành Phòng giao dịch Eximbank Hoàng Mai.
+  https://tuoitre.vn/eximbank-thong-bao-chuyen-dia-diem-va-doi-ten-phong-giao-dich-hang-than-tai-ha-noi-100261216191008705.htm
 - **[4] Giáo hoàng Leo XIV cảnh báo nguy cơ vũ khí hạt nhân tích hợp AI** – Thanh Niên Thế giới · Tue, 15 Dec 26 2
   Giáo hoàng Leo XIV ngày 15.12 cảnh báo về những rủi ro từ việc sử dụng trí tuệ nhân tạo (AI) trong lĩnh vực quân sự, đặc biệt là đối với vũ khí hạt nhân, đồng thời lên tiếng phản đối việc quân sự hóa không gian.
   https://thanhnien.vn/giao-hoang-leo-xiv-canh-bao-nguy-co-vu-khi-hat-nhan-tich-hop-ai-185261215200939291.htm
