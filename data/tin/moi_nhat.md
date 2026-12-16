@@ -1,5 +1,8 @@
-# Tin nóng 2026-12-16 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-17 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
+- **[6] Mối bất hòa cản trở dự luật quốc phòng nghìn tỷ đô của Mỹ** – VnExpress Thế giới · Thu, 17 Dec 2026
+  4 nghị sĩ Cộng hòa chọn đứng về phía đảng Dân chủ, khiến Hạ viện Mỹ lần thứ hai thất bại trong nỗ lực thúc đẩy dự luật quốc phòng 1.150 tỷ USD.
+  https://vnexpress.net/moi-bat-hoa-can-tro-du-luat-quoc-phong-nghin-ty-do-cua-my-5156632.html
 - **[6] Iran dọa tấn công phủ đầu Mỹ trong 'tương lai rất gần'** – Tuổi Trẻ Thế giới · 12/16/2026 8:26:
   Tướng Iran cảnh báo Tehran có thể sớm tấn công phủ đầu các tàu Mỹ tại eo biển Hormuz, nếu Washington tiếp tục phong tỏa hàng hải.
   https://tuoitre.vn/iran-doa-tan-cong-phu-dau-my-trong-tuong-lai-rat-gan-100261216201955361.htm
@@ -57,6 +60,9 @@
 - **[4] Eximbank thông báo chuyển địa điểm và đổi tên Phòng giao dịch Hàng Than tại Hà Nội** – Tuổi Trẻ Kinh doanh · 12/16/2026 7:30:
   Ngân hàng TMCP Xuất Nhập Khẩu Việt Nam (Eximbank - HOSE: EIB) thông báo chuyển địa điểm Phòng giao dịch Hàng Than, trực thuộc Eximbank Chi nhánh Hà Nội, đồng thời đổi tên thành Phòng giao dịch Eximbank Hoàng Mai.
   https://tuoitre.vn/eximbank-thong-bao-chuyen-dia-diem-va-doi-ten-phong-giao-dich-hang-than-tai-ha-noi-100261216191008705.htm
+- **[4] Đặc phái viên Mỹ chứng kiến Nga - Ukraine trao đổi tù binh** – Thanh Niên Thế giới · Wed, 16 Dec 26 2
+  Nga và Ukraine đang tiếp tục đợt trao đổi tù binh có quy mô lớn nhất từ đầu xung đột tại Belarus dưới sự chứng kiến của các đặc phái viên Mỹ.
+  https://thanhnien.vn/dac-phai-vien-my-chung-kien-nga-ukraine-trao-doi-tu-binh-185261216211451663.htm
 - **[4] Giáo hoàng Leo XIV cảnh báo nguy cơ vũ khí hạt nhân tích hợp AI** – Thanh Niên Thế giới · Tue, 15 Dec 26 2
   Giáo hoàng Leo XIV ngày 15.12 cảnh báo về những rủi ro từ việc sử dụng trí tuệ nhân tạo (AI) trong lĩnh vực quân sự, đặc biệt là đối với vũ khí hạt nhân, đồng thời lên tiếng phản đối việc quân sự hóa không gian.
   https://thanhnien.vn/giao-hoang-leo-xiv-canh-bao-nguy-co-vu-khi-hat-nhan-tich-hop-ai-185261215200939291.htm
@@ -69,9 +75,3 @@
 - **[4] Động đất gây thương vong lớn tại Trung Quốc** – Thanh Niên Thế giới · Tue, 15 Dec 26 0
   Rạng sáng qua (14.12), một trận động đất mạnh 5,8 độ Richter đã xảy ra tại huyện Hội Ninh (TP.Bạch Ngân, tỉnh Cam Túc, tây bắc Trung Quốc) gây thiệt hại nghiêm trọng về người và tài sản.
   https://thanhnien.vn/dong-dat-gay-thuong-vong-lon-tai-trung-quoc-185261214191420951.htm
-- **[4] Động đất mạnh tại Trung Quốc, 14 người thiệt mạng, hàng chục người bị thương** – Thanh Niên Thế giới · Mon, 14 Dec 26 0
-  Ít nhất 14 người đã thiệt mạng và hàng chục người khác bị thương trong trận động đất mạnh tại tỉnh Cam Túc, tây bắc Trung Quốc vào rạng sáng 14.12.
-  https://thanhnien.vn/dong-dat-manh-tai-trung-quoc-14-nguoi-thiet-mang-hang-chuc-nguoi-bi-thuong-185261214091627865.htm
-- **[3] Ông Putin có thể đã vạch thời hạn đàm phán với Ukraine** – VnExpress Thế giới · Wed, 16 Dec 2026
-  Báo Mỹ dẫn nguồn thạo tin cho biết Tổng thống Putin đã ấn định tháng 6/2027 là thời điểm Nga bắt đầu đàm phán với Ukraine sau khi kiểm soát toàn bộ vùng Donbass.
-  https://vnexpress.net/ong-putin-co-the-da-vach-thoi-han-dam-phan-voi-ukraine-5156648.html
