@@ -1,5 +1,8 @@
 # Tin nóng 2026-12-16 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
+- **[6] Iran dọa tấn công phủ đầu Mỹ trong 'tương lai rất gần'** – Tuổi Trẻ Thế giới · 12/16/2026 8:26:
+  Tướng Iran cảnh báo Tehran có thể sớm tấn công phủ đầu các tàu Mỹ tại eo biển Hormuz, nếu Washington tiếp tục phong tỏa hàng hải.
+  https://tuoitre.vn/iran-doa-tan-cong-phu-dau-my-trong-tuong-lai-rat-gan-100261216201955361.htm
 - **[6] Việt Nam chi kỷ lục 1 tỉ USD nhập rau quả Mỹ, táo cherry, nho ngoại sẽ còn rẻ nữa?** – Tuổi Trẻ Kinh doanh · 12/16/2026 5:27:
   Việt Nam lần đầu chi hơn 1 tỉ USD nhập khẩu rau quả từ Mỹ chỉ trong 11 tháng năm 2026, đưa Mỹ trở thành thị trường cung cấp rau quả lớn thứ hai cho Việt Nam, chỉ sau Trung Quốc.
   https://tuoitre.vn/viet-nam-chi-ky-luc-1-ti-usd-nhap-rau-qua-my-tao-cherry-nho-ngoai-se-con-re-nua-100261216165319493.htm
@@ -15,12 +18,12 @@
 - **[5] Doanh nghiệp Việt ký thỏa thuận tỷ USD mua, thuê máy bay Mỹ** – VnExpress Kinh doanh · Mon, 14 Dec 2026
   Vietnam Airlines ký hợp đồng thuê 19 chiếc 737-8 hơn 3 tỷ USD và thỏa thuận hợp tác về động cơ, còn Sun PhuQuoc Airways mua tối đa 20 máy bay Boeing 777X.
   https://vnexpress.net/doanh-nghiep-viet-ky-thoa-thuan-ty-usd-mua-thue-may-bay-my-5155797.html
-- **[5] Reuters: Nvidia bất ngờ ngừng giao một số dòng chip AI cho Trung Quốc** – Tuổi Trẻ Thế giới · 12/15/2026 5:03:
-  Nvidia đã tạm ngừng xuất khẩu một số dòng chip AI sang Trung Quốc, vốn được Mỹ cho phép xuất khẩu sang quốc gia này.
-  https://tuoitre.vn/reuters-nvidia-bat-ngo-ngung-giao-mot-so-dong-chip-ai-cho-trung-quoc-100261215143225231.htm
 - **[5] Trung Quốc dốc sức cứu hộ nạn nhân động đất ở Cam Túc** – Thanh Niên Thế giới · Wed, 16 Dec 26 0
   Truyền thông Trung Quốc ngày 15.12 đưa tin giới chức nước này tiếp tục triển khai công tác cứu hộ và hỗ trợ ổn định cuộc sống cho những người chịu ảnh hưởng bởi trận động đất mạnh 5,8 độ Richter, xảy ra vào sáng 14.12 th
   https://thanhnien.vn/trung-quoc-doc-suc-cuu-ho-nan-nhan-dong-dat-o-cam-tuc-185261215202735886.htm
+- **[4] Đặc phái viên Mỹ giám sát quá trình trao đổi tù binh Nga - Ukraine** – VnExpress Thế giới · Wed, 16 Dec 2026
+  Nga - Ukraine tiếp tục trao đổi hơn 3.400 tù binh, quy mô lớn nhất từ khi nổ ra xung đột, dưới sự giám sát của hai đặc phái viên Mỹ.
+  https://vnexpress.net/dac-phai-vien-my-giam-sat-qua-trinh-trao-doi-tu-binh-nga-ukraine-5156937.html
 - **[4] Giáo hoàng lo ngại AI được tích hợp vào hệ thống vũ khí hạt nhân** – VnExpress Thế giới · Tue, 15 Dec 2026
   Giáo hoàng Leo XIV cảnh báo rủi ro từ sử dụng AI trong quân sự, đặc biệt là vũ khí hạt nhân, và kêu gọi phản đối quân sự hóa không gian vũ trụ.
   https://vnexpress.net/giao-hoang-lo-ngai-ai-duoc-tich-hop-vao-he-thong-vu-khi-hat-nhan-5156531.html
@@ -42,6 +45,9 @@
 - **[4] Vietnam Airlines phát triển đội tàu bay 12 tỷ USD** – VnExpress Kinh doanh · Mon, 14 Dec 2026
   Vietnam Airlines dự kiến tiếp nhận 69 tàu bay Boeing 737 MAX với tổng giá trị hơn 12 tỷ USD, nhằm chủ động năng lực vận chuyển cho thị trường hàng không trong thập kỷ tới.
   https://vnexpress.net/vietnam-airlines-phat-trien-doi-tau-bay-12-ty-usd-5156074.html
+- **[4] Đặc phái viên Mỹ: Đợt trao đổi 3.404 tù binh Nga - Ukraine là 'bước đột phá lớn'** – Tuổi Trẻ Thế giới · 12/16/2026 8:52:
+  Đặc phái viên Mỹ Jared Kushner đã ca ngợi cuộc trao đổi tù binh giữa Ukraine và Nga là một “bước đột phá lớn”.
+  https://tuoitre.vn/dac-phai-vien-my-dot-trao-doi-3404-tu-binh-nga-ukraine-la-buoc-dot-pha-lon-100261216202406712.htm
 - **[4] Nga nói đã tìm được điểm chung với Mỹ về vấn đề Ukraine** – Tuổi Trẻ Thế giới · 12/16/2026 2:38:
   Ngoại trưởng Nga cho biết đã tìm được một số điểm chung với Mỹ trong các cuộc thảo luận về xung đột Ukraine.
   https://tuoitre.vn/nga-noi-da-tim-duoc-diem-chung-voi-my-ve-van-de-ukraine-100261216142143145.htm
@@ -69,9 +75,3 @@
 - **[3] Ông Putin có thể đã vạch thời hạn đàm phán với Ukraine** – VnExpress Thế giới · Wed, 16 Dec 2026
   Báo Mỹ dẫn nguồn thạo tin cho biết Tổng thống Putin đã ấn định tháng 6/2027 là thời điểm Nga bắt đầu đàm phán với Ukraine sau khi kiểm soát toàn bộ vùng Donbass.
   https://vnexpress.net/ong-putin-co-the-da-vach-thoi-han-dam-phan-voi-ukraine-5156648.html
-- **[3] Báo Mỹ: Jensen Huang có quan hệ với nhiều phụ nữ nước ngoài hơn thừa nhận** – VnExpress Thế giới · Wed, 16 Dec 2026
-  CEO Nvidia dường như thừa nhận trước quốc hội Mỹ rằng ông có quan hệ với nhiều phụ nữ nước ngoài hơn những gì từng công khai, theo New York Times.
-  https://vnexpress.net/bao-my-jensen-huang-co-quan-he-voi-nhieu-phu-nu-nuoc-ngoai-hon-thua-nhan-5156602.html
-- **[3] Động đất rung chuyển Cam Túc, 61 người chết** – VnExpress Thế giới · Mon, 14 Dec 2026
-  Ít nhất 61 người thiệt mạng trong trận động đất 5,8 độ tại Cam Túc, khiến Chủ tịch Tập phải ra chỉ thị khẩn giữa chuyến công du Mỹ.
-  https://vnexpress.net/dong-dat-rung-chuyen-cam-tuc-61-nguoi-chet-5155840.html
