@@ -1,0 +1,1 @@
+CH1812TT | 1:9 2:9 3:9 4:9 5:9 6:9 7:9 8:9 9:9 10:9 | 3D ~30% | 18/12 10:00 (07:00 đã qua) | Release video-20261214_0101 | đã soát V1 (soat.txt 0 LỖI, -11,2 LUFS, khung1+bìa3+Shorts đã xem; whisper 8 số = lệch định dạng '1.843 triệu'='1 tỷ 843 triệu', mở KEY_wsp.txt đối chiếu; câu cụt là văn kể) | NV1 18/12 00:36
