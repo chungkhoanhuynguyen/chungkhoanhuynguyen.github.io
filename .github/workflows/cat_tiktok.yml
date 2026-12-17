@@ -1,0 +1,52 @@
+name: Kho TikTok (cat video dai thanh doan 1m30-3m)
+# QL1 18/12: anh Huy – TikTok hẹn 10 ngày, 5 video/ngày; chỉ dùng đoạn trọn ý từ video dài kênh chính đã đạt soát (DAT).
+on:
+  schedule: [{cron: "20 20 * * *"}]   # 03:20 VN hằng ngày: cắt video dài mới
+  workflow_dispatch:
+    inputs:
+      so_key: {description: "Số video dài xử lý lượt này", default: "12"}
+permissions: {contents: write}
+concurrency: {group: cat-tiktok}
+jobs:
+  cat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null && pip install -q numpy pillow opencv-python-headless
+      - env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}", SO: "${{ github.event.inputs.so_key || '12' }}"}
+        run: |
+          mkdir -p _video/tiktok /tmp/tk; touch _video/tiktok/kho.jsonl
+          [ -f _video/tiktok/da_cat.txt ] || touch _video/tiktok/da_cat.txt
+          gh release view tiktok-kho >/dev/null 2>&1 || gh release create tiktok-kho -t "Kho TikTok" -n "Doan 1m30-3m cat tu video dai kenh chinh (QL1 18/12)" >/dev/null
+          # danh sach KEY kenh chinh: lo co DAT.txt, KEY co dong DAT, release co _chuong.txt
+          python3 - > /tmp/ds.txt <<'PY'
+          import glob, json, os, re
+          da = set(open("_video/tiktok/da_cat.txt").read().split())
+          out = []
+          for d in sorted(glob.glob("_video/queue/*/DAT.txt"), reverse=True):
+              lo = d.split("/")[2]
+              try: m = json.load(open(os.path.dirname(d) + "/meta.json", encoding="utf-8"))
+              except Exception: continue
+              dat = open(d, encoding="utf-8").read()
+              for k, v in (m.items() if isinstance(m, dict) else []):
+                  if not isinstance(v, dict) or k in da: continue
+                  if v.get("kenh", "@chungkhoanhuynguyen").strip() != "@chungkhoanhuynguyen": continue
+                  if not re.search(r"^" + re.escape(k) + r"\b", dat, re.M): continue
+                  out.append((lo, k))
+          for lo, k in out: print(lo, k)
+          PY
+          n=0
+          while read LO K; do
+            [ "$n" -ge "$SO" ] && break
+            D=/tmp/tk/$K; mkdir -p $D
+            for f in $K.mp4 $K.srt ${K}_canh.json ${K}_chuong.txt; do gh release download "video-$LO" -p "$f" -D $D --clobber 2>/dev/null; done
+            if [ ! -f $D/$K.mp4 ] || [ ! -f $D/${K}_chuong.txt ] || [ ! -f $D/${K}_canh.json ]; then echo "$K" >> _video/tiktok/da_cat.txt; rm -rf $D; continue; fi
+            META=$(python3 -c "import json,sys;print(json.dumps(json.load(open('_video/queue/$LO/meta.json',encoding='utf-8'))['$K'],ensure_ascii=False))")
+            timeout 1500 python3 _video/tiktok_cat.py $D $K "$META" | tee /tmp/log_$K.txt
+            ls $D/${K}_T*.mp4 >/dev/null 2>&1 && gh release upload tiktok-kho $D/${K}_T*.mp4 --clobber && grep '^KHO ' /tmp/log_$K.txt | sed 's/^KHO //' >> _video/tiktok/kho.jsonl
+            echo "$K" >> _video/tiktok/da_cat.txt; rm -rf $D; n=$((n+1))
+          done < /tmp/ds.txt
+          git config user.name chungkhoanhuynguyen; git config user.email noreply@github.com
+          git add _video/tiktok && git commit -qm "Kho TikTok $(date +%F) [skip ci]" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done || true
+          echo "Kho: $(wc -l < _video/tiktok/kho.jsonl) doan"
