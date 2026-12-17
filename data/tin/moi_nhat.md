@@ -12,9 +12,9 @@
 - **[6] Iran dọa tấn công phủ đầu Mỹ trong 'tương lai rất gần'** – Tuổi Trẻ Thế giới · 12/16/2026 8:26:
   Tướng Iran cảnh báo Tehran có thể sớm tấn công phủ đầu các tàu Mỹ tại eo biển Hormuz, nếu Washington tiếp tục phong tỏa hàng hải.
   https://tuoitre.vn/iran-doa-tan-cong-phu-dau-my-trong-tuong-lai-rat-gan-100261216201955361.htm
-- **[6] Việt Nam chi kỷ lục 1 tỉ USD nhập rau quả Mỹ, táo cherry, nho ngoại sẽ còn rẻ nữa?** – Tuổi Trẻ Kinh doanh · 12/16/2026 5:27:
-  Việt Nam lần đầu chi hơn 1 tỉ USD nhập khẩu rau quả từ Mỹ chỉ trong 11 tháng năm 2026, đưa Mỹ trở thành thị trường cung cấp rau quả lớn thứ hai cho Việt Nam, chỉ sau Trung Quốc.
-  https://tuoitre.vn/viet-nam-chi-ky-luc-1-ti-usd-nhap-rau-qua-my-tao-cherry-nho-ngoai-se-con-re-nua-100261216165319493.htm
+- **[6] Thượng viện Mỹ thông qua dự luật cấm ô tô Trung Quốc đến năm 2042** – Tuổi Trẻ Kinh doanh · 12/17/2026 2:46:
+  Thượng viện Mỹ đã thông qua dự luật cấm nhập khẩu, bán và sản xuất ô tô Trung Quốc tại thị trường này đến năm 2042.
+  https://tuoitre.vn/thuong-vien-my-thong-qua-du-luat-cam-o-to-trung-quoc-den-nam-2042-100261217141413817.htm
 - **[5] Tỷ giá trung tâm lên cao kỷ lục** – VnExpress Kinh doanh · Thu, 17 Dec 2026
   Ngân hàng Nhà nước sáng nay nâng tỷ giá trung tâm thêm 10 đồng, lên 25.717 đồng, mức cao nhất từ trước tới nay, kéo theo giá USD ngân hàng và "chợ đen" tăng mạnh.
   https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html
@@ -30,6 +30,9 @@
 - **[5] Doanh nghiệp Việt ký thỏa thuận tỷ USD mua, thuê máy bay Mỹ** – VnExpress Kinh doanh · Mon, 14 Dec 2026
   Vietnam Airlines ký hợp đồng thuê 19 chiếc 737-8 hơn 3 tỷ USD và thỏa thuận hợp tác về động cơ, còn Sun PhuQuoc Airways mua tối đa 20 máy bay Boeing 777X.
   https://vnexpress.net/doanh-nghiep-viet-ky-thoa-thuan-ty-usd-mua-thue-may-bay-my-5155797.html
+- **[5] Trung Quốc ca ngợi ‘tiến triển đáng kể’ trong quan hệ với Mỹ** – Tuổi Trẻ Thế giới · 12/17/2026 4:31:
+  Ngoại trưởng Vương Nghị đã ca ngợi "những tiến triển đáng kể" trong quan hệ với Mỹ, sau cuộc gặp giữa lãnh đạo hai nước bên lề Hội nghị thượng đỉnh G20.
+  https://tuoitre.vn/trung-quoc-ca-ngoi-tien-trien-dang-ke-trong-quan-he-voi-my-10026121715503237.htm
 - **[5] Trung Quốc dốc sức cứu hộ nạn nhân động đất ở Cam Túc** – Thanh Niên Thế giới · Wed, 16 Dec 26 0
   Truyền thông Trung Quốc ngày 15.12 đưa tin giới chức nước này tiếp tục triển khai công tác cứu hộ và hỗ trợ ổn định cuộc sống cho những người chịu ảnh hưởng bởi trận động đất mạnh 5,8 độ Richter, xảy ra vào sáng 14.12 th
   https://thanhnien.vn/trung-quoc-doc-suc-cuu-ho-nan-nhan-dong-dat-o-cam-tuc-185261215202735886.htm
@@ -54,9 +57,6 @@
 - **[4] Khó cho vay vì lãi suất cao, nhân viên ngân hàng chật vật chạy KPI** – VnExpress Kinh doanh · Mon, 14 Dec 2026
   Vay mua nhà, xe ảm đạm vì lãi suất cao, nhân viên tín dụng cá nhân tìm cách xoay xở chạy KPI bằng mở tài khoản hộ kinh doanh, thẻ tín dụng và bảo hiểm.
   https://vnexpress.net/kho-cho-vay-vi-lai-suat-cao-nhan-vien-ngan-hang-chat-vat-chay-kpi-5154790.html
-- **[4] Chuyên gia dự báo giá vàng có thể tăng tuần này** – VnExpress Kinh doanh · Mon, 14 Dec 2026
-  Sau đà bán tháo tuần trước, giá vàng dự kiến phục hồi tuần này nhờ việc lợi suất trái phiếu giảm, giá dầu đi xuống và tốc độ tăng lãi suất sẽ chậm lại, theo chuyên gia.
-  https://vnexpress.net/chuyen-gia-du-bao-gia-vang-co-the-tang-tuan-nay-5155630.html
 - **[4] Hậu hội nghị G20, Mỹ và Trung Quốc cung cấp thông tin về vấn đề Đài Loan** – Tuổi Trẻ Thế giới · 12/17/2026 12:35
   Trong thông cáo sau hội nghị thượng đỉnh G20, Bộ Ngoại giao Trung Quốc dẫn lại lời Tổng thống Trump nói rằng 'Mỹ không ủng hộ quan điểm và hành động của lãnh đạo Đài Loan'.
   https://tuoitre.vn/hau-hoi-nghi-g20-my-va-trung-quoc-cung-cap-thong-tin-ve-van-de-dai-loan-100261217112831768.htm
