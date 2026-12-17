@@ -40,11 +40,11 @@ jobs:
           while read LO K; do
             [ "$n" -ge "$SO" ] && break
             D=/tmp/tk/$K; mkdir -p $D
-            for f in $K.mp4 $K.srt ${K}_canh.json ${K}_chuong.txt; do gh release download "video-$LO" -p "$f" -D $D --clobber 2>/dev/null; done
+            for f in $K.mp4 $K.srt ${K}_canh.json ${K}_chuong.txt; do gh release download "video-$LO" -p "$f" -D $D --clobber 2>/dev/null || true; done
             if [ ! -f $D/$K.mp4 ] || [ ! -f $D/${K}_chuong.txt ] || [ ! -f $D/${K}_canh.json ]; then echo "$K" >> _video/tiktok/da_cat.txt; rm -rf $D; continue; fi
             META=$(python3 -c "import json,sys;print(json.dumps(json.load(open('_video/queue/$LO/meta.json',encoding='utf-8'))['$K'],ensure_ascii=False))")
-            timeout 1500 python3 _video/tiktok_cat.py $D $K "$META" | tee /tmp/log_$K.txt
-            ls $D/${K}_T*.mp4 >/dev/null 2>&1 && gh release upload tiktok-kho $D/${K}_T*.mp4 --clobber && grep '^KHO ' /tmp/log_$K.txt | sed 's/^KHO //' >> _video/tiktok/kho.jsonl
+            timeout 1500 python3 _video/tiktok_cat.py $D $K "$META" < /dev/null | tee /tmp/log_$K.txt
+            if ls $D/${K}_T*.mp4 >/dev/null 2>&1; then gh release upload tiktok-kho $D/${K}_T*.mp4 --clobber && grep '^KHO ' /tmp/log_$K.txt | sed 's/^KHO //' >> _video/tiktok/kho.jsonl; fi
             echo "$K" >> _video/tiktok/da_cat.txt; rm -rf $D; n=$((n+1))
           done < /tmp/ds.txt
           git config user.name chungkhoanhuynguyen; git config user.email noreply@github.com

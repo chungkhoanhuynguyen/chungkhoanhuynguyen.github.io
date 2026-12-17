@@ -36,6 +36,32 @@ def gop(ch):
         elif s["e"] - s["a"] >= 55: kq.append(s)
     return kq
 
+def _t(x):
+    h, m, r = x.split(":"); s_, ms = r.split(","); return int(h) * 3600 + int(m) * 60 + int(s_) + int(ms) / 1000
+
+def _f(t):
+    t = max(0.0, t); return "%02d:%02d:%02d,%03d" % (t // 3600, t % 3600 // 60, t % 60, round(t % 1 * 1000) % 1000)
+
+def phu_de_to(mp4, srt, a, d):
+    """QL1 18/12: TikTok nhiều người xem không bật tiếng – đốt phụ đề TO (ASS 1080x1920) vào dải giữa video và nút "Phần x/y"."""
+    import subprocess
+    cue = re.findall(r"(\d\d:\d\d:\d\d,\d+) --> (\d\d:\d\d:\d\d,\d+)\n(.+?)(?:\n\n|\Z)", open(srt, encoding="utf-8").read(), re.S)
+    ev = []
+    for b, e, t in cue:
+        b, e = _t(b) - a, _t(e) - a
+        if e <= 0 or b >= d: continue
+        f = lambda x: "%d:%02d:%05.2f" % (x // 3600, x % 3600 // 60, x % 60)
+        ev.append("Dialogue: 0,%s,%s,S,,0,0,0,,%s" % (f(max(0, b)), f(min(e, d)), t.strip().replace("\n", " ").replace("{", "(").replace("}", ")")))
+    if not ev: return
+    s2 = mp4 + ".ass"
+    open(s2, "w", encoding="utf-8").write("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\n"
+        "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
+        "Style: S,DejaVu Sans,50,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,5,0,2,70,70,448,1\n\n[Events]\n"
+        "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n" + "\n".join(ev) + "\n")
+    tmp = mp4 + ".tmp.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp4, "-vf", "ass=" + s2, "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "copy", tmp], check=True)
+    os.replace(tmp, mp4); os.remove(s2)
+
 def ten_ch(t):
     t = re.sub(r"^(chương|chuong)\s*\d+\s*[–-]\s*", "", t, flags=re.I).strip()
     return "Mở đầu" if t.lower() == "mở đầu" else t
@@ -49,7 +75,8 @@ def main(od, key, meta):
     segs = gop(chuong(os.path.join(od, key + "_chuong.txt"), tong))
     n = len(segs)
     for i, s in enumerate(segs, 1):
-        dau = ten_ch(s["ts"][0])
+        tt = [ten_ch(x) for x in s["ts"] if "huy nguyễn" not in x.lower() and "phép thử" not in x.lower()] or [ten_ch(s["ts"][0])]
+        dau = tt[0]
         if i == 1: hook = meta.get("reel_hook") or "|".join(meta.get("bia_hook") or [chu_de.upper()])
         else:
             l1 = chu_de.upper(); l1 = l1 if len(l1) <= 30 else l1[:28].rsplit(" ", 1)[0] + "…"
@@ -58,7 +85,10 @@ def main(od, key, meta):
         os.environ["DMIN"] = str(max(50.0, s["e"] - s["a"] - 30))
         o = os.path.join(od, "%s_T%d.mp4" % (key, i))
         try:
+            a0 = cat_short.bat_dau_cau(src, float(s["a"]))
             d = cat_short.cat(src, o, float(s["a"]), float(s["e"] - s["a"] + 1.5), hook, "Phần %d/%d · Xem full trên YouTube" % (i, n))
+            try: phu_de_to(o, os.environ["SRT"], max(0.0, a0), d)
+            except Exception as e: print("phu de loi", e, flush=True)
         except Exception as e:
             print("loi", key, i, e, flush=True); continue
         cap = tieu if i == 1 else "%s – %s (phần %d/%d)" % (chu_de, dau, i, n)
