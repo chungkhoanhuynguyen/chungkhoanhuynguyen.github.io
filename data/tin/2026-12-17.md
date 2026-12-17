@@ -3,6 +3,9 @@
 - **[6] Mối bất hòa cản trở dự luật quốc phòng nghìn tỷ đô của Mỹ** – VnExpress Thế giới · Thu, 17 Dec 2026
   4 nghị sĩ Cộng hòa chọn đứng về phía đảng Dân chủ, khiến Hạ viện Mỹ lần thứ hai thất bại trong nỗ lực thúc đẩy dự luật quốc phòng 1.150 tỷ USD.
   https://vnexpress.net/moi-bat-hoa-can-tro-du-luat-quoc-phong-nghin-ty-do-cua-my-5156632.html
+- **[6] Tổng thống Zelensky nói 'vô lý' khi Mỹ nghi ngờ Ukraine thiếu thiện chí thỏa thuận hòa bình** – Tuổi Trẻ Thế giới · 12/17/2026 7:16:
+  Tổng thống Zelensky phản ứng sau khi Tổng thống Trump bày tỏ nghi ngờ về thiện chí đạt được thỏa thuận hòa bình của nhà lãnh đạo Ukraine.
+  https://tuoitre.vn/tong-thong-zelensky-noi-vo-ly-khi-my-nghi-ngo-ukraine-thieu-thien-chi-thoa-thuan-hoa-binh-100261217060640707.htm
 - **[6] Iran dọa tấn công phủ đầu Mỹ trong 'tương lai rất gần'** – Tuổi Trẻ Thế giới · 12/16/2026 8:26:
   Tướng Iran cảnh báo Tehran có thể sớm tấn công phủ đầu các tàu Mỹ tại eo biển Hormuz, nếu Washington tiếp tục phong tỏa hàng hải.
   https://tuoitre.vn/iran-doa-tan-cong-phu-dau-my-trong-tuong-lai-rat-gan-100261216201955361.htm
@@ -48,6 +51,9 @@
 - **[4] Vietnam Airlines phát triển đội tàu bay 12 tỷ USD** – VnExpress Kinh doanh · Mon, 14 Dec 2026
   Vietnam Airlines dự kiến tiếp nhận 69 tàu bay Boeing 737 MAX với tổng giá trị hơn 12 tỷ USD, nhằm chủ động năng lực vận chuyển cho thị trường hàng không trong thập kỷ tới.
   https://vnexpress.net/vietnam-airlines-phat-trien-doi-tau-bay-12-ty-usd-5156074.html
+- **[4] Tin tức thế giới 17-12: Nội dung thảo luận của lãnh đạo Mỹ - Trung; 4 tàu dầu cháy ở Hormuz** – Tuổi Trẻ Thế giới · 12/17/2026 6:32:
+  Iran tuyên bố bắt đầu 'giai đoạn quản lý mới' ở Hormuz; Tổng thống Zelensky lý giải cách suy nghĩ của Tổng thống Trump.
+  https://tuoitre.vn/tin-tuc-the-gioi-17-12-noi-dung-thao-luan-cua-lanh-dao-my-trung-4-tau-dau-chay-o-hormuz-100261217061538905.htm
 - **[4] Đặc phái viên Mỹ: Đợt trao đổi 3.404 tù binh Nga - Ukraine là 'bước đột phá lớn'** – Tuổi Trẻ Thế giới · 12/16/2026 8:52:
   Đặc phái viên Mỹ Jared Kushner đã ca ngợi cuộc trao đổi tù binh giữa Ukraine và Nga là một “bước đột phá lớn”.
   https://tuoitre.vn/dac-phai-vien-my-dot-trao-doi-3404-tu-binh-nga-ukraine-la-buoc-dot-pha-lon-100261216202406712.htm
@@ -60,18 +66,12 @@
 - **[4] Eximbank thông báo chuyển địa điểm và đổi tên Phòng giao dịch Hàng Than tại Hà Nội** – Tuổi Trẻ Kinh doanh · 12/16/2026 7:30:
   Ngân hàng TMCP Xuất Nhập Khẩu Việt Nam (Eximbank - HOSE: EIB) thông báo chuyển địa điểm Phòng giao dịch Hàng Than, trực thuộc Eximbank Chi nhánh Hà Nội, đồng thời đổi tên thành Phòng giao dịch Eximbank Hoàng Mai.
   https://tuoitre.vn/eximbank-thong-bao-chuyen-dia-diem-va-doi-ten-phong-giao-dich-hang-than-tai-ha-noi-100261216191008705.htm
+- **[4] Tên lửa hạt nhân thế hệ kế tiếp của Không quân Mỹ đội giá hơn gấp đôi** – Thanh Niên Thế giới · Thu, 17 Dec 26 0
+  Không quân Mỹ quyết định đưa chương trình tên lửa hạt nhân Sentinel quay lại, với tổng kinh phí phát triển dự kiến lên tới 185 tỉ USD, tức cao hơn gấp đôi mức 77,7 tỉ USD so với hồi năm 2020.
+  https://thanhnien.vn/ten-lua-hat-nhan-the-he-ke-tiep-cua-khong-quan-my-doi-gia-den-gap-3-185261217063158833.htm
 - **[4] Đặc phái viên Mỹ chứng kiến Nga - Ukraine trao đổi tù binh** – Thanh Niên Thế giới · Wed, 16 Dec 26 2
   Nga và Ukraine đang tiếp tục đợt trao đổi tù binh có quy mô lớn nhất từ đầu xung đột tại Belarus dưới sự chứng kiến của các đặc phái viên Mỹ.
   https://thanhnien.vn/dac-phai-vien-my-chung-kien-nga-ukraine-trao-doi-tu-binh-185261216211451663.htm
 - **[4] Giáo hoàng Leo XIV cảnh báo nguy cơ vũ khí hạt nhân tích hợp AI** – Thanh Niên Thế giới · Tue, 15 Dec 26 2
   Giáo hoàng Leo XIV ngày 15.12 cảnh báo về những rủi ro từ việc sử dụng trí tuệ nhân tạo (AI) trong lĩnh vực quân sự, đặc biệt là đối với vũ khí hạt nhân, đồng thời lên tiếng phản đối việc quân sự hóa không gian.
   https://thanhnien.vn/giao-hoang-leo-xiv-canh-bao-nguy-co-vu-khi-hat-nhan-tich-hop-ai-185261215200939291.htm
-- **[4] Quốc hội Mỹ thông qua dự luật gỡ lệnh cấm máy bay siêu thanh** – Thanh Niên Thế giới · Tue, 15 Dec 26 0
-  Sáng nay (15.12 giờ Việt Nam), các nghị sĩ Mỹ cuối cùng đã thông qua dự luật yêu cầu chính phủ hủy lệnh cấm máy bay siêu thanh hoạt động trên đất liền đã được thi hành hơn nửa thế kỷ qua.
-  https://thanhnien.vn/quoc-hoi-my-thong-qua-du-luat-go-lenh-cam-may-bay-sieu-thanh-185261215070349366.htm
-- **[4] Thương vong tăng sau trận động đất ở tây bắc Trung Quốc** – Thanh Niên Thế giới · Tue, 15 Dec 26 0
-  Trong điều kiện giá rét, lực lượng cứu hộ tiếp tục tìm kiếm người mắc kẹt bên dưới các công trình đổ sập sau một trận động đất khiến ít nhất 62 người chết, gần 150 người bị thương tại khu vực tây bắc Trung Quốc.
-  https://thanhnien.vn/thuong-vong-tang-sau-tran-dong-dat-o-tay-bac-trung-quoc-185261215065718919.htm
-- **[4] Động đất gây thương vong lớn tại Trung Quốc** – Thanh Niên Thế giới · Tue, 15 Dec 26 0
-  Rạng sáng qua (14.12), một trận động đất mạnh 5,8 độ Richter đã xảy ra tại huyện Hội Ninh (TP.Bạch Ngân, tỉnh Cam Túc, tây bắc Trung Quốc) gây thiệt hại nghiêm trọng về người và tài sản.
-  https://thanhnien.vn/dong-dat-gay-thuong-vong-lon-tai-trung-quoc-185261214191420951.htm
