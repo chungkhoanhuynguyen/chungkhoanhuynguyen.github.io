@@ -1,6 +1,5 @@
-# Lịch đăng kênh chính 2026-12-16
-THIẾU: 4 video dài mới (cần 5)
-- Giá Nhà Trung Quốc: 68/70 Thành Phố Nhà Cũ Rớt Giá, Vay Mua Căn 2?
-- Cổ Phiếu Nvidia Bốc Hơi 964 Tỷ USD: Ai Mua Theo Nhóm Còn Gì?
-- Tài Khoản Ngân Hàng 3 Năm Không Giao Dịch: Cái Nào Bị Đóng?
-- Đấu Giá 3.790 Căn Thủ Thiêm: Ế 4 Lần, Lần 5 Trúng 18.313 Tỷ
+# Lịch đăng kênh chính 2026-12-17
+THIẾU: 3 video dài mới (cần 5)
+- Nợ Công 33,35% GDP, Trần 60%: Năm 2035 Trả Nợ Dồn Nổi Không?
+- GDP 2026 Dự Báo 9%, Đông Nam Á 5%: Sao Túi Mình Chưa Thấy?
+- Giá Vỏ Trấu Từ 40 Đồng Lên Hơn 1.000 Đồng/kg: Ai Được Lợi?
