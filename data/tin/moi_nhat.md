@@ -1,4 +1,4 @@
-# Tin nóng 2026-12-17 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-18 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[6] Mối bất hòa cản trở dự luật quốc phòng nghìn tỷ đô của Mỹ** – VnExpress Thế giới · Thu, 17 Dec 2026
   4 nghị sĩ Cộng hòa chọn đứng về phía đảng Dân chủ, khiến Hạ viện Mỹ lần thứ hai thất bại trong nỗ lực thúc đẩy dự luật quốc phòng 1.150 tỷ USD.
