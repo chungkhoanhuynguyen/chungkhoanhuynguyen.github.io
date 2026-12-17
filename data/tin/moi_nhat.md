@@ -15,6 +15,9 @@
 - **[6] Thượng viện Mỹ thông qua dự luật cấm ô tô Trung Quốc đến năm 2042** – Tuổi Trẻ Kinh doanh · 12/17/2026 2:46:
   Thượng viện Mỹ đã thông qua dự luật cấm nhập khẩu, bán và sản xuất ô tô Trung Quốc tại thị trường này đến năm 2042.
   https://tuoitre.vn/thuong-vien-my-thong-qua-du-luat-cam-o-to-trung-quoc-den-nam-2042-100261217141413817.htm
+- **[5] Sĩ quan Mỹ được phép xuất ngũ vì phản đối xung đột với Iran** – VnExpress Thế giới · Thu, 17 Dec 2026
+  Thiếu úy Muniz trở thành quân nhân Mỹ đầu tiên được chấp thuận cho xuất ngũ vì "lý do lương tâm" sau khi chiến sự với Iran bùng phát.
+  https://vnexpress.net/si-quan-my-duoc-phep-xuat-ngu-vi-phan-doi-xung-dot-voi-iran-5157212.html
 - **[5] Tỷ giá trung tâm lên cao kỷ lục** – VnExpress Kinh doanh · Thu, 17 Dec 2026
   Ngân hàng Nhà nước sáng nay nâng tỷ giá trung tâm thêm 10 đồng, lên 25.717 đồng, mức cao nhất từ trước tới nay, kéo theo giá USD ngân hàng và "chợ đen" tăng mạnh.
   https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html
@@ -57,6 +60,12 @@
 - **[4] Khó cho vay vì lãi suất cao, nhân viên ngân hàng chật vật chạy KPI** – VnExpress Kinh doanh · Mon, 14 Dec 2026
   Vay mua nhà, xe ảm đạm vì lãi suất cao, nhân viên tín dụng cá nhân tìm cách xoay xở chạy KPI bằng mở tài khoản hộ kinh doanh, thẻ tín dụng và bảo hiểm.
   https://vnexpress.net/kho-cho-vay-vi-lai-suat-cao-nhan-vien-ngan-hang-chat-vat-chay-kpi-5154790.html
+- **[4] Iran công bố GDP giảm 10,8%** – Tuổi Trẻ Thế giới · 12/17/2026 9:47:
+  Iran rơi vào tình trạng tăng trưởng âm giữa lúc Mỹ siết chặt hoạt động xuất khẩu dầu mỏ của nước này, trong khuôn khổ chiến dịch 'bóp nghẹt kinh tế' nhằm vào Tehran.
+  https://tuoitre.vn/iran-cong-bo-gdp-giam-108-100261217210056698.htm
+- **[4] Chiến dịch 'AI cho toàn dân' của Hàn Quốc gây tranh cãi chỉ sau 2 ngày hoạt động** – Tuổi Trẻ Thế giới · 12/17/2026 7:39:
+  Chiến dịch trí tuệ nhân tạo (AI) cho toàn dân của Hàn Quốc khởi đầu với nhiều kỳ vọng, nhưng cũng gặp phải không ít thách thức.
+  https://tuoitre.vn/chien-dich-ai-cho-toan-dan-cua-han-quoc-gay-tranh-cai-chi-sau-2-ngay-hoat-dong-100261217182807939.htm
 - **[4] Hậu hội nghị G20, Mỹ và Trung Quốc cung cấp thông tin về vấn đề Đài Loan** – Tuổi Trẻ Thế giới · 12/17/2026 12:35
   Trong thông cáo sau hội nghị thượng đỉnh G20, Bộ Ngoại giao Trung Quốc dẫn lại lời Tổng thống Trump nói rằng 'Mỹ không ủng hộ quan điểm và hành động của lãnh đạo Đài Loan'.
   https://tuoitre.vn/hau-hoi-nghi-g20-my-va-trung-quoc-cung-cap-thong-tin-ve-van-de-dai-loan-100261217112831768.htm
@@ -66,12 +75,3 @@
 - **[4] Tin tức thế giới 17-12: Nội dung thảo luận của lãnh đạo Mỹ - Trung; 4 tàu dầu cháy ở Hormuz** – Tuổi Trẻ Thế giới · 12/17/2026 6:32:
   Iran tuyên bố bắt đầu 'giai đoạn quản lý mới' ở Hormuz; Tổng thống Zelensky lý giải cách suy nghĩ của Tổng thống Trump.
   https://tuoitre.vn/tin-tuc-the-gioi-17-12-noi-dung-thao-luan-cua-lanh-dao-my-trung-4-tau-dau-chay-o-hormuz-100261217061538905.htm
-- **[4] Đặc phái viên Mỹ: Đợt trao đổi 3.404 tù binh Nga - Ukraine là 'bước đột phá lớn'** – Tuổi Trẻ Thế giới · 12/16/2026 8:52:
-  Đặc phái viên Mỹ Jared Kushner đã ca ngợi cuộc trao đổi tù binh giữa Ukraine và Nga là một “bước đột phá lớn”.
-  https://tuoitre.vn/dac-phai-vien-my-dot-trao-doi-3404-tu-binh-nga-ukraine-la-buoc-dot-pha-lon-100261216202406712.htm
-- **[4] Nga nói đã tìm được điểm chung với Mỹ về vấn đề Ukraine** – Tuổi Trẻ Thế giới · 12/16/2026 2:38:
-  Ngoại trưởng Nga cho biết đã tìm được một số điểm chung với Mỹ trong các cuộc thảo luận về xung đột Ukraine.
-  https://tuoitre.vn/nga-noi-da-tim-duoc-diem-chung-voi-my-ve-van-de-ukraine-100261216142143145.htm
-- **[4] Eximbank thông báo chuyển địa điểm và đổi tên Phòng giao dịch Hàng Than tại Hà Nội** – Tuổi Trẻ Kinh doanh · 12/16/2026 7:30:
-  Ngân hàng TMCP Xuất Nhập Khẩu Việt Nam (Eximbank - HOSE: EIB) thông báo chuyển địa điểm Phòng giao dịch Hàng Than, trực thuộc Eximbank Chi nhánh Hà Nội, đồng thời đổi tên thành Phòng giao dịch Eximbank Hoàng Mai.
-  https://tuoitre.vn/eximbank-thong-bao-chuyen-dia-diem-va-doi-ten-phong-giao-dich-hang-than-tai-ha-noi-100261216191008705.htm
