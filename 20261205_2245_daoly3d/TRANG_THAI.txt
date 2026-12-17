@@ -1,0 +1,22 @@
+total 59812
+drwxr-xr-x 2 runner runner     4096 Dec  5 15:54 .
+drwxr-xr-x 3 runner runner     4096 Dec  5 15:54 ..
+-rw-r--r-- 1 runner runner 38531027 Dec  5 15:54 CH0612DL.mp4
+-rw-r--r-- 1 runner runner     5790 Dec  5 15:54 CH0612DL.srt
+-rw-r--r-- 1 runner runner 10204971 Dec  5 15:54 CH0612DL_S1.mp4
+-rw-r--r-- 1 runner runner  9244097 Dec  5 15:54 CH0612DL_S2.mp4
+-rw-r--r-- 1 runner runner     1174 Dec  5 15:54 CH0612DL_anh.txt
+-rw-r--r-- 1 runner runner   596880 Dec  5 15:54 CH0612DL_bia.png
+-rw-r--r-- 1 runner runner   252908 Dec  5 15:54 CH0612DL_bia3.png
+-rw-r--r-- 1 runner runner   592751 Dec  5 15:54 CH0612DL_bia_b.png
+-rw-r--r-- 1 runner runner   596007 Dec  5 15:54 CH0612DL_bia_c.png
+-rw-r--r-- 1 runner runner     1966 Dec  5 15:54 CH0612DL_canh.json
+-rw-r--r-- 1 runner runner      225 Dec  5 15:54 CH0612DL_chuong.txt
+-rw-r--r-- 1 runner runner   511784 Dec  5 15:54 CH0612DL_khung1.png
+-rw-r--r-- 1 runner runner      594 Dec  5 15:54 CH0612DL_qc.txt
+-rw-r--r-- 1 runner runner      264 Dec  5 15:54 CH0612DL_shorts.json
+-rw-r--r-- 1 runner runner   660409 Dec  5 15:54 CH0612DL_shorts.png
+-rw-r--r-- 1 runner runner     2634 Dec  5 15:54 CH0612DL_soat.txt
+-rw-r--r-- 1 runner runner     3338 Dec  5 15:54 CH0612DL_wsp.txt
+-rw-r--r-- 1 runner runner        0 Dec  5 15:54 TRANG_THAI.txt
+run: https://github.com/chungkhoanhuynguyen/chungkhoanhuynguyen.github.io/actions/runs/47536699528

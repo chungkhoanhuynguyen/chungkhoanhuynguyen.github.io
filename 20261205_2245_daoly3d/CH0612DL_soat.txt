@@ -1,0 +1,28 @@
+== SOÁT TỰ ĐỘNG CH0612DL (2026-12-05 15:51 UTC) – thời lượng 144s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 1: lặp từ liền nhau
+CẢNH BÁO cảnh 2: câu cụt thiếu chủ ngữ – "Tháng đầu, Tuấn lãi."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Chị có một cuốn sổ."
+CẢNH BÁO cảnh 11: lặp từ liền nhau
+CẢNH BÁO video chỉ 145 giây (kênh chính nên 8–12 phút)
+CẢNH BÁO không kiểm được gói/nhạc: [Errno 2] No such file or directory: '/home/runner/work/chungkhoanhuynguyen.github.io/chungkhoanhuynguyen.github.io/_video/queue/20261205_2245_daoly3d/meta.json'
+
+WHISPER: khớp mọi con số trên phụ đề.
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+ov:Hanoi skyline night – NKSTTSSHNVN (CC BY-SA 4.0) https://commons.wikimedia.org/w/index.php?curid=117043700
+Ho Chi Minh City skyline – Jim 陳 (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_(night).jpg
+ov:Hanoi skyline night – Ongbac9999 (CC BY-SA 3.0) https://commons.wikimedia.org/w/index.php?curid=17912194
+ov:Hanoi skyline night – Quangnlnhe182394 (CC0 1.0) https://commons.wikimedia.org/w/index.php?curid=170343277
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_1.jpg
+Ho Chi Minh City skyline – Pimnl (CC0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg
+Ho Chi Minh City skyline – Tri Nguyen (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_skyline.jpg
+== FILE
+CH0612DL.mp4 CH0612DL.srt CH0612DL_S1.mp4 CH0612DL_S2.mp4 CH0612DL_anh.txt CH0612DL_bia.png CH0612DL_bia3.png CH0612DL_bia_b.png CH0612DL_bia_c.png CH0612DL_canh.json CH0612DL_chuong.txt CH0612DL_khung1.png CH0612DL_qc.txt CH0612DL_shorts.json CH0612DL_shorts.png CH0612DL_soat.txt CH0612DL_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 503
+== GEMINI (gemini-3.8-flash) xem CH0612DL_khung1.png, CH0612DL_bia3.png, CH0612DL_shorts.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+Shorts – thẻ trống ở khung cuối của Short "SAO CHỊ ẤY LÃI ÍT MÀ TÀI SẢN NHIỀU HƠN?" (ô nội dung bên trái để trống)

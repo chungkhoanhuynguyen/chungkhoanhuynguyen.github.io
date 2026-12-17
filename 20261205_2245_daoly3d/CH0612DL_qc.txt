@@ -1,0 +1,8 @@
+CẢNH BÁO cảnh 1: lặp từ liền nhau
+CẢNH BÁO cảnh 2: câu cụt thiếu chủ ngữ – "Tháng đầu, Tuấn lãi."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Chị có một cuốn sổ."
+CẢNH BÁO cảnh 11: lặp từ liền nhau
+CẢNH BÁO video chỉ 145 giây (kênh chính nên 8–12 phút)
+CẢNH BÁO không kiểm được gói/nhạc: [Errno 2] No such file or directory: '/home/runner/work/chungkhoanhuynguyen.github.io/chungkhoanhuynguyen.github.io/_video/queue/20261205_2245_daoly3d/meta.json'
+
+WHISPER: khớp mọi con số trên phụ đề.
