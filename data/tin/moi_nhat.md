@@ -60,9 +60,6 @@
 - **[4] Nga nói đã tìm được điểm chung với Mỹ về vấn đề Ukraine** – Tuổi Trẻ Thế giới · 12/16/2026 2:38:
   Ngoại trưởng Nga cho biết đã tìm được một số điểm chung với Mỹ trong các cuộc thảo luận về xung đột Ukraine.
   https://tuoitre.vn/nga-noi-da-tim-duoc-diem-chung-voi-my-ve-van-de-ukraine-100261216142143145.htm
-- **[4] Việt Nam - Hoa Kỳ thúc đẩy sửa đổi hiệp định tránh đánh thuế hai lần** – Tuổi Trẻ Thế giới · 12/15/2026 8:18:
-  Việt Nam - Hoa Kỳ đã thống nhất về nguyên tắc dự thảo nghị định thư sửa đổi Hiệp định tránh đánh thuế hai lần. Đây là bước tiến quan trọng để sớm đưa hiệp định vào thực thi, tạo thuận lợi cho hoạt động đầu tư, kinh doanh
-  https://tuoitre.vn/viet-nam-hoa-ky-thuc-day-sua-doi-hiep-dinh-tranh-danh-thue-hai-lan-10026121519374683.htm
 - **[4] Eximbank thông báo chuyển địa điểm và đổi tên Phòng giao dịch Hàng Than tại Hà Nội** – Tuổi Trẻ Kinh doanh · 12/16/2026 7:30:
   Ngân hàng TMCP Xuất Nhập Khẩu Việt Nam (Eximbank - HOSE: EIB) thông báo chuyển địa điểm Phòng giao dịch Hàng Than, trực thuộc Eximbank Chi nhánh Hà Nội, đồng thời đổi tên thành Phòng giao dịch Eximbank Hoàng Mai.
   https://tuoitre.vn/eximbank-thong-bao-chuyen-dia-diem-va-doi-ten-phong-giao-dich-hang-than-tai-ha-noi-100261216191008705.htm
@@ -75,3 +72,6 @@
 - **[4] Giáo hoàng Leo XIV cảnh báo nguy cơ vũ khí hạt nhân tích hợp AI** – Thanh Niên Thế giới · Tue, 15 Dec 26 2
   Giáo hoàng Leo XIV ngày 15.12 cảnh báo về những rủi ro từ việc sử dụng trí tuệ nhân tạo (AI) trong lĩnh vực quân sự, đặc biệt là đối với vũ khí hạt nhân, đồng thời lên tiếng phản đối việc quân sự hóa không gian.
   https://thanhnien.vn/giao-hoang-leo-xiv-canh-bao-nguy-co-vu-khi-hat-nhan-tich-hop-ai-185261215200939291.htm
+- **[4] Quốc hội Mỹ thông qua dự luật gỡ lệnh cấm máy bay siêu thanh** – Thanh Niên Thế giới · Tue, 15 Dec 26 0
+  Sáng nay (15.12 giờ Việt Nam), các nghị sĩ Mỹ cuối cùng đã thông qua dự luật yêu cầu chính phủ hủy lệnh cấm máy bay siêu thanh hoạt động trên đất liền đã được thi hành hơn nửa thế kỷ qua.
+  https://thanhnien.vn/quoc-hoi-my-thong-qua-du-luat-go-lenh-cam-may-bay-sieu-thanh-185261215070349366.htm
