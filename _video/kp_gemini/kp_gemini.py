@@ -18,6 +18,11 @@ KENH = [  # handle, tên, ngách, từ khoá ưu tiên chọn nguồn
 CAM = re.compile(r"hư cấu|môi giới|\bMBS\b|mua ngay|nên mua|nên bán|chắc chắn tăng|giá mục tiêu", re.I)
 Q = "_video/queue"; DD = "_video/kp_gemini/da_dung.json"
 today = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) + dt.timedelta(hours=7); ngay_dang = (today + dt.timedelta(days=1)).date()
+# QL1 18/12 (anh Huy: "ytb phụ cứ làm trước hẹn lịch trước cả tháng"): mỗi lượt lấy NGÀY KẾ TIẾP sau ngày kênh phụ đã xếp xa nhất, tối đa 31 ngày tới
+_xa = [str(v.get("ngay", ""))[:10] for f in glob.glob(f"{Q}/*_kpg/meta.json") for v in json.load(open(f)).values() if isinstance(v, dict)]
+_xa = max([x for x in _xa if re.match(r"\d{4}-\d\d-\d\d", x)] or [str(ngay_dang - dt.timedelta(days=1))])
+ngay_dang = max(ngay_dang, dt.date.fromisoformat(_xa) + dt.timedelta(days=1))
+if ngay_dang > (today + dt.timedelta(days=31)).date(): print("lich kenh phu da kin 31 ngay"); raise SystemExit(0)
 da = json.load(open(DD)) if os.path.exists(DD) else []
 
 def load_S(p):
@@ -105,7 +110,7 @@ for i, (h, ten, ngach, tk) in enumerate(KENH):
         x = json.load(open(pf)); px.update(x) if isinstance(x, dict) else px.setdefault("_ds", x)
 
 if not out: print("khong co video"); raise SystemExit(0)
-lo = f"{today:%Y%m%d}_kpg"; os.makedirs(f"{Q}/{lo}", exist_ok=True)
+lo = f"{ngay_dang:%Y%m%d}_kpg"; os.makedirs(f"{Q}/{lo}", exist_ok=True)
 with open(f"{Q}/{lo}/video_dai.py", "w", encoding="utf-8") as f:
     f.write("# -*- coding: utf-8 -*-\n# Lô kênh phụ TỰ ĐỘNG (kp_gemini.py, Gemini viết lại lời từ video kênh chính đã DAT).\nS = {}\n")
     for k, v in out.items(): f.write(f"S[{k!r}] = {v!r}\n")
