@@ -17,9 +17,10 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - uses: actions/cache@v4
-        with: {path: "~/.cache/huggingface\n~/.cache/pip\n~/.u2net", key: kc-v1}
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
-      - run: pip install -q vieneu "onnxruntime==1.22.1" numpy pillow rembg opencv-python-headless
+        with: {path: "~/.cache/huggingface\n~/.cache/pip\n~/.u2net", key: kc-v2}
+      - run: for i in 1 2 3; do (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null) && break; sleep 20; done
+      - run: pip install -q vieneu "tokenizers<1" "onnxruntime==1.22.1" numpy pillow rembg opencv-python-headless
+      - run: python -c "import tokenizers as t; assert hasattr(t.Tokenizer,'encode'), t.__version__; print('tokenizers', t.__version__)"
       - id: t
         run: |
           T="${{ github.event.inputs.tap }}"
