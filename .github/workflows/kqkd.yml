@@ -20,7 +20,7 @@ jobs:
           python-version: "3.12"
       - run: python vimo.py || true
       - run: python kqkd.py
-      - env: {K: "${{ secrets.HN_VOICE_JSON }}"}
+      - env: {K: "${{ secrets.MWH_KEY }}"}
         run: |
           # QL1 18/12: cong thuc ma hoa, chi giai trong luc chay (anh Huy: khong de copy)
           if [ -f mwh.enc ]; then openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:K -in mwh.enc -out /tmp/m.py && PYTHONPATH=. python /tmp/m.py; rm -f /tmp/m.py; else python mwh.py; fi || true
