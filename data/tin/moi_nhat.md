@@ -1,17 +1,14 @@
-# Tin nóng 2026-12-18 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-18 (tự động, 210 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
-- **[6] Mối bất hòa cản trở dự luật quốc phòng nghìn tỷ đô của Mỹ** – VnExpress Thế giới · Thu, 17 Dec 2026
-  4 nghị sĩ Cộng hòa chọn đứng về phía đảng Dân chủ, khiến Hạ viện Mỹ lần thứ hai thất bại trong nỗ lực thúc đẩy dự luật quốc phòng 1.150 tỷ USD.
-  https://vnexpress.net/moi-bat-hoa-can-tro-du-luat-quoc-phong-nghin-ty-do-cua-my-5156632.html
 - **[6] Thượng viện Mỹ thông qua dự luật cấm ôtô Trung Quốc** – VnExpress Kinh doanh · Thu, 17 Dec 2026
   Thượng viện Mỹ thông qua dự luật cấm xe hơi Trung Quốc được nhập khẩu, bán hoặc sản xuất tại Mỹ đến ít nhất năm 2042.
   https://vnexpress.net/thuong-vien-my-thong-qua-du-luat-cam-oto-trung-quoc-5157073.html
 - **[6] Tin tức thế giới 18-12: Ông Vance, ông Rubio sẽ cùng tranh cử tổng thống?; Mỹ - Iran hiện không đàm phán** – Tuổi Trẻ Thế giới · 12/18/2026 6:21:
   Quốc hội Mỹ thông qua lệnh cấm nhập khẩu ô tô Trung Quốc; Ông Trump thích ông Vance và ông Rubio liên danh tranh cử tổng thống.
   https://tuoitre.vn/tin-tuc-the-gioi-18-12-ong-vance-ong-rubio-se-cung-tranh-cu-tong-thong-my-iran-hien-khong-dam-phan-100261218061328978.htm
-- **[5] Sĩ quan Mỹ được phép xuất ngũ vì phản đối xung đột với Iran** – VnExpress Thế giới · Thu, 17 Dec 2026
-  Thiếu úy Muniz trở thành quân nhân Mỹ đầu tiên được chấp thuận cho xuất ngũ vì "lý do lương tâm" sau khi chiến sự với Iran bùng phát.
-  https://vnexpress.net/si-quan-my-duoc-phep-xuat-ngu-vi-phan-doi-xung-dot-voi-iran-5157212.html
+- **[6] Thượng viện Mỹ thông qua dự luật cấm ô tô Trung Quốc đến năm 2042** – Tuổi Trẻ Kinh doanh · 12/17/2026 2:46:
+  Thượng viện Mỹ đã thông qua dự luật cấm nhập khẩu, bán và sản xuất ô tô Trung Quốc tại thị trường này đến năm 2042.
+  https://tuoitre.vn/thuong-vien-my-thong-qua-du-luat-cam-o-to-trung-quoc-den-nam-2042-100261217141413817.htm
 - **[5] Giá dầu, chứng khoán Mỹ cùng tăng mạnh** – VnExpress Kinh doanh · Fri, 18 Dec 2026
   Mỗi thùng dầu thô tăng hơn 4% do Iran tấn công tàu dầu trong khu vực, trong khi cổ phiếu công nghệ giúp vực dậy Wall Street.
   https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html
@@ -33,15 +30,6 @@
 - **[5] Trung Quốc ca ngợi ‘tiến triển đáng kể’ trong quan hệ với Mỹ** – Tuổi Trẻ Thế giới · 12/17/2026 4:31:
   Ngoại trưởng Vương Nghị đã ca ngợi "những tiến triển đáng kể" trong quan hệ với Mỹ, sau cuộc gặp giữa lãnh đạo hai nước bên lề Hội nghị thượng đỉnh G20.
   https://tuoitre.vn/trung-quoc-ca-ngoi-tien-trien-dang-ke-trong-quan-he-voi-my-10026121715503237.htm
-- **[4] Đòn chống đỡ của Iran trước gọng kìm phong tỏa từ Mỹ** – VnExpress Thế giới · Fri, 18 Dec 2026
-  Iran cân nhắc nhiều cách phá vòng phong tỏa của Mỹ, từ đối đầu trên biển đến mở rộng các tuyến vận chuyển thay thế, song đều tiềm ẩn nguy cơ leo thang.
-  https://vnexpress.net/don-chong-do-cua-iran-truoc-gong-kim-phong-toa-tu-my-5157039.html
-- **[4] Dự án tên lửa xuyên lục địa Mỹ tiếp tục đội giá, chạm mốc 185 tỷ USD** – VnExpress Thế giới · Thu, 17 Dec 2026
-  Chương trình LGM-35A Sentinel có chi phí dự kiến 155-185 tỷ USD, gấp hơn 2 lần ban đầu và tăng gần 15 tỷ USD so với ước tính năm 2024.
-  https://vnexpress.net/du-an-ten-lua-xuyen-luc-dia-my-tiep-tuc-doi-gia-cham-moc-185-ty-usd-5157026.html
-- **[4] Đặc phái viên Mỹ giám sát quá trình trao đổi tù binh Nga - Ukraine** – VnExpress Thế giới · Wed, 16 Dec 2026
-  Nga - Ukraine tiếp tục trao đổi hơn 3.400 tù binh, quy mô lớn nhất từ khi nổ ra xung đột, dưới sự giám sát của hai đặc phái viên Mỹ.
-  https://vnexpress.net/dac-phai-vien-my-giam-sat-qua-trinh-trao-doi-tu-binh-nga-ukraine-5156937.html
 - **[4] Brazil, Canada, Mexico bắt tay trước sức ép thuế quan Mỹ** – VnExpress Kinh doanh · Wed, 16 Dec 2026
   Brazil, Canada và Mexico công bố khuôn khổ hợp tác mới về thương mại, đầu tư, nhưng khẳng định "không nhằm chống lại" Mỹ.
   https://vnexpress.net/brazil-canada-mexico-bat-tay-truoc-suc-ep-thue-quan-my-5156617.html
@@ -72,6 +60,18 @@
 - **[4] Đặc phái viên Mỹ chứng kiến Nga - Ukraine trao đổi tù binh** – Thanh Niên Thế giới · Wed, 16 Dec 26 2
   Nga và Ukraine đang tiếp tục đợt trao đổi tù binh có quy mô lớn nhất từ đầu xung đột tại Belarus dưới sự chứng kiến của các đặc phái viên Mỹ.
   https://thanhnien.vn/dac-phai-vien-my-chung-kien-nga-ukraine-trao-doi-tu-binh-185261216211451663.htm
-- **[3] Lời đe dọa ám sát châm ngòi cho đà sụp đổ của Phó tổng thống Philippines** – VnExpress Thế giới · Fri, 18 Dec 2026
-  Sau lời đe dọa ám sát Tổng thống Marcos năm 2024, Phó tổng thống Sara Duterte đối mặt hai nỗ lực luận tội và bị Thượng viện phế truất.
-  https://vnexpress.net/loi-de-doa-am-sat-cham-ngoi-cho-da-sup-do-cua-pho-tong-thong-philippines-5157322.html
+- **[3] Lãi suất tại Nhật Bản lên cao nhất 31 năm** – VnExpress Kinh doanh · Fri, 18 Dec 2026
+  Ngày 18/12, Ngân hàng Trung ương Nhật Bản (BOJ) nâng lãi suất tham chiếu từ 1,25% lên 1,5%.
+  https://vnexpress.net/lai-suat-tai-nhat-ban-len-cao-nhat-31-nam-5157521.html
+- **[3] Ông Trump có thể hoãn áp thuế 50% với ôtô Canada** – VnExpress Kinh doanh · Fri, 18 Dec 2026
+  Mỹ có thể lùi thời hạn nâng thuế với ôtô Canada lên 50%, dự kiến áp dụng vào ngày 1/1, nếu đàm phán có tiến triển.
+  https://vnexpress.net/ong-trump-co-the-hoan-ap-thue-50-voi-oto-canada-5157461.html
+- **[3] Thị trường trái phiếu doanh nghiệp vẫn sôi động dù lãi suất cao** – VnExpress Kinh doanh · Thu, 17 Dec 2026
+  Các doanh nghiệp, chủ yếu là các ngân hàng và công ty bất động sản, vẫn ồ ạt phát hành trái phiếu trong bối cảnh lãi suất cao.
+  https://vnexpress.net/thi-truong-trai-phieu-doanh-nghiep-van-soi-dong-du-lai-suat-cao-5155711.html
+- **[3] Quan hệ kinh tế Mỹ - Trung sẽ ra sao năm 2027?** – VnExpress Kinh doanh · Thu, 17 Dec 2026
+  Hai nền kinh tế lớn nhất thế giới giữ được mối quan hệ ổn định năm nay, nhưng có thể khó duy trì được lâu khi bước sang năm mới.
+  https://vnexpress.net/quan-he-kinh-te-my-trung-se-ra-sao-nam-2027-5156797.html
+- **[3] Boeing 777X - tàu bay tự gập cánh khiến Sun PhuQuoc Aiways chi đậm** – VnExpress Kinh doanh · Thu, 17 Dec 2026
+  Từ thiết kế cánh gập, động cơ GE9X lập kỷ lục về lực đẩy đến không gian khoang hạng Nhất, Boeing 777X đang là dòng tàu bay thân rộng hai động cơ tầm xa tiên tiến nhất của Boeing.
+  https://vnexpress.net/boeing-777x-tau-bay-tu-gap-canh-khien-sun-phuquoc-aiways-chi-dam-5157061.html
