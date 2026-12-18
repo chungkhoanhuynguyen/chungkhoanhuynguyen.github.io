@@ -1,5 +1,5 @@
-# Lịch đăng kênh chính 2026-12-17
+# Lịch đăng kênh chính 2026-12-18
 THIẾU: 3 video dài mới (cần 5)
-- Nợ Công 33,35% GDP, Trần 60%: Năm 2035 Trả Nợ Dồn Nổi Không?
-- GDP 2026 Dự Báo 9%, Đông Nam Á 5%: Sao Túi Mình Chưa Thấy?
-- Giá Vỏ Trấu Từ 40 Đồng Lên Hơn 1.000 Đồng/kg: Ai Được Lợi?
+- Đức: Phá Sản Tăng 7,3%, Hàng Việt Sang EU Lại Tăng 21,8%?
+- Giá Dừa Khô Ở Vườn Có Lúc 25 Nghìn/Chục: Tiền Dừa Đi Đâu?
+- Điện Khí LNG: 21.300 MW Nguy Cơ Lỡ 2030, Tiền Điện Ai Gánh?
