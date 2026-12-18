@@ -9,9 +9,6 @@
 - **[6] Tin tức thế giới 18-12: Ông Vance, ông Rubio sẽ cùng tranh cử tổng thống?; Mỹ - Iran hiện không đàm phán** – Tuổi Trẻ Thế giới · 12/18/2026 6:21:
   Quốc hội Mỹ thông qua lệnh cấm nhập khẩu ô tô Trung Quốc; Ông Trump thích ông Vance và ông Rubio liên danh tranh cử tổng thống.
   https://tuoitre.vn/tin-tuc-the-gioi-18-12-ong-vance-ong-rubio-se-cung-tranh-cu-tong-thong-my-iran-hien-khong-dam-phan-100261218061328978.htm
-- **[6] Thượng viện Mỹ thông qua dự luật cấm ô tô Trung Quốc đến năm 2042** – Tuổi Trẻ Kinh doanh · 12/17/2026 2:46:
-  Thượng viện Mỹ đã thông qua dự luật cấm nhập khẩu, bán và sản xuất ô tô Trung Quốc tại thị trường này đến năm 2042.
-  https://tuoitre.vn/thuong-vien-my-thong-qua-du-luat-cam-o-to-trung-quoc-den-nam-2042-100261217141413817.htm
 - **[5] Sĩ quan Mỹ được phép xuất ngũ vì phản đối xung đột với Iran** – VnExpress Thế giới · Thu, 17 Dec 2026
   Thiếu úy Muniz trở thành quân nhân Mỹ đầu tiên được chấp thuận cho xuất ngũ vì "lý do lương tâm" sau khi chiến sự với Iran bùng phát.
   https://vnexpress.net/si-quan-my-duoc-phep-xuat-ngu-vi-phan-doi-xung-dot-voi-iran-5157212.html
@@ -75,3 +72,6 @@
 - **[4] Đặc phái viên Mỹ chứng kiến Nga - Ukraine trao đổi tù binh** – Thanh Niên Thế giới · Wed, 16 Dec 26 2
   Nga và Ukraine đang tiếp tục đợt trao đổi tù binh có quy mô lớn nhất từ đầu xung đột tại Belarus dưới sự chứng kiến của các đặc phái viên Mỹ.
   https://thanhnien.vn/dac-phai-vien-my-chung-kien-nga-ukraine-trao-doi-tu-binh-185261216211451663.htm
+- **[3] Lời đe dọa ám sát châm ngòi cho đà sụp đổ của Phó tổng thống Philippines** – VnExpress Thế giới · Fri, 18 Dec 2026
+  Sau lời đe dọa ám sát Tổng thống Marcos năm 2024, Phó tổng thống Sara Duterte đối mặt hai nỗ lực luận tội và bị Thượng viện phế truất.
+  https://vnexpress.net/loi-de-doa-am-sat-cham-ngoi-cho-da-sup-do-cua-pho-tong-thong-philippines-5157322.html
