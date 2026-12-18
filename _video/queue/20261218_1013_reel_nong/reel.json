@@ -1,0 +1,394 @@
+[
+ {
+  "key": "SN1812VANG",
+  "tieu_de": "Giá vàng miếng SJC cao hơn thế giới 18,5 triệu: nhà mình trả cho gì?",
+  "hook": [
+   "VÀNG MIẾNG",
+   "ĐẮT CỠ NÀO?"
+  ],
+  "nhan": "ĐỌC BẢNG GIÁ · 14/12/2026",
+  "short_caption": "Sáng 14/12/2026 vàng thế giới 3.713 USD/ounce, quy đổi khoảng 117,5 triệu đồng/lượng; vàng miếng SJC mua 132, bán 136 triệu, cao hơn thế giới khoảng 18,5 triệu. Nguồn: CafeF theo Tiền Phong 14/12/2026.",
+  "tags": [
+   "giavang",
+   "vangSJC",
+   "vangnhan",
+   "giavanghomnay",
+   "huynguyenchungkhoan"
+  ],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ NGHĨ SAO?",
+   "loi": "Vàng miếng cao hơn thế giới 18,5 triệu một lượng, theo anh chị khoảng cách này A: là cái giá hợp lý cho sự an tâm, hay B: là quá đắt?",
+   "loi_doc": "Vàng miếng cao hơn thế giới mười tám phẩy năm triệu một lượng, theo anh chị khoảng cách này A: là cái giá hợp lý cho sự an tâm, hay B: là quá đắt?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ NGHĨ SAO?",
+    "dong": [
+     [
+      "A: HỢP LÝ",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: QUÁ ĐẮT",
+      72,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_crystallization_phenomenon_when_liquid_gold_solidifies_is_full_of_dendrites..webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wolframbarren_erkennen_-_how_to_detect_tungsten_filled_gold_bars.ogv",
+    "tu": 0,
+    "den": 10
+   }
+  ],
+  "broll_tim": "gold bullion bars",
+  "nguon_nen_ngan": "CafeF (theo Tiền Phong) 14/12/2026; Wikimedia Commons",
+  "canh": [
+   {
+    "chu_to": "TRẢ THÊM BAO NHIÊU?",
+    "loi": "Anh chị định mua một lượng vàng miếng để dành cuối năm, nhưng có biết mình đang trả cao hơn giá thế giới bao nhiêu không? Xem đến cuối nhé, điều thứ hai mới bất ngờ. Sáng 14/12, vàng miếng SJC bán ra 136 triệu đồng một lượng.",
+    "loi_doc": "Anh chị định mua một lượng vàng miếng để dành cuối năm, nhưng có biết mình đang trả cao hơn giá thế giới bao nhiêu không? Xem đến cuối nhé, điều thứ hai mới bất ngờ. Sáng mười bốn tháng mười hai, vàng miếng SJC bán ra một trăm ba mươi sáu triệu đồng một lượng.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG MIẾNG SJC BÁN RA · 9H 14/12",
+     "dong": [
+      [
+       "136 TRIỆU/LƯỢNG",
+       96,
+       "vang"
+      ],
+      [
+       "ĐẮT HƠN THẾ GIỚI BAO NHIÊU?",
+       50,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF (theo Tiền Phong) 14/12/2026, giá lúc 9h"
+    },
+    "tu_khoa": [
+     "136 triệu"
+    ],
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "VÀNG MIẾNG",
+      "ĐẮT CỠ NÀO?"
+     ],
+     "lat": "ĐIỀU THỨ 2 MỚI BẤT NGỜ",
+     "tu": "điều thứ hai",
+     "phu": "CafeF (theo Tiền Phong) 14/12/2026, giá lúc 9h"
+    }
+   },
+   {
+    "chu_to": "THẾ GIỚI GIẢM 7 ĐÔ",
+    "loi": "Em bắt đầu từ thế giới. Theo bài của Tiền Phong đăng trên CafeF sáng 14/12, vàng thế giới ở mức 3.713 đô một ounce, vừa giảm 7 đô so với sáng hôm trước. Quy đổi ra tiền Việt, mức giá đó chỉ khoảng 117,5 triệu đồng một lượng.",
+    "loi_doc": "Em bắt đầu từ thế giới. Theo bài của Tiền Phong đăng trên CafeF sáng mười bốn tháng mười hai, vàng thế giới ở mức ba nghìn bảy trăm mười ba đô một ounce, vừa giảm bảy đô so với sáng hôm trước. Quy đổi ra tiền Việt, mức giá đó chỉ khoảng một trăm mười bảy phẩy năm triệu đồng một lượng.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG THẾ GIỚI · SÁNG 14/12",
+     "dong": [
+      [
+       "3.713 USD/OUNCE",
+       90,
+       "vang"
+      ],
+      [
+       "GIẢM 7 USD",
+       60,
+       "do"
+      ],
+      [
+       "≈ 117,5 TRIỆU/LƯỢNG",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "CafeF (theo Tiền Phong) 14/12/2026, giá lúc 9h"
+    },
+    "tu_khoa": [
+     "3.713",
+     "117,5"
+    ]
+   },
+   {
+    "chu_to": "CAO HƠN 18,5 TRIỆU",
+    "loi": "Đặt hai con số cạnh nhau. Vàng miếng trong nước bán ra 136 triệu, giá thế giới quy đổi khoảng 117,5 triệu. Theo bài báo, vàng miếng SJC đang cao hơn thế giới khoảng 18,5 triệu đồng mỗi lượng.",
+    "loi_doc": "Đặt hai con số cạnh nhau. Vàng miếng trong nước bán ra một trăm ba mươi sáu triệu, giá thế giới quy đổi khoảng một trăm mười bảy phẩy năm triệu. Theo bài báo, vàng miếng SJC đang cao hơn thế giới khoảng mười tám phẩy năm triệu đồng mỗi lượng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "MỘT LƯỢNG VÀNG SÁNG 14/12 (TRIỆU ĐỒNG)",
+     "nguon": "CafeF (theo Tiền Phong) 14/12/2026, giá lúc 9h",
+     "hang": [
+      [
+       "THẾ GIỚI QUY ĐỔI",
+       117.5
+      ],
+      [
+       "SJC BÁN RA",
+       136
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 140,
+     "min": 100,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "18,5 triệu"
+    ],
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "MỘT LƯỢNG · TRIỆU ĐỒNG",
+     "a": [
+      "THẾ GIỚI",
+      117.5
+     ],
+     "b": [
+      "SJC",
+      136
+     ],
+     "dv": "",
+     "tu_b": "136",
+     "max": 140,
+     "nguon": "CafeF (theo Tiền Phong) 14/12/2026, giá lúc 9h"
+    }
+   },
+   {
+    "chu_to": "NHƯNG KHOAN",
+    "loi": "Nhưng khoan, thế giới giảm 7 đô mà vàng trong nước lại đứng yên. SJC, DOJI, Phú Quý và Bảo Tín Minh Châu cùng mua vào 132 triệu, bán ra 136 triệu, không đổi so với hôm trước. Giá trong nước không chạy theo thế giới từng ngày.",
+    "loi_doc": "Nhưng khoan, thế giới giảm bảy đô mà vàng trong nước lại đứng yên. SJC, DOJI, Phú Quý và Bảo Tín Minh Châu cùng mua vào một trăm ba mươi hai triệu, bán ra một trăm ba mươi sáu triệu, không đổi so với hôm trước. Giá trong nước không chạy theo thế giới từng ngày.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG MIẾNG 4 HÃNG · 9H 14/12",
+     "dong": [
+      [
+       "MUA 132 · BÁN 136",
+       84,
+       "vang"
+      ],
+      [
+       "TRIỆU ĐỒNG/LƯỢNG",
+       50,
+       "trang"
+      ],
+      [
+       "KHÔNG ĐỔI DÙ THẾ GIỚI GIẢM",
+       48,
+       "do"
+      ]
+     ],
+     "nguon": "CafeF (theo Tiền Phong) 14/12/2026, giá lúc 9h"
+    },
+    "tu_khoa": [
+     "khoan",
+     "đứng yên"
+    ]
+   },
+   {
+    "chu_to": "MUA XONG BÁN NGAY",
+    "loi": "Thử mua một lượng giá 136 triệu rồi bán lại ngay, nhà mình chỉ nhận về 132 triệu, mất 4 triệu đồng. Chênh lệch ở mỗi nơi cũng khác nhau. Mi Hồng mua vào 134,5 triệu, bán ra 136 triệu, chỉ chênh 1,5 triệu.",
+    "loi_doc": "Thử mua một lượng giá một trăm ba mươi sáu triệu rồi bán lại ngay, nhà mình chỉ nhận về một trăm ba mươi hai triệu, mất bốn triệu đồng. Chênh lệch ở mỗi nơi cũng khác nhau. Mi Hồng mua vào một trăm ba mươi bốn phẩy năm triệu, bán ra một trăm ba mươi sáu triệu, chỉ chênh một phẩy năm triệu.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "CHÊNH MUA–BÁN VÀNG MIẾNG (TRIỆU ĐỒNG/LƯỢNG)",
+     "nguon": "CafeF (theo Tiền Phong) 14/12/2026, giá lúc 9h",
+     "hang": [
+      [
+       "SJC · DOJI · PHÚ QUÝ · BTMC",
+       4
+      ],
+      [
+       "MI HỒNG",
+       1.5
+      ]
+     ],
+     "noi": [
+      0
+     ],
+     "dv": "",
+     "max": 5,
+     "min": 0,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "4 triệu",
+     "1,5 triệu"
+    ]
+   },
+   {
+    "chu_to": "VÀNG NHẪN THÌ SAO",
+    "loi": "Vàng nhẫn cũng đứng giá. Phú Quý mua vào 132 triệu, bán ra 135,5 triệu. DOJI mua vào 131 triệu, bán ra 135 triệu. Nhẫn SJC mua vào 131,8 triệu, bán ra 135,8 triệu. Chênh mua bán vẫn từ 3,5 đến 4 triệu.",
+    "loi_doc": "Vàng nhẫn cũng đứng giá. Phú Quý mua vào một trăm ba mươi hai triệu, bán ra một trăm ba mươi lăm phẩy năm triệu. DOJI mua vào một trăm ba mươi mốt triệu, bán ra một trăm ba mươi lăm triệu. Nhẫn SJC mua vào một trăm ba mươi mốt phẩy tám triệu, bán ra một trăm ba mươi lăm phẩy tám triệu. Chênh mua bán vẫn từ ba phẩy năm đến bốn triệu.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "VÀNG NHẪN BÁN RA · 9H 14/12 (TRIỆU ĐỒNG)",
+     "nguon": "CafeF (theo Tiền Phong) 14/12/2026, giá lúc 9h",
+     "hang": [
+      [
+       "DOJI",
+       135
+      ],
+      [
+       "PHÚ QUÝ",
+       135.5
+      ],
+      [
+       "SJC",
+       135.8
+      ]
+     ],
+     "noi": [
+      0
+     ],
+     "dv": "",
+     "max": 137,
+     "min": 130,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "vàng nhẫn"
+    ]
+   },
+   {
+    "chu_to": "CÔNG BẰNG MÀ NÓI",
+    "loi": "Công bằng mà nói, việc giá trong nước đứng yên cũng có mặt tốt. Người đang giữ vàng không bị hụt theo nhịp giảm của thế giới. Nhưng mặt xấu là nếu khoảng cách với thế giới thu hẹp lại, người mua ở giá cao sẽ là người chịu thiệt trước.",
+    "loi_doc": "Công bằng mà nói, việc giá trong nước đứng yên cũng có mặt tốt. Người đang giữ vàng không bị hụt theo nhịp giảm của thế giới. Nhưng mặt xấu là nếu khoảng cách với thế giới thu hẹp lại, người mua ở giá cao sẽ là người chịu thiệt trước.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "HAI MẶT CỦA GIÁ ĐỨNG YÊN",
+     "dong": [
+      [
+       "MẶT TỐT: KHÔNG HỤT THEO",
+       56,
+       "xanh"
+      ],
+      [
+       "MẶT XẤU: KHOẢNG CÁCH",
+       56,
+       "do"
+      ],
+      [
+       "CÓ THỂ THU HẸP",
+       56,
+       "do"
+      ]
+     ],
+     "nguon": "CafeF (theo Tiền Phong) 14/12/2026, giá lúc 9h"
+    },
+    "tu_khoa": [
+     "mặt tốt",
+     "mặt xấu"
+    ]
+   },
+   {
+    "chu_to": "GẤP HƠN 4 LẦN",
+    "loi": "Còn điều thứ hai, mới thật bất ngờ. Ngay cả giá mua vào 132 triệu cũng đã cao hơn thế giới quy đổi khoảng 14,5 triệu. Khoản đắt hơn thế giới là 18,5 triệu, lớn gấp hơn bốn lần khoản chênh mua bán 4 triệu mà nhiều người vẫn để ý.",
+    "loi_doc": "Còn điều thứ hai, mới thật bất ngờ. Ngay cả giá mua vào một trăm ba mươi hai triệu cũng đã cao hơn thế giới quy đổi khoảng mười bốn phẩy năm triệu. Khoản đắt hơn thế giới là mười tám phẩy năm triệu, lớn gấp hơn bốn lần khoản chênh mua bán bốn triệu mà nhiều người vẫn để ý.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "MỘT LƯỢNG VÀNG MIẾNG (TRIỆU ĐỒNG)",
+     "nguon": "Tính từ CafeF (theo Tiền Phong) 14/12/2026, giá lúc 9h",
+     "hang": [
+      [
+       "CHÊNH MUA–BÁN",
+       4
+      ],
+      [
+       "CAO HƠN THẾ GIỚI",
+       18.5
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 20,
+     "min": 0,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "bất ngờ",
+     "gấp hơn bốn lần"
+    ],
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "MỘT LƯỢNG · TRIỆU ĐỒNG",
+     "a": [
+      "CHÊNH MUA–BÁN",
+      4
+     ],
+     "b": [
+      "CAO HƠN THẾ GIỚI",
+      18.5
+     ],
+     "dv": "",
+     "tu_b": "18,5",
+     "max": 20,
+     "nguon": "Tính từ CafeF (theo Tiền Phong) 14/12/2026, giá lúc 9h"
+    }
+   }
+  ]
+ }
+]
