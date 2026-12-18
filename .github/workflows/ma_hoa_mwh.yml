@@ -1,0 +1,17 @@
+name: Ma hoa cong thuc dong tien (chay 1 lan)
+on: workflow_dispatch
+permissions: {contents: write}
+jobs:
+  mh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: {K: "${{ secrets.PIXABAY_API_KEY }}"}
+        run: |
+          [ -n "$K" ] || { echo "thieu khoa"; exit 1; }
+          [ -f mwh.py ] || { echo "da ma hoa roi"; exit 0; }
+          openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass env:K -in mwh.py -out mwh.enc
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:K -in mwh.enc | cmp - mwh.py
+          git rm -q mwh.py && git add mwh.enc
+          git config user.name hn-bot; git config user.email hn-bot@users.noreply.github.com
+          git commit -qm "Ma hoa cong thuc suc manh dong tien [skip ci]" && git push -q
