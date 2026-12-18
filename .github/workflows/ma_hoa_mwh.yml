@@ -14,4 +14,4 @@ jobs:
           openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:K -in mwh.enc | cmp - mwh.py
           git rm -q mwh.py && git add mwh.enc
           git config user.name hn-bot; git config user.email hn-bot@users.noreply.github.com
-          git commit -qm "Ma hoa cong thuc suc manh dong tien [skip ci]" && git push -q
+          git commit -qm "Ma hoa cong thuc suc manh dong tien [skip ci]" && for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 5; done
