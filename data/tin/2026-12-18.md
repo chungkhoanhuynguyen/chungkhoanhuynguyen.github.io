@@ -9,6 +9,12 @@
 - **[6] Tin tức thế giới 18-12: Ông Vance, ông Rubio sẽ cùng tranh cử tổng thống?; Mỹ - Iran hiện không đàm phán** – Tuổi Trẻ Thế giới · 12/18/2026 6:21:
   Quốc hội Mỹ thông qua lệnh cấm nhập khẩu ô tô Trung Quốc; Ông Trump thích ông Vance và ông Rubio liên danh tranh cử tổng thống.
   https://tuoitre.vn/tin-tuc-the-gioi-18-12-ong-vance-ong-rubio-se-cung-tranh-cu-tong-thong-my-iran-hien-khong-dam-phan-100261218061328978.htm
+- **[5] Ngoại trưởng Trung Quốc gây chú ý với video chạy bộ ở Mỹ** – VnExpress Thế giới · Fri, 18 Dec 2026
+  Video Ngoại trưởng Vương Nghị chạy bộ tại Miami bên lề Hội nghị G20 khiến nhiều người thán phục sự dẻo dai của ông ở tuổi 73.
+  https://vnexpress.net/ngoai-truong-trung-quoc-gay-chu-y-voi-video-chay-bo-o-my-5157764.html
+- **[5] Trung Quốc đưa nhà 'xây trong 6 phút' đến vùng động đất** – VnExpress Thế giới · Fri, 18 Dec 2026
+  Chỉ hai ngày sau động đất, người dân tại Cam Túc được chuyển đến những căn nhà dã chiến đủ tiện nghi được xây dựng thần tốc để tránh cái lạnh âm độ.
+  https://vnexpress.net/trung-quoc-dua-nha-xay-trong-6-phut-den-vung-dong-dat-5157717.html
 - **[5] Sĩ quan Mỹ được phép xuất ngũ vì phản đối xung đột với Iran** – VnExpress Thế giới · Thu, 17 Dec 2026
   Thiếu úy Muniz trở thành quân nhân Mỹ đầu tiên được chấp thuận cho xuất ngũ vì "lý do lương tâm" sau khi chiến sự với Iran bùng phát.
   https://vnexpress.net/si-quan-my-duoc-phep-xuat-ngu-vi-phan-doi-xung-dot-voi-iran-5157212.html
@@ -33,6 +39,9 @@
 - **[5] Trung Quốc ca ngợi ‘tiến triển đáng kể’ trong quan hệ với Mỹ** – Tuổi Trẻ Thế giới · 12/17/2026 4:31:
   Ngoại trưởng Vương Nghị đã ca ngợi "những tiến triển đáng kể" trong quan hệ với Mỹ, sau cuộc gặp giữa lãnh đạo hai nước bên lề Hội nghị thượng đỉnh G20.
   https://tuoitre.vn/trung-quoc-ca-ngoi-tien-trien-dang-ke-trong-quan-he-voi-my-10026121715503237.htm
+- **[4] Tuổi thọ trung bình của người Mỹ cao chưa từng thấy** – VnExpress Thế giới · Fri, 18 Dec 2026
+  Tuổi thọ trung bình tại Mỹ chạm mốc kỷ lục 79 năm 3 tháng trong năm 2025, cho thấy đà tăng dần sau đại dịch Covid-19.
+  https://vnexpress.net/tuoi-tho-trung-binh-cua-nguoi-my-cao-chua-tung-thay-5157548.html
 - **[4] FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York** – VnExpress Thế giới · Fri, 18 Dec 2026
   Cơ quan liên bang Mỹ tuyên bố phối hợp cảnh sát New York triển khai chiến dịch truy quét tội phạm bạo lực trên hệ thống tàu điện ngầm.
   https://vnexpress.net/fbi-mo-chien-dich-nghien-nat-toi-pham-o-tau-dien-ngam-new-york-5157666.html
@@ -57,9 +66,6 @@
 - **[4] Chiến dịch 'AI cho toàn dân' của Hàn Quốc gây tranh cãi chỉ sau 2 ngày hoạt động** – Tuổi Trẻ Thế giới · 12/17/2026 7:39:
   Chiến dịch trí tuệ nhân tạo (AI) cho toàn dân của Hàn Quốc khởi đầu với nhiều kỳ vọng, nhưng cũng gặp phải không ít thách thức.
   https://tuoitre.vn/chien-dich-ai-cho-toan-dan-cua-han-quoc-gay-tranh-cai-chi-sau-2-ngay-hoat-dong-100261217182807939.htm
-- **[4] Hậu hội nghị G20, Mỹ và Trung Quốc cung cấp thông tin về vấn đề Đài Loan** – Tuổi Trẻ Thế giới · 12/17/2026 12:35
-  Trong thông cáo sau hội nghị thượng đỉnh G20, Bộ Ngoại giao Trung Quốc dẫn lại lời Tổng thống Trump nói rằng 'Mỹ không ủng hộ quan điểm và hành động của lãnh đạo Đài Loan'.
-  https://tuoitre.vn/hau-hoi-nghi-g20-my-va-trung-quoc-cung-cap-thong-tin-ve-van-de-dai-loan-100261217112831768.htm
 - **[4] Doanh nghiệp TP.HCM tìm cơ hội bứt phá sau đàm phán thuế quan với Mỹ** – Tuổi Trẻ Kinh doanh · 12/18/2026 10:57
   Việc Việt Nam và Mỹ hoàn tất đàm phán thương mại mang đến kỳ vọng tích cực cho doanh nghiệp trước thềm năm 2027.
   https://tuoitre.vn/doanh-nghiep-tphcm-tim-co-hoi-but-pha-sau-dam-phan-thue-quan-voi-my-100261217185645411.htm
@@ -69,9 +75,3 @@
 - **[4] Tên lửa hạt nhân thế hệ kế tiếp của Không quân Mỹ đội giá hơn gấp đôi** – Thanh Niên Thế giới · Thu, 17 Dec 26 0
   Không quân Mỹ quyết định đưa chương trình tên lửa hạt nhân Sentinel quay lại, với tổng kinh phí phát triển dự kiến lên tới 185 tỉ USD, tức cao hơn gấp đôi mức 77,7 tỉ USD so với hồi năm 2020.
   https://thanhnien.vn/ten-lua-hat-nhan-the-he-ke-tiep-cua-khong-quan-my-doi-gia-den-gap-3-185261217063158833.htm
-- **[4] Đặc phái viên Mỹ chứng kiến Nga - Ukraine trao đổi tù binh** – Thanh Niên Thế giới · Wed, 16 Dec 26 2
-  Nga và Ukraine đang tiếp tục đợt trao đổi tù binh có quy mô lớn nhất từ đầu xung đột tại Belarus dưới sự chứng kiến của các đặc phái viên Mỹ.
-  https://thanhnien.vn/dac-phai-vien-my-chung-kien-nga-ukraine-trao-doi-tu-binh-185261216211451663.htm
-- **[3] Lời đe dọa ám sát châm ngòi cho đà sụp đổ của Phó tổng thống Philippines** – VnExpress Thế giới · Fri, 18 Dec 2026
-  Sau lời đe dọa ám sát Tổng thống Marcos năm 2024, Phó tổng thống Sara Duterte đối mặt hai nỗ lực luận tội và bị Thượng viện phế truất.
-  https://vnexpress.net/loi-de-doa-am-sat-cham-ngoi-cho-da-sup-do-cua-pho-tong-thong-philippines-5157322.html
