@@ -33,6 +33,9 @@
 - **[5] Trung Quốc ca ngợi ‘tiến triển đáng kể’ trong quan hệ với Mỹ** – Tuổi Trẻ Thế giới · 12/17/2026 4:31:
   Ngoại trưởng Vương Nghị đã ca ngợi "những tiến triển đáng kể" trong quan hệ với Mỹ, sau cuộc gặp giữa lãnh đạo hai nước bên lề Hội nghị thượng đỉnh G20.
   https://tuoitre.vn/trung-quoc-ca-ngoi-tien-trien-dang-ke-trong-quan-he-voi-my-10026121715503237.htm
+- **[4] FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York** – VnExpress Thế giới · Fri, 18 Dec 2026
+  Cơ quan liên bang Mỹ tuyên bố phối hợp cảnh sát New York triển khai chiến dịch truy quét tội phạm bạo lực trên hệ thống tàu điện ngầm.
+  https://vnexpress.net/fbi-mo-chien-dich-nghien-nat-toi-pham-o-tau-dien-ngam-new-york-5157666.html
 - **[4] Đòn chống đỡ của Iran trước gọng kìm phong tỏa từ Mỹ** – VnExpress Thế giới · Fri, 18 Dec 2026
   Iran cân nhắc nhiều cách phá vòng phong tỏa của Mỹ, từ đối đầu trên biển đến mở rộng các tuyến vận chuyển thay thế, song đều tiềm ẩn nguy cơ leo thang.
   https://vnexpress.net/don-chong-do-cua-iran-truoc-gong-kim-phong-toa-tu-my-5157039.html
@@ -57,9 +60,6 @@
 - **[4] Hậu hội nghị G20, Mỹ và Trung Quốc cung cấp thông tin về vấn đề Đài Loan** – Tuổi Trẻ Thế giới · 12/17/2026 12:35
   Trong thông cáo sau hội nghị thượng đỉnh G20, Bộ Ngoại giao Trung Quốc dẫn lại lời Tổng thống Trump nói rằng 'Mỹ không ủng hộ quan điểm và hành động của lãnh đạo Đài Loan'.
   https://tuoitre.vn/hau-hoi-nghi-g20-my-va-trung-quoc-cung-cap-thong-tin-ve-van-de-dai-loan-100261217112831768.htm
-- **[4] Google bị phạt kỷ lục 1 tỉ USD, phải cho phụ huynh toàn thế giới tắt AI** – Tuổi Trẻ Thế giới · 12/17/2026 10:47
-  Google nộp phạt 1 tỉ USD và cho phép phụ huynh, trường học toàn cầu lựa chọn bật hoặc tắt AI trên công cụ tìm kiếm dành cho học sinh.
-  https://tuoitre.vn/google-bi-phat-ky-luc-1-ti-usd-phai-cho-phu-huynh-toan-the-gioi-tat-ai-100261217092751101.htm
 - **[4] Doanh nghiệp TP.HCM tìm cơ hội bứt phá sau đàm phán thuế quan với Mỹ** – Tuổi Trẻ Kinh doanh · 12/18/2026 10:57
   Việc Việt Nam và Mỹ hoàn tất đàm phán thương mại mang đến kỳ vọng tích cực cho doanh nghiệp trước thềm năm 2027.
   https://tuoitre.vn/doanh-nghiep-tphcm-tim-co-hoi-but-pha-sau-dam-phan-thue-quan-voi-my-100261217185645411.htm
