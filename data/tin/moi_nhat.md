@@ -6,6 +6,9 @@
 - **[6] Thượng viện Mỹ thông qua dự luật cấm ôtô Trung Quốc** – VnExpress Kinh doanh · Thu, 17 Dec 2026
   Thượng viện Mỹ thông qua dự luật cấm xe hơi Trung Quốc được nhập khẩu, bán hoặc sản xuất tại Mỹ đến ít nhất năm 2042.
   https://vnexpress.net/thuong-vien-my-thong-qua-du-luat-cam-oto-trung-quoc-5157073.html
+- **[6] Tin tức thế giới 18-12: Ông Vance, ông Rubio sẽ cùng tranh cử tổng thống?; Mỹ - Iran hiện không đàm phán** – Tuổi Trẻ Thế giới · 12/18/2026 6:21:
+  Quốc hội Mỹ thông qua lệnh cấm nhập khẩu ô tô Trung Quốc; Ông Trump thích ông Vance và ông Rubio liên danh tranh cử tổng thống.
+  https://tuoitre.vn/tin-tuc-the-gioi-18-12-ong-vance-ong-rubio-se-cung-tranh-cu-tong-thong-my-iran-hien-khong-dam-phan-100261218061328978.htm
 - **[6] Tổng thống Zelensky nói 'vô lý' khi Mỹ nghi ngờ Ukraine thiếu thiện chí thỏa thuận hòa bình** – Tuổi Trẻ Thế giới · 12/17/2026 7:16:
   Tổng thống Zelensky phản ứng sau khi Tổng thống Trump bày tỏ nghi ngờ về thiện chí đạt được thỏa thuận hòa bình của nhà lãnh đạo Ukraine.
   https://tuoitre.vn/tong-thong-zelensky-noi-vo-ly-khi-my-nghi-ngo-ukraine-thieu-thien-chi-thoa-thuan-hoa-binh-100261217060640707.htm
@@ -18,6 +21,9 @@
 - **[5] Sĩ quan Mỹ được phép xuất ngũ vì phản đối xung đột với Iran** – VnExpress Thế giới · Thu, 17 Dec 2026
   Thiếu úy Muniz trở thành quân nhân Mỹ đầu tiên được chấp thuận cho xuất ngũ vì "lý do lương tâm" sau khi chiến sự với Iran bùng phát.
   https://vnexpress.net/si-quan-my-duoc-phep-xuat-ngu-vi-phan-doi-xung-dot-voi-iran-5157212.html
+- **[5] Giá dầu, chứng khoán Mỹ cùng tăng mạnh** – VnExpress Kinh doanh · Fri, 18 Dec 2026
+  Mỗi thùng dầu thô tăng hơn 4% do Iran tấn công tàu dầu trong khu vực, trong khi cổ phiếu công nghệ giúp vực dậy Wall Street.
+  https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html
 - **[5] Tỷ giá trung tâm lên cao kỷ lục** – VnExpress Kinh doanh · Thu, 17 Dec 2026
   Ngân hàng Nhà nước sáng nay nâng tỷ giá trung tâm thêm 10 đồng, lên 25.717 đồng, mức cao nhất từ trước tới nay, kéo theo giá USD ngân hàng và "chợ đen" tăng mạnh.
   https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html
@@ -39,27 +45,21 @@
 - **[5] Trung Quốc dốc sức cứu hộ nạn nhân động đất ở Cam Túc** – Thanh Niên Thế giới · Wed, 16 Dec 26 0
   Truyền thông Trung Quốc ngày 15.12 đưa tin giới chức nước này tiếp tục triển khai công tác cứu hộ và hỗ trợ ổn định cuộc sống cho những người chịu ảnh hưởng bởi trận động đất mạnh 5,8 độ Richter, xảy ra vào sáng 14.12 th
   https://thanhnien.vn/trung-quoc-doc-suc-cuu-ho-nan-nhan-dong-dat-o-cam-tuc-185261215202735886.htm
+- **[4] Đòn chống đỡ của Iran trước gọng kìm phong tỏa từ Mỹ** – VnExpress Thế giới · Fri, 18 Dec 2026
+  Iran cân nhắc nhiều cách phá vòng phong tỏa của Mỹ, từ đối đầu trên biển đến mở rộng các tuyến vận chuyển thay thế, song đều tiềm ẩn nguy cơ leo thang.
+  https://vnexpress.net/don-chong-do-cua-iran-truoc-gong-kim-phong-toa-tu-my-5157039.html
 - **[4] Dự án tên lửa xuyên lục địa Mỹ tiếp tục đội giá, chạm mốc 185 tỷ USD** – VnExpress Thế giới · Thu, 17 Dec 2026
   Chương trình LGM-35A Sentinel có chi phí dự kiến 155-185 tỷ USD, gấp hơn 2 lần ban đầu và tăng gần 15 tỷ USD so với ước tính năm 2024.
   https://vnexpress.net/du-an-ten-lua-xuyen-luc-dia-my-tiep-tuc-doi-gia-cham-moc-185-ty-usd-5157026.html
 - **[4] Đặc phái viên Mỹ giám sát quá trình trao đổi tù binh Nga - Ukraine** – VnExpress Thế giới · Wed, 16 Dec 2026
   Nga - Ukraine tiếp tục trao đổi hơn 3.400 tù binh, quy mô lớn nhất từ khi nổ ra xung đột, dưới sự giám sát của hai đặc phái viên Mỹ.
   https://vnexpress.net/dac-phai-vien-my-giam-sat-qua-trinh-trao-doi-tu-binh-nga-ukraine-5156937.html
-- **[4] Giáo hoàng lo ngại AI được tích hợp vào hệ thống vũ khí hạt nhân** – VnExpress Thế giới · Tue, 15 Dec 2026
-  Giáo hoàng Leo XIV cảnh báo rủi ro từ sử dụng AI trong quân sự, đặc biệt là vũ khí hạt nhân, và kêu gọi phản đối quân sự hóa không gian vũ trụ.
-  https://vnexpress.net/giao-hoang-lo-ngai-ai-duoc-tich-hop-vao-he-thong-vu-khi-hat-nhan-5156531.html
 - **[4] Brazil, Canada, Mexico bắt tay trước sức ép thuế quan Mỹ** – VnExpress Kinh doanh · Wed, 16 Dec 2026
   Brazil, Canada và Mexico công bố khuôn khổ hợp tác mới về thương mại, đầu tư, nhưng khẳng định "không nhằm chống lại" Mỹ.
   https://vnexpress.net/brazil-canada-mexico-bat-tay-truoc-suc-ep-thue-quan-my-5156617.html
 - **[4] Niềm tin lung lay, hàng tỷ USD Bitcoin 'thời tiền sử' tìm chỗ trú** – VnExpress Kinh doanh · Mon, 14 Dec 2026
   Hơn 6.100 Bitcoin đời đầu được dịch chuyển trong tuần, sau cú lao dốc thị trường khi các chủ sở hữu tìm cách né nguy cơ máy tính lượng tử.
   https://vnexpress.net/niem-tin-lung-lay-hang-ty-usd-bitcoin-thoi-tien-su-tim-cho-tru-5155819.html
-- **[4] Tổng Bí thư, Chủ tịch nước gặp loạt doanh nghiệp logistics, hàng không Mỹ** – VnExpress Kinh doanh · Mon, 14 Dec 2026
-  Tổng Bí thư, Chủ tịch nước Tô Lâm đề nghị FedEx, Atlas Air phát triển đầu mối vận tải hàng hóa hàng không, tăng kết nối Việt Nam với mạng lưới toàn cầu.
-  https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-gap-loat-doanh-nghiep-logistics-hang-khong-my-5155816.html
-- **[4] Khó cho vay vì lãi suất cao, nhân viên ngân hàng chật vật chạy KPI** – VnExpress Kinh doanh · Mon, 14 Dec 2026
-  Vay mua nhà, xe ảm đạm vì lãi suất cao, nhân viên tín dụng cá nhân tìm cách xoay xở chạy KPI bằng mở tài khoản hộ kinh doanh, thẻ tín dụng và bảo hiểm.
-  https://vnexpress.net/kho-cho-vay-vi-lai-suat-cao-nhan-vien-ngan-hang-chat-vat-chay-kpi-5154790.html
 - **[4] Iran công bố GDP giảm 10,8%** – Tuổi Trẻ Thế giới · 12/17/2026 9:47:
   Iran rơi vào tình trạng tăng trưởng âm giữa lúc Mỹ siết chặt hoạt động xuất khẩu dầu mỏ của nước này, trong khuôn khổ chiến dịch 'bóp nghẹt kinh tế' nhằm vào Tehran.
   https://tuoitre.vn/iran-cong-bo-gdp-giam-108-100261217210056698.htm
