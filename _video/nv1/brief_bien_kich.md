@@ -116,3 +116,19 @@ Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D
 - Tiêu đề ≤60 ký tự (kiem_goi LỖI >70, cảnh báo 61–70), MỞ BẰNG CỤM NGƯỜI TA GÕ TÌM ("Thưởng Tết 2027", "Shark Phú", "Giá vàng", "Lương", "Xuất khẩu lao động Đài Loan") rồi mới tới 2 số đối lập; có số trong 40 ký tự đầu.
 - Không trùng 7 ngày (11–17/12): ngoài danh sách 13/12 thêm GDP 9% vs túi tiền, nợ công 2035, điện khí LNG, giá dừa, Đức phá sản – hàng Việt sang EU.
 - Video có lời người thật (Shark Phú): trích NGUYÊN VĂN đã nghe lại từ clip, ghi "Shark Phú – Diễn đàn Kinh tế tư nhân Việt Nam 2026, Hà Nội 2/10/2026" trên màn + MT; KHÔNG ảnh/mặt người đó (thẻ giấy/chữ); nêu cả điểm ĐỒNG Ý và điểm CHƯA ĐỦ DỮ LIỆU bằng số chính thức; không cắt làm sai ý, không công kích.
+## Bổ sung 19/12 01:00 (NV1 – lượt 19/12, 5 video 20/12 Chủ nhật)
+- HÔM NAY 19/12/2026 (thứ Bảy). Video đăng 20/12/2026 (Chủ nhật). Mốc truyện ≤ 19/12 và sau ngày ra tin. Kiểm THỨ của mọi ngày bằng python datetime.
+- Mẫu chính nay là `_video/nv1/ql_shark_phu_nhap_sieu.py` (CH1812SP, đạt 10×9) + `_video/nv1/ql_di_dai_loan.py` (CH1812DL). Sao khung, đổi LO/KEY/nội dung.
+- LUẬT BỐI CẢNH XOAY VÒNG (anh Huy 18/12, BẮT BUỘC): mỗi video ≥4 bối cảnh 3D khác nhau; phòng khách 'pk' ≤25% THỜI LƯỢNG 3D; văn phòng 'vp' chỉ cho cảnh lời giải (Huy Nguyễn). Bối cảnh thứ 4 dùng NGÂN HÀNG – thêm vào script:
+  CAM['nh'] = {'from': [[0.5, 1.55, 4.0], [0.0, 1.1, -1.5], 42], 'to': [[0.4, 1.5, 3.3], [0.0, 1.1, -1.5], 38]}; SET['nh'] = 'nganhang'; POS['nh'] = ([0, 0, 0.6], [0.8, 0, 0.6]) – trong D3 với t=='nh' cast đứng ('side': -1 cho người thứ 2, không 'ngoi'). Có thể thêm nhân viên quầy {'a': 'nv', 'p': [0, 0, -2.3], 'act': 'noi'} qua kw cast riêng nếu cần (đã dựng thành công lô 20261121_nong_bds). Không ghi tên ngân hàng thật trên label/cap.
+  Bối cảnh hợp truyện: quán cafe vỉa hè 'cf' (bàn chuyện), ngân hàng 'nh' (gửi/vay/đổi tiền), phòng khách 'pk' (tối ở nhà), văn phòng 'vp' (lời giải). In cuối script: % thời lượng (theo số chữ 'say') của từng bối cảnh trong 3D; pk ≤25%, đủ 4.
+- WiData: còn credit (dùng ≤3 lần, gộp id) – mọi số vẫn phải mở bài gốc công khai, ghi báo + ngày.
+- Không trùng 7 ngày (13–19/12): Thủ Thiêm đấu giá, tài khoản ngân hàng 3 năm, Nvidia, nhà Trung Quốc, vỏ trấu, GDP 9%, nợ công 2035, điện khí LNG, giá dừa, Đức phá sản, thưởng Tết 2027, Shark Phú nhập siêu, Đài Loan lao động, xe tay ga, Nixon 1971 vàng, giải thể DN, cà phê, Long Thành, thu nhập tỉnh, Fed–tỷ giá, lãi tiết kiệm 3,5%, lừa đảo tài khoản, thuế Mỹ 35%, trả góp nhà, vàng SJC.
+- Video 1/5 của lượt: không viết thêm CTA Zalo trong lời (engine tự chèn).
+
+## Bổ sung 19/12 02:40 (lỗi người chấm bắt lượt 19/12 – 5 video 20/12)
+- Số trên tiêu đề/bìa phải CÒN ĐÚNG NGÀY ĐĂNG (WTI "còn 76" khi đăng đã 81) – ưu tiên số điều hành còn hiệu lực (giá xăng kỳ hiện hành).
+- Lãi tiết kiệm: tách TẠI QUẦY vs TRỰC TUYẾN vs mức ĐẶC BIỆT (số tiền lớn) – không đặt cạnh nhau trên tiêu đề.
+- Mốc so sánh theo thời gian phải là mốc của nhân vật (lúc họ bắt đầu), mốc khác thì ghi NGÀY cụ thể, không chọn mốc đẹp.
+- Ưu đãi thuế tạm thời: nêu mức khi hết hạn theo văn bản gốc (BVMT, VAT, TTĐB).
+- Video trích lời người thật: không lấy 1 trường hợp để bác câu ông nói về cả nước.
