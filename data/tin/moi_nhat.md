@@ -3,9 +3,6 @@
 - **[6] Thượng viện Mỹ thông qua dự luật cấm ôtô Trung Quốc** – VnExpress Kinh doanh · Thu, 17 Dec 2026
   Thượng viện Mỹ thông qua dự luật cấm xe hơi Trung Quốc được nhập khẩu, bán hoặc sản xuất tại Mỹ đến ít nhất năm 2042.
   https://vnexpress.net/thuong-vien-my-thong-qua-du-luat-cam-oto-trung-quoc-5157073.html
-- **[6] Tin tức thế giới 18-12: Ông Vance, ông Rubio sẽ cùng tranh cử tổng thống?; Mỹ - Iran hiện không đàm phán** – Tuổi Trẻ Thế giới · 12/18/2026 6:21:
-  Quốc hội Mỹ thông qua lệnh cấm nhập khẩu ô tô Trung Quốc; Ông Trump thích ông Vance và ông Rubio liên danh tranh cử tổng thống.
-  https://tuoitre.vn/tin-tuc-the-gioi-18-12-ong-vance-ong-rubio-se-cung-tranh-cu-tong-thong-my-iran-hien-khong-dam-phan-100261218061328978.htm
 - **[6] Quốc hội Mỹ thông qua luật cấm ô tô Trung Quốc** – Thanh Niên Thế giới · Sat, 19 Dec 26 1
   Lưỡng viện quốc hội Mỹ đã bỏ phiếu thông qua dự luật cấm ô tô Trung Quốc tại thị trường Mỹ trong ít nhất 15 năm và chờ Tổng thống Donald Trump ra quyết định.
   https://thanhnien.vn/quoc-hoi-my-thong-qua-luat-cam-o-to-trung-quoc-18526121909171056.htm
@@ -45,6 +42,9 @@
 - **[4] Brazil, Canada, Mexico bắt tay trước sức ép thuế quan Mỹ** – VnExpress Kinh doanh · Wed, 16 Dec 2026
   Brazil, Canada và Mexico công bố khuôn khổ hợp tác mới về thương mại, đầu tư, nhưng khẳng định "không nhằm chống lại" Mỹ.
   https://vnexpress.net/brazil-canada-mexico-bat-tay-truoc-suc-ep-thue-quan-my-5156617.html
+- **[4] Phe Dân chủ Quốc hội Mỹ khóa mới muốn điều tra Tổng thống Trump về nguồn cơn dẫn tới cuộc chiến với Iran** – Tuổi Trẻ Thế giới · 12/19/2026 9:01:
+  Một trong những động thái đầu tiên của phe Dân chủ trong Quốc hội Mỹ khoá mới là tiến hành điều tra cách Tổng thống Trump đưa nước Mỹ vào cuộc chiến với Iran.
+  https://tuoitre.vn/phe-dan-chu-quoc-hoi-my-khoa-moi-muon-dieu-tra-tong-thong-trump-ve-nguon-con-dan-toi-cuoc-chien-voi-iran-100261219203233164.htm
 - **[4] Nhật Bản bỏ đề xuất về vũ khí hạt nhân, Trung Quốc phản ứng ra sao?** – Tuổi Trẻ Thế giới · 12/19/2026 7:28:
   Người phát ngôn Bộ Ngoại giao Trung Quốc Quách Gia Côn nói rằng 'cộng đồng quốc tế sẽ theo dõi chặt chẽ những hành động của Nhật Bản'.
   https://tuoitre.vn/nhat-ban-bo-de-xuat-ve-vu-khi-hat-nhan-trung-quoc-phan-ung-ra-sao-100261219071045653.htm
