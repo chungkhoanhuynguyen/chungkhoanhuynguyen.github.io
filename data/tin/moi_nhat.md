@@ -63,15 +63,15 @@
 - **[4] Iran công bố GDP giảm 10,8%** – Tuổi Trẻ Thế giới · 12/17/2026 9:47:
   Iran rơi vào tình trạng tăng trưởng âm giữa lúc Mỹ siết chặt hoạt động xuất khẩu dầu mỏ của nước này, trong khuôn khổ chiến dịch 'bóp nghẹt kinh tế' nhằm vào Tehran.
   https://tuoitre.vn/iran-cong-bo-gdp-giam-108-100261217210056698.htm
-- **[4] Chiến dịch 'AI cho toàn dân' của Hàn Quốc gây tranh cãi chỉ sau 2 ngày hoạt động** – Tuổi Trẻ Thế giới · 12/17/2026 7:39:
-  Chiến dịch trí tuệ nhân tạo (AI) cho toàn dân của Hàn Quốc khởi đầu với nhiều kỳ vọng, nhưng cũng gặp phải không ít thách thức.
-  https://tuoitre.vn/chien-dich-ai-cho-toan-dan-cua-han-quoc-gay-tranh-cai-chi-sau-2-ngay-hoat-dong-100261217182807939.htm
 - **[4] Giá vàng biến động mạnh do áp lực lãi suất, về ngưỡng 3.650 USD/ounce** – Tuổi Trẻ Kinh doanh · 12/19/2026 12:26
   Giá vàng thế giới có lúc mất gần 60 USD/ounce, chỉ còn 3.627 USD/ounce, sau đó hồi phục nhẹ lên 3.650 USD/ounce lúc 23h30 ngày 18-12.
   https://tuoitre.vn/gia-vang-bien-dong-manh-do-ap-luc-lai-suat-ve-nguong-3650-usd-ounce-100261219001815338.htm
 - **[4] Doanh nghiệp TP.HCM tìm cơ hội bứt phá sau đàm phán thuế quan với Mỹ** – Tuổi Trẻ Kinh doanh · 12/18/2026 10:57
   Việc Việt Nam và Mỹ hoàn tất đàm phán thương mại mang đến kỳ vọng tích cực cho doanh nghiệp trước thềm năm 2027.
   https://tuoitre.vn/doanh-nghiep-tphcm-tim-co-hoi-but-pha-sau-dam-phan-thue-quan-voi-my-100261217185645411.htm
-- **[4] Tên lửa hạt nhân thế hệ kế tiếp của Không quân Mỹ đội giá hơn gấp đôi** – Thanh Niên Thế giới · Thu, 17 Dec 26 0
-  Không quân Mỹ quyết định đưa chương trình tên lửa hạt nhân Sentinel quay lại, với tổng kinh phí phát triển dự kiến lên tới 185 tỉ USD, tức cao hơn gấp đôi mức 77,7 tỉ USD so với hồi năm 2020.
-  https://thanhnien.vn/ten-lua-hat-nhan-the-he-ke-tiep-cua-khong-quan-my-doi-gia-den-gap-3-185261217063158833.htm
+- **[3] Hành trình trỗi dậy và sụp đổ của 'nữ hoàng drama' Philippines** – VnExpress Thế giới · Sat, 19 Dec 2026
+  Từng đưa ông Marcos lên chiếc ghế Tổng thống Philippines bằng liên minh hai gia tộc quyền lực, bà Sara Duterte nay lại gục ngã trước bản án phế truất.
+  https://vnexpress.net/hanh-trinh-troi-day-va-sup-do-cua-nu-hoang-drama-philippines-5157431.html
+- **[3] Lời đe dọa ám sát châm ngòi cho đà sụp đổ của Phó tổng thống Philippines** – VnExpress Thế giới · Fri, 18 Dec 2026
+  Sau lời đe dọa ám sát Tổng thống Marcos năm 2024, Phó tổng thống Sara Duterte đối mặt hai nỗ lực luận tội và bị Thượng viện phế truất.
+  https://vnexpress.net/loi-de-doa-am-sat-cham-ngoi-cho-da-sup-do-cua-pho-tong-thong-philippines-5157322.html
