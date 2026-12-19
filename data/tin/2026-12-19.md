@@ -27,12 +27,12 @@
 - **[5] HDBank mở rộng dịch vụ ngân hàng qua mạng lưới đại lý thanh toán** – VnExpress Kinh doanh · Wed, 16 Dec 2026
   HDBank hợp tác VNPT, Di Động Việt triển khai gần 200 đại lý thanh toán trên cả nước, giúp khách hàng tiếp cận các dịch vụ tài chính thiết yếu.
   https://vnexpress.net/hdbank-mo-rong-dich-vu-ngan-hang-qua-mang-luoi-dai-ly-thanh-toan-5156860.html
-- **[5] Việt Nam lần đầu chi hơn 1 tỷ USD nhập rau quả Mỹ** – VnExpress Kinh doanh · Tue, 15 Dec 2026
-  Mỹ trở thành nguồn cung rau quả lớn thứ hai của Việt Nam, với kim ngạch nhập khẩu lần đầu vượt 1 tỷ USD trong 11 tháng, chiếm gần 31% tổng giá trị nhập khẩu.
-  https://vnexpress.net/viet-nam-lan-dau-chi-hon-1-ty-usd-nhap-rau-qua-my-5156414.html
 - **[5] Số tàu chở dầu bị Iran tập kích trong một ngày cao kỷ lục** – Tuổi Trẻ Thế giới · 12/18/2026 12:40
   Iran gia tăng tấn công tàu chở dầu giữa lúc Mỹ siết phong tỏa hàng hải, khiến căng thẳng tại vùng Vịnh leo thang.
   https://tuoitre.vn/so-tau-cho-dau-bi-iran-tap-kich-trong-mot-ngay-cao-ky-luc-10026121812240215.htm
+- **[5] Thượng nghị sĩ Mỹ muốn điều trần về quyết định của ông Trump đối với Iran** – Thanh Niên Thế giới · Sat, 19 Dec 26 2
+  Sau chiến thắng trong cuộc bầu cử giữa nhiệm kỳ, các nghị sĩ đảng Dân chủ Mỹ đang chuẩn bị tăng cường giám sát chính sách đối ngoại của Tổng thống Donald Trump, đặc biệt liên quan vấn đề Iran và Ukraine.
+  https://thanhnien.vn/thuong-nghi-si-my-muon-dieu-tran-ve-quyet-dinh-cua-ong-trump-doi-voi-iran-185261219195424652.htm
 - **[4] Tuổi thọ trung bình của người Mỹ cao chưa từng thấy** – VnExpress Thế giới · Fri, 18 Dec 2026
   Tuổi thọ trung bình tại Mỹ chạm mốc kỷ lục 79 năm 3 tháng trong năm 2025, cho thấy đà tăng dần sau đại dịch Covid-19.
   https://vnexpress.net/tuoi-tho-trung-binh-cua-nguoi-my-cao-chua-tung-thay-5157548.html
@@ -42,9 +42,6 @@
 - **[4] Đòn chống đỡ của Iran trước gọng kìm phong tỏa từ Mỹ** – VnExpress Thế giới · Fri, 18 Dec 2026
   Iran cân nhắc nhiều cách phá vòng phong tỏa của Mỹ, từ đối đầu trên biển đến mở rộng các tuyến vận chuyển thay thế, song đều tiềm ẩn nguy cơ leo thang.
   https://vnexpress.net/don-chong-do-cua-iran-truoc-gong-kim-phong-toa-tu-my-5157039.html
-- **[4] Dự án tên lửa xuyên lục địa Mỹ tiếp tục đội giá, chạm mốc 185 tỷ USD** – VnExpress Thế giới · Thu, 17 Dec 2026
-  Chương trình LGM-35A Sentinel có chi phí dự kiến 155-185 tỷ USD, gấp hơn 2 lần ban đầu và tăng gần 15 tỷ USD so với ước tính năm 2024.
-  https://vnexpress.net/du-an-ten-lua-xuyen-luc-dia-my-tiep-tuc-doi-gia-cham-moc-185-ty-usd-5157026.html
 - **[4] Brazil, Canada, Mexico bắt tay trước sức ép thuế quan Mỹ** – VnExpress Kinh doanh · Wed, 16 Dec 2026
   Brazil, Canada và Mexico công bố khuôn khổ hợp tác mới về thương mại, đầu tư, nhưng khẳng định "không nhằm chống lại" Mỹ.
   https://vnexpress.net/brazil-canada-mexico-bat-tay-truoc-suc-ep-thue-quan-my-5156617.html
@@ -60,18 +57,21 @@
 - **[4] Mỹ: Trung Quốc không dẫn đúng lời Tổng thống Trump nói về Đài Loan** – Tuổi Trẻ Thế giới · 12/18/2026 11:57
   Bộ Ngoại giao Mỹ thông tin Trung Quốc đã dẫn lời không chính xác phát biểu của Tổng thống Trump về nhà lãnh đạo Đài Loan Lại Thanh Đức.
   https://tuoitre.vn/my-trung-quoc-khong-dan-dung-loi-tong-thong-trump-noi-ve-dai-loan-100261218113520221.htm
-- **[4] Iran công bố GDP giảm 10,8%** – Tuổi Trẻ Thế giới · 12/17/2026 9:47:
-  Iran rơi vào tình trạng tăng trưởng âm giữa lúc Mỹ siết chặt hoạt động xuất khẩu dầu mỏ của nước này, trong khuôn khổ chiến dịch 'bóp nghẹt kinh tế' nhằm vào Tehran.
-  https://tuoitre.vn/iran-cong-bo-gdp-giam-108-100261217210056698.htm
 - **[4] Giá vàng biến động mạnh do áp lực lãi suất, về ngưỡng 3.650 USD/ounce** – Tuổi Trẻ Kinh doanh · 12/19/2026 12:26
   Giá vàng thế giới có lúc mất gần 60 USD/ounce, chỉ còn 3.627 USD/ounce, sau đó hồi phục nhẹ lên 3.650 USD/ounce lúc 23h30 ngày 18-12.
   https://tuoitre.vn/gia-vang-bien-dong-manh-do-ap-luc-lai-suat-ve-nguong-3650-usd-ounce-100261219001815338.htm
-- **[4] Doanh nghiệp TP.HCM tìm cơ hội bứt phá sau đàm phán thuế quan với Mỹ** – Tuổi Trẻ Kinh doanh · 12/18/2026 10:57
-  Việc Việt Nam và Mỹ hoàn tất đàm phán thương mại mang đến kỳ vọng tích cực cho doanh nghiệp trước thềm năm 2027.
-  https://tuoitre.vn/doanh-nghiep-tphcm-tim-co-hoi-but-pha-sau-dam-phan-thue-quan-voi-my-100261217185645411.htm
 - **[3] Hành trình trỗi dậy và sụp đổ của 'nữ hoàng drama' Philippines** – VnExpress Thế giới · Sat, 19 Dec 2026
   Từng đưa ông Marcos lên chiếc ghế Tổng thống Philippines bằng liên minh hai gia tộc quyền lực, bà Sara Duterte nay lại gục ngã trước bản án phế truất.
   https://vnexpress.net/hanh-trinh-troi-day-va-sup-do-cua-nu-hoang-drama-philippines-5157431.html
 - **[3] Lời đe dọa ám sát châm ngòi cho đà sụp đổ của Phó tổng thống Philippines** – VnExpress Thế giới · Fri, 18 Dec 2026
   Sau lời đe dọa ám sát Tổng thống Marcos năm 2024, Phó tổng thống Sara Duterte đối mặt hai nỗ lực luận tội và bị Thượng viện phế truất.
   https://vnexpress.net/loi-de-doa-am-sat-cham-ngoi-cho-da-sup-do-cua-pho-tong-thong-philippines-5157322.html
+- **[3] Tòa Mỹ thả nghi phạm 15 tuổi liên quan vụ hành hung đầu bếp gốc Hoa** – VnExpress Thế giới · Fri, 18 Dec 2026
+  Thiếu nữ 15 tuổi, một trong 3 nghi phạm liên quan vụ đánh chết đầu bếp Liang, được trả tự do và sẽ sống cùng mẹ trong lúc chờ xét xử.
+  https://vnexpress.net/toa-my-tha-nghi-pham-15-tuoi-lien-quan-vu-hanh-hung-dau-bep-goc-hoa-5157412.html
+- **[3] Món bánh đặc sản 'cứng như đá' có thể tích trữ cả năm của người Italy** – VnExpress Thế giới · Thu, 17 Dec 2026
+  Khi chính phủ nhiều nước kêu gọi người dân chuẩn bị túi sinh tồn, Abigail Blasi đã nghĩ ngay đến món friselle nhờ khả năng lưu trữ dài ngày.
+  https://vnexpress.net/mon-banh-dac-san-cung-nhu-da-co-the-tich-tru-ca-nam-cua-nguoi-italy-5156869.html
+- **[3] Điện gió tại Việt Nam hút dòng vốn tỷ USD** – VnExpress Kinh doanh · Sat, 19 Dec 2026
+  Hàng loạt dự án điện gió với tổng vốn đầu tư hàng tỷ USD đang được các doanh nghiệp trong và ngoài nước xúc tiến, triển khai tại Việt Nam.
+  https://vnexpress.net/dien-gio-tai-viet-nam-hut-dong-von-ty-usd-5156260.html
