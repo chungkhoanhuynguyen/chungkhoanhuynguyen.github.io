@@ -1,14 +1,14 @@
 # Tin nóng 2026-12-19 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
-- **[6] Mối bất hòa cản trở dự luật quốc phòng nghìn tỷ đô của Mỹ** – VnExpress Thế giới · Thu, 17 Dec 2026
-  4 nghị sĩ Cộng hòa chọn đứng về phía đảng Dân chủ, khiến Hạ viện Mỹ lần thứ hai thất bại trong nỗ lực thúc đẩy dự luật quốc phòng 1.150 tỷ USD.
-  https://vnexpress.net/moi-bat-hoa-can-tro-du-luat-quoc-phong-nghin-ty-do-cua-my-5156632.html
 - **[6] Thượng viện Mỹ thông qua dự luật cấm ôtô Trung Quốc** – VnExpress Kinh doanh · Thu, 17 Dec 2026
   Thượng viện Mỹ thông qua dự luật cấm xe hơi Trung Quốc được nhập khẩu, bán hoặc sản xuất tại Mỹ đến ít nhất năm 2042.
   https://vnexpress.net/thuong-vien-my-thong-qua-du-luat-cam-oto-trung-quoc-5157073.html
 - **[6] Tin tức thế giới 18-12: Ông Vance, ông Rubio sẽ cùng tranh cử tổng thống?; Mỹ - Iran hiện không đàm phán** – Tuổi Trẻ Thế giới · 12/18/2026 6:21:
   Quốc hội Mỹ thông qua lệnh cấm nhập khẩu ô tô Trung Quốc; Ông Trump thích ông Vance và ông Rubio liên danh tranh cử tổng thống.
   https://tuoitre.vn/tin-tuc-the-gioi-18-12-ong-vance-ong-rubio-se-cung-tranh-cu-tong-thong-my-iran-hien-khong-dam-phan-100261218061328978.htm
+- **[6] Quốc hội Mỹ thông qua luật cấm ô tô Trung Quốc** – Thanh Niên Thế giới · Sat, 19 Dec 26 1
+  Lưỡng viện quốc hội Mỹ đã bỏ phiếu thông qua dự luật cấm ô tô Trung Quốc tại thị trường Mỹ trong ít nhất 15 năm và chờ Tổng thống Donald Trump ra quyết định.
+  https://thanhnien.vn/quoc-hoi-my-thong-qua-luat-cam-o-to-trung-quoc-18526121909171056.htm
 - **[5] Ngoại trưởng Trung Quốc gây chú ý với video chạy bộ ở Mỹ** – VnExpress Thế giới · Fri, 18 Dec 2026
   Video Ngoại trưởng Vương Nghị chạy bộ tại Miami bên lề Hội nghị G20 khiến nhiều người thán phục sự dẻo dai của ông ở tuổi 73.
   https://vnexpress.net/ngoai-truong-trung-quoc-gay-chu-y-voi-video-chay-bo-o-my-5157764.html
@@ -30,9 +30,6 @@
 - **[5] Việt Nam lần đầu chi hơn 1 tỷ USD nhập rau quả Mỹ** – VnExpress Kinh doanh · Tue, 15 Dec 2026
   Mỹ trở thành nguồn cung rau quả lớn thứ hai của Việt Nam, với kim ngạch nhập khẩu lần đầu vượt 1 tỷ USD trong 11 tháng, chiếm gần 31% tổng giá trị nhập khẩu.
   https://vnexpress.net/viet-nam-lan-dau-chi-hon-1-ty-usd-nhap-rau-qua-my-5156414.html
-- **[5] Mỹ ký thỏa thuận thương mại 500 tỷ USD với Ấn Độ** – VnExpress Kinh doanh · Tue, 15 Dec 2026
-  Sau gần hai năm đàm phán, Mỹ và Ấn Độ ký thỏa thuận thương mại, trong đó New Delhi dự kiến mua 500 tỷ USD từ Washington.
-  https://vnexpress.net/my-ky-thoa-thuan-thuong-mai-500-ty-usd-voi-an-do-5156171.html
 - **[5] Số tàu chở dầu bị Iran tập kích trong một ngày cao kỷ lục** – Tuổi Trẻ Thế giới · 12/18/2026 12:40
   Iran gia tăng tấn công tàu chở dầu giữa lúc Mỹ siết phong tỏa hàng hải, khiến căng thẳng tại vùng Vịnh leo thang.
   https://tuoitre.vn/so-tau-cho-dau-bi-iran-tap-kich-trong-mot-ngay-cao-ky-luc-10026121812240215.htm
@@ -48,9 +45,6 @@
 - **[4] Dự án tên lửa xuyên lục địa Mỹ tiếp tục đội giá, chạm mốc 185 tỷ USD** – VnExpress Thế giới · Thu, 17 Dec 2026
   Chương trình LGM-35A Sentinel có chi phí dự kiến 155-185 tỷ USD, gấp hơn 2 lần ban đầu và tăng gần 15 tỷ USD so với ước tính năm 2024.
   https://vnexpress.net/du-an-ten-lua-xuyen-luc-dia-my-tiep-tuc-doi-gia-cham-moc-185-ty-usd-5157026.html
-- **[4] Đặc phái viên Mỹ giám sát quá trình trao đổi tù binh Nga - Ukraine** – VnExpress Thế giới · Wed, 16 Dec 2026
-  Nga - Ukraine tiếp tục trao đổi hơn 3.400 tù binh, quy mô lớn nhất từ khi nổ ra xung đột, dưới sự giám sát của hai đặc phái viên Mỹ.
-  https://vnexpress.net/dac-phai-vien-my-giam-sat-qua-trinh-trao-doi-tu-binh-nga-ukraine-5156937.html
 - **[4] Brazil, Canada, Mexico bắt tay trước sức ép thuế quan Mỹ** – VnExpress Kinh doanh · Wed, 16 Dec 2026
   Brazil, Canada và Mexico công bố khuôn khổ hợp tác mới về thương mại, đầu tư, nhưng khẳng định "không nhằm chống lại" Mỹ.
   https://vnexpress.net/brazil-canada-mexico-bat-tay-truoc-suc-ep-thue-quan-my-5156617.html
@@ -75,3 +69,9 @@
 - **[4] Giá vàng biến động mạnh do áp lực lãi suất, về ngưỡng 3.650 USD/ounce** – Tuổi Trẻ Kinh doanh · 12/19/2026 12:26
   Giá vàng thế giới có lúc mất gần 60 USD/ounce, chỉ còn 3.627 USD/ounce, sau đó hồi phục nhẹ lên 3.650 USD/ounce lúc 23h30 ngày 18-12.
   https://tuoitre.vn/gia-vang-bien-dong-manh-do-ap-luc-lai-suat-ve-nguong-3650-usd-ounce-100261219001815338.htm
+- **[4] Doanh nghiệp TP.HCM tìm cơ hội bứt phá sau đàm phán thuế quan với Mỹ** – Tuổi Trẻ Kinh doanh · 12/18/2026 10:57
+  Việc Việt Nam và Mỹ hoàn tất đàm phán thương mại mang đến kỳ vọng tích cực cho doanh nghiệp trước thềm năm 2027.
+  https://tuoitre.vn/doanh-nghiep-tphcm-tim-co-hoi-but-pha-sau-dam-phan-thue-quan-voi-my-100261217185645411.htm
+- **[4] Đọc nhanh 18-12: Á hậu Dương Trương Thiên Lý sở hữu 63,4 triệu cổ phiếu một ngân hàng** – Tuổi Trẻ Kinh doanh · 12/18/2026 7:03:
+  Chứng khoán Mỹ xanh điểm. Giá dầu tăng trở lại. Trong nước, Ngân hàng Nam Á công bố tỉ lệ sở hữu của á hậu Dương Trương Thiên Lý. PV Power thu hơn 63.000 tỉ đồng sau 11 tháng.
+  https://tuoitre.vn/doc-nhanh-18-12-a-hau-duong-truong-thien-ly-so-huu-634-trieu-co-phieu-mot-ngan-hang-100261218065120883.htm
