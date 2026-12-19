@@ -36,9 +36,6 @@
 - **[5] Số tàu chở dầu bị Iran tập kích trong một ngày cao kỷ lục** – Tuổi Trẻ Thế giới · 12/18/2026 12:40
   Iran gia tăng tấn công tàu chở dầu giữa lúc Mỹ siết phong tỏa hàng hải, khiến căng thẳng tại vùng Vịnh leo thang.
   https://tuoitre.vn/so-tau-cho-dau-bi-iran-tap-kich-trong-mot-ngay-cao-ky-luc-10026121812240215.htm
-- **[5] Trung Quốc ca ngợi ‘tiến triển đáng kể’ trong quan hệ với Mỹ** – Tuổi Trẻ Thế giới · 12/17/2026 4:31:
-  Ngoại trưởng Vương Nghị đã ca ngợi "những tiến triển đáng kể" trong quan hệ với Mỹ, sau cuộc gặp giữa lãnh đạo hai nước bên lề Hội nghị thượng đỉnh G20.
-  https://tuoitre.vn/trung-quoc-ca-ngoi-tien-trien-dang-ke-trong-quan-he-voi-my-10026121715503237.htm
 - **[4] Tuổi thọ trung bình của người Mỹ cao chưa từng thấy** – VnExpress Thế giới · Fri, 18 Dec 2026
   Tuổi thọ trung bình tại Mỹ chạm mốc kỷ lục 79 năm 3 tháng trong năm 2025, cho thấy đà tăng dần sau đại dịch Covid-19.
   https://vnexpress.net/tuoi-tho-trung-binh-cua-nguoi-my-cao-chua-tung-thay-5157548.html
@@ -57,6 +54,12 @@
 - **[4] Brazil, Canada, Mexico bắt tay trước sức ép thuế quan Mỹ** – VnExpress Kinh doanh · Wed, 16 Dec 2026
   Brazil, Canada và Mexico công bố khuôn khổ hợp tác mới về thương mại, đầu tư, nhưng khẳng định "không nhằm chống lại" Mỹ.
   https://vnexpress.net/brazil-canada-mexico-bat-tay-truoc-suc-ep-thue-quan-my-5156617.html
+- **[4] Nhật Bản bỏ đề xuất về vũ khí hạt nhân, Trung Quốc phản ứng ra sao?** – Tuổi Trẻ Thế giới · 12/19/2026 7:28:
+  Người phát ngôn Bộ Ngoại giao Trung Quốc Quách Gia Côn nói rằng 'cộng đồng quốc tế sẽ theo dõi chặt chẽ những hành động của Nhật Bản'.
+  https://tuoitre.vn/nhat-ban-bo-de-xuat-ve-vu-khi-hat-nhan-trung-quoc-phan-ung-ra-sao-100261219071045653.htm
+- **[4] Ông Medvedev cảnh báo AI xâm nhập hệ thống hạt nhân có thể gây thảm họa toàn cầu** – Tuổi Trẻ Thế giới · 12/19/2026 7:11:
+  Phó Chủ tịch Hội đồng An ninh Nga Dmitry Medvedev kêu gọi các nước đạt được một thỏa thuận toàn cầu, trước nguy cơ AI xâm nhập các hệ thống hạt nhân.
+  https://tuoitre.vn/ong-medvedev-canh-bao-ai-xam-nhap-he-thong-hat-nhan-co-the-gay-tham-hoa-toan-cau-100261219062413788.htm
 - **[4] Trung Quốc phóng vệ tinh mang ăng ten dạng ô lớn nhất thế giới** – Tuổi Trẻ Thế giới · 12/18/2026 10:50
   Với ăng ten dạng ô (dù) gấp gọn có đường kính lên tới 6m khi mở ra, vệ tinh Taijing-6 của Trung Quốc có thể phát hiện những dịch chuyển rất nhỏ trên bề mặt Trái đất, giúp nhận diện sớm nguy cơ sạt lở, sụt lún đô thị và b
   https://tuoitre.vn/trung-quoc-phong-ve-tinh-mang-ang-ten-dang-o-lon-nhat-the-gioi-100261218220208571.htm
@@ -72,6 +75,3 @@
 - **[4] Giá vàng biến động mạnh do áp lực lãi suất, về ngưỡng 3.650 USD/ounce** – Tuổi Trẻ Kinh doanh · 12/19/2026 12:26
   Giá vàng thế giới có lúc mất gần 60 USD/ounce, chỉ còn 3.627 USD/ounce, sau đó hồi phục nhẹ lên 3.650 USD/ounce lúc 23h30 ngày 18-12.
   https://tuoitre.vn/gia-vang-bien-dong-manh-do-ap-luc-lai-suat-ve-nguong-3650-usd-ounce-100261219001815338.htm
-- **[4] Chiến dịch quảng bá du lịch tại 15 thành phố của Grab nhận giải AI Marketing xuất sắc nhất** – Tuổi Trẻ Kinh doanh · 12/18/2026 10:49
-  Công nghệ đang thay đổi cách doanh nghiệp tiếp cận khách hàng. Tại Vạn Xuân Award 2026, việc khai thác giá trị văn hóa để tạo dấu ấn riêng được đặt ra như một hướng đi cho các thương hiệu.
-  https://tuoitre.vn/chien-dich-quang-ba-du-lich-tai-15-thanh-pho-cua-grab-nhan-giai-ai-marketing-xuat-sac-nhat-100261218222737712.htm
