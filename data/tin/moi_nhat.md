@@ -72,6 +72,6 @@
 - **[4] Doanh nghiệp TP.HCM tìm cơ hội bứt phá sau đàm phán thuế quan với Mỹ** – Tuổi Trẻ Kinh doanh · 12/18/2026 10:57
   Việc Việt Nam và Mỹ hoàn tất đàm phán thương mại mang đến kỳ vọng tích cực cho doanh nghiệp trước thềm năm 2027.
   https://tuoitre.vn/doanh-nghiep-tphcm-tim-co-hoi-but-pha-sau-dam-phan-thue-quan-voi-my-100261217185645411.htm
-- **[4] Đọc nhanh 18-12: Á hậu Dương Trương Thiên Lý sở hữu 63,4 triệu cổ phiếu một ngân hàng** – Tuổi Trẻ Kinh doanh · 12/18/2026 7:03:
-  Chứng khoán Mỹ xanh điểm. Giá dầu tăng trở lại. Trong nước, Ngân hàng Nam Á công bố tỉ lệ sở hữu của á hậu Dương Trương Thiên Lý. PV Power thu hơn 63.000 tỉ đồng sau 11 tháng.
-  https://tuoitre.vn/doc-nhanh-18-12-a-hau-duong-truong-thien-ly-so-huu-634-trieu-co-phieu-mot-ngan-hang-100261218065120883.htm
+- **[4] Tên lửa hạt nhân thế hệ kế tiếp của Không quân Mỹ đội giá hơn gấp đôi** – Thanh Niên Thế giới · Thu, 17 Dec 26 0
+  Không quân Mỹ quyết định đưa chương trình tên lửa hạt nhân Sentinel quay lại, với tổng kinh phí phát triển dự kiến lên tới 185 tỉ USD, tức cao hơn gấp đôi mức 77,7 tỉ USD so với hồi năm 2020.
+  https://thanhnien.vn/ten-lua-hat-nhan-the-he-ke-tiep-cua-khong-quan-my-doi-gia-den-gap-3-185261217063158833.htm
