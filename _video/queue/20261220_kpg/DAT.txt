@@ -1,0 +1,4 @@
+KP42012 | 1:9 2:9 3:9 4:9 5:9 6:9 7:9 8:9 9:9 10:9 | @4 20/12 21:00 | Release video-20261220_kpg | đã soát V1 (0 LỖI, -11,2 LUFS, khung1 đã xem; whisper lệch định dạng) | NV1 19/12 09:40
+KP52012 | 1:9 2:9 3:9 4:9 5:9 6:9 7:9 8:9 9:9 10:9 | @5 20/12 19:00 | Release video-20261220_kpg | đã soát V1 (LỖI duy nhất tiêu đề 62 ký tự → NV1 rút còn 55 trong meta; -11,2 LUFS) | NV1 19/12 09:40
+KP72012 | 1:9 2:9 3:9 4:9 5:9 6:9 7:9 8:9 9:9 10:9 | @7 20/12 21:00 | Release video-20261220_kpg | đã soát V1 (LỖI duy nhất tiêu đề 63 → rút còn 54 trong meta; Gemini 'kỳ lực/lòi' – srt không có, báo nhầm) | NV1 19/12 09:40
+# KP62012 CHƯA ĐẠT: LỖI cảnh 30 'một phần' ra phụ đề '1 phần' – cần sửa lời + dựng lại (kp_gemini)

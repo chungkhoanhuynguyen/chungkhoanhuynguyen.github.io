@@ -1,0 +1,3 @@
+KP32112 | 1:9 2:9 3:9 4:9 5:9 6:9 7:9 8:9 9:9 10:9 | @3 21/12 20:00 | Release video-20261221_kpg | đã soát V1 (0 LỖI, khung1 đã xem; Gemini 'ô ảnh trống' báo nhầm; whisper lệch định dạng) | NV1 19/12 09:40
+# KP22112 CHƯA ĐẠT: LỖI mở bài (2 cảnh đầu chưa có câu hỏi ?) + tiêu đề 62 ký tự
+# KP42112 CHƯA ĐẠT: LỖI cảnh 2, 5 gọi 'bạn' ở @4 + cảnh 49 'một phần' → phụ đề '1 phần'
