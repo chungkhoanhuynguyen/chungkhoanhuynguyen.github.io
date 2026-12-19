@@ -3,13 +3,43 @@ on:
   schedule:
     - cron: "2,17,32,47 2-7 * * 1-5"
     - cron: "7 8 * * 1-5"
+  workflow_run:   # Web 19/12: du phong khi cron tre 5-13 gio (chi_dao loi_update_tre_1412)
+    workflows: ["San tin nong (RSS, mien phi)", "Do view mien phi (yt-dlp)"]
+    types: [completed]
   workflow_dispatch:
 permissions:
   contents: write
-concurrency:
-  group: data-push
+  actions: read
 jobs:
+  kiem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      chay: ${{ steps.g.outputs.chay }}
+    steps:
+      - id: g
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EV: ${{ github.event_name }}
+        run: |
+          if [ "$EV" != "workflow_run" ]; then echo chay=true >> "$GITHUB_OUTPUT"; exit 0; fi
+          # Phien can co: hom nay (gio VN >= 15:00, T2-T6) hoac ngay lam viec lien truoc
+          P=$(python3 - <<'PY'
+          import datetime as d
+          vn=d.datetime.utcnow()+d.timedelta(hours=7)
+          x=vn.date() if vn.hour>=15 else vn.date()-d.timedelta(days=1)
+          while x.weekday()>4: x-=d.timedelta(days=1)
+          print(x.isoformat())
+          PY
+          )
+          N=$(gh api "repos/${{ github.repository }}/commits?path=data/rs.bin&since=${P}T08:00:00Z&per_page=1" --jq length)
+          echo "phien can co $P, commit rs.bin sau 15:00 VN: $N"
+          if [ "$N" = "0" ]; then echo chay=true >> "$GITHUB_OUTPUT"; else echo chay=false >> "$GITHUB_OUTPUT"; fi
   bang:
+    needs: kiem
+    if: needs.kiem.outputs.chay == 'true'
+    concurrency:
+      group: data-push
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:

@@ -2,13 +2,37 @@ name: Mo bai hoc moi
 on:
   schedule:
     - cron: "11 13 * * *"
+  workflow_run:   # Web 19/12: trang /ma/ lay gia phien ngay khi bang cap nhat sau 15:00 VN
+    workflows: ["Cap nhat bang"]
+    types: [completed]
   workflow_dispatch:
 permissions:
   contents: write
-concurrency:
-  group: data-push
+  actions: read
 jobs:
+  kiem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      chay: ${{ steps.g.outputs.chay }}
+    steps:
+      - id: g
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EV: ${{ github.event_name }}
+        run: |
+          if [ "$EV" != "workflow_run" ]; then echo chay=true >> "$GITHUB_OUTPUT"; exit 0; fi
+          R=$(gh api "repos/${{ github.repository }}/commits?path=data/rs.bin&per_page=1" --jq '.[0].commit.committer.date')
+          M=$(gh api "repos/${{ github.repository }}/commits?path=ma/VNM.html&per_page=1" --jq '.[0].commit.committer.date')
+          H=$(date -u -d "$R" +%H)
+          echo "rs.bin $R | ma/VNM.html $M"
+          # Chi dung lai trang khi bang moi hon trang /ma/ va bang lay sau gio dong cua (>= 08:00Z)
+          if [[ "$R" > "$M" && 10#$H -ge 8 ]]; then echo chay=true >> "$GITHUB_OUTPUT"; else echo chay=false >> "$GITHUB_OUTPUT"; fi
   hoc:
+    needs: kiem
+    if: needs.kiem.outputs.chay == 'true'
+    concurrency:
+      group: data-push
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
