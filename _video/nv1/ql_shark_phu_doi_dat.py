@@ -205,7 +205,7 @@ S = [
  dict(k='checklist', anh=HN, cap=('3 ĐIỀU NÊN THEO DÕI', 'TỪ NAY ĐẾN ĐẦU 2027'), cols=CC, moc=True,
       items=[('Thu tiền sử dụng đất cả năm', V_), ('Hồ sơ Vành đai 4,5 và quỹ đất', V_), ('Bảng giá đất Hà Nội năm 2027', V_)],
       say=("Ba điều nên theo dõi. Một, số thu tiền sử dụng đất cả năm. "
-           "Hai, danh mục quỹ đất của tuyến Vành đai bốn phẩy năm. Ba, bảng giá đất Hà Nội năm hai nghìn không trăm hai mươi bảy.")),
+           "Hai, danh mục quỹ đất của tuyến Vành đai bốn phẩy năm. Thứ ba, bảng giá đất Hà Nội năm hai nghìn không trăm hai mươi bảy.")),
  D3('cf', (HOA, 'dienthoai', 'relief'), (TU, 'noi', 'smile'), 'KẾT · QUÁN NƯỚC GẦN NÚT GIAO', ('ĐỌC SỔ ĐỎ TRƯỚC', 'RỒI HẴNG TIN NHÓM'),
     ("Trưa thứ Bảy, bác Hoà ngồi lại quán nước, khoe ông Tư tờ phiếu hẹn của xã. Bác nhắn vào nhóm: Vành đai bốn phẩy năm là đường khác nhé cậu Tâm, vườn chị là đất trồng cây, chị đã lên xã làm phiếu hỏi rồi. "
      "Ông Tư cười, bảo: thế là đọc sổ đỏ trước, rồi hẵng tin nhóm."), ch='Kết'),
