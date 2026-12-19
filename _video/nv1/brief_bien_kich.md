@@ -132,3 +132,10 @@ Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D
 - Mốc so sánh theo thời gian phải là mốc của nhân vật (lúc họ bắt đầu), mốc khác thì ghi NGÀY cụ thể, không chọn mốc đẹp.
 - Ưu đãi thuế tạm thời: nêu mức khi hết hạn theo văn bản gốc (BVMT, VAT, TTĐB).
 - Video trích lời người thật: không lấy 1 trường hợp để bác câu ông nói về cả nước.
+
+## Bổ sung 20/12 01:00 (NV1 – lượt 20/12, 5 video 21/12 thứ Hai)
+- HÔM NAY 20/12/2026 (Chủ nhật). Video đăng 21/12/2026 (thứ Hai). Mốc truyện ≤ 20/12 và sau ngày ra tin. Kiểm THỨ bằng python datetime.
+- Mẫu chính: `_video/queue/20261219_0101/video_dai.py` (CH2012LS – đạt 10×9, có bối cảnh 'nh') + `_video/nv1/ql_shark_phu_nhap_sieu.py`. Giữ LUẬT BỐI CẢNH XOAY VÒNG (≥4 bối cảnh, pk ≤25% 3D, vp chỉ cho lời giải). In % bối cảnh cuối script.
+- Không trùng 7 ngày (14–20/12): lãi tiết kiệm cuối năm, phạt vượt đèn đỏ, tỷ giá yên, giá xăng giảm, Shark Phú chi đầu tư, Đài Loan lao động, thưởng Tết, xe tay ga, Nixon 1971, Shark Phú nhập siêu, Đức phá sản, điện khí LNG, giá dừa, GDP 9%, nợ công 2035, Nvidia, Thủ Thiêm, tài khoản 3 năm, nhà Trung Quốc, vỏ trấu, Vân Phong, trả góp nhà, sinh con, già hoá Thái Lan, vàng SJC – SJC (CH1412VS).
+- Số trên tiêu đề/bìa CÒN ĐÚNG ngày 21/12 (giá ngày 19–20/12, kỳ hiện hành). Hai số cùng kỳ, cùng thước, cùng địa bàn.
+- WiData: KHÔNG gọi (để NV1). WebSearch/WebFetch bài gốc, ghi báo + ngày; giá thế giới từ data/wm.bin, data/hh_ohlc.json.
