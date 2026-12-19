@@ -1,0 +1,1 @@
+CH2012PG | 1:9 2:9 3:9 4:9 5:9 6:9 7:9 8:9 9:9 10:9 | 3D 36,5% | bối cảnh vp 39,7 cf 24,7 pk 19,1 nh 16,5 (4) | 20/12 10:00 | Release video-20261219_0102 | đã soát V1 (soat.txt 0 LỖI, -11,2 LUFS, khung1+bìa3+Shorts đã xem; whisper 300k/100-200k = lệch định dạng; Gemini "người thật" = nhân vật 3D, "HÃNG" = chữ "HẴNG" đúng) | NV1 19/12 07:45
