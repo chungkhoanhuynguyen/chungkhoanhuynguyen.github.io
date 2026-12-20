@@ -1,0 +1,54 @@
+{
+ "DP2112VK": {
+  "kenh": "@chungkhoanhuynguyen",
+  "seri": "Bài học tiền bạc",
+  "ngay": "",
+  "gio_goi_y": "",
+  "gio": "",
+  "nhac": "lofi",
+  "can_duyet": "Kho dự phòng – tải riêng tư, chưa hẹn",
+  "du_phong": "KHO DỰ PHÒNG (không hẹn giờ). Trước khi đăng kiểm lại: CPI bình quân Việt Nam (nếu Cục Thống kê đã công bố số năm 2026 thì cân nhắc thay số 2025)",
+  "tieu_de": "Lãi Vay Nhà Mỹ 10,38% Lên 18,63%: Vay Thả Nổi Lo Gì?",
+  "title": "Lãi Vay Nhà Mỹ 10,38% Lên 18,63%: Vay Thả Nổi Lo Gì?",
+  "mo_ta": "Nước Mỹ 1979–1983: lãi vay mua nhà 30 năm cố định từ khoảng 10,38% (đầu 1979) lên 18,63% (tuần 9/10/1981, cao nhất trong khảo sát Freddie Mac). Giá tiêu dùng tháng 3/1980 tăng 14,8% so cùng kỳ; lãi suất quỹ liên bang lên kỷ lục 20% cuối 1980 thời Chủ tịch Fed Paul Volcker; đến 1983 lạm phát còn khoảng 3,8%. Mai \"Săn Sale\" và Khoa \"Máy Tính\" ở Sài Gòn định vay mua căn hộ, chỉ nhìn lãi ưu đãi năm đầu; chú Tám Cali từng sống ở California đầu thập niên 80 kể chuyện người bạn mua nhà đúng lúc lãi lên. Một mẩu báo cũ, một dòng chữ nhỏ trong hợp đồng và một cuốn sổ năm 1980: Huy Nguyễn ghép ba chi tiết để giải thích lãi suất thực, vay lãi thả nổi, người gửi và người vay, cùng phép thử 5 phút. Video không dự báo lãi suất, không gợi ý mua bán; khoản vay 2 tỷ, lãi ưu đãi 6%, biên độ 3,5%, lãi tham chiếu 6%, sổ 5,5%, thu nhập 35 triệu là ví dụ giả định.\n\nNguồn số liệu:\n• Freddie Mac, Primary Mortgage Market Survey (tệp lịch sử PMMS_history.csv; chuỗi MORTGAGE30US trên FRED – St. Louis Fed): lãi vay nhà 30 năm cố định tuần 5/1/1979 = 10,38%; tuần 5/12/1980 = 14,43%; tuần 9/10/1981 = 18,63% (cao nhất chuỗi); tuần 2/12/1983 = 13,41%\n• Cục Thống kê Lao động Mỹ (BLS), Beyond the Numbers tập 11 số 7 (10/2022): CPI toàn bộ tăng 14,8% so cùng kỳ tháng 3/1980 (đỉnh); năm 1983 tăng 3,8%. BLS TED 18/4/2022: tháng 3/1980 = 14,8%\n• Federal Reserve History, Volcker's Announcement of Anti-Inflation Measures (viết tính đến 22/11/2013): công bố tối 6/10/1979; lãi suất quỹ liên bang kỷ lục 20% cuối 1980; lạm phát 6,1% đầu 1982; thất nghiệp đỉnh 10,8% cuối 1982\n• Cục Thống kê, Thông cáo báo chí giá năm 2025 (5/1/2026): CPI bình quân năm 2025 tăng 3,31% so với năm 2024\n• Em tự tính: 18,63 ÷ 10,38 ≈ 1,8 lần; lãi thực = lãi danh nghĩa – lạm phát: 13,41 – 3,8 ≈ 9,6 điểm (người vay 1983); 5,5 – 14,8 = âm 9,3 (sổ giả định 1980); vay 2 tỷ 25 năm trả đều: 6% ≈ 12,9 triệu/tháng, 9,5% ≈ 17,3 triệu, 12,5% ≈ 21,6 triệu (≈ 62% thu nhập giả định 35 triệu). Mốc A/B/C là mốc tự đặt để soi.\n\nLãi suất, tỷ giá, tin vĩ mô cập nhật mỗi ngày: https://chungkhoanhuynguyen.com\nCần trao đổi riêng: Zalo 0365.188.286",
+  "tags": [
+   "lãi vay mua nhà",
+   "lãi suất thả nổi",
+   "lãi suất thực",
+   "lạm phát Mỹ 1980",
+   "Paul Volcker",
+   "Fed tăng lãi suất",
+   "vay mua căn hộ",
+   "lãi ưu đãi năm đầu",
+   "bài học tiền bạc",
+   "chứng khoán Huy Nguyễn"
+  ],
+  "bia_hook": [
+   "LÃI VAY NHÀ",
+   "GẦN GẤP ĐÔI?"
+  ],
+  "badge": "MỸ 1979 ĐẾN 1981",
+  "bia_anh": "ov:suburban houses row United States||American suburb houses",
+  "bia_hook_b": [
+   "ƯU ĐÃI 6%",
+   "NĂM HAI SAO?"
+  ],
+  "badge_b": "DÒNG CHỮ NHỎ TRANG 4",
+  "bia_hook_c": [
+   "LẠM PHÁT HẠ",
+   "LÃI VẪN CAO?"
+  ],
+  "badge_c": "MỸ NĂM 1983",
+  "reel_hook": "LÃI VAY NHÀ MỸ 10,38%|RỒI 18,63% CHỈ TRONG 3 NĂM???",
+  "fb_post": "Nước Mỹ: lãi vay mua nhà 30 năm từ 10,38% đầu 1979 lên 18,63% tháng 10/1981 (Freddie Mac). Đến 1983 lạm phát còn 3,8% nhưng lãi vay nhà vẫn hơn 13%.\n👉 Lãi ưu đãi năm đầu chỉ sống 12 tháng – thứ đi theo người vay suốt nhiều năm là gì?\n👉 Một mẩu báo cũ, một dòng chữ nhỏ trong hợp đồng, một cuốn sổ năm 1980\nLãi suất thực, người gửi và người vay, và phép thử 5 phút trước khi ký vay thả nổi.\n🎬 Xem đầy đủ: {LINK}",
+  "chuong": [
+   "Mở đầu",
+   "Chương 1 – Nước Mỹ những năm lãi cao",
+   "Chương 2 – Dòng chữ nhỏ ở trang bốn",
+   "Chương 3 – Huy Nguyễn ghép ba chi tiết",
+   "Chương 4 – Ba con đường",
+   "Phép thử cho nhà mình",
+   "Kết"
+  ]
+ }
+}
