@@ -1,0 +1,335 @@
+[
+ {
+  "key": "SN2012USD",
+  "tieu_de": "Giá USD hôm nay cao kỷ lục: nhà có con du học trả thêm bao nhiêu?",
+  "hook": [
+   "ĐÔ LÊN KỶ LỤC",
+   "TÚI TIỀN SAO?"
+  ],
+  "nhan": "ĐỌC BẢNG TỶ GIÁ · 17/12/2026",
+  "short_caption": "Sáng 17/12/2026 tỷ giá trung tâm lên 25.717 đồng/USD, cao nhất từ trước tới nay; Vietcombank bán ra 26.300 đồng, thị trường tự do 26.200–26.300 đồng. Nguồn: 24hmoney, tygiausd.org 17/12/2026.",
+  "tags": [
+   "giausd",
+   "tygia",
+   "tygiahomnay",
+   "giausdhomnay",
+   "huynguyenchungkhoan"
+  ],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ THẾ NÀO?",
+   "loi": "Đồng đô lên mức cao nhất từ trước tới nay, nhà anh chị A: bị ảnh hưởng nhiều, hay B: gần như không ảnh hưởng?",
+   "loi_doc": "Đồng đô lên mức cao nhất từ trước tới nay, nhà anh chị A: bị ảnh hưởng nhiều, hay B: gần như không ảnh hưởng?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "NHÀ ANH CHỊ THẾ NÀO?",
+    "dong": [
+     [
+      "A: ẢNH HƯỞNG NHIỀU",
+      64,
+      "do"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: GẦN NHƯ KHÔNG",
+      64,
+      "vang"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "broll": [],
+  "broll_tim": "US dollar banknotes",
+  "nguon_nen_ngan": "24hmoney 17/12/2026; tygiausd.org 17/12/2026; Wikimedia Commons",
+  "canh": [
+   {
+    "chu_to": "ĐÔ LÊN KỶ LỤC",
+    "loi": "Anh chị có con du học, hay đang tính mua hàng nhập khẩu, có biết đồng đô vừa lên mức cao nhất từ trước tới nay không? Xem đến cuối nhé, điều thứ hai mới bất ngờ. Sáng 17/12, Ngân hàng Nhà nước nâng tỷ giá trung tâm thêm 10 đồng, lên 25.717 đồng một đô.",
+    "loi_doc": "Anh chị có con du học, hay đang tính mua hàng nhập khẩu, có biết đồng đô vừa lên mức cao nhất từ trước tới nay không? Xem đến cuối nhé, điều thứ hai mới bất ngờ. Sáng mười bảy tháng mười hai, Ngân hàng Nhà nước nâng tỷ giá trung tâm thêm mười đồng, lên hai mươi lăm nghìn bảy trăm mười bảy đồng một đô.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "TỶ GIÁ TRUNG TÂM · 17/12",
+     "dong": [
+      [
+       "25.717 ĐỒNG/USD",
+       92,
+       "vang"
+      ],
+      [
+       "CAO NHẤT TỪ TRƯỚC TỚI NAY",
+       50,
+       "do"
+      ]
+     ],
+     "nguon": "24hmoney 17/12/2026"
+    },
+    "tu_khoa": [
+     "25.717"
+    ],
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "ĐÔ LÊN KỶ LỤC",
+      "TÚI TIỀN SAO?"
+     ],
+     "lat": "ĐIỀU THỨ 2 MỚI BẤT NGỜ",
+     "tu": "điều thứ hai",
+     "phu": "24hmoney 17/12/2026"
+    }
+   },
+   {
+    "chu_to": "2 PHIÊN TĂNG LIỀN",
+    "loi": "Đây là phiên tăng thứ hai liên tiếp. Ngày 16/12, tỷ giá trung tâm ở mức 25.707 đồng, sang ngày 17/12 đã là 25.717 đồng. So với đầu năm, giá tham chiếu này tăng gần 600 đồng, tương đương 2,4%.",
+    "loi_doc": "Đây là phiên tăng thứ hai liên tiếp. Ngày mười sáu tháng mười hai, tỷ giá trung tâm ở mức hai mươi lăm nghìn bảy trăm lẻ bảy đồng, sang ngày mười bảy tháng mười hai đã là hai mươi lăm nghìn bảy trăm mười bảy đồng. So với đầu năm, giá tham chiếu này tăng gần sáu trăm đồng, tương đương hai phẩy bốn phần trăm.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "TỶ GIÁ TRUNG TÂM (ĐỒNG/USD)",
+     "nguon": "tygiausd.org 17/12/2026; 24hmoney 17/12/2026",
+     "hang": [
+      [
+       "16/12",
+       25707
+      ],
+      [
+       "17/12",
+       25717
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 25725,
+     "min": 25695,
+     "nd": 0
+    },
+    "tu_khoa": [
+     "25.707",
+     "2,4%"
+    ]
+   },
+   {
+    "chu_to": "NGÂN HÀNG TĂNG THEO",
+    "loi": "Giá ở ngân hàng chạy theo ngay trong ngày. Trưa 17/12, Vietcombank mua vào 25.920 đồng, bán ra 26.300 đồng, tăng 40 đồng so với hôm trước. Agribank, BIDV và VietinBank cũng tăng từ 50 đến 80 đồng.",
+    "loi_doc": "Giá ở ngân hàng chạy theo ngay trong ngày. Trưa mười bảy tháng mười hai, Vietcombank mua vào hai mươi lăm nghìn chín trăm hai mươi đồng, bán ra hai mươi sáu nghìn ba trăm đồng, tăng bốn mươi đồng so với hôm trước. Agribank, BIDV và VietinBank cũng tăng từ năm mươi đến tám mươi đồng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "VIETCOMBANK 17/12 (ĐỒNG/USD)",
+     "nguon": "24hmoney 17/12/2026",
+     "hang": [
+      [
+       "MUA VÀO",
+       25920
+      ],
+      [
+       "BÁN RA",
+       26300
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 26400,
+     "min": 25800,
+     "nd": 0
+    },
+    "tu_khoa": [
+     "26.300"
+    ],
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "VIETCOMBANK · ĐỒNG/USD",
+     "a": [
+      "MUA VÀO",
+      25920
+     ],
+     "b": [
+      "BÁN RA",
+      26300
+     ],
+     "dv": "",
+     "tu_b": "26.300",
+     "max": 26400,
+     "nguon": "24hmoney 17/12/2026"
+    }
+   },
+   {
+    "chu_to": "10.000 ĐÔ HỌC PHÍ",
+    "loi": "Thử tính cho dễ hình dung. Nhà mình cần chuyển 10.000 đô học phí cho con, mua ở giá bán 26.300 đồng của Vietcombank là 263 triệu đồng. Riêng phần tỷ giá trung tâm tăng gần 600 đồng từ đầu năm đã tương ứng khoảng 6 triệu đồng trả thêm.",
+    "loi_doc": "Thử tính cho dễ hình dung. Nhà mình cần chuyển mười nghìn đô học phí cho con, mua ở giá bán hai mươi sáu nghìn ba trăm đồng của Vietcombank là hai trăm sáu mươi ba triệu đồng. Riêng phần tỷ giá trung tâm tăng gần sáu trăm đồng từ đầu năm đã tương ứng khoảng sáu triệu đồng trả thêm.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CHUYỂN 10.000 USD HỌC PHÍ",
+     "dong": [
+      [
+       "≈ 263 TRIỆU ĐỒNG",
+       88,
+       "vang"
+      ],
+      [
+       "+≈ 6 TRIỆU SO VỚI ĐẦU NĂM",
+       50,
+       "do"
+      ],
+      [
+       "TÍNH THEO TỶ GIÁ TRUNG TÂM",
+       40,
+       "trang"
+      ]
+     ],
+     "nguon": "Tính từ số liệu 24hmoney 17/12/2026"
+    },
+    "tu_khoa": [
+     "263 triệu",
+     "6 triệu"
+    ]
+   },
+   {
+    "chu_to": "NHƯNG KHOAN",
+    "loi": "Nhưng khoan, điều bất ngờ nằm ở thị trường tự do. Cùng ngày 17/12, một số điểm thu đổi ở trung tâm TP HCM mua bán quanh 26.200 đến 26.300 đồng, tức là ngang hoặc thấp hơn giá bán của ngân hàng. Chạy ra ngoài chưa chắc rẻ hơn, lại không được pháp luật bảo vệ nếu đổi ở nơi không được phép.",
+    "loi_doc": "Nhưng khoan, điều bất ngờ nằm ở thị trường tự do. Cùng ngày mười bảy tháng mười hai, một số điểm thu đổi ở trung tâm thành phố Hồ Chí Minh mua bán quanh hai mươi sáu nghìn hai trăm đến hai mươi sáu nghìn ba trăm đồng, tức là ngang hoặc thấp hơn giá bán của ngân hàng. Chạy ra ngoài chưa chắc rẻ hơn, lại không được pháp luật bảo vệ nếu đổi ở nơi không được phép.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "GIÁ BÁN USD 17/12 (ĐỒNG)",
+     "nguon": "24hmoney 17/12/2026",
+     "hang": [
+      [
+       "VIETCOMBANK",
+       26300
+      ],
+      [
+       "TỰ DO (CAO NHẤT)",
+       26300
+      ],
+      [
+       "TỰ DO (THẤP NHẤT)",
+       26200
+      ]
+     ],
+     "noi": [
+      2
+     ],
+     "dv": "",
+     "max": 26400,
+     "min": 26100,
+     "nd": 0
+    },
+    "tu_khoa": [
+     "khoan",
+     "tự do"
+    ]
+   },
+   {
+    "chu_to": "VÌ SAO ĐÔ TĂNG",
+    "loi": "Vậy vì sao đồng đô lại tăng mạnh như vậy? Theo bài báo, chỉ số USD Index đã vượt 106 điểm, tăng mạnh so với đầu tháng. Fed vừa tăng lãi suất và phát tín hiệu tiếp tục thắt chặt trong năm sau, cộng thêm nhu cầu thanh toán ngoại tệ dịp cuối năm.",
+    "loi_doc": "Vậy vì sao đồng đô lại tăng mạnh như vậy? Theo bài báo, chỉ số USD Index đã vượt một trăm lẻ sáu điểm, tăng mạnh so với đầu tháng. Fed vừa tăng lãi suất và phát tín hiệu tiếp tục thắt chặt trong năm sau, cộng thêm nhu cầu thanh toán ngoại tệ dịp cuối năm.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "3 LỰC ĐẨY ĐỒNG ĐÔ",
+     "dong": [
+      [
+       "USD INDEX > 106 ĐIỂM",
+       66,
+       "vang"
+      ],
+      [
+       "FED THẮT CHẶT",
+       60,
+       "do"
+      ],
+      [
+       "CẦN ĐÔ CUỐI NĂM",
+       60,
+       "trang"
+      ]
+     ],
+     "nguon": "24hmoney 17/12/2026"
+    },
+    "tu_khoa": [
+     "106"
+    ]
+   },
+   {
+    "chu_to": "CÔNG BẰNG MÀ NÓI",
+    "loi": "Công bằng mà nói, đô tăng không xấu với tất cả mọi người. Gia đình nhận kiều hối hay doanh nghiệp xuất khẩu sẽ đổi được nhiều tiền đồng hơn. Còn người nhập hàng, người vay nợ bằng đô hay nhà có con học nước ngoài thì chịu thiệt trước. Nhóm phân tích Yuanta cho rằng nguồn ngoại tệ từ xuất khẩu, kiều hối và vốn FDI có thể hạn chế áp lực tỷ giá trong ngắn hạn.",
+    "loi_doc": "Công bằng mà nói, đô tăng không xấu với tất cả mọi người. Gia đình nhận kiều hối hay doanh nghiệp xuất khẩu sẽ đổi được nhiều tiền đồng hơn. Còn người nhập hàng, người vay nợ bằng đô hay nhà có con học nước ngoài thì chịu thiệt trước. Nhóm phân tích Yuanta cho rằng nguồn ngoại tệ từ xuất khẩu, kiều hối và vốn FDI có thể hạn chế áp lực tỷ giá trong ngắn hạn.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "AI LỢI · AI THIỆT",
+     "dong": [
+      [
+       "LỢI: KIỀU HỐI, XUẤT KHẨU",
+       54,
+       "xanh"
+      ],
+      [
+       "THIỆT: NHẬP HÀNG, NỢ ĐÔ",
+       54,
+       "do"
+      ],
+      [
+       "THIỆT: DU HỌC",
+       54,
+       "do"
+      ]
+     ],
+     "nguon": "24hmoney 17/12/2026"
+    },
+    "tu_khoa": [
+     "kiều hối",
+     "xuất khẩu"
+    ]
+   }
+  ]
+ }
+]
