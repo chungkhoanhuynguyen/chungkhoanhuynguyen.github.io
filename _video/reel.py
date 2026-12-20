@@ -155,21 +155,28 @@ def ve_phu_de(im, loi, t, T, y, pop=True, tu=0):
     sc = 1 + (0.14 * (1 - dx2.ease(min(1, (t - st) / 0.16))) if pop else 0)
     d = ImageDraw.Draw(im); f = F("ExtraBold", int(PD_F * sc)); ls = cum[k]; sp = d.textlength(" ", font=f)
     y0 = y + (40 if len(ls) == 1 else 0) - int((sc - 1) * 40)
-    hien = -1
+    hien = -1; ts_w = st; Lk = 1.0; tong_ = 1; cl = []
     if tu:   # từ đang đọc: chia thời lượng cụm theo số ký tự từng từ (không cần mốc Whisper)
         ws_all = " ".join(ls).split(); Lk = L[k] / tot * T; u = max(0.0, min(0.999, (t - st) / max(Lk, 0.01)))
         cl = [len(w_) + 1 for w_ in ws_all]; acc = 0; tong_ = sum(cl)
         for j_, c_l in enumerate(cl):
             acc += c_l
-            if u * tong_ < acc: hien = j_; break
+            if u * tong_ < acc: hien = j_; ts_w = st + (acc - c_l) / tong_ * Lk; break
     dem_ = 0
     for i, s_ in enumerate(ls):
         ws = s_.split(); tw = d.textlength(s_, font=f); x = W/2 - tw/2
         for w_ in ws:
             c_ = _mau(w_); ww = d.textlength(w_, font=f)
             if tu and dem_ == hien:
-                d.rounded_rectangle([x - 6, y0 + i * 80 - 2, x + ww + 6, y0 + i * 80 + f.size + 12], 12, fill=VANG)
-                d.text((x, y0 + i * 80), w_, font=f, fill=(24, 8, 44))
+                if tu >= 2:   # R&D 20/12: TỪ NẢY – ô vàng của từ đang đọc phóng 0,82→1 kiểu ease-out-back (vượt rồi dội) trong 0,18 giây đầu mỗi từ (học ý dev.to 'content-aware animated subtitles' – pop/scale khi từ vào; không chạy mã lạ)
+                    x_ = min(1.0, max(0.0, (t - ts_w) / 0.18)); c1 = 1.70158; bk = 1 + (c1 + 1) * (x_ - 1) ** 3 + c1 * (x_ - 1) ** 2
+                    sw = 0.82 + 0.18 * bk; fa = F("ExtraBold", max(8, int(f.size * sw))); wa = d.textlength(w_, font=fa)
+                    cx_ = x + ww / 2; cy_ = y0 + i * 80 + f.size / 2 + 5; ha = (f.size + 14) * sw / 2
+                    d.rounded_rectangle([cx_ - wa / 2 - 6, cy_ - ha, cx_ + wa / 2 + 6, cy_ + ha], 12, fill=VANG)
+                    d.text((cx_, cy_ - 1), w_, font=fa, fill=(24, 8, 44), anchor="mm")
+                else:
+                    d.rounded_rectangle([x - 6, y0 + i * 80 - 2, x + ww + 6, y0 + i * 80 + f.size + 12], 12, fill=VANG)
+                    d.text((x, y0 + i * 80), w_, font=f, fill=(24, 8, 44))
             else:
                 if tu and dem_ > hien: c_ = tuple(int(v * 0.72) for v in c_)
                 d.text((x, y0 + i * 80), w_, font=f, fill=c_, stroke_width=5, stroke_fill=(12, 4, 24))
