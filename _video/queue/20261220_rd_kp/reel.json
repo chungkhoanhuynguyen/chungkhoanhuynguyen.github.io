@@ -1,0 +1,135 @@
+[
+ {
+  "key": "SP2012LUADAO5",
+  "kenh_phu": "chungkhoanhuynguyen5",
+  "ngach": "lừa đảo đời thường có số tiền (cuộc gọi, tin nhắn, giả giọng)",
+  "phu_de_tu": 2,
+  "hook_nay": 1,
+  "vong_lap": 1,
+  "tieu_de": "Cuộc gọi 'con gặp tai nạn, chuyển ngay 50 triệu': 100 triệu tiết kiệm còn một nửa trong 3 phút",
+  "hook": [
+   "50 TRIỆU",
+   "TRONG 3 PHÚT"
+  ],
+  "nhan": "LỪA ĐẢO · CUỘC GỌI TỐI QUA",
+  "short_caption": "Tình huống minh hoạ: cuộc gọi giả danh người thân vay gấp, ép chuyển tiền trong vài phút. Ví dụ tiền 100 triệu tiết kiệm, chuyển 50 triệu thì còn 50 triệu (tự tính). Video đầy đủ ở kênh chính @chungkhoanhuynguyen",
+  "tags": [],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "cau_hoi": {
+   "chu_to": "A HAY B?",
+   "loi": "Nhận cuộc gọi vay gấp từ số lạ, anh chị sẽ A: cúp máy tự gọi lại số cũ, hay B: hỏi một câu chỉ người nhà mới biết?",
+   "loi_doc": "Nhận cuộc gọi vay gấp từ số lạ, anh chị sẽ A: cúp máy tự gọi lại số cũ, hay B: hỏi một câu chỉ người nhà mới biết?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CUỘC GỌI VAY GẤP TỪ SỐ LẠ",
+    "dong": [
+     [
+      "A: GỌI LẠI SỐ CŨ",
+      70,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: HỎI CÂU RIÊNG",
+      70,
+      "tim2"
+     ]
+    ]
+   }
+  },
+  "canh": [
+   {
+    "chu_to": "TỐI QUA, 9 GIỜ",
+    "loi": "Anh chị đã bao giờ nhận cuộc gọi vay gấp từ một số lạ chưa? Tối qua, một bà mẹ nghe giọng giống hệt con gái: con gặp tai nạn, cần chuyển ngay 50 triệu, đừng nói với ai.",
+    "loi_doc": "Anh chị đã bao giờ nhận cuộc gọi vay gấp từ một số lạ chưa? Tối qua, một bà mẹ nghe giọng giống hệt con gái: con gặp tai nạn, cần chuyển ngay 50 triệu, đừng nói với ai.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "CUỘC GỌI TỐI QUA",
+     "dong": [
+      [
+       "GIỌNG GIỐNG CON",
+       70,
+       "trang"
+      ],
+      [
+       "CHUYỂN NGAY",
+       100,
+       "vang"
+      ],
+      [
+       "50 TRIỆU",
+       120,
+       "do"
+      ]
+     ]
+    }
+   },
+   {
+    "chu_to": "50 TRIỆU TRONG 3 PHÚT",
+    "loi": "Trong tài khoản tiết kiệm của bà có 100 triệu. Chỉ ba phút hoảng hốt, 50 triệu đã sang tài khoản lạ, và số tiền còn lại chỉ bằng một nửa.",
+    "loi_doc": "Trong tài khoản tiết kiệm của bà có 100 triệu. Chỉ ba phút hoảng hốt, 50 triệu đã sang tài khoản lạ, và số tiền còn lại chỉ bằng một nửa.",
+    "anh": [],
+    "the": {
+     "loai": "odo",
+     "tieu": "100 TRIỆU TIẾT KIỆM",
+     "nhan": "SAU 3 PHÚT",
+     "a": 100000000,
+     "b": 50000000,
+     "dv": "Đ",
+     "phu": "Ví dụ minh hoạ, tự tính",
+     "dau": "MẤT 50%",
+     "nguon": "Tình huống minh hoạ"
+    }
+   },
+   {
+    "chu_to": "3 DẤU HIỆU",
+    "loi": "Chuyện này có ba dấu hiệu lặp lại. Thứ nhất là gấp, không cho thời gian nghĩ. Thứ hai là dặn đừng nói với ai. Thứ ba là đòi chuyển vào tài khoản của người lạ.",
+    "loi_doc": "Chuyện này có ba dấu hiệu lặp lại. Thứ nhất là gấp, không cho thời gian nghĩ. Thứ hai là dặn đừng nói với ai. Thứ ba là đòi chuyển vào tài khoản của người lạ.",
+    "anh": [],
+    "the": {
+     "loai": "chuoi",
+     "tieu": "3 DẤU HIỆU LẶP LẠI",
+     "buoc": [
+      "GẤP, KHÔNG CHO NGHĨ",
+      "DẶN ĐỪNG NÓI AI",
+      "TÀI KHOẢN NGƯỜI LẠ"
+     ],
+     "mau": [
+      "vang",
+      "tim",
+      "do"
+     ]
+    }
+   },
+   {
+    "chu_to": "CÁCH CHẶN",
+    "loi": "Cách chặn rẻ nhất là cúp máy và gọi lại số cũ của người thân. Gia đình cũng nên thống nhất sẵn một câu hỏi riêng mà chỉ người nhà mới trả lời được.",
+    "loi_doc": "Cách chặn rẻ nhất là cúp máy và gọi lại số cũ của người thân. Gia đình cũng nên thống nhất sẵn một câu hỏi riêng mà chỉ người nhà mới trả lời được.",
+    "anh": [],
+    "the": {
+     "loai": "chuoi",
+     "tieu": "CÁCH CHẶN",
+     "buoc": [
+      "CÚP MÁY",
+      "GỌI LẠI SỐ CŨ",
+      "CÂU HỎI RIÊNG CỦA NHÀ"
+     ],
+     "mau": [
+      "tim",
+      "vang",
+      "tim2"
+     ]
+    }
+   }
+  ]
+ }
+]
