@@ -11,6 +11,32 @@ TIM0, TIM1 = (24, 12, 40), (58, 24, 88)
 VANG = (255, 204, 0); TRANG = (255, 255, 255); DO = (226, 46, 46)
 SO = re.compile(r"[-+−]?\d[\d.,]*\s?(?:%|lần|tỷ|nghìn tỷ|triệu|điểm|năm|bảng|x)", re.I)
 
+# R&D 20/12: bìa có cặp số TRƯỚC → SAU (vd "ĐẦU VỤ 87.000 / GIỜ 70.800") thì biểu đồ nền đi ĐÚNG chiều số thật
+# (trước đây đoán chiều theo từ khoá → 2/5 bìa vẽ đi lên khi giá giảm) + nhãn % thay đổi tính từ chính 2 số trên bìa.
+_NUM = re.compile(r"(\d{1,3}(?:\.\d{3})+|\d+(?:,\d+)?)")
+_T1 = re.compile(r"ĐẦU VỤ|ĐẦU NĂM|ĐẦU|TỪ |TRƯỚC|ĐỈNH|LÚC|HỒI|CŨ|NĂM \d{4}|MUA")
+_T2 = re.compile(r"GIỜ|CÒN|NAY|VỀ|HIỆN|MỚI|SAU|BÁN LẠI")
+
+def _so(s):
+    return float(s.replace(".", "")) if re.fullmatch(r"\d{1,3}(?:\.\d{3})+", s) else float(s.replace(",", "."))
+
+def _hai_so(L):
+    """(a, b, co_pct): dòng 1 là mốc TRƯỚC, dòng 2 là mốc SAU của cùng 1 đại lượng; không chắc thì None."""
+    if len(L) < 2: return None
+    l1, l2 = L[0].upper(), L[1].upper()
+    if not (_T1.search(l1) and _T2.search(l2)): return None
+    if "MUA" in l1 and "BÁN LẠI" not in l2: return None          # mua ≠ bán (vd xuất/nhập) thì không phải trước–sau
+    m1, m2 = _NUM.findall(l1), _NUM.findall(l2)
+    if len(m1) != 1 or len(m2) != 1: return None
+    a, b = _so(m1[0]), _so(m2[0])
+    if a <= 0 or b <= 0 or a == b or not (0.2 <= b / a <= 5): return None
+    co_pct = "%" not in l1 + l2                                    # số đã là % thì không tính "% của %"
+    return a, b, co_pct
+
+def _pct(a, b):
+    p = (b - a) / a * 100
+    return (("+" if p > 0 else "−") + ("%.1f" % abs(p)).replace(".", ",") + "%").replace(",0%", "%")
+
 def _lines(sc, meta):
     L = meta.get("bia") or sc.get("cap") or ()
     if isinstance(L, str): L = L.split("\n")
@@ -107,7 +133,9 @@ def make(sc, meta=None, ph=None, out=None):
         im.paste(p, (W-pw, 0), m); d = ImageDraw.Draw(im)
     _txt = " ".join(_lines(sc, meta)) + " " + str(meta.get("badge") or sc.get("label") or "")
     _up = not re.search(r"(^|\s)[-−]\d|GIẢM|SẬP|LỖ|MẤT|BONG BÓNG|CÒN \d|SAI|BẪY|CHÁY", _txt.upper())
-    if ph is None or re.search(r"VN-?INDEX|THỊ TRƯỜNG|NẾN|ĐỈNH|ĐÁY|DÒNG TIỀN|BCTC|LỢI NHUẬN", _txt.upper()):
+    _cap = _hai_so(_lines(sc, meta))
+    if _cap: _up = _cap[1] > _cap[0]
+    if _cap or ph is None or re.search(r"VN-?INDEX|THỊ TRƯỜNG|NẾN|ĐỈNH|ĐÁY|DÒNG TIỀN|BCTC|LỢI NHUẬN", _txt.upper()):
         _nen_chart(im, hash(_txt) & 0xffff, _up)   # nến cách điệu chỉ khi chủ đề thị trường/thiếu ảnh; video câu chuyện để ảnh thật sạch
     d = ImageDraw.Draw(im)
     d.rectangle([0, 0, 14, H], fill=VANG)
@@ -127,7 +155,7 @@ def make(sc, meta=None, ph=None, out=None):
         fu = dx2.F("Bold", 26); fd = dx2.F("SemiBold", 26); u1 = "chungkhoanhuynguyen"; yu = H - 58
         for dx_, dy_ in ((2, 2), (1, 1)): d.text((60+dx_, yu+dy_), u1 + ".com", font=fu, fill=(10, 5, 20))
         d.text((60, yu), u1, font=fu, fill=TRANG); d.text((60 + d.textlength(u1, font=fu), yu), ".com", font=fd, fill=VANG)
-        MW = 720
+        MW = 820   # R&D 20/12: 720→820 (chữ to hơn ~14%, mép phải 880 < vai chân dung 936)
     else:
         try: dx2.brand(im, d, W-170, 30, 0.62, 1.0, TIM0)
         except Exception: d.text((W-280, 34), "HUY NGUYỄN", font=dx2.F("Black", 34), fill=TRANG)
@@ -142,12 +170,18 @@ def make(sc, meta=None, ph=None, out=None):
             d.rounded_rectangle([x0-14, bb[1]-12, x0+tw+14, bb[3]+14], 10, fill=VANG)
             d.text((x0, y), l, font=f, fill=(15, 10, 25)); y += int(f.size*1.08) + 22; continue
         for dx, dy in ((5, 6), (3, 3)): d.text((x0+dx, y+dy), l, font=f, fill=(0, 0, 0))  # bóng chữ
-        d.text((x0, y), l, font=f, fill=TRANG); y += int(f.size*1.08)
+        d.text((x0, y), l, font=f, fill=TRANG, stroke_width=max(3, f.size//28), stroke_fill=(0, 0, 0)); y += int(f.size*1.08)  # viền đen: đọc rõ trên nền nến
     b = _badge(sc, meta, L)
     if b:
         fb = dx2.F("Black", 54); tw = d.textlength(b, font=fb); y += 18
         d.rounded_rectangle([x0, y, x0+tw+48, y+82], 14, fill=DO); d.text((x0+24, y+8), b, font=fb, fill=TRANG)
         if SO.fullmatch(b.strip()): _arrow(d, x0+tw+66, y+2, not b.strip().startswith(("-", "−")), 0.72)   # mũi tên chỉ khi nhãn là con số
+    if _cap and _cap[2]:   # nhãn % thay đổi to góc phải trên, màu theo chiều (xanh lên / đỏ xuống)
+        t = _pct(_cap[0], _cap[1]); fp = dx2.F("Black", 76); tw = d.textlength(t, font=fp)
+        xr = W - 40; xl = xr - tw - 56; yt = 96
+        d.rounded_rectangle([xl+6, yt+8, xr+6, yt+112], 18, fill=(0, 0, 0))
+        d.rounded_rectangle([xl, yt, xr, yt+104], 18, fill=((46, 204, 113) if _cap[1] > _cap[0] else DO))
+        d.text((xl+28, yt+6), t, font=fp, fill=TRANG)
     if out: im.save(out)
     return im
 

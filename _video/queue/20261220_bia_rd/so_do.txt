@@ -1,0 +1,8 @@
+R&D 20/12/2026 – bìa video dài (bia.py) – số đo trước/sau, 186 bìa CH* trong _video/queue
+1) Cỡ chữ chính (font px trên bìa 1280): trung vị 88 → 100 (+14%), do vùng chữ 720 → 820 px (mép phải 880 < vai chân dung 936).
+   Cao chữ hoa ở ô gợi ý 168 px: 8,3 → 9,4 px; số bìa có chữ ≥12 px ở 168 px: 4 → 12.
+2) Biểu đồ nến nền: 5/186 bìa có cặp số TRƯỚC→SAU; cách cũ vẽ SAI chiều 2/5 (CH2112CF cà phê 87.000→70.800 vẽ đi lên; CH0312VB 135→130 đi lên). Sau: 0/5 sai.
+3) Nhãn % thay đổi tính từ chính 2 số trên bìa (−18,6%, −3,7%); bỏ qua khi số đã là % (không tính "% của %"), khi MUA/BÁN không phải "BÁN LẠI".
+4) Chữ trắng thêm viền đen stroke = cỡ/28 → đọc rõ trên nền nến.
+Ảnh: SS_truoc_sau.jpg (trái cũ, phải mới, góc phải bản 168 px). Không đổi: logo, URL, chân dung, màu thương hiệu (chỉ đạo anh Huy 5–6/11).
+Đo thêm (topic quan trọng hơn chữ): TOP 25% video dài (TB 55,9 view 7 ngày) bìa TB 20,3 ký tự / 1,71 dòng; ĐÁY 25% (TB 1,5 view) 25,1 ký tự / 1,94 dòng – chữ bìa ngắn hơn ở nhóm thắng nhưng chênh nhỏ, n=137.
