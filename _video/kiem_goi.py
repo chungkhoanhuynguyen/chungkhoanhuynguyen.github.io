@@ -12,6 +12,13 @@ def kiem(title, bia):
     if len(b) > 2: L.append("LỖI bìa %d dòng > 2" % len(b))
     for x in b:
         if len(x.split()) > 4: L.append("CẢNH BÁO bìa dòng '%s' > 4 từ – nhỏ trên điện thoại" % x)
+    try:  # R&D 20/12: đo cỡ chữ bìa thật (bia._wrap, vùng 820px) – <84 thì chữ cao <8px ở ô gợi ý 168px
+        import os as _os; sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "engine"))
+        import bia as _bia; from PIL import Image as _I, ImageDraw as _D
+        if b:
+            _st = _bia._wrap(_D.Draw(_I.new("RGB", (8, 8))), _bia._lines({}, {"bia": b}), 820)[1]
+            if _st < 84: L.append("CẢNH BÁO chữ bìa cỡ %d (<84) – nhỏ ở ô gợi ý 168px, rút bia_hook còn ≤12 ký tự/dòng" % _st)
+    except Exception: pass
     tw, bw = set(_w(t)), set(_w(" ".join(b)))
     if bw and len(tw & bw) / len(bw) > 0.5: L.append("CẢNH BÁO bìa lặp lại tiêu đề (%d%% từ trùng) – cùng lời hứa, khác chữ" % (100 * len(tw & bw) // len(bw)))
     return L
