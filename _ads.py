@@ -170,3 +170,34 @@ for d, ds, fs in os.walk(ROOT):
         if AD_TAG in s2: s2 = s2.replace(AD_TAG, TRE if 'id="tre3p"' not in s2 else '', 1)
         if s2 != s: open(p, 'w', encoding='utf-8').write(s2); nt += 1
 print("nap tre GA+AdSense", nt, "trang")
+
+# (20/12 Phòng Web) Bảng số .mt: hàng đầu toàn ô <td><b>…</b></td> → <th scope="col">; bảng không có hàng tiêu đề
+# (vd "Giá đóng cửa | 47,05 | 18/12") → ô đầu mỗi hàng thành <th scope="row">. Lighthouse báo "td không có tiêu đề"
+# ở /ma/*, /gia-vang-sjc-hom-nay.html, /dinh-gia-co-phieu.html; trình đọc màn hình đọc được tên cột. Chỉ làm ở trang
+# có CSS .mt th (ma.py sinh) để giao diện không đổi.
+TB = re.compile(r"(<table class=['\"]mt['\"][^>]*>)(.*?)(</table>)", re.S)
+TR = re.compile(r"<tr\b[^>]*>.*?</tr>", re.S)
+HC = re.compile(r"<td((?: class=['\"][^'\"]*['\"])?)><b>(.*?)</b></td>", re.S)
+def th_hoa(s):
+    def one(m):
+        a, body, z = m.groups()
+        if '<th' in body: return m.group(0)
+        rows = TR.findall(body)
+        if not rows: return m.group(0)
+        r0 = rows[0]; cells = re.findall(r"<td\b.*?</td>", r0, re.S)
+        if cells and all(HC.fullmatch(c) for c in cells):
+            body = body.replace(r0, HC.sub(lambda c: '<th scope="col"%s>%s</th>' % (c.group(1), c.group(2)), r0), 1)
+        else:
+            body = TR.sub(lambda r: re.sub(r"<td((?: class=['\"][^'\"]*['\"])?)>(.*?)</td>", lambda c: '<th scope="row"%s>%s</th>' % (c.group(1), c.group(2)), r.group(0), count=1, flags=re.S), body)
+        return a + body + z
+    return TB.sub(one, s)
+t = 0
+for d, ds, fs in os.walk(ROOT):
+    ds[:] = [x for x in ds if not x.startswith(('.', '_')) and x != 'node_modules']
+    for f in fs:
+        if not f.endswith('.html'): continue
+        p = os.path.join(d, f); s = open(p, encoding='utf-8', errors='ignore').read()
+        if '.mt th{' not in s or "class='mt'" not in s and 'class="mt"' not in s: continue
+        s2 = th_hoa(s)
+        if s2 != s: open(p, 'w', encoding='utf-8').write(s2); t += 1
+print("tieu de bang", t, "trang")

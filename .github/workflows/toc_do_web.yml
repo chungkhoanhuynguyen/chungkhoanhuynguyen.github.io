@@ -38,7 +38,7 @@ jobs:
           out=["# Tốc độ web – Lighthouse điện thoại (%s)"%datetime.date.today(),"",
                "Mỗi trang đo 2 lần, lấy lần tốc độ cao hơn. Ngưỡng báo: tốc độ < 70 hoặc CLS > 0,1.","",
                "| Trang | Tốc độ | SEO | Dễ dùng | Chuẩn | LCP | TBT | CLS | Cần sửa |","|---|---|---|---|---|---|---|---|---|"]
-          bao=[]
+          bao=[]; nguon=[]
           for k,js in sorted(G.items()):
               j=max(js,key=lambda j:(j.get('categories',{}).get('performance',{}).get('score') or 0))
               c=j.get('categories',{}); a=j.get('audits',{})
@@ -49,7 +49,13 @@ jobs:
               out.append("| %s | %d | %d | %d | %d | %s | %s | %s | %s |"%(url,s('performance'),s('seo'),s('accessibility'),s('best-practices'),
                   a.get('largest-contentful-paint',{}).get('displayValue',''),a.get('total-blocking-time',{}).get('displayValue',''),
                   a.get('cumulative-layout-shift',{}).get('displayValue',''),'; '.join(bad)))
+              if cls>0.05:
+                  # (20/12 Phong Web) ghi nguon CLS de sua tan goc (issue #5)
+                  for it in (a.get('layout-shifts',{}).get('details',{}).get('items') or [])[:4]:
+                      nd=it.get('node',{}) or {}
+                      nguon.append("- %s: %.3f – %s `%s`"%(url,it.get('score') or 0,(nd.get('selector') or '')[:90],(nd.get('snippet') or '')[:120].replace('|','/')))
               if s('performance')<70 or cls>0.1: bao.append("- %s: tốc độ %d, CLS %.3f"%(url,s('performance'),cls))
+          if nguon: out+=["","## Nguồn dịch chuyển bố cục (CLS > 0,05)",""]+nguon
           open('_kiem/toc_do.md','w').write("\n".join(out)+"\n")
           open('/tmp/bao.md','w').write("\n".join(bao))
           print("\n".join(out)); print("DUOI NGUONG:", len(bao))
