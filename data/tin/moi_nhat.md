@@ -60,6 +60,12 @@
 - **[4] Giá vàng biến động mạnh do áp lực lãi suất, về ngưỡng 3.650 USD/ounce** – Tuổi Trẻ Kinh doanh · 12/19/2026 12:26
   Giá vàng thế giới có lúc mất gần 60 USD/ounce, chỉ còn 3.627 USD/ounce, sau đó hồi phục nhẹ lên 3.650 USD/ounce lúc 23h30 ngày 18-12.
   https://tuoitre.vn/gia-vang-bien-dong-manh-do-ap-luc-lai-suat-ve-nguong-3650-usd-ounce-100261219001815338.htm
+- **[4] Bão lớn đe dọa việc đi lại tại Mỹ trước thềm Giáng sinh** – Thanh Niên Thế giới · Sun, 20 Dec 26 0
+  Tuyết rơi, gió mạnh và giông bão nghiêm trọng có thể gây khó khăn cho hoạt động đi lại tại Mỹ sau khi một hệ thống bão lớn được dự báo sắp đổ bộ miền trung và miền đông nước Mỹ trước thềm Giáng sinh.
+  https://thanhnien.vn/bao-lon-de-doa-viec-di-lai-tai-my-truoc-them-giang-sinh-185261220073521514.htm
+- **[4] Washington siết chặt chiến lược kiềm chế AI của Bắc Kinh** – Thanh Niên Thế giới · Sun, 20 Dec 26 0
+  Mang tính chất quan trọng trong cuộc cạnh tranh không chỉ về công nghệ, Mỹ hiện tìm cách tăng cường kiểm soát hạ tầng tính toán của Trung Quốc để hạn chế sự phát triển về công nghệ trí tuệ nhân tạo mà Bắc Kinh đang thúc 
+  https://thanhnien.vn/washington-siet-chat-chien-luoc-kiem-che-ai-cua-bac-kinh-185261219220339071.htm
 - **[3] Hành trình trỗi dậy và sụp đổ của 'nữ hoàng drama' Philippines** – VnExpress Thế giới · Sat, 19 Dec 2026
   Từng đưa ông Marcos lên chiếc ghế Tổng thống Philippines bằng liên minh hai gia tộc quyền lực, bà Sara Duterte nay lại gục ngã trước bản án phế truất.
   https://vnexpress.net/hanh-trinh-troi-day-va-sup-do-cua-nu-hoang-drama-philippines-5157431.html
@@ -69,9 +75,3 @@
 - **[3] Tòa Mỹ thả nghi phạm 15 tuổi liên quan vụ hành hung đầu bếp gốc Hoa** – VnExpress Thế giới · Fri, 18 Dec 2026
   Thiếu nữ 15 tuổi, một trong 3 nghi phạm liên quan vụ đánh chết đầu bếp Liang, được trả tự do và sẽ sống cùng mẹ trong lúc chờ xét xử.
   https://vnexpress.net/toa-my-tha-nghi-pham-15-tuoi-lien-quan-vu-hanh-hung-dau-bep-goc-hoa-5157412.html
-- **[3] Món bánh đặc sản 'cứng như đá' có thể tích trữ cả năm của người Italy** – VnExpress Thế giới · Thu, 17 Dec 2026
-  Khi chính phủ nhiều nước kêu gọi người dân chuẩn bị túi sinh tồn, Abigail Blasi đã nghĩ ngay đến món friselle nhờ khả năng lưu trữ dài ngày.
-  https://vnexpress.net/mon-banh-dac-san-cung-nhu-da-co-the-tich-tru-ca-nam-cua-nguoi-italy-5156869.html
-- **[3] Điện gió tại Việt Nam hút dòng vốn tỷ USD** – VnExpress Kinh doanh · Sat, 19 Dec 2026
-  Hàng loạt dự án điện gió với tổng vốn đầu tư hàng tỷ USD đang được các doanh nghiệp trong và ngoài nước xúc tiến, triển khai tại Việt Nam.
-  https://vnexpress.net/dien-gio-tai-viet-nam-hut-dong-von-ty-usd-5156260.html
