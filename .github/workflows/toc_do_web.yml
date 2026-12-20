@@ -1,4 +1,5 @@
 name: Do toc do web (Lighthouse, hoc Chrome DevTools)
+# 20/12: lighthouse 12.2.1 loi RootCauses (frame_sequence) voi Chrome moi -> len 13.7.0, ghi nguon CLS.
 # F3 (14/12 Phong Web): co nguong – Toc do < 70 hoac CLS > 0,1 o trang nao thi mo issue.
 # Do 5 trang, moi trang 2 lan lay diem cao hon (may GitHub dao dong +-10 diem giua cac lan).
 on:
@@ -20,7 +21,7 @@ jobs:
         with: { node-version: 22 }
       - name: Lighthouse 6 trang (dien thoai), 2 lan moi trang
         run: |
-          npm i -g lighthouse@12.2.1 >/dev/null 2>&1
+          npm i -g lighthouse@13.7.0 >/dev/null 2>&1
           mkdir -p /tmp/lh
           for u in "" "dinh-gia-co-phieu.html" "f0/" "ma/FPT.html" "gia-vang-sjc-hom-nay.html" "dich-vu-kenh-youtube.html"; do
             n=$(echo "trang_${u:-chu}" | tr '/.' '__')
@@ -51,10 +52,11 @@ jobs:
                   a.get('cumulative-layout-shift',{}).get('displayValue',''),'; '.join(bad)))
               if cls>0.05:
                   # (20/12 Phong Web) ghi nguon CLS de sua tan goc (issue #5)
-                  ls=a.get('layout-shifts',{}); print("LS",url,ls.get('scoreDisplayMode'),ls.get('errorMessage') or ls.get('explanation') or '',json.dumps(ls.get('details',{}),ensure_ascii=False)[:1500])
+                  ls=a.get('layout-shifts',{}); print("LS",url,ls.get('scoreDisplayMode'),ls.get('errorMessage') or '',json.dumps(ls.get('details',{}),ensure_ascii=False)[:3000])
                   for it in (ls.get('details',{}).get('items') or [])[:4]:
                       nd=it.get('node',{}) or {}
-                      nguon.append("- %s: %.3f – %s `%s`"%(url,it.get('score') or 0,(nd.get('selector') or '')[:90],(nd.get('snippet') or '')[:120].replace('|','/')))
+                      cs=', '.join(str((x.get('cause') or x.get('extra') or {}).get('value','') if isinstance(x.get('cause') or x.get('extra'),dict) else (x.get('cause') or ''))[:80] for x in (it.get('subItems') or {}).get('items',[])[:3])
+                      nguon.append("- %s: %.3f – %s `%s` %s"%(url,it.get('score') or 0,(nd.get('selector') or '')[:90],(nd.get('snippet') or '')[:120].replace('|','/'),cs))
               if s('performance')<70 or cls>0.1: bao.append("- %s: tốc độ %d, CLS %.3f"%(url,s('performance'),cls))
           if nguon: out+=["","## Nguồn dịch chuyển bố cục (CLS > 0,05)",""]+nguon
           open('_kiem/toc_do.md','w').write("\n".join(out)+"\n")
