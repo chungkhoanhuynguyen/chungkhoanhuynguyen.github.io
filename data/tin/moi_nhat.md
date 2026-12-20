@@ -12,18 +12,12 @@
 - **[5] Trung Quốc đưa nhà 'xây trong 6 phút' đến vùng động đất** – VnExpress Thế giới · Fri, 18 Dec 2026
   Chỉ hai ngày sau động đất, người dân tại Cam Túc được chuyển đến những căn nhà dã chiến đủ tiện nghi được xây dựng thần tốc để tránh cái lạnh âm độ.
   https://vnexpress.net/trung-quoc-dua-nha-xay-trong-6-phut-den-vung-dong-dat-5157717.html
-- **[5] Sĩ quan Mỹ được phép xuất ngũ vì phản đối xung đột với Iran** – VnExpress Thế giới · Thu, 17 Dec 2026
-  Thiếu úy Muniz trở thành quân nhân Mỹ đầu tiên được chấp thuận cho xuất ngũ vì "lý do lương tâm" sau khi chiến sự với Iran bùng phát.
-  https://vnexpress.net/si-quan-my-duoc-phep-xuat-ngu-vi-phan-doi-xung-dot-voi-iran-5157212.html
 - **[5] Giá dầu, chứng khoán Mỹ cùng tăng mạnh** – VnExpress Kinh doanh · Fri, 18 Dec 2026
   Mỗi thùng dầu thô tăng hơn 4% do Iran tấn công tàu dầu trong khu vực, trong khi cổ phiếu công nghệ giúp vực dậy Wall Street.
   https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html
 - **[5] Tỷ giá trung tâm lên cao kỷ lục** – VnExpress Kinh doanh · Thu, 17 Dec 2026
   Ngân hàng Nhà nước sáng nay nâng tỷ giá trung tâm thêm 10 đồng, lên 25.717 đồng, mức cao nhất từ trước tới nay, kéo theo giá USD ngân hàng và "chợ đen" tăng mạnh.
   https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html
-- **[5] HDBank mở rộng dịch vụ ngân hàng qua mạng lưới đại lý thanh toán** – VnExpress Kinh doanh · Wed, 16 Dec 2026
-  HDBank hợp tác VNPT, Di Động Việt triển khai gần 200 đại lý thanh toán trên cả nước, giúp khách hàng tiếp cận các dịch vụ tài chính thiết yếu.
-  https://vnexpress.net/hdbank-mo-rong-dich-vu-ngan-hang-qua-mang-luoi-dai-ly-thanh-toan-5156860.html
 - **[5] Mỹ có thể đảo chiều cuộc đua robot hình người với Trung Quốc?** – Tuổi Trẻ Thế giới · 12/20/2026 10:23
   Những bước tiến về AI cùng tham vọng sản xuất hàng triệu robot mỗi năm đang giúp Mỹ thách thức vị thế dẫn đầu của Trung Quốc trong ngành công nghiệp robot hình người.
   https://tuoitre.vn/my-co-the-dao-chieu-cuoc-dua-robot-hinh-nguoi-voi-trung-quoc-10026122009552708.htm
@@ -75,3 +69,9 @@
 - **[4] Washington siết chặt chiến lược kiềm chế AI của Bắc Kinh** – Thanh Niên Thế giới · Sun, 20 Dec 26 0
   Mang tính chất quan trọng trong cuộc cạnh tranh không chỉ về công nghệ, Mỹ hiện tìm cách tăng cường kiểm soát hạ tầng tính toán của Trung Quốc để hạn chế sự phát triển về công nghệ trí tuệ nhân tạo mà Bắc Kinh đang thúc 
   https://thanhnien.vn/washington-siet-chat-chien-luoc-kiem-che-ai-cua-bac-kinh-185261219220339071.htm
+- **[3] Hành trình trỗi dậy và sụp đổ của 'nữ hoàng drama' Philippines** – VnExpress Thế giới · Sat, 19 Dec 2026
+  Từng đưa ông Marcos lên chiếc ghế Tổng thống Philippines bằng liên minh hai gia tộc quyền lực, bà Sara Duterte nay lại gục ngã trước bản án phế truất.
+  https://vnexpress.net/hanh-trinh-troi-day-va-sup-do-cua-nu-hoang-drama-philippines-5157431.html
+- **[3] Lời đe dọa ám sát châm ngòi cho đà sụp đổ của Phó tổng thống Philippines** – VnExpress Thế giới · Fri, 18 Dec 2026
+  Sau lời đe dọa ám sát Tổng thống Marcos năm 2024, Phó tổng thống Sara Duterte đối mặt hai nỗ lực luận tội và bị Thượng viện phế truất.
+  https://vnexpress.net/loi-de-doa-am-sat-cham-ngoi-cho-da-sup-do-cua-pho-tong-thong-philippines-5157322.html
