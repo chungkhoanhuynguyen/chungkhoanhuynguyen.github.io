@@ -140,7 +140,7 @@ S = [
      "Em bảo Vy ghép ba chi tiết, theo đúng thứ tự."), ch='Chương 3 – Huy Nguyễn ghép ba chi tiết'),
  D3('vp', ('huy', 'chitay', 'smile'), (VY, 'noi', 'worried'), 'CHI TIẾT 1 · NGÀY GỬI TRÊN SỔ', ('CHI TIẾT 1: SỔ GỬI 5/5/2008', 'GIÁ CẢ 12 THÁNG ẤY TĂNG 5,58%'),
     ("Chi tiết một, ngày gửi trên sổ: đầu tháng Năm của năm hai nghìn không trăm lẻ tám, lãi mười hai phần trăm, kỳ hạn mười hai tháng. "
-          "Lãi thật phải so với giá cả trong chính mười hai tháng bác gửi. Theo Tổng cục Thống kê, giá tiêu dùng tháng Năm của năm sau chỉ tăng năm phẩy năm tám phần trăm so cùng kỳ."), nguoc=True),
+          "Lãi thật phải so với giá cả trong chính mười hai tháng bác gửi. Theo Tổng cục Thống kê, giá tiêu dùng tháng Năm của năm sau chỉ tăng khoảng năm phẩy sáu phần trăm so cùng kỳ."), nguoc=True),
  dict(k='giay', cap=('SỔ 100 TRIỆU CỦA BÁC TOÀN', 'LÃI THẬT KHOẢNG 6 TRIỆU'), cols=CC, moc=True, giay=dict(
         tieu_de='SỔ 100 TRIỆU, 5/5/2008 ĐẾN 5/5/2009 (EM TỰ TÍNH)', so='Lãi 12% · Giá cả 5/2009 so 5/2008: tăng 5,58% (Tổng cục Thống kê 29/5/2009)', dau='EM TÍNH', dieu=[
         ('Gốc và lãi khi đến hạn', '112 TRIỆU'), ('Quy về sức mua lúc gửi', 'KHOẢNG 106 TRIỆU'), ('Lãi thật', 'KHOẢNG 6 TRIỆU')]),

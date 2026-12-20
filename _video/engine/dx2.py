@@ -34,7 +34,7 @@ def make_bg():
 BG = make_bg()
 
 def fit(d, s, w, mw, st):
-    while d.textlength(s, font=F(w, st)) > mw and st > 18: st -= 2
+    while d.textlength(s, font=F(w, st)) > mw and st > 14: st -= 2  # sàn 14 (20/12 NV1: dòng top dài 93 ký tự tràn mép)
     return F(w, st)
 def ct(d, y, s, f, c, cx=W/2): d.text((cx - d.textlength(s, font=f)/2, y), s, font=f, fill=c)
 def mix(c, a, base=BG0): return tuple(int(b + (x-b)*a) for b, x in zip(base, c))

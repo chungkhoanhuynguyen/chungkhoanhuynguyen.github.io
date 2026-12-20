@@ -176,7 +176,7 @@ S = [
         ('me', 'Ừ, tôi ghi bảy mươi nghìn, không ghi tám bảy nữa')]),
       say=("Gần trưa, anh Thắng nhắn quầy tín dụng: thứ Ba anh mang kế hoạch bán từng đợt ra. Lần này anh ghi bảy mươi nghìn, không ghi tám mươi bảy nghìn nữa.")),
  dict(k='checklist', ch='Phép thử cho nhà mình', anh=HCM, cap=('PHÉP THỬ 5 PHÚT', 'THU CHÍNH HỤT HƠN 18%?'), cols=CC, moc=True,
-      items=[('A. Dự phòng trên 6 tháng chi', G_), ('B. Dự phòng từ 3 đến 6 tháng', V_), ('C. Dự phòng dưới 3 tháng', R_)],
+      items=[('A. Dự phòng trên 6 tháng', G_), ('B. Dự phòng từ 3 đến 6 tháng', V_), ('C. Dự phòng dưới 3 tháng', R_)],
       say=("Phép thử cho nhà mình. Anh chị giả sử khoản thu chính hụt hơn mười tám phần trăm, như giá cà phê vụ này, rồi lấy tiền dự phòng chia cho số tiền chi tiêu mỗi tháng. "
            "A, đủ trên sáu tháng. B, từ ba đến sáu tháng. C, dưới ba tháng. "
            "Mốc này em tự đặt để soi.")),

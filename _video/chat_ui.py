@@ -181,7 +181,9 @@ def giay(sc, t):
     im.paste((0, 0, 0), (0, 0), sh.filter(ImageFilter.GaussianBlur(24)))
     pg = Image.new("RGB", (gw, gh), (246, 241, 228)); s = ImageDraw.Draw(pg)
     g = sc.get("giay", {}); s.text((gw / 2, 50), g.get("tieu_de", "HỢP ĐỒNG"), font=dx2.fit(s, g.get("tieu_de", ""), "Black", gw - 80, 34), fill=(30, 30, 36), anchor="mt")
-    s.text((gw / 2, 100), g.get("so", ""), font=dx2.F("SemiBold", 20), fill=(110, 110, 120), anchor="mt")
+    _fs = dx2.F("SemiBold", 20); _ls = _wrap(s, g.get("so", ""), _fs, gw - 60)  # 20/12 NV1: dòng nguồn dài tràn mép giấy → xuống 2 dòng
+    if len(_ls) > 2: _fs = dx2.F("SemiBold", 17); _ls = _wrap(s, g.get("so", ""), _fs, gw - 60)
+    for _k, _l in enumerate(_ls[:2]): s.text((gw / 2, (100 if len(_ls) < 2 else 88) + 24 * _k), _l, font=_fs, fill=(110, 110, 120), anchor="mt")
     y = 160; fb = dx2.F("SemiBold", 23); dk = g.get("dieu", []); tms = _thoi_diem(sc, sum(1 for x in dk if x[1]))
     j = 0
     for txt, nhan in dk:
