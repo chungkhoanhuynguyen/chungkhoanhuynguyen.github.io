@@ -1,8 +1,5 @@
-# Tin nóng 2026-12-20 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-20 (tự động, 210 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
-- **[6] Thượng viện Mỹ thông qua dự luật cấm ôtô Trung Quốc** – VnExpress Kinh doanh · Thu, 17 Dec 2026
-  Thượng viện Mỹ thông qua dự luật cấm xe hơi Trung Quốc được nhập khẩu, bán hoặc sản xuất tại Mỹ đến ít nhất năm 2042.
-  https://vnexpress.net/thuong-vien-my-thong-qua-du-luat-cam-oto-trung-quoc-5157073.html
 - **[6] Quốc hội Mỹ thông qua luật cấm ô tô Trung Quốc** – Thanh Niên Thế giới · Sat, 19 Dec 26 1
   Lưỡng viện quốc hội Mỹ đã bỏ phiếu thông qua dự luật cấm ô tô Trung Quốc tại thị trường Mỹ trong ít nhất 15 năm và chờ Tổng thống Donald Trump ra quyết định.
   https://thanhnien.vn/quoc-hoi-my-thong-qua-luat-cam-o-to-trung-quoc-18526121909171056.htm
@@ -12,12 +9,6 @@
 - **[5] Trung Quốc đưa nhà 'xây trong 6 phút' đến vùng động đất** – VnExpress Thế giới · Fri, 18 Dec 2026
   Chỉ hai ngày sau động đất, người dân tại Cam Túc được chuyển đến những căn nhà dã chiến đủ tiện nghi được xây dựng thần tốc để tránh cái lạnh âm độ.
   https://vnexpress.net/trung-quoc-dua-nha-xay-trong-6-phut-den-vung-dong-dat-5157717.html
-- **[5] Giá dầu, chứng khoán Mỹ cùng tăng mạnh** – VnExpress Kinh doanh · Fri, 18 Dec 2026
-  Mỗi thùng dầu thô tăng hơn 4% do Iran tấn công tàu dầu trong khu vực, trong khi cổ phiếu công nghệ giúp vực dậy Wall Street.
-  https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html
-- **[5] Tỷ giá trung tâm lên cao kỷ lục** – VnExpress Kinh doanh · Thu, 17 Dec 2026
-  Ngân hàng Nhà nước sáng nay nâng tỷ giá trung tâm thêm 10 đồng, lên 25.717 đồng, mức cao nhất từ trước tới nay, kéo theo giá USD ngân hàng và "chợ đen" tăng mạnh.
-  https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html
 - **[5] Mỹ có thể đảo chiều cuộc đua robot hình người với Trung Quốc?** – Tuổi Trẻ Thế giới · 12/20/2026 10:23
   Những bước tiến về AI cùng tham vọng sản xuất hàng triệu robot mỗi năm đang giúp Mỹ thách thức vị thế dẫn đầu của Trung Quốc trong ngành công nghiệp robot hình người.
   https://tuoitre.vn/my-co-the-dao-chieu-cuoc-dua-robot-hinh-nguoi-voi-trung-quoc-10026122009552708.htm
@@ -33,12 +24,6 @@
 - **[4] Đòn chống đỡ của Iran trước gọng kìm phong tỏa từ Mỹ** – VnExpress Thế giới · Fri, 18 Dec 2026
   Iran cân nhắc nhiều cách phá vòng phong tỏa của Mỹ, từ đối đầu trên biển đến mở rộng các tuyến vận chuyển thay thế, song đều tiềm ẩn nguy cơ leo thang.
   https://vnexpress.net/don-chong-do-cua-iran-truoc-gong-kim-phong-toa-tu-my-5157039.html
-- **[4] Hơn 10 tỷ USD tiền số bị hack trong năm nay** – VnExpress Kinh doanh · Sun, 20 Dec 2026
-  Các vụ tấn công vào sàn giao dịch và ví cá nhân khiến thiệt hại tiền số lập kỷ lục, riêng vụ hack Binance chiếm khoảng 6,4 tỷ USD.
-  https://vnexpress.net/hon-10-ty-usd-tien-so-bi-hack-trong-nam-nay-5158078.html
-- **[4] Brazil, Canada, Mexico bắt tay trước sức ép thuế quan Mỹ** – VnExpress Kinh doanh · Wed, 16 Dec 2026
-  Brazil, Canada và Mexico công bố khuôn khổ hợp tác mới về thương mại, đầu tư, nhưng khẳng định "không nhằm chống lại" Mỹ.
-  https://vnexpress.net/brazil-canada-mexico-bat-tay-truoc-suc-ep-thue-quan-my-5156617.html
 - **[4] Mỹ tính giao AI điều hướng máy bay?** – Tuổi Trẻ Thế giới · 12/20/2026 11:20
   FAA đang nghiên cứu để AI tham gia điều hướng máy bay ở độ cao lớn, làm dấy lên lo ngại về an toàn bay và vai trò của kiểm soát viên không lưu.
   https://tuoitre.vn/my-tinh-giao-ai-dieu-huong-may-bay-100261220110449385.htm
@@ -75,3 +60,18 @@
 - **[3] Lời đe dọa ám sát châm ngòi cho đà sụp đổ của Phó tổng thống Philippines** – VnExpress Thế giới · Fri, 18 Dec 2026
   Sau lời đe dọa ám sát Tổng thống Marcos năm 2024, Phó tổng thống Sara Duterte đối mặt hai nỗ lực luận tội và bị Thượng viện phế truất.
   https://vnexpress.net/loi-de-doa-am-sat-cham-ngoi-cho-da-sup-do-cua-pho-tong-thong-philippines-5157322.html
+- **[3] Tòa Mỹ thả nghi phạm 15 tuổi liên quan vụ hành hung đầu bếp gốc Hoa** – VnExpress Thế giới · Fri, 18 Dec 2026
+  Thiếu nữ 15 tuổi, một trong 3 nghi phạm liên quan vụ đánh chết đầu bếp Liang, được trả tự do và sẽ sống cùng mẹ trong lúc chờ xét xử.
+  https://vnexpress.net/toa-my-tha-nghi-pham-15-tuoi-lien-quan-vu-hanh-hung-dau-bep-goc-hoa-5157412.html
+- **[3] Món bánh đặc sản 'cứng như đá' có thể tích trữ cả năm của người Italy** – VnExpress Thế giới · Thu, 17 Dec 2026
+  Khi chính phủ nhiều nước kêu gọi người dân chuẩn bị túi sinh tồn, Abigail Blasi đã nghĩ ngay đến món friselle nhờ khả năng lưu trữ dài ngày.
+  https://vnexpress.net/mon-banh-dac-san-cung-nhu-da-co-the-tich-tru-ca-nam-cua-nguoi-italy-5156869.html
+- **[3] Nhật Bản cảnh báo nguy cơ siêu động đất, khuyến cáo người dân đề phòng trong một tuần tới** – Tuổi Trẻ Thế giới · 12/19/2026 3:26:
+  Nhật Bản cảnh báo nguy cơ siêu động đất tại 182 đô thị ven biển sau trận động đất 7,4 độ ngoài khơi Hokkaido.
+  https://tuoitre.vn/nhat-ban-canh-bao-nguy-co-sieu-dong-dat-khuyen-cao-nguoi-dan-de-phong-trong-mot-tuan-toi-100261219145634883.htm
+- **[3] Chi nhánh Megaspeed ở Indonesia nghi tuồn chip Nvidia giá hàng tỉ USD sang Trung Quốc** – Tuổi Trẻ Thế giới · 12/19/2026 12:17
+  Mỹ đưa chi nhánh Indonesia của Megaspeed vào danh sách đen vì nghi vấn tuồn chip Nvidia sang Trung Quốc.
+  https://tuoitre.vn/chi-nhanh-megaspeed-o-indonesia-nghi-tuon-chip-nvidia-gia-hang-ti-usd-sang-trung-quoc-100261219105951562.htm
+- **[3] Tổng thống Zelensky: Sẽ tiếp tục đề nghị Mỹ hỗ trợ dù Washington có thể mệt mỏi** – Tuổi Trẻ Thế giới · 12/19/2026 6:56:
+  Tổng thống Zelensky khẳng định sẽ tiếp tục thúc giục Mỹ tăng cường hỗ trợ quân sự cho Ukraine.
+  https://tuoitre.vn/tong-thong-zelensky-se-tiep-tuc-de-nghi-my-ho-tro-du-washington-co-the-met-moi-100261219065422927.htm
