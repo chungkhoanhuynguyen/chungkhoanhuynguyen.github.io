@@ -24,6 +24,9 @@
 - **[5] Thượng nghị sĩ Mỹ muốn điều trần về quyết định của ông Trump đối với Iran** – Thanh Niên Thế giới · Sat, 19 Dec 26 2
   Sau chiến thắng trong cuộc bầu cử giữa nhiệm kỳ, các nghị sĩ đảng Dân chủ Mỹ đang chuẩn bị tăng cường giám sát chính sách đối ngoại của Tổng thống Donald Trump, đặc biệt liên quan vấn đề Iran và Ukraine.
   https://thanhnien.vn/thuong-nghi-si-my-muon-dieu-tran-ve-quyet-dinh-cua-ong-trump-doi-voi-iran-185261219195424652.htm
+- **[4] Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng** – VnExpress Thế giới · Mon, 21 Dec 2026
+  Thượng viện Mỹ thông qua 3 dự luật nhằm siết kiểm soát hoạt động xuất khẩu chip, động thái khiến Trung Quốc tuyên bố sẽ phản ứng bằng "biện pháp kiên quyết".
+  https://vnexpress.net/my-thuc-day-siet-luat-xuat-khau-chip-trung-quoc-tuyen-bo-se-phan-ung-5158554.html
 - **[4] Châu Âu lo Mỹ 'tiết lộ kế hoạch tác chiến của Ukraine cho Nga'** – VnExpress Thế giới · Mon, 21 Dec 2026
   Các nước châu Âu ngần ngại tiết lộ kế hoạch tác chiến của Ukraine cho Mỹ vì lo ngại thông tin có thể bị rò rỉ cho Nga, theo WSJ.
   https://vnexpress.net/chau-au-lo-my-tiet-lo-ke-hoach-tac-chien-cua-ukraine-cho-nga-5158246.html
@@ -42,6 +45,18 @@
 - **[4] Hơn 10 tỷ USD tiền số bị hack trong năm nay** – VnExpress Kinh doanh · Sun, 20 Dec 2026
   Các vụ tấn công vào sàn giao dịch và ví cá nhân khiến thiệt hại tiền số lập kỷ lục, riêng vụ hack Binance chiếm khoảng 6,4 tỷ USD.
   https://vnexpress.net/hon-10-ty-usd-tien-so-bi-hack-trong-nam-nay-5158078.html
+- **[4] Người dân Iran sống sao giữa mùa đông thiếu năng lượng?** – Tuổi Trẻ Thế giới · 12/21/2026 5:36:
+  Giữa mùa đông giá rét, người dân Iran phải tìm cách thích nghi với tình trạng thiếu điện, khí đốt và giá thực phẩm ngày càng tăng.
+  https://tuoitre.vn/nguoi-dan-iran-song-sao-giua-mua-dong-thieu-nang-luong-100261221165520981.htm
+- **[4] Mỹ muốn cài 'công tắc tự khóa' vào chip AI, Nvidia và chuyên gia cảnh báo** – Tuổi Trẻ Thế giới · 12/21/2026 4:30:
+  Mỹ muốn trang bị tính năng tự khóa cho chip AI, nhưng Nvidia và nhiều chuyên gia cảnh báo nguy cơ tin tặc lợi dụng để tấn công.
+  https://tuoitre.vn/my-muon-cai-cong-tac-tu-khoa-vao-chip-ai-nvidia-va-chuyen-gia-canh-bao-100261221133221477.htm
+- **[4] New York Times: Vàng trở thành phao cứu sinh của kinh tế Iran** – Tuổi Trẻ Thế giới · 12/21/2026 4:08:
+  Vàng là phao cứu sinh đối với Iran, giúp nước này duy trì hoạt động kinh tế và né tránh lệnh trừng phạt của Mỹ.
+  https://tuoitre.vn/new-york-times-vang-tro-thanh-phao-cuu-sinh-cua-kinh-te-iran-10026122115011538.htm
+- **[4] Quốc hội Mỹ trước nguy cơ phá vỡ tiền lệ 65 năm vì bất đồng về Iran** – Tuổi Trẻ Thế giới · 12/21/2026 3:08:
+  Dự luật quốc phòng trị giá 1.150 tỉ USD đã không thể vượt qua rào cản tại Thượng viện.
+  https://tuoitre.vn/quoc-hoi-my-truoc-nguy-co-pha-vo-tien-le-65-nam-vi-bat-dong-ve-iran-100261221105121546.htm
 - **[4] Phiên họp kéo dài suốt đêm: Thượng viện Mỹ 'cấm tuyệt đối' nghị sĩ 'ân ái' với nhân viên cơ quan** – Tuổi Trẻ Thế giới · 12/21/2026 7:16:
   Thượng viện Mỹ cấm chuyện 'ân ái' giữa nghị sĩ và nhân viên, sau khi một số nghị sĩ tại Hạ viện Mỹ từ chức vì bê bối tình dục.
   https://tuoitre.vn/phien-hop-keo-dai-suot-dem-thuong-vien-my-cam-tuyet-doi-nghi-si-an-ai-voi-nhan-vien-co-quan-100261221062943227.htm
@@ -51,9 +66,6 @@
 - **[4] Bên trong cuộc chạy đua bảo vệ thủ đô Mỹ trước kịch bản Iran tung đòn tấn công** – Tuổi Trẻ Thế giới · 12/20/2026 9:04:
   Các cảnh báo tình báo về nguy cơ Iran dùng vũ khí hóa học, sinh học hoặc bom bẩn tấn công quan chức Mỹ khiến Washington phải khẩn trương siết chặt an ninh.
   https://tuoitre.vn/ben-trong-cuoc-chay-dua-bao-ve-thu-do-my-truoc-kich-ban-iran-tung-don-tan-cong-100261219230428178.htm
-- **[4] Phe Dân chủ Quốc hội Mỹ khóa mới muốn điều tra Tổng thống Trump về nguồn cơn dẫn tới cuộc chiến với Iran** – Tuổi Trẻ Thế giới · 12/19/2026 9:01:
-  Một trong những động thái đầu tiên của phe Dân chủ trong Quốc hội Mỹ khoá mới là tiến hành điều tra cách Tổng thống Trump đưa nước Mỹ vào cuộc chiến với Iran.
-  https://tuoitre.vn/phe-dan-chu-quoc-hoi-my-khoa-moi-muon-dieu-tra-tong-thong-trump-ve-nguon-con-dan-toi-cuoc-chien-voi-iran-100261219203233164.htm
 - **[4] Gần 300 cổ phiếu nghỉ giao dịch hai ngày trong tuần tới, nhà đầu tư cần lưu ý gì?** – Tuổi Trẻ Kinh doanh · 12/20/2026 11:53
   Gần 300 cổ phiếu trên HNX sẽ tạm ngừng giao dịch hai ngày trong tuần tới để chuyển sang HoSE, kéo theo nhiều thay đổi nhà đầu tư cần lưu ý.
   https://tuoitre.vn/gan-300-co-phieu-nghi-giao-dich-hai-ngay-trong-tuan-toi-nha-dau-tu-can-luu-y-gi-100261220113645033.htm
@@ -63,15 +75,3 @@
 - **[4] Tin tức quốc tế ngày 21.12: Iran thiếu nhiên liệu giữa mùa đông; SpaceX hoãn phóng Starship** – Thanh Niên Thế giới · Mon, 21 Dec 26 0
   Iran đã cho một số cơ quan và trường học tạm nghỉ nhằm tiết kiệm khí đốt là một trong những tin tức quốc tế nổi bật ngày 21.12.
   https://thanhnien.vn/tin-tuc-quoc-te-ngay-2112-iran-thieu-nhien-lieu-giua-mua-dong-spacex-hoan-phong-starship-185261221062654191.htm
-- **[4] Xăng dầu tăng giá bào mòn ngân sách đô thị Mỹ** – Thanh Niên Thế giới · Mon, 21 Dec 26 0
-  Sau khi Mỹ và Israel phát động chiến dịch quân sự tại Iran vào cuối tháng 2, nhiều thành phố Mỹ đang đối mặt những hậu quả đến từ giá xăng dầu tăng đột biến, khiến chi phí vận tải công vụ leo thang.
-  https://thanhnien.vn/xang-dau-tang-gia-bao-mon-ngan-sach-do-thi-my-185261220210753625.htm
-- **[4] Thượng viện Mỹ cấm nghị sĩ quan hệ tình dục với nhân viên** – Thanh Niên Thế giới · Sun, 20 Dec 26 2
-  Thượng viện Mỹ thông qua nghị quyết sửa đổi các quy định thường trực của cơ quan này, với sự đồng thuận tuyệt đối, trong đó cấm các mối quan hệ tình dục giữa các thượng nghị sĩ và nhân viên.
-  https://thanhnien.vn/thuong-vien-my-cam-nghi-si-quan-he-tinh-duc-voi-nhan-vien-18526122021305529.htm
-- **[4] Bão lớn đe dọa việc đi lại tại Mỹ trước thềm Giáng sinh** – Thanh Niên Thế giới · Sun, 20 Dec 26 0
-  Tuyết rơi, gió mạnh và giông bão nghiêm trọng có thể gây khó khăn cho hoạt động đi lại tại Mỹ sau khi một hệ thống bão lớn được dự báo sắp đổ bộ miền trung và miền đông nước Mỹ trước thềm Giáng sinh.
-  https://thanhnien.vn/bao-lon-de-doa-viec-di-lai-tai-my-truoc-them-giang-sinh-185261220073521514.htm
-- **[4] Washington siết chặt chiến lược kiềm chế AI của Bắc Kinh** – Thanh Niên Thế giới · Sun, 20 Dec 26 0
-  Mang tính chất quan trọng trong cuộc cạnh tranh không chỉ về công nghệ, Mỹ hiện tìm cách tăng cường kiểm soát hạ tầng tính toán của Trung Quốc để hạn chế sự phát triển về công nghệ trí tuệ nhân tạo mà Bắc Kinh đang thúc 
-  https://thanhnien.vn/washington-siet-chat-chien-luoc-kiem-che-ai-cua-bac-kinh-185261219220339071.htm
