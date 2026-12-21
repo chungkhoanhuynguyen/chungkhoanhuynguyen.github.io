@@ -33,6 +33,9 @@
 - **[4] FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York** – VnExpress Thế giới · Fri, 18 Dec 2026
   Cơ quan liên bang Mỹ tuyên bố phối hợp cảnh sát New York triển khai chiến dịch truy quét tội phạm bạo lực trên hệ thống tàu điện ngầm.
   https://vnexpress.net/fbi-mo-chien-dich-nghien-nat-toi-pham-o-tau-dien-ngam-new-york-5157666.html
+- **[4] Xuất nhập khẩu 2026 ước đạt kỷ lục 1.255 tỷ USD** – VnExpress Kinh doanh · Mon, 21 Dec 2026
+  Kim ngạch xuất nhập khẩu năm nay ước đạt 1.255 tỷ USD, lần đầu vượt mốc 1.000 tỷ USD, song cán cân đảo chiều nhập siêu khoảng 7 tỷ USD.
+  https://vnexpress.net/xuat-nhap-khau-2026-uoc-dat-ky-luc-1-255-ty-usd-5158492.html
 - **[4] Thượng viện Mỹ thông qua dự luật kiểm soát xuất khẩu chip AI** – VnExpress Kinh doanh · Mon, 21 Dec 2026
   Giới chức Mỹ đang gấp rút tìm cách siết xuất khẩu chip sau bê bối ngoại tình của CEO Nvidia Jensen Huang.
   https://vnexpress.net/thuong-vien-my-thong-qua-du-luat-kiem-soat-xuat-khau-chip-ai-5158298.html
@@ -72,6 +75,3 @@
 - **[4] Washington siết chặt chiến lược kiềm chế AI của Bắc Kinh** – Thanh Niên Thế giới · Sun, 20 Dec 26 0
   Mang tính chất quan trọng trong cuộc cạnh tranh không chỉ về công nghệ, Mỹ hiện tìm cách tăng cường kiểm soát hạ tầng tính toán của Trung Quốc để hạn chế sự phát triển về công nghệ trí tuệ nhân tạo mà Bắc Kinh đang thúc 
   https://thanhnien.vn/washington-siet-chat-chien-luoc-kiem-che-ai-cua-bac-kinh-185261219220339071.htm
-- **[3] 'Chuyên gia cấp cao' thiệt mạng trong vụ nổ xe gần thủ đô Iran** – VnExpress Thế giới · Mon, 21 Dec 2026
-  Hai người thiệt mạng, trong đó một nạn nhân được cho là chuyên gia cấp cao, sau vụ nổ ôtô ở thành phố Safadasht, gần thủ đô Tehran.
-  https://vnexpress.net/chuyen-gia-cap-cao-thiet-mang-trong-vu-no-xe-gan-thu-do-iran-5158236.html
