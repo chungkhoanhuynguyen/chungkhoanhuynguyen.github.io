@@ -1,5 +1,8 @@
-# Tin nóng 2026-12-22 (tự động, 210 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-22 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
+- **[6] Thượng viện Mỹ thông qua dự luật cấm ôtô Trung Quốc** – VnExpress Kinh doanh · Thu, 17 Dec 2026
+  Thượng viện Mỹ thông qua dự luật cấm xe hơi Trung Quốc được nhập khẩu, bán hoặc sản xuất tại Mỹ đến ít nhất năm 2042.
+  https://vnexpress.net/thuong-vien-my-thong-qua-du-luat-cam-oto-trung-quoc-5157073.html
 - **[6] Quốc hội Mỹ thông qua luật cấm ô tô Trung Quốc** – Thanh Niên Thế giới · Sat, 19 Dec 26 1
   Lưỡng viện quốc hội Mỹ đã bỏ phiếu thông qua dự luật cấm ô tô Trung Quốc tại thị trường Mỹ trong ít nhất 15 năm và chờ Tổng thống Donald Trump ra quyết định.
   https://thanhnien.vn/quoc-hoi-my-thong-qua-luat-cam-o-to-trung-quoc-18526121909171056.htm
@@ -9,6 +12,12 @@
 - **[5] Trung Quốc đưa nhà 'xây trong 6 phút' đến vùng động đất** – VnExpress Thế giới · Fri, 18 Dec 2026
   Chỉ hai ngày sau động đất, người dân tại Cam Túc được chuyển đến những căn nhà dã chiến đủ tiện nghi được xây dựng thần tốc để tránh cái lạnh âm độ.
   https://vnexpress.net/trung-quoc-dua-nha-xay-trong-6-phut-den-vung-dong-dat-5157717.html
+- **[5] Giá dầu, chứng khoán Mỹ cùng tăng mạnh** – VnExpress Kinh doanh · Fri, 18 Dec 2026
+  Mỗi thùng dầu thô tăng hơn 4% do Iran tấn công tàu dầu trong khu vực, trong khi cổ phiếu công nghệ giúp vực dậy Wall Street.
+  https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html
+- **[5] Tỷ giá trung tâm lên cao kỷ lục** – VnExpress Kinh doanh · Thu, 17 Dec 2026
+  Ngân hàng Nhà nước sáng nay nâng tỷ giá trung tâm thêm 10 đồng, lên 25.717 đồng, mức cao nhất từ trước tới nay, kéo theo giá USD ngân hàng và "chợ đen" tăng mạnh.
+  https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html
 - **[5] Thượng nghị sĩ Mỹ muốn điều trần về quyết định của ông Trump đối với Iran** – Thanh Niên Thế giới · Sat, 19 Dec 26 2
   Sau chiến thắng trong cuộc bầu cử giữa nhiệm kỳ, các nghị sĩ đảng Dân chủ Mỹ đang chuẩn bị tăng cường giám sát chính sách đối ngoại của Tổng thống Donald Trump, đặc biệt liên quan vấn đề Iran và Ukraine.
   https://thanhnien.vn/thuong-nghi-si-my-muon-dieu-tran-ve-quyet-dinh-cua-ong-trump-doi-voi-iran-185261219195424652.htm
@@ -27,6 +36,15 @@
 - **[4] FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York** – VnExpress Thế giới · Fri, 18 Dec 2026
   Cơ quan liên bang Mỹ tuyên bố phối hợp cảnh sát New York triển khai chiến dịch truy quét tội phạm bạo lực trên hệ thống tàu điện ngầm.
   https://vnexpress.net/fbi-mo-chien-dich-nghien-nat-toi-pham-o-tau-dien-ngam-new-york-5157666.html
+- **[4] Xuất nhập khẩu 2026 ước đạt kỷ lục 1.255 tỷ USD** – VnExpress Kinh doanh · Mon, 21 Dec 2026
+  Kim ngạch xuất nhập khẩu năm nay ước đạt 1.255 tỷ USD, lần đầu vượt mốc 1.000 tỷ USD, song cán cân đảo chiều nhập siêu khoảng 7 tỷ USD.
+  https://vnexpress.net/xuat-nhap-khau-2026-uoc-dat-ky-luc-1-255-ty-usd-5158492.html
+- **[4] Thượng viện Mỹ thông qua dự luật kiểm soát xuất khẩu chip AI** – VnExpress Kinh doanh · Mon, 21 Dec 2026
+  Giới chức Mỹ đang gấp rút tìm cách siết xuất khẩu chip sau bê bối ngoại tình của CEO Nvidia Jensen Huang.
+  https://vnexpress.net/thuong-vien-my-thong-qua-du-luat-kiem-soat-xuat-khau-chip-ai-5158298.html
+- **[4] Hơn 10 tỷ USD tiền số bị hack trong năm nay** – VnExpress Kinh doanh · Sun, 20 Dec 2026
+  Các vụ tấn công vào sàn giao dịch và ví cá nhân khiến thiệt hại tiền số lập kỷ lục, riêng vụ hack Binance chiếm khoảng 6,4 tỷ USD.
+  https://vnexpress.net/hon-10-ty-usd-tien-so-bi-hack-trong-nam-nay-5158078.html
 - **[4] Người dân Iran sống sao giữa mùa đông thiếu năng lượng?** – Tuổi Trẻ Thế giới · 12/21/2026 5:36:
   Giữa mùa đông giá rét, người dân Iran phải tìm cách thích nghi với tình trạng thiếu điện, khí đốt và giá thực phẩm ngày càng tăng.
   https://tuoitre.vn/nguoi-dan-iran-song-sao-giua-mua-dong-thieu-nang-luong-100261221165520981.htm
@@ -57,21 +75,3 @@
 - **[4] Xăng dầu tăng giá bào mòn ngân sách đô thị Mỹ** – Thanh Niên Thế giới · Mon, 21 Dec 26 0
   Sau khi Mỹ và Israel phát động chiến dịch quân sự tại Iran vào cuối tháng 2, nhiều thành phố Mỹ đang đối mặt những hậu quả đến từ giá xăng dầu tăng đột biến, khiến chi phí vận tải công vụ leo thang.
   https://thanhnien.vn/xang-dau-tang-gia-bao-mon-ngan-sach-do-thi-my-185261220210753625.htm
-- **[4] Thượng viện Mỹ cấm nghị sĩ quan hệ tình dục với nhân viên** – Thanh Niên Thế giới · Sun, 20 Dec 26 2
-  Thượng viện Mỹ thông qua nghị quyết sửa đổi các quy định thường trực của cơ quan này, với sự đồng thuận tuyệt đối, trong đó cấm các mối quan hệ tình dục giữa các thượng nghị sĩ và nhân viên.
-  https://thanhnien.vn/thuong-vien-my-cam-nghi-si-quan-he-tinh-duc-voi-nhan-vien-18526122021305529.htm
-- **[4] Bão lớn đe dọa việc đi lại tại Mỹ trước thềm Giáng sinh** – Thanh Niên Thế giới · Sun, 20 Dec 26 0
-  Tuyết rơi, gió mạnh và giông bão nghiêm trọng có thể gây khó khăn cho hoạt động đi lại tại Mỹ sau khi một hệ thống bão lớn được dự báo sắp đổ bộ miền trung và miền đông nước Mỹ trước thềm Giáng sinh.
-  https://thanhnien.vn/bao-lon-de-doa-viec-di-lai-tai-my-truoc-them-giang-sinh-185261220073521514.htm
-- **[4] Washington siết chặt chiến lược kiềm chế AI của Bắc Kinh** – Thanh Niên Thế giới · Sun, 20 Dec 26 0
-  Mang tính chất quan trọng trong cuộc cạnh tranh không chỉ về công nghệ, Mỹ hiện tìm cách tăng cường kiểm soát hạ tầng tính toán của Trung Quốc để hạn chế sự phát triển về công nghệ trí tuệ nhân tạo mà Bắc Kinh đang thúc 
-  https://thanhnien.vn/washington-siet-chat-chien-luoc-kiem-che-ai-cua-bac-kinh-185261219220339071.htm
-- **[3] Giáo viên Trung Quốc gây phẫn nộ vì mắng học sinh lấy thêm cơm** – VnExpress Thế giới · Mon, 21 Dec 2026
-  3 giáo viên trung học ở miền trung Trung Quốc bị chuyển công tác sau khi mắng mỏ một học sinh vì lấy hai bát cơm, khiến em bật khóc.
-  https://vnexpress.net/giao-vien-trung-quoc-gay-phan-no-vi-mang-hoc-sinh-lay-them-com-5158604.html
-- **[3] Người rời Mỹ lần đầu vượt số người đến trong hơn 70 năm** – VnExpress Thế giới · Mon, 21 Dec 2026
-  Lần đầu tiên sau 72 năm, số người rời khỏi Mỹ vượt xa lượng người đến, do chiến dịch truy quét nhập cư mạnh tay của chính quyền Trump.
-  https://vnexpress.net/nguoi-roi-my-lan-dau-vuot-so-nguoi-den-trong-hon-70-nam-5157865.html
-- **[3] Thủ tướng Lê Minh Hưng tiếp Chủ tịch Chính hiệp toàn quốc Trung Quốc** – VnExpress Thế giới · Mon, 21 Dec 2026
-  Thủ tướng Lê Minh Hưng tiếp Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương Hộ Ninh, bày tỏ mong muốn hai nước đẩy nhanh kết nối hạ tầng chiến lược.
-  https://vnexpress.net/thu-tuong-le-minh-hung-tiep-chu-tich-chinh-hiep-toan-quoc-trung-quoc-5158475.html
