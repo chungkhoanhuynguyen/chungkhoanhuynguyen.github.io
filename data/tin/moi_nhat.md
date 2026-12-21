@@ -1,4 +1,4 @@
-# Tin nóng 2026-12-21 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-22 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[6] Thượng viện Mỹ thông qua dự luật cấm ôtô Trung Quốc** – VnExpress Kinh doanh · Thu, 17 Dec 2026
   Thượng viện Mỹ thông qua dự luật cấm xe hơi Trung Quốc được nhập khẩu, bán hoặc sản xuất tại Mỹ đến ít nhất năm 2042.
@@ -18,12 +18,12 @@
 - **[5] Tỷ giá trung tâm lên cao kỷ lục** – VnExpress Kinh doanh · Thu, 17 Dec 2026
   Ngân hàng Nhà nước sáng nay nâng tỷ giá trung tâm thêm 10 đồng, lên 25.717 đồng, mức cao nhất từ trước tới nay, kéo theo giá USD ngân hàng và "chợ đen" tăng mạnh.
   https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html
-- **[5] Mỹ có thể đảo chiều cuộc đua robot hình người với Trung Quốc?** – Tuổi Trẻ Thế giới · 12/20/2026 10:23
-  Những bước tiến về AI cùng tham vọng sản xuất hàng triệu robot mỗi năm đang giúp Mỹ thách thức vị thế dẫn đầu của Trung Quốc trong ngành công nghiệp robot hình người.
-  https://tuoitre.vn/my-co-the-dao-chieu-cuoc-dua-robot-hinh-nguoi-voi-trung-quoc-10026122009552708.htm
 - **[5] Thượng nghị sĩ Mỹ muốn điều trần về quyết định của ông Trump đối với Iran** – Thanh Niên Thế giới · Sat, 19 Dec 26 2
   Sau chiến thắng trong cuộc bầu cử giữa nhiệm kỳ, các nghị sĩ đảng Dân chủ Mỹ đang chuẩn bị tăng cường giám sát chính sách đối ngoại của Tổng thống Donald Trump, đặc biệt liên quan vấn đề Iran và Ukraine.
   https://thanhnien.vn/thuong-nghi-si-my-muon-dieu-tran-ve-quyet-dinh-cua-ong-trump-doi-voi-iran-185261219195424652.htm
+- **[4] Bà Ngô Phương Ly khai mạc triển lãm mỹ thuật Việt Nam tại Singapore** – VnExpress Thế giới · Mon, 21 Dec 2026
+  Bà Ngô Phương Ly, phu nhân Tổng Bí thư, Chủ tịch nước Tô Lâm, cùng phu nhân Tổng thống Singapore dự triển lãm mỹ thuật Việt Nam tại nước này, thúc đẩy giao lưu nghệ thuật hai nước.
+  https://vnexpress.net/ba-ngo-phuong-ly-khai-mac-trien-lam-my-thuat-viet-nam-tai-singapore-5158652.html
 - **[4] Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng** – VnExpress Thế giới · Mon, 21 Dec 2026
   Thượng viện Mỹ thông qua 3 dự luật nhằm siết kiểm soát hoạt động xuất khẩu chip, động thái khiến Trung Quốc tuyên bố sẽ phản ứng bằng "biện pháp kiên quyết".
   https://vnexpress.net/my-thuc-day-siet-luat-xuat-khau-chip-trung-quoc-tuyen-bo-se-phan-ung-5158554.html
@@ -63,9 +63,6 @@
 - **[4] Mỹ tính giao AI điều hướng máy bay?** – Tuổi Trẻ Thế giới · 12/20/2026 11:20
   FAA đang nghiên cứu để AI tham gia điều hướng máy bay ở độ cao lớn, làm dấy lên lo ngại về an toàn bay và vai trò của kiểm soát viên không lưu.
   https://tuoitre.vn/my-tinh-giao-ai-dieu-huong-may-bay-100261220110449385.htm
-- **[4] Bên trong cuộc chạy đua bảo vệ thủ đô Mỹ trước kịch bản Iran tung đòn tấn công** – Tuổi Trẻ Thế giới · 12/20/2026 9:04:
-  Các cảnh báo tình báo về nguy cơ Iran dùng vũ khí hóa học, sinh học hoặc bom bẩn tấn công quan chức Mỹ khiến Washington phải khẩn trương siết chặt an ninh.
-  https://tuoitre.vn/ben-trong-cuoc-chay-dua-bao-ve-thu-do-my-truoc-kich-ban-iran-tung-don-tan-cong-100261219230428178.htm
 - **[4] Gần 300 cổ phiếu nghỉ giao dịch hai ngày trong tuần tới, nhà đầu tư cần lưu ý gì?** – Tuổi Trẻ Kinh doanh · 12/20/2026 11:53
   Gần 300 cổ phiếu trên HNX sẽ tạm ngừng giao dịch hai ngày trong tuần tới để chuyển sang HoSE, kéo theo nhiều thay đổi nhà đầu tư cần lưu ý.
   https://tuoitre.vn/gan-300-co-phieu-nghi-giao-dich-hai-ngay-trong-tuan-toi-nha-dau-tu-can-luu-y-gi-100261220113645033.htm
@@ -75,3 +72,6 @@
 - **[4] Tin tức quốc tế ngày 21.12: Iran thiếu nhiên liệu giữa mùa đông; SpaceX hoãn phóng Starship** – Thanh Niên Thế giới · Mon, 21 Dec 26 0
   Iran đã cho một số cơ quan và trường học tạm nghỉ nhằm tiết kiệm khí đốt là một trong những tin tức quốc tế nổi bật ngày 21.12.
   https://thanhnien.vn/tin-tuc-quoc-te-ngay-2112-iran-thieu-nhien-lieu-giua-mua-dong-spacex-hoan-phong-starship-185261221062654191.htm
+- **[4] Xăng dầu tăng giá bào mòn ngân sách đô thị Mỹ** – Thanh Niên Thế giới · Mon, 21 Dec 26 0
+  Sau khi Mỹ và Israel phát động chiến dịch quân sự tại Iran vào cuối tháng 2, nhiều thành phố Mỹ đang đối mặt những hậu quả đến từ giá xăng dầu tăng đột biến, khiến chi phí vận tải công vụ leo thang.
+  https://thanhnien.vn/xang-dau-tang-gia-bao-mon-ngan-sach-do-thi-my-185261220210753625.htm
