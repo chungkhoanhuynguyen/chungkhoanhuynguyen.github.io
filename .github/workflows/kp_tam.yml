@@ -1,0 +1,35 @@
+name: Gom Short kenh phu len nhanh tam (kp-tam)
+# QL1 22/12: tải Short từ Release theo _video/yt/kp_lich_*.json (dòng a..b), nén nhẹ, đẩy ĐÈ nhánh kp-tam (orphan, không phình lịch sử) để trang Studio tải thẳng.
+on:
+  workflow_dispatch:
+    inputs:
+      file: {description: "tên file lịch", default: "kp_lich_2312_2201.json"}
+      a: {description: "từ dòng (0)", required: true}
+      b: {description: "tới trước dòng", required: true}
+permissions:
+  contents: write
+jobs:
+  gom:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - env: {GH_TOKEN: "${{ github.token }}", F: "${{ inputs.file }}", A: "${{ inputs.a }}", B: "${{ inputs.b }}"}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          mkdir -p /tmp/g /tmp/o
+          python3 - <<'PY' > /tmp/ds
+          import json, os
+          P = json.load(open("_video/yt/" + os.path.basename(os.environ["F"])))
+          for k in sorted({(x["key"], x["lo"]) for x in P[int(os.environ["A"]):int(os.environ["B"])]}): print(*k)
+          PY
+          while read K L; do
+            gh release download "$L" -p "$K.mp4" -D /tmp/g --clobber </dev/null || { echo "THIEU $K"; continue; }
+            ffmpeg -v error -nostdin -y -i /tmp/g/$K.mp4 -c:v libx264 -preset fast -crf 26 -maxrate 1500k -bufsize 4500k -c:a copy -movflags +faststart /tmp/o/$K.mp4 || cp /tmp/g/$K.mp4 /tmp/o/
+            [ $(stat -c %s /tmp/o/$K.mp4) -gt $(stat -c %s /tmp/g/$K.mp4) ] && cp /tmp/g/$K.mp4 /tmp/o/
+            rm -f /tmp/g/$K.mp4
+          done < /tmp/ds
+          cd /tmp/o; for f in *.mp4; do D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $f); echo "$f $(stat -c %s $f) $D"; done | tee ds.txt
+          git init -q -b kp-tam; git config user.name hn-bot; git config user.email hn-bot@users.noreply.github.com
+          git add .; git commit -qm "tam: Short kenh phu $A-$B"
+          git push -fq "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" kp-tam
