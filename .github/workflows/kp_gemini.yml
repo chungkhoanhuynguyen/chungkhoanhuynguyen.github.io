@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       so_ngay: {description: "Số ngày lịch muốn làm thêm lượt này", default: "1"}
+      nguon: {description: "chinh = viết lại chuyện kênh chính, hoc = viết từ bài học web", default: "chinh"}
       chi_viet: {description: "1 = chỉ viết lời, chờ đọc rồi mới dựng", default: "0"}
 permissions:
   contents: write
@@ -23,13 +24,14 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GH_TOKEN: ${{ github.token }}
           N: ${{ github.event.inputs.so_ngay || '3' }}
+          NGUON: ${{ github.event.inputs.nguon || 'chinh' }}
           CHI_VIET: ${{ github.event.inputs.chi_viet || '1' }}
         run: |
           git config user.name "hn-bot"; git config user.email "hn-bot@users.noreply.github.com"
           for r in $(seq 1 $N); do
-            : > /tmp/out; GITHUB_OUTPUT=/tmp/out python _video/kp_gemini/kp_gemini.py || break
+            : > /tmp/out; GITHUB_OUTPUT=/tmp/out python _video/kp_gemini/$([ "$NGUON" = hoc ] && echo kp_hoc || echo kp_gemini).py || break
             LO=$(grep '^lo=' /tmp/out | cut -d= -f2); [ -z "$LO" ] && break
-            git add _video/queue/$LO _video/kp_gemini/da_dung.json
+            git add _video/queue/$LO _video/kp_gemini/*.json
             git commit -qm "Kenh phu tu dong $LO [skip ci]"
             for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push -q && break; sleep 5; done
             if [ "$CHI_VIET" != "1" ]; then sleep 15; gh workflow run video.yml -f batch=$LO; sleep 60; fi
