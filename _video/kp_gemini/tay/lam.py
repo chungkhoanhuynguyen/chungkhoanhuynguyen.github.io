@@ -29,6 +29,8 @@ for khoi in re.split(r'(?m)^=',open(f if f[0]=='/' else '/home/claude/kp/tay/'+f
         if c['k']=='giay':
             for y in c['giay']['dieu']:
                 if len(y[0])>34 or len(y[1])>22: e.append('giay dài '+str(y))
+    for i_,c in enumerate(S):
+        if re.search(r'phần 1\d\d',g['so_chu'].doi(c['say'])): e.append(f'phụ đề lỗi 101 cảnh {i_+1}')
     for y in e:
         if 'không nằm trong' in y:
             y=re.sub(r"'(196|255|68|239|34|197|94)'(, )?",'',y)

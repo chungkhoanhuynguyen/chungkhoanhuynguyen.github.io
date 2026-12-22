@@ -1,0 +1,53 @@
+# -*- coding: utf-8 -*-
+"""Biến kịch bản viết tay (bN.txt) thành bài web F0 có bảng, câu tự kiểm tra, nguồn bấm được. python3 len_web.py"""
+import sys,json,re,datetime as dt
+R='/home/claude/full/r'; sys.path.insert(0,R+'/_video'); import so_chu
+from bai_web import BAI
+KHOI={}
+for n in range(1,40):
+    try: t=open(f'/home/claude/kp/tay/b{n}.txt',encoding='utf-8').read()
+    except FileNotFoundError: continue
+    for k in re.split(r'(?m)^=',t)[1:]:
+        L=[x for x in k.strip().split('\n') if x.strip()]; KHOI[L[0].split('|')[1]]=L[1:]
+RIENG="Mỹ|Charles|Ponzi|Blockbuster|Netflix|Lego|Legoland|Hetty|Green|New York|SoftBank|WeWork|Marvel|Disney|Na Uy|eBay|Ty|Warner|Fed|NBIM|Boston|Châu Âu|Las Vegas".split('|')
+def thuong(s):
+    if s.isupper() or sum(c.isupper() for c in s)>len(s)*.45:
+        s=s[:1]+s[1:].lower()
+        for r in RIENG: s=re.sub(r'(?i)(?<!\w)'+r+r'(?!\w)',r,s)
+    return re.sub(r'\bnăm 1(\d{3})',r'năm 1\1',s)
+def so(s): return so_chu.doi(s).strip()
+def doan(s):
+    out=[];c=''
+    for q in re.split(r'(?<=[.?!])\s+',s):
+        if len(c)+len(q)>300 and c: out.append(c); c=q
+        else: c=(c+' '+q).strip()
+    return out+[c] if c else out
+def bai(b):
+    B=[]; lien=0
+    def p(s):
+        for x in doan(so(s)): B.append(["p",x])
+    for x in KHOI[b['nguon']]:
+        if x[0]=='#':
+            h=b['h2'].get(x[1:].strip(),x[1:].strip())
+            if h!='Mở đầu': B.append(["h2",h])
+            continue
+        c=x.split('|'); loi=c[-1]
+        if c[0]=='E': continue
+        if c[0]=='G': p(loi); B.append(["table",[[thuong(c[1]),"Con số"]]+[[thuong(a),"<b>%s</b>"%thuong(n)] for a,n in (y.split('=') for y in c[4].split(';'))]])
+        elif c[0]=='B': p(loi); B.append(["table",[[c[1].split('·')[0].strip(),"Con số"]]+[[y.rsplit('/',3)[0],"<b>%s</b>"%thuong(y.rsplit('/',3)[3])] for y in c[2].split(';')]])
+        elif c[0]=='C': p(loi); B.append(["table",[["Bên nào","Chuyện gì","Kết quả"]]+[[ "<b>%s</b>"%thuong(z) if i==0 else z for i,z in enumerate(y.split('/'))] for y in c[1].split(';')]]) if all(y.count('/')==2 for y in c[1].split(';')) else None
+        elif c[0]=='K':
+            q=[so(y) for y in re.split(r'(?<=[.?!])\s+',loi)]; B.append(["p",q[0]]); B.append(["ul",q[1:]])
+        else: p(loi)
+    B.append(["h2","Tự kiểm tra 3 câu"])
+    B.append(["html",'<div class="thu">'+''.join(f'<details><summary>{i+1}. {q}</summary><p>{a}</p></details>' for i,(q,a) in enumerate(b['thu']))+'</div>'])
+    B.append(["html",'<div class="src"><b>Nguồn, bấm để tự kiểm:</b> '+' · '.join(f'<a href="{u}" target="_blank" rel="noopener nofollow">{n}</a>' for n,u in b['link'])+'. Phép tính có chữ "ví dụ" là em tự tính để dễ hình dung.</div>'])
+    # không quá 3 đoạn liền: đoạn thứ 4 tách bằng câu in đậm ngắn đầu đoạn
+    return dict(slug=b['slug'],kw=b['kw'],grp=b['grp'],date=b.get('date','2026-12-23'),title=b['title'],desc=b['desc'],faq=b['faq'],rel=b['rel'],body=B)
+if __name__=='__main__':
+    p=R+'/_f0/bai.json'; a=json.load(open(p,encoding='utf-8')); S={x['slug'] for x in a}
+    for b in BAI:
+        x=bai(b); w=sum(len(re.sub('<[^>]+>',' ',json.dumps(y[1],ensure_ascii=False)).split()) for y in x['body'])
+        assert len(x['title'])<=65,(x['title'],len(x['title'])); assert 110<=len(x['desc'])<=158,(b['slug'],len(x['desc'])); assert all(r in S or r in [c['slug'] for c in BAI] for r in x['rel']),[r for r in x['rel'] if r not in S]
+        a=[y for y in a if y['slug']!=x['slug']]+[x]; print(x['slug'],w,'từ',len(x['body']),'khối')
+    json.dump(a,open(p,'w',encoding='utf-8'),ensure_ascii=False,indent=0)
