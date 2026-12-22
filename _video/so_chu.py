@@ -37,7 +37,9 @@ def _ma_xang(s):
         for a_, b_ in sorted(PHAT_AM, key=lambda x: -len(x[1])): s = s.replace(b_, a_)
     except Exception: pass
     return s
-def _doi0(s):
+def _doi0(s):   # QL1 23/12: chèn dấu ngăn sau 'phần trăm' để 'phần trăm không phải' không thành '100', 'phần trăm một chuyến' không thành '101'
+    return _doi1(re.sub(r'phần trăm (?=\w)', 'phần trăm \u2063 ', s)).replace('\u2063 ', '')
+def _doi1(s):
     toks = s.split(" "); out = []; i = 0
     while i < len(toks):
         j = i
