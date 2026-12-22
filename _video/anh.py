@@ -57,10 +57,23 @@ def tim_ov(q, n=20):
     print("anh: openverse", q, len(out), flush=True)
     return out
 
+KHO_URL = "https://github.com/chungkhoanhuynguyen/chungkhoanhuynguyen.github.io/releases/download/anh-kho/"
+_KHO = [None]
+def _tai_kho(ten):
+    return urllib.request.urlopen(urllib.request.Request(KHO_URL + ten, headers=UA), timeout=30).read()
+def kho_rieng():
+    """QL1 23/12: ảnh Commons đã tải sẵn vào Release anh-kho (tai_anh_kho.py) – 5 máy dựng cùng lúc không còn bị Commons chặn 429."""
+    if _KHO[0] is None:
+        try: _KHO[0] = json.loads(_tai_kho("kho.json"))
+        except Exception as e: print("anh: chua co kho rieng", e); _KHO[0] = {}
+    return _KHO[0]
 def tim(q, n=12):
+    if q.startswith("File:"):
+        r = kho_rieng().get(q.replace("_", " "))
+        if r: return [r]
     if q.startswith("ov:"): return tim_ov(q[3:].strip())
     if q.startswith("File:"):   # đúng 1 file Commons (cho cả bản đồ .svg → ảnh PNG), dùng cho cảnh bản đồ
-        u = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "format": "json", "titles": q, "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 1600})
+        u = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "format": "json", "titles": q, "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 1920})
         try: pg = list(json.loads(_get(u))["query"]["pages"].values())[0]; ii = pg["imageinfo"][0]
         except Exception as e: print("anh: loi file", q, e); return []
         md = ii.get("extmetadata", {}); tg = re.sub("<[^>]+>", "", md.get("Artist", {}).get("value", "")).strip()[:60]
@@ -129,18 +142,26 @@ class Kho:
         if sc.get("chat") and not isinstance(sc["chat"], dict): qs = [q.strip() for q in str(sc.get("anh") or "").split("||") if q.strip()]   # reel: chỉ đúng từ khoá cảnh
         else: qs += NEN
         for q in [q for q in qs if q]:
-            if HAN[0] and time.time() > HAN[0]: return None
+            if HAN[0] and time.time() > HAN[0] and not q.startswith("File:"): return s._du_phong(sc)
             for it in s._ds(q):
                 if it["u"] in s.dung:
                     # 11/11 NV1: ảnh chỉ định đích danh (File:) được dùng lại cho cảnh sau, thay vì rơi xuống từ khoá chung lạc đề
                     if q.startswith("File:") and q == sc.get("anh") and it["u"] in s.img: return s.img[it["u"]].copy()
                     continue
                 try:
-                    im = Image.open(io.BytesIO(_get(it["u"], 15))); im = (Image.alpha_composite(Image.new("RGBA", im.size, (255, 255, 255, 255)), im.convert("RGBA")) if im.mode in ("RGBA", "LA", "P") else im).convert("RGB")
+                    im = Image.open(io.BytesIO(_tai_kho(it["u"][4:]) if it["u"].startswith("kho:") else _get(it["u"], 15))); im = (Image.alpha_composite(Image.new("RGBA", im.size, (255, 255, 255, 255)), im.convert("RGBA")) if im.mode in ("RGBA", "LA", "P") else im).convert("RGB")
                 except Exception as e: print("anh: loi tai", e); s.dung.add(it["u"]); continue
                 if not q.startswith("File:"):
                     tl = ty_le_mat(im)
                     if tl > MAT_NGUONG: print("anh: bo anh co mat nguoi %.1f%%" % (tl * 100), it["u"]); s.dung.add(it["u"]); s.chan_mat.append("%s (%.1f%%)" % (it["trang"], tl * 100)); continue
                 s.dung.add(it["u"]); s.img[it["u"]] = im; s.credit.append("%s – %s (%s) %s" % (q, it["tg"], it["lic"], it["trang"]))
                 return im
+        return s._du_phong(sc)
+    def _du_phong(s, sc):
+        if sc.get("chat") and not isinstance(sc["chat"], dict): return None
+        for q, it in kho_rieng().items():
+            if not it.get("vn") or it["u"] in s.dung: continue
+            try: im = Image.open(io.BytesIO(_tai_kho(it["u"][4:]))).convert("RGB")
+            except Exception as e: print("anh: loi kho rieng", e); return None
+            s.dung.add(it["u"]); s.img[it["u"]] = im; s.credit.append("%s – %s (%s) %s" % (q, it["tg"], it["lic"], it["trang"])); return im
         return None

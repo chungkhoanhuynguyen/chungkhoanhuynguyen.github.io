@@ -3,7 +3,7 @@
 window.__K=async(hd,den,tu='')=>{const S=ms=>new Promise(r=>setTimeout(r,ms));const L=m=>__st.push(m);window.__st=[];
 const G=async(u,j)=>{for(let t=0;t<9;t++){try{const r=await fetch(u+'?v='+Date.now(),{cache:'no-store'});if(r.ok)return j?await r.json():await r.blob();}catch(e){}await S(7000);}throw Error('fetch '+u.slice(-20));};
 const B='https://raw.githubusercontent.com/chungkhoanhuynguyen/chungkhoanhuynguyen.github.io/';
-const P=(await G(B+'main/_video/yt/kp_lich_2312_2201.json',1)).filter(p=>p.kenh===hd&&p.ngay<=den&&p.ngay>=tu&&!p.xong);
+const P=(await G(B+'main/_video/yt/kp_lich_2312_2201.json',1)).filter(p=>p.kenh===hd&&p.ngay<=den&&p.ngay>=tu&&!p.xong&&!p.nghi);
 const ten=(document.querySelector('#entity-name')||{}).innerText.trim();if(!P.length){L('DONE khong con dong');return;}if(ten!==P[0].ten_kenh){L('ERR KENH '+ten);return;}
 const btn=re=>[...document.querySelectorAll('ytcp-button,button')].find(x=>x.offsetParent&&re.test(x.innerText.trim()));
 for(const p of P){try{const vb=await G(p.url);if(vb.size<3e5)throw Error('mp4');

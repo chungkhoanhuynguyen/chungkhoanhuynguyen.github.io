@@ -14,7 +14,7 @@ def _grad():
     if "g" not in _GR:
         a = Image.new("L", (LW, LH), 0); px = a.load()
         for x in range(LW):
-            v = int(240 * min(1.0, max(0.0, 1.25 - x / (LW * 0.62))) ** 0.85)   # vùng chữ bên trái tối đủ để đọc trên mọi ảnh
+            v = int(205 * min(1.0, max(0.0, 1.18 - x / (LW * 0.60))) ** 1.0)   # vùng chữ bên trái tối đủ để đọc trên mọi ảnh
             for y in range(0, LH, 1): px[x, y] = v
         b = Image.new("L", (LW, LH), 0); d = ImageDraw.Draw(b)
         for y in range(LH - 300, LH): d.line([0, y, LW, y], fill=int(210 * ((y - (LH - 300)) / 300) ** 1.4))
@@ -158,7 +158,7 @@ def frame(sc, t):
         # QL1 25/11: bỏ chữ miễn trừ trên khung (LUẬT SỐNG A5, anh Huy 22/11)
         return im
     d.text((24, LH - 30), "Ảnh minh hoạ: Wikimedia Commons", font=dx2.F("SemiBold", 16), fill=(150, 156, 170))
-    s = int(t // SHOT); big = (s % 3) != 1          # góc cận: chữ thu nhỏ thành nhãn để ảnh "thở"
+    s = int(t // SHOT); big = sc.get("giu_chu") or (s % 3) != 1          # góc cận: chữ thu nhỏ thành nhãn để ảnh "thở"
     _the(im, sc, t); d = ImageDraw.Draw(im)
     if sc.get("the"): big = True     # có thẻ dữ kiện thì giữ tiêu đề trái cố định, thẻ bên phải
     tag = _tag(sc)
@@ -169,9 +169,9 @@ def frame(sc, t):
             d.text((x, y - 64), tag, font=f, fill=dx2.mix(dx2.GOLD, a0, (8, 10, 14)))
             d.line([x, y - 18, x + int(90 * a0), y - 18], fill=dx2.GOLD, width=4)
         for i, l in enumerate(caps):
-            a = dx2.ease((t - s * SHOT - 0.15 - i * 0.16) / 0.45) if s else dx2.ease((t - 0.2 - i * 0.18) / 0.45)
+            a = 1.0 if (s and sc.get("giu_chu")) else dx2.ease((t - s * SHOT - 0.15 - i * 0.16) / 0.45) if s else dx2.ease((t - 0.2 - i * 0.18) / 0.45)
             f = dx2.fit(d, l, "Black", 900, 112); c = cols[i] if i < len(cols) else dx2.CREAM
-            d.text((x + (1 - a) * -30, y), l, font=f, fill=c, stroke_width=1, stroke_fill=(0, 0, 0)); y += int(f.size * 1.14)
+            d.text((x + (1 - a) * -30, y), l, font=f, fill=c, stroke_width=3, stroke_fill=(8, 10, 14)); y += int(f.size * 1.14)
     else:
         txt = " ".join(caps)
         f = dx2.fit(d, txt, "Black", 980, 46); tw = d.textlength(txt, font=f)

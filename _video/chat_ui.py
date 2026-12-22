@@ -176,41 +176,44 @@ def call(sc, t):
     im.paste(scr, (SX, SY), m); _chu_phai(im, sc, t); return im
 
 def giay(sc, t):
-    im = _nen(sc); gw, gh = 620, 980; x0, y0 = 90, 50
+    """QL1 23/12: tờ giấy to gần gấp rưỡi (chữ 38, nhãn 36) để đọc được trên điện thoại; bỏ dòng 'Bên mua ký'."""
+    im = _nen(sc); gw, gh = 900, 960; x0, y0 = 60, 56
     sh = Image.new("L", (LW, LH), 0); ImageDraw.Draw(sh).rectangle([x0 + 14, y0 + 20, x0 + gw + 14, y0 + gh + 20], fill=160)
     im.paste((0, 0, 0), (0, 0), sh.filter(ImageFilter.GaussianBlur(24)))
     pg = Image.new("RGB", (gw, gh), (246, 241, 228)); s = ImageDraw.Draw(pg)
-    g = sc.get("giay", {}); s.text((gw / 2, 50), g.get("tieu_de", "HỢP ĐỒNG"), font=dx2.fit(s, g.get("tieu_de", ""), "Black", gw - 80, 34), fill=(30, 30, 36), anchor="mt")
-    _fs = dx2.F("SemiBold", 20); _ls = _wrap(s, g.get("so", ""), _fs, gw - 60)  # 20/12 NV1: dòng nguồn dài tràn mép giấy → xuống 2 dòng
-    if len(_ls) > 2: _fs = dx2.F("SemiBold", 17); _ls = _wrap(s, g.get("so", ""), _fs, gw - 60)
-    for _k, _l in enumerate(_ls[:2]): s.text((gw / 2, (100 if len(_ls) < 2 else 88) + 24 * _k), _l, font=_fs, fill=(110, 110, 120), anchor="mt")
-    y = 160; fb = dx2.F("SemiBold", 23); dk = g.get("dieu", []); tms = _thoi_diem(sc, sum(1 for x in dk if x[1]))
-    j = 0
+    g = sc.get("giay", {}); tt = g.get("tieu_de", "HỢP ĐỒNG"); s.text((gw / 2, 44), tt, font=dx2.fit(s, tt, "Black", gw - 80, 52), fill=(30, 30, 36), anchor="mt")
+    _fs = dx2.F("SemiBold", 25); _ls = _wrap(s, g.get("so", ""), _fs, gw - 80)
+    if len(_ls) > 2: _fs = dx2.F("SemiBold", 21); _ls = _wrap(s, g.get("so", ""), _fs, gw - 80)
+    for _k, _l in enumerate(_ls[:2]): s.text((gw / 2, 112 + 31 * _k), _l, font=_fs, fill=(110, 110, 120), anchor="mt")
+    dk = g.get("dieu", []); tms = _thoi_diem(sc, sum(1 for x in dk if x[1])); c1, c2 = 40, 38
+    dau = str(g.get("dau") or ""); day = gh - (150 if dau else 40)
+    while True:   # tự thu chữ nếu nhiều dòng
+        fb = dx2.F("SemiBold", c1); fn = dx2.F("Black", c2); lh = int(c1 * 1.28); hop = c2 + 22
+        cao = sum(lh * len(_wrap(s, x[0], fb, gw - 110)) + (hop + 8 if x[1] else 0) for x in dk)
+        if 196 + cao + 14 * len(dk) <= day or c1 <= 22: break
+        c1 -= 2; c2 -= 2
+    ho = max(14, min(46, (day - 196 - cao) / max(1, len(dk)))); y = 196; j = 0
     for txt, nhan in dk:
-        ls = _wrap(s, txt, fb, gw - 90)
-        for k, l in enumerate(ls): s.text((50, y + 32 * k), l, font=fb, fill=(40, 40, 48))
+        ls = _wrap(s, txt, fb, gw - 110)
+        for k, l in enumerate(ls): s.text((55, y + lh * k), l, font=fb, fill=(40, 40, 48))
         if nhan:
             p = dx2.ease((t - tms[j]) / 0.5) if t >= tms[j] else 0; j += 1
             if p > 0:
-                for k, l in enumerate(ls):
-                    w = s.textlength(l, font=fb) * min(1, p * len(ls) - k) if p * len(ls) > k else 0
-                    if w > 0: s.line([50, y + 32 * k + 29, 50 + w, y + 32 * k + 29], fill=(220, 38, 38), width=4)
-                if p > 0.6:
-                    yb = y + 32 * len(ls) + 6; tw = s.textlength(nhan, font=dx2.F("Black", 20))
-                    s.rounded_rectangle([50, yb, 50 + tw + 28, yb + 34], 8, outline=(220, 38, 38), width=3)
-                    s.text((64, yb + 17), nhan, font=dx2.F("Black", 20), fill=(220, 38, 38), anchor="lm")
-            y += 44
-        y += 32 * len(ls) + 22
-    s.line([60, gh - 150, 280, gh - 150], fill=(120, 120, 130), width=2); s.text((170, gh - 140), "Bên mua ký", font=dx2.F("SemiBold", 18), fill=(110, 110, 120), anchor="mt")
-    s.ellipse([gw - 250, gh - 250, gw - 80, gh - 80], outline=(200, 40, 40), width=6)
-    s.text((gw - 165, gh - 165), g.get("dau", "ĐÃ THU TIỀN"), font=dx2.F("Black", 22), fill=(200, 40, 40), anchor="mm")
-    a = dx2.ease(t / 0.5); rot = pg.rotate(-1.5, expand=True, fillcolor=(0, 0, 0))
-    m = Image.new("L", pg.size, 255).rotate(-1.5, expand=True, fillcolor=0)
+                f2 = dx2.fit(s, nhan, "Black", gw - 150, c2); tw = s.textlength(nhan, font=f2); yb = y + lh * len(ls) + 4
+                s.rounded_rectangle([55, yb, 55 + (tw + 36) * p, yb + hop], 10, fill=(220, 38, 38))
+                if p > 0.6: s.text((73, yb + hop / 2), nhan, font=f2, fill=(255, 255, 255), anchor="lm")
+            y += hop + 8
+        y += lh * len(ls) + ho
+    if dau:
+        f3 = dx2.fit(s, dau, "Black", 250, 30); tw = s.textlength(dau, font=f3)
+        s.rounded_rectangle([gw - 60 - tw - 44, gh - 112, gw - 60, gh - 44], 14, outline=(200, 40, 40), width=5); s.text((gw - 60 - tw / 2 - 22, gh - 78), dau, font=f3, fill=(200, 40, 40), anchor="mm")
+    a = dx2.ease(t / 0.5); rot = pg.rotate(-1, expand=True, fillcolor=(0, 0, 0), resample=Image.BICUBIC)
+    m = Image.new("L", pg.size, 255).rotate(-1, expand=True, fillcolor=0, resample=Image.BICUBIC)
     im.paste(rot, (x0, y0 + int((1 - a) * 40)), m)
-    T = max(2.0, sc.get("_T", 8.0)); z = 1 + 0.06 * min(1, t / T)   # Ken Burns chậm vào tờ giấy, tránh cảnh đứng yên
+    T = max(2.0, sc.get("_T", 8.0)); z = 1 + 0.03 * min(1, t / T)
     if z > 1.001:
         w2, h2 = int(LW * z), int(LH * z); cx0 = int((x0 + gw / 2) * z - (x0 + gw / 2)); cy0 = int((h2 - LH) / 2)
         im = im.resize((w2, h2), Image.BILINEAR).crop((cx0, cy0, cx0 + LW, cy0 + LH))
-    sc2 = dict(sc, _x0=x0 + gw + 90); _chu_phai(im, sc2, t); return im
+    _chu_phai(im, dict(sc, _x0=x0 + gw + 80), t); return im
 
 KINDS.update(call=call, giay=giay)
