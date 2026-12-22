@@ -1,16 +1,19 @@
 name: Tim san anh cho kenh phu
-on: {workflow_dispatch: {}}
+on:
+  workflow_dispatch:
+    inputs:
+      chi: {description: "Chỉ tìm lại các mã khái niệm này (cách nhau dấu cách)", default: ""}
 jobs:
   tim:
     runs-on: ubuntu-latest
     timeout-minutes: 120
-    strategy: {fail-fast: false, matrix: {s: [0,1,2,3,4,5,6,7,8,9]}}
+    strategy: {fail-fast: false, matrix: {s: [0,1,2,3]}}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with: {python-version: "3.12"}
-      - run: pip install -q pillow opencv-python-headless numpy && python _video/tool/ung_vien_anh.py
-        env: {SHARD: "${{ matrix.s }}", N: "10"}
+      - run: pip install -q pillow opencv-python-headless numpy && python _video/tool/kho_khai_niem.py
+        env: {SHARD: "${{ matrix.s }}", N: "4", CHI: "${{ github.event.inputs.chi }}"}
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: "uv-${{ matrix.s }}", path: /tmp/uv, retention-days: 7}
