@@ -67,6 +67,14 @@ def kho_rieng():
         try: _KHO[0] = json.loads(_tai_kho("kho.json"))
         except Exception as e: print("anh: chua co kho rieng", e); _KHO[0] = {}
     return _KHO[0]
+TK_URL = KHO_URL.replace("/anh-kho/", "/anh-tk/")
+_TK = [None]
+def kho_tk():
+    """QL1 23/12: ảnh QL1 đã xem và chọn bằng mắt cho từng từ khoá (Release anh-tk, tool/chot_anh.py). KP90601 lần đầu: chuyện 1929 mà nền là rau chợ, vì Commons chặn rồi rơi xuống kho dự phòng."""
+    if _TK[0] is None:
+        try: _TK[0] = json.loads(urllib.request.urlopen(urllib.request.Request(TK_URL + "tu_khoa.json", headers=UA), timeout=30).read())
+        except Exception as e: print("anh: chua co kho tu khoa", e); _TK[0] = {}
+    return _TK[0]
 def tim(q, n=12):
     if q.startswith("File:"):
         r = kho_rieng().get(q.replace("_", " "))
@@ -123,7 +131,7 @@ def ty_le_mat(im):
         print("anh: loc mat loi", e); return 0.0
 
 class Kho:
-    def __init__(s, wd): s.wd = wd; os.makedirs(wd, exist_ok=True); s.cache = {}; s.dung = set(); s.credit = []; s.img = {}; s.chan_mat = []
+    def __init__(s, wd): s.wd = wd; os.makedirs(wd, exist_ok=True); s.cache = {}; s.dung = set(); s.credit = []; s.img = {}; s.chan_mat = []; s.dem = {}
     def _ds(s, q):
         if q not in s.cache:
             r = tim(q)
@@ -134,6 +142,15 @@ class Kho:
         """Chọn 1 ảnh chưa dùng cho cảnh. Trả về PIL.Image hoặc None."""
         txt = " ".join(str(sc.get(k, "")) for k in ("anh", "label", "say", "ch")) + " " + chu_de
         qs = []
+        for q in [q.strip().removeprefix("ov:").strip() for q in str(sc.get("anh") or "").split("||")]:
+            ds = kho_tk().get(q) or []
+            if not ds: continue
+            ds = sorted(ds, key=lambda it: s.dem.get(it["f"], 0)); it = ds[0]   # chưa dùng trước, hết thì dùng lại đúng ảnh ấy chứ không lấy bừa
+            try:
+                if it["f"] not in s.img: s.img[it["f"]] = Image.open(io.BytesIO(urllib.request.urlopen(urllib.request.Request(TK_URL + it["f"], headers=UA), timeout=40).read())).convert("RGB")
+            except Exception as e: print("anh: loi kho tu khoa", e, flush=True); continue
+            if not s.dem.get(it["f"]): s.credit.append("%s – %s (%s) %s" % (q, it["tg"], it["lic"], it["trang"]))
+            s.dem[it["f"]] = s.dem.get(it["f"], 0) + 1; return s.img[it["f"]].copy()
         if sc.get("anh"): qs.extend(q.strip() for q in str(sc["anh"]).split("||") if q.strip())   # nhiều từ khoá dự phòng: "ov:...||Commons..."
         for m in re.findall(r"\b([A-Z]{3})\b", txt):
             if m in MA and MA[m] not in qs: qs.append(MA[m])
@@ -159,6 +176,8 @@ class Kho:
         return s._du_phong(sc)
     def _du_phong(s, sc):
         if sc.get("chat") and not isinstance(sc["chat"], dict): return None
+        if s.dem:   # video có ảnh chọn sẵn: dùng lại ảnh vừa rồi, không rơi xuống ảnh phố xá Việt Nam lạc đề
+            return s.img[list(s.dem)[-1]].copy()
         for q, it in kho_rieng().items():
             if not it.get("vn") or it["u"] in s.dung: continue
             try: im = Image.open(io.BytesIO(_tai_kho(it["u"][4:]))).convert("RGB")
