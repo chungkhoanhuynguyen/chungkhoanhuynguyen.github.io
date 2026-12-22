@@ -1,4 +1,4 @@
-# Tin nóng 2026-12-22 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-22 (tự động, 210 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[6] Iran tuyên bố tấn công hệ thống Patriot của Mỹ tại Kuwait** – Tuổi Trẻ Thế giới · 12/22/2026 10:21
   Iran tuyên bố đã sử dụng tên lửa tấn công vị trí triển khai hệ thống Patriot của Mỹ tại một căn cứ không quân ở Kuwait.
@@ -15,11 +15,11 @@
 - **[5] Elon Musk bắt đầu thực hiện cam kết rót 20 tỷ USD vào Tài khoản Trump cho trẻ em Mỹ** – VnExpress Thế giới · Tue, 22 Dec 2026
   Elon Musk và SpaceX bắt đầu chuyển hai cổ phiếu cho mỗi trẻ em Mỹ đã đăng ký Tài khoản Trump, với tổng giá trị có thể vượt 20 tỷ USD nếu toàn bộ người đủ điều kiện đều nhận quà.
   https://vnexpress.net/elon-musk-bat-dau-thuc-hien-cam-ket-rot-20-ty-usd-vao-tai-khoan-trump-cho-tre-em-my-5158667.html
-- **[5] Giá dầu, chứng khoán Mỹ cùng tăng mạnh** – VnExpress Kinh doanh · Fri, 18 Dec 2026
-  Mỗi thùng dầu thô tăng hơn 4% do Iran tấn công tàu dầu trong khu vực, trong khi cổ phiếu công nghệ giúp vực dậy Wall Street.
-  https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html
+- **[5] Nghịch lý ngành chip Mỹ: Nvidia gặp khó, Intel nhiều khả năng hưởng lợi chục tỉ USD ở Trung Quốc** – Tuổi Trẻ Thế giới · 12/22/2026 9:05:
+  Trong khi Nvidia gặp khó tại Trung Quốc vì các quy định kiểm soát xuất khẩu của Mỹ, Intel lại nhận cam kết mua hơn 2 triệu chip AI từ các tập đoàn công nghệ Trung Quốc, với giá trị lên tới 22 tỉ USD.
+  https://tuoitre.vn/nghich-ly-nganh-chip-my-nvidia-gap-kho-intel-nhieu-kha-nang-huong-loi-chuc-ti-usd-o-trung-quoc-100261222204723004.htm
 - **[5] Iran tuyên bố tấn công hệ thống phòng thủ tên lửa Patriot Mỹ** – Thanh Niên Thế giới · Tue, 22 Dec 26 1
-  Lực lượng vệ binh cách mạng Hồi giáo Iran (IRGC) tuyên bố tấn công hệ thống phòng thủ tên lửa Patriot của Mỹ tại Kuwait trong động thái được cho là nhằm đáp trả Mỹ.
+  Lực lượng Vệ binh cách mạng Hồi giáo Iran (IRGC) tuyên bố tấn công hệ thống phòng thủ tên lửa Patriot của Mỹ tại Kuwait trong động thái được cho là nhằm đáp trả Mỹ.
   https://thanhnien.vn/iran-tuyen-bo-tan-cong-he-thong-phong-thu-ten-lua-patriot-my-18526122211245749.htm
 - **[4] Nhóm nghị sĩ Mỹ kêu gọi bán 100 tiêm kích F-16 cho Ukraine** – VnExpress Thế giới · Tue, 22 Dec 2026
   Hơn 60 nghị sĩ Mỹ gửi thư kêu gọi bán ít nhất 100 tiêm kích F-16 cho Ukraine, đề nghị chính quyền ông Trump nhanh chóng thực hiện điều này.
@@ -33,18 +33,9 @@
 - **[4] Châu Âu lo Mỹ 'tiết lộ kế hoạch tác chiến của Ukraine cho Nga'** – VnExpress Thế giới · Mon, 21 Dec 2026
   Các nước châu Âu ngần ngại tiết lộ kế hoạch tác chiến của Ukraine cho Mỹ vì lo ngại thông tin có thể bị rò rỉ cho Nga, theo WSJ.
   https://vnexpress.net/chau-au-lo-my-tiet-lo-ke-hoach-tac-chien-cua-ukraine-cho-nga-5158246.html
-- **[4] Đuông dừa bị cấm nuôi vẫn rao bán công khai** – VnExpress Kinh doanh · Tue, 22 Dec 2026
-  Đuông dừa bị cấm nuôi nhưng vẫn được rao bán trên mạng, thậm chí có nơi mời gọi đầu tư sinh lời, đe dọa vùng nguyên liệu dừa phục vụ xuất khẩu.
-  https://vnexpress.net/duong-dua-bi-cam-nuoi-van-rao-ban-cong-khai-5158758.html
-- **[4] Xuất nhập khẩu 2026 ước đạt kỷ lục 1.255 tỷ USD** – VnExpress Kinh doanh · Mon, 21 Dec 2026
-  Kim ngạch xuất nhập khẩu năm nay ước đạt 1.255 tỷ USD, lần đầu vượt mốc 1.000 tỷ USD, song cán cân đảo chiều nhập siêu khoảng 7 tỷ USD.
-  https://vnexpress.net/xuat-nhap-khau-2026-uoc-dat-ky-luc-1-255-ty-usd-5158492.html
-- **[4] Thượng viện Mỹ thông qua dự luật kiểm soát xuất khẩu chip AI** – VnExpress Kinh doanh · Mon, 21 Dec 2026
-  Giới chức Mỹ đang gấp rút tìm cách siết xuất khẩu chip sau bê bối ngoại tình của CEO Nvidia Jensen Huang.
-  https://vnexpress.net/thuong-vien-my-thong-qua-du-luat-kiem-soat-xuat-khau-chip-ai-5158298.html
-- **[4] Hơn 10 tỷ USD tiền số bị hack trong năm nay** – VnExpress Kinh doanh · Sun, 20 Dec 2026
-  Các vụ tấn công vào sàn giao dịch và ví cá nhân khiến thiệt hại tiền số lập kỷ lục, riêng vụ hack Binance chiếm khoảng 6,4 tỷ USD.
-  https://vnexpress.net/hon-10-ty-usd-tien-so-bi-hack-trong-nam-nay-5158078.html
+- **[4] Dự luật chip mới của Mỹ: Vì sao cả Trung Quốc và châu Âu đều lên tiếng chỉ trích?** – Tuổi Trẻ Thế giới · 12/22/2026 8:08:
+  Gói dự luật kiểm soát xuất khẩu chip vừa được Quốc hội Mỹ thông qua với tỉ lệ áp đảo 331-0.
+  https://tuoitre.vn/du-luat-chip-moi-cua-my-vi-sao-ca-trung-quoc-va-chau-au-deu-len-tieng-chi-trich-100261222190958182.htm
 - **[4] Muốn xin nhập quốc tịch Mỹ phải khai tài khoản mạng xã hội trên 27 nền tảng** – Tuổi Trẻ Thế giới · 12/22/2026 12:05
   Từ ngày 19-1-2027, người xin nhập quốc tịch Mỹ sẽ phải kê khai các tài khoản mạng xã hội đã sử dụng cùng nhiều thông tin cá nhân khác.
   https://tuoitre.vn/muon-xin-nhap-quoc-tich-my-phai-khai-tai-khoan-mang-xa-hoi-tren-27-nen-tang-100261222111401163.htm
@@ -60,9 +51,6 @@
 - **[4] Quốc hội Mỹ trước nguy cơ phá vỡ tiền lệ 65 năm vì bất đồng về Iran** – Tuổi Trẻ Thế giới · 12/21/2026 3:08:
   Dự luật quốc phòng trị giá 1.150 tỉ USD đã không thể vượt qua rào cản tại Thượng viện.
   https://tuoitre.vn/quoc-hoi-my-truoc-nguy-co-pha-vo-tien-le-65-nam-vi-bat-dong-ve-iran-100261221105121546.htm
-- **[4] Phiên họp kéo dài suốt đêm: Thượng viện Mỹ 'cấm tuyệt đối' nghị sĩ 'ân ái' với nhân viên cơ quan** – Tuổi Trẻ Thế giới · 12/21/2026 7:16:
-  Thượng viện Mỹ cấm chuyện 'ân ái' giữa nghị sĩ và nhân viên, sau khi một số nghị sĩ tại Hạ viện Mỹ từ chức vì bê bối tình dục.
-  https://tuoitre.vn/phien-hop-keo-dai-suot-dem-thuong-vien-my-cam-tuyet-doi-nghi-si-an-ai-voi-nhan-vien-co-quan-100261221062943227.htm
 - **[4] Vinatex đạt lợi nhuận kỷ lục gần 2.000 tỉ đồng dù căng thẳng chính sách thuế quan** – Tuổi Trẻ Kinh doanh · 12/22/2026 12:28
   Ngày 22-12, Tập đoàn Dệt may Việt Nam (Vinatex) thông tin về hoạt động sản xuất kinh doanh và phong trào công nhân lao động năm 2026, định hướng năm 2027.
   https://tuoitre.vn/vinatex-dat-loi-nhuan-ky-luc-gan-2000-ti-dong-du-cang-thang-chinh-sach-thue-quan-100261222102058222.htm
@@ -75,3 +63,15 @@
 - **[4] Tin tức quốc tế ngày 21.12: Iran thiếu nhiên liệu giữa mùa đông; SpaceX hoãn phóng Starship** – Thanh Niên Thế giới · Mon, 21 Dec 26 0
   Iran đã cho một số cơ quan và trường học tạm nghỉ nhằm tiết kiệm khí đốt là một trong những tin tức quốc tế nổi bật ngày 21.12.
   https://thanhnien.vn/tin-tuc-quoc-te-ngay-2112-iran-thieu-nhien-lieu-giua-mua-dong-spacex-hoan-phong-starship-185261221062654191.htm
+- **[4] Xăng dầu tăng giá bào mòn ngân sách đô thị Mỹ** – Thanh Niên Thế giới · Mon, 21 Dec 26 0
+  Sau khi Mỹ và Israel phát động chiến dịch quân sự tại Iran vào cuối tháng 2, nhiều thành phố Mỹ đang đối mặt những hậu quả đến từ giá xăng dầu tăng đột biến, khiến chi phí vận tải công vụ leo thang.
+  https://thanhnien.vn/xang-dau-tang-gia-bao-mon-ngan-sach-do-thi-my-185261220210753625.htm
+- **[4] Thượng viện Mỹ cấm nghị sĩ quan hệ tình dục với nhân viên** – Thanh Niên Thế giới · Sun, 20 Dec 26 2
+  Thượng viện Mỹ thông qua nghị quyết sửa đổi các quy định thường trực của cơ quan này, với sự đồng thuận tuyệt đối, trong đó cấm các mối quan hệ tình dục giữa các thượng nghị sĩ và nhân viên.
+  https://thanhnien.vn/thuong-vien-my-cam-nghi-si-quan-he-tinh-duc-voi-nhan-vien-18526122021305529.htm
+- **[4] Bão lớn đe dọa việc đi lại tại Mỹ trước thềm Giáng sinh** – Thanh Niên Thế giới · Sun, 20 Dec 26 0
+  Tuyết rơi, gió mạnh và giông bão nghiêm trọng có thể gây khó khăn cho hoạt động đi lại tại Mỹ sau khi một hệ thống bão lớn được dự báo sắp đổ bộ miền trung và miền đông nước Mỹ trước thềm Giáng sinh.
+  https://thanhnien.vn/bao-lon-de-doa-viec-di-lai-tai-my-truoc-them-giang-sinh-185261220073521514.htm
+- **[3] Đặc phái viên Mỹ ra tối hậu thư với châu Âu về Nga** – VnExpress Thế giới · Tue, 22 Dec 2026
+  Quan chức Mỹ cảnh báo nước này sẽ không cân nhắc bảo vệ Ukraine thời hậu chiến nếu châu Âu không đạt thỏa thuận với Nga.
+  https://vnexpress.net/dac-phai-vien-my-ra-toi-hau-thu-voi-chau-au-ve-nga-5158941.html
