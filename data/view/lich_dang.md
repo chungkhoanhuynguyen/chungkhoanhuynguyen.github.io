@@ -1,6 +1,8 @@
-# Lịch đăng kênh chính 2026-12-21
-THIẾU: 4 video dài mới (cần 5)
-- Giá Cà Phê Từ 87.000 Về 70.800: 10 Tấn Hụt Bao Nhiêu?
-- Giá xăng từ 25.734 còn 18.044 đồng: Ví mình bớt bao nhiêu?
-- Tỷ Giá Yên: 12/10/2020 Đổi 214 Đồng, Nay Còn 157?
-- Mức Phạt Vượt Đèn Đỏ 4-6 Triệu, Thu Nhập 9,2 Triệu/Tháng?
+# Lịch đăng kênh chính 2026-12-22
+ĐỦ: 6 video dài mới (cần 5)
+- Đô Lên 25.717, Baht Mất 7,3%: Tiền Việt Đang Mạnh Hay Yếu?
+- Rút BHXH 1 Lần: 840.200 Người, Năm Đóng Lấy 2 Tháng Lương?
+- Chuyển Đất Vườn Lên Thổ Cư: Nộp 30% Hay 100% Chênh Lệch?
+- Lạm Phát 2008: Lãi Có Nơi 19%, Giá Cả Tăng 26,8%?
+- Giá Vàng Nhẫn: Mua 155,2 Triệu, Một Năm Sau Bán Được 130,5?
+- Thuế Hàng Mỹ 0%, Hàng Việt 20% Thật Không? Nhà Mình Được Gì?
