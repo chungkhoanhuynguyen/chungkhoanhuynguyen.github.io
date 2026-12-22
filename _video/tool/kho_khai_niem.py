@@ -3,7 +3,7 @@ Chỉ hỏi Commons (Openverse giới hạn lượt, Flickr chặn máy GitHub).
 import os, re, sys, io, json, time, urllib.parse, urllib.request, urllib.error
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 import anh; from PIL import Image, ImageDraw, ImageFont
-I, N, SO = int(os.environ["SHARD"]), int(os.environ["N"]), 8
+I, N, SO = int(os.environ["SHARD"]), int(os.environ["N"]), 6
 K = [l.rstrip("\n").split("\t") for l in open("_video/khai_niem_anh.tsv", encoding="utf-8") if l.strip()]
 CHI = set((os.environ.get("CHI") or "").split()); K = [k for k in K if not CHI or k[0] in CHI]
 O = "/tmp/uv"; os.makedirs(O, exist_ok=True); J = {}; bat = time.time()
@@ -18,8 +18,13 @@ def tai(u):
     raise RuntimeError("429 mai")
 def tim(q):
     u = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "format": "json", "generator": "search", "gsrsearch": "filetype:bitmap " + q, "gsrnamespace": 6, "gsrlimit": 25, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1280})
-    try: P = json.loads(tai(u)).get("query", {}).get("pages", {})
-    except Exception as e: print("loi tim", q, e, flush=True); return []
+    P = {}
+    for lan in range(6):   # Commons bận thì trả 200 kèm {"error":...}, không phải 429 -> phải tự chờ rồi hỏi lại
+        try: D = json.loads(tai(u))
+        except Exception as e: print("loi tim", q, e, flush=True); time.sleep(10); continue
+        if "error" in D: print("ban", q, D["error"].get("code"), flush=True); time.sleep(8 * (lan + 1)); continue
+        P = D.get("query", {}).get("pages", {}); break
+    if not P: print("rong", q, flush=True)
     r = []
     for p in sorted(P.values(), key=lambda x: x.get("index", 99)):
         ii = (p.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata", {}); lic = md.get("LicenseShortName", {}).get("value", "")

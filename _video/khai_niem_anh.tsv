@@ -25,15 +25,15 @@ chiakhoa	house keys; key in door lock	key
 cuathoat	exit sign door; emergency exit	exit
 maytinhdem	computer desk night monitor; laptop dark	laptop|computer night|computer room|person computer|keyboard fast
 dienthoai	smartphone in hand; smartphone screen	smartphone|phone (dark|regret|anxious|night|trading|worried)|holding phone|looking phone|checking phone|apps|phone bank|phone message|free trial|stock loss phone
-dienthoaico	rotary telephone; vintage telephone	telephone|phone call|phone notes|angry person
+dienthoaico	rotary dial telephone	telephone|phone call|phone notes|angry person
 mayservers	server room data center	server room
 kinhtoanha	glass skyscraper facade; office tower glass	glass office|skyscraper|corporate|office tower
 quochoimy	United States Capitol building	capitol
-giayto	documents paper stack desk; paperwork pile	documents|report|paperwork|papers|paper checklist|contract|signing|legal
+giayto	pile of documents; paperwork office	documents|report|paperwork|papers|paper checklist|contract|signing|legal
 ketxe	traffic jam city evening	traffic
 maychu	vintage typewriter	typewriter|writer desk|secretary
-thitran	main street small town 1930s; small town Main Street	small town|illinois|main street|vermont
-mam	seedling soil; sapling growing	sapling|seedling
+thitran	Main Street 1930s photograph; small town street historic	small town|illinois|main street|vermont
+mam	seedling	sapling|seedling
 cayto	old tree roots; big oak tree	tree
 radio	vintage radio receiver; old radio	radio
 vuon	garden path flowers; vegetable garden	garden
@@ -49,14 +49,14 @@ ketsat	safe deposit boxes bank vault; bank vault door	safe deposit|bank vault|em
 donghotreo	pendulum clock; old wall clock	clock|timer|impatient
 nganhangco	old bank building; bank building columns	bank building|old bank|bank door|bank counter|bank street|negotiation|deposit insurance
 moc	coat hanger clothes; clothes rack	coat|robe|closet|shirts|scarlet|dressing gown|apron
-benhvien	hospital building; hospital corridor empty	hospital|doctor|blood pressure
+benhvien	hospital corridor; hospital exterior	hospital|doctor|blood pressure
 omaha	Omaha Nebraska old photograph; Omaha 1940s	omaha
 chainuocco	vintage soda bottles crate; old soda bottles	soda bottles|glass bottles
 nhangia	price tag market; price tags store	price tag|discount
 bantoi	dining table home; family dinner table food	dinner|family home|kitchen|family table|cooking
 sotay	notebook pen desk; open notebook	notebook|diary|handwriting|crossing off|writing
 candoi	balance scale; old weighing scale brass	balance scale
-heodat	piggy bank coins; broken piggy bank	piggy
+heodat	piggy bank	piggy
 bangkok	Bangkok skyline; Bangkok street 1990s	bangkok
 nhancuoi	wedding rings gold	gold ring
 dap	dam water spillway	dam water
@@ -69,11 +69,11 @@ bapbenh	seesaw playground	seesaw
 dayan	seat belt car	seat belt
 saigon	Ho Chi Minh City skyline; Saigon street motorbikes	ho chi minh|skyline
 hangtrong	empty market stall	empty market|empty purse
-phonghop	meeting room empty chairs table; boardroom	meeting|boardroom|interview|executives|boss|shareholder|team
+phonghop	conference room table; meeting room interior	meeting|boardroom|interview|executives|boss|shareholder|team
 bienphap	cliff railing; warning sign cliff	cliff
 bongbay	balloon pop; balloons	balloon
 phodem	empty street night lamp; street night rain	street night|night street|alone street|evening street
-quanan	Vietnamese street food stall; pho Hanoi	vietnamese restaurant|street food|noodle|pho 
+quanan	phở Hanoi bowl; Vietnamese street food vendor	vietnamese restaurant|street food|noodle|pho 
 kinhlup	magnifying glass paper; magnifying glass	detective|magnifying
 khohang	warehouse shelves boxes; warehouse interior	warehouse|storage
 phohang	street shops row; shopfronts old street	two shops|shop owner|simple shop|small store|owner sign|shop counter|small shop|brand sign|store path
@@ -101,7 +101,7 @@ baitay	playing cards poker table; poker chips	poker|cards
 thoitiet	storm clouds sky; clouds	cloud|weather|storm beach
 chovn	Vietnam market vegetables; Tet market Vietnam	vietnam market|tet market|people chatting market|market stall|people talking|orchid
 trung	eggs basket; eggs in basket	egg
-maytinhtay	calculator paper; calculator desk	calculator|loan paper|bills|receipt|calculating|budget|unpaid|expense|audit
+maytinhtay	pocket calculator; electronic calculator	calculator|loan paper|bills|receipt|calculating|budget|unpaid|expense|audit
 thu	old letters envelope stamps; envelope letter	letter|envelope|postcard|mail
 maytinh90	old computer CRT monitor; vintage personal computer	1990s|computer 19|old computer|vintage computer|computer mouse|mouse old|silicon|beanbag
 covua	chess board pieces	chess
@@ -133,7 +133,7 @@ bangvideo	video rental store; VHS tapes shelf	video (rental|shop)|dvd
 lego	Lego bricks pile	lego|child building
 congvien	Legoland; theme park colorful	theme park
 dochoi	toy motor gears; toy shop shelf	toy
-nguoiphunu	Hetty Green; Victorian dress black	victorian|calm woman
+nguoiphunu	Victorian dress painting; 19th century woman black dress painting	victorian|calm woman
 chaugiat	vintage laundry washboard tub	laundry|washing
 xengua	horse carriage 1900 mansion; Gilded Age mansion	carriage
 khungtranh	picture frame wall antique	portrait frame|elderly businessman|old man
@@ -145,11 +145,11 @@ giankhoan	Norway oil platform North Sea	oil platform|oil well
 bienbac	North Sea storm ship; ship storm waves	winter storm|storm ship
 oslo	Oslo Stortinget; Parliament of Norway	oslo|parliament|politicians|government
 fjord	Norwegian fjord	fjord
-truyen	comic books shop; comic book collection	comic
+truyen	comic books	comic
 luckin	Luckin Coffee store; coffee shop China	china
 hotdog	hot dog soda; hot dog stand	hot dog|sausage
 gianhang	Costco warehouse store; shopping cart	shopping cart
-sankhau	stage spotlight microphone; empty stage	stage|speaker
+sankhau	theatre stage empty; auditorium stage	stage|speaker
 nhathuoc	pharmacy shelves; old pharmacy bottles	pharmacy|medicine|drugstore
 mayin	laser printer office; photocopier machine	printer|photocopier
 baotang	computer museum exhibit; aircraft museum hall	museum
@@ -185,7 +185,7 @@ hamdoi	Royal Navy ships 1955; warships old photograph	navy
 kimcuong	diamond ring; engagement ring	diamond ring|ring shop|ring resale|engagement
 mokimcuong	Kimberley diamond mine Big Hole	diamond mine
 bienquangcao	billboard city; neon billboards night	billboard
-binhnuoc	broken cup; ceramic cup	broken cup
+binhnuoc	broken ceramic	broken cup
 lixi	red envelopes Lunar New Year; Tet red envelope	red envelope
 khoanlai	stairs steps; long road horizon	steps
 hocbong	basketball hoop; sports stadium	sport|athlete
@@ -229,7 +229,7 @@ than	coal mine England 19th century	coal mine
 mayhoinuoc	Watt steam engine; steam locomotive	steam engine|steam locomotive
 bangladesh	Bangladesh village; rural Bangladesh market	bangladesh village|women sari
 ghetre	bamboo weaving; bamboo stool	bamboo stool
-lua	silk fabric; Chinese silk textile	silk fabric
+tolua	silk fabric; Chinese silk textile	silk fabric
 tam	silkworm cocoons; Bombyx mori larvae	silkworm
 gaytre	bamboo stalks; bamboo forest	bamboo stick
 caydau	mulberry tree; mulberry fruit	mulberry
