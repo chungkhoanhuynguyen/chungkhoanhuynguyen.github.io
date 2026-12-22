@@ -9,7 +9,7 @@ for n in range(1,40):
     except FileNotFoundError: continue
     for k in re.split(r'(?m)^=',t)[1:]:
         L=[x for x in k.strip().split('\n') if x.strip()]; KHOI[L[0].split('|')[1]]=L[1:]
-RIENG="Mỹ|Xerox|Apple|Luckin|Costco|Theranos|Starbucks|Alto|Trung Quốc|Wall Street Journal|Charles|Ponzi|Blockbuster|Netflix|Lego|Legoland|Hetty|Green|New York|SoftBank|WeWork|Marvel|Disney|Na Uy|eBay|Ty|Warner|Fed|NBIM|Boston|Châu Âu|Las Vegas".split('|')
+RIENG="Mỹ|Xerox|Apple|Luckin|Costco|Theranos|Starbucks|Alto|Trung Quốc|Wall Street Journal|Charles|Ponzi|Blockbuster|Netflix|Lego|Legoland|Hetty|Green|New York|SoftBank|WeWork|Marvel|Disney|Na Uy|eBay|Ty Warner|Fed|NBIM|Boston|Châu Âu|Las Vegas|Yap|Palau|Hà Nội|Amsterdam|Pieter Harmensz|Diderot|Pháp|McDonald's|Concorde|Florida|Monte Carlo|Toyota|IKEA|Tứ Xuyên|Nhật|Anh".split('|')
 def thuong(s):
     if s.isupper() or sum(c.isupper() for c in s)>len(s)*.45:
         s=s[:1]+s[1:].lower()
@@ -33,7 +33,7 @@ def bai(b):
             continue
         c=x.split('|'); loi=c[-1]
         if c[0]=='E': continue
-        if c[0]=='G': p(loi); B.append(["table",[[thuong(c[1]),"Con số"]]+[[thuong(a),"<b>%s</b>"%thuong(n)] for a,n in (y.split('=') for y in c[4].split(';'))]])
+        if c[0]=='G': p(loi); B.append(["table",[[thuong(c[1]),"Con số" if sum(any(z.isdigit() for z in y.split('=')[1]) for y in c[4].split(';'))*2>=len(c[4].split(';')) else "Chi tiết"]]+[[thuong(a),"<b>%s</b>"%thuong(n)] for a,n in (y.split('=') for y in c[4].split(';'))]])
         elif c[0]=='B': p(loi); B.append(["table",[[c[1].split('·')[0].strip(),"Con số"]]+[[y.rsplit('/',3)[0],"<b>%s</b>"%thuong(y.rsplit('/',3)[3])] for y in c[2].split(';')]])
         elif c[0]=='C':
             p(loi); B.append(["table",[["Bên nào","Chuyện gì xảy ra"]]+[["<b>%s</b>"%thuong(y.split('/')[0]),"<br>".join(y.split('/')[1:])] for y in c[1].split(';')]])
@@ -44,7 +44,8 @@ def bai(b):
     B.append(["html",'<div class="thu">'+''.join(f'<details><summary>{i+1}. {q}</summary><p>{a}</p></details>' for i,(q,a) in enumerate(b['thu']))+'</div>'])
     B.append(["html",'<div class="src"><b>Nguồn, bấm để tự kiểm:</b> '+' · '.join(f'<a href="{u}" target="_blank" rel="noopener nofollow">{n}</a>' for n,u in b['link'])+'. Phép tính có chữ "ví dụ" là em tự tính để dễ hình dung.</div>'])
     # không quá 3 đoạn liền: đoạn thứ 4 tách bằng câu in đậm ngắn đầu đoạn
-    return dict(slug=b['slug'],kw=b['kw'],grp=b['grp'],date=b.get('date','2026-12-23'),title=b['title'],desc=b['desc'],faq=b['faq'],rel=b['rel'],body=B)
+    them={'mo':b['mo']} if b.get('mo') else {}
+    return dict(slug=b['slug'],kw=b['kw'],grp=b['grp'],date=b.get('mo') or b.get('date','2026-12-23'),**them,title=b['title'],desc=b['desc'],faq=b['faq'],rel=b['rel'],body=B)
 if __name__=='__main__':
     p=R+'/_f0/bai.json'; a=json.load(open(p,encoding='utf-8')); S={x['slug'] for x in a}
     for b in BAI:
