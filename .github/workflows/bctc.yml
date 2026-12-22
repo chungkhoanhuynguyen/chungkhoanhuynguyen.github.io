@@ -17,6 +17,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python bctc.py
+      - run: pip install -q openpyxl && python bang_tinh.py
       - run: python hoc.py
       - run: python ma.py
       - run: python tim.py
@@ -25,6 +26,6 @@ jobs:
       - run: |
           git config user.name "hn-bot"
           git config user.email "hn-bot@users.noreply.github.com"
-          git add -A data/bctc hoc f0 chu-de phep-thu-no.html ma sitemap.xml sitemap-f0.xml sitemap-ma.xml sitemap-hoc.xml sitemap-trang.xml mo-tai-khoan-chung-khoan.html dinh-gia-co-phieu.html tu-van-dau-tu-chung-khoan.html the-gioi-hang-hoa.html ket-qua-kinh-doanh-quy.html tim.json
+          git add -A data/bctc tai hoc f0 chu-de phep-thu-no.html ma sitemap.xml sitemap-f0.xml sitemap-ma.xml sitemap-hoc.xml sitemap-trang.xml mo-tai-khoan-chung-khoan.html dinh-gia-co-phieu.html tu-van-dau-tu-chung-khoan.html the-gioi-hang-hoa.html ket-qua-kinh-doanh-quy.html tim.json
           git diff --cached --quiet || git commit -m "BCTC day du $(date -u +%F)"
           for i in 1 2 3 4 5; do git pull --rebase --autostash -X theirs -q && git push && break; git rebase --abort 2>/dev/null; sleep 10; done
