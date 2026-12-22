@@ -9,6 +9,10 @@ def _wp(h):  # E5: dùng ảnh .webp (nhẹ ~45%) khi đã có tệp cạnh .jpg
     return _rw.sub(r'(<img\b[^>]*?\bsrc=")(/img/[^"]+?)\.jpg"', lambda m: m.group(1) + m.group(2) + ('.webp"' if os.path.exists(os.path.join(ROOT, m.group(2)[1:] + '.webp')) else '.jpg"'), h)
 V = json.load(open(os.path.join(ROOT, "_hoc/videos.json"), encoding="utf-8"))
 now = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(hours=7)
+def _mo(L):  # QL1 23/12: hẹn ngày mở bài viết sẵn – trường "mo": "YYYY-MM-DD" (giờ VN), chưa tới ngày thì chưa sinh trang
+    import datetime as _d
+    n = (_d.datetime.now(_d.timezone.utc) + _d.timedelta(hours=7)).strftime("%Y-%m-%d")
+    return [x for x in L if x.get("mo", "") <= n]
 def live(v):
     # chỉ xuất bản khi đã có id YouTube và đã tới ngày ra mắt (video từ hàng chờ có id rỗng)
     return bool(v.get("id")) and bool(v.get("d")) and now >= datetime.datetime.fromisoformat(v["d"] + "T20:00:00")
@@ -201,7 +205,7 @@ p = [head("Thư viện bài học chứng khoán cho người mới | Chứng Kh
           url, B + "/img/og.png", ld), "<main>",
      '<div class="bc"><a href="/">Trang chủ</a> › Thư viện bài học</div><h1>Thư viện bài học chứng khoán</h1>',
      '<p class="meta">Kiến thức chứng khoán cho người mới bắt đầu, kể bằng câu chuyện và số liệu có nguồn. Mỗi tối 20:00 có một bài mới.</p>']
-_TS = [x for x in json.load(open(os.path.join(ROOT, "_f0/bai.json"), encoding="utf-8")) if x.get("grp") == 7]
+_TS = [x for x in _mo(json.load(open(os.path.join(ROOT, "_f0/bai.json"), encoding="utf-8"))) if x.get("grp") == 7]
 if _TS:
     p.append('<section class="toc" style="margin:18px 0"><b>Chuyên đề có ảnh minh họa: Tích sản &amp; quản trị vốn</b><p class="meta" style="margin:4px 0 6px">Kiến thức quan trọng nhất để sống sót lâu dài trên thị trường.</p><ol>' + "".join(f'<li><a href="/f0/{x["slug"]}.html">{e(x["title"])}</a></li>' for x in _TS) + '</ol></section>')
 _SO = ["Lệnh thật & bài học", "Vĩ mô nóng"] + [NAME[x] for x in SER]
@@ -219,7 +223,7 @@ for f in os.listdir(os.path.join(ROOT, "hoc")):
 
 
 # ---- Cẩm nang F0 (/f0/): bài viết chuẩn SEO cho người mới, nội dung trong _f0/bai.json ----
-F = json.load(open(os.path.join(ROOT, "_f0/bai.json"), encoding="utf-8"))
+F = _mo(json.load(open(os.path.join(ROOT, "_f0/bai.json"), encoding="utf-8")))
 GN = {1: "Bắt đầu", 2: "Giao dịch", 3: "Phân tích cơ bản", 4: "Phân tích kỹ thuật", 5: "Quản trị rủi ro & tâm lý", 6: "Sản phẩm khác", 7: "Tích sản & quản trị vốn", 8: "Vĩ mô & ngành"}
 GD = {1: "Chứng khoán là gì, mở tài khoản, nạp tiền", 2: "Đọc bảng giá, đặt lệnh, phí và thời gian tiền về", 3: "Đọc báo cáo tài chính, định giá, chọn cổ phiếu", 4: "Xu hướng, đường MA, RSI, dòng tiền", 5: "Cắt lỗ, margin, phân bổ vốn, kiểm soát cảm xúc", 6: "ETF, chứng chỉ quỹ, phái sinh, trái phiếu, IPO", 7: "Tích sản từ A đến Z, rủi ro, quản trị vốn: kiến thức quan trọng nhất", 8: "Giá dầu, lãi suất, tỷ giá, chính sách tác động tới cổ phiếu"}
 F = sorted(F, key=lambda x: x.get("grp", 1))
