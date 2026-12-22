@@ -71,7 +71,7 @@ jobs:
           path: _video/out/cache3d
           key: canh3d-${{ matrix.key }}-${{ github.run_id }}
           restore-keys: canh3d-${{ matrix.key }}-
-      - run: for i in 1 2 3; do (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null) && break; sleep 20; done
+      - run: for i in 1 2 3 4 5; do (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null) && break; sleep 20; done; command -v ffmpeg
       - run: pip install -q vieneu "tokenizers<1" "onnxruntime==1.22.1" numpy pillow opencv-python-headless
       - run: python -c "import tokenizers as t; assert hasattr(t.Tokenizer,'encode'), t.__version__; print('tokenizers', t.__version__)"
       - run: python _video/render.py "${{ needs.plan.outputs.batch }}" "${{ matrix.key }}" --chi-3d "/tmp/giong/${{ matrix.key }}"
@@ -107,7 +107,7 @@ jobs:
           path: _video/anim3d/node_modules
           key: anim3d-nm-${{ hashFiles('_video/anim3d/package.json') }}
       - if: steps.c.outputs.n != '0'
-        run: for i in 1 2 3; do (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null) && break; sleep 20; done
+        run: for i in 1 2 3 4 5; do (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null) && break; sleep 20; done; command -v ffmpeg
       - if: steps.c.outputs.n != '0'
         working-directory: _video/anim3d
         run: npm i --no-audit --no-fund -s
@@ -139,7 +139,7 @@ jobs:
             ~/.cache/huggingface
             ~/.cache/pip
           key: vieneu-v2
-      - run: for i in 1 2 3; do (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null) && break; sleep 20; done
+      - run: for i in 1 2 3 4 5; do (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null) && break; sleep 20; done; command -v ffmpeg
       - run: pip install -q vieneu "tokenizers<1" "onnxruntime==1.22.1" numpy pillow opencv-python-headless
       - run: python -c "import tokenizers as t; assert hasattr(t.Tokenizer,'encode'), t.__version__; print('tokenizers', t.__version__)"
       # ---- chỉ khi lô có cảnh 'k': '3d': cài xưởng anim3d (Remotion) + kho đoạn 3D đã dựng (theo mã băm) ----
