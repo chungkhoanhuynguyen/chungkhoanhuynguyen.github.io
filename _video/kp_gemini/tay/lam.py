@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """QL1 viết tay video dài kênh phụ: python3 lam.py <file.txt> <yyyymmdd> [ghi]"""
+import os; os.environ["BO_KIN"]="1"
 import sys,os,re,json,glob,datetime as dt
 R='/home/claude/full/r'; os.chdir(R)
 s=open('_video/kp_gemini/kp_hoc.py',encoding='utf-8').read(); g={}

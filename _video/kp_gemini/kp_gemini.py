@@ -22,7 +22,7 @@ today = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) + dt.timedelta(hou
 _xa = [str(v.get("ngay", ""))[:10] for f in glob.glob(f"{Q}/*_kpg/meta.json")+glob.glob(f"{Q}/*_tay/meta.json") for v in json.load(open(f)).values() if isinstance(v, dict)]
 _xa = max([x for x in _xa if re.match(r"\d{4}-\d\d-\d\d", x)] or [str(ngay_dang - dt.timedelta(days=1))])
 ngay_dang = max(ngay_dang, dt.date.fromisoformat(_xa) + dt.timedelta(days=1))
-if ngay_dang > (today + dt.timedelta(days=31)).date(): print("lich kenh phu da kin 31 ngay"); raise SystemExit(0)
+if not os.environ.get("BO_KIN") and ngay_dang > (today + dt.timedelta(days=31)).date(): print("lich kenh phu da kin 31 ngay"); raise SystemExit(0)
 da = json.load(open(DD)) if os.path.exists(DD) else []
 
 def load_S(p):
