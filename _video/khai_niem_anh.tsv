@@ -11,7 +11,7 @@ bienlang	calm sea sailboat; sea horizon sunset	calm sea|ocean horizon|beach calm
 hoang_hon	sunrise road landscape; sunrise field	sunrise|landing sunset
 ho	lake morning mist; calm lake	calm lake|foggy lake
 ghedai	park bench empty; empty bench garden	bench|waiting bench|old friends|holding hands
-tulip	Semper Augustus tulip; broken tulip painting	semper|red white tulip
+tulip	broken tulip flower; still life tulips painting 17th century	semper|red white tulip
 ruongtulip	tulip field Netherlands	tulip
 halan	Haarlem old town; Leiden canal	haarlem|leiden|auction hall|empty tavern
 amsterdam	Amsterdam canal houses	amsterdam
@@ -23,7 +23,7 @@ lycafe	coffee cup table; cup of coffee	coffee|mug
 gamestop	GameStop store	gamestop|video game
 chiakhoa	house keys; key in door lock	key
 cuathoat	exit sign door; emergency exit	exit
-maytinhdem	computer desk night monitor; laptop dark	laptop|computer night|computer room|person computer|keyboard fast
+maytinhdem	laptop desk; computer keyboard night	laptop|computer night|computer room|person computer|keyboard fast
 dienthoai	smartphone in hand; smartphone screen	smartphone|phone (dark|regret|anxious|night|trading|worried)|holding phone|looking phone|checking phone|apps|phone bank|phone message|free trial|stock loss phone
 dienthoaico	rotary dial telephone	telephone|phone call|phone notes|angry person
 mayservers	server room data center	server room
@@ -39,7 +39,7 @@ radio	vintage radio receiver; old radio	radio
 vuon	garden path flowers; vegetable garden	garden
 xuongbo	abandoned factory interior	abandoned factory|factory closed|old factory
 chungkhoanvn	Ho Chi Minh City Stock Exchange; Hanoi Stock Exchange	vietnam stock|hanoi stock
-bangdien	stock market board display; stock ticker screen	stock (market|exchange)|stock screen|stock fund|stock chart|chart|line graph
+bangdien	stock exchange electronic board; financial chart screen	stock (market|exchange)|stock screen|stock fund|stock chart|chart|line graph
 truonghoc	empty classroom desks; lecture hall	classroom|lecture|university campus|princeton|columbia uni
 bangphan	blackboard mathematics; chalkboard equations	chalkboard|blackboard
 nhanho	small cottage; wooden cottage countryside	cottage|modest home|new house|old house
@@ -51,7 +51,7 @@ nganhangco	old bank building; bank building columns	bank building|old bank|bank 
 moc	coat hanger clothes; clothes rack	coat|robe|closet|shirts|scarlet|dressing gown|apron
 benhvien	hospital corridor; hospital exterior	hospital|doctor|blood pressure
 omaha	Omaha Nebraska old photograph; Omaha 1940s	omaha
-chainuocco	vintage soda bottles crate; old soda bottles	soda bottles|glass bottles
+chainuocco	old glass bottles; soda bottle crate	soda bottles|glass bottles
 nhangia	price tag market; price tags store	price tag|discount
 bantoi	dining table home; family dinner table food	dinner|family home|kitchen|family table|cooking
 sotay	notebook pen desk; open notebook	notebook|diary|handwriting|crossing off|writing
@@ -67,7 +67,7 @@ seoul	Seoul street 1990s; Seoul Namdaemun market	seoul
 hanoixua	Hanoi street 1990s; Hanoi old quarter street	hanoi 199|vietnam 1990|government building hanoi
 bapbenh	seesaw playground	seesaw
 dayan	seat belt car	seat belt
-saigon	Ho Chi Minh City skyline; Saigon street motorbikes	ho chi minh|skyline
+saigon	Ho Chi Minh City skyline	ho chi minh|skyline
 hangtrong	empty market stall	empty market|empty purse
 phonghop	conference room table; meeting room interior	meeting|boardroom|interview|executives|boss|shareholder|team
 bienphap	cliff railing; warning sign cliff	cliff
@@ -75,7 +75,7 @@ bongbay	balloon pop; balloons	balloon
 phodem	empty street night lamp; street night rain	street night|night street|alone street|evening street
 quanan	phở Hanoi bowl; Vietnamese street food vendor	vietnamese restaurant|street food|noodle|pho 
 kinhlup	magnifying glass paper; magnifying glass	detective|magnifying
-khohang	warehouse shelves boxes; warehouse interior	warehouse|storage
+khohang	warehouse shelving pallets; distribution center interior	warehouse|storage
 phohang	street shops row; shopfronts old street	two shops|shop owner|simple shop|small store|owner sign|shop counter|small shop|brand sign|store path
 cancau	construction site crane; tower crane	construction site|factory expansion|new housing
 vitien	leather wallet money; wallet	wallet|cash|money table|purse
@@ -107,7 +107,7 @@ maytinh90	old computer CRT monitor; vintage personal computer	1990s|computer 19|
 covua	chess board pieces	chess
 bangmong	thin ice lake; frozen lake cracks	thin ice
 tietkiem	Vietnamese dong banknotes; coins stack savings	savings|jar|dong|coins child|salary|bonus|coins small|money
-damtan	melting ice cube; ice cubes glass	ice cube|melting|iced drink
+damtan	ice cubes; glass with ice cubes	ice cube|melting|iced drink
 taulu	roller coaster	roller coaster
 lich	wall calendar; calendar page	calendar
 nui	mountain trail steep; mountain path	mountain
@@ -123,7 +123,7 @@ guong	mirror reflection; theatre mask	mirror|mask
 phongphim	film editing table; movie camera film reel	film|movie|cinema
 cockpit	aircraft cockpit instruments	cockpit|fighter pilot|pilot
 matmua	theatre masks faces; emoticons drawing	emotions
-denban	desk lamp night; desk lamp	lamp|candle
+denban	desk lamp; candle desk night	lamp|candle
 datban	land for sale sign; house for sale sign	for sale sign|land plot|for lease|house for sale|italy country
 mayphacafe	espresso machine	coffee machine
 ngaba	fork in the road path; forest path fork	different paths|road long
@@ -131,7 +131,7 @@ veso	lottery tickets	lottery
 canhsat1920	mounted police street 1920s; police officer 1930s	police
 bangvideo	video rental store; VHS tapes shelf	video (rental|shop)|dvd
 lego	Lego bricks pile	lego|child building
-congvien	Legoland; theme park colorful	theme park
+congvien	amusement park rides; Legoland	theme park
 dochoi	toy motor gears; toy shop shelf	toy
 nguoiphunu	Victorian dress painting; 19th century woman black dress painting	victorian|calm woman
 chaugiat	vintage laundry washboard tub	laundry|washing
@@ -163,7 +163,7 @@ cong	brick sewer tunnel	sewer
 chuot	brown rat	rat |plague
 tauvoc	Dutch East India Company ship painting; sailing ship painting 17th century	dutch ship|17th|ship trader|sailing ship|merchant
 giavi	cloves nutmeg pepper spices	spices|pepper
-sanhang	antique armchair room; living room furniture vintage	living room|chair|furniture|painting kids
+sanhang	vintage living room; antique armchair	living room|chair|furniture|painting kids
 xetot	luxury car dealership; sports car showroom	luxury car|big house
 roulette	roulette wheel	roulette
 casino	casino interior; slot machines casino	casino
