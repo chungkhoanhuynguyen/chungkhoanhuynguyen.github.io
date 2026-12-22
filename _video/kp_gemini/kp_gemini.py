@@ -69,22 +69,53 @@ def gemini(prompt):
         time.sleep(30 * (lan + 1))
     return None
 
+# QL1 22/12 (anh Huy: "kênh phụ short có view rồi thì làm thêm video dài như kênh chính"):
+# chỉ làm video dài cho kênh có Short THẮNG (≥300 view, đăng trong 21 ngày), kênh nhiều view làm trước, đề chọn theo chữ trong các Short thắng.
+BO_CHU = set("shorts short của cho và là một không được những bạn mình người thì mà với các này khi đến năm ngày tháng triệu nghìn còn vẫn bao nhiêu từ ra vì sao có hơn".split())
+def _chu(t): return {w for w in re.findall(r"[^\W\d_]{2,}", (t or "").lower()) if w not in BO_CHU}
+def kenh_thang(hist="data/view/hist.json", nguong=300, ngay=21, toi_da=4):
+    try: H = json.load(open(hist))
+    except Exception as e: print("khong doc duoc hist", e); return None
+    moc = str((today - dt.timedelta(days=ngay)).date()); kq = {}
+    for x in H.values():
+        m = re.match(r"@(\d)", x.get("k", ""))
+        if not m or x.get("l") == "dai" or x.get("first", "") < moc: continue
+        v = max(x.get("v", {}).values() or [0])
+        if v >= nguong: kq.setdefault(m[1], []).append((v, x.get("t", "")))
+    return dict(sorted(kq.items(), key=lambda a: -sum(v for v, _ in a[1]))[:toi_da])
+THANG = kenh_thang()
+if THANG is not None:
+    print("kenh co Short thang", {k: [v for v, _ in sorted(x, reverse=True)[:3]] for k, x in THANG.items()})
+    if not THANG: print("khong kenh nao co Short >=300 view, khong lam video dai"); raise SystemExit(0)
+    KENH = sorted([k for k in KENH if k[0][-1] in THANG], key=lambda k: list(THANG).index(k[0][-1]))
+
+def diem(h, tieu_de):  # số chữ chung với Short thắng, nhân trọng số view
+    c = _chu(tieu_de); return sum(v * len(c & _chu(t)) for v, t in (THANG or {}).get(h[-1], []))
+
 so = lambda t: set(re.findall(r"\d+(?:[.,]\d+)*", t or ""))
 out, meta, px, dung = {}, {}, {}, []
 for i, (h, ten, ngach, tk) in enumerate(KENH):
     ung = [n for n in nguon if n[0] not in dung and re.search(tk, n[2].get("title", ""), re.I)] or [n for n in nguon if n[0] not in dung]
     if not ung: break
+    ung.sort(key=lambda n: -diem(h, n[2].get("title", "")))
     k0, sc, m0, d0 = ung[0]
     ds = [{"i": j, "chuong": s.get("ch", ""), "loi": s.get("say", "")} for j, s in enumerate(sc)]
     p = (f"Bạn viết lời đọc video YouTube tiếng Việt cho kênh \"{ten}\" (ngách: {ngach}). Dưới đây là kịch bản đã kiểm chứng của kênh chính "
          f"\"{m0.get('title','')}\". Viết LẠI lời đọc TỪNG CẢNH (cùng số cảnh, cùng thứ tự, độ dài mỗi cảnh tương đương) theo góc nhìn của ngách, "
          "xưng 'mình' gọi 'bạn', giọng kể tự nhiên, câu mới hoàn toàn (không chép nguyên câu). BẮT BUỘC: giữ đúng mọi con số, ngày, tên như bản gốc, "
          "số vẫn VIẾT BẰNG CHỮ như bản gốc; KHÔNG thêm số hay sự kiện mới; không hô mua bán, không dự báo giá, không khuyến nghị, không dùng các từ "
-         "'môi giới', 'MBS', 'hư cấu'; cảnh cuối kết bằng một câu hỏi mở và mời xem video đầy đủ trên kênh chính Chứng Khoán Huy Nguyễn. "
-         "Trả JSON: {\"title\": tiêu đề ≤70 ký tự, câu tiếng Việt tự nhiên, MỞ ĐẦU bằng cụm từ người ta hay tìm (vd 'Giá vàng', 'Lãi suất tiết kiệm', 'Giá đất'), số viết bằng CHỮ SỐ và chỉ dùng số có trong tiêu đề gốc, "
+         "'môi giới', 'MBS', 'hư cấu'; CẢNH 1 PHẢI mở bằng một câu hỏi thẳng về túi tiền của bạn, có dấu "?"; cảnh cuối kết bằng một câu hỏi mở và mời xem video đầy đủ trên kênh chính Chứng Khoán Huy Nguyễn. "
+         "Trả JSON: {\"title\": tiêu đề ≤58 ký tự, câu tiếng Việt tự nhiên, MỞ ĐẦU bằng cụm từ người ta hay tìm (vd 'Giá vàng', 'Lãi suất tiết kiệm', 'Giá đất'), số viết bằng CHỮ SỐ và chỉ dùng số có trong tiêu đề gốc, "
          "\"chuong\": [tên chương mỗi cảnh], \"loi\": [lời đọc mỗi cảnh], \"tags\": [6 thẻ], \"mo_ta2\": 2 câu tóm tắt có từ khoá}.\n"
          + json.dumps(ds, ensure_ascii=False))
-    r = gemini(p); import time; time.sleep(20)
+    import time
+    for lan in range(3):  # QC đang chặn tiêu đề >60 và mở bài không có câu hỏi: viết lại ngay, không để dựng xong mới hỏng
+        r = gemini(p); time.sleep(20)
+        if not isinstance(r, dict): r = None; continue
+        loi = [x for x, b in (("tiêu đề dài quá 60 ký tự", len(r.get("title", "")) > 60), ("2 cảnh đầu chưa có câu hỏi", "?" not in " ".join(map(str, r.get("loi", [])[:2])))) if b]
+        if not loi: break
+        print("viet lai", h, loi); p += "\nLần trước sai: " + "; ".join(loi) + ". Sửa đúng."
+        r = None
     if not r or len(r.get("loi", [])) != len(sc): print("bo kenh", h, "gemini sai"); continue
     txt = " ".join(r["loi"]) + r.get("title", "")
     la = so(r.get("title", "")) - so(m0.get("title", "") + " " + m0.get("mo_ta", "") + " " + json.dumps(sc, ensure_ascii=False))
