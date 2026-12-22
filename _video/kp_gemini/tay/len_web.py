@@ -9,7 +9,7 @@ for n in range(1,40):
     except FileNotFoundError: continue
     for k in re.split(r'(?m)^=',t)[1:]:
         L=[x for x in k.strip().split('\n') if x.strip()]; KHOI[L[0].split('|')[1]]=L[1:]
-RIENG="Mỹ|Xerox|Apple|Luckin|Costco|Theranos|Starbucks|Alto|Trung Quốc|Wall Street Journal|Charles|Ponzi|Blockbuster|Netflix|Lego|Legoland|Hetty|Green|New York|SoftBank|WeWork|Marvel|Disney|Na Uy|eBay|Ty Warner|Fed|NBIM|Boston|Châu Âu|Las Vegas|Yap|Palau|Hà Nội|Amsterdam|Pieter Harmensz|Diderot|Pháp|McDonald's|Concorde|Florida|Monte Carlo|Toyota|IKEA|Tứ Xuyên|Nhật|Anh".split('|')
+RIENG="Mỹ|Xerox|Apple|Luckin|Costco|Theranos|Starbucks|Alto|Trung Quốc|Wall Street Journal|Charles|Ponzi|Blockbuster|Netflix|Lego|Legoland|Hetty|Green|New York|SoftBank|WeWork|Marvel|Disney|Na Uy|eBay|Ty Warner|Fed|NBIM|Boston|Châu Âu|Las Vegas|Yap|Palau|Hà Nội|Amsterdam|Pieter Harmensz|Diderot|Pháp|McDonald's|Concorde|Florida|Monte Carlo|Toyota|IKEA|Tứ Xuyên|Nhật|Northern Rock|Nam Phi|Anh".split('|')
 def thuong(s):
     if s.isupper() or sum(c.isupper() for c in s)>len(s)*.45:
         s=s[:1]+s[1:].lower()
