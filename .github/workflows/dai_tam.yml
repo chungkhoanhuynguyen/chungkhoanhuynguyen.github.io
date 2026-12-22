@@ -1,0 +1,30 @@
+name: Gom video dai len nhanh tam (dai-tam)
+# QL1 22/12: tải <KEY>.mp4 + bìa từ Release, GIỮ NGUYÊN chất lượng, cắt khối 12 MB, đẩy ĐÈ nhánh dai-tam (orphan) để Studio tải thẳng.
+on:
+  workflow_dispatch:
+    inputs:
+      ds: {description: "các cặp lô:KEY cách nhau dấu cách", required: true}
+permissions:
+  contents: write
+jobs:
+  gom:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - env: {GH_TOKEN: "${{ github.token }}", DS: "${{ inputs.ds }}"}
+        run: |
+          mkdir -p /tmp/g /tmp/o; echo '{}' > /tmp/m.json
+          for x in $DS; do L=${x%%:*}; K=${x##*:}
+            gh release download "video-$L" -p "$K.mp4" -p "${K}_bia.png" -D /tmp/g --clobber
+            split -b 12000000 -d -a 2 /tmp/g/$K.mp4 /tmp/o/${K}_p; cp /tmp/g/${K}_bia.png /tmp/o/
+            L=$L K=$K python3 - <<'PY'
+          import json, os
+          L, K = os.environ["L"], os.environ["K"]; j = json.load(open("/tmp/m.json")); m = json.load(open(f"_video/queue/{L}/meta.json"))[K]
+          j[K] = dict(t=m["title"], d=m["mo_ta"], g=m.get("tags", []), size=os.path.getsize(f"/tmp/g/{K}.mp4"), n=len([f for f in os.listdir("/tmp/o") if f.startswith(K + "_p")]))
+          json.dump(j, open("/tmp/m.json", "w"), ensure_ascii=False)
+          PY
+          done
+          cd /tmp/o; cp /tmp/m.json ds.json; git init -q -b dai-tam; git config user.name hn-bot; git config user.email hn-bot@users.noreply.github.com; git config http.postBuffer 500000000
+          for K in $(python3 -c "import json;print(*json.load(open('ds.json')))"); do git add ds.json ${K}_*; git commit -qm "tam $K"; done
+          git push -fq "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" dai-tam
