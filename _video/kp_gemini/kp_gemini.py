@@ -33,7 +33,7 @@ try: LEN = {x.get("t", "").strip().lower() for x in json.load(open("data/view/hi
 except Exception: LEN = set()
 # Anh Huy 22/12 18:18: "các kênh phụ không cần tin hoá hót" -> chỉ lấy đề BỀN, làm trước được cả tháng; bỏ tin theo ngày, mùa vụ, người nổi tiếng.
 NONG = re.compile(r"hôm nay|sáng nay|tuần (này|qua|tới)|phiên|vừa|sắp|mới nhất|cuối năm|tết|noel|giáng sinh|\b\d+ tháng|tháng \d|quý|q[1-4]\b|shark|fed\b|vn-?index|black friday|apec|g20|world cup|11/11|12/12|năm 2027|đề xuất|dự thảo|luật mới|từ 1/|xăng|tỷ giá|đô lên|đồng/lít", re.I)
-KHONG_BEN = set("CH3011EN CH0212AI CH0312VB CH0512CK CH0612VE CH0612GN CH0712NS CH0912TD CH1012XD CH0812DI CH2112CF NONG0112A NONG3011A CH0112MM CH2511MY".split())  # đề gắn với một thời điểm, đọc tay 22/12
+KHONG_BEN = set("CH0112A CH3011EN CH0212AI CH0312VB CH0512CK CH0612VE CH0612GN CH0712NS CH0912TD CH1012XD CH0812DI CH2112CF NONG0112A NONG3011A CH0112MM CH2511MY".split())  # đề gắn với một thời điểm, đọc tay 22/12
 NONG_LOI = re.compile(r"hôm nay|sáng nay|chiều nay|tối qua|hôm qua|tuần này|tuần trước|vừa công bố|mới đây|phiên (hôm|sáng|chiều)", re.I)
 nguon = []  # (key, scenes, meta, lô)
 for d in sorted(glob.glob(f"{Q}/202[67]*")):
