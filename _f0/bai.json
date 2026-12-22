@@ -75374,7 +75374,7 @@
 [
 [
 "Ý tưởng trên giấy",
-"Con số"
+"Chi tiết"
 ],
 [
 "Mua phiếu ở châu Âu",
@@ -77215,7 +77215,7 @@
 "Có lãi nếu giá giảm<br>Nên phải nghi ngờ"
 ],
 [
-"<b>Công Ty</b>",
+"<b>Công ty</b>",
 "Có lợi nếu giá cao<br>Cũng phải nghi ngờ"
 ]
 ]
@@ -77298,7 +77298,7 @@
 "Chuyện gì xảy ra"
 ],
 [
-"<b>Công Ty sống lại</b>",
+"<b>Công ty sống lại</b>",
 "Khách vẫn mua<br>Quán vẫn mở"
 ],
 [
@@ -77669,7 +77669,7 @@
 [
 [
 "Tờ Wall Street Journal tìm thấy",
-"Con số"
+"Chi tiết"
 ],
 [
 "Số loại xét nghiệm quảng cáo",
@@ -77823,7 +77823,7 @@
 [
 [
 "Máy tính Alto của Xerox",
-"Con số"
+"Chi tiết"
 ],
 [
 "Màn hình cửa sổ",
@@ -78068,7 +78068,7 @@
 [
 [
 "Đổi từng thứ một",
-"Con số"
+"Chi tiết"
 ],
 [
 "Ghế rơm",
@@ -78316,7 +78316,7 @@
 "Chuyện gì xảy ra"
 ],
 [
-"<b>Công Ty thưởng</b>",
+"<b>Công ty thưởng</b>",
 "Theo số hợp đồng ký<br>Ký bừa, khách bỏ"
 ],
 [
@@ -78350,7 +78350,7 @@
 [
 [
 "Ta đang thưởng cho cái gì?",
-"Con số"
+"Chi tiết"
 ],
 [
 "Muốn con ham đọc",
@@ -78479,7 +78479,7 @@
 "Tàu chìm<br>Mất hết"
 ],
 [
-"<b>Góp cả công Ty</b>",
+"<b>Góp cả công ty</b>",
 "Một tàu chìm<br>Còn những tàu khác"
 ]
 ]
@@ -78785,6 +78785,1708 @@
 [
 "html",
 "<div class=\"src\"><b>Nguồn, bấm để tự kiểm:</b> <a href=\"https://www.npr.org/sections/money/2011/02/15/131934618/The-island-of-stone-money\" target=\"_blank\" rel=\"noopener nofollow\">NPR</a> · <a href=\"https://en.wikipedia.org/wiki/Rai_stones\" target=\"_blank\" rel=\"noopener nofollow\">Wikipedia</a> · <a href=\"https://museum.nbb.be/en/node/140\" target=\"_blank\" rel=\"noopener nofollow\">Bảo tàng Ngân hàng Quốc gia Bỉ</a> · <a href=\"https://apa.si.edu/recollections/?p=255\" target=\"_blank\" rel=\"noopener nofollow\">Smithsonian</a>. Phép tính có chữ \"ví dụ\" là em tự tính để dễ hình dung.</div>"
+]
+]
+},
+{
+"slug": "trung-so-roi-co-pha-san-khong-nghien-cuu-florida",
+"kw": "trúng số rồi phá sản",
+"grp": 5,
+"date": "2026-12-28",
+"mo": "2026-12-28",
+"title": "Trúng số rồi có phá sản không? Nghiên cứu thật ở Florida",
+"desc": "Người trúng 50.000–150.000 đô ở Florida bớt phá sản trong 2 năm đầu, rồi phá sản nhiều hơn 50% ở năm 3–5. Kèm 4 việc nên làm khi tiền tới một cục.",
+"faq": [
+[
+"Người trúng số có hay phá sản không?",
+"Theo nghiên cứu trên Review of Economics and Statistics năm 2011, người trúng 50.000 tới 150.000 đô la ở Florida chỉ phá sản muộn hơn chứ không ít hơn người trúng nhỏ."
+],
+[
+"Sau 10 năm người trúng số còn giữ bao nhiêu?",
+"Một nghiên cứu được Jay Zagorsky dẫn trên Atlanta Journal-Constitution cho thấy họ chỉ giữ được khoảng 16 xu cho mỗi đô la trúng."
+],
+[
+"Nhận tiền bất ngờ nên làm gì trước?",
+"Gửi yên một chỗ khoảng 90 ngày, trả nợ lãi cao trước, đừng làm tăng khoản chi hằng tháng, và để riêng một khoản nhỏ cho vui."
+]
+],
+"rel": [
+"quy-du-phong-truoc-khi-dau-tu",
+"hieu-ung-diderot-la-gi-mua-mot-mon-keo-ca-loat",
+"quy-dau-mo-na-uy-tieu-3-phan-tram",
+"giu-tien-mat-bao-nhieu"
+],
+"body": [
+[
+"p",
+"Nếu tối nay trúng số 3 tỷ đồng, việc đầu tiên anh chị làm là gì? Trả nợ, mua xe, hay chưa nói với ai? Có một nhóm nhà nghiên cứu ở Mỹ đã đi tìm xem những người trúng cỡ đó, năm năm sau sống thế nào. Câu trả lời làm nhiều người chưng hửng."
+],
+[
+"p",
+"Họ lấy danh sách người trúng xổ số ở bang Florida suốt gần 10 năm, đem so với hồ sơ phá sản của tòa án. Một nhóm trúng lớn, từ 50 nghìn tới 150 nghìn đô la. Một nhóm chỉ trúng lặt vặt. Cùng mua vé, chỉ khác nhau ở may mắn."
+],
+[
+"table",
+[
+[
+"Người trúng số ở Florida",
+"Con số"
+],
+[
+"Nhóm trúng lớn",
+"<b>50.000 đến 150.000 đô</b>"
+],
+[
+"Nhóm trúng nhỏ",
+"<b>Dưới 10.000 đô</b>"
+],
+[
+"Đối chiếu với",
+"<b>Hồ sơ phá sản</b>"
+]
+]
+],
+[
+"h2",
+"5 năm sau khi trúng số thì ra sao?"
+],
+[
+"p",
+"Hai năm đầu, đúng như ta nghĩ. Nhóm trúng lớn nộp đơn phá sản ít hơn hẳn, chỉ bằng nửa nhóm kia. Nợ gấp được trả, tủ lạnh được đổi, bữa cơm vui hơn. Nếu câu chuyện dừng ở đây thì ai cũng nên đi mua vé số."
+],
+[
+"p",
+"Rồi từ năm thứ ba tới năm thứ năm, mọi thứ đảo chiều. Nhóm trúng lớn lại phá sản nhiều hơn nhóm trúng nhỏ tới 50%. Cộng cả năm năm, hai nhóm gần như bằng nhau. Số tiền ấy không xóa được chuyện phá sản. Nó chỉ dời ngày."
+],
+[
+"table",
+[
+[
+"So với nhóm trúng nhỏ, số người phá sản",
+"Con số"
+],
+[
+"2 năm đầu",
+"<b>Ít hơn 50%</b>"
+],
+[
+"Năm thứ 3 đến 5",
+"<b>Nhiều hơn 50%</b>"
+]
+]
+],
+[
+"h2",
+"Tiền trúng số đi đâu mất?"
+],
+[
+"p",
+"Điều lạ là số tiền trúng thường đủ trả sạch nợ tiêu dùng của họ. Vậy mà tới lúc phá sản, người trúng lớn và người trúng nhỏ có tài sản với nợ ngang nhau. Tức là tiền đã đi qua nhà họ, như nước chảy qua cái rổ, và cái rổ thì vẫn thế."
+],
+[
+"p",
+"Một nghiên cứu khác nhìn xa hơn, sau khoảng 10 năm. Cứ 100 đồng trúng thưởng thì chỉ còn giữ được 16 đồng. 84 đồng kia không mất trong một đêm ăn chơi. Nó đi từ từ, bằng những món mua mà lúc ấy thấy rất xứng đáng."
+],
+[
+"table",
+[
+[
+"10 năm sau, còn lại bao nhiêu",
+"Con số"
+],
+[
+"Trúng được",
+"<b>100 đồng</b>"
+],
+[
+"Còn giữ",
+"<b>16 đồng</b>"
+],
+[
+"Đã đi",
+"<b>84 đồng</b>"
+]
+]
+],
+[
+"p",
+"Căn nhà to hơn thì điện nước, sửa chữa, đồ đạc cũng to hơn. Cái xe sang thì bảo hiểm, xăng, bảo dưỡng cũng sang. Tiền trúng số tới đúng một lần, còn hóa đơn thì tháng nào cũng tới. Đó là chỗ nhiều người tính sót."
+],
+[
+"h2",
+"Có thật 70% người trúng số phá sản?"
+],
+[
+"p",
+"Chắc anh chị từng nghe câu 70% người trúng số rồi sẽ phá sản. Câu ấy được chép đi chép lại khắp nơi, mà người ta tìm mãi không ra nghiên cứu nào chứng minh. Sự thật nhẹ hơn, và đáng nghĩ hơn: tiền không làm họ hư, tiền chỉ không sửa được thói quen cũ."
+],
+[
+"table",
+[
+[
+"Bên nào",
+"Chuyện gì xảy ra"
+],
+[
+"<b>Lời đồn</b>",
+"70% người trúng số phá sản<br>Không tìm ra bằng chứng"
+],
+[
+"<b>Số liệu</b>",
+"Trúng lớn và trúng nhỏ<br>Phá sản ngang nhau"
+]
+]
+],
+[
+"p",
+"Cũng nói cho công bằng, nghiên cứu này nhìn vào những người tới bước phá sản, vốn là nhóm đang khó sẵn. Rất nhiều người trúng số khác sống yên ổn, chẳng lên báo làm gì. Nên bài học không phải là tiền nhiều thì khổ. Bài học là tiền tới nhanh cần một kế hoạch tới nhanh hơn."
+],
+[
+"h2",
+"Nhận một cục tiền thì nên làm gì?"
+],
+[
+"p",
+"Mà đâu cần mua vé. Thưởng cuối năm, bán được miếng đất, nhận đồng thừa kế, tiền bảo hiểm, đều là trúng số cỡ nhỏ. Tiền tới một cục, lòng đang vui, ai cũng gọi. Đó là lúc dễ quyết định sai nhất, vì ta cứ ngỡ cục tiền ấy sẽ còn mãi."
+],
+[
+"p",
+"Thử một cách chia giả định. Nhận 300 triệu. 100 trả món nợ lãi cao. 100 để dành phòng khi khó. 70 cho việc lâu dài. Còn 30 triệu thì cứ tiêu cho vui, không áy náy. Có khoản để vui thì các khoản khác mới được để yên."
+],
+[
+"table",
+[
+[
+"Ví dụ nhận 300 triệu",
+"Con số"
+],
+[
+"Trả nợ lãi cao",
+"<b>100 triệu</b>"
+],
+[
+"Để dành phòng khi khó",
+"<b>100 triệu</b>"
+],
+[
+"Cho việc lâu dài",
+"<b>70 triệu</b>"
+],
+[
+"Cho vui, tiêu hết",
+"<b>30 triệu</b>"
+]
+]
+],
+[
+"p",
+"Khi tiền tới một cục, thử bốn việc."
+],
+[
+"ul",
+[
+"Gửi yên một chỗ 90 ngày rồi mới tính.",
+"Trả món nợ lãi cao trước.",
+"Đừng mua thứ làm khoản chi hằng tháng phình ra.",
+"Và kể với càng ít người càng tốt, vì ai nghe xong cũng có ý hay giúp ta tiêu."
+]
+],
+[
+"p",
+"90 ngày không phải con số thần kỳ. Nó chỉ đủ lâu để cục tiền ấy hết lạ. Tuần đầu ta thấy mình giàu. Tháng sau ta thấy nó bình thường. Tới tháng thứ ba thì ta bắt đầu tính toán như người đi chợ, và người đi chợ thì ít khi mua hớ."
+],
+[
+"p",
+"Người để dành mỗi tháng vài triệu có một thứ mà người trúng số không có: thời gian để tập. Mỗi tháng tập giữ một ít, mỗi năm quen thêm với con số lớn hơn. Tới ngày cầm 3 tỷ, họ đã là người biết giữ 3 tỷ. Tiền tới chậm, mà ở lại lâu."
+],
+[
+"h2",
+"Tự kiểm tra 3 câu"
+],
+[
+"html",
+"<div class=\"thu\"><details><summary>1. Số tiền trúng đã xóa được chuyện phá sản chưa?</summary><p>Chưa. Tính cả 5 năm, nhóm trúng lớn và nhóm trúng nhỏ gần như ngang nhau, chỉ là xảy ra muộn hơn.</p></details><details><summary>2. Vì sao con số 70% không nên tin?</summary><p>Nó được chép lại nhiều nhưng không tìm ra nghiên cứu nào chứng minh.</p></details><details><summary>3. Vì sao nên gửi yên tiền 90 ngày?</summary><p>Để hết cảm giác lạ và vui quá, rồi mới quyết định như lúc bình thường.</p></details></div>"
+],
+[
+"html",
+"<div class=\"src\"><b>Nguồn, bấm để tự kiểm:</b> <a href=\"https://news.vanderbilt.edu/2009/07/lotteries-from-big-bucks-to-bankruptcy-83864/\" target=\"_blank\" rel=\"noopener nofollow\">Đại học Vanderbilt</a> · <a href=\"https://scholarship.law.vanderbilt.edu/faculty-publications/1455\" target=\"_blank\" rel=\"noopener nofollow\">Bài nghiên cứu 2011</a> · <a href=\"https://nzherald.co.nz/business/does-winning-the-lottery-actually-ruin-your-life/H37CMEH6ONF4NCY4Y4VWG54T6Y\" target=\"_blank\" rel=\"noopener nofollow\">New Zealand Herald</a> · <a href=\"https://www.ajc.com/opinion/opinion-big-lottery-winnings-often-slip-through-fingers/NAGYK52DRRDB7HO2S3OJBCVVKI/\" target=\"_blank\" rel=\"noopener nofollow\">Atlanta Journal-Constitution</a>. Phép tính có chữ \"ví dụ\" là em tự tính để dễ hình dung.</div>"
+]
+]
+},
+{
+"slug": "nguy-bien-con-bac-la-gi-26-lan-ra-den",
+"kw": "ngụy biện con bạc là gì",
+"grp": 5,
+"date": "2026-12-29",
+"mo": "2026-12-29",
+"title": "Ngụy biện con bạc là gì? Đêm 26 lần ra đen năm 1913",
+"desc": "Ngụy biện con bạc là tin rằng chuỗi vừa qua sẽ được bù lại ở lần sau. Chuyện 26 lần ra đen năm 1913 và lỗi đếm phiên giảm khi mua cổ phiếu.",
+"faq": [
+[
+"Ngụy biện con bạc là gì?",
+"Là niềm tin sai rằng một việc ngẫu nhiên vừa xảy ra nhiều lần thì lần sau sẽ khó xảy ra hơn. Còn gọi là ngụy biện Monte Carlo."
+],
+[
+"Chuyện 26 lần ra đen xảy ra khi nào?",
+"Ngày 18/8/1913 tại sòng bạc Monte Carlo. Khả năng xảy ra vào khoảng 1 trên 67 triệu."
+],
+[
+"Cổ phiếu giảm 7 phiên liên tiếp có chắc sắp tăng không?",
+"Không. Số phiên giảm tự nó không báo trước phiên sau. Cần xem lý do giảm và tình hình công ty."
+]
+],
+"rel": [
+"bat-day-co-phieu-la-gi",
+"tam-ly-fomo-va-hoang-loan",
+"thien-kien-neo-gia-la-gi",
+"do-bien-dong-co-phieu-la-gi"
+],
+"body": [
+[
+"p",
+"Tung đồng xu năm lần đều ra sấp. Lần thứ sáu, anh chị đặt sấp hay ngửa? Phần lớn mọi người thấy lần này phải ngửa mới đúng. Đêm 18 tháng tám năm 1913, cả căn phòng nghĩ y như vậy, và mất hàng triệu."
+],
+[
+"p",
+"Đêm ấy ở Monte Carlo, viên bi rơi vào ô đen. Rồi đen nữa. Rồi lại đen. Tất cả 26 lần liên tiếp. Khả năng xảy ra vào khoảng một trên 67 triệu. Không ai trong phòng từng thấy, và cũng không ai chịu đi về."
+],
+[
+"table",
+[
+[
+"Một đêm ở Monte Carlo",
+"Con số"
+],
+[
+"Bi rơi vào ô đen",
+"<b>26 lần liền</b>"
+],
+[
+"Khả năng xảy ra",
+"<b>1 trên 67 triệu</b>"
+],
+[
+"Người chơi mất",
+"<b>Hàng triệu franc</b>"
+]
+]
+],
+[
+"h2",
+"Vì sao cả phòng cùng đặt vào ô đỏ?"
+],
+[
+"p",
+"Mấy lần đầu chưa ai để ý. Tới khoảng lần thứ 15, cả phòng xúm lại, và bắt đầu đẩy tiền sang ô đỏ. Lý lẽ nghe rất xuôi tai: đen nhiều thế rồi, phải tới lượt đỏ chứ. Càng ra đen, họ càng chắc. Càng chắc, họ càng đặt lớn."
+],
+[
+"p",
+"Chỗ sai nằm ở đây. Viên bi không có trí nhớ. Nó không biết vừa rơi vào đâu, cũng chẳng thấy áy náy với ô đỏ. Với nó, lần thứ 26 y hệt lần đầu tiên. Chỉ có người ngồi quanh bàn là nhớ, và trí nhớ ấy lấy sạch tiền của họ."
+],
+[
+"table",
+[
+[
+"Bên nào",
+"Chuyện gì xảy ra"
+],
+[
+"<b>Ta nghĩ</b>",
+"Đen nhiều rồi<br>Đỏ sắp tới lượt"
+],
+[
+"<b>Viên bi</b>",
+"Không có trí nhớ<br>Lần nào cũng như lần đầu"
+]
+]
+],
+[
+"p",
+"Rồi tới lần thứ 27, bi rơi vào ô đỏ. Có người reo lên: thấy chưa, đã bảo mà. Nhưng lúc ấy phần đông đã hết tiền. Và có người vừa thắng lại đặt tiếp vào đỏ, vì tin rằng đen dài thế thì đỏ cũng phải dài như thế. Lại một lần nữa, viên bi không biết chuyện đó."
+],
+[
+"h2",
+"Thua thì đặt gấp đôi: vì sao nguy hiểm?"
+],
+[
+"p",
+"Có người nghĩ ra cách nghe rất thông minh: thua thì đặt gấp đôi, thắng một lần là gỡ hết. Bắt đầu 10 nghìn đồng. Thua 10 lần liền, lần sau phải đặt hơn 10 triệu. Thua 20 lần, phải đặt hơn 10 tỷ. Đêm ấy viên bi ra đen 26 lần."
+],
+[
+"table",
+[
+[
+"Thua thì đặt gấp đôi",
+"Con số"
+],
+[
+"Lần đầu đặt",
+"<b>10.000 đồng</b>"
+],
+[
+"Thua 10 lần, lần sau đặt",
+"<b>Hơn 10 triệu</b>"
+],
+[
+"Thua 20 lần, lần sau đặt",
+"<b>Hơn 10 tỷ</b>"
+]
+]
+],
+[
+"p",
+"Cách gấp đôi nguy hiểm vì nó đúng gần như mãi. Ngày nào cũng thắng chút ít, ai cũng tưởng mình tìm ra bí quyết. Cho tới một chuỗi xui đủ dài, chỉ cần một, là trả lại hết những gì đã thắng, cộng thêm cả vốn."
+],
+[
+"h2",
+"Cổ phiếu giảm nhiều phiên có phải sắp tăng?"
+],
+[
+"p",
+"Giờ thay viên bi bằng một mã cổ phiếu. Giảm bảy phiên liền rồi, chẳng lẽ còn giảm nữa? Câu ấy nghe quen không? Đếm số phiên giảm để đoán phiên sau thì cũng giống đếm ô đen. Bảy phiên giảm chẳng nợ ta phiên tăng nào."
+],
+[
+"p",
+"Có khác một điều. Cổ phiếu không phải viên bi, sau lưng nó có một công ty thật. Nên câu đáng hỏi không phải là giảm mấy phiên rồi, mà là vì sao nó giảm. Công ty vẫn bán được hàng, hay vừa mất khách lớn? Câu này có câu trả lời, còn đếm phiên thì không."
+],
+[
+"table",
+[
+[
+"Bên nào",
+"Chuyện gì xảy ra"
+],
+[
+"<b>Hỏi sai</b>",
+"Giảm mấy phiên rồi?<br>Đếm ô đen"
+],
+[
+"<b>Hỏi đúng</b>",
+"Vì sao nó giảm?<br>Công ty còn làm ăn không?"
+]
+]
+],
+[
+"p",
+"Mua thêm khi giá giảm cũng có hai kiểu. Một kiểu có sẵn kế hoạch từ đầu, biết trước tối đa bao nhiêu tiền, biết vì sao. Kiểu kia là đang gỡ, thua rồi nên đặt lớn hơn. Nhìn trên bảng lệnh thì y như nhau. Chỉ có người đặt lệnh mới biết là kiểu nào."
+],
+[
+"h2",
+"Khi nào chuyện cũ có ảnh hưởng tới lần sau?"
+],
+[
+"p",
+"Có người sẽ nói: tung đủ nhiều thì sấp ngửa phải bằng nhau mà. Đúng, tung hàng triệu lần thì gần nửa nửa. Nhưng nó cân bằng vì những lần sau quá đông, làm mấy lần đầu thành chuyện nhỏ. Không phải vì đồng xu quay lại đền bù cho ai."
+],
+[
+"p",
+"Trước khi đặt thêm tiền, thử bốn câu."
+],
+[
+"ul",
+[
+"Các lần có liên quan gì nhau không.",
+"Ta có lý do thật, hay chỉ đang đếm.",
+"Nếu sai thêm 10 lần nữa thì còn vốn không.",
+"Và ta đang theo kế hoạch, hay đang gỡ."
+]
+],
+[
+"p",
+"Nói cho công bằng, ngoài đời nhiều thứ có trí nhớ thật. Trời mưa ba ngày thì đất ẩm, mai dễ ngập hơn. Công ty lỗ ba quý thì nợ dày thêm. Khôn ngoan là biết thứ trước mặt thuộc loại nào: viên bi hay đám mây. Nhầm một cái là trả tiền."
+],
+[
+"p",
+"Sáng hôm sau, bàn quay được lau sạch, viên bi nằm yên, chẳng nhớ gì. Người thắng đêm ấy là cái sòng, vì nó không đoán, nó chỉ thu tiền của những người đang đoán. Có khi quyết định hay nhất trong đêm là đứng dậy, mặc áo khoác, đi về."
+],
+[
+"h2",
+"Tự kiểm tra 3 câu"
+],
+[
+"html",
+"<div class=\"thu\"><details><summary>1. Tung đồng xu 5 lần đều sấp, lần thứ 6 ra ngửa có khả năng bao nhiêu?</summary><p>Vẫn khoảng một nửa. Đồng xu không nhớ các lần trước.</p></details><details><summary>2. Bắt đầu 10.000 đồng, thua 10 lần liền và luôn gấp đôi thì lần sau đặt bao nhiêu?</summary><p>10.240.000 đồng.</p></details><details><summary>3. Với cổ phiếu giảm nhiều phiên, nên hỏi gì thay vì đếm phiên?</summary><p>Hỏi vì sao nó giảm và công ty còn làm ăn được không.</p></details></div>"
+],
+[
+"html",
+"<div class=\"src\"><b>Nguồn, bấm để tự kiểm:</b> <a href=\"https://www.iflscience.com/at-the-monte-carlo-casino-on-august-18-1913-patrons-witnessed-a-1-in-67-million-event-and-lost-millions-in-the-process-84063\" target=\"_blank\" rel=\"noopener nofollow\">IFLScience</a> · <a href=\"https://gizmodo.com/the-night-the-gamblers-fallacy-lost-people-millions-1496890660\" target=\"_blank\" rel=\"noopener nofollow\">Gizmodo</a> · <a href=\"https://en.wikipedia.org/wiki/Gambler%27s_fallacy\" target=\"_blank\" rel=\"noopener nofollow\">Wikipedia</a>. Phép tính có chữ \"ví dụ\" là em tự tính để dễ hình dung.</div>"
+]
+]
+},
+{
+"slug": "mcdonalds-kiem-tien-tu-dau-nha-dat",
+"kw": "McDonald's kiếm tiền từ đâu",
+"grp": 3,
+"date": "2026-12-30",
+"mo": "2026-12-30",
+"title": "McDonald's kiếm tiền từ đâu? Tiền thật nằm ở nhà đất",
+"desc": "Ray Kroc mua McDonald's 2,7 triệu đô năm 1961 rồi sống nhờ cho thuê đất chứ không chỉ bán bánh. Cách tìm chỗ tiền thật của một công ty, 4 câu hỏi.",
+"faq": [
+[
+"Ray Kroc mua McDonald's giá bao nhiêu?",
+"2,7 triệu đô la năm 1961, để mỗi người anh em nhận khoảng 1 triệu đô la sau thuế."
+],
+[
+"Vì sao nói McDonald's là công ty nhà đất?",
+"Vì công ty nắm đất và mặt bằng rồi cho người nhận nhượng quyền thuê lại. Năm 2018 nhà đất trên sổ khoảng 37,7 tỷ đô la, đem về khoảng 35% doanh thu (Wikipedia)."
+],
+[
+"Harry Sonneborn là ai?",
+"Là người phụ trách tài chính đã gợi ý cho Ray Kroc nắm nhà đất thay vì chỉ bán quyền dùng công thức."
+]
+],
+"rel": [
+"costco-xuc-xich-1-5-do-40-nam-khong-tang-gia",
+"co-phieu-ban-le",
+"dong-tien-kinh-doanh-la-gi",
+"lego-suyt-pha-san-2003-cat-bot-de-song"
+],
+"body": [
+[
+"p",
+"Có bao giờ anh chị ăn cái bánh kẹp rồi tự hỏi, bán rẻ thế thì chủ giàu bằng cách nào không? Nhờ bánh, nhờ khoai, hay nhờ nước ngọt? Người gây dựng một chuỗi bánh khổng lồ từng hỏi một lớp học đúng câu này. Cả lớp trả lời: bán bánh. Ông lắc đầu: tôi làm nhà đất."
+],
+[
+"p",
+"Đó là chuỗi McDonald's. Quán đầu do hai anh em nhà McDonald mở ở California. Năm 1961, họ bán hết, cả tên, cả cách làm, lấy 2,7 triệu đô la. Trừ thuế, mỗi người còn 1 triệu. Hồi ấy là rất giàu."
+],
+[
+"table",
+[
+[
+"Thương vụ năm 1961",
+"Con số"
+],
+[
+"Giá mua",
+"<b>2,7 triệu đô</b>"
+],
+[
+"Mỗi người anh em nhận",
+"<b>1 triệu đô sau thuế</b>"
+],
+[
+"Quán đầu tiên mở",
+"<b>Năm 1940</b>"
+]
+]
+],
+[
+"h2",
+"Vì sao McDonald's đông khách mà vẫn thiếu tiền?"
+],
+[
+"p",
+"Người mua tên Ray Kroc, đi bán máy làm sữa lắc. Ông thấy quán của hai anh em làm bánh nhanh như dây chuyền nhà máy, khách xếp hàng dài. Ông xin được đi nhượng quyền khắp nước Mỹ, và mở quán của ông vào tháng tư năm 1955."
+],
+[
+"p",
+"Nhưng có một vấn đề. Tiền nhượng quyền thu được ít quá, mà ông còn phải chia cho hai anh em. Quán mở càng nhiều, việc càng nhiều, còn túi thì vẫn xẹp. Bánh ngon, khách đông, thương hiệu nổi, mà chủ vẫn lo tiền lương cuối tháng."
+],
+[
+"h2",
+"McDonald's đổi sang cho thuê đất thế nào?"
+],
+[
+"p",
+"Rồi một người giỏi tài chính tên Harry Sonneborn bước vào, và chỉ xuống đất. Đại ý ông nói: đừng chỉ bán công thức bánh, hãy nắm miếng đất dưới cái quán. Năm 1956, họ lập hẳn một công ty riêng để lo chuyện nhà đất."
+],
+[
+"p",
+"Cách làm mới thế này. Công ty tìm chỗ đẹp, thuê dài hạn hoặc mua đất, dựng quán, rồi cho người nhận nhượng quyền thuê lại. Chủ quán bán được nhiều thì tiền thuê cũng cao theo. Bán ít thì vẫn có mức tối thiểu. Bánh cháy hay ngon, tiền nhà vẫn tới."
+],
+[
+"table",
+[
+[
+"Bên nào",
+"Chuyện gì xảy ra"
+],
+[
+"<b>Trước đó</b>",
+"Bán công thức<br>Thu chút phí"
+],
+[
+"<b>Sau đó</b>",
+"Nắm miếng đất<br>Cho chủ quán thuê lại"
+]
+]
+],
+[
+"p",
+"Nắm đất còn cho một thứ quý hơn tiền: tiếng nói. Chủ quán nào làm ẩu, nhà bếp bẩn, thì người cho thuê nhà có quyền không cho thuê nữa. Nhờ vậy quán nào cũng sạch và giống nhau. Chiếc bánh giữ được chất lượng, có công của tờ hợp đồng thuê đất."
+],
+[
+"h2",
+"Vậy chiếc bánh để làm gì?"
+],
+[
+"p",
+"Sonneborn có một câu nghe hơi lạnh lùng. Đại ý: chúng tôi bán bánh 15 xu vì nó là thứ kiếm ra tiền nhanh nhất, để người thuê trả tiền nhà cho chúng tôi. Ta tưởng đang ăn bánh. Hóa ra ta đang góp tiền nhà."
+],
+[
+"p",
+"Tới năm 2018, nhà đất trên sổ của công ty là 37,7 tỷ đô la, và đem về khoảng 35% doanh thu. Từ một thương vụ 2,7 triệu. Hai anh em bán cái tên, còn miếng đất thì người khác nhìn thấy trước."
+],
+[
+"table",
+[
+[
+"Nhà đất của McDonald's",
+"Con số"
+],
+[
+"Giá trị nhà đất",
+"<b>37,7 tỷ đô</b>"
+],
+[
+"Trong doanh thu, chiếm",
+"<b>Khoảng 35%</b>"
+],
+[
+"Giá mua năm 1961",
+"<b>2,7 triệu đô</b>"
+]
+]
+],
+[
+"h2",
+"Bài học từ lời hứa miệng 0,5%"
+],
+[
+"p",
+"Còn một chi tiết buồn. Gia đình hai anh em kể rằng lúc bán có một lời hứa miệng: họ sẽ tiếp tục được hưởng 0,5% doanh số. Không ghi vào giấy. Và theo gia đình thì họ không bao giờ nhận được. Bên kia có thể kể khác, vì đâu có giấy mà đối chiếu."
+],
+[
+"p",
+"Một câu trong hợp đồng có khi đáng giá hơn cả cái quán. Nhà mình cho người thân vay, góp vốn với bạn, bán miếng đất cho người quen cũng vậy. Ghi ra giấy không phải vì nghi ngờ nhau. Ghi ra để 10 năm sau, hai trí nhớ khỏi phải cãi nhau."
+],
+[
+"table",
+[
+[
+"Bên nào",
+"Chuyện gì xảy ra"
+],
+[
+"<b>Hứa miệng</b>",
+"Lúc vui thì đủ<br>Lúc cãi thì không"
+],
+[
+"<b>Ghi ra giấy</b>",
+"Lúc vui thấy thừa<br>Lúc cãi mới quý"
+]
+]
+],
+[
+"h2",
+"4 câu hỏi tìm chỗ tiền thật của một công ty"
+],
+[
+"p",
+"Lần tới đọc về một công ty, thử nhìn xuống sàn nhà như ông Sonneborn."
+],
+[
+"ul",
+[
+"Khách trả tiền cho cái gì.",
+"Tiền lãi thật nằm ở đâu.",
+"Ngày vắng khách có thu được đồng nào không.",
+"Và ai đang nắm thứ khó thay thế nhất."
+]
+],
+[
+"p",
+"Rạp phim sống nhờ bắp rang. Hãng máy in sống nhờ mực. Chợ sống nhờ tiền thuê sạp. Thứ được bày ra trước mặt nhiều khi chỉ để kéo khách vào, còn thứ nuôi cả nhà thì nằm khuất. Biết được chỗ khuất ấy là đã hiểu công ty hơn nhiều người đang cầm cổ phiếu của nó."
+],
+[
+"p",
+"Nói cho công bằng, không có bánh ngon và quán sạch thì chẳng ai thuê đất cả. Nhà đất chỉ là cách giữ tiền, còn chiếc bánh mới là lý do khách tới. Và mô hình nào cũng có ngày khó, đất cũng có lúc xuống giá. Đây là chuyện để hiểu cách làm ăn, không phải lời khuyên mua cổ phiếu nào."
+],
+[
+"h2",
+"Tự kiểm tra 3 câu"
+],
+[
+"html",
+"<div class=\"thu\"><details><summary>1. Vì sao tiền thuê đất ổn định hơn tiền bán bánh?</summary><p>Vì có mức tối thiểu, quán bán ít vẫn phải trả tiền thuê.</p></details><details><summary>2. Ngoài tiền, nắm đất còn cho công ty điều gì?</summary><p>Tiếng nói với chủ quán, để giữ quán sạch và giống nhau.</p></details><details><summary>3. Vì sao nên ghi lời hứa ra giấy?</summary><p>Để nhiều năm sau có cái mà đối chiếu, khỏi dựa vào trí nhớ của hai bên.</p></details></div>"
+],
+[
+"html",
+"<div class=\"src\"><b>Nguồn, bấm để tự kiểm:</b> <a href=\"https://www.history.com/articles/how-mcdonalds-became-fast-food-giant\" target=\"_blank\" rel=\"noopener nofollow\">History.com</a> · <a href=\"https://en.wikipedia.org/wiki/Harry_J._Sonneborn\" target=\"_blank\" rel=\"noopener nofollow\">Wikipedia</a> · <a href=\"https://www.fool.com/investing/general/2016/03/06/mcdonalds-corporation-a-real-estate-empire-finance.aspx\" target=\"_blank\" rel=\"noopener nofollow\">The Motley Fool</a> · <a href=\"https://www.foxbusiness.com/markets/mcdonalds-corporation-a-real-estate-empire-financed-by-french-fries\" target=\"_blank\" rel=\"noopener nofollow\">Fox Business</a>. Phép tính có chữ \"ví dụ\" là em tự tính để dễ hình dung.</div>"
+]
+]
+},
+{
+"slug": "chi-phi-chim-la-gi-chuyen-may-bay-concorde",
+"kw": "chi phí chìm là gì",
+"grp": 5,
+"date": "2026-12-31",
+"mo": "2026-12-31",
+"title": "Chi phí chìm là gì? Chuyện máy bay Concorde đắt gấp 20 lần",
+"desc": "Chi phí chìm là tiền đã bỏ ra và không lấy lại được. Chuyện Concorde đội giá hơn 20 lần, và một câu hỏi để biết nên giữ hay bán cổ phiếu đang lỗ.",
+"faq": [
+[
+"Chi phí chìm là gì?",
+"Là khoản đã bỏ ra và không thể lấy lại, dù dừng hay làm tiếp. Vì vậy nó không nên ảnh hưởng tới quyết định sắp tới."
+],
+[
+"Ngụy biện Concorde là gì?",
+"Là tên khác của ngụy biện chi phí chìm: tiếp tục một việc vì đã tốn nhiều, dù làm tiếp không còn đáng."
+],
+[
+"Concorde tốn bao nhiêu tiền?",
+"Dự tính 70 triệu bảng năm 1962, thực tế khoảng 1,5 tới 2,1 tỷ bảng tính tới năm 1976. Có 20 chiếc được làm, 14 chiếc chở khách."
+]
+],
+"rel": [
+"thien-kien-neo-gia-la-gi",
+"bat-day-co-phieu-la-gi",
+"blockbuster-tu-choi-netflix-50-trieu-do",
+"nguy-bien-con-bac-la-gi-26-lan-ra-den"
+],
+"body": [
+[
+"p",
+"Mua vé xem phim 200 nghìn, xem nửa tiếng thấy dở tệ, anh chị ra về hay ngồi tới hết cho đỡ phí? Phần lớn chúng ta ngồi lại. Anh và Pháp cũng từng ngồi lại như thế, chỉ khác là tấm vé của họ hơn 1 tỷ bảng."
+],
+[
+"p",
+"Đó là chiếc Concorde, máy bay chở khách nhanh hơn tiếng động. Năm 1962, hai nước ký với nhau, dự tính tốn 70 triệu bảng. 14 năm sau, con số thật là 1,5 tới 2,1 tỷ. Đội lên hơn 20 lần."
+],
+[
+"table",
+[
+[
+"Concorde tốn bao nhiêu",
+"Con số"
+],
+[
+"Dự tính năm 1962",
+"<b>70 triệu bảng</b>"
+],
+[
+"Thực tế năm 1976",
+"<b>1,5 đến 2,1 tỷ bảng</b>"
+],
+[
+"Đội lên",
+"<b>Hơn 20 lần</b>"
+]
+]
+],
+[
+"h2",
+"Vì sao Concorde không bán được?"
+],
+[
+"p",
+"Phải nói ngay, đó là một chiếc máy bay tuyệt đẹp. Mũi nhọn, cánh tam giác, bay cao tới mức khách nhìn thấy đường cong của trái đất. Kỹ sư hai nước làm được điều mà cả thế giới trầm trồ. Vấn đề chưa bao giờ nằm ở chuyện bay được hay không."
+],
+[
+"p",
+"Vấn đề là không ai mua. Nó uống xăng nhiều, chở được ít người, lại ồn tới mức nhiều nơi không cho bay qua. Các hãng từng đặt mua lần lượt hủy. Ở giữa chặng đường, người trong cuộc đã thấy rằng tiền bán máy bay sẽ không bao giờ bù nổi tiền làm ra nó."
+],
+[
+"h2",
+"Chi phí chìm là gì?"
+],
+[
+"p",
+"Vậy sao không dừng? Vì mỗi lần họp, luôn có người nói một câu: đã tốn chừng ấy tiền rồi, bỏ thì phí quá. Câu này nghe rất có trách nhiệm. Và nó là một trong những câu đắt nhất từng được nói ra trong phòng họp."
+],
+[
+"p",
+"Tiền đã tiêu thì dừng hay làm tiếp cũng không lấy lại được. Người ta gọi đó là chi phí chìm, như đồng xu rơi xuống biển. Câu hỏi đúng chỉ có một: từ giờ trở đi, bỏ thêm đồng nữa thì có thu về hơn một đồng không? Còn đồng cũ thì để nó yên dưới đáy."
+],
+[
+"table",
+[
+[
+"Bên nào",
+"Chuyện gì xảy ra"
+],
+[
+"<b>Nhìn về sau lưng</b>",
+"Đã tốn bao nhiêu?<br>Tiền ấy mất rồi"
+],
+[
+"<b>Nhìn về phía trước</b>",
+"Cần thêm bao nhiêu?<br>Sẽ thu về bao nhiêu?"
+]
+]
+],
+[
+"p",
+"Cuối cùng chỉ có 20 chiếc ra đời, 14 chiếc chở khách, cho đúng hai hãng của chính hai nước ấy. Bay 27 năm rồi vào bảo tàng. Từ đó, giới nghiên cứu có thêm một cái tên cho căn bệnh này: ngụy biện Concorde."
+],
+[
+"table",
+[
+[
+"Kết cục",
+"Con số"
+],
+[
+"Số máy bay làm ra",
+"<b>20 chiếc</b>"
+],
+[
+"Chở khách thật sự",
+"<b>14 chiếc</b>"
+],
+[
+"Ngừng bay",
+"<b>Năm 2003</b>"
+]
+]
+],
+[
+"h2",
+"Chi phí chìm khi cầm cổ phiếu lỗ"
+],
+[
+"p",
+"Trong túi ta cũng có vài chiếc Concorde. Một mã cổ phiếu mua giá cao, công ty đã xấu đi rõ ràng, mà vẫn giữ, vì bán thì lỗ mất. Giá mua của ta, công ty ấy đâu có biết. Thị trường cũng không biết. Chỉ mình ta nhớ, và giữ nó như giữ tấm vé xem phim dở."
+],
+[
+"p",
+"Thử một câu hỏi. Mua 100 triệu, giờ còn 60. Giả sử trong tay đang là 60 triệu tiền mặt, ta có đem mua đúng mã ấy không? Nếu có, giữ là hợp lý. Nếu không, thì ta đang giữ nó vì quá khứ, chứ không phải vì tương lai."
+],
+[
+"table",
+[
+[
+"Một câu hỏi đổi cách nhìn",
+"Con số"
+],
+[
+"Mua giá",
+"<b>100 triệu</b>"
+],
+[
+"Giờ bán được",
+"<b>60 triệu</b>"
+],
+[
+"Câu hỏi",
+"<b>Cầm 60, có mua lại?</b>"
+]
+]
+],
+[
+"p",
+"Không chỉ cổ phiếu. Khóa học không hợp mà cố học cho đỡ phí tiền. Cái quán ế mà tháng nào cũng bù thêm, vì đã lỡ sửa sang. Một công việc không còn muốn làm, mà đã theo tám năm rồi. Càng bỏ nhiều vào, ta càng khó đứng dậy. Đúng lúc đáng đứng dậy nhất."
+],
+[
+"table",
+[
+[
+"Bên nào",
+"Chuyện gì xảy ra"
+],
+[
+"<b>Khóa học</b>",
+"Đóng tiền rồi<br>Học không vào, vẫn cố"
+],
+[
+"<b>Quán ế</b>",
+"Đã sửa sang<br>Mỗi tháng bù thêm"
+],
+[
+"<b>Công việc</b>",
+"Đã theo 8 năm<br>Không còn muốn đi"
+]
+]
+],
+[
+"h2",
+"4 cách thoát bẫy chi phí chìm"
+],
+[
+"p",
+"Bốn cách để đứng dậy giữa phim."
+],
+[
+"ul",
+[
+"Quên số đã bỏ ra, chỉ hỏi số sắp phải bỏ.",
+"Đặt điểm dừng từ trước khi bắt đầu, lúc đầu óc còn tỉnh.",
+"Hỏi một người không dính gì vào chuyện ấy.",
+"Và nếu chưa dứt được, thử dừng một nửa."
+]
+],
+[
+"p",
+"Có một mẹo nhỏ. Tưởng tượng người đang kẹt là một người bạn thân, kể cho ta nghe đúng câu chuyện ấy. Ta sẽ khuyên gì? Lạ lắm, với chuyện của người khác, ta thấy rất rõ. Vì ta không phải người đã trả tiền tấm vé."
+],
+[
+"p",
+"Nói cho công bằng, không phải cứ khó là bỏ. Nhiều việc hay đều có đoạn giữa rất nản. Khác nhau ở chỗ: ta đi tiếp vì phía trước còn đáng, hay chỉ vì phía sau đã tốn. Và Concorde vẫn để lại nhiều kỹ thuật quý. Chỉ là nó đắt hơn hẳn mức cần thiết."
+],
+[
+"p",
+"Giờ chiếc máy bay nằm trong bảo tàng, trẻ con đứng ngước nhìn, và nó vẫn đẹp. Có những thứ ta dừng lại rồi mà vẫn quý, vẫn học được. Dừng không có nghĩa là những năm trước vô ích. Dừng chỉ có nghĩa là tiền của ngày mai được đi chỗ khác."
+],
+[
+"h2",
+"Tự kiểm tra 3 câu"
+],
+[
+"html",
+"<div class=\"thu\"><details><summary>1. Tiền vé xem phim đã mua có nên tính khi quyết định ở lại không?</summary><p>Không. Ở lại hay ra về thì tiền vé cũng không lấy lại được.</p></details><details><summary>2. Mua 100 triệu, giờ còn 60 triệu. Nên hỏi câu gì?</summary><p>Nếu đang cầm 60 triệu tiền mặt thì có mua lại đúng mã ấy không.</p></details><details><summary>3. Khó khăn thì có phải cứ dừng không?</summary><p>Không. Đi tiếp nếu phía trước còn đáng, đừng đi tiếp chỉ vì đã tốn nhiều.</p></details></div>"
+],
+[
+"html",
+"<div class=\"src\"><b>Nguồn, bấm để tự kiểm:</b> <a href=\"https://en.wikipedia.org/wiki/Concorde\" target=\"_blank\" rel=\"noopener nofollow\">Wikipedia – Concorde</a> · <a href=\"https://en.wikipedia.org/wiki/Sunk_cost\" target=\"_blank\" rel=\"noopener nofollow\">Wikipedia – Chi phí chìm</a> · <a href=\"https://newatlas.com/concorde-50-years-first-flight/58609\" target=\"_blank\" rel=\"noopener nofollow\">New Atlas</a> · <a href=\"https://www.sjsu.edu/faculty/watkins/concorde.htm\" target=\"_blank\" rel=\"noopener nofollow\">Đại học San José</a> · <a href=\"https://www.thenationalnews.com/business/money/2022/02/25/how-to-know-when-its-time-to-cut-your-losses\" target=\"_blank\" rel=\"noopener nofollow\">The National</a>. Phép tính có chữ \"ví dụ\" là em tự tính để dễ hình dung.</div>"
+]
+]
+},
+{
+"slug": "tien-giay-ra-doi-the-nao-giao-tu-nam-1024",
+"kw": "tiền giấy ra đời thế nào",
+"grp": 8,
+"date": "2027-01-01",
+"mo": "2027-01-01",
+"title": "Tiền giấy ra đời thế nào, và vì sao in thêm thì mất giá?",
+"desc": "1.000 đồng tiền sắt nặng 11 kg khiến người Tứ Xuyên nghĩ ra tiền giấy, nhà Tống phát hành năm 1024. Ví dụ 10 bao gạo để hiểu lạm phát là gì.",
+"faq": [
+[
+"Tiền giấy đầu tiên trên thế giới xuất hiện ở đâu?",
+"Ở Tứ Xuyên, Trung Quốc, thời nhà Tống, gọi là giao tử. Tờ tiền chính thức của nhà nước phát hành năm 1024."
+],
+[
+"Vì sao Tứ Xuyên cần tiền giấy?",
+"Vì vùng này dùng tiền sắt rất nặng, 1.000 đồng nặng khoảng 11 kg."
+],
+[
+"Lạm phát là gì?",
+"Là khi giá cả nói chung tăng lên, nên cùng một số tiền mua được ít hàng hơn trước."
+]
+],
+"rel": [
+"tien-la-gi-chuyen-tien-da-dao-yap",
+"lam-phat-va-chung-khoan",
+"lai-suat-thuc-la-gi",
+"lam-phat-2008-gia-ca-tang-26-8-lai-tiet-kiem-19-ai-mat-tien"
+],
+"body": [
+[
+"p",
+"Nếu đi mua một tấm vải mà phải khiêng theo mấy chục ký tiền, anh chị có còn muốn đi chợ không? Hơn 1 nghìn năm trước, người dân ở Tứ Xuyên, Trung Quốc, khổ đúng như thế. Và cái khổ ấy đẻ ra một thứ mà giờ cả thế giới đang cầm trong ví."
+],
+[
+"p",
+"Vùng ấy thiếu đồng, nên phải đúc tiền bằng sắt. 1 nghìn đồng tiền sắt nặng 11 ký. Buôn bán lớn một chút là phải thuê người khiêng. Tiền nặng gần bằng hàng. Có khi còn nặng hơn."
+],
+[
+"table",
+[
+[
+"Tiền sắt Tứ Xuyên",
+"Chi tiết"
+],
+[
+"1.000 đồng tiền sắt",
+"<b>Nặng 11 kg</b>"
+],
+[
+"Vì sao dùng sắt",
+"<b>Thiếu đồng</b>"
+],
+[
+"Nơi dùng",
+"<b>Tứ Xuyên</b>"
+]
+]
+],
+[
+"h2",
+"Tờ tiền giấy đầu tiên ra đời thế nào?"
+],
+[
+"p",
+"Rồi có mấy nhà buôn nghĩ ra cách. Khách cứ gửi tiền sắt ở tiệm, tiệm viết cho một tờ giấy: ai cầm tờ này tới đây thì lấy được chừng ấy tiền. Người ta đi chợ bằng tờ giấy. Rồi người bán cũng chẳng buồn đi lấy sắt, cứ cầm tờ giấy ấy đi mua tiếp. Người ta gọi nó là giao tử."
+],
+[
+"p",
+"Tờ giấy tự nó chẳng đáng một xu. Nó có giá vì ai cũng tin rằng sau lưng nó có đống sắt thật đang nằm trong tiệm. Cả hệ thống chạy nhờ đúng một điều: khi cần, tới tiệm là lấy được. Và ta đoán được chỗ nó sẽ hỏng rồi, phải không?"
+],
+[
+"table",
+[
+[
+"Bên nào",
+"Chuyện gì xảy ra"
+],
+[
+"<b>Tờ giấy</b>",
+"Nhẹ, gấp bỏ túi<br>Tự nó chẳng đáng gì"
+],
+[
+"<b>Đống sắt trong tiệm</b>",
+"Nặng, nằm yên<br>Là lý do tờ giấy có giá"
+]
+]
+],
+[
+"h2",
+"Vì sao nhà nước giành việc in tiền?"
+],
+[
+"p",
+"Tiệm nhận ra rằng hiếm khi mọi người tới lấy cùng lúc. Thế là có nơi đem tiền gửi đi làm ăn, viết giấy nhiều hơn sắt. Làm ăn thua thì người cầm giấy tới cửa, tiệm không trả nổi. Một số tiệm vỡ. Kiện cáo khắp nơi."
+],
+[
+"p",
+"Triều đình nhà Tống bèn vào cuộc, giành luôn việc in giấy. Năm 1.024, tờ tiền giấy chính thức của nhà nước ra đời, đóng nhiều con dấu để chống giả. Trên cả thế giới, đây là nơi đầu tiên làm chuyện ấy. Châu Âu phải mấy trăm năm sau mới theo."
+],
+[
+"table",
+[
+[
+"Triều đình vào cuộc",
+"Con số"
+],
+[
+"Lập cơ quan quản lý",
+"<b>Năm 1023</b>"
+],
+[
+"Tờ tiền chính thức",
+"<b>Năm 1024</b>"
+],
+[
+"Chống giả",
+"<b>Nhiều con dấu</b>"
+]
+]
+],
+[
+"h2",
+"Vì sao in thêm tiền thì mất giá?"
+],
+[
+"p",
+"Mọi thứ chạy tốt được một thời gian. Rồi có chiến tranh, triều đình cần tiền nuôi quân. Thu thêm thuế thì dân kêu. In thêm giấy thì chẳng ai kêu, ít nhất là lúc đầu. Thế là họ in. In nhiều hơn số tiền kim loại để bảo đảm. Tờ giấy vẫn đẹp như cũ, chỉ là nó hứa quá lời."
+],
+[
+"p",
+"Tưởng tượng một hòn đảo có 10 bao gạo và 10 tờ tiền. Mỗi bao một tờ. Đêm nay có người in thêm 10 tờ. Sáng mai vẫn đúng 10 bao gạo, nên mỗi bao thành hai tờ. Không ai giàu lên cả. Chỉ người cầm tờ tiền từ hôm trước là nghèo đi. Lạm phát là thế."
+],
+[
+"table",
+[
+[
+"Vì sao in thêm thì mất giá",
+"Con số"
+],
+[
+"Có 10 bao gạo, 10 tờ tiền",
+"<b>1 tờ một bao</b>"
+],
+[
+"Vẫn 10 bao, in thành 20 tờ",
+"<b>2 tờ một bao</b>"
+],
+[
+"Gạo nhiều thêm",
+"<b>Không bao nào</b>"
+]
+]
+],
+[
+"p",
+"Tới thời nhà Nguyên, Marco Polo từ châu Âu sang, thấy cả một đế quốc mua bán bằng giấy thì kinh ngạc lắm. Quê ông lúc ấy chỉ có vàng bạc. Nhưng cũng trong cuối thế kỷ 13, giấy in quá nhiều đã khiến nhiều tờ tiền cũ gần như không còn giá trị. Người ta lại quay về với bạc và tiền xu."
+],
+[
+"p",
+"Điều buồn cười là nhìn bằng mắt thì chẳng ai biết. Mực vẫn đậm, dấu vẫn đỏ, giấy vẫn dày. Người bán chỉ thấy hôm qua một tờ đổi được bao gạo, giờ thì phải hai. Tiền mất giá không gây tiếng động. Nó giống cục nước đá để trên bàn: vẫn là nước đá, chỉ nhỏ hơn mỗi lần ta quay lại."
+],
+[
+"h2",
+"Giữ tiền thế nào để đỡ mất giá?"
+],
+[
+"p",
+"Chắc nhà nào cũng có câu chuyện về ông bà cất tiền trong hòm. Cất để cho con cháu, cất rất kỹ, không thiếu một tờ. Tới lúc mở ra, số tiền ngày xưa mua được con trâu thì chỉ còn đủ mua vài bát phở. Không ai lấy trộm cả. Thời gian đã tiêu giùm."
+],
+[
+"p",
+"Bài học đi thẳng tới cái ví của ta. Tiền giấy rất tiện để tiêu trong tuần này, tháng này. Còn để cất 20 năm dưới gối thì con số vẫn y nguyên, mà thứ mua được cứ ít dần. Ngày xưa, người giữ ruộng, giữ nghề, đi qua cơn mất giá dễ hơn người giữ hòm giấy."
+],
+[
+"table",
+[
+[
+"Bên nào",
+"Chuyện gì xảy ra"
+],
+[
+"<b>Người giữ tờ tiền</b>",
+"Con số y nguyên<br>Mua được ít dần"
+],
+[
+"<b>Người giữ ruộng, hàng, nghề</b>",
+"Con số lên xuống<br>Vẫn làm ra của cải"
+]
+]
+],
+[
+"p",
+"Có thể chia cái ví thành mấy ngăn."
+],
+[
+"ul",
+[
+"Tiền cần trong năm thì giữ tiền mặt cho tiện.",
+"Tiền chưa dùng thì gửi có lãi.",
+"Tiền để rất lâu thì tìm thứ tự nó làm ra của cải.",
+"Và với mỗi ngăn, chỉ cần hỏi: lãi có hơn mức tăng giá ngoài chợ không."
+]
+],
+[
+"p",
+"Nói cho công bằng, tiền giấy là một phát minh tuyệt vời. Không có nó, buôn bán chẳng đi xa được. Các nước giờ cũng có luật và ngân hàng trung ương để giữ cho máy in không chạy bậy, có nơi làm tốt, có nơi chưa. Lỗi chưa bao giờ nằm ở tờ giấy. Lỗi nằm ở người giữ lời hứa."
+],
+[
+"h2",
+"Tự kiểm tra 3 câu"
+],
+[
+"html",
+"<div class=\"thu\"><details><summary>1. Tờ giao tử có giá nhờ đâu?</summary><p>Nhờ người ta tin rằng cần thì đổi lại được tiền kim loại đang gửi.</p></details><details><summary>2. Đảo có 10 bao gạo, số tờ tiền từ 10 lên 20. Giá một bao gạo thành bao nhiêu?</summary><p>Từ 1 tờ thành 2 tờ, vì gạo không nhiều thêm. Đây là ví dụ giả định.</p></details><details><summary>3. Ai chịu thiệt khi tiền được in thêm quá nhiều?</summary><p>Người đang cầm nhiều tiền giấy, vì con số giữ nguyên mà mua được ít hơn.</p></details></div>"
+],
+[
+"html",
+"<div class=\"src\"><b>Nguồn, bấm để tự kiểm:</b> <a href=\"https://www.worldhistory.org/article/3002/paper-money-in-song-china/\" target=\"_blank\" rel=\"noopener nofollow\">World History Encyclopedia</a> · <a href=\"https://en.wikipedia.org/wiki/Jiaozi_(currency)\" target=\"_blank\" rel=\"noopener nofollow\">Wikipedia</a> · <a href=\"https://rethinkq.adp.com/artifact-paper-money-china/\" target=\"_blank\" rel=\"noopener nofollow\">ADP – hiện vật tiền giấy</a> · <a href=\"https://www.buzzsprout.com/1234292/episodes/16459022-jiaozi-the-world-s-first-official-paper-money\" target=\"_blank\" rel=\"noopener nofollow\">CGTN Radio</a>. Phép tính có chữ \"ví dụ\" là em tự tính để dễ hình dung.</div>"
+]
+]
+},
+{
+"slug": "hieu-ung-so-huu-la-gi-thi-nghiem-chiec-coc",
+"kw": "hiệu ứng sở hữu là gì",
+"grp": 5,
+"date": "2027-01-02",
+"mo": "2027-01-02",
+"title": "Hiệu ứng sở hữu là gì? Thí nghiệm 1 chiếc cốc, 2 cái giá",
+"desc": "Hiệu ứng sở hữu khiến ta đòi giá gấp đôi cho thứ đang giữ. Thí nghiệm chiếc cốc năm 1990 và 4 cách định giá nhà, xe, cổ phiếu cho tỉnh hơn.",
+"faq": [
+[
+"Hiệu ứng sở hữu là gì?",
+"Là việc ta định giá một món đồ cao hơn chỉ vì mình đang sở hữu nó."
+],
+[
+"Thí nghiệm chiếc cốc cho kết quả gì?",
+"Người đang có cốc đòi giá khoảng gấp đôi mức người mua chịu trả, dù cốc được phát ngẫu nhiên (Kahneman, Knetsch, Thaler, 1990)."
+],
+[
+"Hiệu ứng sở hữu có luôn đúng không?",
+"Không. Các nghiên cứu ngoài phòng thí nghiệm cho kết quả lúc rõ lúc mờ, và nguyên nhân vẫn còn tranh cãi."
+]
+],
+"rel": [
+"thien-kien-neo-gia-la-gi",
+"chi-phi-chim-la-gi-chuyen-may-bay-concorde",
+"hieu-ung-diderot-la-gi-mua-mot-mon-keo-ca-loat",
+"giau-nha-dat-thieu-tien-mat"
+],
+"body": [
+[
+"p",
+"Có bao giờ anh chị rao bán cái xe máy cũ, rồi tự ái vì người ta trả thấp quá không? Ta thấy họ ép giá. Họ thấy ta trên trời. Lạ là cả hai đều thật lòng. Có một thí nghiệm với mấy chiếc cốc uống cà phê giải thích đúng chuyện này."
+],
+[
+"p",
+"Người ta vào lớp học, phát ngẫu nhiên cho một nửa sinh viên mỗi người một chiếc cốc. Cốc thường thôi, có in tên trường. Rồi cho hai bên mua bán. Ai thích cốc thì mua, ai không thích thì bán. Cốc chia ngẫu nhiên, nên đáng lẽ phải có khoảng một nửa số cốc đổi chủ."
+],
+[
+"table",
+[
+[
+"Thí nghiệm chiếc cốc",
+"Chi tiết"
+],
+[
+"Một nửa lớp",
+"<b>Được tặng cốc</b>"
+],
+[
+"Nửa còn lại",
+"<b>Được ngắm cốc</b>"
+],
+[
+"Sau đó",
+"<b>Cho mua bán</b>"
+]
+]
+],
+[
+"h2",
+"Kết quả thí nghiệm chiếc cốc"
+],
+[
+"p",
+"Nhưng rất ít cốc được bán. Người đang có cốc đòi giá khoảng gấp đôi mức người mua chịu trả. Mới mấy phút trước, họ còn chưa hề có chiếc cốc ấy. Chỉ cần cầm vào tay, nghĩ rằng nó là của mình, thế là nó đắt lên."
+],
+[
+"table",
+[
+[
+"Giá mong muốn cho cùng một chiếc cốc",
+"Con số"
+],
+[
+"Người muốn mua",
+"<b>Trả 1 đồng</b>"
+],
+[
+"Người đang có",
+"<b>Đòi khoảng 2 đồng</b>"
+]
+]
+],
+[
+"p",
+"Các nhà nghiên cứu nghĩ: chắc tại chưa quen. Thế là cho mua bán lại nhiều vòng, để mọi người học cách trả giá. Kết quả vẫn y như thế. Không phải họ tham, không phải họ dốt. Đó là cách đầu óc người ta tính giá: thứ đang giữ nặng hơn thứ chưa có."
+],
+[
+"h2",
+"Vì sao thứ đang có lại thấy quý hơn?"
+],
+[
+"p",
+"Cùng một chiếc cốc, người mua thấy là được thêm, người bán thấy là mất đi. Mà cảm giác mất thường mạnh hơn cảm giác được. Nên hai người đang nhìn hai chiếc cốc khác nhau, dù trên bàn chỉ có một. Người ta gọi đó là hiệu ứng sở hữu."
+],
+[
+"table",
+[
+[
+"Bên nào",
+"Chuyện gì xảy ra"
+],
+[
+"<b>Người mua nghĩ</b>",
+"Được thêm một chiếc cốc<br>Vui một chút"
+],
+[
+"<b>Người bán nghĩ</b>",
+"Mất đi chiếc cốc<br>Tiếc nhiều hơn"
+]
+]
+],
+[
+"p",
+"Người bán hàng hiểu điều này rất rõ. Cứ mang về dùng thử, không thích thì trả lại. Lái thử vài hôm. Tháng đầu miễn phí. Họ không sợ ta trả, vì họ biết sau vài tuần món đồ đã thành của ta. Và lúc ấy trả lại có cảm giác như bị lấy mất."
+],
+[
+"h2",
+"Hiệu ứng sở hữu khi bán nhà, bán cổ phiếu"
+],
+[
+"p",
+"Bán căn nhà đã ở 20 năm là khó nhất. Ta nhớ cây xoài tự tay trồng, vết bút chì đo chiều cao của con trên cánh cửa. Người mua thì chỉ thấy tường thấm và ngõ hẹp. Ta đòi 4 tỷ, họ trả 3 tỷ. Chênh nhau 1 tỷ ấy, có khi toàn là kỷ niệm."
+],
+[
+"p",
+"Với cổ phiếu cũng vậy. Mã chưa mua thì ta soi như soi đồng hồ cũ. Mua xong, tự nhiên ta thành luật sư cho nó. Tin tốt thì gật gù, tin xấu thì bảo báo chí thổi phồng. Công ty có khác gì đâu. Chỉ là nó đã nằm trong tài khoản của ta."
+],
+[
+"table",
+[
+[
+"Bên nào",
+"Chuyện gì xảy ra"
+],
+[
+"<b>Cổ phiếu chưa có</b>",
+"Soi từng con số<br>Hỏi đủ thứ"
+],
+[
+"<b>Cổ phiếu đang có</b>",
+"Tìm tin tốt để đọc<br>Bỏ qua tin xấu"
+]
+]
+],
+[
+"p",
+"Có một cách để đặt chiếc cốc xuống. Đang giữ một mã trị giá 50 triệu, thử tưởng tượng trong tay là 50 triệu tiền mặt. Có mua lại đúng mã ấy không? Nếu ngập ngừng, thì thứ đang giữ ta lại không phải là công ty, mà là chữ của ta."
+],
+[
+"table",
+[
+[
+"Câu hỏi trả lại chiếc cốc",
+"Con số"
+],
+[
+"Đang giữ mã trị giá",
+"<b>50 triệu</b>"
+],
+[
+"Tưởng tượng",
+"<b>Có 50 triệu tiền mặt</b>"
+],
+[
+"Câu hỏi",
+"<b>Có mua lại nó không?</b>"
+]
+]
+],
+[
+"p",
+"Quay lại chiếc xe máy cũ lúc đầu. Ta nhớ nó chở ta đi thi, đi cưới, đi đẻ. Người mua chỉ nhìn cái lốp mòn và tiếng máy kêu. Họ không vô tình. Họ chưa từng ngồi sau xe ấy đi qua đoạn đời nào cả. Muốn bán được, ta phải kể tình trạng cái máy, đừng kể chuyện đời ta."
+],
+[
+"h2",
+"4 cách định giá tỉnh hơn"
+],
+[
+"p",
+"Bốn cách để tính giá tỉnh hơn."
+],
+[
+"ul",
+[
+"Hỏi giá ba người không quen, đừng hỏi người nhà.",
+"Xem món giống hệt đang bán bao nhiêu.",
+"Với cổ phiếu, viết ra lý do mua rồi đọc lại mỗi quý.",
+"Và tự hỏi: nếu chưa có nó, ta sẽ mua ở giá nào?"
+]
+],
+[
+"p",
+"Mẹo nhỏ cho ai có cái tủ đầy đồ. Nhờ một người bạn dọn giùm, rồi dọn lại giùm họ. Người ngoài nhìn cái áo 10 năm chưa mặc là biết ngay. Còn ta thì cầm lên, nhớ ra một chuyến đi, rồi lại gấp vào. Với danh mục đầu tư, một người bạn thẳng tính cũng quý như thế."
+],
+[
+"p",
+"Nói cho công bằng, giới nghiên cứu vẫn còn tranh cãi. Ra ngoài phòng thí nghiệm, kết quả lúc rõ lúc mờ, và người buôn bán chuyên nghiệp ít mắc hơn. Vả lại, quý đồ đang có chẳng có gì xấu. Kỷ niệm có giá thật. Chỉ là người mua không trả tiền cho phần kỷ niệm ấy."
+],
+[
+"p",
+"Sau thí nghiệm, sinh viên mang cốc về, chắc có người còn dùng tới tận bây giờ. Chiếc cốc chẳng bao giờ biết nó từng được trả hai cái giá. Đồ vật thì không đổi. Thứ đổi là chỗ đứng của người đang nhìn."
+],
+[
+"h2",
+"Tự kiểm tra 3 câu"
+],
+[
+"html",
+"<div class=\"thu\"><details><summary>1. Vì sao thí nghiệm phải phát cốc ngẫu nhiên?</summary><p>Để hai nhóm thích cốc như nhau. Chênh lệch giá khi đó là do việc đang giữ cốc, không phải do sở thích.</p></details><details><summary>2. Vì sao cửa hàng thích cho dùng thử?</summary><p>Dùng vài tuần, món đồ đã thành của ta, trả lại có cảm giác bị mất.</p></details><details><summary>3. Câu hỏi nào giúp nhìn lại cổ phiếu đang giữ?</summary><p>Nếu trong tay là tiền mặt, ta có mua lại đúng mã ấy ở giá này không.</p></details></div>"
+],
+[
+"html",
+"<div class=\"src\"><b>Nguồn, bấm để tự kiểm:</b> <a href=\"https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Kahneman_et_al_1990_Experimental_tests.pdf\" target=\"_blank\" rel=\"noopener nofollow\">Bài nghiên cứu 1990 (MIT lưu)</a> · <a href=\"https://en.wikipedia.org/wiki/Endowment_effect\" target=\"_blank\" rel=\"noopener nofollow\">Wikipedia</a> · <a href=\"https://www.nber.org/system/files/working_papers/w19384/w19384.pdf\" target=\"_blank\" rel=\"noopener nofollow\">NBER</a>. Phép tính có chữ \"ví dụ\" là em tự tính để dễ hình dung.</div>"
+]
+]
+},
+{
+"slug": "hieu-ung-ikea-la-gi-tu-lam-tra-cao-hon-63-phan-tram",
+"kw": "hiệu ứng IKEA là gì",
+"grp": 5,
+"date": "2027-01-03",
+"mo": "2027-01-03",
+"title": "Hiệu ứng IKEA là gì? Vì sao đồ tự làm thấy quý hơn 63%",
+"desc": "Hiệu ứng IKEA: người ta trả cao hơn 63% cho món tự lắp. Cách dùng để giữ kế hoạch chi tiêu, dạy con về tiền, và tránh mê công thức đầu tư tự nghĩ.",
+"faq": [
+[
+"Hiệu ứng IKEA là gì?",
+"Là việc ta đánh giá cao hơn những thứ do mình tự làm hoặc tự lắp, dù chúng không tốt hơn đồ làm sẵn."
+],
+[
+"Con số 63% từ đâu ra?",
+"Từ nghiên cứu của Norton, Mochon và Ariely: người tự lắp hộp IKEA chịu trả cao hơn 63% so với người mua hộp y hệt lắp sẵn."
+],
+[
+"Người không khéo tay có mắc hiệu ứng này không?",
+"Có. Nghiên cứu ghi nhận cả ở người không tự nhận là khéo tay."
+]
+],
+"rel": [
+"hieu-ung-so-huu-la-gi-thi-nghiem-chiec-coc",
+"hieu-ung-diderot-la-gi-mua-mot-mon-keo-ca-loat",
+"quy-du-phong-truoc-khi-dau-tu",
+"tam-ly-fomo-va-hoang-loan"
+],
+"body": [
+[
+"p",
+"Nhà anh chị có món đồ nào tự đóng, hơi xiêu, mà ai chê là tự ái không? Cái kệ tủ, cái chuồng chim, chiếc bánh lần đầu nướng bị lép. Người ngoài nhìn thấy cái kệ lệch. Còn ta nhìn thấy cả một buổi chiều chủ nhật."
+],
+[
+"p",
+"Ba nhà nghiên cứu ở Mỹ cho người ta lắp những cái hộp đựng đồ đơn giản, rồi hỏi chịu trả bao nhiêu để mang về. Người tự lắp trả cao hơn 63% so với người nhìn một cái hộp y hệt lắp sẵn. Mà đó chỉ là cái hộp."
+],
+[
+"table",
+[
+[
+"Thí nghiệm cái hộp",
+"Chi tiết"
+],
+[
+"Món dùng để thử",
+"<b>Hộp, Lego, hạc giấy</b>"
+],
+[
+"Tự lắp thì chịu trả",
+"<b>Cao hơn 63%</b>"
+],
+[
+"So với",
+"<b>Hộp y hệt lắp sẵn</b>"
+]
+]
+],
+[
+"h2",
+"Hiệu ứng IKEA là gì?"
+],
+[
+"p",
+"Họ thử tiếp với giấy gấp hình. Người mới tập gấp ra những con hạc nhăn nhúm, mà nghĩ rằng ai cũng sẽ thích. Người ngoài thì thấy đúng là giấy nhàu. Các nhà nghiên cứu gọi đó là hiệu ứng IKEA, theo tên hãng nội thất bắt khách tự về nhà vặn ốc."
+],
+[
+"p",
+"Có hai điều hay. Một là người vụng tay cũng mắc y như người khéo. Hai là phải làm xong mới tính. Ai bị bắt dừng giữa chừng, hoặc lắp xong rồi phải tháo ra, thì chẳng thấy quý nữa. Tình yêu ấy không tới từ công sức. Nó tới từ lúc vặn xong con ốc cuối."
+],
+[
+"table",
+[
+[
+"Bên nào",
+"Chuyện gì xảy ra"
+],
+[
+"<b>Không khéo tay</b>",
+"Vẫn quý món tự làm<br>Hiệu ứng vẫn có"
+],
+[
+"<b>Làm không xong</b>",
+"Chán<br>Hiệu ứng biến mất"
+]
+]
+],
+[
+"h2",
+"Dùng hiệu ứng IKEA để giữ tiền và dạy con"
+],
+[
+"p",
+"Đổi ra tiền cho dễ thấy. Cái hộp lắp sẵn đáng 100 nghìn, thì cái hộp tự lắp ta thấy đáng 163 nghìn. Phần chênh ấy không nằm trong gỗ. Nó nằm trong tay ta. Và điều này dùng vào việc tốt thì rất mạnh."
+],
+[
+"table",
+[
+[
+"Tự tay làm, giữ lâu hơn",
+"Con số"
+],
+[
+"Cái hộp lắp sẵn",
+"<b>100.000 đồng</b>"
+],
+[
+"Cái hộp tự lắp",
+"<b>163.000 đồng</b>"
+],
+[
+"Khác nhau",
+"<b>Chỉ là công của ta</b>"
+]
+]
+],
+[
+"p",
+"Kế hoạch chi tiêu chép trên mạng về thì ba hôm là quên. Còn bảng tự kẻ bằng tay, tự đặt tên từng khoản, ta lại muốn giữ. Trẻ con cũng vậy: con heo đất tự sơn khó đập hơn con heo mua ngoài chợ. Muốn ai theo việc gì tới cùng, hãy để họ tự vặn vài con ốc."
+],
+[
+"p",
+"Dạy con về tiền thì thử cho con tự chọn cái lọ, tự dán nhãn, tự viết món đồ muốn mua. Lọ có thể xấu. Nhưng nó là của con. Ta mà làm hộ cho đẹp thì cái lọ rất xinh, và chẳng ai bỏ đồng nào vào."
+],
+[
+"p",
+"Bữa cơm cũng thế. Đứa nhỏ tự nhặt rau thì bữa ấy ăn hết rau, dù mọi ngày nó chê đắng. Người chồng tự kho nồi cá đầu tiên trong đời, mặn chát, mà ăn rất hào hứng. Muốn cả nhà cùng tiết kiệm, đừng ra lệnh. Hãy chia cho mỗi người một con ốc để vặn."
+],
+[
+"h2",
+"Khi nào hiệu ứng IKEA gây hại?"
+],
+[
+"p",
+"Mặt kia thì đáng lo. Ý tưởng tự nghĩ ra lúc nào cũng thấy hay hơn ý người khác. Cái quán tự tay sơn tường, dù ba tháng vắng khách, vẫn thấy sắp đông. Nhà nghiên cứu còn nói tới chuyện công ty đổ thêm tiền vào dự án hỏng, vì chính sếp là người nghĩ ra nó."
+],
+[
+"p",
+"Người mới đầu tư hay gặp cảnh này. Tự vẽ ra một công thức, mất sáu tháng, đầy bảng tính, nên tin nó lắm. Có người góp ý thì thấy họ không hiểu. Nhưng công bỏ ra không phải là bằng chứng. Cái hộp lắp mất cả buổi mà lệch, thì nó vẫn lệch."
+],
+[
+"table",
+[
+[
+"Bên nào",
+"Chuyện gì xảy ra"
+],
+[
+"<b>Cách tự nghĩ ra</b>",
+"Mất 6 tháng làm<br>Thấy rất đúng"
+],
+[
+"<b>Cách của người khác</b>",
+"Đọc mất 5 phút<br>Thấy tầm thường"
+]
+]
+],
+[
+"h2",
+"4 cách dùng cho khéo"
+],
+[
+"p",
+"Vậy dùng sao cho khéo?"
+],
+[
+"ul",
+[
+"Việc tốt muốn giữ lâu thì tự tay làm.",
+"Việc lớn, nhiều tiền, thì nhờ người ngoài chấm điểm.",
+"Công thức mới thì thử trên giấy trước, tiền thật sau.",
+"Và cứ hỏi: nếu người khác làm ra đúng thứ này, ta chịu trả bao nhiêu?"
+]
+],
+[
+"p",
+"Người chấm điểm tốt nhất là người không vặn con ốc nào trong đó. Không phải người nhà, không phải người cùng làm. Họ nhìn cái kệ và nói: hơi lệch bên trái. Câu ấy nghe đau, mà nhờ nó cái kệ không đổ lên đầu con mình."
+],
+[
+"p",
+"Nói cho công bằng, yêu món đồ tự làm chẳng có gì phải sửa. Đời mà cái gì cũng định giá theo chợ thì buồn lắm. Cái kệ xiêu cứ để đó. Chỉ khi món tự làm ấy đang giữ tiền của cả nhà, ta mới cần đeo kính vào và nhìn như người lạ."
+],
+[
+"p",
+"Nên lần tới khách tới nhà nhìn cái kệ rồi mỉm cười, cứ mỉm cười lại. Nó đáng giá 63% nhiều hơn, trong đúng một căn nhà trên đời. Còn bảng tính, kế hoạch, công thức, thì mời họ ngồi xuống, và nhờ họ chê cho thật kỹ."
+],
+[
+"h2",
+"Tự kiểm tra 3 câu"
+],
+[
+"html",
+"<div class=\"thu\"><details><summary>1. Khi nào hiệu ứng này biến mất?</summary><p>Khi không làm xong, hoặc làm xong rồi phải tháo ra.</p></details><details><summary>2. Muốn con giữ thói quen để dành thì nên làm gì?</summary><p>Để con tự chọn lọ, tự dán nhãn, tự viết món muốn mua, đừng làm hộ.</p></details><details><summary>3. Một công thức đầu tư mất 6 tháng làm ra có chắc là tốt không?</summary><p>Không. Công bỏ ra không phải bằng chứng, cần thử trên giấy và nhờ người ngoài chấm.</p></details></div>"
+],
+[
+"html",
+"<div class=\"src\"><b>Nguồn, bấm để tự kiểm:</b> <a href=\"https://dash.harvard.edu/bitstreams/7312037d-2473-6bd4-e053-0100007fdf3b/download\" target=\"_blank\" rel=\"noopener nofollow\">Bài nghiên cứu (Harvard)</a> · <a href=\"https://en.wikipedia.org/wiki/IKEA_effect\" target=\"_blank\" rel=\"noopener nofollow\">Wikipedia</a> · <a href=\"https://www.qut.edu.au/study/business/insights/the-ikea-effect-how-we-value-the-fruits-of-our-labour-over-instant-gratification\" target=\"_blank\" rel=\"noopener nofollow\">Đại học Công nghệ Queensland</a>. Phép tính có chữ \"ví dụ\" là em tự tính để dễ hình dung.</div>"
+]
+]
+},
+{
+"slug": "5-cau-hoi-vi-sao-toyota-soi-day-andon",
+"kw": "5 câu hỏi vì sao Toyota",
+"grp": 3,
+"date": "2027-01-04",
+"mo": "2027-01-04",
+"title": "5 câu hỏi vì sao của Toyota và sợi dây dừng cả nhà máy",
+"desc": "Ở Toyota, công nhân thấy lỗi được kéo dây gọi người tới, có khi dừng cả dây chuyền. Cách dùng 5 câu hỏi vì sao để sửa chi tiêu và lệnh mua cổ phiếu.",
+"faq": [
+[
+"5 câu hỏi vì sao là gì?",
+"Là cách tìm nguyên nhân gốc bằng cách hỏi vì sao khoảng năm lần liên tiếp, thường được gắn với ông Sakichi Toyoda."
+],
+[
+"Andon là gì?",
+"Là hệ thống đèn và dây báo lỗi trên dây chuyền. Từ andon vốn chỉ chiếc đèn lồng giấy của Nhật."
+],
+[
+"Toyota có còn dùng dây andon không?",
+"Theo Wikipedia, từ năm 2014 Toyota đổi dần sợi dây sang nút bấm."
+]
+],
+"rel": [
+"ky-thu-tien-binh-quan",
+"lego-suyt-pha-san-2003-cat-bot-de-song",
+"xerox-parc-co-may-tinh-tu-1973-ma-van-thua",
+"hieu-ung-ran-ho-mang-duoi-chuot-ha-noi-1902"
+],
+"body": [
+[
+"p",
+"Nếu là công nhân mới vào, thấy một con ốc hơi lỏng, anh chị có dám dừng cả nhà máy không? Ở phần lớn nơi làm việc, câu trả lời là không, sợ bị mắng. Ở Toyota thì có một sợi dây treo ngay trên đầu, và người ta được dạy rằng thấy lỗi thì phải kéo."
+],
+[
+"p",
+"Sợi dây chạy dọc dây chuyền. Kéo một cái, đèn sáng, chuông reo, trưởng nhóm chạy tới. Sửa kịp thì mọi thứ chạy tiếp. Không kịp thì cả dây chuyền dừng lại, cho tới khi tìm ra vì sao. Người kéo dây không bị mắng, mà được cảm ơn."
+],
+[
+"table",
+[
+[
+"Sợi dây andon",
+"Chi tiết"
+],
+[
+"Kéo lần một",
+"<b>Gọi trưởng nhóm</b>"
+],
+[
+"Sửa xong",
+"<b>Chạy tiếp</b>"
+],
+[
+"Chưa xong",
+"<b>Cả dây chuyền dừng</b>"
+]
+]
+],
+[
+"h2",
+"Ý tưởng của Toyota bắt đầu từ đâu?"
+],
+[
+"p",
+"Chuyện bắt đầu từ trước khi có ô tô. Ông Sakichi Toyoda, con một người thợ mộc, thấy máy dệt cứ chạy tiếp khi chỉ đã đứt, làm ra cả tấm vải hỏng. Năm 1.896, ông làm chiếc máy biết tự dừng khi đứt chỉ. Điều hay nhất của nó là biết lúc nào không nên làm tiếp."
+],
+[
+"p",
+"Sau này một hãng của Anh mua bằng sáng chế máy dệt của nhà Toyoda. Ông khuyên con trai Kiichiro lấy tiền ấy làm ô tô. Năm 1937, công ty ô tô Toyota ra đời. Và nó mang theo thói quen của cái máy dệt: thấy sai thì dừng, đừng chạy cho xong."
+],
+[
+"h2",
+"Vì sao dừng lại rẻ hơn chạy tiếp?"
+],
+[
+"p",
+"Dừng cả nhà máy nghe rất tốn. Nhưng cứ thử nghĩ: một con ốc sai mà không dừng thì chiếc sau cũng sai, chiếc sau nữa cũng sai. Tới cuối ngày có cả bãi xe phải tháo ra lắp lại. Dừng 10 phút là cái giá nhìn thấy. Chạy tiếp là cái giá không ai nhìn thấy, cho tới khi nó gửi hóa đơn."
+],
+[
+"table",
+[
+[
+"Bên nào",
+"Chuyện gì xảy ra"
+],
+[
+"<b>Chạy tiếp, sửa sau</b>",
+"Lỗi nhân lên<br>Tìm lại rất lâu"
+],
+[
+"<b>Dừng, sửa ngay</b>",
+"Mất vài phút<br>Lỗi hết ở đó"
+]
+]
+],
+[
+"p",
+"Tính thử một ví dụ giả định. Sửa ngay mất 10 phút. Để tới cuối ngày thì có 100 chiếc phải kiểm lại, mỗi chiếc 10 phút, là 1 nghìn phút. Gấp 100 lần. Mà đó là khi còn may, lỗi chưa ra tới tay khách."
+],
+[
+"table",
+[
+[
+"Một con ốc sai",
+"Con số"
+],
+[
+"Sửa ngay",
+"<b>10 phút</b>"
+],
+[
+"Để cuối ngày",
+"<b>Kiểm lại 100 chiếc</b>"
+],
+[
+"Mỗi chiếc 10 phút",
+"<b>1.000 phút</b>"
+]
+]
+],
+[
+"h2",
+"5 câu hỏi vì sao dùng thế nào?"
+],
+[
+"p",
+"Dừng rồi thì làm gì? Họ hỏi vì sao, năm lần. Máy hỏng, vì sao? Vì cháy cầu chì. Vì sao cháy? Vì quá tải. Vì sao quá tải? Vì thiếu dầu. Vì sao thiếu dầu? Vì bơm yếu. Vì sao bơm yếu? Vì bụi lọt vào. Thay cầu chì thì mai lại cháy. Lắp cái lưới lọc thì hết hẳn."
+],
+[
+"p",
+"Đem về nhà dùng thử. Hết tiền từ ngày 20, vì sao? Vì có một lần mua lớn. Vì sao mua? Vì hôm ấy buồn. Vì sao buồn lại mua? Vì cả tháng không để khoản nào cho vui. Sửa ở câu đầu thì tháng sau hết tiền tiếp. Sửa ở câu cuối thì nhẹ hẳn."
+],
+[
+"table",
+[
+[
+"Hết tiền từ ngày 20, vì sao?",
+"Chi tiết"
+],
+[
+"Vì sao hết tiền?",
+"<b>Một lần mua lớn</b>"
+],
+[
+"Vì sao mua?",
+"<b>Đang buồn</b>"
+],
+[
+"Vì sao buồn lại mua?",
+"<b>Không có khoản vui</b>"
+]
+]
+],
+[
+"h2",
+"Tự đặt sợi dây cho việc đầu tư"
+],
+[
+"p",
+"Người mới mua cổ phiếu hay thiếu đúng sợi dây này. Thua một lệnh thì vào lệnh khác cho kịp, thua tiếp thì vào lớn hơn. Dây chuyền cứ chạy, vải cứ hỏng. Không ai kéo dây, vì dừng lại có cảm giác như chịu thua."
+],
+[
+"p",
+"Có thể tự treo một sợi dây."
+],
+[
+"ul",
+[
+"Thua hai lệnh liền thì nghỉ vài hôm.",
+"Lôi sổ ra xem hồi đó mua vì cái gì.",
+"Hỏi vì sao cho tới gốc.",
+"Sửa đúng một điều, rồi mới chạy lại.",
+"Hai hôm không giao dịch chẳng làm ai nghèo đi.",
+"20 lệnh vội thì có."
+]
+],
+[
+"p",
+"Cái tên của hệ thống ấy cũng dễ thương. Andon vốn là chiếc đèn lồng bằng giấy và tre của người Nhật. Đèn sáng lên không phải để bắt lỗi ai. Nó chỉ nói rằng: chỗ này đang cần người giúp. Một cuốn sổ chi tiêu tốt cũng nên giống chiếc đèn lồng, đừng giống tờ biên bản phạt."
+],
+[
+"h2",
+"Vì sao nhiều nơi bắt chước mà không được?"
+],
+[
+"p",
+"Nhiều công ty tới xem rồi cũng treo dây, mà chẳng ai kéo. Vì kéo xong bị hỏi: ai làm hỏng? Sợi dây chỉ có ích ở nơi mà báo tin xấu được cảm ơn. Trong nhà cũng thế. Con làm vỡ cái ly mà dám nói ngay, là nhà ấy đang có một sợi dây tốt."
+],
+[
+"p",
+"Từ năm 2014, Toyota đổi dần sợi dây thành nút bấm, đỡ vướng víu. Dụng cụ thay được, thói quen thì giữ. Điều đáng học không phải là sợi dây, mà là niềm tin rằng người đứng gần lỗi nhất chính là người nên được quyền dừng."
+],
+[
+"p",
+"Nói cho công bằng, Toyota không hoàn hảo, họ cũng từng phải thu hồi xe. Và không phải việc gì cũng nên dừng, dừng mãi thì chẳng làm xong gì. Mấu chốt là dừng sớm, dừng ngắn, và dừng để hiểu. Dừng xong mà không hỏi vì sao thì chỉ là nghỉ giải lao."
+],
+[
+"h2",
+"Tự kiểm tra 3 câu"
+],
+[
+"html",
+"<div class=\"thu\"><details><summary>1. Kéo dây lần đầu thì dây chuyền có dừng ngay không?</summary><p>Thường là chưa. Lần đầu để gọi trưởng nhóm tới, không xử lý kịp thì mới dừng.</p></details><details><summary>2. Vì sao phải hỏi vì sao nhiều lần?</summary><p>Vì câu trả lời đầu tiên thường chỉ là triệu chứng. Sửa ở đó thì lỗi quay lại.</p></details><details><summary>3. Sợi dây cho nhà đầu tư có thể là gì?</summary><p>Ví dụ thua hai lệnh liền thì nghỉ vài hôm và đọc lại lý do mua.</p></details></div>"
+],
+[
+"html",
+"<div class=\"src\"><b>Nguồn, bấm để tự kiểm:</b> <a href=\"https://mag.toyota.co.uk/toyota-manufacturing-25-objects-andon-cord\" target=\"_blank\" rel=\"noopener nofollow\">Toyota UK Magazine</a> · <a href=\"https://www.leanblog.org/2026/08/where-was-the-first-andon-cord/\" target=\"_blank\" rel=\"noopener nofollow\">Lean Blog</a> · <a href=\"https://business.inquirer.net/?p=433208\" target=\"_blank\" rel=\"noopener nofollow\">Philippine Daily Inquirer</a> · <a href=\"https://en.wikipedia.org/wiki/Andon_(manufacturing)\" target=\"_blank\" rel=\"noopener nofollow\">Wikipedia</a>. Phép tính có chữ \"ví dụ\" là em tự tính để dễ hình dung.</div>"
 ]
 ]
 }
