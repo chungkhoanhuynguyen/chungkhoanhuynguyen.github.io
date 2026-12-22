@@ -21,7 +21,11 @@ def _num(ws):
 _P = ",.:;?!"
 def _fmt(n): return "{:,}".format(n).replace(",", ".")
 def doi(s):
-    return _ma_xang(_doi0(s))
+    s = _ma_xang(_doi0(s))
+    # QL1 22/12: 'cuối năm hai nghìn' ra 'năm 2 nghìn', 'mười mấy năm' ra '10 mấy năm'
+    s = re.sub(r"\b(năm) 2 (?:nghìn|ngàn)\b(?! (?:tỷ|đồng|đô|người|tấn))", r"\1 2000", s, flags=re.I)
+    s = re.sub(r"\b(năm) 2000 (tỷ|triệu) (đồng|đô)", r"\1 2.000 \2 \3", s, flags=re.I)
+    return re.sub(r"\b10 mấy\b", "mười mấy", s)
 # NV1B 19/11: tên loại xăng đọc 'E năm', 'E mười', 'RON chín mươi lăm' → phụ đề E5, E10, RON95 (V1 NONG1911A ra 'Enăm', 'RONchín 15')
 def _ma_xang(s):
     s = re.sub(r"\b(\d{3,4}) ([A-Z])\b(?![a-zà-ỹ])", r"\1\2", s)   # NV1 24/11: '991 B' → '991B' (mã đường, lô hàng)
