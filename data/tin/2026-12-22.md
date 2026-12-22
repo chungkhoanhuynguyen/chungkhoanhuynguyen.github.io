@@ -3,6 +3,9 @@
 - **[6] Iran tuyên bố tấn công hệ thống Patriot của Mỹ tại Kuwait** – Tuổi Trẻ Thế giới · 12/22/2026 10:21
   Iran tuyên bố đã sử dụng tên lửa tấn công vị trí triển khai hệ thống Patriot của Mỹ tại một căn cứ không quân ở Kuwait.
   https://tuoitre.vn/iran-tuyen-bo-tan-cong-he-thong-patriot-cua-my-tai-kuwait-100261222090916955.htm
+- **[6] Tàu sân bay Liêu Ninh của Trung Quốc lập kỷ lục triển khai dài ngày** – Thanh Niên Thế giới · Tue, 22 Dec 26 1
+  Nhóm tác chiến tàu sân bay Liêu Ninh của Trung Quốc vừa hoàn thành đợt huấn luyện kéo dài hơn 2 tháng mà không ghé cảng, lập kỷ lục thời gian hoạt động liên tục trên biển từ trước đến nay của nhóm tàu này.
+  https://thanhnien.vn/tau-san-bay-lieu-ninh-cua-trung-quoc-lap-ky-luc-trien-khai-dai-ngay-185261222172619835.htm
 - **[6] Mỹ siết xuất khẩu chip AI, Trung Quốc và châu Âu đồng loạt lên tiếng** – Thanh Niên Thế giới · Tue, 22 Dec 26 0
   Quốc hội Mỹ đã thông qua dự luật tăng cường kiểm soát xuất khẩu chip phục vụ trí tuệ nhân tạo (AI), động thái thu hút sự quan tâm của Trung Quốc và các đối tác thương mại của Washington.
   https://thanhnien.vn/my-siet-xuat-khau-chip-ai-trung-quoc-va-chau-au-dong-loat-len-tieng-18526122207120511.htm
@@ -18,12 +21,9 @@
 - **[5] Iran tuyên bố tấn công hệ thống phòng thủ tên lửa Patriot Mỹ** – Thanh Niên Thế giới · Tue, 22 Dec 26 1
   Lực lượng vệ binh cách mạng Hồi giáo Iran (IRGC) tuyên bố tấn công hệ thống phòng thủ tên lửa Patriot của Mỹ tại Kuwait trong động thái được cho là nhằm đáp trả Mỹ.
   https://thanhnien.vn/iran-tuyen-bo-tan-cong-he-thong-phong-thu-ten-lua-patriot-my-18526122211245749.htm
-- **[5] Thượng nghị sĩ Mỹ muốn điều trần về quyết định của ông Trump đối với Iran** – Thanh Niên Thế giới · Sat, 19 Dec 26 2
-  Sau chiến thắng trong cuộc bầu cử giữa nhiệm kỳ, các nghị sĩ đảng Dân chủ Mỹ đang chuẩn bị tăng cường giám sát chính sách đối ngoại của Tổng thống Donald Trump, đặc biệt liên quan vấn đề Iran và Ukraine.
-  https://thanhnien.vn/thuong-nghi-si-my-muon-dieu-tran-ve-quyet-dinh-cua-ong-trump-doi-voi-iran-185261219195424652.htm
-- **[4] Sinh viên Trung Quốc khởi nghiệp bằng dịch vụ bầu bạn với người già** – VnExpress Thế giới · Tue, 22 Dec 2026
-  Một sinh viên Trung Quốc mở dịch vụ tìm người bầu bạn cho người cao tuổi, đáp ứng nhu cầu hỗ trợ tinh thần nhưng gây tranh luận về chi phí và sự chân thành.
-  https://vnexpress.net/sinh-vien-trung-quoc-khoi-nghiep-bang-dich-vu-bau-ban-voi-nguoi-gia-5158747.html
+- **[4] Nhóm nghị sĩ Mỹ kêu gọi bán 100 tiêm kích F-16 cho Ukraine** – VnExpress Thế giới · Tue, 22 Dec 2026
+  Hơn 60 nghị sĩ Mỹ gửi thư kêu gọi bán ít nhất 100 tiêm kích F-16 cho Ukraine, đề nghị chính quyền ông Trump nhanh chóng thực hiện điều này.
+  https://vnexpress.net/nhom-nghi-si-my-keu-goi-ban-100-tiem-kich-f-16-cho-ukraine-5158913.html
 - **[4] Bà Ngô Phương Ly khai mạc triển lãm mỹ thuật Việt Nam tại Singapore** – VnExpress Thế giới · Mon, 21 Dec 2026
   Bà Ngô Phương Ly, phu nhân Tổng Bí thư, Chủ tịch nước Tô Lâm, cùng phu nhân Tổng thống Singapore dự triển lãm mỹ thuật Việt Nam tại nước này, thúc đẩy giao lưu nghệ thuật hai nước.
   https://vnexpress.net/ba-ngo-phuong-ly-khai-mac-trien-lam-my-thuat-viet-nam-tai-singapore-5158652.html
