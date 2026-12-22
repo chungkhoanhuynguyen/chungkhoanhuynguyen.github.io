@@ -28,16 +28,19 @@ da = json.load(open(DD)) if os.path.exists(DD) else []
 def load_S(p):
     g = {}; exec(open(p, encoding="utf-8").read(), g); return g.get("S", {}), g.get("META", {})
 
+# QL1 22/12: lô 21/12 dựng gấp không có DAT.txt nên máy hết nguồn. Video ĐÃ CÔNG KHAI trên kênh chính thì coi là nguồn hợp lệ.
+try: LEN = {x.get("t", "").strip().lower() for x in json.load(open("data/view/hist.json")).values() if x.get("k") == "chinh"}
+except Exception: LEN = set()
 nguon = []  # (key, scenes, meta, lô)
 for d in sorted(glob.glob(f"{Q}/2026*"))[-40:]:
-    if not os.path.exists(f"{d}/DAT.txt") or not os.path.exists(f"{d}/video_dai.py"): continue
-    dat = open(f"{d}/DAT.txt", encoding="utf-8").read()
+    if not os.path.exists(f"{d}/video_dai.py"): continue
+    dat = open(f"{d}/DAT.txt", encoding="utf-8").read() if os.path.exists(f"{d}/DAT.txt") else ""
     try: S, M = load_S(f"{d}/video_dai.py")
     except Exception as e: print("bo", d, e); continue
     mj = json.load(open(f"{d}/meta.json")) if os.path.exists(f"{d}/meta.json") else M
     for k, sc in S.items():
         m = mj.get(k, {})
-        if k in da or k not in dat or m.get("kenh") != "@chungkhoanhuynguyen" or str(m.get("ngay", "9")) >= str(ngay_dang): continue  # kênh chính phải đăng trước
+        if k in da or (k not in dat and str(m.get("title", "")).strip().lower() not in LEN) or m.get("kenh") != "@chungkhoanhuynguyen" or str(m.get("ngay", "9")) >= str(ngay_dang): continue  # kênh chính phải đăng trước
         nguon.append((k, sc, m, d))
 print("nguon", len(nguon))
 

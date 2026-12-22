@@ -37,6 +37,9 @@ for p in pages:
 for t, ps in titles.items():
     if len(ps) > 1: canh.append(f"trùng tiêu đề '{t[:50]}': {', '.join(ps[:3])}")
 sm = open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read(); n = sm.count("<loc>")
+import re as _re, datetime as _dt  # (22/12) 10 trang từng ghi lastmod ở tương lai
+_mai = (_dt.datetime.now(_dt.timezone.utc) + _dt.timedelta(hours=7)).strftime("%Y-%m-%d"); _tl = [x for x in _re.findall(r"<lastmod>(\d{4}-\d\d-\d\d)", sm) if x > _mai]
+if _tl: loi.append(f"sitemap có {len(_tl)} trang ghi ngày tương lai ({max(_tl)})")
 MIN = int(open(os.path.join(ROOT, "_kiem/sitemap_min.txt")).read().strip()) if os.path.exists(os.path.join(ROOT, "_kiem/sitemap_min.txt")) else 0
 if n < MIN * 0.95: loi.append(f"sitemap chỉ còn {n} URL (mốc {MIN}) – có thể bị ghi đè thiếu")
 for u in re.findall(r"<loc>https://chungkhoanhuynguyen\.com(/[^<]*)</loc>", sm):
