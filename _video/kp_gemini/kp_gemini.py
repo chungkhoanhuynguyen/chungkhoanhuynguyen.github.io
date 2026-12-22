@@ -19,7 +19,7 @@ CAM = re.compile(r"hư cấu|môi giới|\bMBS\b|mua ngay|nên mua|nên bán|ch�
 Q = "_video/queue"; DD = "_video/kp_gemini/da_dung.json"
 today = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) + dt.timedelta(hours=7); ngay_dang = (today + dt.timedelta(days=1)).date()
 # QL1 18/12 (anh Huy: "ytb phụ cứ làm trước hẹn lịch trước cả tháng"): mỗi lượt lấy NGÀY KẾ TIẾP sau ngày kênh phụ đã xếp xa nhất, tối đa 31 ngày tới
-_xa = [str(v.get("ngay", ""))[:10] for f in glob.glob(f"{Q}/*_kpg/meta.json") for v in json.load(open(f)).values() if isinstance(v, dict)]
+_xa = [str(v.get("ngay", ""))[:10] for f in glob.glob(f"{Q}/*_kpg/meta.json")+glob.glob(f"{Q}/*_tay/meta.json") for v in json.load(open(f)).values() if isinstance(v, dict)]
 _xa = max([x for x in _xa if re.match(r"\d{4}-\d\d-\d\d", x)] or [str(ngay_dang - dt.timedelta(days=1))])
 ngay_dang = max(ngay_dang, dt.date.fromisoformat(_xa) + dt.timedelta(days=1))
 if ngay_dang > (today + dt.timedelta(days=31)).date(): print("lich kenh phu da kin 31 ngay"); raise SystemExit(0)
