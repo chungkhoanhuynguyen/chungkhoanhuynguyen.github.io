@@ -48,7 +48,7 @@ for d in sorted(glob.glob(f"{Q}/202[67]*")):
         sc = copy.deepcopy(sc)
         for x in sc: x["say"] = " ".join(c for c in re.split(r"(?<=[.!?])\s+", x.get("say", "")) if "hư cấu" not in c.lower())  # câu cũ, đã bỏ từ 10/12
         if any(not x["say"].strip() for x in sc) or "hư cấu" in json.dumps(sc, ensure_ascii=False).lower(): continue
-        if k in KHONG_BEN or NONG.search(str(m.get("title", ""))) or len(NONG_LOI.findall(" ".join(x["say"] for x in sc))) > 3 or CAM.search(" ".join(x["say"] for x in sc)) or len(sc) < 25: continue
+        if k in KHONG_BEN or NONG.search(str(m.get("title", ""))) or len(NONG_LOI.findall(" ".join(x["say"] for x in sc))) > 3 or len(sc) < 14 or sum(len(x["say"].split()) for x in sc) < 750: continue   # từ cấm ở bản gốc: Gemini viết lại, lời cuối vẫn qua chốt CAM
         nguon.append((k, sc, m, d))
 print("nguon", len(nguon))
 
@@ -98,8 +98,7 @@ def kenh_thang(hist="data/view/hist.json", nguong=300, ngay=21, toi_da=3):
 THANG = kenh_thang()
 if THANG is not None:
     print("kenh co Short thang", {k: [v for v, _ in sorted(x, reverse=True)[:3]] for k, x in THANG.items()})
-    if not THANG: print("khong kenh nao co Short >=300 view, khong lam video dai"); raise SystemExit(0)
-    KENH = sorted([k for k in KENH if k[0][-1] in THANG], key=lambda k: list(THANG).index(k[0][-1]))
+    KENH = sorted(KENH, key=lambda k: list(THANG).index(k[0][-1]) if k[0][-1] in THANG else 9)   # anh Huy 23/12 02:19: TẤT CẢ kênh phụ đều có video dài; kênh có Short thắng được chọn nguồn trước
 
 def diem(h, tieu_de):  # số chữ chung với Short thắng, nhân trọng số view
     c = _chu(tieu_de); return sum(v * len(c & _chu(t)) for v, t in (THANG or {}).get(h[-1], []))
@@ -127,7 +126,7 @@ for i, (h, ten, ngach, tk) in enumerate(KENH):
     k0, sc, m0, d0 = ung[0]
     ds = [{"i": j, "chuong": s.get("ch", ""), "loi": s.get("say", "")} for j, s in enumerate(sc)]
     p = (f"Bạn viết lời đọc video YouTube tiếng Việt cho kênh \"{ten}\" (ngách: {ngach}). Dưới đây là kịch bản đã kiểm chứng của kênh chính "
-         f"\"{m0.get('title','')}\". Viết LẠI lời đọc TỪNG CẢNH (cùng số cảnh, cùng thứ tự, độ dài mỗi cảnh tương đương) GIỮ NGUYÊN chủ đề, nhân vật, câu chuyện và góc nhìn của bản gốc. TUYỆT ĐỐI không ép chuyện sang ngách của kênh: chuyện mua nhà vẫn là chuyện mua nhà, chuyện đi làm vẫn là chuyện đi làm; không tự thêm các từ dòng tiền, lướt sóng, danh mục, nhà đầu tư, cổ đông, thanh khoản, đòn bẩy nếu cảnh gốc không có. Câu ngắn, từ đời thường, người mới nghe một lần là hiểu; nhắc tới ai thì phải rõ là ai; không văn hoa, không thêm từ đệm; viết một trăm năm mươi triệu chứ không viết một trăm rưỡi triệu, "
+         f"\"{m0.get('title','')}\". Viết LẠI lời đọc TỪNG CẢNH (cùng số cảnh, cùng thứ tự, độ dài mỗi cảnh tương đương) GIỮ NGUYÊN chủ đề, nhân vật, câu chuyện và góc nhìn của bản gốc. TUYỆT ĐỐI không ép chuyện sang ngách của kênh: chuyện mua nhà vẫn là chuyện mua nhà, chuyện đi làm vẫn là chuyện đi làm; không tự thêm các từ dòng tiền, lướt sóng, danh mục, nhà đầu tư, cổ đông, thanh khoản, đòn bẩy nếu cảnh gốc không có. Câu ngắn, từ đời thường, người mới nghe một lần là hiểu; nhắc tới ai thì phải rõ là ai; bản này sẽ đăng vào tháng một hoặc tháng hai năm 2027 nên KHÔNG viết năm nay, năm ngoái, năm sau mà ghi rõ năm (bản gốc viết cuối năm 2026: năm nay là hai nghìn không trăm hai mươi sáu, năm ngoái là hai nghìn không trăm hai mươi lăm, năm sau là hai nghìn không trăm hai mươi bảy); không văn hoa, không thêm từ đệm; viết một trăm năm mươi triệu chứ không viết một trăm rưỡi triệu, "
          "xưng 'em', gọi người xem là 'anh chị' (KHÔNG gọi nhân vật trong truyện là 'anh chị'), giọng kể tự nhiên, thong thả, xem tháng nào cũng hợp (KHÔNG giọng bản tin, không 'tin nóng', 'mới đây', 'hôm nay'; số gắn với thời điểm nào thì giữ rõ thời điểm đó), câu mới hoàn toàn (không chép nguyên câu). BẮT BUỘC: giữ đúng mọi con số, ngày, tên như bản gốc, "
          "số vẫn VIẾT BẰNG CHỮ như bản gốc; KHÔNG thêm số hay sự kiện mới; không hô mua bán, không dự báo giá, không khuyến nghị, không dùng các từ "
          "'môi giới', 'MBS', 'hư cấu'; CẢNH 1 PHẢI mở bằng một câu hỏi thẳng tới anh chị, đúng chuyện của kịch bản, có dấu hỏi chấm; cảnh cuối PHẢI kết thúc bằng một câu hỏi mở, ký tự cuối cùng là dấu ?, không mời xem kênh khác. "
@@ -154,6 +153,7 @@ for i, (h, ten, ngach, tk) in enumerate(KENH):
     print("tra ve loi goc", h, sorted(sai), "/", len(sc))
     if len(sai) > len(sc) * 0.5: print("bo kenh", h, "sai qua nua so canh"); continue
     for j in sai: r["loi"][j] = goc[j]
+    r["loi"] = [re.sub(r"\bnăm ngoái\b", "năm hai nghìn không trăm hai mươi lăm", re.sub(r"\bnăm nay\b", "năm hai nghìn không trăm hai mươi sáu", x)) for x in r["loi"]]
     txt = " ".join(r["loi"]) + r.get("title", "")
     la = so(r.get("title", "")) - so(m0.get("title", "") + " " + m0.get("mo_ta", "") + " " + json.dumps(sc, ensure_ascii=False))
     tt = r.get("title", "")

@@ -22,7 +22,7 @@ jobs:
       - env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GH_TOKEN: ${{ github.token }}
-          N: ${{ github.event.inputs.so_ngay || '1' }}
+          N: ${{ github.event.inputs.so_ngay || '3' }}
           CHI_VIET: ${{ github.event.inputs.chi_viet || '1' }}
         run: |
           git config user.name "hn-bot"; git config user.email "hn-bot@users.noreply.github.com"
