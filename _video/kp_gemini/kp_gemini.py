@@ -127,11 +127,11 @@ for i, (h, ten, ngach, tk) in enumerate(KENH):
     k0, sc, m0, d0 = ung[0]
     ds = [{"i": j, "chuong": s.get("ch", ""), "loi": s.get("say", "")} for j, s in enumerate(sc)]
     p = (f"Bạn viết lời đọc video YouTube tiếng Việt cho kênh \"{ten}\" (ngách: {ngach}). Dưới đây là kịch bản đã kiểm chứng của kênh chính "
-         f"\"{m0.get('title','')}\". Viết LẠI lời đọc TỪNG CẢNH (cùng số cảnh, cùng thứ tự, độ dài mỗi cảnh tương đương) theo góc nhìn của ngách, "
+         f"\"{m0.get('title','')}\". Viết LẠI lời đọc TỪNG CẢNH (cùng số cảnh, cùng thứ tự, độ dài mỗi cảnh tương đương) GIỮ NGUYÊN chủ đề, nhân vật, câu chuyện và góc nhìn của bản gốc. TUYỆT ĐỐI không ép chuyện sang ngách của kênh: chuyện mua nhà vẫn là chuyện mua nhà, chuyện đi làm vẫn là chuyện đi làm; không tự thêm các từ dòng tiền, lướt sóng, danh mục, nhà đầu tư, cổ đông, thanh khoản, đòn bẩy nếu cảnh gốc không có. Câu ngắn, từ đời thường, người mới nghe một lần là hiểu; nhắc tới ai thì phải rõ là ai, "
          "xưng 'em', gọi người xem là 'anh chị' (KHÔNG gọi nhân vật trong truyện là 'anh chị'), giọng kể tự nhiên, thong thả, xem tháng nào cũng hợp (KHÔNG giọng bản tin, không 'tin nóng', 'mới đây', 'hôm nay'; số gắn với thời điểm nào thì giữ rõ thời điểm đó), câu mới hoàn toàn (không chép nguyên câu). BẮT BUỘC: giữ đúng mọi con số, ngày, tên như bản gốc, "
          "số vẫn VIẾT BẰNG CHỮ như bản gốc; KHÔNG thêm số hay sự kiện mới; không hô mua bán, không dự báo giá, không khuyến nghị, không dùng các từ "
-         "'môi giới', 'MBS', 'hư cấu'; CẢNH 1 PHẢI mở bằng một câu hỏi thẳng về túi tiền của anh chị, có dấu hỏi chấm; cảnh cuối kết bằng một câu hỏi mở và mời xem video đầy đủ trên kênh chính Chứng Khoán Huy Nguyễn. "
-         "Trả JSON: {\"title\": tiêu đề ≤58 ký tự, câu tiếng Việt tự nhiên, MỞ ĐẦU bằng cụm từ người ta hay tìm (vd 'Giá vàng', 'Lãi suất tiết kiệm', 'Giá đất'), số viết bằng CHỮ SỐ và chỉ dùng số có trong tiêu đề gốc, "
+         "'môi giới', 'MBS', 'hư cấu'; CẢNH 1 PHẢI mở bằng một câu hỏi thẳng tới anh chị, đúng chuyện của kịch bản, có dấu hỏi chấm; cảnh cuối kết bằng một câu hỏi mở và mời xem video đầy đủ trên kênh chính Chứng Khoán Huy Nguyễn. "
+         "Trả JSON: {\"title\": tiêu đề ≤58 ký tự, câu tiếng Việt tự nhiên, MỞ ĐẦU bằng cụm từ người ta hay tìm (vd 'Giá vàng', 'Lãi suất tiết kiệm', 'Giá đất'), số viết bằng CHỮ SỐ và chỉ dùng số có trong tiêu đề gốc, tiêu đề PHẢI nói đúng chuyện chính của kịch bản, "
          "\"chuong\": [tên chương mỗi cảnh], \"loi\": [lời đọc mỗi cảnh], \"tags\": [6 thẻ], \"mo_ta2\": 2 câu tóm tắt có từ khoá}.\n"
          + json.dumps(ds, ensure_ascii=False))
     import time
@@ -144,7 +144,9 @@ for i, (h, ten, ngach, tk) in enumerate(KENH):
         r = None
     if not r or len(r.get("loi", [])) != len(sc): print("bo kenh", h, "gemini sai"); continue
     goc = [s.get("say", "") for s in sc]; r["loi"] = [str(x) for x in r["loi"]]
-    sai = set(lech_so(goc, r["loi"])) | {j for j, x in enumerate(r["loi"]) if CAM.search(x)}
+    LEN_NGACH = re.compile(r"dòng tiền|lướt sóng|danh mục|nhà đầu tư|cổ đông|thanh khoản|đòn bẩy|báo cáo tài chính|niêm yết|giải ngân|thoái vốn|FOMO", re.I)   # QL1 22/12: 6 lô bị loại vì ép chuyện nhà cửa sang chứng khoán
+    lac = {j for j, x in enumerate(r["loi"]) if {w.lower() for w in LEN_NGACH.findall(x)} - {w.lower() for w in LEN_NGACH.findall(goc[j])}}
+    sai = lac | set(lech_so(goc, r["loi"])) | {j for j, x in enumerate(r["loi"]) if CAM.search(x)}
     ks = gemini("So từng cảnh bản VIẾT LẠI với bản GỐC tiếng Việt. Tìm cảnh mà bản viết lại SAI NGHĨA so với gốc: sai số, sai đơn vị, sai mốc thời gian, sai ai làm gì, sai quan hệ hơn/kém, thêm dữ kiện, "
                 "hoặc câu tối nghĩa. Khác cách diễn đạt thì KHÔNG tính. Trả JSON {\"sai\": [số thứ tự cảnh]}.\n" + json.dumps([{"i": j, "goc": a, "viet_lai": b} for j, (a, b) in enumerate(zip(goc, r["loi"]))], ensure_ascii=False))
     if not isinstance(ks, dict) or not isinstance(ks.get("sai"), list): print("bo kenh", h, "khong soat duoc nghia"); continue
@@ -159,6 +161,9 @@ for i, (h, ten, ngach, tk) in enumerate(KENH):
     if tt.istitle() and len(tt.split()) > 6: r["title"] = tt[0] + tt[1:].lower()
     if CAM.search(txt) or la:
         print("bo kenh", h, "vi pham luat", CAM.findall(txt)[:3], la); continue
+    ca = gemini("Đọc trọn lời một video tiếng Việt như người xem nghe lần đầu. Trả JSON {\"khop\": true/false (tiêu đề nói đúng chuyện chính), \"lien\": true/false (mở bài, nhân vật, mạch chuyện liền nhau, không có đoạn lạc sang chủ đề khác), \"ly_do\": \"ngắn\"}.\nTIÊU ĐỀ: " + r["title"] + "\n" + "\n".join(r["loi"]))
+    if not isinstance(ca, dict) or ca.get("khop") is not True or ca.get("lien") is not True:
+        print("bo kenh", h, "doc ca bai khong dat:", ca); continue
     sc2 = copy.deepcopy(sc)
     for j, s in enumerate(sc2):
         s["say"] = r["loi"][j]
