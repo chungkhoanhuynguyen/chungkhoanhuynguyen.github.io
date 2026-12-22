@@ -31,8 +31,12 @@ def load_S(p):
 # QL1 22/12: lô 21/12 dựng gấp không có DAT.txt nên máy hết nguồn. Video ĐÃ CÔNG KHAI trên kênh chính thì coi là nguồn hợp lệ.
 try: LEN = {x.get("t", "").strip().lower() for x in json.load(open("data/view/hist.json")).values() if x.get("k") == "chinh"}
 except Exception: LEN = set()
+# Anh Huy 22/12 18:18: "các kênh phụ không cần tin hoá hót" -> chỉ lấy đề BỀN, làm trước được cả tháng; bỏ tin theo ngày, mùa vụ, người nổi tiếng.
+NONG = re.compile(r"hôm nay|sáng nay|tuần (này|qua|tới)|phiên|vừa|sắp|mới nhất|cuối năm|tết|noel|giáng sinh|\b\d+ tháng|tháng \d|quý|q[1-4]\b|shark|fed\b|vn-?index|black friday|apec|g20|world cup|11/11|12/12|năm 2027|đề xuất|dự thảo|luật mới|từ 1/|xăng|tỷ giá|đô lên|đồng/lít", re.I)
+KHONG_BEN = set("CH3011EN CH0212AI CH0312VB CH0512CK CH0612VE CH0612GN CH0712NS CH0912TD CH1012XD CH0812DI CH2112CF NONG0112A NONG3011A CH0112MM CH2511MY".split())  # đề gắn với một thời điểm, đọc tay 22/12
+NONG_LOI = re.compile(r"hôm nay|sáng nay|chiều nay|tối qua|hôm qua|tuần này|tuần trước|vừa công bố|mới đây|phiên (hôm|sáng|chiều)", re.I)
 nguon = []  # (key, scenes, meta, lô)
-for d in sorted(glob.glob(f"{Q}/2026*"))[-40:]:
+for d in sorted(glob.glob(f"{Q}/202[67]*")):
     if not os.path.exists(f"{d}/video_dai.py"): continue
     dat = open(f"{d}/DAT.txt", encoding="utf-8").read() if os.path.exists(f"{d}/DAT.txt") else ""
     try: S, M = load_S(f"{d}/video_dai.py")
@@ -41,6 +45,10 @@ for d in sorted(glob.glob(f"{Q}/2026*"))[-40:]:
     for k, sc in S.items():
         m = mj.get(k, {})
         if k in da or (k not in dat and str(m.get("title", "")).strip().lower() not in LEN) or m.get("kenh") != "@chungkhoanhuynguyen" or str(m.get("ngay", "9")) >= str(ngay_dang): continue  # kênh chính phải đăng trước
+        sc = copy.deepcopy(sc)
+        for x in sc: x["say"] = " ".join(c for c in re.split(r"(?<=[.!?])\s+", x.get("say", "")) if "hư cấu" not in c.lower())  # câu cũ, đã bỏ từ 10/12
+        if any(not x["say"].strip() for x in sc) or "hư cấu" in json.dumps(sc, ensure_ascii=False).lower(): continue
+        if k in KHONG_BEN or NONG.search(str(m.get("title", ""))) or len(NONG_LOI.findall(" ".join(x["say"] for x in sc))) > 3 or CAM.search(" ".join(x["say"] for x in sc)) or len(sc) < 25: continue
         nguon.append((k, sc, m, d))
 print("nguon", len(nguon))
 
@@ -120,7 +128,7 @@ for i, (h, ten, ngach, tk) in enumerate(KENH):
     ds = [{"i": j, "chuong": s.get("ch", ""), "loi": s.get("say", "")} for j, s in enumerate(sc)]
     p = (f"Bạn viết lời đọc video YouTube tiếng Việt cho kênh \"{ten}\" (ngách: {ngach}). Dưới đây là kịch bản đã kiểm chứng của kênh chính "
          f"\"{m0.get('title','')}\". Viết LẠI lời đọc TỪNG CẢNH (cùng số cảnh, cùng thứ tự, độ dài mỗi cảnh tương đương) theo góc nhìn của ngách, "
-         "xưng 'em', gọi người xem là 'anh chị' (KHÔNG gọi nhân vật trong truyện là 'anh chị'), giọng kể tự nhiên, câu mới hoàn toàn (không chép nguyên câu). BẮT BUỘC: giữ đúng mọi con số, ngày, tên như bản gốc, "
+         "xưng 'em', gọi người xem là 'anh chị' (KHÔNG gọi nhân vật trong truyện là 'anh chị'), giọng kể tự nhiên, thong thả, xem tháng nào cũng hợp (KHÔNG giọng bản tin, không 'tin nóng', 'mới đây', 'hôm nay'; số gắn với thời điểm nào thì giữ rõ thời điểm đó), câu mới hoàn toàn (không chép nguyên câu). BẮT BUỘC: giữ đúng mọi con số, ngày, tên như bản gốc, "
          "số vẫn VIẾT BẰNG CHỮ như bản gốc; KHÔNG thêm số hay sự kiện mới; không hô mua bán, không dự báo giá, không khuyến nghị, không dùng các từ "
          "'môi giới', 'MBS', 'hư cấu'; CẢNH 1 PHẢI mở bằng một câu hỏi thẳng về túi tiền của anh chị, có dấu hỏi chấm; cảnh cuối kết bằng một câu hỏi mở và mời xem video đầy đủ trên kênh chính Chứng Khoán Huy Nguyễn. "
          "Trả JSON: {\"title\": tiêu đề ≤58 ký tự, câu tiếng Việt tự nhiên, MỞ ĐẦU bằng cụm từ người ta hay tìm (vd 'Giá vàng', 'Lãi suất tiết kiệm', 'Giá đất'), số viết bằng CHỮ SỐ và chỉ dùng số có trong tiêu đề gốc, "
