@@ -21,6 +21,9 @@
 - **[5] Thượng nghị sĩ Mỹ muốn điều trần về quyết định của ông Trump đối với Iran** – Thanh Niên Thế giới · Sat, 19 Dec 26 2
   Sau chiến thắng trong cuộc bầu cử giữa nhiệm kỳ, các nghị sĩ đảng Dân chủ Mỹ đang chuẩn bị tăng cường giám sát chính sách đối ngoại của Tổng thống Donald Trump, đặc biệt liên quan vấn đề Iran và Ukraine.
   https://thanhnien.vn/thuong-nghi-si-my-muon-dieu-tran-ve-quyet-dinh-cua-ong-trump-doi-voi-iran-185261219195424652.htm
+- **[4] Sinh viên Trung Quốc khởi nghiệp bằng dịch vụ bầu bạn với người già** – VnExpress Thế giới · Tue, 22 Dec 2026
+  Một sinh viên Trung Quốc mở dịch vụ tìm người bầu bạn cho người cao tuổi, đáp ứng nhu cầu hỗ trợ tinh thần nhưng gây tranh luận về chi phí và sự chân thành.
+  https://vnexpress.net/sinh-vien-trung-quoc-khoi-nghiep-bang-dich-vu-bau-ban-voi-nguoi-gia-5158747.html
 - **[4] Bà Ngô Phương Ly khai mạc triển lãm mỹ thuật Việt Nam tại Singapore** – VnExpress Thế giới · Mon, 21 Dec 2026
   Bà Ngô Phương Ly, phu nhân Tổng Bí thư, Chủ tịch nước Tô Lâm, cùng phu nhân Tổng thống Singapore dự triển lãm mỹ thuật Việt Nam tại nước này, thúc đẩy giao lưu nghệ thuật hai nước.
   https://vnexpress.net/ba-ngo-phuong-ly-khai-mac-trien-lam-my-thuat-viet-nam-tai-singapore-5158652.html
@@ -72,6 +75,3 @@
 - **[4] Tin tức quốc tế ngày 21.12: Iran thiếu nhiên liệu giữa mùa đông; SpaceX hoãn phóng Starship** – Thanh Niên Thế giới · Mon, 21 Dec 26 0
   Iran đã cho một số cơ quan và trường học tạm nghỉ nhằm tiết kiệm khí đốt là một trong những tin tức quốc tế nổi bật ngày 21.12.
   https://thanhnien.vn/tin-tuc-quoc-te-ngay-2112-iran-thieu-nhien-lieu-giua-mua-dong-spacex-hoan-phong-starship-185261221062654191.htm
-- **[4] Xăng dầu tăng giá bào mòn ngân sách đô thị Mỹ** – Thanh Niên Thế giới · Mon, 21 Dec 26 0
-  Sau khi Mỹ và Israel phát động chiến dịch quân sự tại Iran vào cuối tháng 2, nhiều thành phố Mỹ đang đối mặt những hậu quả đến từ giá xăng dầu tăng đột biến, khiến chi phí vận tải công vụ leo thang.
-  https://thanhnien.vn/xang-dau-tang-gia-bao-mon-ngan-sach-do-thi-my-185261220210753625.htm
