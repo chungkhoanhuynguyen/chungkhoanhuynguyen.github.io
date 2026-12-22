@@ -51,7 +51,7 @@ def _models(key):
         try:
             rq = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers={"x-goog-api-key": key})
             ms = [m["name"].split("/")[-1] for m in json.load(urllib.request.urlopen(rq, timeout=60)).get("models", [])
-                  if "generateContent" in m.get("supportedGenerationMethods", []) and "flash" in m["name"] and not re.search(r"image|tts|live|audio|preview|exp", m["name"])]
+                  if "generateContent" in m.get("supportedGenerationMethods", []) and "flash" in m["name"] and not re.search(r"omni|image|tts|live|audio|preview|exp", m["name"])]
         except Exception as e: print("list loi", e); ms = []
         _MD = [os.environ.get("GEMINI_MODEL") or "gemini-flash-latest"] + sorted(ms, reverse=True)[:4]
         print("models", _MD)
@@ -96,6 +96,20 @@ if THANG is not None:
 def diem(h, tieu_de):  # số chữ chung với Short thắng, nhân trọng số view
     c = _chu(tieu_de); return sum(v * len(c & _chu(t)) for v, t in (THANG or {}).get(h[-1], []))
 
+# QL1 22/12: Gemini từng viết sai nghĩa số ("một điểm phần trăm = 200 nghìn trên 100 triệu", đúng là 0,2 điểm; "sau hai năm" trong khi là một năm).
+# Chốt chặn: cảnh nào có cặp <số + đơn vị> không có trong bản gốc, hoặc Gemini soát thấy lệch nghĩa -> trả cảnh đó về LỜI GỐC đã đối chiếu.
+_SO = "không|một|mốt|hai|ba|bốn|tư|năm|lăm|sáu|bảy|tám|chín|mười|mươi|trăm|nghìn|ngàn|triệu|tỷ|phẩy|linh|lẻ|rưỡi"
+_DV = "điểm|phần trăm|năm|tháng|ngày|lần|đồng|đô|lượng|chỉ|phần|người|mã|phiên|tuần|giờ|phút|tuổi|ngân hàng"
+_CS = re.compile(rf"\b((?:(?:{_SO}|\d+(?:[.,]\d+)*)\s+)+)({_DV})\b", re.I)
+def cap_so(t): return {re.sub(r"\s+", " ", (a + b).lower()).replace("ngàn", "nghìn") for a, b in _CS.findall(t or "")}
+def lech_so(goc, moi):  # cặp số phải có ngay trong cảnh gốc đó hoặc cảnh liền kề
+    kq = {}
+    for j, m in enumerate(moi):
+        chu = " ".join(" ".join(goc[max(0, j - 1):j + 2]).lower().split()).replace("ngàn", "nghìn")
+        la = sorted(x for x in cap_so(m) if x not in chu and x not in ("một lần", "một phần", "một người", "một ngày"))
+        if la: kq[j] = la
+    return kq
+
 so = lambda t: set(re.findall(r"\d+(?:[.,]\d+)*", t or ""))
 out, meta, px, dung = {}, {}, {}, []
 for i, (h, ten, ngach, tk) in enumerate(KENH):
@@ -106,9 +120,9 @@ for i, (h, ten, ngach, tk) in enumerate(KENH):
     ds = [{"i": j, "chuong": s.get("ch", ""), "loi": s.get("say", "")} for j, s in enumerate(sc)]
     p = (f"Bạn viết lời đọc video YouTube tiếng Việt cho kênh \"{ten}\" (ngách: {ngach}). Dưới đây là kịch bản đã kiểm chứng của kênh chính "
          f"\"{m0.get('title','')}\". Viết LẠI lời đọc TỪNG CẢNH (cùng số cảnh, cùng thứ tự, độ dài mỗi cảnh tương đương) theo góc nhìn của ngách, "
-         "xưng 'mình' gọi 'bạn', giọng kể tự nhiên, câu mới hoàn toàn (không chép nguyên câu). BẮT BUỘC: giữ đúng mọi con số, ngày, tên như bản gốc, "
+         "xưng 'em', gọi người xem là 'anh chị' (KHÔNG gọi nhân vật trong truyện là 'anh chị'), giọng kể tự nhiên, câu mới hoàn toàn (không chép nguyên câu). BẮT BUỘC: giữ đúng mọi con số, ngày, tên như bản gốc, "
          "số vẫn VIẾT BẰNG CHỮ như bản gốc; KHÔNG thêm số hay sự kiện mới; không hô mua bán, không dự báo giá, không khuyến nghị, không dùng các từ "
-         "'môi giới', 'MBS', 'hư cấu'; CẢNH 1 PHẢI mở bằng một câu hỏi thẳng về túi tiền của bạn, có dấu hỏi chấm; cảnh cuối kết bằng một câu hỏi mở và mời xem video đầy đủ trên kênh chính Chứng Khoán Huy Nguyễn. "
+         "'môi giới', 'MBS', 'hư cấu'; CẢNH 1 PHẢI mở bằng một câu hỏi thẳng về túi tiền của anh chị, có dấu hỏi chấm; cảnh cuối kết bằng một câu hỏi mở và mời xem video đầy đủ trên kênh chính Chứng Khoán Huy Nguyễn. "
          "Trả JSON: {\"title\": tiêu đề ≤58 ký tự, câu tiếng Việt tự nhiên, MỞ ĐẦU bằng cụm từ người ta hay tìm (vd 'Giá vàng', 'Lãi suất tiết kiệm', 'Giá đất'), số viết bằng CHỮ SỐ và chỉ dùng số có trong tiêu đề gốc, "
          "\"chuong\": [tên chương mỗi cảnh], \"loi\": [lời đọc mỗi cảnh], \"tags\": [6 thẻ], \"mo_ta2\": 2 câu tóm tắt có từ khoá}.\n"
          + json.dumps(ds, ensure_ascii=False))
@@ -121,6 +135,15 @@ for i, (h, ten, ngach, tk) in enumerate(KENH):
         print("viet lai", h, loi); p += "\nLần trước sai: " + "; ".join(loi) + ". Sửa đúng."
         r = None
     if not r or len(r.get("loi", [])) != len(sc): print("bo kenh", h, "gemini sai"); continue
+    goc = [s.get("say", "") for s in sc]; r["loi"] = [str(x) for x in r["loi"]]
+    sai = set(lech_so(goc, r["loi"])) | {j for j, x in enumerate(r["loi"]) if CAM.search(x)}
+    ks = gemini("So từng cảnh bản VIẾT LẠI với bản GỐC tiếng Việt. Tìm cảnh mà bản viết lại SAI NGHĨA so với gốc: sai số, sai đơn vị, sai mốc thời gian, sai ai làm gì, sai quan hệ hơn/kém, thêm dữ kiện, "
+                "hoặc câu tối nghĩa. Khác cách diễn đạt thì KHÔNG tính. Trả JSON {\"sai\": [số thứ tự cảnh]}.\n" + json.dumps([{"i": j, "goc": a, "viet_lai": b} for j, (a, b) in enumerate(zip(goc, r["loi"]))], ensure_ascii=False))
+    if not isinstance(ks, dict) or not isinstance(ks.get("sai"), list): print("bo kenh", h, "khong soat duoc nghia"); continue
+    sai |= {int(x) for x in ks["sai"] if str(x).isdigit() and int(x) < len(sc)}
+    print("tra ve loi goc", h, sorted(sai), "/", len(sc))
+    if len(sai) > len(sc) * 0.5: print("bo kenh", h, "sai qua nua so canh"); continue
+    for j in sai: r["loi"][j] = goc[j]
     txt = " ".join(r["loi"]) + r.get("title", "")
     la = so(r.get("title", "")) - so(m0.get("title", "") + " " + m0.get("mo_ta", "") + " " + json.dumps(sc, ensure_ascii=False))
     tt = r.get("title", "")
