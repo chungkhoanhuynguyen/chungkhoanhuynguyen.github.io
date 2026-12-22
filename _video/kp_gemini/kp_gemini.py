@@ -69,11 +69,12 @@ def gemini(prompt):
         time.sleep(30 * (lan + 1))
     return None
 
+# 3 video/ngày cho 3 kênh Short mạnh nhất (anh Huy 22/12 13:22: "ngày 3 bài", không cần kỹ như kênh chính).
 # QL1 22/12 (anh Huy: "kênh phụ short có view rồi thì làm thêm video dài như kênh chính"):
 # chỉ làm video dài cho kênh có Short THẮNG (≥300 view, đăng trong 21 ngày), kênh nhiều view làm trước, đề chọn theo chữ trong các Short thắng.
 BO_CHU = set("shorts short của cho và là một không được những bạn mình người thì mà với các này khi đến năm ngày tháng triệu nghìn còn vẫn bao nhiêu từ ra vì sao có hơn".split())
 def _chu(t): return {w for w in re.findall(r"[^\W\d_]{2,}", (t or "").lower()) if w not in BO_CHU}
-def kenh_thang(hist="data/view/hist.json", nguong=300, ngay=21, toi_da=4):
+def kenh_thang(hist="data/view/hist.json", nguong=300, ngay=21, toi_da=3):
     try: H = json.load(open(hist))
     except Exception as e: print("khong doc duoc hist", e); return None
     moc = str((today - dt.timedelta(days=ngay)).date()); kq = {}
