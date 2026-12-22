@@ -33,7 +33,7 @@ try: LEN = {x.get("t", "").strip().lower() for x in json.load(open("data/view/hi
 except Exception: LEN = set()
 # Anh Huy 22/12 18:18: "các kênh phụ không cần tin hoá hót" -> chỉ lấy đề BỀN, làm trước được cả tháng; bỏ tin theo ngày, mùa vụ, người nổi tiếng.
 NONG = re.compile(r"hôm nay|sáng nay|tuần (này|qua|tới)|phiên|vừa|sắp|mới nhất|cuối năm|tết|noel|giáng sinh|\b\d+ tháng|tháng \d|quý|q[1-4]\b|shark|fed\b|vn-?index|black friday|apec|g20|world cup|11/11|12/12|năm 2027|đề xuất|dự thảo|luật mới|từ 1/|xăng|tỷ giá|đô lên|đồng/lít", re.I)
-KHONG_BEN = set("CH0112A CH3011EN CH0212AI CH0312VB CH0512CK CH0612VE CH0612GN CH0712NS CH0912TD CH1012XD CH0812DI CH2112CF NONG0112A NONG3011A CH0112MM CH2511MY".split())  # đề gắn với một thời điểm, đọc tay 22/12
+KHONG_BEN = set("CH0112ML CH0112A CH3011EN CH0212AI CH0312VB CH0512CK CH0612VE CH0612GN CH0712NS CH0912TD CH1012XD CH0812DI CH2112CF NONG0112A NONG3011A CH0112MM CH2511MY".split())  # đề gắn với một thời điểm, đọc tay 22/12
 NONG_LOI = re.compile(r"hôm nay|sáng nay|chiều nay|tối qua|hôm qua|tuần này|tuần trước|vừa công bố|mới đây|phiên (hôm|sáng|chiều)", re.I)
 nguon = []  # (key, scenes, meta, lô)
 for d in sorted(glob.glob(f"{Q}/202[67]*")):
@@ -127,7 +127,7 @@ for i, (h, ten, ngach, tk) in enumerate(KENH):
     k0, sc, m0, d0 = ung[0]
     ds = [{"i": j, "chuong": s.get("ch", ""), "loi": s.get("say", "")} for j, s in enumerate(sc)]
     p = (f"Bạn viết lời đọc video YouTube tiếng Việt cho kênh \"{ten}\" (ngách: {ngach}). Dưới đây là kịch bản đã kiểm chứng của kênh chính "
-         f"\"{m0.get('title','')}\". Viết LẠI lời đọc TỪNG CẢNH (cùng số cảnh, cùng thứ tự, độ dài mỗi cảnh tương đương) GIỮ NGUYÊN chủ đề, nhân vật, câu chuyện và góc nhìn của bản gốc. TUYỆT ĐỐI không ép chuyện sang ngách của kênh: chuyện mua nhà vẫn là chuyện mua nhà, chuyện đi làm vẫn là chuyện đi làm; không tự thêm các từ dòng tiền, lướt sóng, danh mục, nhà đầu tư, cổ đông, thanh khoản, đòn bẩy nếu cảnh gốc không có. Câu ngắn, từ đời thường, người mới nghe một lần là hiểu; nhắc tới ai thì phải rõ là ai, "
+         f"\"{m0.get('title','')}\". Viết LẠI lời đọc TỪNG CẢNH (cùng số cảnh, cùng thứ tự, độ dài mỗi cảnh tương đương) GIỮ NGUYÊN chủ đề, nhân vật, câu chuyện và góc nhìn của bản gốc. TUYỆT ĐỐI không ép chuyện sang ngách của kênh: chuyện mua nhà vẫn là chuyện mua nhà, chuyện đi làm vẫn là chuyện đi làm; không tự thêm các từ dòng tiền, lướt sóng, danh mục, nhà đầu tư, cổ đông, thanh khoản, đòn bẩy nếu cảnh gốc không có. Câu ngắn, từ đời thường, người mới nghe một lần là hiểu; nhắc tới ai thì phải rõ là ai; không văn hoa, không thêm từ đệm; viết một trăm năm mươi triệu chứ không viết một trăm rưỡi triệu, "
          "xưng 'em', gọi người xem là 'anh chị' (KHÔNG gọi nhân vật trong truyện là 'anh chị'), giọng kể tự nhiên, thong thả, xem tháng nào cũng hợp (KHÔNG giọng bản tin, không 'tin nóng', 'mới đây', 'hôm nay'; số gắn với thời điểm nào thì giữ rõ thời điểm đó), câu mới hoàn toàn (không chép nguyên câu). BẮT BUỘC: giữ đúng mọi con số, ngày, tên như bản gốc, "
          "số vẫn VIẾT BẰNG CHỮ như bản gốc; KHÔNG thêm số hay sự kiện mới; không hô mua bán, không dự báo giá, không khuyến nghị, không dùng các từ "
          "'môi giới', 'MBS', 'hư cấu'; CẢNH 1 PHẢI mở bằng một câu hỏi thẳng tới anh chị, đúng chuyện của kịch bản, có dấu hỏi chấm; cảnh cuối PHẢI kết thúc bằng một câu hỏi mở, ký tự cuối cùng là dấu ?, không mời xem kênh khác. "
@@ -144,7 +144,7 @@ for i, (h, ten, ngach, tk) in enumerate(KENH):
         r = None
     if not r or len(r.get("loi", [])) != len(sc): print("bo kenh", h, "gemini sai"); continue
     goc = [s.get("say", "") for s in sc]; r["loi"] = [str(x) for x in r["loi"]]
-    LEN_NGACH = re.compile(r"dòng tiền|lướt sóng|danh mục|nhà đầu tư|cổ đông|thanh khoản|đòn bẩy|báo cáo tài chính|niêm yết|giải ngân|thoái vốn|FOMO", re.I)   # QL1 22/12: 6 lô bị loại vì ép chuyện nhà cửa sang chứng khoán
+    LEN_NGACH = re.compile(r"dòng tiền|lướt sóng|danh mục|nhà đầu tư|cổ đông|thanh khoản|đòn bẩy|báo cáo tài chính|niêm yết|giải ngân|thoái vốn|FOMO|trăm rưỡi (?:triệu|nghìn)|bắn liền|nguây nguẩy|lật đật", re.I)   # QL1 22/12: 6 lô bị loại vì ép chuyện nhà cửa sang chứng khoán
     lac = {j for j, x in enumerate(r["loi"]) if {w.lower() for w in LEN_NGACH.findall(x)} - {w.lower() for w in LEN_NGACH.findall(goc[j])}}
     sai = lac | set(lech_so(goc, r["loi"])) | {j for j, x in enumerate(r["loi"]) if CAM.search(x)}
     ks = gemini("So từng cảnh bản VIẾT LẠI với bản GỐC tiếng Việt. Tìm cảnh mà bản viết lại SAI NGHĨA so với gốc: sai số, sai đơn vị, sai mốc thời gian, sai ai làm gì, sai quan hệ hơn/kém, thêm dữ kiện, "
