@@ -177,6 +177,7 @@ jobs:
           CANH3D_FPS: "10"
           HN_WAV_DIR: ${{ needs.plan.outputs.has3d == '1' && format('/tmp/giong/{0}', matrix.key) || '' }}
       - name: Tu cat 3 Shorts + bia A/B/C (QL1 11/11)
+        if: ${{ !endsWith(needs.plan.outputs.batch, '_kpg') && !endsWith(needs.plan.outputs.batch, '_tay') }}   # QL1 23/12: kênh phụ đã giảm Short, khỏi cắt cho nhanh
         continue-on-error: true
         run: |
           B="${{ needs.plan.outputs.batch }}"; K="${{ matrix.key }}"
