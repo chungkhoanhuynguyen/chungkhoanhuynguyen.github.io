@@ -2,6 +2,9 @@ exclude:
   - "*.py"
   - "_nhanxet.json"
   - "*.md"
+  - "data/bank_mua.json"
+  - "data/ts_cfg.json"
+  - "data/dc_lenh.json"
 include:
   - "_soi.bin"
   - "_tom.bin"

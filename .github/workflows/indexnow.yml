@@ -2,11 +2,13 @@ name: IndexNow (Bing, Yandex, Seznam...)
 on:
   workflow_dispatch:
   schedule: [{cron: "23 1 * * *"}]
+permissions:
+  contents: read
 jobs:
   ping:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: {fetch-depth: 1}
       - name: Gui URL trong sitemap
         run: |

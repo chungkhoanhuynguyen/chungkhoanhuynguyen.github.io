@@ -35,7 +35,7 @@
    "dung_het": true
   }
  ],
- "ghi_chu": "Lenh dau co V306TMAD: tu dong doc data/dc_lenh.json (luot loc hang ngay o kho rieng chep sang). Lenh tich san moi: them 1 dong vao 'lenh' (ban_het / ban pt% tai khoan / mua dung_het hoac pt%) va 1 o data-gv trong bang Danh muc dang cam.",
+ "ghi_chu": "Lenh moi: them 1 dong vao 'lenh'.",
  "dau_co_goc": {
   "dong": 170,
   "lai": 83,

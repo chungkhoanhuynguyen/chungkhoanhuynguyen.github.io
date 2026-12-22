@@ -16,12 +16,12 @@ jobs:
       matrix:
         scene: [s0, s1, s2, s3, s4, s4b, s5, s6, s7, s8]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           sparse-checkout: |
             thienkiemmon
             _promo/hktd
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with: { python-version: '3.12' }
       - name: Cài công cụ
         run: |
@@ -42,9 +42,9 @@ jobs:
     needs: cap
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: { sparse-checkout: _promo/hktd }
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with: { python-version: '3.12' }
       - uses: actions/download-artifact@v4
         with: { path: parts, merge-multiple: true }

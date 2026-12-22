@@ -14,7 +14,7 @@ jobs:
     outputs:
       groups: ${{ steps.p.outputs.groups }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: {fetch-depth: 1, sparse-checkout: _video/anim3d}
       - id: p
         working-directory: _video/anim3d
@@ -35,7 +35,7 @@ jobs:
       fail-fast: false
       matrix: {i: "${{ fromJSON(needs.plan.outputs.groups) }}"}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: {fetch-depth: 1, sparse-checkout: _video/anim3d}
       - uses: actions/download-artifact@v4
         with: {name: plan, path: _video/anim3d}
@@ -63,9 +63,9 @@ jobs:
     if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: {fetch-depth: 1, sparse-checkout: _video}
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with: {python-version: "3.12"}
       - uses: actions/download-artifact@v4
         with: {name: plan, path: .}

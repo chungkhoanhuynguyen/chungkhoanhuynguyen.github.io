@@ -22,7 +22,7 @@ jobs:
       has3d: ${{ steps.p.outputs.has3d }}
       shards: ${{ steps.p.outputs.shards }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: {fetch-depth: 2}
       - id: p
         run: |
@@ -57,8 +57,8 @@ jobs:
         key: ${{ fromJson(needs.plan.outputs.keys) }}
     env: {CANH3D_FPS: "10"}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with: {python-version: "3.12"}
       - uses: actions/cache@v4
         with:
@@ -92,7 +92,7 @@ jobs:
         shard: ${{ fromJson(needs.plan.outputs.shards) }}
     env: {CANH3D_FPS: "10", CANH3D_CONC: "4"}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: actions/download-artifact@v4
         with: {path: /tmp/giong, pattern: giong-*, merge-multiple: true}
       - id: c
@@ -130,8 +130,8 @@ jobs:
       matrix:
         key: ${{ fromJson(needs.plan.outputs.keys) }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with: {python-version: "3.12"}
       - uses: actions/cache@v4
         with:
@@ -207,7 +207,7 @@ jobs:
     if: always() && needs.plan.outputs.batch != ''
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: {fetch-depth: 1}
       - uses: actions/download-artifact@v4
         with: {path: art, pattern: out-*, merge-multiple: true}

@@ -8,12 +8,14 @@ on:
     paths: ["index.html", "dinh-gia-co-phieu.html", "the-gioi-hang-hoa.html", "mo-tai-khoan-chung-khoan.html", "*.js", "ma.py", "_kiem/kiem_js.js"]
   workflow_dispatch:
 concurrency: { group: kiem_js, cancel-in-progress: true }
+permissions:
+  contents: read
 jobs:
   kiem:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: { ref: main }
       - uses: actions/setup-node@v4
         with: { node-version: "20" }

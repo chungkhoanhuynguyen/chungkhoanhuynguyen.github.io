@@ -11,7 +11,7 @@ jobs:
   tao:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - id: t
         env: {SO_MA: "${{ github.event.inputs.so_ma || '1' }}", CW: "${{ github.workspace }}"}
         run: python3 _video/bctc/tao.py
