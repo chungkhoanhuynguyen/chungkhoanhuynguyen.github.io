@@ -1,17 +1,11 @@
 # Tin nóng 2026-12-22 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
-- **[6] Thượng viện Mỹ thông qua dự luật cấm ôtô Trung Quốc** – VnExpress Kinh doanh · Thu, 17 Dec 2026
-  Thượng viện Mỹ thông qua dự luật cấm xe hơi Trung Quốc được nhập khẩu, bán hoặc sản xuất tại Mỹ đến ít nhất năm 2042.
-  https://vnexpress.net/thuong-vien-my-thong-qua-du-luat-cam-oto-trung-quoc-5157073.html
-- **[6] Quốc hội Mỹ thông qua luật cấm ô tô Trung Quốc** – Thanh Niên Thế giới · Sat, 19 Dec 26 1
-  Lưỡng viện quốc hội Mỹ đã bỏ phiếu thông qua dự luật cấm ô tô Trung Quốc tại thị trường Mỹ trong ít nhất 15 năm và chờ Tổng thống Donald Trump ra quyết định.
-  https://thanhnien.vn/quoc-hoi-my-thong-qua-luat-cam-o-to-trung-quoc-18526121909171056.htm
-- **[5] Ngoại trưởng Trung Quốc gây chú ý với video chạy bộ ở Mỹ** – VnExpress Thế giới · Fri, 18 Dec 2026
-  Video Ngoại trưởng Vương Nghị chạy bộ tại Miami bên lề Hội nghị G20 khiến nhiều người thán phục sự dẻo dai của ông ở tuổi 73.
-  https://vnexpress.net/ngoai-truong-trung-quoc-gay-chu-y-voi-video-chay-bo-o-my-5157764.html
-- **[5] Trung Quốc đưa nhà 'xây trong 6 phút' đến vùng động đất** – VnExpress Thế giới · Fri, 18 Dec 2026
-  Chỉ hai ngày sau động đất, người dân tại Cam Túc được chuyển đến những căn nhà dã chiến đủ tiện nghi được xây dựng thần tốc để tránh cái lạnh âm độ.
-  https://vnexpress.net/trung-quoc-dua-nha-xay-trong-6-phut-den-vung-dong-dat-5157717.html
+- **[6] Mỹ siết xuất khẩu chip AI, Trung Quốc và châu Âu đồng loạt lên tiếng** – Thanh Niên Thế giới · Tue, 22 Dec 26 0
+  Quốc hội Mỹ đã thông qua dự luật tăng cường kiểm soát xuất khẩu chip phục vụ trí tuệ nhân tạo (AI), động thái thu hút sự quan tâm của Trung Quốc và các đối tác thương mại của Washington.
+  https://thanhnien.vn/my-siet-xuat-khau-chip-ai-trung-quoc-va-chau-au-dong-loat-len-tieng-18526122207120511.htm
+- **[5] Elon Musk bắt đầu thực hiện cam kết rót 20 tỷ USD vào Tài khoản Trump cho trẻ em Mỹ** – VnExpress Thế giới · Tue, 22 Dec 2026
+  Elon Musk và SpaceX bắt đầu chuyển hai cổ phiếu cho mỗi trẻ em Mỹ đã đăng ký Tài khoản Trump, với tổng giá trị có thể vượt 20 tỷ USD nếu toàn bộ người đủ điều kiện đều nhận quà.
+  https://vnexpress.net/elon-musk-bat-dau-thuc-hien-cam-ket-rot-20-ty-usd-vao-tai-khoan-trump-cho-tre-em-my-5158667.html
 - **[5] Giá dầu, chứng khoán Mỹ cùng tăng mạnh** – VnExpress Kinh doanh · Fri, 18 Dec 2026
   Mỗi thùng dầu thô tăng hơn 4% do Iran tấn công tàu dầu trong khu vực, trong khi cổ phiếu công nghệ giúp vực dậy Wall Street.
   https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html
@@ -30,12 +24,6 @@
 - **[4] Châu Âu lo Mỹ 'tiết lộ kế hoạch tác chiến của Ukraine cho Nga'** – VnExpress Thế giới · Mon, 21 Dec 2026
   Các nước châu Âu ngần ngại tiết lộ kế hoạch tác chiến của Ukraine cho Mỹ vì lo ngại thông tin có thể bị rò rỉ cho Nga, theo WSJ.
   https://vnexpress.net/chau-au-lo-my-tiet-lo-ke-hoach-tac-chien-cua-ukraine-cho-nga-5158246.html
-- **[4] Tuổi thọ trung bình của người Mỹ cao chưa từng thấy** – VnExpress Thế giới · Fri, 18 Dec 2026
-  Tuổi thọ trung bình tại Mỹ chạm mốc kỷ lục 79 năm 3 tháng trong năm 2025, cho thấy đà tăng dần sau đại dịch Covid-19.
-  https://vnexpress.net/tuoi-tho-trung-binh-cua-nguoi-my-cao-chua-tung-thay-5157548.html
-- **[4] FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York** – VnExpress Thế giới · Fri, 18 Dec 2026
-  Cơ quan liên bang Mỹ tuyên bố phối hợp cảnh sát New York triển khai chiến dịch truy quét tội phạm bạo lực trên hệ thống tàu điện ngầm.
-  https://vnexpress.net/fbi-mo-chien-dich-nghien-nat-toi-pham-o-tau-dien-ngam-new-york-5157666.html
 - **[4] Xuất nhập khẩu 2026 ước đạt kỷ lục 1.255 tỷ USD** – VnExpress Kinh doanh · Mon, 21 Dec 2026
   Kim ngạch xuất nhập khẩu năm nay ước đạt 1.255 tỷ USD, lần đầu vượt mốc 1.000 tỷ USD, song cán cân đảo chiều nhập siêu khoảng 7 tỷ USD.
   https://vnexpress.net/xuat-nhap-khau-2026-uoc-dat-ky-luc-1-255-ty-usd-5158492.html
@@ -60,12 +48,12 @@
 - **[4] Phiên họp kéo dài suốt đêm: Thượng viện Mỹ 'cấm tuyệt đối' nghị sĩ 'ân ái' với nhân viên cơ quan** – Tuổi Trẻ Thế giới · 12/21/2026 7:16:
   Thượng viện Mỹ cấm chuyện 'ân ái' giữa nghị sĩ và nhân viên, sau khi một số nghị sĩ tại Hạ viện Mỹ từ chức vì bê bối tình dục.
   https://tuoitre.vn/phien-hop-keo-dai-suot-dem-thuong-vien-my-cam-tuyet-doi-nghi-si-an-ai-voi-nhan-vien-co-quan-100261221062943227.htm
-- **[4] Mỹ tính giao AI điều hướng máy bay?** – Tuổi Trẻ Thế giới · 12/20/2026 11:20
-  FAA đang nghiên cứu để AI tham gia điều hướng máy bay ở độ cao lớn, làm dấy lên lo ngại về an toàn bay và vai trò của kiểm soát viên không lưu.
-  https://tuoitre.vn/my-tinh-giao-ai-dieu-huong-may-bay-100261220110449385.htm
 - **[4] Gần 300 cổ phiếu nghỉ giao dịch hai ngày trong tuần tới, nhà đầu tư cần lưu ý gì?** – Tuổi Trẻ Kinh doanh · 12/20/2026 11:53
   Gần 300 cổ phiếu trên HNX sẽ tạm ngừng giao dịch hai ngày trong tuần tới để chuyển sang HoSE, kéo theo nhiều thay đổi nhà đầu tư cần lưu ý.
   https://tuoitre.vn/gan-300-co-phieu-nghi-giao-dich-hai-ngay-trong-tuan-toi-nha-dau-tu-can-luu-y-gi-100261220113645033.htm
+- **[4] Nữ nghị sĩ Mỹ từ chức sớm vì 'không muốn tốn tiền thuế của dân'** – Thanh Niên Thế giới · Tue, 22 Dec 26 0
+  Hạ nghị sĩ đảng Cộng hòa Lauren Boebert (bang Colorado, Mỹ) tuyên bố từ chức trước khi kết thúc nhiệm kỳ để chuyển sang làm việc trong khu vực tư nhân, sau khi thất bại trong cuộc bầu cử giữa nhiệm kỳ.
+  https://thanhnien.vn/nu-nghi-si-my-tu-chuc-som-vi-khong-muon-ton-tien-thue-cua-dan-18526122209194236.htm
 - **[4] Mỹ lạc quan thận trọng về triển vọng hòa bình cho Ukraine** – Thanh Niên Thế giới · Mon, 21 Dec 26 0
   Thứ trưởng Quốc phòng Mỹ Elbridge Colby nhận thấy tín hiệu tích cực cho nỗ lực chấm dứt xung đột ở Ukraine, trong khi Ngoại trưởng Mỹ Marco Rubio cho rằng còn nhiều việc phải làm.
   https://thanhnien.vn/my-lac-quan-than-trong-ve-trien-vong-hoa-binh-cho-ukraine-185261220223921079.htm
@@ -75,3 +63,15 @@
 - **[4] Xăng dầu tăng giá bào mòn ngân sách đô thị Mỹ** – Thanh Niên Thế giới · Mon, 21 Dec 26 0
   Sau khi Mỹ và Israel phát động chiến dịch quân sự tại Iran vào cuối tháng 2, nhiều thành phố Mỹ đang đối mặt những hậu quả đến từ giá xăng dầu tăng đột biến, khiến chi phí vận tải công vụ leo thang.
   https://thanhnien.vn/xang-dau-tang-gia-bao-mon-ngan-sach-do-thi-my-185261220210753625.htm
+- **[4] Thượng viện Mỹ cấm nghị sĩ quan hệ tình dục với nhân viên** – Thanh Niên Thế giới · Sun, 20 Dec 26 2
+  Thượng viện Mỹ thông qua nghị quyết sửa đổi các quy định thường trực của cơ quan này, với sự đồng thuận tuyệt đối, trong đó cấm các mối quan hệ tình dục giữa các thượng nghị sĩ và nhân viên.
+  https://thanhnien.vn/thuong-vien-my-cam-nghi-si-quan-he-tinh-duc-voi-nhan-vien-18526122021305529.htm
+- **[4] Bão lớn đe dọa việc đi lại tại Mỹ trước thềm Giáng sinh** – Thanh Niên Thế giới · Sun, 20 Dec 26 0
+  Tuyết rơi, gió mạnh và giông bão nghiêm trọng có thể gây khó khăn cho hoạt động đi lại tại Mỹ sau khi một hệ thống bão lớn được dự báo sắp đổ bộ miền trung và miền đông nước Mỹ trước thềm Giáng sinh.
+  https://thanhnien.vn/bao-lon-de-doa-viec-di-lai-tai-my-truoc-them-giang-sinh-185261220073521514.htm
+- **[4] Washington siết chặt chiến lược kiềm chế AI của Bắc Kinh** – Thanh Niên Thế giới · Sun, 20 Dec 26 0
+  Mang tính chất quan trọng trong cuộc cạnh tranh không chỉ về công nghệ, Mỹ hiện tìm cách tăng cường kiểm soát hạ tầng tính toán của Trung Quốc để hạn chế sự phát triển về công nghệ trí tuệ nhân tạo mà Bắc Kinh đang thúc 
+  https://thanhnien.vn/washington-siet-chat-chien-luoc-kiem-che-ai-cua-bac-kinh-185261219220339071.htm
+- **[3] Giáo viên Trung Quốc gây phẫn nộ vì mắng học sinh lấy thêm cơm** – VnExpress Thế giới · Mon, 21 Dec 2026
+  3 giáo viên trung học ở miền trung Trung Quốc bị chuyển công tác sau khi mắng mỏ một học sinh vì lấy hai bát cơm, khiến em bật khóc.
+  https://vnexpress.net/giao-vien-trung-quoc-gay-phan-no-vi-mang-hoc-sinh-lay-them-com-5158604.html
