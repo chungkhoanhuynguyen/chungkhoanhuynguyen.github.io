@@ -17,6 +17,9 @@ for khoi in re.split(r'(?m)^=',open(f if f[0]=='/' else '/home/claude/kp/tay/'+f
         c['cap']=[p[-3],p[-2]]; c['loi']=p[-1]
         if ch: c['ch']=ch; ch=None
         canh.append(c)
+    truoc=ab.strip()
+    for c in canh:
+        if c['k']=='text': truoc=c['anh']
     r=dict(title=title,canh=canh); fs=[y for y in glob.glob('/home/claude/kp/hoc/[0-9]*.txt') if open(y).readline().strip()==slug]
     b=open(fs[0]).read() if fs else open(f'/home/claude/kp/hoc/{slug}.txt').read()
     S=g['dung'](r); e=g['soat'](r,b); key=f'KP{so}{d:%d%m}'; w=sum(len(c['say'].split()) for c in S)
@@ -37,6 +40,10 @@ for khoi in re.split(r'(?m)^=',open(f if f[0]=='/' else '/home/claude/kp/tay/'+f
             if re.search(r"'\d",y): print('    ? ',y)
         elif ('cảnh, cần' in y and len(S)>=15) or ('cần ít nhất' in y and w>=745) or ('ít hơn 11 cảnh' in y and sum(c['k']=='text' for c in S)>=6): pass
         else: print('   !!',y); ok=False
+    truoc=ab.strip()
+    for c in S:   # ô số, bảng, thẻ: dùng ảnh của cảnh kể ngay trước cho đúng chuyện
+        if c['k']=='text': truoc=c['anh'].split('||')[0].replace('ov:','')
+        elif c.get('anh'): c['anh']=f'ov:{truoc}||{truoc}'
     h,ten=KENH[so][:2]; url=f'https://chungkhoanhuynguyen.com/hoc/{slug}.html' if fs else 'https://chungkhoanhuynguyen.com'
     out[key]=S; meta[key]={"kenh":h,"seri":f"Kênh phụ – {ten}","ngay":str(d),"gio":"19:00","gio_goi_y":"19:00","tieu_de":title,"title":title,"nguon_kenh_chinh":"HOC:"+slug,"mo_ta":mt+f"\n\n📖 Bài đọc đầy đủ, có nguồn: {url}\n🌐 Bảng giá, báo cáo tài chính miễn phí: https://chungkhoanhuynguyen.com\n💬 Zalo: 0365.188.286","tags":[y.strip() for y in tags.split(',')],"bia_hook":[b1,b2],"badge":bg,"bia_anh":f"ov:{ab}||{ab}","nhac":"lofi","can_duyet":"QL1 viết tay, đã đọc","link_web":url}
 if len(sys.argv)>3 and ok:
