@@ -24,6 +24,9 @@
 - **[5] Elon Musk bắt đầu thực hiện cam kết rót 20 tỷ USD vào Tài khoản Trump cho trẻ em Mỹ** – VnExpress Thế giới · Tue, 22 Dec 2026
   Elon Musk và SpaceX bắt đầu chuyển hai cổ phiếu cho mỗi trẻ em Mỹ đã đăng ký Tài khoản Trump, với tổng giá trị có thể vượt 20 tỷ USD nếu toàn bộ người đủ điều kiện đều nhận quà.
   https://vnexpress.net/elon-musk-bat-dau-thuc-hien-cam-ket-rot-20-ty-usd-vao-tai-khoan-trump-cho-tre-em-my-5158667.html
+- **[5] Ông Trump để ngỏ khả năng ký dự luật siết xuất khẩu chip AI** – VnExpress Kinh doanh · Wed, 23 Dec 2026
+  Tổng thống Donald Trump đang cân nhắc ký dự luật siết xuất khẩu chip AI, nhưng cho rằng Mỹ chỉ nên cấm bán các dòng tiên tiến nhất cho Trung Quốc.
+  https://vnexpress.net/ong-trump-de-ngo-kha-nang-ky-du-luat-siet-xuat-khau-chip-ai-5159443.html
 - **[5] Phát hiện chip Nvidia trong drone Iran tấn công lực lượng Mỹ** – Tuổi Trẻ Thế giới · 12/23/2026 2:17:
   Bất chấp lệnh cấm xuất khẩu kéo dài hơn ba thập niên, chip của Mỹ vẫn có khả năng lọt vào Iran.
   https://tuoitre.vn/phat-hien-chip-nvidia-trong-drone-iran-tan-cong-luc-luong-my-100261223140607084.htm
@@ -33,6 +36,12 @@
 - **[5] Iran tuyên bố tấn công hệ thống phòng thủ tên lửa Patriot Mỹ** – Thanh Niên Thế giới · Tue, 22 Dec 26 1
   Lực lượng Vệ binh cách mạng Hồi giáo Iran (IRGC) tuyên bố tấn công hệ thống phòng thủ tên lửa Patriot của Mỹ tại Kuwait trong động thái được cho là nhằm đáp trả Mỹ.
   https://thanhnien.vn/iran-tuyen-bo-tan-cong-he-thong-phong-thu-ten-lua-patriot-my-18526122211245749.htm
+- **[4] Nhật Bản dẫn độ trùm lừa đảo Trung Quốc sang Mỹ** – VnExpress Thế giới · Wed, 23 Dec 2026
+  Nhật Bản dẫn độ người đàn ông Trung Quốc bị Mỹ truy nã với cáo buộc điều hành các trung tâm lừa đảo trực tuyến tại Đông Nam Á.
+  https://vnexpress.net/nhat-ban-dan-do-trum-lua-dao-trung-quoc-sang-my-5159398.html
+- **[4] Mỹ 'hạ sát sĩ quan tình báo Iran' ở Iraq, Tehran dọa trả thù** – VnExpress Thế giới · Wed, 23 Dec 2026
+  Mỹ bị nghi tập kích ôtô tại Iraq, khiến chỉ huy dân quân địa phương và 3 người Iran thiệt mạng, động thái khiến Tehran tuyên bố sẽ đáp trả.
+  https://vnexpress.net/my-ha-sat-si-quan-tinh-bao-iran-o-iraq-tehran-doa-tra-thu-5159397.html
 - **[4] Nhóm nghị sĩ Mỹ kêu gọi bán 100 tiêm kích F-16 cho Ukraine** – VnExpress Thế giới · Tue, 22 Dec 2026
   Hơn 60 nghị sĩ Mỹ gửi thư kêu gọi bán ít nhất 100 tiêm kích F-16 cho Ukraine, đề nghị chính quyền ông Trump nhanh chóng thực hiện điều này.
   https://vnexpress.net/nhom-nghi-si-my-keu-goi-ban-100-tiem-kich-f-16-cho-ukraine-5158913.html
@@ -42,9 +51,6 @@
 - **[4] Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng** – VnExpress Thế giới · Mon, 21 Dec 2026
   Thượng viện Mỹ thông qua 3 dự luật nhằm siết kiểm soát hoạt động xuất khẩu chip, động thái khiến Trung Quốc tuyên bố sẽ phản ứng bằng "biện pháp kiên quyết".
   https://vnexpress.net/my-thuc-day-siet-luat-xuat-khau-chip-trung-quoc-tuyen-bo-se-phan-ung-5158554.html
-- **[4] Châu Âu lo Mỹ 'tiết lộ kế hoạch tác chiến của Ukraine cho Nga'** – VnExpress Thế giới · Mon, 21 Dec 2026
-  Các nước châu Âu ngần ngại tiết lộ kế hoạch tác chiến của Ukraine cho Mỹ vì lo ngại thông tin có thể bị rò rỉ cho Nga, theo WSJ.
-  https://vnexpress.net/chau-au-lo-my-tiet-lo-ke-hoach-tac-chien-cua-ukraine-cho-nga-5158246.html
 - **[4] Đuông dừa bị cấm nuôi vẫn rao bán công khai** – VnExpress Kinh doanh · Tue, 22 Dec 2026
   Đuông dừa bị cấm nuôi nhưng vẫn được rao bán trên mạng, thậm chí có nơi mời gọi đầu tư sinh lời, đe dọa vùng nguyên liệu dừa phục vụ xuất khẩu.
   https://vnexpress.net/duong-dua-bi-cam-nuoi-van-rao-ban-cong-khai-5158758.html
@@ -66,12 +72,6 @@
 - **[4] Đọc nhanh 23-12: Giá dầu tăng, cổ phiếu THD tăng gần 81% sau vài phiên** – Tuổi Trẻ Kinh doanh · 12/23/2026 7:45:
   Chứng khoán Mỹ giảm điểm. Cổ phiếu Thaiholdings tăng gần 81% chỉ sau hơn một tuần, cổ phiếu Dược phẩm Cửu Long giảm hơn 12% trong một phiên.
   https://tuoitre.vn/doc-nhanh-23-12-gia-dau-tang-co-phieu-thd-tang-gan-81-sau-vai-phien-100261223073322125.htm
-- **[4] Vinatex đạt lợi nhuận kỷ lục gần 2.000 tỉ đồng dù căng thẳng chính sách thuế quan** – Tuổi Trẻ Kinh doanh · 12/22/2026 12:28
-  Ngày 22-12, Tập đoàn Dệt may Việt Nam (Vinatex) thông tin về hoạt động sản xuất kinh doanh và phong trào công nhân lao động năm 2026, định hướng năm 2027.
-  https://tuoitre.vn/vinatex-dat-loi-nhuan-ky-luc-gan-2000-ti-dong-du-cang-thang-chinh-sach-thue-quan-100261222102058222.htm
 - **[4] Rộ tin Iran tấn công lực lượng Mỹ bằng UAV trang bị chip NVIDIA** – Thanh Niên Thế giới · Wed, 23 Dec 26 0
   Truyền thông Mỹ loan tin giới tình báo phát hiện máy bay không người lái của Iran tấn công lực lượng Mỹ ở Trung Đông được trang bị chip của NVIDIA.
   https://thanhnien.vn/ro-tin-iran-tan-cong-luc-luong-my-bang-uav-trang-bi-chip-nvidia-185261223084801177.htm
-- **[4] Nữ nghị sĩ Mỹ từ chức sớm vì 'không muốn tốn tiền thuế của dân'** – Thanh Niên Thế giới · Tue, 22 Dec 26 0
-  Hạ nghị sĩ đảng Cộng hòa Lauren Boebert (bang Colorado, Mỹ) tuyên bố từ chức trước khi kết thúc nhiệm kỳ để chuyển sang làm việc trong khu vực tư nhân, sau khi thất bại trong cuộc bầu cử giữa nhiệm kỳ.
-  https://thanhnien.vn/nu-nghi-si-my-tu-chuc-som-vi-khong-muon-ton-tien-thue-cua-dan-18526122209194236.htm
