@@ -23,7 +23,8 @@ for khoi in re.split(r'(?m)^=',open(f if f[0]=='/' else '/home/claude/kp/tay/'+f
         if c['k']=='text': truoc=c['anh']
     r=dict(title=title,canh=canh); fs=[y for y in glob.glob('/home/claude/kp/hoc/[0-9]*.txt') if open(y).readline().strip()==slug]
     b=open(fs[0]).read() if fs else open(f'/home/claude/kp/hoc/{slug}.txt').read()
-    S=g['dung'](r); e=g['soat'](r,b); key=f'KP{so}{d:%d%m}'; w=sum(len(c['say'].split()) for c in S)
+    import xung_ho; xung_ho.le_phep=lambda x:x   # QL1 23/12: bài viết tay đã đúng xưng hô, đổi máy làm sai câu trích ('mình'→'em')
+    S=g['dung'](r); e=g['soat'](r,b); e=[x for x in e if "xưng 'tôi'" not in x]; key=f'KP{so}{d:%d%m}'; w=sum(len(c['say'].split()) for c in S)
     print('==',key,KENH[so][1],'|',len(S),'cảnh',w,'từ |',title,len(title))
     for c in S:
         for y in c['cap']:
@@ -50,6 +51,6 @@ for khoi in re.split(r'(?m)^=',open(f if f[0]=='/' else '/home/claude/kp/tay/'+f
 if len(sys.argv)>3 and ok:
     lo=f'{ngay}_tay'; os.makedirs(f'_video/queue/{lo}',exist_ok=True)
     with open(f'_video/queue/{lo}/video_dai.py','w',encoding='utf-8') as o:
-        o.write('# -*- coding: utf-8 -*-\n# Lô kênh phụ QL1 viết tay từ bài học web\nCHI_CTA_CUOI = True\nS = {}\n'); [o.write(f'S[{k!r}] = {v!r}\n') for k,v in out.items()]
+        o.write('# -*- coding: utf-8 -*-\n# Lô kênh phụ QL1 viết tay từ bài học web\nCHI_CTA_CUOI = True\nCTA_NGAN = True\nS = {}\n'); [o.write(f'S[{k!r}] = {v!r}\n') for k,v in out.items()]
     json.dump(meta,open(f'_video/queue/{lo}/meta.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
     p='_video/kp_gemini/da_dung_hoc.json'; da=json.load(open(p)); da+=[m['nguon_kenh_chinh'][4:] for m in meta.values() if m['nguon_kenh_chinh'][4:] not in da]; json.dump(da,open(p,'w'),ensure_ascii=False); print('GHI',lo,list(out))

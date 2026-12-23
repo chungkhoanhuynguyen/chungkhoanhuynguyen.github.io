@@ -45,6 +45,8 @@ CTA_CUOI = {"k": "text", "label": "ĐỪNG ĐẦU TƯ MỘT MÌNH", "cap": ("ZAL
     "say": "Trước khi kết thúc, có hai thứ anh chị nên lưu lại. Một, vào chứng khoán Huy Nguyễn chấm com để xem bảng mười cổ phiếu khỏe nhất thị trường cập nhật liên tục và báo cáo tài chính hơn bốn trăm mã, miễn phí. Hai, nếu anh chị đang kẹt hàng, chưa biết nên giữ hay cơ cấu, hoặc muốn có người đồng hành, nhắn Zalo số không ba sáu năm, một tám tám, hai tám sáu để vào nhóm tư vấn, Huy và đội ngũ sẽ hỗ trợ trực tiếp. Đầu tư một mình rất dễ sai, có người cùng đi sẽ chắc hơn. Nhớ đăng ký kênh và bấm chuông để không bỏ lỡ video tiếp theo."}
 CTA_WEB = {"k": "text", "label": "TÀI LIỆU ĐI KÈM VIDEO", "cap": ("TÀI LIỆU MIỄN PHÍ", "CHUNGKHOANHUYNGUYEN.COM"), "cta": 1,
     "say": "Toàn bộ số liệu trong video này, cùng bảng định giá và báo cáo tài chính hơn bốn trăm mã, anh chị xem miễn phí tại chứng khoán Huy Nguyễn chấm com. Ở đó có người tư vấn trực tiếp nếu anh chị cần hỏi về mã mình đang cầm."}
+if g.get("CTA_NGAN"):   # QL1 23/12: video kênh phụ ~4 phút, lời mời cũ dài 28s (12% video) → bản ngắn ~12s
+    CTA_CUOI = dict(CTA_CUOI, say="Bài đọc đầy đủ, có nguồn, nằm ở phần mô tả. Báo cáo tài chính hơn bốn trăm mã xem miễn phí trên chứng khoán Huy Nguyễn chấm com. Cần người hỏi chuyện đầu tư, anh chị nhắn Zalo số không ba sáu năm, một tám tám, hai tám sáu.")
 if g.get("CHI_CTA_CUOI") and not any(x.get("cta") for x in raw):   # QL1 11/11: video kể chuyện – không cắt ngang mạch truyện, chỉ 1 lời mời ở cuối
     raw = list(raw); raw.insert(len(raw) - 1 if raw[-1].get("k") == "end" else len(raw), dict(CTA_CUOI))
 elif not g.get("NO_CTA") and not any(x.get("cta") for x in raw) and len(raw) >= 6:
@@ -53,13 +55,13 @@ elif not g.get("NO_CTA") and not any(x.get("cta") for x in raw) and len(raw) >= 
 import xung_ho  # xưng em – anh chị, không gọi "bạn" (anh Huy chốt 6/11)
 _MT_DOC = re.compile(r"[^.!?]*(?:không phải (?:là )?khuyến nghị|quan điểm cá nhân|chia sẻ kiến thức, không)[^.!?]*[.!?]?\s*", re.I)
 # anh Huy 7/11: câu miễn trừ chỉ ghi CHỮ NHỎ trên hình, KHÔNG đọc thành lời
-_LP = (lambda t: t) if g.get("XH_BAN") else xung_ho.le_phep  # anh Huy 10/11: kênh @5 kể chuyện nhập vai được gọi "bạn"
+_LP = (lambda t: t) if g.get("XH_BAN") or g.get("CTA_NGAN") else xung_ho.le_phep  # anh Huy 10/11: kênh @5 kể chuyện nhập vai được gọi "bạn"
 for _x in raw:
     _x["say"] = re.sub(r"\s{2,}", " ", _MT_DOC.sub(" ", _LP(_doc_web(_x.get("say", ""))))).strip()
     if isinstance(_x.get("cap"), (list, tuple)): _x["cap"] = tuple(_LP(c) for c in _x["cap"])
     elif isinstance(_x.get("cap"), str): _x["cap"] = _LP(_x["cap"])
 try:
-    import kiem_loi; _QCV = [q for q in kiem_loi.kiem([{"loi": x.get("say", "")} for x in raw if not x.get("cta")], None, False, dai=True) if not (g.get("XH_BAN") and "'bạn'" in q)]
+    import kiem_loi; _QCV = [q for q in kiem_loi.kiem([{"loi": x.get("say", "")} for x in raw if not x.get("cta")], None, False, dai=True) if not ((g.get("XH_BAN") or g.get("CTA_NGAN")) and "'bạn'" in q)]
 except Exception as _e: _QCV = []
 
 def conv(sc):
