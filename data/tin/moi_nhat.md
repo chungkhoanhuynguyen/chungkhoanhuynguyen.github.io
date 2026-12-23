@@ -1,4 +1,4 @@
-# Tin nóng 2026-12-23 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-24 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[6] Bộ trưởng Chiến tranh Mỹ bị yêu cầu ra điều trần về cuộc chiến chống Iran** – Tuổi Trẻ Thế giới · 12/22/2026 11:28
   Bộ trưởng Pete Hegseth được yêu cầu giải trình về hàng loạt vấn đề liên quan đến cuộc chiến tại Iran, từ thương vong, chi phí quân sự đến chiến lược kết thúc xung đột.
