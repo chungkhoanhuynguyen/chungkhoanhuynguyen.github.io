@@ -5,7 +5,7 @@ R='/home/claude/full/r'; sys.path.insert(0,R+'/_video'); import so_chu
 from bai_web import BAI
 import seo_bai as SB
 KHOI={}; LICH=SB.lich(BAI)
-for n in range(1,40):
+for n in range(1,99):
     try: t=open(f'/home/claude/kp/tay/b{n}.txt',encoding='utf-8').read()
     except FileNotFoundError: continue
     for k in re.split(r'(?m)^=',t)[1:]:
