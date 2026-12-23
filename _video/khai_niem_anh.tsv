@@ -1,4 +1,4 @@
-wallst1929	Wall Street 1929; Wall Street crowd 1929	wall street 19|1929|crash|ticker tape
+wallst1929	Wall Street 1929; New York Stock Exchange 1929	wall street 19|1929|crash|ticker tape
 phowall	Wall Street New York building; New York Stock Exchange facade	wall street|new york stock exchange|empty trading|trading room|closed stock exchange
 nyc1920	Broadway New York 1910; New York skyline 1930	new york (city )?19|manhattan|1920s street|new york 1950
 nyc1907	Panic of 1907 Wall Street; bank run crowd	bank run|1907
@@ -6,7 +6,7 @@ suythoai	Great Depression breadline; Bread line 1930s	depression|unemployment|br
 sanfrankfurt	Frankfurt Stock Exchange bull bear; Frankfurter Börse	frankfurt
 sachco	old books shelf; antique books library	old books|vintage book|library|book quote|investor book|antique book|textbook
 luutru	archive documents shelves; old ledger book	archive|archival|ledger|old annual|stack of legal|legal documents
-mua	umbrella rain street	umbrella|rain
+mua	rain street umbrella; rain umbrella	umbrella|rain
 bienlang	calm sea sailboat; sea horizon sunset	calm sea|ocean horizon|beach calm|retired couple beach|ocean tide
 hoang_hon	sunrise road landscape; sunrise field	sunrise|landing sunset
 ho	lake morning mist; calm lake	calm lake|foggy lake
@@ -46,7 +46,7 @@ nhanho	small cottage; wooden cottage countryside	cottage|modest home|new house|o
 xangco	vintage gas station	gas station
 tuyetduong	country road winter	rural road
 ketsat	safe deposit boxes bank vault; bank vault door	safe deposit|bank vault|empty safe|safe door|bank branch
-donghotreo	pendulum clock; old wall clock	clock|timer|impatient
+donghotreo	wall clock; station clock	clock|timer|impatient
 nganhangco	old bank building; bank building columns	bank building|old bank|bank door|bank counter|bank street|negotiation|deposit insurance
 moc	coat hanger clothes; clothes rack	coat|robe|closet|shirts|scarlet|dressing gown|apron
 benhvien	hospital corridor; hospital exterior	hospital|doctor|blood pressure
@@ -58,7 +58,7 @@ sotay	notebook pen desk; open notebook	notebook|diary|handwriting|crossing off|w
 candoi	balance scale; old weighing scale brass	balance scale
 heodat	ceramic piggy bank	piggy
 bangkok	Bangkok skyline; Bangkok street 1990s	bangkok
-nhancuoi	wedding rings gold	gold ring
+nhancuoi	wedding rings; wedding ring	gold ring
 dap	dam water spillway	dam water
 cuacuon	closed shutters shop; closed store shutter	shutter|closed (store|shop|coffee)|locked door|going out of business
 domino	dominoes falling	domino
@@ -86,16 +86,16 @@ quatuyet	snowball; snow hill	snowball
 rom	haystack field; hay bales	haystack
 kimrom	sewing needle; needle and thread	needle|thread spool
 bat_tay	shaking hands	handshake|partners
-tivi	television studio; vintage television set	television|newsroom
+tivi	vintage television set; old television	television|newsroom
 thethanhtoan	credit card terminal; payment card	payment|membership card
 inbao	newspaper printing press; newspapers stack	newspaper|magazine
 manila	Manila street; Manila skyline	manila
-buatoa	judge gavel; court house columns	gavel|court|justice
+buatoa	gavel; courtroom	gavel|court|justice
 haidang	lighthouse night; lighthouse	lighthouse
 damdong	pedestrian crossing crowd; crowd street	crowd people|people crossing|crowd
 gatau	railway station platform train	train
 cuu	flock of sheep road	sheep
-trungtam	shopping mall interior; supermarket building	shopping mall|supermarket mall
+trungtam	shopping mall interior; shopping centre	shopping mall|supermarket mall
 sieuthi	supermarket aisle shelves; grocery store aisle	grocery|supermarket|toy crying|market shopping|cashier|store aisle|discount store
 baitay	playing cards poker table; poker chips	poker|cards
 thoitiet	storm clouds sky; clouds	cloud|weather|storm beach
@@ -106,7 +106,7 @@ thu	old letters envelope stamps; envelope letter	letter|envelope|postcard|mail
 maytinh90	old computer CRT monitor; vintage personal computer	1990s|computer 19|old computer|vintage computer|computer mouse|mouse old|silicon|beanbag
 covua	chess board pieces	chess
 bangmong	thin ice lake; frozen lake cracks	thin ice
-tietkiem	Vietnamese dong banknotes; coins stack savings	savings|jar|dong|coins child|salary|bonus|coins small|money
+tietkiem	coins jar; money box savings	savings|jar|dong|coins child|salary|bonus|coins small|money
 damtan	ice cubes; glass with ice cubes	ice cube|melting|iced drink
 taulu	roller coaster	roller coaster
 lich	desk calendar; perpetual calendar	calendar
@@ -130,7 +130,7 @@ ngaba	fork in the road path; forest path fork	different paths|road long
 veso	lottery tickets	lottery
 canhsat1920	mounted police street 1920s; police officer 1930s	police
 bangvideo	video rental store; VHS tapes shelf	video (rental|shop)|dvd
-lego	Lego bricks pile	lego|child building
+lego	Lego bricks; Lego	lego|child building
 congvien	amusement park rides; Legoland	theme park
 dochoi	toy motor gears; toy shop shelf	toy
 nguoiphunu	Victorian dress painting; 19th century woman black dress painting	victorian|calm woman
@@ -138,7 +138,7 @@ chaugiat	vintage laundry washboard tub	laundry|washing
 xengua	horse carriage 1900 mansion; Gilded Age mansion	carriage
 khungtranh	picture frame wall antique	portrait frame|elderly businessman|old man
 vanphong	open plan office empty; coworking office	office
-nhathue	narrow alley Hanoi houses	rental rooms|renter|landlord
+nhathue	Hanoi alley; Saigon alley houses	rental rooms|renter|landlord
 gaubong	teddy bear; stuffed toys pile	teddy|stuffed
 garage	garage sale; cardboard boxes garage	garage|cardboard|moving boxes
 giankhoan	Norway oil platform North Sea	oil platform|oil well
@@ -194,7 +194,7 @@ ikea	IKEA store building; IKEA first store	swedish furn|ikea
 volvo	Volvo Duett 1950s; old Volvo car	volvo
 donghots	watchmaker workshop Switzerland; mechanical watch movement	swiss watch|watch gift
 donghopin	Seiko Astron 1969 quartz; quartz watch	quartz
-swatch	Swatch watches	plastic watch
+swatch	Swatch watch; Swatch watches	plastic watch
 franc	Swiss franc banknotes	swiss franc|switzerland
 mansa	Mansa Musa Catalan Atlas; Djenne mosque Mali	african king
 cairo	Cairo old street 19th century; Cairo bazaar painting	cairo
@@ -202,15 +202,15 @@ nauru	Nauru aerial; Nauru island	nauru|airplane runway
 phosphat	Nauru phosphate pinnacles; phosphate mine	phosphate|pinnacles
 chimbien	frigatebird flying	frigatebird
 coca	Coca-Cola bottles vintage; Coca-Cola can	coca|cola
-pepsi	Pepsi vintage sign; Pepsi bottle caps	pepsi
+pepsi	Pepsi bottle; Pepsi vintage	pepsi
 napchai	crown cork; bottle caps	bottle cap|jar seal
 maybannuoc	vintage vending machine	vending|soda
 maykhau	antique Singer sewing machine; treadle sewing machine	sewing machine
-cuahangxua	vintage store window; old general store	store window|salesman
+cuahangxua	shop window vintage; old store front	store window|salesman
 kenhpanama	Panama Canal construction; Culebra Cut 1885	panama canal (con|exc)
 kenhsuez	Suez Canal ships 1869; Suez Canal	suez
 rungpanama	Panama jungle river; Chagres River	jungle
-aupanama	Panama Canal locks ship	locks ship
+aupanama	Panama Canal locks; Miraflores locks	locks ship
 baophap	Le Petit Journal 1892; old French newspaper	french newspaper
 traiphieu	historical bond certificate; stock certificate railroad	certificate
 thiennga	black swan	black swan
@@ -228,11 +228,11 @@ led	LED light bulb	light bulb
 than	coal mine England 19th century	coal mine
 mayhoinuoc	Watt steam engine; steam locomotive	steam engine|steam locomotive
 bangladesh	Bangladesh village; rural Bangladesh market	bangladesh village|women sari
-ghetre	bamboo weaving; bamboo stool	bamboo stool
+ghetre	bamboo weaving; bamboo basket weaver	bamboo stool
 tolua	silk fabric; Chinese silk textile	silk fabric
 tam	silkworm cocoons; Bombyx mori larvae	silkworm
 gaytre	bamboo stalks; bamboo forest	bamboo stick
-caydau	mulberry tree; mulberry fruit	mulberry
+caydau	mulberry leaves; Morus alba	mulberry
 bongdenco	incandescent light bulb; light bulb filament	vintage light bulb
 hoicho1893	World's Columbian Exposition 1893 night; Court of Honor 1893 Chicago	worlds fair
 chongtien	stack of banknotes; Venezuelan bolivar banknotes	stack of banknotes|banknotes art
@@ -257,7 +257,7 @@ giaynho	Post-it notes; sticky notes	sticky notes
 thanhca	hymnal book church; church choir book	church choir
 tiemtaphoa	general store interior old; old country store	old general store|old grocery shelf
 ngucoc	breakfast cereal bowl; bowl of cereal milk	breakfast cereal
-florence	Florence old town; Ponte Vecchio Florence	florence
+florence	Florence Duomo skyline; Ponte Vecchio Florence	florence
 laudaianh	Tower of London; medieval castle England	castle england
 waterloo	Battle of Waterloo painting	waterloo
 mayin_co	old printing press	printing press
@@ -270,7 +270,7 @@ socola	chocolate bar	chocolate bar
 keosua	caramel candy	caramel
 nhamaysocola	chocolate production; chocolate molds	chocolate factory
 hopnhua	plastic food containers; Tupperware	plastic food
-dongxu	euro coins; coins pile money	coins in hand
+dongxu	coins; coin collection	coins in hand
 saodem	starry night sky; milky way telescope	night sky stars
 newton	Isaac Newton Trinity College; Trinity College Cambridge	isaac newton
 velcro	hook-and-loop fastener; Velcro	velcro hook loop
@@ -284,9 +284,9 @@ vali	suitcases airport; vintage suitcase	suitcase airport
 daovang	California Gold Rush miners; gold panning	gold rush miners
 sf1850	San Francisco 1850; San Francisco 1851	san francisco 1850
 sutter	Sutter's Mill Coloma; Sutter's Mill	sutter mill gold
-chaico	old glass bottles; antique bottles	old bottles wooden table
+chaico	antique glass bottles; old medicine bottles	old bottles wooden table
 modelt	Ford Model T assembly line; Ford Model T	model t assembly line
 thomay	factory worker lathe; machinist factory 1940s	worker factory machine
 giayvs	toilet paper; toilet paper supermarket	toilet paper shelves
-xeco	vintage car road; antique car 1900	vintage car road
+xeco	antique automobile; vintage car	vintage car road
 bepnha	restaurant kitchen; chefs kitchen	restaurant kitchen chef
