@@ -50,6 +50,8 @@ def _doi1(s):
                 nxt = toks[j+1].lower().strip(_P) if j + 1 < len(toks) else ""
                 # QL1 11/11: sau "mười/mươi" số 5 đọc là "lăm", nên "tháng mười năm hai nghìn…" / "hai mươi năm" là NĂM (thời gian), không phải 15/25
                 if not (prv in ("linh", "lẻ") or nxt in ("mươi", "trăm", "nghìn", "ngàn", "triệu", "tỷ", "tỉ", "phẩy", "phần")): break
+            # QL1 24/12: "chín mươi triệu không đụng" ra "90.000.000 đụng" – 'không' chỉ là số 0 khi đứng trước trăm/phẩy
+            if w == "không" and j > i and (toks[j][-1:] in _P or (toks[j+1].lower().strip(_P) if j + 1 < len(toks) else "") not in ("trăm", "phẩy")): break
             if w == "không" and toks[j][-1:] in "?!": break   # "… 46% không?" là câu hỏi, không phải số 0
             if j > i and toks[j-1].lower().strip(_P) in D and w in D: break   # 2 chữ số liền nhau = 2 số khác nhau
             # QL1 11/11: "sáu triệu một tháng" = 6 triệu MỖI tháng, không phải 6.000.001
@@ -73,6 +75,8 @@ def _doi1(s):
             elif len(seg) > 1 and seg[-1] in M and seg[-2] not in M: unit = " " + toks[j-1].strip(_P); seg = seg[:-1]
             n = _num(seg)
             nxt = toks[j].lower() if j < len(toks) else ""
+            if nxt in ("phẩy", "phần") and (toks[j-1][-1:] in _P or (nxt == "phần" and (toks[j+1].lower().strip(_P) if j + 1 < len(toks) else "") not in ("trăm", "nghìn", "triệu", "vạn"))): nxt = ""   # QL1 24/12: "Hai, phần hàng…" ra "2, phần hàng"
+            if n == 10 and len(seg) == 1 and i and toks[i-1].lower() == "phần": n = None   # "ba phần mười"
             if n is not None and not (n < 10 and len(seg) == 1 and not unit and nxt not in ("phẩy", "phần")):
                 prv = toks[i-1].lower() if i else ""
                 txt = (str(n) if prv == "năm" and 1000 <= n <= 2100 and not unit else _fmt(n)) + unit; tail = toks[j-1][-1] if toks[j-1][-1:] in _P else ""
