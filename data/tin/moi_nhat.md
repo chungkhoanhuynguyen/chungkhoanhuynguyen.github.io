@@ -57,21 +57,21 @@
 - **[4] Muốn xin nhập quốc tịch Mỹ phải khai tài khoản mạng xã hội trên 27 nền tảng** – Tuổi Trẻ Thế giới · 12/22/2026 12:05
   Từ ngày 19-1-2027, người xin nhập quốc tịch Mỹ sẽ phải kê khai các tài khoản mạng xã hội đã sử dụng cùng nhiều thông tin cá nhân khác.
   https://tuoitre.vn/muon-xin-nhap-quoc-tich-my-phai-khai-tai-khoan-mang-xa-hoi-tren-27-nen-tang-100261222111401163.htm
-- **[4] Người dân Iran sống sao giữa mùa đông thiếu năng lượng?** – Tuổi Trẻ Thế giới · 12/21/2026 5:36:
-  Giữa mùa đông giá rét, người dân Iran phải tìm cách thích nghi với tình trạng thiếu điện, khí đốt và giá thực phẩm ngày càng tăng.
-  https://tuoitre.vn/nguoi-dan-iran-song-sao-giua-mua-dong-thieu-nang-luong-100261221165520981.htm
-- **[4] Mỹ muốn cài 'công tắc tự khóa' vào chip AI, Nvidia và chuyên gia cảnh báo** – Tuổi Trẻ Thế giới · 12/21/2026 4:30:
-  Mỹ muốn trang bị tính năng tự khóa cho chip AI, nhưng Nvidia và nhiều chuyên gia cảnh báo nguy cơ tin tặc lợi dụng để tấn công.
-  https://tuoitre.vn/my-muon-cai-cong-tac-tu-khoa-vao-chip-ai-nvidia-va-chuyen-gia-canh-bao-100261221133221477.htm
-- **[4] New York Times: Vàng trở thành phao cứu sinh của kinh tế Iran** – Tuổi Trẻ Thế giới · 12/21/2026 4:08:
-  Vàng là phao cứu sinh đối với Iran, giúp nước này duy trì hoạt động kinh tế và né tránh lệnh trừng phạt của Mỹ.
-  https://tuoitre.vn/new-york-times-vang-tro-thanh-phao-cuu-sinh-cua-kinh-te-iran-10026122115011538.htm
-- **[4] Quốc hội Mỹ trước nguy cơ phá vỡ tiền lệ 65 năm vì bất đồng về Iran** – Tuổi Trẻ Thế giới · 12/21/2026 3:08:
-  Dự luật quốc phòng trị giá 1.150 tỉ USD đã không thể vượt qua rào cản tại Thượng viện.
-  https://tuoitre.vn/quoc-hoi-my-truoc-nguy-co-pha-vo-tien-le-65-nam-vi-bat-dong-ve-iran-100261221105121546.htm
 - **[4] Đọc nhanh 23-12: Giá dầu tăng, cổ phiếu THD tăng gần 81% sau vài phiên** – Tuổi Trẻ Kinh doanh · 12/23/2026 7:45:
   Chứng khoán Mỹ giảm điểm. Cổ phiếu Thaiholdings tăng gần 81% chỉ sau hơn một tuần, cổ phiếu Dược phẩm Cửu Long giảm hơn 12% trong một phiên.
   https://tuoitre.vn/doc-nhanh-23-12-gia-dau-tang-co-phieu-thd-tang-gan-81-sau-vai-phien-100261223073322125.htm
 - **[4] Vinatex đạt lợi nhuận kỷ lục gần 2.000 tỉ đồng dù căng thẳng chính sách thuế quan** – Tuổi Trẻ Kinh doanh · 12/22/2026 12:28
   Ngày 22-12, Tập đoàn Dệt may Việt Nam (Vinatex) thông tin về hoạt động sản xuất kinh doanh và phong trào công nhân lao động năm 2026, định hướng năm 2027.
   https://tuoitre.vn/vinatex-dat-loi-nhuan-ky-luc-gan-2000-ti-dong-du-cang-thang-chinh-sach-thue-quan-100261222102058222.htm
+- **[4] Rộ tin Iran tấn công lực lượng Mỹ bằng UAV trang bị chip NVIDIA** – Thanh Niên Thế giới · Wed, 23 Dec 26 0
+  Truyền thông Mỹ loan tin giới tình báo phát hiện máy bay không người lái của Iran tấn công lực lượng Mỹ ở Trung Đông được trang bị chip của NVIDIA.
+  https://thanhnien.vn/ro-tin-iran-tan-cong-luc-luong-my-bang-uav-trang-bi-chip-nvidia-185261223084801177.htm
+- **[4] Nữ nghị sĩ Mỹ từ chức sớm vì 'không muốn tốn tiền thuế của dân'** – Thanh Niên Thế giới · Tue, 22 Dec 26 0
+  Hạ nghị sĩ đảng Cộng hòa Lauren Boebert (bang Colorado, Mỹ) tuyên bố từ chức trước khi kết thúc nhiệm kỳ để chuyển sang làm việc trong khu vực tư nhân, sau khi thất bại trong cuộc bầu cử giữa nhiệm kỳ.
+  https://thanhnien.vn/nu-nghi-si-my-tu-chuc-som-vi-khong-muon-ton-tien-thue-cua-dan-18526122209194236.htm
+- **[4] Mỹ lạc quan thận trọng về triển vọng hòa bình cho Ukraine** – Thanh Niên Thế giới · Mon, 21 Dec 26 0
+  Thứ trưởng Quốc phòng Mỹ Elbridge Colby nhận thấy tín hiệu tích cực cho nỗ lực chấm dứt xung đột ở Ukraine, trong khi Ngoại trưởng Mỹ Marco Rubio cho rằng còn nhiều việc phải làm.
+  https://thanhnien.vn/my-lac-quan-than-trong-ve-trien-vong-hoa-binh-cho-ukraine-185261220223921079.htm
+- **[4] Tin tức quốc tế ngày 21.12: Iran thiếu nhiên liệu giữa mùa đông; SpaceX hoãn phóng Starship** – Thanh Niên Thế giới · Mon, 21 Dec 26 0
+  Iran đã cho một số cơ quan và trường học tạm nghỉ nhằm tiết kiệm khí đốt là một trong những tin tức quốc tế nổi bật ngày 21.12.
+  https://thanhnien.vn/tin-tuc-quoc-te-ngay-2112-iran-thieu-nhien-lieu-giua-mua-dong-spacex-hoan-phong-starship-185261221062654191.htm
