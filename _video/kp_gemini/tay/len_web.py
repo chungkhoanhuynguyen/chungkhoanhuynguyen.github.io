@@ -63,7 +63,8 @@ def bai(b):
         else: p(loi)
     B.append(["h2","Tự kiểm tra 3 câu"])
     B.append(["html",'<div class="thu">'+''.join(f'<details><summary>{i+1}. {q}</summary><p>{a}</p></details>' for i,(q,a) in enumerate(b['thu']))+'</div>'])
-    B.append(["html",'<div class="src"><b>Nguồn, bấm để tự kiểm:</b> '+' · '.join(f'<a href="{u}" target="_blank" rel="noopener nofollow">{n}</a>' for n,u in b['link'])+'. Phép tính có chữ "ví dụ" là em tự tính để dễ hình dung.</div>'])
+    if not b['link']: B.append(["html",'<div class="src"><b>Nguồn:</b> mọi con số trong bài là ví dụ giả định, em tự tính để dễ hình dung. Mức phí, lãi thật xem trong hợp đồng của mình.</div>'])
+    else: B.append(["html",'<div class="src"><b>Nguồn, bấm để tự kiểm:</b> '+' · '.join(f'<a href="{u}" target="_blank" rel="noopener nofollow">{n}</a>' for n,u in b['link'])+'. Phép tính có chữ "ví dụ" là em tự tính để dễ hình dung.</div>'])
     # không quá 3 đoạn liền: đoạn thứ 4 tách bằng câu in đậm ngắn đầu đoạn
     noi(B,b); them={'mo':b['mo']} if b.get('mo') else {}; them['tl']=SB.TL[b['nguon']]
     return dict(slug=b['slug'],kw=b['kw'],grp=b['grp'],date=b.get('mo') or b.get('date','2026-12-23'),**them,title=b['title'],desc=b['desc'],faq=b['faq'],rel=b['rel'],body=B)
