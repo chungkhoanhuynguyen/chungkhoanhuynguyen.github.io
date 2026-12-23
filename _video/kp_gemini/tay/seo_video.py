@@ -8,11 +8,13 @@ XAU=re.compile(r'truyện|manga|chap|đam mỹ|book|school|job|net worth|movie|w
 TT={}
 for l in open('/home/claude/kp/tay/ten_moi.tsv',encoding='utf-8') if __import__('os').path.exists('/home/claude/kp/tay/ten_moi.tsv') else []:
     a,b=l.rstrip('\n').split('\t'); TT[a]=b
+BM=dict(l.rstrip('\n').split('\t') for l in open('/home/claude/kp/tay/bia_moi.tsv',encoding='utf-8') if '\t' in l)
 n=0; thieu=[]
 for f in sorted(glob.glob(R+'queue/*_tay/meta.json')):
     M=json.load(open(f,encoding='utf-8'))
     for k,m in M.items():
         ng=m['nguon_kenh_chinh'].split(':',1)[1]; ten=m['seri'].split('– ')[-1]; t=[x for x in m['tags'] if x not in('người mới',)]
+        if k in BM: m['bia_hook']=BM[k].split('|')
         if ng in TT: m['title']=m['tieu_de']=TT[ng]
         if ng in W:
             b=W[ng]; mo=LICH.get(ng,''); url='https://chungkhoanhuynguyen.com/f0/%s.html'%b['slug'] if mo<=m['ngay'] else 'https://chungkhoanhuynguyen.com'
