@@ -72,8 +72,10 @@ _TK = [None]
 def kho_tk():
     """QL1 23/12: ảnh QL1 đã xem và chọn bằng mắt cho từng từ khoá (Release anh-tk, tool/chot_anh.py). KP90601 lần đầu: chuyện 1929 mà nền là rau chợ, vì Commons chặn rồi rơi xuống kho dự phòng."""
     if _TK[0] is None:
-        try: _TK[0] = json.loads(urllib.request.urlopen(urllib.request.Request(TK_URL + "tu_khoa.json", headers=UA), timeout=30).read())
-        except Exception as e: print("anh: chua co kho tu khoa", e); _TK[0] = {}
+        for lan in range(8):   # 23/12: mất mục lục thì thử lại rồi DỪNG, không âm thầm dựng ra ảnh phố lạc đề
+            try: _TK[0] = json.loads(urllib.request.urlopen(urllib.request.Request(TK_URL + "tu_khoa.json", headers=UA), timeout=30).read()); break
+            except Exception as e: print("anh: chua tai duoc muc luc anh", lan, e, flush=True); time.sleep(10 * (lan + 1))
+        if _TK[0] is None: raise SystemExit("anh: KHONG TAI DUOC tu_khoa.json - dung dung video")
     return _TK[0]
 def tim(q, n=12):
     if q.startswith("File:"):

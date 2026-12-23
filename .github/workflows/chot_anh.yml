@@ -20,6 +20,10 @@ jobs:
           ls *.jpg | sort | comm -23 - /tmp/da_co > /tmp/moi; echo "anh moi: $(wc -l < /tmp/moi)"
           up(){ for i in 1 2 3 4 5 6; do gh release upload anh-tk "$@" --clobber && return 0; sleep $((i*30)); done; return 1; }
           if [ -s /tmp/moi ]; then split -l 30 /tmp/moi /tmp/nhom_; for g in /tmp/nhom_*; do up $(cat $g); done; fi
-          up kho_ma.json tu_khoa.json
+          up kho_ma.json; cp tu_khoa.json tu_khoa_moi.json; up tu_khoa_moi.json
+          A="repos/$GH_REPO/releases/$(cat /tmp/id)/assets?per_page=100"; gh api --paginate "$A" --jq '.[]|"\(.name) \(.id)"' > /tmp/ds
+          CU=$(awk '$1=="tu_khoa.json"{print $2}' /tmp/ds); MOI=$(awk '$1=="tu_khoa_moi.json"{print $2}' /tmp/ds); test -n "$MOI"
+          [ -n "$CU" ] && gh api -X DELETE "repos/$GH_REPO/releases/assets/$CU"
+          gh api -X PATCH "repos/$GH_REPO/releases/assets/$MOI" -f name=tu_khoa.json --jq .name
       - uses: actions/upload-artifact@v4
         with: {name: ket, path: /tmp/ket.txt}
