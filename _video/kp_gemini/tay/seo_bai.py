@@ -1,6 +1,13 @@
 # -*- coding: utf-8 -*-
 """QL1 23/12 (anh Huy: đẩy từ khóa + chất lượng). Từ khóa lấy theo gợi ý tìm thật của Google (seo_goiy.yml). TL = trả lời thẳng ở đầu bài; SUA = đổi kw/tiêu đề/mô tả; HOI = câu người ta hay gõ."""
-TL='''ponzi-1920|<b>Ponzi là gì?</b> Là kiểu lấy tiền của người góp sau trả lãi cho người góp trước, không có việc làm ăn thật đứng sau. Khi người mới ít dần thì sập. Tên gọi lấy từ Charles Ponzi, người gom hơn 10 triệu đô la ở Boston năm 1920.
+TL='''hieu-ung-chim-moi|<b>Hiệu ứng chim mồi</b> là khi người bán bày thêm một món kém hời để món đắt hơn trông thành đáng mua. Món chim mồi không cần bán được, nó chỉ cần đứng đó cho ta so.
+kfc-sanders|<b>Ông già KFC</b> tên Harland Sanders (1890–1980). Ông 65 tuổi, mất quán, sống nhờ 105 đô la trợ cấp mỗi tháng, rồi lái xe đi ký từng quán bán gà theo công thức của mình.
+adidas-puma|<b>Adidas và Puma</b> do hai anh em ruột người Đức lập ra. Adi và Rudi Dassler làm giày chung, tới năm 1948 thì chia đôi xưởng: Rudi lập Puma, Adi lập Adidas.
+dunning-kruger|<b>Hiệu ứng Dunning-Kruger</b> là khi người còn yếu ở một việc lại đánh giá mình cao hơn thật nhiều. Trong nghiên cứu năm 1999, nhóm đứng vị trí 12 trên 100 tưởng mình ở 62.
+kakeibo-1904|<b>Phương pháp Kakeibo</b> là cách ghi sổ chi tiêu bằng tay của người Nhật, có từ năm 1904. Mỗi tháng trả lời 4 câu: có bao nhiêu, để dành bao nhiêu, tiêu bao nhiêu, sửa được chỗ nào.
+mo-quan-ca-phe|<b>Mở quán cà phê cần bao nhiêu vốn?</b> Lấy tiền dựng quán cộng tiền bù lỗ khoảng 6 tháng đầu. Ví dụ quán nhỏ dựng hết 260 triệu thì nên có khoảng 356 triệu.
+honda-1946|<b>Honda Soichiro</b> (1906–1991) là người lập hãng Honda. Ông từng bị Toyota trả lại 47 trên 50 vòng găng, mất xưởng vì bom và động đất, rồi bắt đầu lại bằng máy nổ cũ gắn vào xe đạp.
+ponzi-1920|<b>Ponzi là gì?</b> Là kiểu lấy tiền của người góp sau trả lãi cho người góp trước, không có việc làm ăn thật đứng sau. Khi người mới ít dần thì sập. Tên gọi lấy từ Charles Ponzi, người gom hơn 10 triệu đô la ở Boston năm 1920.
 blockbuster-netflix|<b>Blockbuster phá sản</b> tháng 9/2010 vì sống nhờ tiền phạt trả trễ, nợ khoảng 1 tỷ đô la và bỏ lỡ thuê phim tận nhà. Mười năm trước đó, hãng từ chối mua Netflix giá 50 triệu đô la.
 lego-2003|<b>Lego suýt phá sản</b> năm 2003 vì ôm quá nhiều mảng, hơn 12.000 loại mảnh ghép, lỗ khoảng 300 triệu đô la. Hãng sống lại nhờ cắt khoảng một nửa số loại mảnh và quay về món chính.
 hetty-green|<b>Hetty Green</b> (1834–1916) là nhà đầu tư được gọi là phù thủy phố Wall. Bà giàu nhờ luôn giữ tiền mặt, không vay để đầu tư, và cho thành phố New York vay 1,1 triệu đô la giữa khủng hoảng 1907.
@@ -121,13 +128,13 @@ HOI={
 'quy-tac-4':[('Muốn nghỉ hưu cần bao nhiêu tiền?','Theo quy tắc 4%, lấy tiền tiêu một năm nhân 25, hay tiền tiêu một tháng nhân 300. Đây là ước lượng từ dữ liệu Mỹ, ở Việt Nam nên trừ hao thêm.')],
 'day-con-ve-tien':[('Dạy con về giá trị đồng tiền bằng cách nào?','Cho con cầm tiền thật đi mua một món nhỏ, tự chọn và chịu kết quả. Kể cho con nghe nhà mình phải chọn món nào bỏ món nào.')],
 }
-G9='qua-cau-tuyet cho-ban-vay quy-tac-4 day-con-ve-tien ca-phe-moi-ngay pareto-80-20 parkinson-1955 thue-hay-mua quy-tac-50-30-20 nuoi-o-to tien-vo-chong choi-hui trung-so-florida hieu-ung-diderot singer-1856 lloyds-1688'.split()
-G5='roulette-1913 concorde chiec-coc-1990 hieu-ung-ikea hoi-quy-trung-binh ke-song-sot so-mat-mat giay-ve-sinh-1973 newton-1720 thien-nga-den beanie-babies ponzi-1920 tin-don-waterloo'.split()
+G9='qua-cau-tuyet cho-ban-vay quy-tac-4 day-con-ve-tien ca-phe-moi-ngay pareto-80-20 parkinson-1955 thue-hay-mua quy-tac-50-30-20 nuoi-o-to tien-vo-chong choi-hui trung-so-florida hieu-ung-diderot singer-1856 lloyds-1688 kakeibo-1904'.split()
+G5='roulette-1913 concorde chiec-coc-1990 hieu-ung-ikea hoi-quy-trung-binh ke-song-sot so-mat-mat giay-ve-sinh-1973 newton-1720 thien-nga-den beanie-babies ponzi-1920 tin-don-waterloo hieu-ung-chim-moi dunning-kruger'.split()
 G8='venezuela-2018 tien-giay-giao-tu vang-1933 na-uy-quy-dau nauru mansa-musa-1324 tien-da-yap jevons-1865 northern-rock-2007 medici-1397'.split()
 def nhom(n): return 9 if n in G9 else 5 if n in G5 else 8 if n in G8 else 10
 
 # Bài có người tìm nhiều mở trước (gợi ý Google/YouTube dày), số ngày giữ nguyên 1 bài/ngày
-UU='choi-hui nuoi-o-to michelin-1900 quy-tac-50-30-20 thue-hay-mua concorde thien-nga-den ke-song-sot so-mat-mat day-con-ve-tien tien-vo-chong pareto-80-20 mansa-musa-1324 parkinson-1955 con-sot-vang-1849 venezuela-2018 jevons-1865 wells-fargo-2016 hieu-ung-diderot duoi-chuot-ha-noi hieu-ung-ikea cho-ban-vay quy-tac-4 container-1956 ando-1958 dong-dien-1893 pepsi-349 nintendo-1889 new-coke-1985 toys-r-us grameen-27 theranos tylenol-1982'.split()
+UU='choi-hui nuoi-o-to michelin-1900 quy-tac-50-30-20 thue-hay-mua concorde thien-nga-den ke-song-sot so-mat-mat mo-quan-ca-phe kakeibo-1904 hieu-ung-chim-moi kfc-sanders adidas-puma dunning-kruger honda-1946 day-con-ve-tien tien-vo-chong pareto-80-20 mansa-musa-1324 parkinson-1955 con-sot-vang-1849 venezuela-2018 jevons-1865 wells-fargo-2016 hieu-ung-diderot duoi-chuot-ha-noi hieu-ung-ikea cho-ban-vay quy-tac-4 container-1956 ando-1958 dong-dien-1893 pepsi-349 nintendo-1889 new-coke-1985 toys-r-us grameen-27 theranos tylenol-1982'.split()
 def lich(BAI):
     M=[b for b in BAI if b.get('mo')]; D=sorted(b['mo'] for b in M)
     M.sort(key=lambda b:(UU.index(b['nguon']) if b['nguon'] in UU else 999, b['mo'])); return {b['nguon']:d for b,d in zip(M,D)}
