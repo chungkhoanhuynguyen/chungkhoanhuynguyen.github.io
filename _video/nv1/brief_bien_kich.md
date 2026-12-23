@@ -147,3 +147,7 @@ Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D
 - LỖI LƯỢT 21/12 lặp 8/12 KEY: LỘ LỜI GIẢI ở BÌA, chữ trên màn, MT, fb_post. Trước khi nộp: grep mọi chuỗi lời giải của 3 chi tiết trong bia_hook/badge/tieu_de/MT/fb_post/cap các cảnh trước chương ghép. Bìa KHÔNG dùng số giả định hoặc số của 1 người như mức chung. grep "hư cấu" phải = 0 (cả MT).
 - WiData: KHÔNG gọi (NV1 giữ). WebSearch/WebFetch bài gốc, ghi báo + ngày; giá thế giới/VN-Index đọc từ data (lib trong repo: data/c/VNINDEX.bin, data/wm.bin, data/hh_ohlc.json).
 - Hạn mức tìm web còn ít: mỗi biên kịch ≤25 lượt WebSearch/WebFetch – tìm đúng bài gốc, không tìm lan man.
+
+## Bổ sung 24/12 (PPC v63 – lộ lời giải lượt thứ 3 liên tiếp, 5/5 KEY)
+- Trước chương ghép: nhân vật phụ chỉ PHẢN ỨNG ("để về tính đã"), không nêu lý do; ô Giống/Khác không chứa đối tượng/lý do của chi tiết nào; cap cảnh manh mối chỉ ghi giờ/nơi chụp; bìa ẩn dụ cũng là lộ lời giải.
+- Số PPP giá hiện hành 2 năm khác nhau không so thẳng; "tỷ đô la quốc tế" ≠ "tỷ USD"; tỷ lệ tăng cả năm không áp cho 1–2 tháng; chỉ số khảo sát không ghi kỳ thì không gắn dịp lễ trên tiêu đề.
