@@ -1,6 +1,6 @@
 wallst1929	Wall Street 1929; Wall Street crowd 1929	wall street 19|1929|crash|ticker tape
 phowall	Wall Street New York building; New York Stock Exchange facade	wall street|new york stock exchange|empty trading|trading room|closed stock exchange
-nyc1920	New York City street 1920s; Fifth Avenue 1920	new york (city )?19|manhattan|1920s street|new york 1950
+nyc1920	Broadway New York 1910; New York skyline 1930	new york (city )?19|manhattan|1920s street|new york 1950
 nyc1907	Panic of 1907 Wall Street; bank run crowd	bank run|1907
 suythoai	Great Depression breadline; Bread line 1930s	depression|unemployment|bread line|people line money
 sanfrankfurt	Frankfurt Stock Exchange bull bear; Frankfurter Börse	frankfurt
@@ -29,7 +29,7 @@ dienthoaico	rotary dial telephone	telephone|phone call|phone notes|angry person
 mayservers	server room data center	server room
 kinhtoanha	glass skyscraper facade; office tower glass	glass office|skyscraper|corporate|office tower
 quochoimy	United States Capitol building	capitol
-giayto	pile of documents; paperwork office	documents|report|paperwork|papers|paper checklist|contract|signing|legal
+giayto	documents folders; file folders shelves office	documents|report|paperwork|papers|paper checklist|contract|signing|legal
 ketxe	traffic jam city evening	traffic
 maychu	vintage typewriter	typewriter|writer desk|secretary
 thitran	Main Street 1930s photograph; small town street historic	small town|illinois|main street|vermont
@@ -56,7 +56,7 @@ nhangia	price tag market; price tags store	price tag|discount
 bantoi	dining table home; family dinner table food	dinner|family home|kitchen|family table|cooking
 sotay	notebook pen desk; open notebook	notebook|diary|handwriting|crossing off|writing
 candoi	balance scale; old weighing scale brass	balance scale
-heodat	piggy bank	piggy
+heodat	ceramic piggy bank	piggy
 bangkok	Bangkok skyline; Bangkok street 1990s	bangkok
 nhancuoi	wedding rings gold	gold ring
 dap	dam water spillway	dam water
@@ -85,7 +85,7 @@ boston	Boston old street 1920; Boston 19th century street	boston
 quatuyet	snowball; snow hill	snowball
 rom	haystack field; hay bales	haystack
 kimrom	sewing needle; needle and thread	needle|thread spool
-bat_tay	handshake; handshake silhouette	handshake|partners
+bat_tay	shaking hands	handshake|partners
 tivi	television studio; vintage television set	television|newsroom
 thethanhtoan	payment terminal card; credit card terminal	payment|membership card
 inbao	newspaper printing press; newspapers stack	newspaper|magazine
@@ -109,7 +109,7 @@ bangmong	thin ice lake; frozen lake cracks	thin ice
 tietkiem	Vietnamese dong banknotes; coins stack savings	savings|jar|dong|coins child|salary|bonus|coins small|money
 damtan	ice cubes; glass with ice cubes	ice cube|melting|iced drink
 taulu	roller coaster	roller coaster
-lich	wall calendar; calendar page	calendar
+lich	desk calendar; perpetual calendar	calendar
 nui	mountain trail steep; mountain path	mountain
 xucxac	dice game; dice	dice
 xiec	trapeze safety net circus; circus trapeze	circus
@@ -233,7 +233,7 @@ tolua	silk fabric; Chinese silk textile	silk fabric
 tam	silkworm cocoons; Bombyx mori larvae	silkworm
 gaytre	bamboo stalks; bamboo forest	bamboo stick
 caydau	mulberry tree; mulberry fruit	mulberry
-bongdenco	Edison light bulb vintage; carbon filament bulb	vintage light bulb
+bongdenco	incandescent light bulb; light bulb filament	vintage light bulb
 hoicho1893	World's Columbian Exposition 1893 night; Court of Honor 1893 Chicago	worlds fair
 chongtien	stack of banknotes; Venezuelan bolivar banknotes	stack of banknotes|banknotes art
 ketrong	empty supermarket shelves	empty shelves
