@@ -13,17 +13,20 @@ jobs:
       - env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}", RUNS: "${{ github.event.inputs.runs }}"}
         run: |
           for r in $RUNS; do mkdir -p /tmp/uvs/$r; gh run download $r -D /tmp/uvs/$r; done
-          mkdir -p /tmp/cu; gh release download anh-tk -D /tmp/cu -p kho_ma.json -p tu_khoa.json || true
+          mkdir -p /tmp/cu; K="repos/$GH_REPO/releases"
+          ds(){ gh api "$K/tags/$1" --jq .id > /tmp/id_$1; gh api --paginate "$K/$(cat /tmp/id_$1)/assets?per_page=100" --jq '.[].name' | sort; }
+          gh release view anh-tk2 >/dev/null 2>&1 || gh release create anh-tk2 -t "Anh chon tay, kho 2 + muc luc" -n "QL1" --latest=false
+          gh release download anh-tk2 -D /tmp/cu -p kho_ma.json -p tu_khoa.json || gh release download anh-tk -D /tmp/cu -p kho_ma.json -p tu_khoa.json
+          ds anh-tk > /tmp/cu/kho1.txt; ds anh-tk2 > /tmp/da2
           set -o pipefail; python3 _video/tool/chot_anh.py | tee /tmp/ket.txt
-          gh release view anh-tk >/dev/null 2>&1 || gh release create anh-tk -t "Anh da chon theo khai niem" -n "QL1 chon tay" --latest=false
-          cd /tmp/tk; gh api --paginate "repos/$GH_REPO/releases/tags/anh-tk" --jq '.id' > /tmp/id; gh api --paginate "repos/$GH_REPO/releases/$(cat /tmp/id)/assets?per_page=100" --jq '.[].name' | sort > /tmp/da_co
-          ls *.jpg | sort | comm -23 - /tmp/da_co > /tmp/moi; echo "anh moi: $(wc -l < /tmp/moi)"
-          up(){ for i in 1 2 3 4 5 6; do gh release upload anh-tk "$@" --clobber && return 0; sleep $((i*30)); done; return 1; }
+          cd /tmp/tk; ls *.jpg | sort | comm -23 - /tmp/cu/kho1.txt | comm -23 - /tmp/da2 > /tmp/moi; echo "anh moi: $(wc -l < /tmp/moi)"
+          [ $(( $(wc -l < /tmp/da2) + $(wc -l < /tmp/moi) )) -lt 985 ] || { echo "KHO 2 SAP DAY 1000 TEP - mo anh-tk3"; exit 1; }
+          up(){ for i in 1 2 3 4 5 6; do gh release upload anh-tk2 "$@" --clobber && return 0; sleep $((i*20)); done; return 1; }
           if [ -s /tmp/moi ]; then split -l 30 /tmp/moi /tmp/nhom_; for g in /tmp/nhom_*; do up $(cat $g); done; fi
           up kho_ma.json; cp tu_khoa.json tu_khoa_moi.json; up tu_khoa_moi.json
-          A="repos/$GH_REPO/releases/$(cat /tmp/id)/assets?per_page=100"; gh api --paginate "$A" --jq '.[]|"\(.name) \(.id)"' > /tmp/ds
+          gh api --paginate "$K/$(cat /tmp/id_anh-tk2)/assets?per_page=100" --jq '.[]|"\(.name) \(.id)"' > /tmp/ds
           CU=$(awk '$1=="tu_khoa.json"{print $2}' /tmp/ds); MOI=$(awk '$1=="tu_khoa_moi.json"{print $2}' /tmp/ds); test -n "$MOI"
-          [ -n "$CU" ] && gh api -X DELETE "repos/$GH_REPO/releases/assets/$CU"
-          gh api -X PATCH "repos/$GH_REPO/releases/assets/$MOI" -f name=tu_khoa.json --jq .name
+          if [ -n "$CU" ]; then gh api -X DELETE "$K/assets/$CU"; fi
+          gh api -X PATCH "$K/assets/$MOI" -f name=tu_khoa.json --jq .name
       - uses: actions/upload-artifact@v4
         with: {name: ket, path: /tmp/ket.txt}

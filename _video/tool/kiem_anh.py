@@ -3,7 +3,7 @@
 import sys, json, re, urllib.request
 lo = sys.argv[1]
 if not lo.endswith("_tay"): sys.exit(0)
-U = "https://github.com/chungkhoanhuynguyen/chungkhoanhuynguyen.github.io/releases/download/anh-tk/tu_khoa.json"
+U = "https://github.com/chungkhoanhuynguyen/chungkhoanhuynguyen.github.io/releases/download/anh-tk2/tu_khoa.json"
 J = json.loads(urllib.request.urlopen(U, timeout=40).read())
 src = open(f"_video/queue/{lo}/video_dai.py", encoding="utf-8").read()
 T = sorted(set(re.findall(r"""['"]anh['"]\s*:\s*['"]([^'"]+)['"]""", src)))

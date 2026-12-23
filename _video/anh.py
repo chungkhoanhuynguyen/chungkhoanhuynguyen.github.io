@@ -67,7 +67,7 @@ def kho_rieng():
         try: _KHO[0] = json.loads(_tai_kho("kho.json"))
         except Exception as e: print("anh: chua co kho rieng", e); _KHO[0] = {}
     return _KHO[0]
-TK_URL = KHO_URL.replace("/anh-kho/", "/anh-tk/")
+TK_URL = KHO_URL.replace("/anh-kho/", "/anh-tk2/")   # 23/12: anh-tk đầy 1000 tệp; mục lục + ảnh mới ở anh-tk2, mỗi ảnh ghi "r" = kho chứa nó
 _TK = [None]
 def kho_tk():
     """QL1 23/12: ảnh QL1 đã xem và chọn bằng mắt cho từng từ khoá (Release anh-tk, tool/chot_anh.py). KP90601 lần đầu: chuyện 1929 mà nền là rau chợ, vì Commons chặn rồi rơi xuống kho dự phòng."""
@@ -149,7 +149,7 @@ class Kho:
             if not ds: continue
             ds = sorted(ds, key=lambda it: s.dem.get(it["f"], 0)); it = ds[0]   # chưa dùng trước, hết thì dùng lại đúng ảnh ấy chứ không lấy bừa
             try:
-                if it["f"] not in s.img: s.img[it["f"]] = Image.open(io.BytesIO(urllib.request.urlopen(urllib.request.Request(TK_URL + it["f"], headers=UA), timeout=40).read())).convert("RGB")
+                if it["f"] not in s.img: s.img[it["f"]] = Image.open(io.BytesIO(urllib.request.urlopen(urllib.request.Request(KHO_URL.replace("/anh-kho/", "/%s/" % it.get("r", "anh-tk")) + it["f"], headers=UA), timeout=40).read())).convert("RGB")
             except Exception as e: print("anh: loi kho tu khoa", e, flush=True); continue
             if not s.dem.get(it["f"]): s.credit.append("%s – %s (%s) %s" % (q, it["tg"], it["lic"], it["trang"]))
             s.dem[it["f"]] = s.dem.get(it["f"], 0) + 1; return s.img[it["f"]].copy()

@@ -9,6 +9,7 @@ CH = {}   # dòng: mã<TAB>số thứ tự...<TAB>(tuỳ chọn) run_id của g�
 for l in open("_video/anh_chon.tsv", encoding="utf-8"):
     p = l.rstrip("\n").split("\t")
     if len(p) >= 2 and p[1].strip(): CH.setdefault(p[0], []).append((p[1].split(), p[2] if len(p) > 2 else ""))
+KHO1 = set(open("/tmp/cu/kho1.txt").read().split()) if os.path.exists("/tmp/cu/kho1.txt") else set()
 O = "/tmp/tk"; os.makedirs(O, exist_ok=True); KN = {}
 for ma, ds in CH.items():
     for so, rid in ds:
@@ -16,7 +17,7 @@ for ma, ds in CH.items():
         if k not in C: print("THIEU GOI", k); continue
         for n in so:
             it = C[k][int(n)]; ten = f"{ma}_{rid[-4:]}_{n}.jpg"; shutil.copy(it["p"], f"{O}/{ten}")
-            KN.setdefault(ma, []).append({"f": ten, "tg": it["tg"], "lic": it["lic"], "trang": it["trang"]})
+            KN.setdefault(ma, []).append({"r": "anh-tk" if ten in KHO1 else "anh-tk2", "f": ten, "tg": it["tg"], "lic": it["lic"], "trang": it["trang"]})
 # 23/12: CỘNG DỒN với mục lục cũ (kho_ma.json trên Release). Trước đây chốt thêm 9 chủ đề là ghi đè mất 280 chủ đề cũ → 17 lô ra ảnh phố lạc đề.
 CU = {}
 try: CU = json.load(open("/tmp/cu/kho_ma.json", encoding="utf-8"))
