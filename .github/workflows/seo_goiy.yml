@@ -1,0 +1,12 @@
+name: Goi y tu khoa
+on: {workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  g:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 _seo_goiy.py
+      - uses: actions/upload-artifact@v4
+        with: {name: goiy, path: goiy.json}
