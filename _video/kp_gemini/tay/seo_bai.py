@@ -1,6 +1,15 @@
 # -*- coding: utf-8 -*-
 """QL1 23/12 (anh Huy: đẩy từ khóa + chất lượng). Từ khóa lấy theo gợi ý tìm thật của Google (seo_goiy.yml). TL = trả lời thẳng ở đầu bài; SUA = đổi kw/tiêu đề/mô tả; HOI = câu người ta hay gõ."""
-TL='''hieu-ung-chim-moi|<b>Hiệu ứng chim mồi</b> là khi người bán bày thêm một món kém hời để món đắt hơn trông thành đáng mua. Món chim mồi không cần bán được, nó chỉ cần đứng đó cho ta so.
+TL='''sau-chiec-lo|<b>6 chiếc lọ tài chính</b> là cách chia tiền ngay khi lãnh lương: cần thiết 55%, tự do tài chính 10%, để dành dài hạn 10%, học 10%, chơi 10%, cho đi 5%. Tỷ lệ đổi được, thói quen chia mới là chính.
+hy-lap-2009|<b>Khủng hoảng nợ công Hy Lạp</b> nổ ra cuối năm 2009 khi thâm hụt thật lên tới 15,4% GDP, cao hơn nhiều con số đã báo. Người cho vay mất lòng tin, Hy Lạp phải nhận ba gói vay tổng 289 tỷ euro.
+in-tien|<b>Nhà nước không in thật nhiều tiền</b> vì in tiền không làm ra thêm hàng hóa. Nhiều tiền hơn mua cùng một lượng hàng thì giá tăng, sức mua như cũ, còn người để dành bị thiệt.
+murphy-1949|<b>Định luật Murphy</b> nói: cái gì có thể hỏng thì sẽ hỏng. Câu này gắn với kỹ sư không quân Mỹ Edward Murphy, sau một lần thử năm 1949 mà cả 16 cảm biến đều bị nối ngược.
+hao-quang|<b>Hiệu ứng hào quang</b> (halo effect) là khi một điểm tốt nổi bật làm ta tin luôn những điểm khác cũng tốt, dù chưa kiểm. Điểm xấu cũng kéo theo y như vậy.
+nobel-1895|<b>Giải Nobel năm 2025 trị giá 11 triệu kronor</b> Thụy Điển mỗi giải. Tiền lấy từ việc đầu tư khối tài sản hơn 31 triệu kronor mà Alfred Nobel để lại theo di chúc năm 1895.
+enron-2001|<b>Vụ Enron</b> là vụ gian lận sổ sách ở Mỹ: công ty ghi trước lãi nhiều năm và giấu nợ vào công ty con. Cổ phiếu từ 90,75 đô la còn 0,26 đô la, phá sản ngày 2/12/2001.
+zara-1975|<b>Zara là của</b> tập đoàn Inditex do Amancio Ortega lập, thương hiệu Tây Ban Nha, mở tiệm đầu tiên năm 1975. Hãng nổi tiếng vì đưa một mẫu áo từ bản vẽ tới kệ trong khoảng 15 ngày.
+samsung-1938|<b>Lịch sử Samsung</b> bắt đầu năm 1938 từ một tiệm bán cá khô, rau quả và mì ở Daegu, Hàn Quốc. Bước ngoặt là năm 1995, khi hãng đốt 150.000 máy lỗi để đổi sang làm hàng chất lượng.
+hieu-ung-chim-moi|<b>Hiệu ứng chim mồi</b> là khi người bán bày thêm một món kém hời để món đắt hơn trông thành đáng mua. Món chim mồi không cần bán được, nó chỉ cần đứng đó cho ta so.
 kfc-sanders|<b>Ông già KFC</b> tên Harland Sanders (1890–1980). Ông 65 tuổi, mất quán, sống nhờ 105 đô la trợ cấp mỗi tháng, rồi lái xe đi ký từng quán bán gà theo công thức của mình.
 adidas-puma|<b>Adidas và Puma</b> do hai anh em ruột người Đức lập ra. Adi và Rudi Dassler làm giày chung, tới năm 1948 thì chia đôi xưởng: Rudi lập Puma, Adi lập Adidas.
 dunning-kruger|<b>Hiệu ứng Dunning-Kruger</b> là khi người còn yếu ở một việc lại đánh giá mình cao hơn thật nhiều. Trong nghiên cứu năm 1999, nhóm đứng vị trí 12 trên 100 tưởng mình ở 62.
@@ -128,13 +137,13 @@ HOI={
 'quy-tac-4':[('Muốn nghỉ hưu cần bao nhiêu tiền?','Theo quy tắc 4%, lấy tiền tiêu một năm nhân 25, hay tiền tiêu một tháng nhân 300. Đây là ước lượng từ dữ liệu Mỹ, ở Việt Nam nên trừ hao thêm.')],
 'day-con-ve-tien':[('Dạy con về giá trị đồng tiền bằng cách nào?','Cho con cầm tiền thật đi mua một món nhỏ, tự chọn và chịu kết quả. Kể cho con nghe nhà mình phải chọn món nào bỏ món nào.')],
 }
-G9='qua-cau-tuyet cho-ban-vay quy-tac-4 day-con-ve-tien ca-phe-moi-ngay pareto-80-20 parkinson-1955 thue-hay-mua quy-tac-50-30-20 nuoi-o-to tien-vo-chong choi-hui trung-so-florida hieu-ung-diderot singer-1856 lloyds-1688 kakeibo-1904'.split()
-G5='roulette-1913 concorde chiec-coc-1990 hieu-ung-ikea hoi-quy-trung-binh ke-song-sot so-mat-mat giay-ve-sinh-1973 newton-1720 thien-nga-den beanie-babies ponzi-1920 tin-don-waterloo hieu-ung-chim-moi dunning-kruger'.split()
-G8='venezuela-2018 tien-giay-giao-tu vang-1933 na-uy-quy-dau nauru mansa-musa-1324 tien-da-yap jevons-1865 northern-rock-2007 medici-1397'.split()
+G9='qua-cau-tuyet cho-ban-vay quy-tac-4 day-con-ve-tien ca-phe-moi-ngay pareto-80-20 parkinson-1955 thue-hay-mua quy-tac-50-30-20 nuoi-o-to tien-vo-chong choi-hui trung-so-florida hieu-ung-diderot singer-1856 lloyds-1688 kakeibo-1904 sau-chiec-lo'.split()
+G5='roulette-1913 concorde chiec-coc-1990 hieu-ung-ikea hoi-quy-trung-binh ke-song-sot so-mat-mat giay-ve-sinh-1973 newton-1720 thien-nga-den beanie-babies ponzi-1920 tin-don-waterloo hieu-ung-chim-moi dunning-kruger murphy-1949 hao-quang'.split()
+G8='venezuela-2018 tien-giay-giao-tu vang-1933 na-uy-quy-dau nauru mansa-musa-1324 tien-da-yap jevons-1865 northern-rock-2007 medici-1397 hy-lap-2009 in-tien'.split()
 def nhom(n): return 9 if n in G9 else 5 if n in G5 else 8 if n in G8 else 10
 
 # Bài có người tìm nhiều mở trước (gợi ý Google/YouTube dày), số ngày giữ nguyên 1 bài/ngày
-UU='choi-hui nuoi-o-to michelin-1900 quy-tac-50-30-20 thue-hay-mua concorde thien-nga-den ke-song-sot so-mat-mat mo-quan-ca-phe kakeibo-1904 hieu-ung-chim-moi kfc-sanders adidas-puma dunning-kruger honda-1946 day-con-ve-tien tien-vo-chong pareto-80-20 mansa-musa-1324 parkinson-1955 con-sot-vang-1849 venezuela-2018 jevons-1865 wells-fargo-2016 hieu-ung-diderot duoi-chuot-ha-noi hieu-ung-ikea cho-ban-vay quy-tac-4 container-1956 ando-1958 dong-dien-1893 pepsi-349 nintendo-1889 new-coke-1985 toys-r-us grameen-27 theranos tylenol-1982'.split()
+UU='choi-hui nuoi-o-to michelin-1900 quy-tac-50-30-20 thue-hay-mua concorde thien-nga-den ke-song-sot so-mat-mat mo-quan-ca-phe kakeibo-1904 sau-chiec-lo murphy-1949 in-tien hao-quang hy-lap-2009 hieu-ung-chim-moi kfc-sanders adidas-puma dunning-kruger honda-1946 enron-2001 samsung-1938 zara-1975 nobel-1895 day-con-ve-tien tien-vo-chong pareto-80-20 mansa-musa-1324 parkinson-1955 con-sot-vang-1849 venezuela-2018 jevons-1865 wells-fargo-2016 hieu-ung-diderot duoi-chuot-ha-noi hieu-ung-ikea cho-ban-vay quy-tac-4 container-1956 ando-1958 dong-dien-1893 pepsi-349 nintendo-1889 new-coke-1985 toys-r-us grameen-27 theranos tylenol-1982'.split()
 def lich(BAI):
     M=[b for b in BAI if b.get('mo')]; D=sorted(b['mo'] for b in M)
     M.sort(key=lambda b:(UU.index(b['nguon']) if b['nguon'] in UU else 999, b['mo'])); return {b['nguon']:d for b,d in zip(M,D)}
