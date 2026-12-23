@@ -30,6 +30,7 @@ for mf in sorted(glob.glob(os.path.join(ROOT, "_video/queue/*/meta.json"))):
     M = json.load(open(mf, encoding="utf-8")); doi = False
     for k, m in M.items():
         if not isinstance(m, dict) or not (m.get("tieu_de") or m.get("title")): continue
+        if k.startswith("KP"): continue   # QL1 23/12: video kênh phụ không có trang /hoc/ riêng, thêm link là 404
         td = m.get("tieu_de") or m.get("title")
         p = pre(k); seri = m.get("seri") if p in ("CH",) and m.get("seri") else SERI_KENH.get(p, m.get("seri") or "Kiến thức đầu tư nền tảng")
         if p == "TN": seri = "Vĩ mô nóng"

@@ -2,6 +2,7 @@ name: Mo bai hoc moi
 on:
   schedule:
     - cron: "11 13 * * *"
+    - cron: "4 23,2,4,9,12 * * *"   # QL1 23/12: mo trang bai hoc truoc gio video len (07 10 12 17 20h VN)
   workflow_run:   # Web 19/12: trang /ma/ lay gia phien ngay khi bang cap nhat sau 15:00 VN
     workflows: ["Cap nhat bang"]
     types: [completed]

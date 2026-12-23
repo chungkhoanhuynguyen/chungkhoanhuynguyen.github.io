@@ -1,10 +1,10 @@
 // dai_run.js (QL1 23/12/2026) – hẹn VIDEO DÀI từ nhánh dai-tam (dai_tam.yml đã gom khúc + ds.json). Dán vào Studio ĐÚNG kênh rồi:
 // __D('Tên kênh y như góc trái Studio',[{key:'CH2712TN',ngay:'2026-12-26',gio:'07:00'}, ...]); đọc __st.join(' | ') tới DONE.
 // ĐÃ CHẠY THẬT 23/12: phải XOÁ thẻ mặc định của kênh trước khi điền thẻ riêng (cộng lại quá 500 ký tự → nút Lên lịch bị khoá).
-window.__D=async(ten_kenh,lich)=>{const S=ms=>new Promise(r=>setTimeout(r,ms));const L=m=>__st.push(m);window.__st=[];
+window.__D=async(ten_kenh,lich,nhanh='dai-tam')=>{const S=ms=>new Promise(r=>setTimeout(r,ms));const L=m=>__st.push(m);window.__st=[];
 const G=async(u,j)=>{for(let t=0;t<9;t++){try{const r=await fetch(u+'?v='+Date.now(),{cache:'no-store'});if(r.ok)return j?await r.json():await r.blob();}catch(e){}await S(7000);}throw Error('fetch '+u.slice(-20));};
 const B='https://raw.githubusercontent.com/chungkhoanhuynguyen/chungkhoanhuynguyen.github.io/';
-const T=B+'dai-tam/',DS=await G(T+'ds.json',1);const P=lich.map(x=>{const m=DS[x.key];if(!m)throw Error('khong co '+x.key);return {...x,ten_kenh,title:m.t,mo_ta:m.d,tag:m.g||[],n:m.n,size:m.size};});
+const T=B+nhanh+'/',DS=await G(T+'ds.json',1);const P=lich.map(x=>{const m=DS[x.key];if(!m)throw Error('khong co '+x.key);return {...x,ten_kenh,title:m.t,mo_ta:m.d,tag:m.g||[],n:m.n,size:m.size};});
 const ten=(document.querySelector('#entity-name')||{}).innerText.trim();if(!P.length){L('DONE khong con dong');return;}if(ten!==P[0].ten_kenh){L('ERR KENH '+ten);return;}
 const btn=re=>[...document.querySelectorAll('ytcp-button,button')].find(x=>x.offsetParent&&re.test(x.innerText.trim()));
 for(const p of P){try{const ks=[];for(let k=0;k<p.n;k++)ks.push(await G(T+p.key+'_p'+String(k).padStart(2,'0')));const vb=new Blob(ks,{type:'video/mp4'});if(vb.size!==p.size)throw Error('thieu khuc '+vb.size+'/'+p.size);const bia=await G(T+p.key+'_bia.png');L('tai xong '+p.key);

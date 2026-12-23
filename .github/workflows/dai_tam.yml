@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       ds: {description: "các cặp lô:KEY cách nhau dấu cách", required: true}
+      nhanh: {description: "nhánh tạm (dai-tam kênh chính, dai-phu1/dai-phu2 kênh phụ), tối đa ~14 video phụ mỗi nhánh", required: false, default: "dai-tam"}
 permissions:
   contents: write
 jobs:
@@ -12,7 +13,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
-      - env: {GH_TOKEN: "${{ github.token }}", DS: "${{ inputs.ds }}"}
+      - env: {GH_TOKEN: "${{ github.token }}", DS: "${{ inputs.ds }}", NH: "${{ inputs.nhanh || 'dai-tam' }}"}
         run: |
           mkdir -p /tmp/g /tmp/o; echo '{}' > /tmp/m.json
           for x in $DS; do L=${x%%:*}; K=${x##*:}
@@ -25,6 +26,6 @@ jobs:
           json.dump(j, open("/tmp/m.json", "w"), ensure_ascii=False)
           PY
           done
-          cd /tmp/o; cp /tmp/m.json ds.json; git init -q -b dai-tam; git config user.name hn-bot; git config user.email hn-bot@users.noreply.github.com; git config http.postBuffer 500000000
+          cd /tmp/o; cp /tmp/m.json ds.json; case "$NH" in dai-*) ;; *) echo "nhanh sai"; exit 1;; esac; git init -q -b "$NH"; git config user.name hn-bot; git config user.email hn-bot@users.noreply.github.com; git config http.postBuffer 500000000
           for K in $(python3 -c "import json;print(*json.load(open('ds.json')))"); do git add ds.json ${K}_*; git commit -qm "tam $K"; done
-          git push -fq "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" dai-tam
+          git push -fq "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "$NH"

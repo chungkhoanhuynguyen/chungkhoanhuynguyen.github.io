@@ -14,8 +14,9 @@ def _mo(L):  # QL1 23/12: hẹn ngày mở bài viết sẵn – trường "mo":
     n = (_d.datetime.now(_d.timezone.utc) + _d.timedelta(hours=7)).strftime("%Y-%m-%d")
     return [x for x in L if x.get("mo", "") <= n]
 def live(v):
+    # QL1 23/12: có "g" (giờ hẹn) thì mở trước 90 phút để link trong mô tả không bị 404 lúc video vừa lên
     # chỉ xuất bản khi đã có id YouTube và đã tới ngày ra mắt (video từ hàng chờ có id rỗng)
-    return bool(v.get("id")) and bool(v.get("d")) and now >= datetime.datetime.fromisoformat(v["d"] + "T20:00:00")
+    return bool(v.get("id")) and bool(v.get("d")) and now >= datetime.datetime.fromisoformat(v["d"] + "T" + (v.get("g") or "20:00") + ":00") - datetime.timedelta(minutes=90 if v.get("g") else 0)
 R = [v for v in V if live(v)]
 # B4: gộp trang video trùng ý (trang phụ giữ nguyên, canonical về trang chính, không vào sitemap)
 try: GOP = {k: g for k, g in json.load(open(os.path.join(ROOT, "_hoc/gop.json"), encoding="utf-8")).items() if not k.startswith("_")}
@@ -154,7 +155,7 @@ for v in R:
     url = f"{B}/hoc/{v['slug']}.html"; thumb = f"https://i.ytimg.com/vi/{v['id']}/maxresdefault.jpg"
     same = [x for x in R if x.get("series") == v.get("series")]; i = same.index(v)
     prv = same[i - 1] if i > 0 else None; nxt = same[i + 1] if i + 1 < len(same) else None
-    up = v["d"] + "T20:00:00+07:00"
+    up = v["d"] + "T" + (v.get("g") or "20:00") + ":00+07:00"
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": B + "/"},
