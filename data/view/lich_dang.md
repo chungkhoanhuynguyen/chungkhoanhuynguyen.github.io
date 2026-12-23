@@ -1,8 +1,7 @@
-# Lịch đăng kênh chính 2026-12-22
-ĐỦ: 6 video dài mới (cần 5)
-- Đô Lên 25.717, Baht Mất 7,3%: Tiền Việt Đang Mạnh Hay Yếu?
-- Rút BHXH 1 Lần: 840.200 Người, Năm Đóng Lấy 2 Tháng Lương?
-- Chuyển Đất Vườn Lên Thổ Cư: Nộp 30% Hay 100% Chênh Lệch?
-- Lạm Phát 2008: Lãi Có Nơi 19%, Giá Cả Tăng 26,8%?
-- Giá Vàng Nhẫn: Mua 155,2 Triệu, Một Năm Sau Bán Được 130,5?
-- Thuế Hàng Mỹ 0%, Hàng Việt 20% Thật Không? Nhà Mình Được Gì?
+# Lịch đăng kênh chính 2026-12-23
+ĐỦ: 5 video dài mới (cần 5)
+- Thuế Hộ Kinh Doanh: 100 Triệu Lên 1 Tỷ, Tiệm Tạp Hoá Nộp Gì?
+- Vé Tết 2027: Khứ Hồi Vinh 14 Triệu, Lương Tối Thiểu 5,7 Tr?
+- Căn hộ TP.HCM gần 70 triệu/m2, cả vùng chỉ bán được 6%?
+- Giảm Trừ 4,4 Lên 6,2 Triệu: Mẹ Già Đã Đăng Ký Trước 31/12?
+- Giá Thịt Heo Tết: Heo Hơi 53.000, Nhà 4 Người Tốn Bao Nhiêu?
