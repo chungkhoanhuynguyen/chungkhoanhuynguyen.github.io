@@ -1,0 +1,25 @@
+// dai_run.js (QL1 23/12/2026) – hẹn VIDEO DÀI từ nhánh dai-tam (dai_tam.yml đã gom khúc + ds.json). Dán vào Studio ĐÚNG kênh rồi:
+// __D('Tên kênh y như góc trái Studio',[{key:'CH2712TN',ngay:'2026-12-26',gio:'07:00'}, ...]); đọc __st.join(' | ') tới DONE.
+// CHƯA CHẠY THẬT: lần đầu chỉ đưa 1 video, mở lại trang chi tiết kiểm tiêu đề, bìa, thẻ, ngày giờ rồi mới chạy tiếp.
+window.__D=async(ten_kenh,lich)=>{const S=ms=>new Promise(r=>setTimeout(r,ms));const L=m=>__st.push(m);window.__st=[];
+const G=async(u,j)=>{for(let t=0;t<9;t++){try{const r=await fetch(u+'?v='+Date.now(),{cache:'no-store'});if(r.ok)return j?await r.json():await r.blob();}catch(e){}await S(7000);}throw Error('fetch '+u.slice(-20));};
+const B='https://raw.githubusercontent.com/chungkhoanhuynguyen/chungkhoanhuynguyen.github.io/';
+const T=B+'dai-tam/',DS=await G(T+'ds.json',1);const P=lich.map(x=>{const m=DS[x.key];if(!m)throw Error('khong co '+x.key);return {...x,ten_kenh,title:m.t,mo_ta:m.d,tag:m.g||[],n:m.n,size:m.size};});
+const ten=(document.querySelector('#entity-name')||{}).innerText.trim();if(!P.length){L('DONE khong con dong');return;}if(ten!==P[0].ten_kenh){L('ERR KENH '+ten);return;}
+const btn=re=>[...document.querySelectorAll('ytcp-button,button')].find(x=>x.offsetParent&&re.test(x.innerText.trim()));
+for(const p of P){try{const ks=[];for(let k=0;k<p.n;k++)ks.push(await G(T+p.key+'_p'+String(k).padStart(2,'0')));const vb=new Blob(ks,{type:'video/mp4'});if(vb.size!==p.size)throw Error('thieu khuc '+vb.size+'/'+p.size);const bia=await G(T+p.key+'_bia.png');L('tai xong '+p.key);
+for(let k=0;k<3;k++){const c=btn(/^(Đóng|Đã hiểu)$/);if(!c)break;c.click();await S(1500);}
+btn(/^Tạo$/).click();await S(1500);[...document.querySelectorAll('tp-yt-paper-item')].find(x=>/Tải video lên/.test(x.innerText)).click();await S(2500);
+const D=document.querySelector('ytcp-uploads-dialog'),q=s=>D.querySelector(s);const lim=()=>/giới hạn tải video lên|giới hạn tải lên/i.test(D.innerText);const dt=new DataTransfer();dt.items.add(new File([vb],p.key+'.mp4',{type:'video/mp4'}));const inp=q('input[type=file]');inp.files=dt.files;inp.dispatchEvent(new Event('change',{bubbles:true}));
+for(let k=0;k<50&&D.querySelectorAll('#textbox').length<2;k++)await S(500);await S(2500);if(lim()){L('ERR GIOI HAN '+p.ngay);return;}
+const tb=[...D.querySelectorAll('#textbox')];const setT=(el,t)=>{el.focus();document.execCommand('selectAll');document.execCommand('insertText',false,t);el.dispatchEvent(new Event('input',{bubbles:true}));};setT(tb[0],p.title);await S(500);setT(tb[1],p.mo_ta);await S(700);
+q('tp-yt-paper-radio-button[name="VIDEO_MADE_FOR_KIDS_NOT_MFK"]').click();await S(400);const b=[...D.querySelectorAll('ytcp-button,button')].find(x=>/Hiện thêm/.test(x.innerText));if(b){b.click();await S(1500);}q('tp-yt-paper-radio-button[name="VIDEO_HAS_ALTERED_CONTENT_NO"]')?.click();await S(400);{const fi=[...D.querySelectorAll('input[type=file]')].find(x=>/image/.test(x.accept||''));if(!fi){L('ERR KHONG THAY O ANH BIA '+p.key);return;}const d2=new DataTransfer();d2.items.add(new File([bia],p.key+'.png',{type:'image/png'}));fi.files=d2.files;fi.dispatchEvent(new Event('change',{bubbles:true}));await S(3500);}
+{const ti=q('#tags-container input');if(ti&&p.tag.length){ti.focus();document.execCommand('insertText',false,p.tag.join(',')+',');await S(800);}else L('khong co o the');}
+if(lim()){L('ERR GIOI HAN '+p.ngay);return;}
+for(let k=0;k<3;k++){q('#next-button').click();await S(1900);}q('#second-container-expand-button').click();await S(1200);
+const [y,m,d]=p.ngay.split('-').map(Number),want=d+' thg '+m+', '+y;for(let t=0;t<4&&q('#datepicker-trigger').innerText.trim()!==want;t++){q('#datepicker-trigger').click();await S(1200);const di=[...document.querySelectorAll('ytcp-date-picker input,tp-yt-paper-dialog input')].find(x=>x.offsetParent&&/thg/.test(x.value));if(di){di.focus();di.select();document.execCommand('insertText',false,want);await S(300);di.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',keyCode:13,bubbles:true}));await S(1200);}}
+const h=q('#time-of-day-container input');h.click();await S(1200);const its=[...document.querySelectorAll('tp-yt-paper-item')].filter(x=>x.innerText.trim()===p.gio);const it=its.find(x=>x.offsetParent)||its[0];if(it){it.scrollIntoView();it.click();}await S(800);
+const got=q('#datepicker-trigger').innerText.trim()+' '+h.value;if(got!==want+' '+p.gio){L('ERR LICH '+got);return;}if(lim()){L('ERR GIOI HAN '+p.ngay);return;}
+for(let k=0;k<900&&/Đang tải lên/.test(D.innerText);k++)await S(1000);q('#done-button').click();let t='';for(let k=0;k<15&&!t;k++){await S(1000);t=(document.body.innerText.match(/công khai vào[^\n]{0,45}/)||[''])[0];const o=btn(/^Đã hiểu$/);if(!t&&o)o.click();}
+if(!t){L('ERR KHONG THAY LICH '+p.ngay);return;}L('OK '+p.ngay.slice(5)+' '+t.slice(18,45));for(let k=0;k<8;k++){const c=btn(/^Đóng$/);if(c){c.click();break;}await S(1000);}await S(2000);
+}catch(e){L('ERR '+p.ngay+' '+e.message);return;}}L('DONE')};'dai_run san sang'
