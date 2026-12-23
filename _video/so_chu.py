@@ -75,7 +75,7 @@ def _doi1(s):
             nxt = toks[j].lower() if j < len(toks) else ""
             if n is not None and not (n < 10 and len(seg) == 1 and not unit and nxt not in ("phẩy", "phần")):
                 prv = toks[i-1].lower() if i else ""
-                txt = (str(n) if prv == "năm" and 1900 <= n <= 2100 else _fmt(n)) + unit; tail = toks[j-1][-1] if toks[j-1][-1:] in _P else ""
+                txt = (str(n) if prv == "năm" and 1000 <= n <= 2100 and not unit else _fmt(n)) + unit; tail = toks[j-1][-1] if toks[j-1][-1:] in _P else ""
                 # phẩy + phần thập phân
                 if j + 1 < len(toks) and toks[j] == "phẩy":
                     k = j + 1; dec = ""
