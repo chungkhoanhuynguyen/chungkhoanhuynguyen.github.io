@@ -1,6 +1,14 @@
 # -*- coding: utf-8 -*-
 """QL1 23/12 (anh Huy: đẩy từ khóa + chất lượng). Từ khóa lấy theo gợi ý tìm thật của Google (seo_goiy.yml). TL = trả lời thẳng ở đầu bài; SUA = đổi kw/tiêu đề/mô tả; HOI = câu người ta hay gõ."""
-TL='''gia-99|<b>Giá hay kết thúc bằng số 9</b> vì mắt ta đọc số đầu trước, nên 199 nghìn nghe như một trăm mấy. Trong một thí nghiệm, tăng giá váy từ 34 lên 39 đô la làm số người mua tăng khoảng một phần ba.
+TL='''nguoi-tu-1950|<b>Thế lưỡng nan của người tù</b> là tình huống mà ai cũng chọn điều lợi nhất cho mình, nhưng cộng lại thì cả hai cùng thiệt. Bài toán có từ năm 1950, và giải thích vì sao hai quán cạnh nhau cứ đua hạ giá.
+big-mac-1986|<b>Chỉ số Big Mac</b> so giá cùng một cái bánh kẹp ở các nước để xem tỷ giá có lệch không. Đầu năm 2026 bánh ở Việt Nam 76.000 đồng, khoảng 2,89 đô la, còn ở Mỹ 6,12 đô la.
+tra-gop-0|<b>Trả góp 0%</b> chỉ thật khi không có phí, không buộc mua bảo hiểm và trả thẳng cũng đúng giá ấy. Ví dụ điện thoại 20 triệu góp 6 tháng, cộng đủ các khoản thì lãi thật khoảng 56% mỗi năm.
+keo-deo-1970|<b>Thí nghiệm kẹo dẻo</b> cho trẻ chọn ăn 1 viên ngay hoặc chờ để được 2 viên. Nghiên cứu năm 2018 trên 918 trẻ thấy việc chờ được hay không nói về tương lai ít hơn nhiều so với hoàn cảnh gia đình.
+red-bull-1984|<b>Red Bull là của</b> công ty đặt tại Áo, lập năm 1984, dựa trên nước tăng lực Krating Daeng của Thái Lan. Hai bên góp ngang nhau 49%, còn 2% giao cho con trai ông chủ người Thái.
+kodak-1975|<b>Kodak phá sản</b> năm 2012 dù làm ra máy ảnh số đầu tiên từ 1975. Lý do chính không phải là không biết, mà là nghề mới lời ít hơn hẳn nghề bán phim và rửa hình.
+yakult-1935|<b>Yakult là của Nhật Bản</b>, do ông Minoru Shirota làm ra và bán từ năm 1935. Hãng bán khoảng 38 triệu chai mỗi ngày, một phần nhờ hơn 80 nghìn người giao tận nhà.
+uniqlo-1984|<b>Uniqlo là của Nhật Bản</b>, tiệm đầu tiên mở ngày 2/6/1984 ở Hiroshima. Người lập là ông Tadashi Yanai, con một chủ tiệm may đồ nam.
+gia-99|<b>Giá hay kết thúc bằng số 9</b> vì mắt ta đọc số đầu trước, nên 199 nghìn nghe như một trăm mấy. Trong một thí nghiệm, tăng giá váy từ 34 lên 39 đô la làm số người mua tăng khoảng một phần ba.
 lehman-2008|<b>Khủng hoảng kinh tế 2008</b> lên đỉnh ngày 15/9/2008 khi Lehman Brothers phá sản với 613 tỷ đô la nợ. Lý do chính: một đồng vốn gánh 31 đồng tài sản, phần lớn dính tới nhà đất, lại vay ngắn hạn.
 chi-phi-co-hoi|<b>Chi phí cơ hội</b> là giá trị của lựa chọn tốt nhất mà ta bỏ qua khi chọn một việc khác. Ví dụ nghỉ việc lương 10 triệu để mở quán, thì 10 triệu ấy là chi phí cơ hội mỗi tháng.
 canh-buom|<b>Hiệu ứng cánh bướm</b> là khi một thay đổi rất nhỏ lúc đầu làm kết quả về sau khác hẳn. Edward Lorenz phát hiện năm 1961 khi gõ 0,506 thay vì 0,506127 vào mô hình thời tiết.
@@ -145,13 +153,13 @@ HOI={
 'quy-tac-4':[('Muốn nghỉ hưu cần bao nhiêu tiền?','Theo quy tắc 4%, lấy tiền tiêu một năm nhân 25, hay tiền tiêu một tháng nhân 300. Đây là ước lượng từ dữ liệu Mỹ, ở Việt Nam nên trừ hao thêm.')],
 'day-con-ve-tien':[('Dạy con về giá trị đồng tiền bằng cách nào?','Cho con cầm tiền thật đi mua một món nhỏ, tự chọn và chịu kết quả. Kể cho con nghe nhà mình phải chọn món nào bỏ món nào.')],
 }
-G9='qua-cau-tuyet cho-ban-vay quy-tac-4 day-con-ve-tien ca-phe-moi-ngay pareto-80-20 parkinson-1955 thue-hay-mua quy-tac-50-30-20 nuoi-o-to tien-vo-chong choi-hui trung-so-florida hieu-ung-diderot singer-1856 lloyds-1688 kakeibo-1904 sau-chiec-lo'.split()
-G5='roulette-1913 concorde chiec-coc-1990 hieu-ung-ikea hoi-quy-trung-binh ke-song-sot so-mat-mat giay-ve-sinh-1973 newton-1720 thien-nga-den beanie-babies ponzi-1920 tin-don-waterloo hieu-ung-chim-moi dunning-kruger murphy-1949 hao-quang gia-99 canh-buom'.split()
-G8='venezuela-2018 tien-giay-giao-tu vang-1933 na-uy-quy-dau nauru mansa-musa-1324 tien-da-yap jevons-1865 northern-rock-2007 medici-1397 hy-lap-2009 in-tien lehman-2008 chi-phi-co-hoi'.split()
+G9='qua-cau-tuyet cho-ban-vay quy-tac-4 day-con-ve-tien ca-phe-moi-ngay pareto-80-20 parkinson-1955 thue-hay-mua quy-tac-50-30-20 nuoi-o-to tien-vo-chong choi-hui trung-so-florida hieu-ung-diderot singer-1856 lloyds-1688 kakeibo-1904 sau-chiec-lo tra-gop-0'.split()
+G5='roulette-1913 concorde chiec-coc-1990 hieu-ung-ikea hoi-quy-trung-binh ke-song-sot so-mat-mat giay-ve-sinh-1973 newton-1720 thien-nga-den beanie-babies ponzi-1920 tin-don-waterloo hieu-ung-chim-moi dunning-kruger murphy-1949 hao-quang gia-99 canh-buom keo-deo-1970'.split()
+G8='venezuela-2018 tien-giay-giao-tu vang-1933 na-uy-quy-dau nauru mansa-musa-1324 tien-da-yap jevons-1865 northern-rock-2007 medici-1397 hy-lap-2009 in-tien lehman-2008 chi-phi-co-hoi nguoi-tu-1950 big-mac-1986'.split()
 def nhom(n): return 9 if n in G9 else 5 if n in G5 else 8 if n in G8 else 10
 
 # Bài có người tìm nhiều mở trước (gợi ý Google/YouTube dày), số ngày giữ nguyên 1 bài/ngày
-UU='choi-hui nuoi-o-to michelin-1900 quy-tac-50-30-20 thue-hay-mua concorde thien-nga-den ke-song-sot so-mat-mat mo-quan-ca-phe chi-phi-co-hoi lehman-2008 canh-buom kakeibo-1904 sau-chiec-lo murphy-1949 in-tien hao-quang hy-lap-2009 hieu-ung-chim-moi kfc-sanders adidas-puma dunning-kruger honda-1946 enron-2001 samsung-1938 zara-1975 nobel-1895 rolex-1905 vanderbilt-1877 lamborghini-1963 gia-99 fedex-1973 day-con-ve-tien tien-vo-chong pareto-80-20 mansa-musa-1324 parkinson-1955 con-sot-vang-1849 venezuela-2018 jevons-1865 wells-fargo-2016 hieu-ung-diderot duoi-chuot-ha-noi hieu-ung-ikea cho-ban-vay quy-tac-4 container-1956 ando-1958 dong-dien-1893 pepsi-349 nintendo-1889 new-coke-1985 toys-r-us grameen-27 theranos tylenol-1982'.split()
+UU='choi-hui nuoi-o-to michelin-1900 quy-tac-50-30-20 thue-hay-mua concorde thien-nga-den ke-song-sot so-mat-mat mo-quan-ca-phe tra-gop-0 chi-phi-co-hoi lehman-2008 yakult-1935 uniqlo-1984 red-bull-1984 canh-buom nguoi-tu-1950 kakeibo-1904 sau-chiec-lo murphy-1949 in-tien hao-quang hy-lap-2009 hieu-ung-chim-moi kfc-sanders adidas-puma dunning-kruger honda-1946 enron-2001 samsung-1938 zara-1975 nobel-1895 big-mac-1986 kodak-1975 keo-deo-1970 rolex-1905 vanderbilt-1877 lamborghini-1963 gia-99 fedex-1973 day-con-ve-tien tien-vo-chong pareto-80-20 mansa-musa-1324 parkinson-1955 con-sot-vang-1849 venezuela-2018 jevons-1865 wells-fargo-2016 hieu-ung-diderot duoi-chuot-ha-noi hieu-ung-ikea cho-ban-vay quy-tac-4 container-1956 ando-1958 dong-dien-1893 pepsi-349 nintendo-1889 new-coke-1985 toys-r-us grameen-27 theranos tylenol-1982'.split()
 def lich(BAI):
     M=[b for b in BAI if b.get('mo')]; D=sorted(b['mo'] for b in M)
     M.sort(key=lambda b:(UU.index(b['nguon']) if b['nguon'] in UU else 999, b['mo'])); return {b['nguon']:d for b,d in zip(M,D)}
