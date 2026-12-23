@@ -12,6 +12,9 @@
 - **[6] Mỹ siết xuất khẩu chip AI, Trung Quốc và châu Âu đồng loạt lên tiếng** – Thanh Niên Thế giới · Tue, 22 Dec 26 0
   Quốc hội Mỹ đã thông qua dự luật tăng cường kiểm soát xuất khẩu chip phục vụ trí tuệ nhân tạo (AI), động thái thu hút sự quan tâm của Trung Quốc và các đối tác thương mại của Washington.
   https://thanhnien.vn/my-siet-xuat-khau-chip-ai-trung-quoc-va-chau-au-dong-loat-len-tieng-18526122207120511.htm
+- **[5] Chàng trai Brazil suy sụp vì bị độn túi nâng ngực nữ** – VnExpress Thế giới · Wed, 23 Dec 2026
+  Reciel Xavier rơi vào khủng hoảng khi dành dụm tiền sang Thổ Nhĩ Kỳ phẫu thuật độn ngực nam nhưng tỉnh dậy với bộ ngực phụ nữ.
+  https://vnexpress.net/chang-trai-brazil-suy-sup-vi-bi-don-tui-nang-nguc-nu-5159346.html
 - **[5] Chip Nvidia 'xuất hiện trong UAV Iran' tập kích căn cứ Mỹ** – VnExpress Thế giới · Wed, 23 Dec 2026
   Mỹ phát hiện chip Nvidia trong loạt UAV Iran nhắm tới các căn cứ ở Trung Đông, dù Washington cấm bán chip cho Tehran từ lâu, theo New York Times.
   https://vnexpress.net/chip-nvidia-xuat-hien-trong-uav-iran-tap-kich-can-cu-my-5159206.html
@@ -48,9 +51,6 @@
 - **[4] Bà Ngô Phương Ly khai mạc triển lãm mỹ thuật Việt Nam tại Singapore** – VnExpress Thế giới · Mon, 21 Dec 2026
   Bà Ngô Phương Ly, phu nhân Tổng Bí thư, Chủ tịch nước Tô Lâm, cùng phu nhân Tổng thống Singapore dự triển lãm mỹ thuật Việt Nam tại nước này, thúc đẩy giao lưu nghệ thuật hai nước.
   https://vnexpress.net/ba-ngo-phuong-ly-khai-mac-trien-lam-my-thuat-viet-nam-tai-singapore-5158652.html
-- **[4] Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng** – VnExpress Thế giới · Mon, 21 Dec 2026
-  Thượng viện Mỹ thông qua 3 dự luật nhằm siết kiểm soát hoạt động xuất khẩu chip, động thái khiến Trung Quốc tuyên bố sẽ phản ứng bằng "biện pháp kiên quyết".
-  https://vnexpress.net/my-thuc-day-siet-luat-xuat-khau-chip-trung-quoc-tuyen-bo-se-phan-ung-5158554.html
 - **[4] Đuông dừa bị cấm nuôi vẫn rao bán công khai** – VnExpress Kinh doanh · Tue, 22 Dec 2026
   Đuông dừa bị cấm nuôi nhưng vẫn được rao bán trên mạng, thậm chí có nơi mời gọi đầu tư sinh lời, đe dọa vùng nguyên liệu dừa phục vụ xuất khẩu.
   https://vnexpress.net/duong-dua-bi-cam-nuoi-van-rao-ban-cong-khai-5158758.html
