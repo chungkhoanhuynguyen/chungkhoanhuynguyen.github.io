@@ -63,6 +63,9 @@
 - **[4] Hơn 10 tỷ USD tiền số bị hack trong năm nay** – VnExpress Kinh doanh · Sun, 20 Dec 2026
   Các vụ tấn công vào sàn giao dịch và ví cá nhân khiến thiệt hại tiền số lập kỷ lục, riêng vụ hack Binance chiếm khoảng 6,4 tỷ USD.
   https://vnexpress.net/hon-10-ty-usd-tien-so-bi-hack-trong-nam-nay-5158078.html
+- **[4] Trung Quốc khai trừ khỏi Đảng cựu Thị trưởng Trùng Khánh** – Tuổi Trẻ Thế giới · 12/23/2026 11:28
+  Trung Quốc cho biết cựu Thị trưởng Trùng Khánh Hồ Hoành Hoa (Hu Henghua) đã lạm dụng chức quyền, đưa ra những quyết định trái quy định, gây tổn thất đặc biệt nghiêm trọng đến lợi ích của Đảng, Nhà nước và Nhân dân Trung 
+  https://tuoitre.vn/trung-quoc-khai-tru-khoi-dang-cuu-thi-truong-trung-khanh-100261223220545467.htm
 - **[4] Dự luật chip mới của Mỹ: Vì sao cả Trung Quốc và châu Âu đều lên tiếng chỉ trích?** – Tuổi Trẻ Thế giới · 12/22/2026 8:08:
   Gói dự luật kiểm soát xuất khẩu chip vừa được Quốc hội Mỹ thông qua với tỉ lệ áp đảo 331-0.
   https://tuoitre.vn/du-luat-chip-moi-cua-my-vi-sao-ca-trung-quoc-va-chau-au-deu-len-tieng-chi-trich-100261222190958182.htm
@@ -72,6 +75,3 @@
 - **[4] Đọc nhanh 23-12: Giá dầu tăng, cổ phiếu THD tăng gần 81% sau vài phiên** – Tuổi Trẻ Kinh doanh · 12/23/2026 7:45:
   Chứng khoán Mỹ giảm điểm. Cổ phiếu Thaiholdings tăng gần 81% chỉ sau hơn một tuần, cổ phiếu Dược phẩm Cửu Long giảm hơn 12% trong một phiên.
   https://tuoitre.vn/doc-nhanh-23-12-gia-dau-tang-co-phieu-thd-tang-gan-81-sau-vai-phien-100261223073322125.htm
-- **[4] Rộ tin Iran tấn công lực lượng Mỹ bằng UAV trang bị chip NVIDIA** – Thanh Niên Thế giới · Wed, 23 Dec 26 0
-  Truyền thông Mỹ loan tin giới tình báo phát hiện máy bay không người lái của Iran tấn công lực lượng Mỹ ở Trung Đông được trang bị chip của NVIDIA.
-  https://thanhnien.vn/ro-tin-iran-tan-cong-luc-luong-my-bang-uav-trang-bi-chip-nvidia-185261223084801177.htm
