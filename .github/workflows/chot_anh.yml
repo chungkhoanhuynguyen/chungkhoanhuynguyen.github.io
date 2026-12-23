@@ -13,8 +13,13 @@ jobs:
       - env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}", RUNS: "${{ github.event.inputs.runs }}"}
         run: |
           for r in $RUNS; do mkdir -p /tmp/uvs/$r; gh run download $r -D /tmp/uvs/$r; done
-          python3 _video/tool/chot_anh.py | tee /tmp/ket.txt
+          mkdir -p /tmp/cu; gh release download anh-tk -D /tmp/cu -p kho_ma.json -p tu_khoa.json || true
+          set -o pipefail; python3 _video/tool/chot_anh.py | tee /tmp/ket.txt
           gh release view anh-tk >/dev/null 2>&1 || gh release create anh-tk -t "Anh da chon theo khai niem" -n "QL1 chon tay" --latest=false
-          cd /tmp/tk; ls *.jpg | xargs -n 40 gh release upload anh-tk --clobber; gh release upload anh-tk tu_khoa.json --clobber
+          cd /tmp/tk; gh api --paginate "repos/$GH_REPO/releases/tags/anh-tk" --jq '.id' > /tmp/id; gh api --paginate "repos/$GH_REPO/releases/$(cat /tmp/id)/assets?per_page=100" --jq '.[].name' | sort > /tmp/da_co
+          ls *.jpg | sort | comm -23 - /tmp/da_co > /tmp/moi; echo "anh moi: $(wc -l < /tmp/moi)"
+          up(){ for i in 1 2 3 4 5 6; do gh release upload anh-tk "$@" --clobber && return 0; sleep $((i*30)); done; return 1; }
+          if [ -s /tmp/moi ]; then split -l 30 /tmp/moi /tmp/nhom_; for g in /tmp/nhom_*; do up $(cat $g); done; fi
+          up kho_ma.json tu_khoa.json
       - uses: actions/upload-artifact@v4
         with: {name: ket, path: /tmp/ket.txt}

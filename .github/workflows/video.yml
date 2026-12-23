@@ -44,6 +44,8 @@ jobs:
               f.write(f"batch={b}\nkeys={json.dumps(ks)}\nhas3d={h3}\nshards={json.dumps(list(range(ns)))}\n")
           print(b, ks)
           PY
+      - name: Anh chon tay phai du (lo _tay) – QL1 23/12
+        run: python3 _video/tool/kiem_anh.py "${{ steps.p.outputs.batch }}"
   # ---- chỉ lô có cảnh 3D: (1) tts – đọc giọng 1 lần + danh sách cảnh 3D cần dựng; (2) r3d – NS máy dựng song song từng khúc khung;
   #      (3) render – dùng lại đúng giọng đó, ghép khúc 3D (r3d.prep) rồi dựng video như cũ. Lô không có 3D: bỏ qua 2 job này.
   tts:

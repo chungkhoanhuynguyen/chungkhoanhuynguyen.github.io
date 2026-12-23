@@ -17,6 +17,12 @@ for ma, ds in CH.items():
         for n in so:
             it = C[k][int(n)]; ten = f"{ma}_{rid[-4:]}_{n}.jpg"; shutil.copy(it["p"], f"{O}/{ten}")
             KN.setdefault(ma, []).append({"f": ten, "tg": it["tg"], "lic": it["lic"], "trang": it["trang"]})
+# 23/12: CỘNG DỒN với mục lục cũ (kho_ma.json trên Release). Trước đây chốt thêm 9 chủ đề là ghi đè mất 280 chủ đề cũ → 17 lô ra ảnh phố lạc đề.
+CU = {}
+try: CU = json.load(open("/tmp/cu/kho_ma.json", encoding="utf-8"))
+except Exception as e: print("chua co kho_ma cu", e)
+KN = {**CU, **KN}
+json.dump(KN, open(f"{O}/kho_ma.json", "w", encoding="utf-8"), ensure_ascii=False)
 K = [l.rstrip("\n").split("\t") for l in open("_video/khai_niem_anh.tsv", encoding="utf-8") if l.strip()]
 GD = dict(l.rstrip("\n").split("\t") for l in open("_video/anh_ghi_de.tsv", encoding="utf-8") if "\t" in l)
 Q = []
@@ -37,4 +43,9 @@ for q in Q:
     if not ds: thieu.append(f"{q} -> {ma_cua(q) or '?'}"); continue
     i = zlib.crc32(q.encode()) % len(ds); J[q] = ds[i:] + ds[:i]
 json.dump(J, open(f"{O}/tu_khoa.json", "w", encoding="utf-8"), ensure_ascii=False)
+SO_CU = 0
+try: SO_CU = len(json.load(open("/tmp/cu/tu_khoa.json", encoding="utf-8")))
+except Exception: pass
+if len(J) < SO_CU: raise SystemExit(f"DUNG: muc luc moi {len(J)} it hon cu {SO_CU}")
+print("chu de co anh", len(KN), "/", len(CH), "thieu:", " ".join(m for m in CH if m not in KN))
 print("tu khoa co anh", len(J), "/", len(Q), "| anh", len(os.listdir(O)) - 1); print("THIEU:\n" + "\n".join(thieu))
