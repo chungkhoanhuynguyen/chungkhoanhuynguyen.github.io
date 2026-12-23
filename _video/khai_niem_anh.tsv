@@ -16,7 +16,7 @@ ruongtulip	tulip field Netherlands	tulip
 halan	Haarlem old town; Leiden canal	haarlem|leiden|auction hall|empty tavern
 amsterdam	Amsterdam canal houses	amsterdam
 coixaygio	windmill Netherlands	windmill
-kinhhienvi	microscope laboratory closeup; laboratory glassware	microscope|blood test|scientist|experiment
+kinhhienvi	laboratory microscope scientist; chemistry laboratory	microscope|blood test|scientist|experiment
 vuontuyet	snow garden winter; footprints snow	snow
 quancafe	cafe interior empty tables; coffee shop interior	coffee shop|cafe
 lycafe	coffee cup table; cup of coffee	coffee|mug
@@ -68,7 +68,7 @@ hanoixua	Hanoi street 1990s; Hanoi old quarter street	hanoi 199|vietnam 1990|gov
 bapbenh	seesaw playground	seesaw
 dayan	seat belt car	seat belt
 saigon	Ho Chi Minh City skyline	ho chi minh|skyline
-hangtrong	empty market stall	empty market|empty purse
+hangtrong	empty market hall; closed market stalls	empty market|empty purse
 phonghop	conference room table; meeting room interior	meeting|boardroom|interview|executives|boss|shareholder|team
 bienphap	cliff railing; warning sign cliff	cliff
 bongbay	balloon pop; balloons	balloon
@@ -87,7 +87,7 @@ rom	haystack field; hay bales	haystack
 kimrom	sewing needle; needle and thread	needle|thread spool
 bat_tay	shaking hands	handshake|partners
 tivi	television studio; vintage television set	television|newsroom
-thethanhtoan	payment terminal card; credit card terminal	payment|membership card
+thethanhtoan	credit card terminal; payment card	payment|membership card
 inbao	newspaper printing press; newspapers stack	newspaper|magazine
 manila	Manila street; Manila skyline	manila
 buatoa	judge gavel; court house columns	gavel|court|justice
@@ -100,7 +100,7 @@ sieuthi	supermarket aisle shelves; grocery store aisle	grocery|supermarket|toy c
 baitay	playing cards poker table; poker chips	poker|cards
 thoitiet	storm clouds sky; clouds	cloud|weather|storm beach
 chovn	Vietnam market vegetables; Tet market Vietnam	vietnam market|tet market|people chatting market|market stall|people talking|orchid
-trung	eggs basket; eggs in basket	egg
+trung	chicken eggs basket; brown eggs	egg
 maytinhtay	pocket calculator; electronic calculator	calculator|loan paper|bills|receipt|calculating|budget|unpaid|expense|audit
 thu	old letters envelope stamps; envelope letter	letter|envelope|postcard|mail
 maytinh90	old computer CRT monitor; vintage personal computer	1990s|computer 19|old computer|vintage computer|computer mouse|mouse old|silicon|beanbag
@@ -113,7 +113,7 @@ lich	desk calendar; perpetual calendar	calendar
 nui	mountain trail steep; mountain path	mountain
 xucxac	dice game; dice	dice
 xiec	trapeze safety net circus; circus trapeze	circus
-pizza	pizza slices; cake slice knife	pizza|cake
+pizza	pizza Margherita; sliced pizza	pizza|cake
 luyenthep	steel mill; steel worker sparks	steel
 quangsat	iron ore ship; bulk carrier coal	iron ore|coal
 lua	rice field harvest Vietnam	rice field
@@ -159,7 +159,7 @@ daibien	underwater blue ocean	underwater
 vangthoi	gold bars	gold bars|gold coins
 thaibinhduong	Pacific island beach; tropical island sunset	island|village elders|reef
 hanoi1900	Hanoi 1900 postcard; Hanoi old photograph Tonkin	hanoi street 1900|colonial|shocked
-cong	brick sewer tunnel	sewer
+cong	sewer Paris; brick sewer tunnel	sewer
 chuot	brown rat	rat |plague
 tauvoc	Dutch East India Company ship painting; sailing ship painting 17th century	dutch ship|17th|ship trader|sailing ship|merchant
 giavi	cloves nutmeg pepper spices	spices|pepper
@@ -203,7 +203,7 @@ phosphat	Nauru phosphate pinnacles; phosphate mine	phosphate|pinnacles
 chimbien	frigatebird flying	frigatebird
 coca	Coca-Cola bottles vintage; Coca-Cola can	coca|cola
 pepsi	Pepsi vintage sign; Pepsi bottle caps	pepsi
-napchai	bottle caps collection	bottle cap|jar seal
+napchai	crown cork; bottle caps	bottle cap|jar seal
 maybannuoc	vintage vending machine	vending|soda
 maykhau	antique Singer sewing machine; treadle sewing machine	sewing machine
 cuahangxua	vintage store window; old general store	store window|salesman
@@ -212,7 +212,7 @@ kenhsuez	Suez Canal ships 1869; Suez Canal	suez
 rungpanama	Panama jungle river; Chagres River	jungle
 aupanama	Panama Canal locks ship	locks ship
 baophap	Le Petit Journal 1892; old French newspaper	french newspaper
-traiphieu	Panama Canal company bond certificate; old bond certificate	certificate
+traiphieu	historical bond certificate; stock certificate railroad	certificate
 thiennga	black swan	black swan
 thienngatrang	white swan lake; mute swan	swan
 gatay	turkey bird farm	turkey bird
@@ -251,7 +251,7 @@ dochoico	vintage tin toys	vintage toys
 sanbay	Boeing 737 Southwest Airlines; airplane at gate	airplane airport|crowd airport
 maybayhoanghon	airplane sunset sky	airplane sunset
 amnuoc	kettle stove kitchen	kettle
-phoduc	German old town street; Essen Germany 1950s	germany old town
+phoduc	Rothenburg ob der Tauber street; Quedlinburg	germany old town
 aldi	Aldi supermarket Germany; Aldi Nord store	germany supermarket
 giaynho	Post-it notes; sticky notes	sticky notes
 thanhca	hymnal book church; church choir book	church choir
@@ -268,7 +268,7 @@ tempura	tempura frying	tempura
 chaylondon	Great Fire of London painting	city fire
 socola	chocolate bar	chocolate bar
 keosua	caramel candy	caramel
-nhamaysocola	chocolate factory production line	chocolate factory
+nhamaysocola	chocolate production; chocolate molds	chocolate factory
 hopnhua	plastic food containers; Tupperware	plastic food
 dongxu	coins hand; pile of coins; coin toss	coins in hand
 saodem	starry night sky; milky way telescope	night sky stars
