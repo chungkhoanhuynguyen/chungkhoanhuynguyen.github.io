@@ -1,6 +1,14 @@
 # -*- coding: utf-8 -*-
 """QL1 23/12 (anh Huy: đẩy từ khóa + chất lượng). Từ khóa lấy theo gợi ý tìm thật của Google (seo_goiy.yml). TL = trả lời thẳng ở đầu bài; SUA = đổi kw/tiêu đề/mô tả; HOI = câu người ta hay gõ."""
-TL='''sau-chiec-lo|<b>6 chiếc lọ tài chính</b> là cách chia tiền ngay khi lãnh lương: cần thiết 55%, tự do tài chính 10%, để dành dài hạn 10%, học 10%, chơi 10%, cho đi 5%. Tỷ lệ đổi được, thói quen chia mới là chính.
+TL='''gia-99|<b>Giá hay kết thúc bằng số 9</b> vì mắt ta đọc số đầu trước, nên 199 nghìn nghe như một trăm mấy. Trong một thí nghiệm, tăng giá váy từ 34 lên 39 đô la làm số người mua tăng khoảng một phần ba.
+lehman-2008|<b>Khủng hoảng kinh tế 2008</b> lên đỉnh ngày 15/9/2008 khi Lehman Brothers phá sản với 613 tỷ đô la nợ. Lý do chính: một đồng vốn gánh 31 đồng tài sản, phần lớn dính tới nhà đất, lại vay ngắn hạn.
+chi-phi-co-hoi|<b>Chi phí cơ hội</b> là giá trị của lựa chọn tốt nhất mà ta bỏ qua khi chọn một việc khác. Ví dụ nghỉ việc lương 10 triệu để mở quán, thì 10 triệu ấy là chi phí cơ hội mỗi tháng.
+canh-buom|<b>Hiệu ứng cánh bướm</b> là khi một thay đổi rất nhỏ lúc đầu làm kết quả về sau khác hẳn. Edward Lorenz phát hiện năm 1961 khi gõ 0,506 thay vì 0,506127 vào mô hình thời tiết.
+rolex-1905|<b>Rolex là của</b> quỹ Hans Wilsdorf ở Thụy Sĩ, không có cổ đông bên ngoài và không lên sàn. Người lập hãng chuyển hết 100% cổ phần cho quỹ năm 1944, sau khi vợ mất.
+vanderbilt-1877|<b>Không ai giàu ba họ</b> nói về của cải khó giữ qua nhiều đời. Nhà Vanderbilt để lại 100 triệu đô la năm 1877, tới năm 1973 thì 120 con cháu họp mặt không ai là triệu phú.
+fedex-1973|<b>Bài học từ FedEx</b>: công ty chết vì hết tiền mặt chứ ít khi vì lỗ. Lấy tiền đang có chia cho tiền hụt mỗi tháng sẽ ra số tháng còn sống được, và nên đi vay từ lúc còn nhiều tháng.
+lamborghini-1963|<b>Lamborghini và Ferrari</b> hục hặc từ một bộ ly hợp hay hỏng. Ông Ferruccio Lamborghini, người bán máy kéo, lập hãng xe năm 1963 và làm ra mẫu đầu tiên trong 4 tháng.
+sau-chiec-lo|<b>6 chiếc lọ tài chính</b> là cách chia tiền ngay khi lãnh lương: cần thiết 55%, tự do tài chính 10%, để dành dài hạn 10%, học 10%, chơi 10%, cho đi 5%. Tỷ lệ đổi được, thói quen chia mới là chính.
 hy-lap-2009|<b>Khủng hoảng nợ công Hy Lạp</b> nổ ra cuối năm 2009 khi thâm hụt thật lên tới 15,4% GDP, cao hơn nhiều con số đã báo. Người cho vay mất lòng tin, Hy Lạp phải nhận ba gói vay tổng 289 tỷ euro.
 in-tien|<b>Nhà nước không in thật nhiều tiền</b> vì in tiền không làm ra thêm hàng hóa. Nhiều tiền hơn mua cùng một lượng hàng thì giá tăng, sức mua như cũ, còn người để dành bị thiệt.
 murphy-1949|<b>Định luật Murphy</b> nói: cái gì có thể hỏng thì sẽ hỏng. Câu này gắn với kỹ sư không quân Mỹ Edward Murphy, sau một lần thử năm 1949 mà cả 16 cảm biến đều bị nối ngược.
@@ -138,12 +146,12 @@ HOI={
 'day-con-ve-tien':[('Dạy con về giá trị đồng tiền bằng cách nào?','Cho con cầm tiền thật đi mua một món nhỏ, tự chọn và chịu kết quả. Kể cho con nghe nhà mình phải chọn món nào bỏ món nào.')],
 }
 G9='qua-cau-tuyet cho-ban-vay quy-tac-4 day-con-ve-tien ca-phe-moi-ngay pareto-80-20 parkinson-1955 thue-hay-mua quy-tac-50-30-20 nuoi-o-to tien-vo-chong choi-hui trung-so-florida hieu-ung-diderot singer-1856 lloyds-1688 kakeibo-1904 sau-chiec-lo'.split()
-G5='roulette-1913 concorde chiec-coc-1990 hieu-ung-ikea hoi-quy-trung-binh ke-song-sot so-mat-mat giay-ve-sinh-1973 newton-1720 thien-nga-den beanie-babies ponzi-1920 tin-don-waterloo hieu-ung-chim-moi dunning-kruger murphy-1949 hao-quang'.split()
-G8='venezuela-2018 tien-giay-giao-tu vang-1933 na-uy-quy-dau nauru mansa-musa-1324 tien-da-yap jevons-1865 northern-rock-2007 medici-1397 hy-lap-2009 in-tien'.split()
+G5='roulette-1913 concorde chiec-coc-1990 hieu-ung-ikea hoi-quy-trung-binh ke-song-sot so-mat-mat giay-ve-sinh-1973 newton-1720 thien-nga-den beanie-babies ponzi-1920 tin-don-waterloo hieu-ung-chim-moi dunning-kruger murphy-1949 hao-quang gia-99 canh-buom'.split()
+G8='venezuela-2018 tien-giay-giao-tu vang-1933 na-uy-quy-dau nauru mansa-musa-1324 tien-da-yap jevons-1865 northern-rock-2007 medici-1397 hy-lap-2009 in-tien lehman-2008 chi-phi-co-hoi'.split()
 def nhom(n): return 9 if n in G9 else 5 if n in G5 else 8 if n in G8 else 10
 
 # Bài có người tìm nhiều mở trước (gợi ý Google/YouTube dày), số ngày giữ nguyên 1 bài/ngày
-UU='choi-hui nuoi-o-to michelin-1900 quy-tac-50-30-20 thue-hay-mua concorde thien-nga-den ke-song-sot so-mat-mat mo-quan-ca-phe kakeibo-1904 sau-chiec-lo murphy-1949 in-tien hao-quang hy-lap-2009 hieu-ung-chim-moi kfc-sanders adidas-puma dunning-kruger honda-1946 enron-2001 samsung-1938 zara-1975 nobel-1895 day-con-ve-tien tien-vo-chong pareto-80-20 mansa-musa-1324 parkinson-1955 con-sot-vang-1849 venezuela-2018 jevons-1865 wells-fargo-2016 hieu-ung-diderot duoi-chuot-ha-noi hieu-ung-ikea cho-ban-vay quy-tac-4 container-1956 ando-1958 dong-dien-1893 pepsi-349 nintendo-1889 new-coke-1985 toys-r-us grameen-27 theranos tylenol-1982'.split()
+UU='choi-hui nuoi-o-to michelin-1900 quy-tac-50-30-20 thue-hay-mua concorde thien-nga-den ke-song-sot so-mat-mat mo-quan-ca-phe chi-phi-co-hoi lehman-2008 canh-buom kakeibo-1904 sau-chiec-lo murphy-1949 in-tien hao-quang hy-lap-2009 hieu-ung-chim-moi kfc-sanders adidas-puma dunning-kruger honda-1946 enron-2001 samsung-1938 zara-1975 nobel-1895 rolex-1905 vanderbilt-1877 lamborghini-1963 gia-99 fedex-1973 day-con-ve-tien tien-vo-chong pareto-80-20 mansa-musa-1324 parkinson-1955 con-sot-vang-1849 venezuela-2018 jevons-1865 wells-fargo-2016 hieu-ung-diderot duoi-chuot-ha-noi hieu-ung-ikea cho-ban-vay quy-tac-4 container-1956 ando-1958 dong-dien-1893 pepsi-349 nintendo-1889 new-coke-1985 toys-r-us grameen-27 theranos tylenol-1982'.split()
 def lich(BAI):
     M=[b for b in BAI if b.get('mo')]; D=sorted(b['mo'] for b in M)
     M.sort(key=lambda b:(UU.index(b['nguon']) if b['nguon'] in UU else 999, b['mo'])); return {b['nguon']:d for b,d in zip(M,D)}
