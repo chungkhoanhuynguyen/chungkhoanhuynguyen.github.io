@@ -10,7 +10,7 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
-      - env: {GH_TOKEN: "${{ github.token }}", RUNS: "${{ github.event.inputs.runs }}"}
+      - env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}", RUNS: "${{ github.event.inputs.runs }}"}
         run: |
           for r in $RUNS; do mkdir -p /tmp/uvs/$r; gh run download $r -D /tmp/uvs/$r; done
           python3 _video/tool/chot_anh.py | tee /tmp/ket.txt
