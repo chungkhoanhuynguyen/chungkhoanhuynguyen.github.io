@@ -201,3 +201,28 @@ for d, ds, fs in os.walk(ROOT):
         s2 = th_hoa(s)
         if s2 != s: open(p, 'w', encoding='utf-8').write(s2); t += 1
 print("tieu de bang", t, "trang")
+
+# (23/12 Phòng Web) Cloudflare Web Analytics: Cloudflare tự chèn beacon static.cloudflareinsights.com vào mọi trang,
+# CSP chặn → lỗi console trên mọi trang (Lighthouse "Chuẩn" 73). Mở CSP cho beacon (chỉ đo lượt xem, không cookie).
+CFS, CFC = "https://static.cloudflareinsights.com", "https://cloudflareinsights.com"
+def csp_cf(s):
+    m = re.search(r'(<meta http-equiv="Content-Security-Policy" content=")([^"]*)(")', s)
+    if not m: return s
+    ds = [x.strip() for x in m.group(2).split(';') if x.strip()]
+    d = {x.split()[0]: x.split()[1:] for x in ds}; order = [x.split()[0] for x in ds]
+    for k, v in (('script-src', CFS), ('connect-src', CFC)):
+        cur = [x for x in d.get(k, ["'self'"]) if x != "'none'"]
+        if v not in cur: cur.append(v)
+        if k not in d: order.insert(1, k)
+        d[k] = cur
+    out = '; '.join(k + (' ' + ' '.join(d[k]) if d[k] else '') for k in order)
+    return s[:m.start(2)] + out + s[m.end(2):]
+c = 0
+for d, ds, fs in os.walk(ROOT):
+    ds[:] = [x for x in ds if not x.startswith(('.', '_')) and x != 'node_modules']
+    for f in fs:
+        if not f.endswith('.html'): continue
+        p = os.path.join(d, f); s = open(p, encoding='utf-8', errors='ignore').read(); s0 = s
+        s = csp_cf(s)
+        if s != s0: open(p, 'w', encoding='utf-8').write(s); c += 1
+print("mo CSP cloudflare beacon", c, "trang")
