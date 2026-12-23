@@ -1,0 +1,376 @@
+[
+ {
+  "key": "SN2312XANG",
+  "tieu_de": "Giá xăng hôm nay rẻ hơn đỉnh năm 15 nghìn: nhà mình đỡ bao nhiêu?",
+  "hook": [
+   "XĂNG RẺ HẲN",
+   "ĐỠ ĐƯỢC BAO?"
+  ],
+  "nhan": "ĐỌC BẢNG GIÁ XĂNG · 10/12/2026",
+  "short_caption": "Từ 15h ngày 10/12/2026 xăng E10 RON95 tối đa 18.733 đồng/lít, thấp hơn đỉnh 33.840 đồng ngày 24/3; diesel 23.805 đồng, vẫn đắt hơn xăng. Nguồn: Báo Lâm Đồng 3/12, Vietbao 12/12/2026.",
+  "tags": [
+   "giaxang",
+   "giaxanghomnay",
+   "giadau",
+   "xangdau",
+   "huynguyenchungkhoan"
+  ],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ THẤY SAO?",
+   "loi": "Xăng đã thấp hơn đỉnh tháng Ba hơn 15 nghìn một lít, anh chị A: thấy ví nhẹ hơn thật, hay B: giá chợ vẫn chưa giảm theo?",
+   "loi_doc": "Xăng đã thấp hơn đỉnh tháng Ba hơn mười lăm nghìn một lít, anh chị A: thấy ví nhẹ hơn thật, hay B: giá chợ vẫn chưa giảm theo?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ THẤY SAO?",
+    "dong": [
+     [
+      "A: VÍ NHẸ HƠN",
+      72,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: CHỢ CHƯA GIẢM",
+      64,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "broll": [],
+  "broll_tim": "gas station fuel pump",
+  "nguon_nen_ngan": "Báo Lâm Đồng 3/12/2026; Vietbao 12/12/2026; Báo Văn hóa 14/12/2026; VnEconomy 31/12/2025; Wikimedia Commons",
+  "canh": [
+   {
+    "chu_to": "XĂNG RẺ HẲN",
+    "loi": "Anh chị đổ xăng dạo này có thấy nhẹ ví hơn hồi tháng Ba không? Xem đến cuối nhé, điều thứ hai mới bất ngờ. Theo bảng giá vừa áp dụng từ 15 giờ ngày 10/12, xăng E10 RON 95 bán tối đa 18.733 đồng một lít.",
+    "loi_doc": "Anh chị đổ xăng dạo này có thấy nhẹ ví hơn hồi tháng Ba không? Xem đến cuối nhé, điều thứ hai mới bất ngờ. Theo bảng giá vừa áp dụng từ mười lăm giờ ngày mười tháng mười hai, xăng E mười RON chín mươi lăm bán tối đa mười tám nghìn bảy trăm ba mươi ba đồng một lít.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "XĂNG E10 RON95 · TỪ 15H 10/12",
+     "dong": [
+      [
+       "18.733 Đ/LÍT",
+       96,
+       "vang"
+      ],
+      [
+       "GIÁ BÁN TỐI ĐA",
+       50,
+       "trang"
+      ]
+     ],
+     "nguon": "Vietbao 12/12/2026"
+    },
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "XĂNG RẺ HẲN",
+      "ĐỠ ĐƯỢC BAO?"
+     ],
+     "lat": "ĐIỀU THỨ 2 MỚI BẤT NGỜ",
+     "tu": "điều thứ hai",
+     "phu": "Vietbao 12/12/2026"
+    },
+    "tu_khoa": [
+     "18.733"
+    ]
+   },
+   {
+    "chu_to": "TỪ ĐỈNH 33.840",
+    "loi": "Nhìn lại mới thấy cú rơi lớn cỡ nào. Lúc 23 giờ ngày 24/3, xăng RON 95 lên 33.840 đồng một lít. Đến chiều 3/12, giá còn 18.582 đồng, thấp hơn đỉnh 15.258 đồng, tức gần một nửa.",
+    "loi_doc": "Nhìn lại mới thấy cú rơi lớn cỡ nào. Lúc hai mươi ba giờ ngày hai mươi bốn tháng Ba, xăng RON chín mươi lăm lên ba mươi ba nghìn tám trăm bốn mươi đồng một lít. Đến chiều ba tháng mười hai, giá còn mười tám nghìn năm trăm tám mươi hai đồng, thấp hơn đỉnh mười lăm nghìn hai trăm năm mươi tám đồng, tức gần một nửa.",
+    "anh": [],
+    "the": {
+     "loai": "duong",
+     "tieu": "XĂNG RON95 (ĐỒNG/LÍT)",
+     "nguon": "Báo Lâm Đồng 3/12/2026; Vietbao 12/12/2026",
+     "diem": [
+      33840,
+      18582,
+      18733
+     ],
+     "nhan": [
+      "24/3",
+      "3/12",
+      "10/12"
+     ],
+     "dv": " đ",
+     "nd": 0,
+     "nhan_so": "Giá xăng RON95"
+    },
+    "tu_khoa": [
+     "33.840",
+     "15.258"
+    ]
+   },
+   {
+    "chu_to": "BỚT 60 NGHÌN/TUẦN",
+    "loi": "Tính cho dễ hình dung. Một chiếc xe máy đổ 4 lít mỗi tuần, ở giá đỉnh tháng Ba hết khoảng 135 nghìn đồng. Với giá 18.733 đồng hiện nay chỉ còn khoảng 75 nghìn. Mỗi tuần nhà mình bớt được chừng 60 nghìn, một tháng khoảng 240 nghìn.",
+    "loi_doc": "Tính cho dễ hình dung. Một chiếc xe máy đổ bốn lít mỗi tuần, ở giá đỉnh tháng Ba hết khoảng một trăm ba mươi lăm nghìn đồng. Với giá mười tám nghìn bảy trăm ba mươi ba đồng hiện nay chỉ còn khoảng bảy mươi lăm nghìn. Mỗi tuần nhà mình bớt được chừng sáu mươi nghìn, một tháng khoảng hai trăm bốn mươi nghìn.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "ĐỔ 4 LÍT RON95 (NGHÌN ĐỒNG)",
+     "nguon": "Tính từ số liệu Báo Lâm Đồng 3/12/2026; Vietbao 12/12/2026",
+     "hang": [
+      [
+       "ĐỈNH 24/3",
+       135
+      ],
+      [
+       "TỪ 10/12",
+       75
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 150,
+     "nd": 0
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "ĐỔ 4 LÍT · NGHÌN ĐỒNG",
+     "a": [
+      "ĐỈNH THÁNG 3",
+      135
+     ],
+     "b": [
+      "HIỆN NAY",
+      75
+     ],
+     "dv": "",
+     "tu_b": "75",
+     "max": 150,
+     "nguon": "Tính từ Báo Lâm Đồng 3/12/2026"
+    },
+    "tu_khoa": [
+     "60 nghìn",
+     "240"
+    ]
+   },
+   {
+    "chu_to": "NHƯNG KHOAN",
+    "loi": "Nhưng khoan, chuỗi giảm đã dừng lại. Ở kỳ điều hành chiều 10/12, xăng E5 RON 92 tăng 84 đồng lên 17.928 đồng, xăng E10 RON 95 tăng 151 đồng. Sau bảy kỳ giảm liên tiếp từ đầu tháng 11, xăng đã nhích lên trở lại.",
+    "loi_doc": "Nhưng khoan, chuỗi giảm đã dừng lại. Ở kỳ điều hành chiều mười tháng mười hai, xăng E năm RON chín mươi hai tăng tám mươi tư đồng lên mười bảy nghìn chín trăm hai mươi tám đồng, xăng E mười RON chín mươi lăm tăng một trăm năm mươi mốt đồng. Sau bảy kỳ giảm liên tiếp từ đầu tháng mười một, xăng đã nhích lên trở lại.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "KỲ ĐIỀU HÀNH 10/12",
+     "dong": [
+      [
+       "E5 RON92 +84 Đ",
+       70,
+       "do"
+      ],
+      [
+       "E10 RON95 +151 Đ",
+       70,
+       "do"
+      ],
+      [
+       "HẾT CHUỖI 7 KỲ GIẢM",
+       48,
+       "trang"
+      ]
+     ],
+     "nguon": "Vietbao 12/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "151"
+    ]
+   },
+   {
+    "chu_to": "DẦU ĐẮT HƠN XĂNG",
+    "loi": "Còn điều thứ hai mới thật sự bất ngờ. Cũng chiều 10/12, dầu diesel giảm 982 đồng, còn 23.805 đồng một lít, nhưng vẫn đắt hơn xăng RON 95 tới hơn 5.000 đồng. Trong khi cuối năm 2025, diesel chỉ 17.255 đồng, còn rẻ hơn xăng RON 95 tới 1.662 đồng.",
+    "loi_doc": "Còn điều thứ hai mới thật sự bất ngờ. Cũng chiều mười tháng mười hai, dầu diesel giảm chín trăm tám mươi hai đồng, còn hai mươi ba nghìn tám trăm lẻ năm đồng một lít, nhưng vẫn đắt hơn xăng RON chín mươi lăm tới hơn năm nghìn đồng. Trong khi cuối năm hai nghìn không trăm hai mươi lăm, diesel chỉ mười bảy nghìn hai trăm năm mươi lăm đồng, còn rẻ hơn xăng RON chín mươi lăm tới một nghìn sáu trăm sáu mươi hai đồng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "DIESEL VS RON95 (ĐỒNG/LÍT)",
+     "nguon": "VnEconomy 31/12/2025; Vietbao 12/12/2026",
+     "hang": [
+      [
+       "DIESEL 31/12/25",
+       17255
+      ],
+      [
+       "RON95 31/12/25",
+       18917
+      ],
+      [
+       "DIESEL 10/12",
+       23805
+      ],
+      [
+       "RON95 10/12",
+       18733
+      ]
+     ],
+     "noi": [
+      2
+     ],
+     "dv": "",
+     "max": 25000,
+     "min": 0,
+     "nd": 0
+    },
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "KỲ 10/12 · ĐỒNG/LÍT",
+     "a": [
+      "XĂNG RON95",
+      18733
+     ],
+     "b": [
+      "DẦU DIESEL",
+      23805
+     ],
+     "dv": "",
+     "tu_b": "23.805",
+     "max": 25000,
+     "nguon": "Vietbao 12/12/2026"
+    },
+    "tu_khoa": [
+     "23.805",
+     "17.255"
+    ]
+   },
+   {
+    "chu_to": "VÌ SAO QUAN TRỌNG",
+    "loi": "Vì sao điều này đáng để ý? Diesel là nhiên liệu của xe tải, xe khách và tàu thuyền. Đỉnh diesel năm nay là 44.788 đồng ngày 3/4, giờ đã thấp hơn khoảng 21.000 đồng, nhưng vẫn cao hơn hẳn mặt bằng cuối năm ngoái. Cước chở hàng vì thế chưa chắc rẻ theo xăng.",
+    "loi_doc": "Vì sao điều này đáng để ý? Diesel là nhiên liệu của xe tải, xe khách và tàu thuyền. Đỉnh diesel năm nay là bốn mươi bốn nghìn bảy trăm tám mươi tám đồng ngày ba tháng Tư, giờ đã thấp hơn khoảng hai mươi mốt nghìn đồng, nhưng vẫn cao hơn hẳn mặt bằng cuối năm ngoái. Cước chở hàng vì thế chưa chắc rẻ theo xăng.",
+    "anh": [],
+    "the": {
+     "loai": "duong",
+     "tieu": "DIESEL 0,05S (ĐỒNG/LÍT)",
+     "nguon": "VnEconomy 31/12/2025; Báo Lâm Đồng 3/12/2026; Vietbao 12/12/2026",
+     "diem": [
+      17255,
+      44788,
+      24787,
+      23805
+     ],
+     "nhan": [
+      "31/12/25",
+      "3/4",
+      "3/12",
+      "10/12"
+     ],
+     "dv": " đ",
+     "nd": 0,
+     "nhan_so": "Giá dầu diesel"
+    },
+    "tu_khoa": [
+     "44.788",
+     "xe tải"
+    ]
+   },
+   {
+    "chu_to": "DẦU THẾ GIỚI RƠI 6%",
+    "loi": "Ở bên ngoài, phiên 11/12 giá dầu Brent giảm 6,29%, còn 84,51 đô một thùng. Bài báo nêu lý do là tín hiệu Trung Đông thay đổi. Thêm nữa, Trung Quốc giảm 14% lượng dầu thô nhập khẩu trong 11 tháng.",
+    "loi_doc": "Ở bên ngoài, phiên mười một tháng mười hai giá dầu Brent giảm sáu phẩy hai mươi chín phần trăm, còn tám mươi tư phẩy năm mươi mốt đô một thùng. Bài báo nêu lý do là tín hiệu Trung Đông thay đổi. Thêm nữa, Trung Quốc giảm mười bốn phần trăm lượng dầu thô nhập khẩu trong mười một tháng.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "DẦU BRENT · PHIÊN 11/12",
+     "dong": [
+      [
+       "84,51 USD/THÙNG",
+       88,
+       "vang"
+      ],
+      [
+       "GIẢM 6,29%",
+       80,
+       "do"
+      ]
+     ],
+     "nguon": "Vietbao 12/12/2026"
+    },
+    "tu_khoa": [
+     "6,29%",
+     "84,51"
+    ]
+   },
+   {
+    "chu_to": "CÔNG BẰNG MÀ NÓI",
+    "loi": "Công bằng mà nói, giá dầu thế giới giảm chưa có nghĩa xăng trong nước giảm ngay. Giá bán lẻ được điều hành vào thứ Năm hằng tuần, tính theo giá bình quân cả kỳ. Báo Văn hóa cũng lưu ý rủi ro gián đoạn khai thác hay vận chuyển qua eo biển Hormuz vẫn có thể làm thị trường đảo chiều.",
+    "loi_doc": "Công bằng mà nói, giá dầu thế giới giảm chưa có nghĩa xăng trong nước giảm ngay. Giá bán lẻ được điều hành vào thứ Năm hằng tuần, tính theo giá bình quân cả kỳ. Báo Văn hóa cũng lưu ý rủi ro gián đoạn khai thác hay vận chuyển qua eo biển Hormuz vẫn có thể làm thị trường đảo chiều.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "HAI MẶT CỦA TIN VUI",
+     "dong": [
+      [
+       "ĐIỀU HÀNH THỨ NĂM HẰNG TUẦN",
+       50,
+       "trang"
+      ],
+      [
+       "RỦI RO: EO BIỂN HORMUZ",
+       54,
+       "do"
+      ],
+      [
+       "XEM BẢNG GIÁ MỚI NHẤT",
+       50,
+       "vang"
+      ]
+     ],
+     "nguon": "Báo Văn hóa 14/12/2026"
+    },
+    "tu_khoa": [
+     "Hormuz"
+    ]
+   }
+  ]
+ }
+]
