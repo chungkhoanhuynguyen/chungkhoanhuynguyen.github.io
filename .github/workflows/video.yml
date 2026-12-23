@@ -229,7 +229,9 @@ jobs:
           fi
           cd repo
           # giữ 12 lô gần nhất; đẩy lại dạng orphan (1 commit) để repo không phình; thử lại nếu đụng lô khác
-          for i in 1 2 3 4 5 6; do
+          # (23/12 QL1) lô kênh phụ _tay không đẩy vào video-out: tên 2027… đẩy mất lô kênh chính + tắc đường đẩy; chỉ cần Release
+          LUOT="1 2 3 4 5 6"; case "$B" in *_tay) LUOT="";; esac
+          for i in $LUOT; do
             git fetch -q --depth 1 origin video-out 2>/dev/null && git reset -q --hard FETCH_HEAD || true
             rm -rf tuan_*/ 2>/dev/null || true   # lô tuần 3/11 cũ đã đăng hết (còn trong Release) – trước đây chiếm chỗ làm lô mới bị xoá
             ls -1d 20*/ 2>/dev/null | sort | head -n -11 | xargs -r rm -rf
@@ -245,4 +247,10 @@ jobs:
           M=(/tmp/vo/$B/*.mp4)
           if [ ${#M[@]} -eq 0 ]; then echo "::error::Lô $B không có mp4 – giữ Release cũ, không xoá"; exit 1; fi
           gh release delete "video-$B" -y -R ${{ github.repository }} 2>/dev/null || true
-          gh release create "video-$B" -R ${{ github.repository }} -t "Video $B" -n "Lô $B" "${F[@]}"
+          # (23/12) GitHub trả 403 khi nhiều lô tạo Release cùng lúc: thử lại giãn dần, dọn bản tạo dở trước mỗi lần
+          OK=0
+          for t in 1 2 3 4 5 6; do
+            if gh release create "video-$B" -R ${{ github.repository }} -t "Video $B" -n "Lô $B" "${F[@]}"; then OK=1; break; fi
+            sleep $((t * 60 + RANDOM % 60)); gh release delete "video-$B" -y -R ${{ github.repository }} 2>/dev/null || true
+          done
+          [ "$OK" = 1 ] || { echo "::error::Không tạo được Release $B sau 6 lần"; exit 1; }
