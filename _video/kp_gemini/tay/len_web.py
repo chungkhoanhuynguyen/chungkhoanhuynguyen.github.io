@@ -4,7 +4,7 @@ import sys,json,re,datetime as dt
 R='/home/claude/full/r'; sys.path.insert(0,R+'/_video'); import so_chu
 from bai_web import BAI
 import seo_bai as SB
-KHOI={}
+KHOI={}; LICH=SB.lich(BAI)
 for n in range(1,40):
     try: t=open(f'/home/claude/kp/tay/b{n}.txt',encoding='utf-8').read()
     except FileNotFoundError: continue
@@ -42,7 +42,7 @@ def noi(B,b):
                 if m: x[1]=x[1][:m.start()]+f'<a href="/f0/{sl}.html">{m.group()}</a>'+x[1][m.end():]; da.add(sl); n+=1; break
     return n
 def bai(b):
-    b=dict(b,**SB.SUA.get(b['nguon'],{})); b['grp']=SB.nhom(b['nguon']); co=[q for q,_ in b['faq']]
+    b=dict(b); b.update({'mo':LICH[b['nguon']]} if b['nguon'] in LICH else {}); b=dict(b,**SB.SUA.get(b['nguon'],{})); b['grp']=SB.nhom(b['nguon']); co=[q for q,_ in b['faq']]
     b['faq']=[list(x) for x in b['faq']]+[list(x) for x in SB.HOI.get(b['nguon'],[]) if x[0] not in co]
     B=[]; lien=0
     def p(s):

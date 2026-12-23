@@ -125,3 +125,9 @@ G9='qua-cau-tuyet cho-ban-vay quy-tac-4 day-con-ve-tien ca-phe-moi-ngay pareto-8
 G5='roulette-1913 concorde chiec-coc-1990 hieu-ung-ikea hoi-quy-trung-binh ke-song-sot so-mat-mat giay-ve-sinh-1973 newton-1720 thien-nga-den beanie-babies ponzi-1920 tin-don-waterloo'.split()
 G8='venezuela-2018 tien-giay-giao-tu vang-1933 na-uy-quy-dau nauru mansa-musa-1324 tien-da-yap jevons-1865 northern-rock-2007 medici-1397'.split()
 def nhom(n): return 9 if n in G9 else 5 if n in G5 else 8 if n in G8 else 10
+
+# Bài có người tìm nhiều mở trước (gợi ý Google/YouTube dày), số ngày giữ nguyên 1 bài/ngày
+UU='choi-hui nuoi-o-to michelin-1900 quy-tac-50-30-20 thue-hay-mua concorde thien-nga-den ke-song-sot so-mat-mat day-con-ve-tien tien-vo-chong pareto-80-20 mansa-musa-1324 parkinson-1955 con-sot-vang-1849 venezuela-2018 jevons-1865 wells-fargo-2016 hieu-ung-diderot duoi-chuot-ha-noi hieu-ung-ikea cho-ban-vay quy-tac-4 container-1956 ando-1958 dong-dien-1893 pepsi-349 nintendo-1889 new-coke-1985 toys-r-us grameen-27 theranos tylenol-1982'.split()
+def lich(BAI):
+    M=[b for b in BAI if b.get('mo')]; D=sorted(b['mo'] for b in M)
+    M.sort(key=lambda b:(UU.index(b['nguon']) if b['nguon'] in UU else 999, b['mo'])); return {b['nguon']:d for b,d in zip(M,D)}
