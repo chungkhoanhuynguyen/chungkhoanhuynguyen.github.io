@@ -75301,6 +75301,7 @@
 "kw": "Ponzi là gì",
 "grp": 5,
 "date": "2026-12-23",
+"tl": "<b>Ponzi là gì?</b> Là kiểu lấy tiền của người góp sau trả lãi cho người góp trước, không có việc làm ăn thật đứng sau. Khi người mới ít dần thì sập. Tên gọi lấy từ Charles Ponzi, người gom hơn 10 triệu đô la ở Boston năm 1920.",
 "title": "Ponzi là gì? Chuyện lãi 50% sau 45 ngày ở Boston năm 1920",
 "desc": "Ponzi là kiểu lấy tiền người sau trả người trước. Năm 1920, 30.000 người ở Boston tin lời hứa lãi 50% sau 45 ngày. Bốn câu hỏi để nhận ra sớm.",
 "faq": [
@@ -75552,8 +75553,9 @@
 {
 "slug": "blockbuster-tu-choi-netflix-50-trieu-do",
 "kw": "Blockbuster phá sản",
-"grp": 3,
+"grp": 10,
 "date": "2026-12-23",
+"tl": "<b>Blockbuster phá sản</b> tháng 9/2010 vì sống nhờ tiền phạt trả trễ, nợ khoảng 1 tỷ đô la và bỏ lỡ thuê phim tận nhà. Mười năm trước đó, hãng từ chối mua Netflix giá 50 triệu đô la.",
 "title": "Blockbuster phá sản: từ chối mua Netflix giá 50 triệu đô",
 "desc": "Năm 2000, Blockbuster từ chối mua Netflix giá 50 triệu đô, trong khi thu 800 triệu đô tiền phạt trả trễ. Mười năm sau phá sản. Bài học cho cổ đông.",
 "faq": [
@@ -75776,8 +75778,9 @@
 {
 "slug": "lego-suyt-pha-san-2003-cat-bot-de-song",
 "kw": "Lego suýt phá sản",
-"grp": 3,
+"grp": 10,
 "date": "2026-12-23",
+"tl": "<b>Lego suýt phá sản</b> năm 2003 vì ôm quá nhiều mảng, hơn 12.000 loại mảnh ghép, lỗ khoảng 300 triệu đô la. Hãng sống lại nhờ cắt khoảng một nửa số loại mảnh và quay về món chính.",
 "title": "Lego suýt phá sản năm 2003: cắt bớt để sống lại",
 "desc": "Năm 2003 Lego lỗ khoảng 300 triệu đô vì quá nhiều mảng và hơn 12.000 loại mảnh ghép. Họ sống lại nhờ bỏ bớt. Bốn câu hỏi khi đọc báo cáo tài chính.",
 "faq": [
@@ -75916,7 +75919,7 @@
 ],
 [
 "p",
-"Kết quả tới đúng lúc không ai ngờ. Giai đoạn 2.008 tới 2.010, cả thế giới khủng hoảng, lợi nhuận của Lego tăng gấp bốn. Phụ huynh bớt đi du lịch, bớt mua sắm, nhưng hộp gạch cho con thì vẫn mua."
+"Kết quả tới đúng lúc không ai ngờ. Giai đoạn 2008 tới 2010, cả thế giới khủng hoảng, lợi nhuận của Lego tăng gấp bốn. Phụ huynh bớt đi du lịch, bớt mua sắm, nhưng hộp gạch cho con thì vẫn mua."
 ],
 [
 "table",
@@ -75941,7 +75944,7 @@
 ],
 [
 "p",
-"Đem chuyện này vào báo cáo tài chính thì nhìn ở đâu? Nhìn hàng tồn kho có tăng nhanh hơn bán hàng không. Nhìn công ty mỗi năm thêm bao nhiêu mảng mới chẳng dính gì tới nghề cũ. Lời giới thiệu càng dài thì càng nên tìm xem mảng nào đang nuôi cả nhà."
+"Đem chuyện này vào báo cáo tài chính thì nhìn ở đâu? Nhìn <a href=\"/f0/hang-ton-kho-la-gi.html\">hàng tồn kho</a> có tăng nhanh hơn bán hàng không. Nhìn công ty mỗi năm thêm bao nhiêu mảng mới chẳng dính gì tới nghề cũ. Lời giới thiệu càng dài thì càng nên tìm xem mảng nào đang nuôi cả nhà."
 ],
 [
 "table",
@@ -76003,8 +76006,9 @@
 {
 "slug": "hetty-green-giu-tien-mat-khung-hoang-1907",
 "kw": "Hetty Green",
-"grp": 7,
+"grp": 10,
 "date": "2026-12-23",
+"tl": "<b>Hetty Green</b> (1834–1916) là nhà đầu tư được gọi là phù thủy phố Wall. Bà giàu nhờ luôn giữ tiền mặt, không vay để đầu tư, và cho thành phố New York vay 1,1 triệu đô la giữa khủng hoảng 1907.",
 "title": "Hetty Green: giữ tiền mặt và cứu New York năm 1907",
 "desc": "Hetty Green, \"phù thủy phố Wall\", cho New York vay 1,1 triệu đô giữa khủng hoảng 1907. Vì sao bà còn tiền khi ngân hàng cạn, và ta học được gì.",
 "faq": [
@@ -76206,10 +76210,11 @@
 },
 {
 "slug": "wework-dinh-gia-47-ty-do-roi-pha-san",
-"kw": "WeWork phá sản",
-"grp": 3,
+"kw": "tại sao WeWork phá sản",
+"grp": 10,
 "date": "2026-12-23",
-"title": "WeWork phá sản: từ định giá 47 tỷ đô tới nợ 18 tỷ",
+"tl": "<b>WeWork phá sản</b> ngày 6/11/2023 vì ký thuê văn phòng dài hạn rồi cho thuê lại ngắn hạn: khách đi thì tiền thuê vẫn phải trả. Lúc cao nhất công ty được định giá 47 tỷ đô la.",
+"title": "Tại sao WeWork phá sản? Từ định giá 47 tỷ đô tới nợ 18 tỷ",
 "desc": "WeWork từng được định giá 47 tỷ đô nhờ thuê nhà dài hạn rồi cho thuê lại ngắn hạn. Vì sao giá rơi trong 9 tháng, và cách tự kiểm một con số định giá.",
 "faq": [
 [
@@ -76223,6 +76228,10 @@
 [
 "Bài học cho người kinh doanh cho thuê lại là gì?",
 "Trước khi ký hợp đồng thuê dài hạn, hãy tính xem trống một nửa số phòng thì chịu được mấy tháng."
+],
+[
+"WeWork phá sản rồi có còn hoạt động không?",
+"Còn. Công ty ra khỏi thủ tục phá sản tháng 6/2024 sau khi cắt nhiều hợp đồng thuê và xóa phần lớn nợ."
 ]
 ],
 "rel": [
@@ -76475,6 +76484,7 @@
 "kw": "bong bóng Beanie Babies",
 "grp": 5,
 "date": "2026-12-23",
+"tl": "<b>Bong bóng Beanie Babies</b> là cơn sốt thú nhồi bông 5 đô la ở Mỹ cuối thập niên 1990. Người ta mua để dành chờ bán lại, tới khi hết người trả giá cao hơn thì phần lớn chỉ còn khoảng 1% giá mua.",
 "title": "Bong bóng thú bông Beanie Babies: từ 5 đô về 1% giá trị",
 "desc": "Cuối thập niên 1990, người lớn ở Mỹ mua thú bông 5 đô làm của để dành. Năm 1999 cơn sốt tắt, phần lớn chỉ còn 1% giá. Bốn câu hỏi trước đồ sưu tầm.",
 "faq": [
@@ -76670,6 +76680,7 @@
 "kw": "quỹ dầu mỏ Na Uy",
 "grp": 8,
 "date": "2026-12-23",
+"tl": "<b>Quỹ dầu mỏ Na Uy</b> là nơi nước này cất tiền bán dầu từ năm 1990, đem đầu tư ở nước ngoài và mỗi năm chỉ tiêu khoảng 3%. Năm 2020 quỹ khoảng 1.200 tỷ đô la.",
 "title": "Quỹ dầu mỏ Na Uy: trúng mỏ dầu mà chỉ tiêu 3% mỗi năm",
 "desc": "Na Uy tìm ra dầu năm 1969, lập quỹ năm 1990 và chỉ tiêu khoảng 3% mỗi năm. Năm 2020 quỹ khoảng 1.200 tỷ đô, 250.000 đô mỗi người dân. Học được gì?",
 "faq": [
@@ -76892,8 +76903,9 @@
 {
 "slug": "marvel-pha-san-1996-den-4-ty-do",
 "kw": "Marvel phá sản",
-"grp": 3,
+"grp": 10,
 "date": "2026-12-23",
+"tl": "<b>Marvel phá sản</b> tháng 12/1996 vì vay nhiều để mở rộng đúng lúc cơn sốt sưu tầm truyện tranh tắt. Mười ba năm sau, Disney mua lại với giá khoảng 4 tỷ đô la nhờ kho nhân vật.",
 "title": "Marvel phá sản năm 1996: từ 2,38 đô tới thương vụ 4 tỷ",
 "desc": "Cổ phiếu Marvel từ 35,75 đô còn 2,38 đô rồi phá sản năm 1996. Mười ba năm sau Disney mua giá 4 tỷ đô. Vì sao, và cổ đông cũ học được gì.",
 "faq": [
@@ -77121,8 +77133,9 @@
 {
 "slug": "luckin-coffee-bia-310-trieu-do-doanh-thu",
 "kw": "Luckin Coffee gian lận",
-"grp": 3,
+"grp": 10,
 "date": "2026-12-23",
+"tl": "<b>Luckin Coffee gian lận</b> khoảng 310 triệu đô la doanh thu năm 2019, bị phát hiện, cổ phiếu mất tới 81% trong một phiên và rời sàn Nasdaq năm 2020. Sau khi thay người và trả nợ, chuỗi này vẫn sống lại.",
 "title": "Luckin Coffee bịa 310 triệu đô doanh thu rồi sống lại",
 "desc": "Luckin Coffee bịa khoảng 310 triệu đô doanh thu năm 2019, cổ phiếu mất tới 81% một phiên. Cách người ta phát hiện và 4 câu hỏi khi đọc doanh thu.",
 "faq": [
@@ -77349,8 +77362,9 @@
 {
 "slug": "costco-xuc-xich-1-5-do-40-nam-khong-tang-gia",
 "kw": "Costco kiếm tiền thế nào",
-"grp": 7,
+"grp": 10,
 "date": "2026-12-23",
+"tl": "<b>Costco kiếm tiền</b> chủ yếu từ phí thẻ thành viên, không phải từ lời trên từng món. Vì vậy hãng tự giới hạn mức lời 14–15% và giữ suất xúc xích 1,5 đô la suốt gần 40 năm để khách gia hạn thẻ.",
 "title": "Costco kiếm tiền thế nào khi bán xúc xích 1,5 đô 40 năm?",
 "desc": "Costco giữ giá suất xúc xích 1,5 đô từ thập niên 1980, tự giới hạn mức lời 14–15% và sống nhờ phí thành viên. Bài học về lòng tin và dòng tiền đều.",
 "faq": [
@@ -77442,7 +77456,7 @@
 ],
 [
 "p",
-"Năm tài khóa 2.025, phí thành viên chiếm khoảng 64% lợi nhuận. Nên suất xúc xích một đô rưỡi không phải món lỗ. Nó là tấm biển quảng cáo rẻ nhất thế giới, ăn được, và nói mỗi ngày: ở đây không ai bị chặt chém."
+"Năm tài khóa 2025, phí thành viên chiếm khoảng 64% lợi nhuận. Nên suất xúc xích một đô rưỡi không phải món lỗ. Nó là tấm biển quảng cáo rẻ nhất thế giới, ăn được, và nói mỗi ngày: ở đây không ai bị chặt chém."
 ],
 [
 "table",
@@ -77561,8 +77575,9 @@
 {
 "slug": "theranos-9-ty-do-ve-0",
 "kw": "Theranos là gì",
-"grp": 5,
+"grp": 10,
 "date": "2026-12-23",
+"tl": "<b>Theranos là công ty</b> xét nghiệm máu của Elizabeth Holmes, hứa làm hàng trăm xét nghiệm từ vài giọt máu. Công ty từng được định giá 9 tỷ đô la, bị báo chí phanh phui năm 2015 và đóng cửa năm 2018.",
 "title": "Theranos là gì? Công ty 9 tỷ đô về 0 vì một lời hứa",
 "desc": "Theranos hứa làm hàng trăm xét nghiệm từ vài giọt máu, được định giá 9 tỷ đô rồi đóng cửa năm 2018. Bốn câu hỏi nên hỏi trước một lời hứa quá lớn.",
 "faq": [
@@ -77577,6 +77592,10 @@
 [
 "Theranos đóng cửa năm nào?",
 "Năm 2018."
+],
+[
+"Theranos là công ty gì?",
+"Là công ty khởi nghiệp xét nghiệm máu ở Mỹ, lập năm 2003 bởi Elizabeth Holmes."
 ]
 ],
 "rel": [
@@ -77785,8 +77804,9 @@
 {
 "slug": "xerox-parc-co-may-tinh-tu-1973-ma-van-thua",
 "kw": "Xerox PARC",
-"grp": 3,
+"grp": 10,
 "date": "2026-12-23",
+"tl": "<b>Xerox PARC</b> là phòng nghiên cứu làm ra máy tính có cửa sổ và chuột từ năm 1973. Xerox không bán được nó, còn Apple vào xem năm 1979 rồi đưa ý tưởng ấy tới mọi nhà.",
 "title": "Xerox PARC: có máy tính cửa sổ từ 1973 mà vẫn thua",
 "desc": "Xerox có máy tính màn hình cửa sổ từ năm 1973, rồi cho Apple vào xem năm 1979. Vì sao người nghĩ ra trước lại không thắng, và nhà đầu tư nên hỏi gì.",
 "faq": [
@@ -77992,9 +78012,10 @@
 {
 "slug": "hieu-ung-diderot-la-gi-mua-mot-mon-keo-ca-loat",
 "kw": "hiệu ứng Diderot là gì",
-"grp": 5,
+"grp": 9,
 "date": "2026-12-24",
 "mo": "2026-12-24",
+"tl": "<b>Hiệu ứng Diderot</b> là khi một món đồ mới làm đồ cũ trông không còn hợp, khiến ta mua thêm cả loạt. Cách chặn: trước khi mua, hỏi món này sẽ kéo theo món gì.",
 "title": "Hiệu ứng Diderot là gì? Vì sao mua 1 món lại kéo cả loạt",
 "desc": "Hiệu ứng Diderot: một món đồ mới làm đồ cũ trông tồi đi, khiến ta mua thêm cả loạt. Nguồn gốc từ chiếc áo choàng đỏ năm 1769 và 4 cách chặn lại.",
 "faq": [
@@ -78024,7 +78045,7 @@
 ],
 [
 "p",
-"Ông tên Denis Diderot, người làm ra bộ từ điển bách khoa nổi tiếng. Giỏi chữ mà nghèo tiền. Năm 1.765, nữ hoàng nước Nga nghe chuyện, mua lại cả thư viện 3 nghìn cuốn của ông, rồi để sách lại cho ông giữ và trả lương. Tự nhiên khá giả."
+"Ông tên Denis Diderot, người làm ra bộ từ điển bách khoa nổi tiếng. Giỏi chữ mà nghèo tiền. Năm 1765, nữ hoàng nước Nga nghe chuyện, mua lại cả thư viện 3 nghìn cuốn của ông, rồi để sách lại cho ông giữ và trả lương. Tự nhiên khá giả."
 ],
 [
 "h2",
@@ -78199,11 +78220,12 @@
 },
 {
 "slug": "hieu-ung-ran-ho-mang-duoi-chuot-ha-noi-1902",
-"kw": "hiệu ứng rắn hổ mang",
-"grp": 5,
+"kw": "hiệu ứng rắn hổ mang là gì",
+"grp": 10,
 "date": "2026-12-25",
 "mo": "2026-12-25",
-"title": "Hiệu ứng rắn hổ mang: chuyện đuôi chuột Hà Nội 1902",
+"tl": "<b>Hiệu ứng rắn hổ mang</b> là khi phần thưởng đặt ra để giải quyết vấn đề lại làm vấn đề tệ hơn. Ví dụ nổi tiếng ở Việt Nam: Hà Nội năm 1902 thưởng tiền theo đuôi chuột, rồi phố đầy chuột cụt đuôi.",
+"title": "Hiệu ứng rắn hổ mang là gì? Chuyện đuôi chuột Hà Nội 1902",
 "desc": "Năm 1902 Hà Nội thưởng 1 xu mỗi đuôi chuột, rồi phố đầy chuột cụt đuôi. Hiệu ứng rắn hổ mang là gì và cách nhận ra phần thưởng đặt sai chỗ.",
 "faq": [
 [
@@ -78400,9 +78422,10 @@
 {
 "slug": "co-phieu-dau-tien-tren-the-gioi-voc-1602",
 "kw": "cổ phiếu đầu tiên trên thế giới",
-"grp": 1,
+"grp": 10,
 "date": "2026-12-26",
 "mo": "2026-12-26",
+"tl": "<b>Cổ phiếu đầu tiên trên thế giới</b> bán rộng rãi cho dân thường là của công ty Đông Ấn Hà Lan (VOC) năm 1602. Riêng ở Amsterdam có 1.143 người góp tiền, có cả người giúp việc.",
 "title": "Cổ phiếu đầu tiên trên thế giới: 1.143 người mua năm 1602",
 "desc": "Cổ phiếu đầu tiên bán cho dân thường là của công ty Đông Ấn Hà Lan năm 1602. Vì sao người ta nghĩ ra cổ phiếu, và 4 điều còn đúng sau 400 năm.",
 "faq": [
@@ -78428,7 +78451,7 @@
 "body": [
 [
 "p",
-"Người đầu tiên trên đời mua cổ phiếu là ai, anh chị đoán thử xem? Một ông vua, một nhà buôn lớn? Trong danh sách năm 1.602 có đủ hạng người, kể cả một cô giúp việc. Họ góp tiền cho những con tàu còn chưa rời bến."
+"Người đầu tiên trên đời mua cổ phiếu là ai, anh chị đoán thử xem? Một ông vua, một nhà buôn lớn? Trong danh sách năm 1602 có đủ hạng người, kể cả một cô giúp việc. Họ góp tiền cho những con tàu còn chưa rời bến."
 ],
 [
 "p",
@@ -78551,7 +78574,7 @@
 ],
 [
 "p",
-"Công ty sống gần 200 năm, gần 5 nghìn chuyến tàu, đưa hơn 1 triệu người sang châu Á. Rồi năm 1.799, giải thể. Từng là công ty mạnh nhất thế giới. Không có công ty nào lớn tới mức sống mãi."
+"Công ty sống gần 200 năm, gần 5 nghìn chuyến tàu, đưa hơn 1 triệu người sang châu Á. Rồi năm 1799, giải thể. Từng là công ty mạnh nhất thế giới. Không có công ty nào lớn tới mức sống mãi."
 ],
 [
 "table",
@@ -78611,6 +78634,7 @@
 "grp": 8,
 "date": "2026-12-27",
 "mo": "2026-12-27",
+"tl": "<b>Tiền đá đảo Yap</b> là những đĩa đá nặng tới 4 tấn, đổi chủ mà không cần di chuyển. Nó cho thấy tiền có giá trị vì mọi người cùng công nhận ai đang sở hữu, không phải vì vật liệu.",
 "title": "Tiền là gì? Chuyện tiền đá 4 tấn trên đảo Yap",
 "desc": "Trên đảo Yap, tiền là đĩa đá nặng tới 4 tấn, có viên chìm dưới biển vẫn được tính. Câu chuyện giải thích tiền là gì và 4 câu hỏi cho mọi loại tiền.",
 "faq": [
@@ -78743,7 +78767,7 @@
 ],
 [
 "p",
-"Lời hứa ấy từng bị thử thách. Khoảng năm 1.871, một thuyền trưởng phương Tây tên O'Keefe tới đảo, mang theo dụng cụ sắt và tàu lớn. Ông đục đá nhanh gấp nhiều lần, chở về đổi lấy cùi dừa. Đá mới tràn về đầy đảo."
+"Lời hứa ấy từng bị thử thách. Khoảng năm 1871, một thuyền trưởng phương Tây tên O'Keefe tới đảo, mang theo dụng cụ sắt và tàu lớn. Ông đục đá nhanh gấp nhiều lần, chở về đổi lấy cùi dừa. Đá mới tràn về đầy đảo."
 ],
 [
 "p",
@@ -78791,9 +78815,10 @@
 {
 "slug": "trung-so-roi-co-pha-san-khong-nghien-cuu-florida",
 "kw": "trúng số rồi phá sản",
-"grp": 5,
+"grp": 9,
 "date": "2026-12-28",
 "mo": "2026-12-28",
+"tl": "<b>Trúng số rồi có phá sản không?</b> Nghiên cứu ở Florida cho thấy người trúng 50.000–150.000 đô la chỉ phá sản muộn hơn vài năm, không ít hơn người trúng nhỏ. Tiền tới nhanh không sửa được thói quen tiêu.",
 "title": "Trúng số rồi có phá sản không? Nghiên cứu thật ở Florida",
 "desc": "Người trúng 50.000–150.000 đô ở Florida bớt phá sản trong 2 năm đầu, rồi phá sản nhiều hơn 50% ở năm 3–5. Kèm 4 việc nên làm khi tiền tới một cục.",
 "faq": [
@@ -79019,6 +79044,7 @@
 "grp": 5,
 "date": "2026-12-29",
 "mo": "2026-12-29",
+"tl": "<b>Ngụy biện con bạc</b> là tin rằng một kết quả ngẫu nhiên vừa lặp nhiều lần thì lần sau phải đổi. Đồng xu hay bàn quay không nhớ lần trước, nên khả năng mỗi lần vẫn y như cũ.",
 "title": "Ngụy biện con bạc là gì? Đêm 26 lần ra đen năm 1913",
 "desc": "Ngụy biện con bạc là tin rằng chuỗi vừa qua sẽ được bù lại ở lần sau. Chuyện 26 lần ra đen năm 1913 và lỗi đếm phiên giảm khi mua cổ phiếu.",
 "faq": [
@@ -79216,9 +79242,10 @@
 {
 "slug": "mcdonalds-kiem-tien-tu-dau-nha-dat",
 "kw": "McDonald's kiếm tiền từ đâu",
-"grp": 3,
+"grp": 10,
 "date": "2026-12-30",
 "mo": "2026-12-30",
+"tl": "<b>McDonald's kiếm tiền</b> phần lớn từ việc nắm mặt bằng rồi cho người nhận nhượng quyền thuê lại, cộng với phí nhượng quyền. Bánh kẹp kéo khách tới, còn tiền thuê thì tháng nào cũng về.",
 "title": "McDonald's kiếm tiền từ đâu? Tiền thật nằm ở nhà đất",
 "desc": "Ray Kroc mua McDonald's 2,7 triệu đô năm 1961 rồi sống nhờ cho thuê đất chứ không chỉ bán bánh. Cách tìm chỗ tiền thật của một công ty, 4 câu hỏi.",
 "faq": [
@@ -79423,6 +79450,7 @@
 "grp": 5,
 "date": "2026-12-31",
 "mo": "2026-12-31",
+"tl": "<b>Chi phí chìm là gì?</b> Là tiền, thời gian đã bỏ ra và không lấy lại được dù dừng hay làm tiếp. Vì vậy khi quyết định, chỉ nên tính cái sắp bỏ ra và cái sắp nhận về.",
 "title": "Chi phí chìm là gì? Chuyện máy bay Concorde đắt gấp 20 lần",
 "desc": "Chi phí chìm là tiền đã bỏ ra và không lấy lại được. Chuyện Concorde đội giá hơn 20 lần, và một câu hỏi để biết nên giữ hay bán cổ phiếu đang lỗ.",
 "faq": [
@@ -79437,6 +79465,14 @@
 [
 "Concorde tốn bao nhiêu tiền?",
 "Dự tính 70 triệu bảng năm 1962, thực tế khoảng 1,5 tới 2,1 tỷ bảng tính tới năm 1976. Có 20 chiếc được làm, 14 chiếc chở khách."
+],
+[
+"Ví dụ về chi phí chìm là gì?",
+"Đã mua vé xem phim, xem nửa chừng thấy dở mà vẫn ngồi lại vì tiếc tiền. Tiền vé đã mất dù ở hay về, nên chỉ cần hỏi hai tiếng tới muốn làm gì."
+],
+[
+"Chi phí chìm tiếng Anh là gì?",
+"Là sunk cost. Lỗi suy nghĩ đi kèm gọi là sunk cost fallacy, tức ngụy biện chi phí chìm."
 ]
 ],
 "rel": [
@@ -79648,6 +79684,7 @@
 "grp": 8,
 "date": "2027-01-01",
 "mo": "2027-01-01",
+"tl": "<b>Tiền giấy ra đời</b> ở Tứ Xuyên, Trung Quốc, vì 1.000 đồng tiền sắt nặng tới 11 kg. Nhà Tống phát hành chính thức năm 1024. Khi in nhiều hơn lượng hàng hóa thì tiền giấy mất giá.",
 "title": "Tiền giấy ra đời thế nào, và vì sao in thêm thì mất giá?",
 "desc": "1.000 đồng tiền sắt nặng 11 kg khiến người Tứ Xuyên nghĩ ra tiền giấy, nhà Tống phát hành năm 1024. Ví dụ 10 bao gạo để hiểu lạm phát là gì.",
 "faq": [
@@ -79739,7 +79776,7 @@
 ],
 [
 "p",
-"Triều đình nhà Tống bèn vào cuộc, giành luôn việc in giấy. Năm 1.024, tờ tiền giấy chính thức của nhà nước ra đời, đóng nhiều con dấu để chống giả. Trên cả thế giới, đây là nơi đầu tiên làm chuyện ấy. Châu Âu phải mấy trăm năm sau mới theo."
+"Triều đình nhà Tống bèn vào cuộc, giành luôn việc in giấy. Năm 1024, tờ tiền giấy chính thức của nhà nước ra đời, đóng nhiều con dấu để chống giả. Trên cả thế giới, đây là nơi đầu tiên làm chuyện ấy. Châu Âu phải mấy trăm năm sau mới theo."
 ],
 [
 "table",
@@ -79869,6 +79906,7 @@
 "grp": 5,
 "date": "2027-01-02",
 "mo": "2027-01-02",
+"tl": "<b>Hiệu ứng sở hữu</b> là khi ta định giá một món cao hơn chỉ vì nó đang là của mình. Trong thí nghiệm năm 1990, người đang giữ chiếc cốc đòi giá gần gấp đôi người đi mua.",
 "title": "Hiệu ứng sở hữu là gì? Thí nghiệm 1 chiếc cốc, 2 cái giá",
 "desc": "Hiệu ứng sở hữu khiến ta đòi giá gấp đôi cho thứ đang giữ. Thí nghiệm chiếc cốc năm 1990 và 4 cách định giá nhà, xe, cổ phiếu cho tỉnh hơn.",
 "faq": [
@@ -80086,6 +80124,7 @@
 "grp": 5,
 "date": "2027-01-03",
 "mo": "2027-01-03",
+"tl": "<b>Hiệu ứng IKEA</b> là khi ta quý món tự tay làm hơn món y hệt làm sẵn. Nghiên cứu cho thấy người tự lắp hộp IKEA chịu trả cao hơn 63%.",
 "title": "Hiệu ứng IKEA là gì? Vì sao đồ tự làm thấy quý hơn 63%",
 "desc": "Hiệu ứng IKEA: người ta trả cao hơn 63% cho món tự lắp. Cách dùng để giữ kế hoạch chi tiêu, dạy con về tiền, và tránh mê công thức đầu tư tự nghĩ.",
 "faq": [
@@ -80283,9 +80322,10 @@
 {
 "slug": "5-cau-hoi-vi-sao-toyota-soi-day-andon",
 "kw": "5 câu hỏi vì sao Toyota",
-"grp": 3,
+"grp": 10,
 "date": "2027-01-04",
 "mo": "2027-01-04",
+"tl": "<b>5 câu hỏi vì sao (5 Whys)</b> là cách tìm gốc của một lỗi bằng cách hỏi \"vì sao\" khoảng năm lần liên tiếp, thay vì chỉ sửa phần nhìn thấy. Toyota dùng cùng sợi dây báo lỗi để dừng máy ngay khi có lỗi.",
 "title": "5 câu hỏi vì sao của Toyota và sợi dây dừng cả nhà máy",
 "desc": "Ở Toyota, công nhân thấy lỗi được kéo dây gọi người tới, có khi dừng cả dây chuyền. Cách dùng 5 câu hỏi vì sao để sửa chi tiêu và lệnh mua cổ phiếu.",
 "faq": [
@@ -80344,7 +80384,7 @@
 ],
 [
 "p",
-"Chuyện bắt đầu từ trước khi có ô tô. Ông Sakichi Toyoda, con một người thợ mộc, thấy máy dệt cứ chạy tiếp khi chỉ đã đứt, làm ra cả tấm vải hỏng. Năm 1.896, ông làm chiếc máy biết tự dừng khi đứt chỉ. Điều hay nhất của nó là biết lúc nào không nên làm tiếp."
+"Chuyện bắt đầu từ trước khi có ô tô. Ông Sakichi Toyoda, con một người thợ mộc, thấy máy dệt cứ chạy tiếp khi chỉ đã đứt, làm ra cả tấm vải hỏng. Năm 1896, ông làm chiếc máy biết tự dừng khi đứt chỉ. Điều hay nhất của nó là biết lúc nào không nên làm tiếp."
 ],
 [
 "p",
@@ -80493,9 +80533,10 @@
 {
 "slug": "dinh-luat-parkinson-la-gi-luong-tang-van-het-tien",
 "kw": "định luật Parkinson là gì",
-"grp": 7,
+"grp": 9,
 "date": "2027-01-05",
 "mo": "2027-01-05",
+"tl": "<b>Định luật Parkinson</b> nói rằng công việc nở ra cho vừa thời gian được giao. Tiền cũng vậy: lương tăng thì chi tiêu nở theo, trừ khi cất phần để dành trước.",
 "title": "Định luật Parkinson là gì? Vì sao lương gấp 2 vẫn hết tiền",
 "desc": "Định luật Parkinson: công việc nở ra cho vừa thời gian, tiền tiêu nở ra cho vừa cái ví. Chuyện Hải quân Anh 1914–1928 và 4 cách làm ngược lại.",
 "faq": [
@@ -80510,6 +80551,10 @@
 [
 "Định luật Parkinson có phải là khoa học không?",
 "Không hẳn. Bài gốc là một bài châm biếm, nhưng được dùng rộng rãi như lời nhắc trong quản lý."
+],
+[
+"Dùng định luật Parkinson trong quản lý thời gian thế nào?",
+"Đặt hạn ngắn hơn cho từng việc nhỏ, và quyết trước thế nào là xong, để việc không nở ra cho hết thời gian."
 ]
 ],
 "rel": [
@@ -80717,6 +80762,7 @@
 "grp": 5,
 "date": "2027-01-06",
 "mo": "2027-01-06",
+"tl": "<b>Hồi quy về trung bình</b> là việc một kết quả rất cao hay rất thấp thường được nối tiếp bằng kết quả gần mức bình thường hơn. Nhờ vậy ta biết phần nào là tài, phần nào là may.",
 "title": "Hồi quy về trung bình là gì? Phân biệt tài và may",
 "desc": "Vì sao khen thì lần sau kém, mắng thì lần sau khá? Hồi quy về trung bình giải thích bằng chuyện dạy bay, và lỗi mua theo người vừa thắng lớn.",
 "faq": [
@@ -80893,9 +80939,10 @@
 {
 "slug": "vi-sao-nhan-cuoi-phai-co-kim-cuong-de-beers",
 "kw": "vì sao nhẫn cưới có kim cương",
-"grp": 5,
+"grp": 10,
 "date": "2027-01-07",
 "mo": "2027-01-07",
+"tl": "<b>Nhẫn cưới có kim cương</b> thành thói quen chủ yếu nhờ quảng cáo của De Beers với câu \"kim cương là vĩnh cửu\" năm 1947. Ở Mỹ, tỷ lệ cô dâu có nhẫn kim cương đi từ 10% năm 1940 lên 80% năm 1990.",
 "title": "Vì sao nhẫn cưới phải có kim cương? Câu quảng cáo năm 1947",
 "desc": "Năm 1940 chỉ 10% cô dâu lần đầu ở Mỹ có nhẫn kim cương, năm 1990 là 80%. De Beers đã làm gì, và 4 câu hỏi trước một món ai cũng bảo phải có.",
 "faq": [
@@ -81115,9 +81162,10 @@
 {
 "slug": "northern-rock-2007-vay-ngan-cho-vay-dai",
 "kw": "Northern Rock",
-"grp": 3,
+"grp": 8,
 "date": "2027-01-08",
 "mo": "2027-01-08",
+"tl": "<b>Northern Rock</b> là ngân hàng Anh bị rút tiền ồ ạt tháng 9/2007 dù tài sản hơn 100 tỷ bảng. Lý do: vay ngắn hạn để cho vay mua nhà dài hạn, tới lúc không ai cho vay tiếp thì hết tiền mặt.",
 "title": "Northern Rock 2007: giàu 100 tỷ bảng mà vẫn hết tiền",
 "desc": "Tháng 9/2007 người Anh rút 1 tỷ bảng trong một ngày khỏi Northern Rock. Vay ngắn cho vay dài nguy hiểm thế nào, và 4 câu hỏi trước khi vay.",
 "faq": [
@@ -81297,7 +81345,7 @@
 ],
 [
 "p",
-"Sau chuyện này, nhiều nước nâng mức bảo hiểm tiền gửi, để người gửi nhỏ khỏi phải đi xếp hàng. Ở nước ta cũng có bảo hiểm tiền gửi, và có hạn mức. Mức ấy có thể thay đổi, nên trước khi gửi khoản lớn thì cứ hỏi thẳng ngân hàng con số đang áp dụng."
+"Sau chuyện này, nhiều nước nâng mức <a href=\"/f0/trai-phieu-ngan-hang-co-duoc-bao-hiem-tien-gui.html\">bảo hiểm tiền gửi</a>, để người gửi nhỏ khỏi phải đi xếp hàng. Ở nước ta cũng có bảo hiểm tiền gửi, và có hạn mức. Mức ấy có thể thay đổi, nên trước khi gửi khoản lớn thì cứ hỏi thẳng ngân hàng con số đang áp dụng."
 ],
 [
 "p",
@@ -81319,11 +81367,12 @@
 },
 {
 "slug": "nen-thue-hay-mua-nha-phep-tinh-nha-3-ty",
-"kw": "nên thuê hay mua nhà",
-"grp": 7,
+"kw": "nên thuê nhà hay mua nhà trả góp",
+"grp": 9,
 "date": "2027-01-09",
 "mo": "2027-01-09",
-"title": "Nên thuê hay mua nhà? Phép tính cho căn nhà 3 tỷ",
+"tl": "<b>Nên thuê hay mua nhà?</b> Đừng so tiền thuê với tiền trả góp. Hãy so tiền mất hẳn mỗi năm: bên thuê là tiền thuê, bên mua là tiền lãi, phí, hao mòn và phần lời bỏ lỡ của số vốn tự có.",
+"title": "Nên thuê nhà hay mua nhà trả góp? Phép tính căn nhà 3 tỷ",
 "desc": "Đừng so tiền thuê với tiền trả góp. Ví dụ nhà 3 tỷ, thuê 8 triệu một tháng: mua mất 270 triệu, thuê mất 96 triệu năm đầu. Cách tự tính cho nhà mình.",
 "faq": [
 [
@@ -81337,6 +81386,10 @@
 [
 "Ở bao lâu thì mua nhà mới đáng?",
 "Người ta hay nói khoảng 5 tới 7 năm để các khoản thuế, phí khi mua bán loãng ra. Con số thật tùy từng căn nhà."
+],
+[
+"Nên mua nhà trả góp khi nào?",
+"Khi tiền trả mỗi tháng vẫn để lại đủ sống và để dành, có quỹ dự phòng nhiều tháng, và định ở lâu. Nên tính thử cả lúc lãi vay tăng."
 ]
 ],
 "rel": [
@@ -81550,9 +81603,10 @@
 {
 "slug": "nen-tra-no-nao-truoc-qua-cau-tuyet",
 "kw": "nên trả nợ nào trước",
-"grp": 7,
+"grp": 9,
 "date": "2027-01-10",
 "mo": "2027-01-10",
+"tl": "<b>Nên trả nợ nào trước?</b> Trả món lãi cao nhất trước thì tốn ít tiền lãi nhất. Trả món nhỏ nhất trước thì dễ theo tới cùng hơn. Có vay nóng, nợ thẻ lãi cao thì luôn trả món đó trước.",
 "title": "Có nhiều món nợ, nên trả món nào trước? 2 cách trả nợ",
 "desc": "Trả món lãi cao trước thì ít tốn lãi. Trả món nhỏ trước thì dễ hết nợ hơn, theo dữ liệu 6.000 người. Cách chọn và 4 bước bắt đầu ngay.",
 "faq": [
@@ -81771,9 +81825,10 @@
 {
 "slug": "co-nen-cho-ban-vay-tien-cach-tu-choi",
 "kw": "có nên cho bạn vay tiền",
-"grp": 7,
+"grp": 9,
 "date": "2027-01-11",
 "mo": "2027-01-11",
+"tl": "<b>Có nên cho bạn vay tiền?</b> Chỉ nên khi mất luôn số đó mà mình vẫn sống ổn và vẫn chơi được với bạn. Nếu không, hãy đưa ít hơn, tặng hẳn một khoản nhỏ hoặc giúp bằng việc khác.",
 "title": "Có nên cho bạn vay tiền? 3 cách trả lời không mất lòng",
 "desc": "Khảo sát ở Mỹ: 44% người cho vay mất tiền, 26% hỏng quan hệ. Ba cách trả lời khi bạn hỏi vay, 4 điều cần nói trước và cách từ chối cho ấm.",
 "faq": [
@@ -81993,9 +82048,10 @@
 {
 "slug": "quy-tac-4-phan-tram-la-gi-bao-nhieu-tien-thi-nghi-huu",
 "kw": "quy tắc 4% là gì",
-"grp": 7,
+"grp": 9,
 "date": "2027-01-12",
 "mo": "2027-01-12",
+"tl": "<b>Quy tắc 4% là gì?</b> Là gợi ý mỗi năm nghỉ hưu rút khoảng 4% số tiền đang có để đủ dùng ít nhất 30 năm. Tính nhanh: lấy tiền tiêu mỗi tháng nhân 300. Tiêu 10 triệu một tháng thì cần khoảng 3 tỷ.",
 "title": "Quy tắc 4% là gì? Bao nhiêu tiền thì nghỉ hưu được?",
 "desc": "Quy tắc 4%: lấy tiền tiêu mỗi tháng nhân 300. Con số từ đâu ra, vì sao tác giả sửa thành 4,7%, và vì sao không nên bê nguyên về Việt Nam.",
 "faq": [
@@ -82010,6 +82066,10 @@
 [
 "Có 3 tỷ đồng thì rút 4% được bao nhiêu mỗi tháng?",
 "120 triệu một năm, tức 10 triệu mỗi tháng. Cần trừ hao thêm vì điều kiện ở Việt Nam khác Mỹ."
+],
+[
+"Muốn nghỉ hưu cần bao nhiêu tiền?",
+"Theo quy tắc 4%, lấy tiền tiêu một năm nhân 25, hay tiền tiêu một tháng nhân 300. Đây là ước lượng từ dữ liệu Mỹ, ở Việt Nam nên trừ hao thêm."
 ]
 ],
 "rel": [
@@ -82235,9 +82295,10 @@
 {
 "slug": "day-con-ve-tien-truoc-7-tuoi-3-cai-lo",
 "kw": "dạy con về tiền",
-"grp": 7,
+"grp": 9,
 "date": "2027-01-13",
 "mo": "2027-01-13",
+"tl": "<b>Dạy con về tiền</b> nên bắt đầu từ khoảng 3 tuổi, vì phần lớn thói quen với tiền hình thành trước 7 tuổi. Cách dễ nhất: ba cái lọ để dành, để tiêu, để cho, và để con tự quyết phần được tiêu.",
 "title": "Dạy con về tiền trước 7 tuổi: bắt đầu bằng 3 cái lọ",
 "desc": "Báo cáo của Đại học Cambridge: phần lớn thói quen tiền bạc hình thành trước 7 tuổi. Cách dùng 3 cái lọ, tập chờ, và những câu nên đổi khi nói với con.",
 "faq": [
@@ -82252,6 +82313,10 @@
 [
 "Có nên trả tiền cho con làm việc nhà?",
 "Mỗi nhà một cách. Một cách hay gặp là việc chung của cả nhà thì không trả, việc làm thêm thì có thể trả."
+],
+[
+"Dạy con về giá trị đồng tiền bằng cách nào?",
+"Cho con cầm tiền thật đi mua một món nhỏ, tự chọn và chịu kết quả. Kể cho con nghe nhà mình phải chọn món nào bỏ món nào."
 ]
 ],
 "rel": [
@@ -82461,9 +82526,10 @@
 {
 "slug": "bo-ca-phe-moi-ngay-co-giau-khong",
 "kw": "bỏ cà phê mỗi ngày tiết kiệm",
-"grp": 7,
+"grp": 9,
 "date": "2027-01-14",
 "mo": "2027-01-14",
+"tl": "<b>Bỏ cà phê mỗi ngày tiết kiệm được bao nhiêu?</b> Ly 45 nghìn mỗi ngày là khoảng 16,2 triệu một năm. Có ích, nhưng nhà ở, xe cộ và nợ mới là chỗ cắt một lần bằng cả năm nhịn cà phê.",
 "title": "Bỏ ly cà phê 45 nghìn mỗi ngày có giàu lên không?",
 "desc": "Ly cà phê 45 nghìn mỗi ngày là 16,2 triệu một năm, 10 năm khoảng 247 triệu nếu lãi 8%. Nhưng nhà, xe, nợ mới là khoản nặng. Cách cắt đúng thứ tự.",
 "faq": [
@@ -82682,11 +82748,12 @@
 },
 {
 "slug": "quy-luat-80-20-la-gi-pareto-trong-chi-tieu",
-"kw": "quy luật 80/20 là gì",
-"grp": 7,
+"kw": "quy luật Pareto 80/20 là gì",
+"grp": 9,
 "date": "2027-01-15",
 "mo": "2027-01-15",
-"title": "Quy luật 80/20 là gì? Dùng Pareto để soi sổ chi tiêu",
+"tl": "<b>Quy luật 80/20 (Pareto)</b> nói rằng khoảng 80% kết quả thường đến từ 20% nguyên nhân. Áp vào chi tiêu: tìm vài khoản lớn nhất mà sửa, thay vì soi từng khoản lẻ.",
+"title": "Quy luật Pareto 80/20 là gì? Dùng để soi sổ chi tiêu",
 "desc": "Quy luật 80/20 (Pareto): khoảng 80% kết quả đến từ 20% nguyên nhân. Ví dụ 4 khoản chi chiếm 16 trong 20 triệu, và lỗi hay gặp khi áp dụng.",
 "faq": [
 [
@@ -82908,6 +82975,7 @@
 "grp": 5,
 "date": "2027-01-16",
 "mo": "2027-01-16",
+"tl": "<b>Newton thua lỗ cổ phiếu</b> Nam Hải năm 1720: ông bán lần đầu có lời khoảng 7.000 bảng, thấy giá lên tiếp nên mua lại gần đỉnh rồi lỗ, con số hay được nhắc là khoảng 20.000 bảng.",
 "title": "Newton thua lỗ cổ phiếu: bong bóng Nam Hải năm 1720",
 "desc": "Isaac Newton bán cổ phiếu Nam Hải lãi 7.000 bảng, rồi mua lại gần đỉnh và lỗ khoảng 20.000 bảng. Vì sao thông minh vẫn mắc bẫy mua đuổi.",
 "faq": [
@@ -82937,7 +83005,7 @@
 ],
 [
 "p",
-"Năm 1.720, Newton nắm cổ phiếu công ty Nam Hải ở Anh. Đầu năm ông bán ra, lãi khoảng 7 nghìn bảng, một gia tài thời ấy. Mấy tháng sau ông mua lại, ở giá cao hơn nhiều. Rồi mất khoảng 20 nghìn bảng."
+"Năm 1720, Newton nắm cổ phiếu công ty Nam Hải ở Anh. Đầu năm ông bán ra, lãi khoảng 7 nghìn bảng, một gia tài thời ấy. Mấy tháng sau ông mua lại, ở giá cao hơn nhiều. Rồi mất khoảng 20 nghìn bảng."
 ],
 [
 "table",
@@ -82999,7 +83067,7 @@
 ],
 [
 "p",
-"Thử tưởng tượng những bữa tối hồi ấy. Ông bạn này vừa mua cỗ xe mới. Bà hàng xóm vừa đổi nhà. Ai cũng hỏi: ngài Newton giỏi thế mà không mua à? Đúng mà phải đứng một mình thì mệt hơn là sai cùng cả đám đông. Mấy tháng sau, ông quay lại."
+"Thử tưởng tượng những bữa tối hồi ấy. Ông bạn này vừa mua cỗ xe mới. Bà hàng xóm vừa đổi nhà. Ai cũng hỏi: ngài Newton giỏi thế mà không mua à? Đúng mà phải đứng một mình thì mệt hơn là sai cùng cả <a href=\"/f0/hieu-ung-bay-dan-la-gi.html\">đám đông</a>. Mấy tháng sau, ông quay lại."
 ],
 [
 "h2",
@@ -83126,11 +83194,12 @@
 },
 {
 "slug": "mansa-musa-phat-vang-lam-vang-mat-gia-1324",
-"kw": "Mansa Musa",
+"kw": "Mansa Musa là ai",
 "grp": 8,
 "date": "2027-01-17",
 "mo": "2027-01-17",
-"title": "Mansa Musa phát vàng làm vàng mất giá: chuyện năm 1324",
+"tl": "<b>Mansa Musa là ai?</b> Là vua xứ Mali thế kỷ 14, hay được gọi là người giàu nhất lịch sử. Năm 1324 ông đi qua Cairo, phát và tiêu nhiều vàng tới mức giá vàng ở đó giảm trong nhiều năm.",
+"title": "Mansa Musa là ai, giàu cỡ nào? Phát vàng làm vàng mất giá",
 "desc": "Vua Mansa Musa đi qua Cairo năm 1324, phát vàng nhiều tới mức vàng rớt giá. Ví dụ 100 con gà giúp hiểu cung cầu, và 4 câu hỏi khi thấy thứ đang đắt.",
 "faq": [
 [
@@ -83144,6 +83213,10 @@
 [
 "Mansa Musa có 400 tỷ đô la không?",
 "Không kiểm chứng được. Không có sổ sách nào đủ để tính tài sản của ông ra tiền ngày nay."
+],
+[
+"Mansa Musa giàu cỡ nào?",
+"Không ai tính được chính xác vì thời đó không có sổ sách so sánh được với tiền ngày nay. Các con số quy đổi trên mạng chỉ là ước đoán."
 ]
 ],
 "rel": [
@@ -83159,7 +83232,7 @@
 ],
 [
 "p",
-"Ông tên Mansa Musa, vua xứ Mali ở Tây Phi, nơi có những mỏ vàng giàu bậc nhất thời ấy. Năm 1.324, ông hành hương qua Cairo. Sách cũ kể đoàn đi đông tới hàng chục nghìn người. Con số có thể phóng đại, nhưng vàng thì chắc chắn rất nhiều."
+"Ông tên Mansa Musa, vua xứ Mali ở Tây Phi, nơi có những mỏ vàng giàu bậc nhất thời ấy. Năm 1324, ông hành hương qua Cairo. Sách cũ kể đoàn đi đông tới hàng chục nghìn người. Con số có thể phóng đại, nhưng vàng thì chắc chắn rất nhiều."
 ],
 [
 "table",
@@ -83352,6 +83425,7 @@
 "grp": 8,
 "date": "2027-01-18",
 "mo": "2027-01-18",
+"tl": "<b>Sắc lệnh 6102</b> là lệnh ngày 5/4/1933 buộc người Mỹ nộp phần lớn vàng miếng, tiền vàng để đổi lấy tiền giấy theo giá 20,67 đô la một ounce. Năm sau giá chính thức lên 35 đô la.",
 "title": "Năm 1933 người Mỹ phải nộp vàng: sắc lệnh 6102 là gì?",
 "desc": "Tháng 4/1933 dân Mỹ phải nộp vàng đổi 20,67 đô mỗi ounce, năm sau giá chính thức lên 35 đô. Vì sao có chuyện đó, và bài học chia của cải ra nhiều chỗ.",
 "faq": [
@@ -83591,9 +83665,10 @@
 {
 "slug": "ikea-lam-giau-the-nao-ingvar-kamprad",
 "kw": "IKEA làm giàu thế nào",
-"grp": 3,
+"grp": 10,
 "date": "2027-01-19",
 "mo": "2027-01-19",
+"tl": "<b>IKEA làm giàu</b> nhờ thiết kế món đồ từ cái giá trở ngược lại: tháo rời, đóng hộp phẳng, để khách tự chở và tự lắp. Ingvar Kamprad lập hãng năm 1943 khi mới 17 tuổi.",
 "title": "IKEA làm giàu thế nào? Từ cậu bé bán diêm tới bàn tháo chân",
 "desc": "Ingvar Kamprad lập IKEA năm 17 tuổi. Năm 1956 người ta tháo chân một chiếc bàn cho vừa xe, và cách làm ăn ấy đổi cả ngành. Bài học về cắt chi phí.",
 "faq": [
@@ -83817,9 +83892,10 @@
 {
 "slug": "khung-hoang-dong-ho-thuy-si-swatch-1983",
 "kw": "khủng hoảng đồng hồ Thụy Sĩ",
-"grp": 3,
+"grp": 10,
 "date": "2027-01-20",
 "mo": "2027-01-20",
+"tl": "<b>Khủng hoảng đồng hồ Thụy Sĩ</b> kéo dài từ khoảng 1970 tới giữa thập niên 1980, khi đồng hồ pin giá rẻ từ Nhật tràn tới: từ 1.600 hãng còn 600. Ngành này gượng dậy một phần nhờ chiếc Swatch nhựa năm 1983.",
 "title": "Đồng hồ Thụy Sĩ mất 1.000 hãng rồi sống lại nhờ Swatch",
 "desc": "Từ 1.600 hãng còn 600, từ 90.000 thợ còn 28.000: khủng hoảng thạch anh của Thụy Sĩ, chiếc Swatch nhựa năm 1983, và 4 dấu hiệu khi soi một công ty.",
 "faq": [
@@ -84039,9 +84115,10 @@
 {
 "slug": "nauru-tung-giau-thu-2-the-gioi-roi-trang-tay",
 "kw": "Nauru giàu thứ 2 thế giới",
-"grp": 7,
+"grp": 8,
 "date": "2027-01-21",
 "mo": "2027-01-21",
+"tl": "<b>Nauru</b> từng có thu nhập đầu người thuộc nhóm cao nhất thế giới năm 1975 nhờ bán phốt phát. Mỏ cạn, quỹ để dành đầu tư sai và tiêu quá tay, nên hòn đảo gần như trắng tay.",
 "title": "Nauru: hòn đảo từng giàu thứ 2 thế giới rồi trắng tay",
 "desc": "Nauru từng có thu nhập 50.000 đô mỗi người nhờ phốt phát, rồi quỹ 1,7 tỷ đô la Úc tan dần. Bài học cho gia đình vừa bán đất, kèm 4 câu hỏi.",
 "faq": [
@@ -84264,11 +84341,12 @@
 },
 {
 "slug": "new-coke-1985-vi-sao-that-bai",
-"kw": "New Coke thất bại",
-"grp": 3,
+"kw": "tại sao New Coke thất bại",
+"grp": 10,
 "date": "2027-01-22",
 "mo": "2027-01-22",
-"title": "New Coke 1985: 200.000 người khen ngon mà vẫn thất bại",
+"tl": "<b>New Coke thất bại</b> vì Coca-Cola chỉ hỏi khách vị nào ngon hơn, mà không hỏi khách thấy sao nếu mất vị cũ. Công thức mới ra ngày 23/4/1985 và phải trả lại vị cũ sau 79 ngày.",
+"title": "Tại sao New Coke thất bại dù 200.000 người khen ngon?",
 "desc": "Coca-Cola đổi công thức năm 1985 sau khi gần 200.000 người thử và thích, rồi rút lại sau 79 ngày. Vì sao con số đúng mà quyết định sai.",
 "faq": [
 [
@@ -84488,9 +84566,10 @@
 {
 "slug": "pepsi-349-in-nham-800000-nap-chai-trung-thuong",
 "kw": "Pepsi 349",
-"grp": 3,
+"grp": 10,
 "date": "2027-01-23",
 "mo": "2027-01-23",
+"tl": "<b>Vụ Pepsi 349</b> là lần Pepsi Philippines năm 1992 in nhầm số trúng thưởng 349 lên khoảng 800.000 nắp chai. Hãng không trả đủ như lời hứa, dẫn tới bạo loạn và kiện tụng nhiều năm.",
 "title": "Vụ Pepsi 349: in nhầm 800.000 nắp chai trúng thưởng",
 "desc": "Philippines 1992: số trúng 349 bị in lên khoảng 800.000 nắp chai thay vì 2. Trả hết sẽ tốn 32 tỷ đô. Bài học về lời hứa không có giới hạn.",
 "faq": [
@@ -84711,9 +84790,10 @@
 {
 "slug": "tylenol-1982-thu-hoi-31-trieu-lo-giu-long-tin",
 "kw": "khủng hoảng Tylenol 1982",
-"grp": 3,
+"grp": 10,
 "date": "2027-01-24",
 "mo": "2027-01-24",
+"tl": "<b>Khủng hoảng Tylenol 1982</b> bắt đầu khi thuốc bị kẻ xấu phá hoại làm bảy người chết. Johnson & Johnson thu hồi 31 triệu lọ, đổi bao bì có niêm phong và lấy lại được thị phần trong khoảng một năm.",
 "title": "Tylenol 1982: thu hồi 31 triệu lọ thuốc để giữ lòng tin",
 "desc": "Năm 1982 hãng Tylenol bị kẻ xấu hãm hại, thị phần rơi từ 35% còn 7%, vẫn thu hồi 31 triệu lọ. Cách soi một công ty qua lúc gặp khủng hoảng.",
 "faq": [
@@ -84958,9 +85038,10 @@
 {
 "slug": "tra-gop-ra-doi-the-nao-may-khau-singer-1856",
 "kw": "trả góp ra đời thế nào",
-"grp": 7,
+"grp": 9,
 "date": "2027-01-25",
 "mo": "2027-01-25",
+"tl": "<b>Trả góp ra đời</b> theo kiểu phổ biến từ năm 1856, khi hãng máy khâu Singer cho khách trả trước 5 đô la rồi góp dần. Doanh số tăng gần gấp ba, và cách bán ấy lan ra khắp nơi.",
 "title": "Trả góp ra đời thế nào? Máy khâu Singer và 5 đô trả trước",
 "desc": "Năm 1856 Singer cho trả trước 5 đô, bán từ 883 lên 2.564 máy trong một năm. Trả góp khi nào giúp ta, khi nào trói ta, và 4 câu hỏi trước khi ký.",
 "faq": [
@@ -84990,7 +85071,7 @@
 ],
 [
 "p",
-"Năm 1.856, một chiếc máy khâu Singer giá khoảng 100 đô la. Cả gia đình làm cả năm mới được chừng 500. Ai cũng thèm, chẳng mấy ai mua nổi. Rồi hãng nói: đưa trước năm đô, đem máy về nhà, trả dần."
+"Năm 1856, một chiếc máy khâu Singer giá khoảng 100 đô la. Cả gia đình làm cả năm mới được chừng 500. Ai cũng thèm, chẳng mấy ai mua nổi. Rồi hãng nói: đưa trước năm đô, đem máy về nhà, trả dần."
 ],
 [
 "table",
@@ -85197,9 +85278,10 @@
 {
 "slug": "be-boi-kenh-dao-panama-1889-800000-nguoi-mat-tien",
 "kw": "bê bối kênh đào Panama",
-"grp": 7,
+"grp": 10,
 "date": "2027-01-26",
 "mo": "2027-01-26",
+"tl": "<b>Bê bối kênh đào Panama</b> là vụ công ty Pháp đào kênh sụp đổ năm 1889, làm khoảng 800.000 người mất tiền, rồi lộ chuyện hối lộ nghị sĩ để giấu khó khăn. Kênh do Mỹ làm xong năm 1914.",
 "title": "Bê bối kênh đào Panama 1889: 800.000 người mất tiền",
 "desc": "Người đào kênh Suez mời cả nước Pháp góp tiền đào Panama. Năm 1889 công ty sập, 1,8 tỷ franc tan biến. 4 câu hỏi khi một người tài mời góp vốn.",
 "faq": [
@@ -85229,7 +85311,7 @@
 ],
 [
 "p",
-"Ông tên Ferdinand de Lesseps. Năm 1.869, kênh Suez của ông mở cửa, nối hai vùng biển, đổi cả đường hàng hải thế giới. Người góp vốn lời to. Cả nước Pháp gọi ông là người Pháp vĩ đại. 10 năm sau, ông nhìn sang Panama."
+"Ông tên Ferdinand de Lesseps. Năm 1869, kênh Suez của ông mở cửa, nối hai vùng biển, đổi cả đường hàng hải thế giới. Người góp vốn lời to. Cả nước Pháp gọi ông là người Pháp vĩ đại. 10 năm sau, ông nhìn sang Panama."
 ],
 [
 "p",
@@ -85419,9 +85501,10 @@
 {
 "slug": "thien-nga-den-la-gi-con-ga-tay-1000-ngay",
 "kw": "thiên nga đen là gì",
-"grp": 1,
+"grp": 5,
 "date": "2027-01-27",
 "mo": "2027-01-27",
+"tl": "<b>Thiên nga đen là gì?</b> Là biến cố gần như không ai ngờ, tác động rất lớn, và xong rồi ai cũng bảo dễ đoán. Không đoán được nó, nên việc nên làm là giữ dự phòng và đừng dồn hết vào một chỗ.",
 "title": "Thiên nga đen là gì? Con gà tây sống yên 1.000 ngày",
 "desc": "Thiên nga đen là biến cố không ai ngờ, tác động rất lớn, xong rồi ai cũng bảo dễ đoán. Ví dụ con gà tây 1.000 ngày và cách bớt đau khi nó tới.",
 "faq": [
@@ -85436,6 +85519,10 @@
 [
 "Covid-19 có phải thiên nga đen không?",
 "Theo chính Taleb thì không, vì một đại dịch toàn cầu là điều đã được dự liệu trước."
+],
+[
+"Thiên nga đen trong chứng khoán là gì?",
+"Là cú sốc bất ngờ làm thị trường giảm rất mạnh mà mô hình thông thường không tính tới. Vì không đoán trước được, người ta chuẩn bị bằng tiền dự phòng, không vay quá sức và chia tiền ra nhiều chỗ."
 ]
 ],
 "rel": [
@@ -85480,7 +85567,7 @@
 ],
 [
 "p",
-"Rồi năm 1.697, một thuyền trưởng Hà Lan tới bờ tây nước Úc. Trên sông, thiên nga bơi từng đàn. Màu đen. Chỉ cần nhìn thấy một con là 2 nghìn năm chắc chắn đổ xuống. Mấy con thiên nga thì vẫn bơi, chẳng biết mình vừa làm gì."
+"Rồi năm 1697, một thuyền trưởng Hà Lan tới bờ tây nước Úc. Trên sông, thiên nga bơi từng đàn. Màu đen. Chỉ cần nhìn thấy một con là 2 nghìn năm chắc chắn đổ xuống. Mấy con thiên nga thì vẫn bơi, chẳng biết mình vừa làm gì."
 ],
 [
 "h2",
@@ -85641,9 +85728,10 @@
 {
 "slug": "frederic-tudor-vua-nuoc-da-cho-bang-toi-xu-nong",
 "kw": "Frederic Tudor vua nước đá",
-"grp": 3,
+"grp": 10,
 "date": "2027-01-28",
 "mo": "2027-01-28",
+"tl": "<b>Frederic Tudor</b>, vua nước đá, là thương nhân Boston cắt băng trên hồ rồi chở bán ở xứ nóng từ năm 1806. Ông lỗ nhiều năm, vào tù vì nợ, rồi giàu khi tìm ra cách giữ băng và tạo thói quen uống lạnh.",
 "title": "Frederic Tudor: vua nước đá chở băng bán ở xứ nóng",
 "desc": "Năm 1806 Frederic Tudor chở băng tới vùng nhiệt đới, lỗ, 3 lần vào tù vì nợ, rồi năm 1833 đem 180 tấn băng tới Ấn Độ. Lì khác liều ở đâu?",
 "faq": [
@@ -85669,7 +85757,7 @@
 "body": [
 [
 "p",
-"Nếu có người rủ anh chị góp vốn chở nước đá bằng thuyền buồm, đi gần một tháng, tới bán ở xứ nóng như đổ lửa, anh chị có góp không? Ở Boston năm 1.806, không ai góp cả. Báo còn viết: không phải chuyện đùa đâu nhé."
+"Nếu có người rủ anh chị góp vốn chở nước đá bằng thuyền buồm, đi gần một tháng, tới bán ở xứ nóng như đổ lửa, anh chị có góp không? Ở Boston năm 1806, không ai góp cả. Báo còn viết: không phải chuyện đùa đâu nhé."
 ],
 [
 "p",
@@ -85723,7 +85811,7 @@
 ],
 [
 "p",
-"Rồi mọi thứ tệ hơn. Cấm tàu, chiến tranh, chuyến sau lỗ hơn chuyến trước. Từ năm 1.809 tới 13, anh ba lần vào nhà tù dành cho người mắc nợ, lúc ở ngoài thì trốn cảnh sát trưởng. Cả thành phố có chuyện để cười suốt mấy mùa đông."
+"Rồi mọi thứ tệ hơn. Cấm tàu, chiến tranh, chuyến sau lỗ hơn chuyến trước. Từ năm 1809 tới 13, anh ba lần vào nhà tù dành cho người mắc nợ, lúc ở ngoài thì trốn cảnh sát trưởng. Cả thành phố có chuyện để cười suốt mấy mùa đông."
 ],
 [
 "table",
@@ -85760,7 +85848,7 @@
 ],
 [
 "p",
-"Năm 1.833, tàu của ông chở 180 tấn băng đi nửa vòng trái đất, tới Calcutta. Người ta đổ ra bến xem cục nước đá từ bên kia địa cầu. 27 năm sau chuyến đầu tiên. Từ đó ai cũng gọi ông là vua nước đá."
+"Năm 1833, tàu của ông chở 180 tấn băng đi nửa vòng trái đất, tới Calcutta. Người ta đổ ra bến xem cục nước đá từ bên kia địa cầu. 27 năm sau chuyến đầu tiên. Từ đó ai cũng gọi ông là vua nước đá."
 ],
 [
 "table",
@@ -85885,9 +85973,10 @@
 {
 "slug": "dabbawala-mumbai-200000-hop-com-khong-can-app",
 "kw": "dabbawala Mumbai",
-"grp": 3,
+"grp": 10,
 "date": "2027-01-29",
 "mo": "2027-01-29",
+"tl": "<b>Dabbawala Mumbai</b> là khoảng 5.000 người giao cơm nhà nấu, chuyển chừng 200.000 hộp mỗi ngày bằng xe đạp và tàu điện từ năm 1890. Họ ít nhầm nhờ ký hiệu đơn giản và làm theo nhóm nhỏ.",
 "title": "Dabbawala Mumbai: 200.000 hộp cơm mỗi ngày không cần app",
 "desc": "Từ năm 1890, người giao cơm ở Mumbai chuyển 200.000 hộp mỗi ngày bằng xe đạp, tàu điện và ba ký hiệu. Bài học làm ăn đơn giản cho quán nhỏ.",
 "faq": [
@@ -86111,9 +86200,10 @@
 {
 "slug": "toys-r-us-pha-san-vi-dau-400-trieu-do-tien-lai",
 "kw": "Toys R Us phá sản",
-"grp": 3,
+"grp": 10,
 "date": "2027-01-30",
 "mo": "2027-01-30",
+"tl": "<b>Toys R Us phá sản</b> tháng 9/2017 chủ yếu vì gánh hơn 5 tỷ đô la nợ từ thương vụ mua lại năm 2005. Mỗi năm mất khoảng 400 triệu đô la tiền lãi nên không còn tiền sửa cửa hàng và bán trên mạng.",
 "title": "Toys R Us phá sản vì đâu? 400 triệu đô tiền lãi mỗi năm",
 "desc": "Toys R Us vẫn giữ 15% thị trường đồ chơi Mỹ khi phá sản năm 2017. Món nợ hơn 5 tỷ đô từ thương vụ 2005 đã làm gì, và 4 câu hỏi khi soi nợ.",
 "faq": [
@@ -86353,10 +86443,11 @@
 },
 {
 "slug": "nghich-ly-jevons-la-gi-tiet-kiem-ma-dung-nhieu-hon",
-"kw": "nghịch lý Jevons",
-"grp": 1,
+"kw": "nghịch lý Jevons là gì",
+"grp": 8,
 "date": "2027-01-31",
 "mo": "2027-01-31",
+"tl": "<b>Nghịch lý Jevons</b> là khi một thứ được dùng tiết kiệm hơn thì tổng lượng dùng lại tăng, vì nó rẻ hơn nên người ta dùng nhiều hơn. Jevons nêu ra năm 1865 khi quan sát than đá ở Anh.",
 "title": "Nghịch lý Jevons là gì? Tiết kiệm mà lại dùng nhiều hơn",
 "desc": "Năm 1865 Jevons thấy máy hơi nước bớt tốn than mà nước Anh đốt nhiều than hơn. Chuyện ấy nằm trong xe máy, lương tăng, đồ giảm giá của ta.",
 "faq": [
@@ -86382,7 +86473,7 @@
 "body": [
 [
 "p",
-"Có bao giờ anh chị thay hết đèn trong nhà sang loại tiết kiệm điện, mà cuối tháng hóa đơn chẳng giảm bao nhiêu không? Không phải đèn dỏm. Cũng không ai câu trộm điện. Năm 1.865, một người đã viết hẳn cuốn sách về chuyện ấy."
+"Có bao giờ anh chị thay hết đèn trong nhà sang loại tiết kiệm điện, mà cuối tháng hóa đơn chẳng giảm bao nhiêu không? Không phải đèn dỏm. Cũng không ai câu trộm điện. Năm 1865, một người đã viết hẳn cuốn sách về chuyện ấy."
 ],
 [
 "p",
@@ -86596,9 +86687,10 @@
 {
 "slug": "ngan-hang-grameen-27-do-la-cho-42-nguoi-vay",
 "kw": "ngân hàng Grameen",
-"grp": 7,
+"grp": 10,
 "date": "2027-02-01",
 "mo": "2027-02-01",
+"tl": "<b>Ngân hàng Grameen</b> ở Bangladesh cho người nghèo vay món nhỏ không cần thế chấp. Ý tưởng bắt đầu năm 1976, khi giáo sư Muhammad Yunus đưa 27 đô la cho 42 người thợ thiếu vốn.",
 "title": "Ngân hàng Grameen: 27 đô la cho 42 người vay năm 1976",
 "desc": "Một thầy giáo thấy 42 người nghèo chỉ vì thiếu tổng cộng 27 đô la vốn. Vay vốn nhỏ giúp được tới đâu, mặt trái, và 4 câu hỏi trước khi vay làm ăn.",
 "faq": [
@@ -86839,9 +86931,10 @@
 {
 "slug": "bi-mat-nghe-lua-2-tu-si-giau-trung-tam-trong-gay-tre",
 "kw": "bí mật nghề lụa Trung Hoa",
-"grp": 3,
+"grp": 10,
 "date": "2027-02-02",
 "mo": "2027-02-02",
+"tl": "<b>Bí mật nghề lụa Trung Hoa</b> được giữ hàng nghìn năm, tới khoảng năm 552 thì hai tu sĩ giấu trứng tằm trong gậy tre đem về Constantinople. Lợi thế chỉ dựa vào bí mật thì mất một lần là mất hẳn.",
 "title": "Bí mật nghề lụa bị lấy mất thế nào? Bài học về lợi thế",
 "desc": "Năm 552 hai tu sĩ giấu trứng tằm trong gậy tre, phá thế độc quyền lụa của Trung Hoa. Lợi thế dựa vào bí mật bền tới đâu, và cách soi một công ty.",
 "faq": [
@@ -86962,7 +87055,7 @@
 ],
 [
 "p",
-"Đây là điều đáng nghĩ. Lợi thế dựa vào bí mật thì chỉ cần lộ một lần. Còn có những thứ ai cũng nhìn thấy mà không chép được: tay nghề của 300 người thợ, thói quen của triệu khách, chi phí thấp do làm rất nhiều. Tòa thành có hào nước khác tòa thành chỉ giấu chìa khóa."
+"Đây là điều đáng nghĩ. <a href=\"/f0/loi-the-canh-tranh-moat.html\">Lợi thế</a> dựa vào bí mật thì chỉ cần lộ một lần. Còn có những thứ ai cũng nhìn thấy mà không chép được: tay nghề của 300 người thợ, thói quen của triệu khách, chi phí thấp do làm rất nhiều. Tòa thành có hào nước khác tòa thành chỉ giấu chìa khóa."
 ],
 [
 "table",
@@ -87057,9 +87150,10 @@
 {
 "slug": "cuoc-chien-dong-dien-edison-tesla-1893",
 "kw": "cuộc chiến dòng điện",
-"grp": 3,
+"grp": 10,
 "date": "2027-02-03",
 "mo": "2027-02-03",
+"tl": "<b>Cuộc chiến dòng điện</b> là cuộc đua cuối thế kỷ 19 giữa điện một chiều của Edison và điện xoay chiều của Westinghouse, Tesla. Điện xoay chiều thắng vì truyền đi xa rẻ hơn.",
 "title": "Cuộc chiến dòng điện: vì sao Edison thua ở hội chợ 1893",
 "desc": "Edison giữ điện một chiều, Westinghouse và Tesla chào điện xoay chiều rẻ hơn 155.000 đô. Vì sao người giỏi khó đổi ý, và câu thử cho món đang cầm.",
 "faq": [
@@ -87147,7 +87241,7 @@
 ],
 [
 "p",
-"Năm 1.893, Chicago mở hội chợ lớn, cần thắp sáng cả một thành phố trắng. Bên một chiều chào 554 nghìn đô la. Bên xoay chiều chào 399 nghìn. Ban tổ chức chẳng cãi nhau về vật lý. Họ nhìn giá."
+"Năm 1893, Chicago mở hội chợ lớn, cần thắp sáng cả một thành phố trắng. Bên một chiều chào 554 nghìn đô la. Bên xoay chiều chào 399 nghìn. Ban tổ chức chẳng cãi nhau về vật lý. Họ nhìn giá."
 ],
 [
 "table",
@@ -87201,7 +87295,7 @@
 ],
 [
 "p",
-"Có một chi tiết hơi buồn. Năm 1.892, công ty của ông nhập với một đối thủ, và cái tên mới bỏ luôn chữ Edison. Người sáng lập đứng ngoài nhìn công ty mình đi tiếp với thứ điện mà mình chống. Công ty đổi được, vì công ty không có lòng tự ái."
+"Có một chi tiết hơi buồn. Năm 1892, công ty của ông nhập với một đối thủ, và cái tên mới bỏ luôn chữ Edison. Người sáng lập đứng ngoài nhìn công ty mình đi tiếp với thứ điện mà mình chống. Công ty đổi được, vì công ty không có lòng tự ái."
 ],
 [
 "p",
@@ -87294,11 +87388,12 @@
 },
 {
 "slug": "sieu-lam-phat-venezuela-2018-con-ga-14-6-trieu",
-"kw": "siêu lạm phát Venezuela",
-"grp": 1,
+"kw": "nguyên nhân siêu lạm phát ở Venezuela",
+"grp": 8,
 "date": "2027-02-04",
 "mo": "2027-02-04",
-"title": "Siêu lạm phát Venezuela 2018: con gà giá 14,6 triệu",
+"tl": "<b>Siêu lạm phát Venezuela</b> năm 2018 làm giá cả gấp đôi sau mỗi 26 ngày, một con gà giá 14,6 triệu bolivar. Nguyên nhân chính: nguồn thu từ dầu sụt, thiếu hàng, và nhà nước in tiền bù chi tiêu.",
+"title": "Siêu lạm phát ở Venezuela 2018: nguyên nhân và bài học",
 "desc": "Năm 2018 giá cả ở Venezuela gấp đôi sau mỗi 26 ngày, một con gà giá 14,6 triệu bolivar. Vì sao, và cách giữ sức mua cho tiền để dành của gia đình.",
 "faq": [
 [
@@ -87562,9 +87657,10 @@
 {
 "slug": "vi-sao-muoi-tung-dat-lich-su-hat-muoi",
 "kw": "lịch sử hạt muối",
-"grp": 7,
+"grp": 10,
 "date": "2027-02-05",
 "mo": "2027-02-05",
+"tl": "<b>Lịch sử hạt muối</b> cho thấy một thứ quý có thể rẻ đi: khi chưa có tủ lạnh, muối là cách chính để giữ thịt cá nên rất đắt và bị đánh thuế. Có cách bảo quản khác thì giá muối rớt.",
 "title": "Vì sao muối từng rất đắt? Lịch sử hạt muối và bài học giá",
 "desc": "Venice giàu nhờ muối, nước Pháp đánh thuế muối gần 600 năm, rồi tủ lạnh ra đời. Vì sao một thứ quý có thể rẻ đi, và 4 câu hỏi cho thứ đang quý.",
 "faq": [
@@ -87594,7 +87690,7 @@
 ],
 [
 "p",
-"Sổ buôn ở Venice năm 1.590 ghi: một tấn muối, 33 đồng vàng. Người giàu cũng phải mua, người nghèo cũng phải mua. Thời chưa có tủ lạnh, con cá đánh được hôm trước, không có muối là hôm sau bỏ."
+"Sổ buôn ở Venice năm 1590 ghi: một tấn muối, 33 đồng vàng. Người giàu cũng phải mua, người nghèo cũng phải mua. Thời chưa có tủ lạnh, con cá đánh được hôm trước, không có muối là hôm sau bỏ."
 ],
 [
 "table",
@@ -87783,11 +87879,12 @@
 },
 {
 "slug": "container-ra-doi-1956-cai-thung-sat-doi-ca-the-gioi",
-"kw": "container ra đời",
-"grp": 3,
+"kw": "container ra đời năm nào",
+"grp": 10,
 "date": "2027-02-06",
 "mo": "2027-02-06",
-"title": "Container ra đời năm 1956: cái thùng sắt đổi cả thế giới",
+"tl": "<b>Container ra đời năm nào?</b> Chuyến tàu mở đầu vận tải container hiện đại chạy ngày 26/4/1956, của Malcom McLean, chở 58 thùng. Chi phí xếp hàng giảm từ 5,83 đô la còn khoảng 0,16 đô la mỗi tấn.",
+"title": "Container ra đời năm nào? Cái thùng sắt đổi cả thế giới",
 "desc": "Malcom McLean đặt 58 cái thùng lên tàu, chi phí xếp hàng từ 5,83 đô còn 0,16 đô mỗi tấn. Bài học gom việc lẻ, và 4 câu hỏi soi công ty vận tải.",
 "faq": [
 [
@@ -88007,9 +88104,10 @@
 {
 "slug": "lich-su-nintendo-tu-bai-la-1889-toi-may-tro-choi",
 "kw": "lịch sử Nintendo",
-"grp": 3,
+"grp": 10,
 "date": "2027-02-07",
 "mo": "2027-02-07",
+"tl": "<b>Lịch sử Nintendo</b> bắt đầu ngày 23/9/1889 ở Kyoto với bộ bài lá hanafuda. Hãng từng thử taxi, cơm ăn liền rồi đồ chơi trước khi thành công với máy trò chơi điện tử.",
 "title": "Lịch sử Nintendo: từ bài lá năm 1889 tới máy trò chơi",
 "desc": "Nintendo bán bài lá từ năm 1889, từng thử taxi, cơm ăn liền, máy hút bụi và thua gần hết. Bài học thử sai mà không sập, và cách đọc công ty đa ngành.",
 "faq": [
@@ -88035,7 +88133,7 @@
 "body": [
 [
 "p",
-"Công ty làm máy trò chơi mà con anh chị mê, anh chị đoán nó bao nhiêu tuổi? 40? 50? Nó sinh năm 1.889, khi nhiều thành phố còn chưa có đèn điện. Và món đầu tiên nó bán là những lá bài vẽ hoa bằng tay."
+"Công ty làm máy trò chơi mà con anh chị mê, anh chị đoán nó bao nhiêu tuổi? 40? 50? Nó sinh năm 1889, khi nhiều thành phố còn chưa có đèn điện. Và món đầu tiên nó bán là những lá bài vẽ hoa bằng tay."
 ],
 [
 "p",
@@ -88246,9 +88344,10 @@
 {
 "slug": "southwest-airlines-10-phut-quay-dau-loi-47-nam",
 "kw": "Southwest Airlines 10 phút",
-"grp": 3,
+"grp": 10,
 "date": "2027-02-08",
 "mo": "2027-02-08",
+"tl": "<b>Southwest Airlines</b> quay đầu máy bay trong 10 phút từ năm 1972 vì phải bán bớt một chiếc mà vẫn giữ đủ lịch bay. Máy bay càng ít đứng yên thì càng chở được nhiều chuyến, và hãng có lời 47 năm liền.",
 "title": "Southwest Airlines: 10 phút quay đầu và 47 năm có lời",
 "desc": "Còn 143 đô trong tài khoản, Southwest bán một máy bay mà giữ nguyên lịch nhờ quay đầu 10 phút. Bài học dùng kỹ thứ đang có, và vòng quay tài sản.",
 "faq": [
@@ -88468,9 +88567,10 @@
 {
 "slug": "vi-sao-ban-phim-xep-qwerty-thoi-quen-ton-tien",
 "kw": "vì sao bàn phím QWERTY",
-"grp": 1,
+"grp": 10,
 "date": "2027-02-09",
 "mo": "2027-02-09",
+"tl": "<b>Vì sao bàn phím xếp QWERTY?</b> Kiểu xếp này có từ máy chữ thập niên 1870, có thể để đỡ kẹt cần gõ hoặc theo ý thợ điện tín. Nó còn tới giờ chủ yếu vì ai cũng đã quen, đổi thì tốn công.",
 "title": "Vì sao bàn phím xếp QWERTY? Chuyện thói quen tốn tiền",
 "desc": "Bàn phím QWERTY có từ thập niên 1870, người làm ra nó còn muốn đổi. Vì sao ta kẹt với thói quen cũ, và 4 câu hỏi để gỡ khoản chi quên từ lâu.",
 "faq": [
@@ -88550,7 +88650,7 @@
 ],
 [
 "p",
-"Rồi năm 1.893, mấy hãng máy chữ lớn nhập lại, chọn chung một kiểu phím. Trường dạy đánh máy dạy kiểu ấy. Văn phòng tuyển người biết kiểu ấy. Người học thì học kiểu có việc làm. Không ai ra lệnh, mà cả thế giới đi vào một con đường."
+"Rồi năm 1893, mấy hãng máy chữ lớn nhập lại, chọn chung một kiểu phím. Trường dạy đánh máy dạy kiểu ấy. Văn phòng tuyển người biết kiểu ấy. Người học thì học kiểu có việc làm. Không ai ra lệnh, mà cả thế giới đi vào một con đường."
 ],
 [
 "h2",
@@ -88684,7 +88784,7 @@
 ],
 [
 "p",
-"Chuyện cuối này hơi cảm động. Năm 1.889, gần cuối đời, ông Sholes còn nộp đơn xin bằng cho một kiểu phím khác. Tấm bằng được cấp khi ông đã mất. Người làm ra thứ cả thế giới dùng, tới những ngày cuối vẫn thấy nó chưa xong."
+"Chuyện cuối này hơi cảm động. Năm 1889, gần cuối đời, ông Sholes còn nộp đơn xin bằng cho một kiểu phím khác. Tấm bằng được cấp khi ông đã mất. Người làm ra thứ cả thế giới dùng, tới những ngày cuối vẫn thấy nó chưa xong."
 ],
 [
 "h2",
@@ -88703,9 +88803,10 @@
 {
 "slug": "vi-sao-aldi-ban-re-1400-mon-thay-vi-40000",
 "kw": "vì sao Aldi bán rẻ",
-"grp": 3,
+"grp": 10,
 "date": "2027-02-10",
 "mo": "2027-02-10",
+"tl": "<b>Vì sao Aldi bán rẻ?</b> Vì chỉ bán khoảng 1.400 món thay vì 40.000 món, để hàng nguyên trong thùng, ít nhân viên và phần lớn là nhãn riêng. Ít món thì mua mỗi món rất nhiều nên được giá tốt.",
 "title": "Vì sao Aldi bán rẻ? 1.400 món thay vì 40.000 món",
 "desc": "Aldi bán khoảng 1.400 món, để nguyên trong thùng, rẻ hơn nơi khác chừng 20%. Bài học ít món, quay vốn nhanh, và 4 câu hỏi soi công ty bán lẻ.",
 "faq": [
@@ -88927,11 +89028,12 @@
 },
 {
 "slug": "luat-goodhart-la-gi-wells-fargo-2-trieu-tai-khoan-ma",
-"kw": "luật Goodhart",
-"grp": 1,
+"kw": "định luật Goodhart là gì",
+"grp": 10,
 "date": "2027-02-11",
 "mo": "2027-02-11",
-"title": "Luật Goodhart là gì? Vụ 2 triệu tài khoản ma Wells Fargo",
+"tl": "<b>Luật Goodhart</b> nói: khi một con số trở thành mục tiêu, nó không còn là thước đo tốt. Ví dụ Wells Fargo ép chỉ tiêu mở tài khoản, và nhân viên lén mở hơn 2 triệu tài khoản cho khách.",
+"title": "Định luật Goodhart là gì? Vụ 2 triệu tài khoản ma",
 "desc": "Khi con số thành mục tiêu, nó hết là thước đo tốt. Vụ Wells Fargo 2016: nhân viên lén mở hơn 2 triệu tài khoản, và cách soi một chỉ tiêu quá đẹp.",
 "faq": [
 [
@@ -89170,10 +89272,11 @@
 },
 {
 "slug": "thien-kien-ke-song-sot-la-gi-may-bay-abraham-wald",
-"kw": "thiên kiến kẻ sống sót",
-"grp": 1,
+"kw": "thiên kiến kẻ sống sót là gì",
+"grp": 5,
 "date": "2027-02-12",
 "mo": "2027-02-12",
+"tl": "<b>Thiên kiến kẻ sống sót</b> là lỗi chỉ nhìn những người, công ty còn lại mà quên những trường hợp đã biến mất. Ví dụ kinh điển: phải bọc thép chỗ máy bay trở về không có lỗ đạn.",
 "title": "Thiên kiến kẻ sống sót là gì? Chuyện máy bay và lỗ đạn",
 "desc": "Vì sao bọc thép vào chỗ không có lỗ đạn? Thiên kiến kẻ sống sót làm ta học sai từ người thắng, và 4 câu hỏi để tìm người vắng mặt trong câu chuyện.",
 "faq": [
@@ -89188,6 +89291,10 @@
 [
 "Câu chuyện về Wald có đúng hoàn toàn không?",
 "Hội Toán học Mỹ cho biết phần lõi có thật, còn các chi tiết kịch tính thì rất ít bằng chứng."
+],
+[
+"Thiên kiến kẻ sống sót tiếng Anh là gì?",
+"Là survivorship bias."
 ]
 ],
 "rel": [
@@ -89282,7 +89389,7 @@
 ],
 [
 "p",
-"Bảng xếp hạng cũng vậy. Quỹ làm kém thì đóng cửa hoặc nhập vào quỹ khác, tên biến khỏi bảng. 10 năm sau nhìn lại, chỉ còn những quỹ sống sót, nên trung bình trông rất đẹp. Công ty bị hủy niêm yết cũng không còn nằm trong danh sách ta mở ra xem mỗi sáng."
+"Bảng xếp hạng cũng vậy. Quỹ làm kém thì đóng cửa hoặc nhập vào quỹ khác, tên biến khỏi bảng. 10 năm sau nhìn lại, chỉ còn những quỹ sống sót, nên trung bình trông rất đẹp. Công ty bị <a href=\"/f0/co-phieu-bi-huy-niem-yet-la-gi.html\">hủy niêm yết</a> cũng không còn nằm trong danh sách ta mở ra xem mỗi sáng."
 ],
 [
 "p",
@@ -89388,9 +89495,10 @@
 {
 "slug": "giay-nho-post-it-ra-doi-the-nao-me-keo-hong-1968",
 "kw": "Post-it ra đời thế nào",
-"grp": 3,
+"grp": 10,
 "date": "2027-02-13",
 "mo": "2027-02-13",
+"tl": "<b>Post-it ra đời</b> từ một mẻ keo dính hờ bị coi là hỏng ở hãng 3M năm 1968. Tới năm 1974 mới có người nghĩ ra cách dùng, và năm 1980 mới bán khắp nước Mỹ.",
 "title": "Post-it ra đời thế nào? Mẻ keo hỏng và 12 năm chờ đợi",
 "desc": "Năm 1968 một mẻ keo hỏng không ai cần, 12 năm sau thành giấy nhớ Post-it. Vì sao bày bán thì ế mà phát dùng thử thì 90% muốn mua?",
 "faq": [
@@ -89610,9 +89718,10 @@
 {
 "slug": "sears-ban-hang-tan-nha-tu-1888-vi-sao-thua-amazon",
 "kw": "vì sao Sears phá sản",
-"grp": 3,
+"grp": 10,
 "date": "2027-02-14",
 "mo": "2027-02-14",
+"tl": "<b>Sears phá sản</b> tháng 10/2018 vì nhiều năm mất khách, nợ nhiều và ít đầu tư cho cửa hàng. Hãng bỏ quyển hàng gửi qua thư năm 1993, ngay trước khi bán hàng qua mạng bùng lên.",
 "title": "Vì sao Sears phá sản dù bán hàng tận nhà từ năm 1888?",
 "desc": "Sears bán cả căn nhà qua thư, bỏ quyển hàng năm 1993, một năm trước khi Amazon ra đời. Phân biệt cái vỏ và cái lõi của một nghề, kèm 4 câu hỏi.",
 "faq": [
@@ -89836,9 +89945,10 @@
 {
 "slug": "kellogg-dai-suy-thoai-1933-tang-quang-cao-lai-30-phan-tram",
 "kw": "Kellogg đại suy thoái",
-"grp": 3,
+"grp": 10,
 "date": "2027-02-15",
 "mo": "2027-02-15",
+"tl": "<b>Kellogg thời đại suy thoái</b> tăng gấp đôi tiền quảng cáo trong lúc đối thủ Post cắt bớt. Tới năm 1933 lời thêm gần 30% và vượt lên dẫn đầu ngành ngũ cốc ăn sáng.",
 "title": "Kellogg thời đại suy thoái: ai cũng cắt, họ làm ngược",
 "desc": "Năm 1933 Post cắt quảng cáo, Kellogg tăng gấp đôi và lời thêm gần 30%. Khi nào nên làm ngược đám đông lúc khó, và khi nào thì không nên.",
 "faq": [
@@ -89980,7 +90090,7 @@
 ],
 [
 "p",
-"Khoan làm theo đã. Kellogg bán món rẻ tiền mà nhà nào cũng còn mua nổi, và họ có tiền để chi. Có dự phòng mà làm ngược đám đông thì gọi là chủ động. Không có gì mà đi vay để làm ngược thì gọi là liều. Nhìn từ ngoài thì hai người ấy y hệt nhau."
+"Khoan làm theo đã. Kellogg bán món rẻ tiền mà nhà nào cũng còn mua nổi, và họ có tiền để chi. Có dự phòng mà làm ngược <a href=\"/f0/hieu-ung-bay-dan-la-gi.html\">đám đông</a> thì gọi là chủ động. Không có gì mà đi vay để làm ngược thì gọi là liều. Nhìn từ ngoài thì hai người ấy y hệt nhau."
 ],
 [
 "table",
@@ -90075,9 +90185,10 @@
 {
 "slug": "ngan-hang-medici-vi-sao-sup-do-sau-97-nam",
 "kw": "ngân hàng Medici",
-"grp": 3,
+"grp": 8,
 "date": "2027-02-16",
 "mo": "2027-02-16",
+"tl": "<b>Ngân hàng Medici</b> lập năm 1397 ở Florence, từng lớn nhất châu Âu, đóng cửa năm 1494. Lý do chính: vốn mỏng, cho vua chúa vay không đòi được và giám sát chi nhánh lỏng lẻo.",
 "title": "Ngân hàng Medici: vì sao sụp đổ sau 97 năm giàu nhất?",
 "desc": "Lập năm 1397, lớn nhất châu Âu, ngân hàng Medici đóng cửa năm 1494. Vốn mỏng, khách to, nợ vua chúa: 4 câu hỏi soi ngân hàng vẫn còn dùng được.",
 "faq": [
@@ -90290,7 +90401,7 @@
 ],
 [
 "p",
-"Nói cho công bằng, không chỉ tại mấy món nợ vua chúa. Buôn bán cả vùng đi xuống, người thừa kế thích thơ và chính trị hơn sổ sách, quản lý ở xa làm ẩu. Tới năm 1.494 thì cả nhà bị đuổi khỏi thành phố. Sập lớn thường có nhiều vết nứt nhỏ."
+"Nói cho công bằng, không chỉ tại mấy món nợ vua chúa. Buôn bán cả vùng đi xuống, người thừa kế thích thơ và chính trị hơn sổ sách, quản lý ở xa làm ẩu. Tới năm 1494 thì cả nhà bị đuổi khỏi thành phố. Sập lớn thường có nhiều vết nứt nhỏ."
 ],
 [
 "p",
@@ -90313,9 +90424,10 @@
 {
 "slug": "tin-don-rothschild-waterloo-1815-co-that-khong",
 "kw": "Rothschild Waterloo có thật không",
-"grp": 1,
+"grp": 5,
 "date": "2027-02-17",
 "mo": "2027-02-17",
+"tl": "<b>Chuyện Rothschild và trận Waterloo</b> biết tin sớm rồi vét thị trường không có bằng chứng. Nó xuất hiện trong một tờ rơi in năm 1846, 31 năm sau trận đánh, và được chép lại tới giờ.",
 "title": "Chuyện Rothschild và trận Waterloo 1815 có thật không?",
 "desc": "Lời đồn nhà băng biết tin Waterloo sớm 24 giờ rồi vét thị trường được viết ra 31 năm sau, không có bằng chứng. 4 câu hỏi soi một tin quá hay.",
 "faq": [
@@ -90345,7 +90457,7 @@
 ],
 [
 "p",
-"Trận đánh tháng sáu năm 1.815. Còn câu chuyện thì in ra năm 1.846, 31 năm sau, trong một quyển sách mỏng 36 trang ở Paris. Tác giả ký tên là Satan. Ông chủ nhà băng thì đã mất 10 năm, không cãi lại được."
+"Trận đánh tháng sáu năm 1.815. Còn câu chuyện thì in ra năm 1846, 31 năm sau, trong một quyển sách mỏng 36 trang ở Paris. Tác giả ký tên là Satan. Ông chủ nhà băng thì đã mất 10 năm, không cãi lại được."
 ],
 [
 "table",
@@ -90530,10 +90642,11 @@
 },
 {
 "slug": "ai-phat-minh-ra-mi-an-lien-momofuku-ando-1958",
-"kw": "ai phát minh ra mì ăn liền",
-"grp": 3,
+"kw": "người phát minh ra mì ăn liền",
+"grp": 10,
 "date": "2027-02-18",
 "mo": "2027-02-18",
+"tl": "<b>Người phát minh ra mì ăn liền</b> là Momofuku Ando, người lập hãng Nissin. Gói mì gà đầu tiên bán ngày 25/8/1958 ở Nhật, một năm sau khi ông mất gần hết tài sản.",
 "title": "Ai phát minh ra mì ăn liền? Mất trắng ở tuổi 47 rồi làm lại",
 "desc": "Momofuku Ando mất hết tài sản năm 1957, một năm sau làm ra gói mì đầu tiên, giá đắt gần 6 lần mì tươi. Bài học làm lại từ đầu và cách định giá.",
 "faq": [
@@ -90548,6 +90661,10 @@
 [
 "Vì sao mì ăn liền được chiên?",
 "Chiên làm nước bay hơi, để lại nhiều lỗ nhỏ, nhờ vậy chế nước sôi thì sợi mì mềm lại nhanh."
+],
+[
+"Mì ăn liền ra đời năm nào?",
+"Năm 1958, tại Nhật Bản."
 ]
 ],
 "rel": [
@@ -90777,9 +90894,10 @@
 {
 "slug": "bao-hiem-ra-doi-the-nao-quan-ca-phe-lloyd-1688",
 "kw": "bảo hiểm ra đời thế nào",
-"grp": 7,
+"grp": 9,
 "date": "2027-02-19",
 "mo": "2027-02-19",
+"tl": "<b>Bảo hiểm ra đời</b> từ nhu cầu chia nhau rủi ro của dân đi biển. Thị trường Lloyd nổi tiếng bắt nguồn từ một quán cà phê ở London năm 1688, nơi chủ tàu tìm người cùng gánh rủi ro.",
 "title": "Bảo hiểm ra đời thế nào? Quán cà phê Lloyd năm 1688",
 "desc": "Các chủ tàu ngồi ở quán cà phê Lloyd góp nhau chịu rủi ro. Hiểu ý ấy để biết chuyện nào đáng đóng phí bảo hiểm, chuyện nào tự lo, kèm 4 câu hỏi.",
 "faq": [
@@ -90938,7 +91056,7 @@
 ],
 [
 "p",
-"Rồi có thời, quán ấy đổi mùi. Người ta ký giấy cược xem ông tướng nào chết, vua nào băng hà, tàu của người lạ có chìm không. Chẳng liên quan gì tới mình cũng ký. Năm 1.769, 79 người làm ăn đàng hoàng đứng dậy, sang mở quán khác."
+"Rồi có thời, quán ấy đổi mùi. Người ta ký giấy cược xem ông tướng nào chết, vua nào băng hà, tàu của người lạ có chìm không. Chẳng liên quan gì tới mình cũng ký. Năm 1769, 79 người làm ăn đàng hoàng đứng dậy, sang mở quán khác."
 ],
 [
 "p",
@@ -91012,9 +91130,10 @@
 {
 "slug": "milton-hershey-ban-hang-keo-lam-thanh-so-co-la-5-xu",
 "kw": "Milton Hershey",
-"grp": 3,
+"grp": 10,
 "date": "2027-02-20",
 "mo": "2027-02-20",
+"tl": "<b>Milton Hershey</b> là người biến sô-cô-la sữa thành món 5 xu ai cũng mua được. Ông bán hãng kẹo caramel đang lời giá 1 triệu đô la năm 1900 để dồn hết cho sô-cô-la.",
 "title": "Milton Hershey: bán hãng kẹo để làm thanh sô-cô-la 5 xu",
 "desc": "Thất bại nhiều lần, Milton Hershey giàu nhờ kẹo caramel rồi bán hết năm 1900 để làm sô-cô-la 5 xu. Khi nào nên bỏ món đang lời vì món tốt hơn?",
 "faq": [
@@ -91255,9 +91374,10 @@
 {
 "slug": "tupperware-rut-khoi-cua-hang-1951-lai-ban-chay",
 "kw": "Tupperware Brownie Wise",
-"grp": 3,
+"grp": 10,
 "date": "2027-02-21",
 "mo": "2027-02-21",
+"tl": "<b>Brownie Wise</b> là người làm Tupperware bán chạy bằng những buổi giới thiệu tại nhà. Năm 1951 hãng rút khỏi mọi cửa hàng để chỉ bán theo cách đó, vì hộp nhựa phải thấy tận mắt mới hiểu.",
 "title": "Tupperware: rút khỏi cửa hàng năm 1951 lại bán chạy",
 "desc": "Hộp nhựa bày ở cửa hàng thì ế, đem tới phòng khách thì hết. Chuyện Brownie Wise dạy gì về cách bán, cổ phần, và vì sao Tupperware phá sản 2024.",
 "faq": [
@@ -91442,7 +91562,7 @@
 ],
 [
 "p",
-"Rồi đời đổi. Buổi chiều không còn ai ở nhà để mở tiệc. Người ta mua hộp ở siêu thị, trên mạng, rẻ hơn. Công ty thì vẫn ôm cách bán đã làm nên tên tuổi mình. Có thời họ còn đem trả cổ tức rất nhiều trong khi tiền để đổi mới thì thiếu."
+"Rồi đời đổi. Buổi chiều không còn ai ở nhà để mở tiệc. Người ta mua hộp ở siêu thị, trên mạng, rẻ hơn. Công ty thì vẫn ôm cách bán đã làm nên tên tuổi mình. Có thời họ còn đem trả <a href=\"/f0/co-tuc-la-gi.html\">cổ tức</a> rất nhiều trong khi tiền để đổi mới thì thiếu."
 ],
 [
 "p",
@@ -91498,9 +91618,10 @@
 {
 "slug": "quy-tac-50-30-20-chia-luong-lam-3-ngan",
 "kw": "quy tắc 50/30/20",
-"grp": 3,
+"grp": 9,
 "date": "2027-02-22",
 "mo": "2027-02-22",
+"tl": "<b>Quy tắc 50/30/20 là gì?</b> Là cách chia lương cầm về tay: 50% cho việc cần, 30% cho việc thích, 20% để dành và trả nợ. Lương 25 triệu thì chia 12,5 – 7,5 – 5 triệu. Lương thấp có thể đổi thành 70/20/10.",
 "title": "Quy tắc 50/30/20: chia lương 25 triệu và 12 triệu ra sao",
 "desc": "Quy tắc 50/30/20 chia lương thành việc cần, việc thích, để dành. Ví dụ lương 25 triệu, 12 triệu, và khi nào nên đổi tỷ lệ cho hợp nhà mình.",
 "faq": [
@@ -91515,6 +91636,10 @@
 [
 "Trả nợ nằm ở ngăn nào?",
 "Khoản trả tối thiểu là việc cần, phần trả thêm cho mau hết nợ nằm ở ngăn 20%."
+],
+[
+"Quy tắc 50/30/20 của ai?",
+"Được phổ biến bởi Elizabeth Warren và con gái Amelia Warren Tyagi trong sách All Your Worth năm 2005."
 ]
 ],
 "rel": [
@@ -91743,12 +91868,13 @@
 },
 {
 "slug": "chi-phi-nuoi-o-to-moi-thang-xe-600-trieu",
-"kw": "chi phí nuôi ô tô",
-"grp": 3,
+"kw": "chi phí nuôi ô tô 1 tháng",
+"grp": 9,
 "date": "2027-02-23",
 "mo": "2027-02-23",
-"title": "Chi phí nuôi ô tô mỗi tháng: xe 600 triệu hết bao nhiêu?",
-"desc": "Tính đủ chi phí nuôi ô tô: xăng, gửi xe, bảo hiểm và khoản lớn nhất hay bị quên là tiền mất giá. Ví dụ xe 600 triệu và 4 câu hỏi trước khi cọc.",
+"tl": "<b>Chi phí nuôi ô tô</b> cho chiếc xe 600 triệu trong ví dụ của bài khoảng 11 triệu mỗi tháng: 5,5 triệu là tiền xe mất giá, còn lại là xăng, gửi xe, bảo hiểm, sửa chữa, cầu đường. Vay mua thì cộng thêm tiền lãi.",
+"title": "Chi phí nuôi ô tô 1 tháng: xe 600 triệu cần bao nhiêu tiền?",
+"desc": "Nuôi ô tô cần bao nhiêu tiền 1 tháng? Tính đủ xăng, gửi xe, bảo hiểm và khoản lớn nhất hay quên là tiền mất giá, với ví dụ xe 600 triệu.",
 "faq": [
 [
 "Xe mới mất giá bao nhiêu mỗi năm?",
@@ -91761,6 +91887,10 @@
 [
 "Nên mua xe cũ hay xe mới?",
 "Xe hai, ba tuổi tránh được cú mất giá năm đầu, nhưng cần thợ xem kỹ trước khi mua."
+],
+[
+"Nuôi ô tô cần lương bao nhiêu?",
+"Không có mức chung. Có thể tự thử: để riêng đúng số tiền nuôi xe trong 6 tháng. Vẫn còn tiền để dành và quỹ dự phòng thì mới nên mua."
 ]
 ],
 "rel": [
@@ -91804,7 +91934,7 @@
 ],
 [
 "p",
-"Khoản bị quên nhiều nhất là tiền xe mất giá. Chiếc xe đậu yên dưới hầm, rửa bóng loáng, vẫn nhỏ dần đi mỗi đêm. Lăn bánh khỏi cửa hàng là nó đã thành xe cũ. Vì không ai tới thu nên ta tưởng không mất. Tới ngày bán lại, cả cục tiền mất mới hiện ra một lần."
+"Khoản bị quên nhiều nhất là tiền xe <a href=\"/f0/khau-hao-la-gi.html\">mất giá</a>. Chiếc xe đậu yên dưới hầm, rửa bóng loáng, vẫn nhỏ dần đi mỗi đêm. Lăn bánh khỏi cửa hàng là nó đã thành xe cũ. Vì không ai tới thu nên ta tưởng không mất. Tới ngày bán lại, cả cục tiền mất mới hiện ra một lần."
 ],
 [
 "p",
@@ -91989,12 +92119,13 @@
 },
 {
 "slug": "so-mat-mat-la-gi-vi-sao-om-lo-ban-lai-som",
-"kw": "sợ mất mát là gì",
-"grp": 4,
+"kw": "tâm lý sợ thua lỗ",
+"grp": 5,
 "date": "2027-02-24",
 "mo": "2027-02-24",
-"title": "Sợ mất mát là gì? Vì sao ta ôm món lỗ, bán món lãi",
-"desc": "Sợ mất mát (loss aversion) là gì, đo được gấp mấy lần, vì sao lỗ 50% phải lời 100% mới về vốn, và 4 cách đỡ bị cảm giác ấy dắt đi.",
+"tl": "<b>Tâm lý sợ thua lỗ (sợ mất mát)</b> là khi mất một khoản đau hơn niềm vui được đúng khoản ấy, khiến ta vội bán món đang lời và ôm mãi món đang lỗ. Lỗ 50% thì phải lời 100% mới về vốn.",
+"title": "Tâm lý sợ thua lỗ: vì sao ta ôm món lỗ, bán món lãi?",
+"desc": "Tâm lý sợ thua lỗ (sợ mất mát, loss aversion) là gì, vì sao lỗ 50% phải lời 100% mới về vốn, và 4 cách đỡ bị cảm giác ấy dắt đi.",
 "faq": [
 [
 "Sợ mất mát (loss aversion) là gì?",
@@ -92235,12 +92366,13 @@
 },
 {
 "slug": "vo-chong-nen-de-tien-chung-hay-rieng",
-"kw": "vợ chồng nên để tiền chung hay riêng",
-"grp": 3,
+"kw": "cách quản lý tiền của vợ chồng",
+"grp": 9,
 "date": "2027-02-25",
 "mo": "2027-02-25",
-"title": "Vợ chồng nên để tiền chung hay riêng? 230 cặp đã thử",
-"desc": "Thí nghiệm 230 cặp mới cưới trong 2 năm: gộp chung hay để riêng thì tình cảm bền hơn? Cách chia ba ngăn khi lương hai người lệch nhau.",
+"tl": "<b>Vợ chồng nên để tiền chung hay riêng?</b> Trong thí nghiệm với 230 cặp mới cưới, nhóm gộp chung giữ tình cảm tốt hơn sau 2 năm. Cách dễ theo: một quỹ chung góp theo tỷ lệ lương, và mỗi người một túi riêng nhỏ.",
+"title": "Cách quản lý tiền của vợ chồng: gộp chung hay để riêng?",
+"desc": "Cách quản lý tiền của vợ chồng: thí nghiệm 230 cặp cho thấy gộp chung hay để riêng bền hơn, và cách chia ba ngăn khi lương hai người lệch nhau.",
 "faq": [
 [
 "Vợ chồng nên để tiền chung hay riêng?",
@@ -92457,9 +92589,10 @@
 {
 "slug": "choi-hui-la-gi-cach-tinh-lai-khi-nao-vo-hui",
 "kw": "chơi hụi là gì",
-"grp": 3,
+"grp": 9,
 "date": "2027-02-26",
 "mo": "2027-02-26",
+"tl": "<b>Chơi hụi là gì?</b> Là một nhóm người góp tiền định kỳ, mỗi kỳ một người được nhận cả phần góp. Có nơi gọi là họ, biêu, phường. Chơi hụi không phạm pháp nếu có giấy, lãi không quá 20%/năm và không lừa đảo.",
 "title": "Chơi hụi là gì? Cách tính lãi và dấu hiệu sắp vỡ hụi",
 "desc": "Chơi hụi (họ, biêu, phường) là gì, người hốt đầu và hốt cuối lời lỗ ra sao, luật quy định thế nào và 4 câu nên hỏi trước khi vào dây.",
 "faq": [
@@ -92474,6 +92607,14 @@
 [
 "Vỡ hụi thì làm gì?",
 "Gom sổ hụi, tin nhắn, biên nhận; yêu cầu chủ hụi ghi rõ nợ; không xong thì khởi kiện, có dấu hiệu lừa đảo thì trình báo công an."
+],
+[
+"Chơi hụi có phạm pháp không?",
+"Không, nếu theo Nghị định 19/2019/NĐ-CP: có thỏa thuận bằng văn bản, lãi không quá 20%/năm, để giúp nhau, không lừa đảo hay cho vay nặng lãi."
+],
+[
+"Hụi khác họ, biêu, phường thế nào?",
+"Là một. Miền Nam hay gọi là hụi, miền Bắc gọi là họ, nơi khác gọi là biêu hoặc phường. Luật gọi chung là họ."
 ]
 ],
 "rel": [
@@ -92712,9 +92853,10 @@
 {
 "slug": "bup-be-barbie-1959-ruth-handler-mattel",
 "kw": "lịch sử búp bê Barbie",
-"grp": 3,
+"grp": 10,
 "date": "2027-02-27",
 "mo": "2027-02-27",
+"tl": "<b>Búp bê Barbie</b> ra mắt ngày 9/3/1959 tại New York, do Ruth Handler của hãng Mattel tạo ra. Một nửa người mua hàng chê, nhưng năm đầu bán 300.000 con với giá 3 đô la.",
 "title": "Lịch sử búp bê Barbie: năm 1959 bị chê vẫn bán 300.000",
 "desc": "Năm 1959 một nửa người mua hàng lắc đầu với Barbie. Chuyện Ruth Handler dạy gì về nghe khách, bán đồ đi kèm và sổ sách đẹp hơn sự thật.",
 "faq": [
@@ -92868,11 +93010,11 @@
 ],
 [
 "p",
-"Giá mà chuyện dừng ở đó. Đầu thập niên 70, hãng gặp khó, và người ta phát hiện báo cáo tài chính đã bị làm cho đẹp hơn sự thật. Năm 1975, vợ chồng bà phải rời chính công ty mình lập ra. Người từng đúng khi cả phòng lắc đầu, lần này sai, mà lần này không ai lắc đầu kịp."
+"Giá mà chuyện dừng ở đó. Đầu thập niên 70, hãng gặp khó, và người ta phát hiện <a href=\"/f0/cach-doc-bao-cao-tai-chinh.html\">báo cáo tài chính</a> đã bị làm cho đẹp hơn sự thật. Năm 1975, vợ chồng bà phải rời chính công ty mình lập ra. Người từng đúng khi cả phòng lắc đầu, lần này sai, mà lần này không ai lắc đầu kịp."
 ],
 [
 "p",
-"Sổ sách đẹp hơn thật thường bắt đầu rất nhỏ. Quý này ghi sớm một ít doanh thu, định bụng quý sau bù. Quý sau lại thiếu, phải ghi sớm nhiều hơn. Người đọc báo cáo có thể nhìn một chỗ: lãi tăng đều mà tiền thật thu về không tăng theo, khoản khách nợ thì phình ra. Thấy vậy thì chậm lại."
+"Sổ sách đẹp hơn thật thường bắt đầu rất nhỏ. Quý này ghi sớm một ít doanh thu, định bụng quý sau bù. Quý sau lại thiếu, phải ghi sớm nhiều hơn. Người đọc báo cáo có thể nhìn một chỗ: lãi tăng đều mà tiền thật thu về không tăng theo, <a href=\"/f0/khoan-phai-thu-khach-hang-la-gi.html\">khoản khách nợ</a> thì phình ra. Thấy vậy thì chậm lại."
 ],
 [
 "table",
@@ -92938,10 +93080,11 @@
 },
 {
 "slug": "ai-phat-minh-ra-mieng-dan-velcro-1941",
-"kw": "ai phát minh ra Velcro",
-"grp": 3,
+"kw": "người phát minh ra Velcro",
+"grp": 10,
 "date": "2027-02-28",
 "mo": "2027-02-28",
+"tl": "<b>Người phát minh ra miếng dán Velcro</b> là kỹ sư Thụy Sĩ George de Mestral. Ông thấy quả gai bám quần năm 1941 và mất khoảng 14 năm mới có bằng sáng chế ở Mỹ.",
 "title": "Ai phát minh ra miếng dán Velcro? 14 năm từ một quả gai",
 "desc": "George de Mestral mất 14 năm biến quả gai dính quần thành miếng dán Velcro. Vì sao bị giới thời trang chê, và bằng sáng chế hết hạn thì sao.",
 "faq": [
@@ -93160,9 +93303,10 @@
 {
 "slug": "ai-lam-ra-tetris-vi-sao-12-nam-khong-co-tien",
 "kw": "ai làm ra Tetris",
-"grp": 3,
+"grp": 10,
 "date": "2027-03-01",
 "mo": "2027-03-01",
+"tl": "<b>Người làm ra Tetris</b> là Alexey Pajitnov, kỹ sư Liên Xô, viết năm 1984 ở Moscow. Ông nhượng quyền cho nhà nước 10 năm nên tới khoảng năm 1996 mới bắt đầu có tiền bản quyền.",
 "title": "Ai làm ra Tetris? 35 triệu bản mà 12 năm chưa có tiền",
 "desc": "Alexey Pajitnov viết Tetris năm 1984 ở Moscow, 12 năm sau mới có tiền bản quyền. Bài học về ai giữ quyền và 4 câu hỏi trước khi ký.",
 "faq": [
@@ -93398,9 +93542,10 @@
 {
 "slug": "con-sot-vang-california-1849-nguoi-ban-xeng-moi-giau",
 "kw": "cơn sốt vàng California",
-"grp": 3,
+"grp": 10,
 "date": "2027-03-02",
 "mo": "2027-03-02",
+"tl": "<b>Cơn sốt vàng California</b> xảy ra vào thế kỷ 19, từ năm 1848 tới khoảng 1855. Phần lớn người đào về tay không, còn người bán xẻng, chảo, quần áo và giữ tiền hộ mới giàu.",
 "title": "Cơn sốt vàng California 1849: vì sao người bán xẻng giàu",
 "desc": "Cái chảo mua 20 xu bán 15 đô la. Cơn sốt vàng 1849 cho thấy ai thật sự có lời trong mỗi cơn sốt, và 4 câu nên hỏi trước khi chạy theo.",
 "faq": [
@@ -93415,6 +93560,10 @@
 [
 "Bán xẻng cho người đào vàng là gì?",
 "Là cách nói về việc kiếm tiền từ thứ mọi người trong cơn sốt đều phải mua, dù họ trúng hay trật."
+],
+[
+"Cơn sốt vàng California xảy ra vào thế kỷ nào?",
+"Thế kỷ 19, bắt đầu khi vàng được tìm thấy tháng 1/1848 ở xưởng cưa Sutter."
 ]
 ],
 "rel": [
@@ -93425,7 +93574,7 @@
 "body": [
 [
 "p",
-"Nếu nghe tin cách nhà mình vài trăm cây số người ta đang nhặt được vàng dưới suối, anh chị sẽ làm gì? Nghỉ việc, mua xẻng, đi liền? Năm 1.848, hàng vạn người đã làm đúng như vậy. Và có một ông thì đứng lại, bán xẻng."
+"Nếu nghe tin cách nhà mình vài trăm cây số người ta đang nhặt được vàng dưới suối, anh chị sẽ làm gì? Nghỉ việc, mua xẻng, đi liền? Năm 1848, hàng vạn người đã làm đúng như vậy. Và có một ông thì đứng lại, bán xẻng."
 ],
 [
 "p",
@@ -93508,7 +93657,7 @@
 ],
 [
 "p",
-"Nhìn những cái tên còn lại tới giờ. Levi Strauss bán vải, năm 1.873 cùng một thợ may làm ra chiếc quần bò có đinh tán. Wells và Fargo chở vàng, giữ tiền, thành ngân hàng. Studebaker đóng xe cút kít, sau thành hãng ô tô. Không ai trong số họ cầm chảo xuống suối."
+"Nhìn những cái tên còn lại tới giờ. Levi Strauss bán vải, năm 1873 cùng một thợ may làm ra chiếc quần bò có đinh tán. Wells và Fargo chở vàng, giữ tiền, thành ngân hàng. Studebaker đóng xe cút kít, sau thành hãng ô tô. Không ai trong số họ cầm chảo xuống suối."
 ],
 [
 "table",
@@ -93620,9 +93769,10 @@
 {
 "slug": "henry-ford-tang-luong-5-do-la-1914",
 "kw": "Henry Ford tăng lương 5 đô la",
-"grp": 3,
+"grp": 10,
 "date": "2027-03-03",
 "mo": "2027-03-03",
+"tl": "<b>Henry Ford tăng lương</b> lên 5 đô la một ngày từ ngày 5/1/1914, hơn gấp đôi mức 2,34 đô la cũ. Lý do chính là giữ thợ: trước đó muốn đủ 100 chỗ làm, mỗi năm phải tuyển khoảng 370 người.",
 "title": "Henry Ford tăng lương gấp đôi năm 1914: vì sao có lời?",
 "desc": "Ngày 5/1/1914 Ford trả 5 đô la một ngày thay vì 2,34. Phép tính chi phí nghỉ việc, phần điều kiện ít ai kể, và bài học cho chủ quán nhỏ.",
 "faq": [
@@ -93862,9 +94012,10 @@
 {
 "slug": "tin-don-het-giay-ve-sinh-1973-tam-ly-hoang-loan",
 "kw": "tâm lý hoảng loạn mua tích trữ",
-"grp": 4,
+"grp": 5,
 "date": "2027-03-04",
 "mo": "2027-03-04",
+"tl": "<b>Tâm lý hoảng loạn mua tích trữ</b> xảy ra khi ai cũng mua thêm cho chắc, làm hàng hết thật. Năm 1973 chỉ một câu đùa trên truyền hình đã làm kệ giấy vệ sinh ở Mỹ trống nhiều ngày.",
 "title": "Tin đồn hết giấy vệ sinh 1973: hoảng loạn từ đâu ra?",
 "desc": "Một câu đùa năm 1973 làm kệ giấy vệ sinh cả nước Mỹ trống. Tin sai thành thật ra sao, giống gì với rút tiền ngân hàng và bán tháo.",
 "faq": [
@@ -94023,7 +94174,7 @@
 ],
 [
 "p",
-"Trữ thì vẫn nên trữ. Nhưng trữ lúc yên. Đồ khô, thuốc quen dùng, đủ hai tuần. Ít tiền mặt cho vài ngày mất điện, máy rút tiền nghỉ. Quỹ dự phòng vài tháng. Người đã có sẵn trong nhà thì hôm nào có tin đồn, họ ngồi uống trà. Cái bình tĩnh ấy mua được, và mua lúc chưa ai mua thì rẻ."
+"Trữ thì vẫn nên trữ. Nhưng trữ lúc yên. Đồ khô, thuốc quen dùng, đủ hai tuần. Ít tiền mặt cho vài ngày mất điện, máy rút tiền nghỉ. <a href=\"/f0/quy-du-phong-truoc-khi-dau-tu.html\">Quỹ dự phòng</a> vài tháng. Người đã có sẵn trong nhà thì hôm nào có tin đồn, họ ngồi uống trà. Cái bình tĩnh ấy mua được, và mua lúc chưa ai mua thì rẻ."
 ],
 [
 "table",
@@ -94091,9 +94242,10 @@
 {
 "slug": "sao-michelin-la-gi-vi-sao-hang-lop-cham-quan-an",
 "kw": "sao Michelin là gì",
-"grp": 3,
+"grp": 10,
 "date": "2027-03-05",
 "mo": "2027-03-05",
+"tl": "<b>Sao Michelin là gì?</b> Là hạng do cẩm nang của hãng lốp Michelin chấm cho nhà hàng, chỉ có ba bậc: 1 sao là rất ngon, 2 sao đáng ghé dù phải đi vòng, 3 sao đáng làm hẳn một chuyến đi. Không có 5 sao Michelin.",
 "title": "Sao Michelin là gì? Vì sao hãng lốp xe đi chấm quán ăn",
 "desc": "Sao Michelin bắt đầu từ cuốn sách phát không năm 1900 để bán lốp. Vì sao cho không thì bị kê chân bàn, bán 7 franc lại được trọng.",
 "faq": [
@@ -94108,6 +94260,14 @@
 [
 "3 sao Michelin nghĩa là gì?",
 "Là quán đáng để làm hẳn một chuyến đi."
+],
+[
+"Sao Michelin có mấy bậc, có 5 sao không?",
+"Chỉ có 1, 2 và 3 sao. Không có 5 sao Michelin; 5 sao là cách xếp hạng khách sạn, thường bị gọi nhầm."
+],
+[
+"Sao Michelin do ai đánh giá?",
+"Do người chấm của MICHELIN Guide. Họ ăn ẩn danh và tự trả tiền, chấm dựa trên món ăn chứ không dựa vào độ sang của quán."
 ]
 ],
 "rel": [

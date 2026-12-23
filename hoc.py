@@ -224,14 +224,14 @@ for f in os.listdir(os.path.join(ROOT, "hoc")):
 
 # ---- Cẩm nang F0 (/f0/): bài viết chuẩn SEO cho người mới, nội dung trong _f0/bai.json ----
 F = _mo(json.load(open(os.path.join(ROOT, "_f0/bai.json"), encoding="utf-8")))
-GN = {1: "Bắt đầu", 2: "Giao dịch", 3: "Phân tích cơ bản", 4: "Phân tích kỹ thuật", 5: "Quản trị rủi ro & tâm lý", 6: "Sản phẩm khác", 7: "Tích sản & quản trị vốn", 8: "Vĩ mô & ngành"}
-GD = {1: "Chứng khoán là gì, mở tài khoản, nạp tiền", 2: "Đọc bảng giá, đặt lệnh, phí và thời gian tiền về", 3: "Đọc báo cáo tài chính, định giá, chọn cổ phiếu", 4: "Xu hướng, đường MA, RSI, dòng tiền", 5: "Cắt lỗ, margin, phân bổ vốn, kiểm soát cảm xúc", 6: "ETF, chứng chỉ quỹ, phái sinh, trái phiếu, IPO", 7: "Tích sản từ A đến Z, rủi ro, quản trị vốn: kiến thức quan trọng nhất", 8: "Giá dầu, lãi suất, tỷ giá, chính sách tác động tới cổ phiếu"}
+GN = {1: "Bắt đầu", 2: "Giao dịch", 3: "Phân tích cơ bản", 4: "Phân tích kỹ thuật", 5: "Quản trị rủi ro & tâm lý", 6: "Sản phẩm khác", 7: "Tích sản & quản trị vốn", 8: "Vĩ mô & ngành", 9: "Tài chính cá nhân", 10: "Chuyện làm ăn"}
+GD = {1: "Chứng khoán là gì, mở tài khoản, nạp tiền", 2: "Đọc bảng giá, đặt lệnh, phí và thời gian tiền về", 3: "Đọc báo cáo tài chính, định giá, chọn cổ phiếu", 4: "Xu hướng, đường MA, RSI, dòng tiền", 5: "Cắt lỗ, margin, phân bổ vốn, kiểm soát cảm xúc", 6: "ETF, chứng chỉ quỹ, phái sinh, trái phiếu, IPO", 7: "Tích sản từ A đến Z, rủi ro, quản trị vốn: kiến thức quan trọng nhất", 8: "Giá dầu, lãi suất, tỷ giá, chính sách tác động tới cổ phiếu", 9: "Chia lương, trả nợ, mua nhà, mua xe, chơi hụi, dạy con về tiền", 10: "Chuyện thật của các công ty nổi tiếng và bài học cho người đọc doanh nghiệp"}
 F = sorted(F, key=lambda x: x.get("grp", 1))
 FM = {x["slug"]: x for x in F}
 FV = [x for x in F if not x.get("canon")]  # bài đã gộp (canon) không hiện ở hub/mục lục/bài trước-sau
 # Trang trụ cột (hub) cho từng cụm từ khóa + từ điển thuật ngữ (NV2 2/11)
-HUB = {1: "bat-dau-chung-khoan", 2: "giao-dich-chung-khoan", 3: "phan-tich-co-ban", 4: "phan-tich-ky-thuat", 5: "quan-tri-rui-ro-va-tam-ly", 6: "san-pham-chung-khoan", 7: "tich-san-co-phieu", 8: "vi-mo-va-nganh"}
-HT = {1: "Chứng khoán cho người mới bắt đầu: kiến thức nền tảng", 2: "Giao dịch chứng khoán: đặt lệnh, bảng giá, phí, T+2", 3: "Phân tích cơ bản cổ phiếu: đọc BCTC, P/E, P/B, ROE", 4: "Phân tích kỹ thuật cho người mới: nến, MA, RSI, MACD", 5: "Quản trị rủi ro và tâm lý đầu tư chứng khoán", 6: "Sản phẩm chứng khoán: ETF, quỹ, phái sinh, trái phiếu", 7: "Tích sản cổ phiếu: đầu tư dài hạn từ A đến Z", 8: "Vĩ mô và ngành: lãi suất, tỷ giá, giá dầu, cổ phiếu"}
+HUB = {1: "bat-dau-chung-khoan", 2: "giao-dich-chung-khoan", 3: "phan-tich-co-ban", 4: "phan-tich-ky-thuat", 5: "quan-tri-rui-ro-va-tam-ly", 6: "san-pham-chung-khoan", 7: "tich-san-co-phieu", 8: "vi-mo-va-nganh", 9: "tai-chinh-ca-nhan", 10: "chuyen-lam-an"}
+HT = {1: "Chứng khoán cho người mới bắt đầu: kiến thức nền tảng", 2: "Giao dịch chứng khoán: đặt lệnh, bảng giá, phí, T+2", 3: "Phân tích cơ bản cổ phiếu: đọc BCTC, P/E, P/B, ROE", 4: "Phân tích kỹ thuật cho người mới: nến, MA, RSI, MACD", 5: "Quản trị rủi ro và tâm lý đầu tư chứng khoán", 6: "Sản phẩm chứng khoán: ETF, quỹ, phái sinh, trái phiếu", 7: "Tích sản cổ phiếu: đầu tư dài hạn từ A đến Z", 8: "Vĩ mô và ngành: lãi suất, tỷ giá, giá dầu, cổ phiếu", 9: "Tài chính cá nhân: chia lương, trả nợ, mua nhà, mua xe", 10: "Câu chuyện kinh doanh: vì sao thành, vì sao phá sản"}
 HI = {1: "Bắt đầu từ con số 0: chứng khoán là gì, cổ phiếu là gì, mở tài khoản và nạp tiền thế nào, nên đầu tư bao nhiêu và cách tránh lừa đảo. Đây là nhóm bài nên đọc đầu tiên trước khi đặt lệnh đầu tiên.",
       2: "Mọi thứ cần biết khi bắt đầu mua bán: giờ giao dịch, các loại lệnh, đọc bảng giá, biên độ trần sàn, phí và thuế, thời gian tiền và cổ phiếu về tài khoản, khối ngoại, tự doanh.",
       3: "Phân tích cơ bản giúp hiểu doanh nghiệp bạn sở hữu: đọc ba báo cáo tài chính, các chỉ số định giá P/E, P/B, PEG, EV/EBITDA, chỉ số hiệu quả ROE, ROA và các chỉ số riêng của ngân hàng như NIM, CASA, nợ xấu.",
@@ -239,7 +239,10 @@ HI = {1: "Bắt đầu từ con số 0: chứng khoán là gì, cổ phiếu là
       5: "Giữ được vốn quan trọng hơn kiếm lãi nhanh: cắt lỗ, margin và call margin, phân bổ vốn, kỷ luật, các bẫy tâm lý như FOMO, bắt đáy, và những cờ đỏ cần tránh.",
       6: "Ngoài cổ phiếu còn nhiều sản phẩm khác: quỹ ETF, quỹ mở, chứng chỉ quỹ, chứng quyền, hợp đồng tương lai VN30, trái phiếu, IPO. Mỗi loại có rủi ro và cách dùng khác nhau.",
       7: "Tích sản là con đường bền vững cho người đi làm: mua đều cổ phiếu tốt, tái đầu tư cổ tức, để lãi kép làm việc. Chuyên đề có nhiều bài về tích sản cổ phiếu ngân hàng.",
-      8: "Giá cổ phiếu chịu tác động của lãi suất, tỷ giá, lạm phát, giá dầu, giá thép và chính sách. Nhóm bài này giải thích từng mối liên hệ bằng số liệu thật."}
+      8: "Giá cổ phiếu chịu tác động của lãi suất, tỷ giá, lạm phát, giá dầu, giá thép và chính sách. Nhóm bài này giải thích từng mối liên hệ bằng số liệu thật.",
+      9: "Quản lý tiền trong nhà bằng phép tính dễ hiểu: chia lương 50/30/20, trả nợ nào trước, nên thuê hay mua nhà, chi phí nuôi ô tô, chơi hụi, tiền vợ chồng, dạy con về tiền. Mỗi bài có ví dụ bằng số tiền Việt và câu hỏi tự kiểm.",
+      10: "Vì sao Blockbuster, Toys R Us, WeWork phá sản, còn Lego, Costco, IKEA sống khỏe? Mỗi câu chuyện kinh doanh có nguồn để kiểm lại, con số cụ thể và 4 câu hỏi dùng được ngay khi đọc một doanh nghiệp."}
+BC = lambda g: "Bước %d" % g if g <= 8 else "Đọc thêm"  # nhóm 9–10 không nằm trong lộ trình chứng khoán
 HP = lambda g: "/f0/chu-de-%s.html" % HUB[g]
 FP = lambda x: ("/%s.html" if x.get("root") else "/f0/%s.html") % x["slug"]
 os.makedirs(os.path.join(ROOT, "f0"), exist_ok=True)
@@ -276,18 +279,18 @@ for x in F:
             {"@type": "ListItem", "position": 3, "name": GN[x.get("grp", 1)], "item": B + HP(x.get("grp", 1))},
             {"@type": "ListItem", "position": 4, "name": x["title"], "item": url}]},
         {"@type": "Article", "headline": x["title"][:110], "description": x["desc"], "image": [B + "/img/og.png"], "datePublished": x.get("date", FDATE) + "T17:00:00+07:00", "dateModified": x.get("mod", x.get("date", FDATE)) + "T17:00:00+07:00",
-         "inLanguage": "vi", "mainEntityOfPage": url, "keywords": x["kw"] + ", chứng khoán cho người mới, F0",
+         "inLanguage": "vi", "mainEntityOfPage": url, "keywords": x["kw"] + (", chứng khoán cho người mới, F0" if x.get("grp", 1) <= 8 else ", " + GN[x["grp"]].lower()),
          "author": {"@type": "Person", "name": "Huy Nguyễn", "url": B + "/tac-gia-huy-nguyen.html"},
          "publisher": {"@type": "Organization", "name": "Chứng Khoán Huy Nguyễn", "logo": {"@type": "ImageObject", "url": B + "/img/icon-512.png"}}},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in x["faq"]]}]
          + [{"@type": "VideoObject", "name": v[1][:100], "description": x["desc"], "thumbnailUrl": "https://i.ytimg.com/vi/%s/hqdefault.jpg" % v[0], "uploadDate": v[2] + "T12:00:00+07:00", "contentUrl": "https://www.youtube.com/watch?v=" + v[0], "embedUrl": "https://www.youtube.com/embed/" + v[0], **_iso(v[0])} for v in YTM.get(x["slug"], [])[:2]]}
     p = [head(x["title"] + " | Chứng Khoán Huy Nguyễn", x["desc"], (B + "/f0/%s.html" % x["canon"]) if x.get("canon") else url, B + "/img/og.png", ld), "<main><article>",
          '<div class="bc"><a href="/">Trang chủ</a> › <a href="/f0/">Cẩm nang F0</a> › <a href="%s">%s</a></div>' % (HP(x.get("grp", 1)), GN[x.get("grp", 1)]),
-         f'<h1>{e(x["title"])}</h1><div class="meta">Cẩm nang chứng khoán cho người mới · <a href="/tac-gia-huy-nguyen.html">Huy Nguyễn</a></div>',
-         f'<div class="sum"><b>Tóm tắt:</b> {e(x["desc"])}</div>' + (f'<div class="sum">📌 <b>Bài đầy đủ hơn cùng chủ đề:</b> <a href="/f0/{x["canon"]}.html">{e(_F0T.get(x["canon"], x["canon"]))}</a></div>' if x.get("canon") else ""),
+         f'<h1>{e(x["title"])}</h1><div class="meta">{"Cẩm nang chứng khoán cho người mới" if x.get("grp",1)<=8 else "Tiền bạc dễ hiểu, có nguồn kiểm lại"} · <a href="/tac-gia-huy-nguyen.html">Huy Nguyễn</a></div>',
+         (f'<div class="sum">{x["tl"]}</div>' if x.get("tl") else f'<div class="sum"><b>Tóm tắt:</b> {e(x["desc"])}</div>') + (f'<div class="sum">📌 <b>Bài đầy đủ hơn cùng chủ đề:</b> <a href="/f0/{x["canon"]}.html">{e(_F0T.get(x["canon"], x["canon"]))}</a></div>' if x.get("canon") else ""),
          '<div style="margin:20px 0;padding:14px 16px;border-radius:12px;background:#0068ff12;border:1px solid #0068ff55"><b>💬 Học cùng cộng đồng: hỏi đáp miễn phí cho người mới, nhận bảng tổng hợp BCTC và nhận định thị trường mỗi ngày</b><br><a href="https://zalo.me/g/jbnbiq994" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;background:#0068ff;color:#fff;padding:9px 16px;border-radius:999px;font-weight:700;text-decoration:none">Tham gia nhóm Zalo cộng đồng (miễn phí)</a></div>']
     g = x.get("grp", 1); gi = [y for y in F if y.get("grp", 1) == g and (not y.get("canon") or y is x)]; k = gi.index(x)
-    p.insert(3, f'<div class="step"><a href="{HP(g)}" style="color:inherit;text-decoration:none">Bước {g}: {GN[g]}</a> · Bài {k + 1}/{len(gi)}</div>')
+    p.insert(3, f'<div class="step"><a href="{HP(g)}" style="color:inherit;text-decoration:none">{BC(g)}: {GN[g]}</a> · Bài {k + 1}/{len(gi)}</div>')
     hs = [b[1] for b in x["body"] + x.get("add", []) if b[0] == "h2"]
     if len(hs) >= 3:
         p.append('<nav class="toc"><b>Nội dung bài</b><ol>' + "".join(f'<li><a href="#m{i}">{e(h)}</a></li>' for i, h in enumerate(hs)) + '</ol></nav>')
@@ -306,7 +309,7 @@ for x in F:
     FX = [y for y in F if not y.get("canon") or y is x]; i = FX.index(x); pv = FX[i - 1] if i else None; nx = FX[i + 1] if i + 1 < len(FX) else None
     p.append(ytblk(YTM.get(x["slug"], [])))
     _g = x.get("grp", 1)
-    _t = ("Đọc tới đây là anh chị đã nắm phần nền. Cách học nhanh nhất là thực hành với một khoản nhỏ, có người soát giúp lệnh đầu tiên. " if _g <= 2 else "Kiến thức trong bài dùng tốt nhất khi áp vào chính danh mục của mình. ")
+    _t = ("Đọc tới đây là anh chị đã nắm phần nền. Cách học nhanh nhất là thực hành với một khoản nhỏ, có người soát giúp lệnh đầu tiên. " if _g <= 2 else "Kiến thức trong bài dùng tốt nhất khi áp vào chính danh mục của mình. " if _g <= 8 else "Muốn đem mấy câu hỏi trong bài ra soi một công ty thật trên sàn? ")
     if x["slug"] != "mo-tai-khoan-chung-khoan":
         p.append(f'<div style="margin:22px 0;padding:14px 16px;border-left:4px solid #6b21a8;background:#6b21a80a;border-radius:8px">{_t}Anh chị mở tài khoản cùng Huy Nguyễn sẽ được hướng dẫn 1:1 qua Zalo và nhận bản nhận định thị trường mỗi ngày. <a href="/mo-tai-khoan-chung-khoan.html#chon">Xem cách mở tài khoản</a></div>')
     # Phễu khách (chi_dao pheu_khach_2411, NV2 24/11): mồi Cẩm nang F0 chỉ gửi qua Zalo
@@ -318,7 +321,7 @@ for x in F:
     p.append("</article></main>" + FOOT)
     fn = FP(x)[1:]; fkeep.add(fn)
     open(os.path.join(ROOT, fn), "w", encoding="utf-8").write(_wp("\n".join(p)))
-HNAV = '<nav class="toc"><b>Chủ đề</b><ol>' + "".join(f'<li><a href="{HP(g)}">{GN[g]}</a></li>' for g in GN) + '<li><a href="/f0/tu-dien-thuat-ngu-chung-khoan.html">Từ điển thuật ngữ A–Z</a></li><li><a href="/chu-de/">Chủ đề: vàng, lãi suất, nhà đất, tin nóng</a></li></ol></nav>'
+HNAV = '<nav class="toc"><b>Chủ đề</b><ol>' + "".join(f'<li><a href="{HP(g)}">{GN[g]}</a></li>' for g in GN if any(x.get("grp", 1) == g for x in FV)) + '<li><a href="/f0/tu-dien-thuat-ngu-chung-khoan.html">Từ điển thuật ngữ A–Z</a></li><li><a href="/chu-de/">Chủ đề: vàng, lãi suất, nhà đất, tin nóng</a></li></ol></nav>'
 for g in GN:
     L = [x for x in FV if x.get("grp", 1) == g]
     if not L: continue
@@ -332,7 +335,7 @@ for g in GN:
          "hasPart": [{"@type": "Article", "headline": x["title"][:110], "url": B + FP(x)} for x in L]}]}
     p = [head(HT[g][:65], (HI[g][:152] + "…") if len(HI[g]) > 155 else HI[g], url, B + "/img/og.png", ld), "<main>",
          f'<div class="bc"><a href="/">Trang chủ</a> › <a href="/f0/">Cẩm nang F0</a> › {GN[g]}</div><h1>{e(HT[g])}</h1>',
-         f'<p>{e(HI[g])}</p><p class="meta">{len(L)} bài · Bước {g} trong lộ trình cẩm nang chứng khoán cho người mới.</p>',
+         f'<p>{e(HI[g])}</p><p class="meta">{len(L)} bài · {BC(g)} trong cẩm nang cho người mới.</p>',
          '<ol class="f0l">' + "".join(f'<li><a href="{FP(x)}"><b>{e(x["title"])}</b></a><br><small>{e(x["desc"])}</small></li>' for x in L) + '</ol>',
          HNAV, '<div class="cta"><a class="btn b1" href="/f0/">Xem toàn bộ lộ trình</a><a class="btn b2" href="https://zalo.me/0365188286" rel="noopener">Tư vấn 1:1 qua Zalo</a></div></main>' + FOOT]
     fn = HP(g)[1:]; fkeep.add(fn)
@@ -366,9 +369,9 @@ p = [head("Chứng khoán cho người mới bắt đầu: cẩm nang F0 từ A 
      # QL1 11/11: điện thoại chỉ hiện 6 bài đầu mỗi bước (chỉ tiêu đề) + nút xem đủ, trang từ ~57.000px còn vài màn hình
      '<style>.gp-all{display:none}@media (max-width:600px){.gp .f0l li:nth-child(n+7){display:none}.gp .f0l small{display:none}.gp .f0l li{padding:6px 0}.gp-all{display:block;margin:4px 0 8px;padding:12px 16px;min-height:44px;border:1px solid #d9cdee;border-radius:12px;font-weight:700;text-decoration:none;text-align:center}}</style>',
      '<div class="bc"><a href="/">Trang chủ</a> › Cẩm nang F0</div><h1>Chứng khoán cho người mới bắt đầu: cẩm nang F0</h1>',
-     f'<p class="meta">{len(F)} bài, chia {len(GN)} bước. Học lần lượt từ Bước 1, mỗi bài có ví dụ dễ hiểu và nút sang bài tiếp theo.</p>' +
-     '<nav class="toc"><b>Lộ trình</b><ol>' + "".join(f'<li><a href="#b{g}">Bước {g}: {GN[g]}</a> <small>({sum(1 for x in FV if x.get("grp", 1) == g)} bài)</small></li>' for g in GN if any(x.get("grp", 1) == g for x in FV)) + '</ol></nav>' +
-     HNAV + "".join(f'<section class="gp" id="b{g}"><h2><a href="{HP(g)}" style="color:inherit;text-decoration:none">Bước {g}: {GN[g]}</a></h2><p>{GD[g]}</p><ol class="f0l">' + "".join(f'<li><a href="{FP(x)}"><b>{e(x["title"])}</b></a><br><small>{e(x["desc"])}</small></li>' for x in FV if x.get("grp", 1) == g) + f'</ol><a class="gp-all" href="{HP(g)}">Xem đủ {sum(1 for x in FV if x.get("grp", 1) == g)} bài Bước {g} →</a></section>' for g in GN if any(x.get("grp", 1) == g for x in FV)),
+     f'<p class="meta">{len(F)} bài, chia 8 bước và 2 mục đọc thêm. Học lần lượt từ Bước 1, mỗi bài có ví dụ dễ hiểu và nút sang bài tiếp theo.</p>' +
+     '<nav class="toc"><b>Lộ trình</b><ol>' + "".join(f'<li><a href="#b{g}">{BC(g)}: {GN[g]}</a> <small>({sum(1 for x in FV if x.get("grp", 1) == g)} bài)</small></li>' for g in GN if any(x.get("grp", 1) == g for x in FV)) + '</ol></nav>' +
+     HNAV + "".join(f'<section class="gp" id="b{g}"><h2><a href="{HP(g)}" style="color:inherit;text-decoration:none">{BC(g)}: {GN[g]}</a></h2><p>{GD[g]}</p><ol class="f0l">' + "".join(f'<li><a href="{FP(x)}"><b>{e(x["title"])}</b></a><br><small>{e(x["desc"])}</small></li>' for x in FV if x.get("grp", 1) == g) + f'</ol><a class="gp-all" href="{HP(g)}">Xem đủ {sum(1 for x in FV if x.get("grp", 1) == g)} bài {GN[g]} →</a></section>' for g in GN if any(x.get("grp", 1) == g for x in FV)),
      f'<div class="cta"><a class="btn b1" href="/hoc/">Thư viện bài học có video</a><a class="btn b2" href="{YT}?sub_confirmation=1" rel="noopener">Kênh YouTube</a></div></main>' + FOOT]
 open(os.path.join(ROOT, "f0/index.html"), "w", encoding="utf-8").write(_wp("\n".join(p)))
 for f in os.listdir(os.path.join(ROOT, "f0")):
@@ -414,7 +417,7 @@ for f in os.listdir(os.path.join(ROOT, "chu-de")):
 today = now.strftime("%Y-%m-%d")
 U = [(B + "/", today, "daily", "1.0"), (B + "/hoc/", today, "daily", "0.9"), (B + "/bao-cao-2026.html", today, "weekly", "0.7")]
 U += [(f"{B}/hoc/{v['slug']}.html", v["d"], "monthly", "0.8") for v in R if v["slug"] not in GOP]
-U += [(B + "/f0/", today, "weekly", "0.9"), (B + "/f0/tu-dien-thuat-ngu-chung-khoan.html", today, "weekly", "0.9")] + [(B + HP(g), today, "weekly", "0.9") for g in GN] + [(B + "/chu-de/", today, "weekly", "0.9")] + [(u, today, "daily", "0.9") for u, _, _, _ in CDU] + [(B + FP(x), x.get("mod") or x.get("date") or FDATE, "monthly", "0.9" if x.get("root") else "0.8") for x in F if not x.get("canon")]
+U += [(B + "/f0/", today, "weekly", "0.9"), (B + "/f0/tu-dien-thuat-ngu-chung-khoan.html", today, "weekly", "0.9")] + [(B + HP(g), today, "weekly", "0.9") for g in GN if any(x.get("grp", 1) == g for x in FV)] + [(B + "/chu-de/", today, "weekly", "0.9")] + [(u, today, "daily", "0.9") for u, _, _, _ in CDU] + [(B + FP(x), x.get("mod") or x.get("date") or FDATE, "monthly", "0.9" if x.get("root") else "0.8") for x in F if not x.get("canon")]
 open(os.path.join(ROOT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join(f"<url><loc>{u}</loc><lastmod>{min(d, today)}</lastmod><changefreq>{c}</changefreq><priority>{pr}</priority></url>\n" for u, d, c, pr in U) + "</urlset>\n")
 print("hoc:", len(R), "bai")

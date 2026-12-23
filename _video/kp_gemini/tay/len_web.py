@@ -3,6 +3,7 @@
 import sys,json,re,datetime as dt
 R='/home/claude/full/r'; sys.path.insert(0,R+'/_video'); import so_chu
 from bai_web import BAI
+import seo_bai as SB
 KHOI={}
 for n in range(1,40):
     try: t=open(f'/home/claude/kp/tay/b{n}.txt',encoding='utf-8').read()
@@ -15,14 +16,34 @@ def thuong(s):
         s=s[:1]+s[1:].lower()
         for r in RIENG: s=re.sub(r'(?i)(?<!\w)'+r+r'(?!\w)',r,s)
     return re.sub(r'\bnăm 1(\d{3})',r'năm 1\1',s)
-def so(s): return so_chu.doi(s).strip()
+def so(s):
+    s=so_chu.doi(s).strip()
+    # năm viết kiểu 1.720 → 1720 (chỉ khi đứng sau chữ năm/thế kỷ/tháng, hoặc 'từ/tới … ' liền sau một năm)
+    s=re.sub(r'(?i)\b(năm|tháng \d+ năm|mùa \w+ năm|đầu năm|cuối năm) ([12])\.(\d{3})(?![\d.])',r'\1 \2\3',s)
+    s=re.sub(r'(?i)\b(giai đoạn|tài khóa) ([12])\.(\d{3})(?: tới ([12])\.(\d{3}))?',lambda m:m[1]+' '+m[2]+m[3]+(' tới '+m[4]+m[5] if m[4] else ''),s)
+    return s
 def doan(s):
     out=[];c=''
     for q in re.split(r'(?<=[.?!])\s+',s):
         if len(c)+len(q)>300 and c: out.append(c); c=q
         else: c=(c+' '+q).strip()
     return out+[c] if c else out
+LK=[('hàng tồn kho','hang-ton-kho-la-gi'),('hàng tồn','hang-ton-kho-la-gi'),('khoản khách nợ','khoan-phai-thu-khach-hang-la-gi'),('nợ phải thu','khoan-phai-thu-khach-hang-la-gi'),('quỹ dự phòng','quy-du-phong-truoc-khi-dau-tu'),('lạm phát','lam-phat-va-chung-khoan'),('lãi kép','lai-kep-trong-dau-tu'),('bong bóng','bong-bong-tai-san-la-gi'),('báo cáo tài chính','cach-doc-bao-cao-tai-chinh'),('mất giá','khau-hao-la-gi'),('nợ xấu','no-xau-ngan-hang-la-gi'),('bảo hiểm tiền gửi','trai-phieu-ngan-hang-co-duoc-bao-hiem-tien-gui'),('trái phiếu','trai-phieu-la-gi'),('cổ tức','co-tuc-la-gi'),('hủy niêm yết','co-phieu-bi-huy-niem-yet-la-gi'),('lợi thế','loi-the-canh-tranh-moat'),('đám đông','hieu-ung-bay-dan-la-gi'),('thanh khoản','thanh-khoan-co-phieu-la-gi')]
+CHI={'mất giá':{'nuoi-o-to'},'lợi thế':{'lua-552','velcro-1941','container-1956','swatch-1983','costco-hot-dog','aldi-1946'}}
+def noi(B,b):
+    # tối đa 4 liên kết trong bài, mỗi trang đích 1 lần, chỉ trong đoạn văn
+    n=0; da={b['slug']}|set(b['rel'])
+    for cum,sl in LK:
+        if n>=4: break
+        if sl in da or (cum in CHI and b['nguon'] not in CHI[cum]): continue
+        for x in B:
+            if x[0]=='p' and '<a ' not in x[1]:
+                m=re.search(r'(?i)(?<!\w)'+cum+r'(?!\w)',x[1])
+                if m: x[1]=x[1][:m.start()]+f'<a href="/f0/{sl}.html">{m.group()}</a>'+x[1][m.end():]; da.add(sl); n+=1; break
+    return n
 def bai(b):
+    b=dict(b,**SB.SUA.get(b['nguon'],{})); b['grp']=SB.nhom(b['nguon']); co=[q for q,_ in b['faq']]
+    b['faq']=[list(x) for x in b['faq']]+[list(x) for x in SB.HOI.get(b['nguon'],[]) if x[0] not in co]
     B=[]; lien=0
     def p(s):
         for x in doan(so(s)): B.append(["p",x])
@@ -44,7 +65,7 @@ def bai(b):
     B.append(["html",'<div class="thu">'+''.join(f'<details><summary>{i+1}. {q}</summary><p>{a}</p></details>' for i,(q,a) in enumerate(b['thu']))+'</div>'])
     B.append(["html",'<div class="src"><b>Nguồn, bấm để tự kiểm:</b> '+' · '.join(f'<a href="{u}" target="_blank" rel="noopener nofollow">{n}</a>' for n,u in b['link'])+'. Phép tính có chữ "ví dụ" là em tự tính để dễ hình dung.</div>'])
     # không quá 3 đoạn liền: đoạn thứ 4 tách bằng câu in đậm ngắn đầu đoạn
-    them={'mo':b['mo']} if b.get('mo') else {}
+    noi(B,b); them={'mo':b['mo']} if b.get('mo') else {}; them['tl']=SB.TL[b['nguon']]
     return dict(slug=b['slug'],kw=b['kw'],grp=b['grp'],date=b.get('mo') or b.get('date','2026-12-23'),**them,title=b['title'],desc=b['desc'],faq=b['faq'],rel=b['rel'],body=B)
 if __name__=='__main__':
     p=R+'/_f0/bai.json'; a=json.load(open(p,encoding='utf-8')); S={x['slug'] for x in a}
