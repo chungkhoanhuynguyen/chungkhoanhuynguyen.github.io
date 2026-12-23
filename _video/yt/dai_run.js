@@ -4,10 +4,10 @@
 window.__D=async(ten_kenh,lich,nhanh='dai-tam')=>{const S=ms=>new Promise(r=>setTimeout(r,ms));const L=m=>__st.push(m);window.__st=[];
 const G=async(u,j)=>{for(let t=0;t<9;t++){try{const r=await fetch(u+'?v='+Date.now(),{cache:'no-store'});if(r.ok)return j?await r.json():await r.blob();}catch(e){}await S(7000);}throw Error('fetch '+u.slice(-20));};
 const B='https://raw.githubusercontent.com/chungkhoanhuynguyen/chungkhoanhuynguyen.github.io/';
-const T=B+nhanh+'/',DS=await G(T+'ds.json',1);const P=lich.map(x=>{const m=DS[x.key];if(!m)throw Error('khong co '+x.key);return {...x,ten_kenh,title:m.t,mo_ta:m.d,tag:m.g||[],n:m.n,size:m.size};});
+const DSS={};for(const x of lich){const nh=x.nh||nhanh;if(!DSS[nh])DSS[nh]=await G(B+nh+'/ds.json',1);}const P=lich.map(x=>{const T=B+(x.nh||nhanh)+'/',m=DSS[x.nh||nhanh][x.key];if(!m)throw Error('khong co '+x.key);return {...x,T,ten_kenh,title:m.t,mo_ta:m.d,tag:m.g||[],n:m.n,size:m.size};});
 const ten=(document.querySelector('#entity-name')||{}).innerText.trim();if(!P.length){L('DONE khong con dong');return;}if(ten!==P[0].ten_kenh){L('ERR KENH '+ten);return;}
 const btn=re=>[...document.querySelectorAll('ytcp-button,button')].find(x=>x.offsetParent&&re.test(x.innerText.trim()));
-for(const p of P){try{const ks=[];for(let k=0;k<p.n;k++)ks.push(await G(T+p.key+'_p'+String(k).padStart(2,'0')));const vb=new Blob(ks,{type:'video/mp4'});if(vb.size!==p.size)throw Error('thieu khuc '+vb.size+'/'+p.size);const bia=await G(T+p.key+'_bia.png');L('tai xong '+p.key);
+for(const p of P){try{const ks=[];for(let k=0;k<p.n;k++)ks.push(await G(p.T+p.key+'_p'+String(k).padStart(2,'0')));const vb=new Blob(ks,{type:'video/mp4'});if(vb.size!==p.size)throw Error('thieu khuc '+vb.size+'/'+p.size);const bia=await G(p.T+p.key+'_bia.png');L('tai xong '+p.key);
 for(let k=0;k<3;k++){const c=btn(/^(Đóng|Đã hiểu)$/);if(!c)break;c.click();await S(1500);}
 btn(/^Tạo$/).click();await S(1500);[...document.querySelectorAll('tp-yt-paper-item')].find(x=>/Tải video lên/.test(x.innerText)).click();await S(2500);
 const D=document.querySelector('ytcp-uploads-dialog'),q=s=>D.querySelector(s);const lim=()=>/giới hạn tải video lên|giới hạn tải lên/i.test(D.innerText);const dt=new DataTransfer();dt.items.add(new File([vb],p.key+'.mp4',{type:'video/mp4'}));const inp=q('input[type=file]');inp.files=dt.files;inp.dispatchEvent(new Event('change',{bubbles:true}));
