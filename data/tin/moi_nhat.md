@@ -24,6 +24,9 @@
 - **[5] Iran tuyên bố phóng tên lửa nhằm vào trận địa Patriot Mỹ** – VnExpress Thế giới · Tue, 22 Dec 2026
   Vệ binh Hồi giáo Iran thông báo tập kích trận địa Patriot của Mỹ tại Kuwait, nhằm đáp trả những vụ đối phương "vi phạm không phận".
   https://vnexpress.net/iran-tuyen-bo-phong-ten-lua-nham-vao-tran-dia-patriot-my-5158728.html
+- **[5] Xuất khẩu sầu riêng lập kỷ lục nhưng chủ yếu xuất sang Trung Quốc** – VnExpress Kinh doanh · Thu, 24 Dec 2026
+  Xuất khẩu sầu riêng đạt 4,3 tỷ USD sau 11 tháng, vượt kỷ lục cả năm ngoái, nhưng gần 96% kim ngạch đến từ Trung Quốc.
+  https://vnexpress.net/xuat-khau-sau-rieng-lap-ky-luc-nhung-chu-yeu-xuat-sang-trung-quoc-5159589.html
 - **[5] Ông Trump để ngỏ khả năng ký dự luật siết xuất khẩu chip AI** – VnExpress Kinh doanh · Wed, 23 Dec 2026
   Tổng thống Donald Trump đang cân nhắc ký dự luật siết xuất khẩu chip AI, nhưng cho rằng Mỹ chỉ nên cấm bán các dòng tiên tiến nhất cho Trung Quốc.
   https://vnexpress.net/ong-trump-de-ngo-kha-nang-ky-du-luat-siet-xuat-khau-chip-ai-5159443.html
@@ -69,9 +72,6 @@
 - **[4] Trung Quốc khai trừ khỏi Đảng cựu Thị trưởng Trùng Khánh** – Tuổi Trẻ Thế giới · 12/23/2026 11:28
   Trung Quốc cho biết cựu Thị trưởng Trùng Khánh Hồ Hoành Hoa (Hu Henghua) đã lạm dụng chức quyền, đưa ra những quyết định trái quy định, gây tổn thất đặc biệt nghiêm trọng đến lợi ích của Đảng, Nhà nước và Nhân dân Trung 
   https://tuoitre.vn/trung-quoc-khai-tru-khoi-dang-cuu-thi-truong-trung-khanh-100261223220545467.htm
-- **[4] Mỹ-Trung Quốc gia hạn đình chiến thương mại** – Thanh Niên Thế giới · Thu, 24 Dec 26 1
-  Chính quyền Tổng thống Mỹ Donald Trump ngày 23.12 thông báo Mỹ và Trung Quốc đã nhất trí gia hạn đình chiến thương mại song phương thêm 6 tháng, theo Reuters.
-  https://thanhnien.vn/my-trung-quoc-gia-han-dinh-chien-thuong-mai-185261224141233193.htm
-- **[4] Trung Quốc công bố kết quả điều tra, khai trừ đảng cựu Thị trưởng Trùng Khánh** – Thanh Niên Thế giới · Thu, 24 Dec 26 1
-  Cựu Thị trưởng thành phố Trùng Khánh Hồ Hoành Hoa đã bị khai trừ khỏi đảng Cộng sản Trung Quốc (CPC), theo Tân Hoa xã dẫn tuyên bố ngày 23.12 từ cơ quan chống tham nhũng hàng đầu của nước này.
-  https://thanhnien.vn/trung-quoc-cong-bo-ket-qua-dieu-tra-khai-tru-dang-cuu-thi-truong-trung-khanh-185261224114010294.htm
+- **[4] Điều gì xảy ra khi trẻ em hỏi AI về tình dục?** – Thanh Niên Thế giới · Thu, 24 Dec 26 1
+  Tổ chức vận động chính sách và giáo dục cộng đồng (CFPC, trụ sở Utah, Mỹ) đã phối hợp với Quỹ Seismic (Mỹ) thực hiện chiến dịch cảnh báo về tác động của AI đối với trẻ em, trong đó có giáo dục giới tính.
+  https://thanhnien.vn/dieu-gi-xay-ra-khi-tre-em-hoi-ai-ve-tinh-duc-185261224112204565.htm
