@@ -1,7 +1,7 @@
-# Lịch đăng kênh chính 2026-12-23
+# Lịch đăng kênh chính 2026-12-24
 ĐỦ: 5 video dài mới (cần 5)
-- Thuế Hộ Kinh Doanh: 100 Triệu Lên 1 Tỷ, Tiệm Tạp Hoá Nộp Gì?
-- Vé Tết 2027: Khứ Hồi Vinh 14 Triệu, Lương Tối Thiểu 5,7 Tr?
-- Căn hộ TP.HCM gần 70 triệu/m2, cả vùng chỉ bán được 6%?
-- Giảm Trừ 4,4 Lên 6,2 Triệu: Mẹ Già Đã Đăng Ký Trước 31/12?
-- Giá Thịt Heo Tết: Heo Hơi 53.000, Nhà 4 Người Tốn Bao Nhiêu?
+- Vay Tiêu Dùng Tết: Luật Trần 20%, Vay Tiền Mặt Tới 55%?
+- Giá Sầu Riêng Ri6 Tây Nguyên 115.000 Còn 35.000: Lỗ Hay Lãi?
+- Chung Cư Hà Nội 86 Triệu/m2: Mấy Năm Thu Nhập So Bangkok?
+- Gạo Xuất Khẩu 627 Đô Còn 486: Ruộng Lúa Lãi Còn Bao Nhiêu?
+- Lãi Vay Mua Nhà Hết Ưu Đãi 7%: Vay 2 Tỷ Trả Thêm Bao Nhiêu?

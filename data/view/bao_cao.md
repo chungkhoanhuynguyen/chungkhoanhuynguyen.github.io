@@ -1,27 +1,27 @@
-# Đo view 2026-12-23 (yt-dlp, miễn phí)
+# Đo view 2026-12-24 (yt-dlp, miễn phí)
 
-Số video đọc được: chinh 639, @5 Vĩ Mô Nóng 25, @6 Đầu Tư Tích Sản 32, @2 Cổ Phiếu Mỗi Ngày 59, @3 Huy Invest 46, @4 Lướt Sóng Thần 37, @7 Y3 Vĩ Mô 21, @8 Y2 Soi BCTC 20, @9 Đầu Tư Cổ Phiếu 14
+Số video đọc được: chinh 646, @5 Vĩ Mô Nóng 25, @6 Đầu Tư Tích Sản 32, @2 Cổ Phiếu Mỗi Ngày 60, @3 Huy Invest 47, @4 Lướt Sóng Thần 37, @7 Y3 Vĩ Mô 21, @8 Y2 Soi BCTC 20, @9 Đầu Tư Cổ Phiếu 15
 
 
-## chinh – video dài: +379 view 7 ngày, trung vị +0/video
+## chinh – video dài: +420 view 7 ngày, trung vị +0/video
 - TOP +94 | 94 tổng | Giá Xe Tay Ga 56,7 Triệu, Thu Nhập 10,1 Triệu: Thái, Indo?
+- TOP +32 | 32 tổng | Giá Thịt Heo Tết: Heo Hơi 53.000, Nhà 4 Người Tốn Bao Nhiêu?
 - TOP +31 | 31 tổng | Thưởng Tết 2027 Cao Nhất 1,843 Tỷ, Bình Quân 8,91 Triệu?
-- TOP +30 | 30 tổng | Giá Thịt Heo Tết: Heo Hơi 53.000, Nhà 4 Người Tốn Bao Nhiêu?
-- TOP +28 | 28 tổng | Shark Phú: 11 Tháng Xuất Tăng 31% Mà Nhập Siêu 7,8 Tỷ USD?
+- TOP +29 | 29 tổng | Shark Phú: 11 Tháng Xuất Tăng 31% Mà Nhập Siêu 7,8 Tỷ USD?
 - TOP +20 | 20 tổng | Giá Cà Phê Từ 87.000 Về 70.800: 10 Tấn Hụt Bao Nhiêu?
-- ĐÁY +0 | Thuế Hộ Kinh Doanh: 100 Triệu Lên 1 Tỷ, Tiệm Tạp Hoá Nộp Gì?
-- ĐÁY +0 | Vé Tết 2027: Khứ Hồi Vinh 14 Triệu, Lương Tối Thiểu 5,7 Tr?
-- ĐÁY +-2 | Sân Bay Long Thành: 34 Hãng Ngoại Được Hỏi, 24 Hẹn Cuối 2027?
+- ĐÁY +0 | Chuyển Đất Vườn Lên Thổ Cư: Nộp 30% Hay 100% Chênh Lệch?
+- ĐÁY +0 | Vay Tiêu Dùng Tết: Luật Trần 20%, Vay Tiền Mặt Tới 55%?
+- ĐÁY +0 | Chung Cư Hà Nội 86 Triệu/m2: Mấy Năm Thu Nhập So Bangkok?
 
-## chinh – Shorts: +1585 view 7 ngày, trung vị +0/video
+## chinh – Shorts: +1223 view 7 ngày, trung vị +0/video
 - TOP +283 | 283 tổng | 50 m² đất vườn lên đất ở: bảng giá mới đội thêm khoảng 250 triệu #shorts
 - TOP +211 | 211 tổng | TP.HCM 2024: bảng giá đất tăng 4 đến 38 lần #shorts
-- TOP +167 | 167 tổng | Luật BHXH mới: nghỉ việc có còn rút một lần được không? #shorts
 - TOP +138 | 138 tổng | Đài Loan lương cơ bản gần 25 triệu: đổi hướng hay vẫn đi Nhật? #shorts
 - TOP +128 | 128 tổng | Thanh long tại vườn 1.000 đồng/kg, ra chợ gấp 15 lần #shorts
-- ĐÁY +0 | Shark Phú giải mã hàng Trung Quốc rẻ: bí mật nằm ở chiếc ấm siêu tốc #shorts
-- ĐÁY +0 | Chung cư Hà Nội bán lại giảm 15%, căn mới vẫn 102 triệu/m² #shorts
-- ĐÁY +0 | Phạt vượt đèn đỏ xe máy 4 triệu bằng khoảng 11 ngày công #shorts
+- TOP +83 | 83 tổng | Hà Nội 2013 căn bán lại giảm 15–20%: lần này khác gì? #shorts
+- ĐÁY +0 | Giá cà phê Đắk Lắk 70.800: 10 tấn hụt 162 triệu??? #shorts
+- ĐÁY +0 | Lạm phát 2008: giá cả tăng 22,97%, gửi lãi 19% vẫn thua??? #shorts
+- ĐÁY +-1 | Năm 2019 cà phê còn 30 nghìn/kg, nhiều vườn bị chặt: lần trước ra sao? #shorts
 
 ## @5 Vĩ Mô Nóng – video dài: +1 view 7 ngày, trung vị +0/video
 - TOP +1 | 1 tổng | Vì Sao Thật Tệ Khi Bắt Đáy Cổ Phiếu "Đã Giảm 40%" | 4 Năm Không Bán Được, Mất 66
@@ -41,11 +41,11 @@ Số video đọc được: chinh 639, @5 Vĩ Mô Nóng 25, @6 Đầu Tư Tích 
 - ĐÁY +0 | 11 giờ đêm bị gọi ký quỹ, nói dối mẹ vay 100 triệu #shorts
 
 ## @6 Đầu Tư Tích Sản – video dài: +3 view 7 ngày, trung vị +0/video
-- TOP +1 | 3 tổng | Góp đều 5 triệu/tháng vào cổ phiếu MB 3 năm: kết quả thật bằng giá đóng cửa
-- TOP +1 | 82 tổng | MSR +84%: giữ hay bán? Bài học nắm giữ cổ phiếu tăng mạnh từ 3 lệnh thật 2026
+- TOP +2 | 83 tổng | MSR +84%: giữ hay bán? Bài học nắm giữ cổ phiếu tăng mạnh từ 3 lệnh thật 2026
 - TOP +1 | 3 tổng | Hòa Phát: 3 năm góp đều gần hòa vốn – chi phí cơ hội so với tiết kiệm
 - TOP +0 | 1 tổng | VPBank góp đều 3 năm: lãi kép nhanh nhưng sụt sâu bao nhiêu?
 - TOP +0 | 13 tổng | Góp đều quỹ ETF VN30 3 năm so với 9 cổ phiếu ngân hàng: bảng xếp hạng thật
+- TOP +0 | 9 tổng | ACB cổ phiếu hiền? Số liệu 3 năm góp đều và mức sụt thật
 - ĐÁY +0 | Techcombank: mua một lần hay góp đều 3 năm? So sánh bằng giá thật
 - ĐÁY +0 | HDBank góp đều 3 năm chưa từng âm: quá khứ đẹp nói gì và không nói gì?
 - ĐÁY +0 | Nếu 1 VND = 1 USD: Thật Tệ Khi Lương 15 Triệu Thành 579 Đồng Và Chiếc Áo Xuất Kh
@@ -60,68 +60,68 @@ Số video đọc được: chinh 639, @5 Vĩ Mô Nóng 25, @6 Đầu Tư Tích 
 - ĐÁY +0 | Bớt đọc báo cáo mà vẫn hiểu doanh nghiệp? Thử AI VNSI #shorts
 - ĐÁY +0 | Pháp mang đô la sang Mỹ đòi đổi vàng #shorts
 
-## @2 Cổ Phiếu Mỗi Ngày – video dài: +3 view 7 ngày, trung vị +0/video
+## @2 Cổ Phiếu Mỗi Ngày – video dài: +2 view 7 ngày, trung vị +0/video
 - TOP +1 | 8 tổng | Hòa Phát, Hoa Sen, Nam Kim: 3 doanh nghiệp thép, quý 3 lãi gấp đôi và lãi giảm
 - TOP +1 | 41 tổng | SSI, VNDirect, Vietcap, HSC: 4 công ty chứng khoán lớn, quý 3 giảm nhưng 9 tháng
-- TOP +1 | 51 tổng | MSR 2026: Lãi 84% vẫn bán – 3 lệnh thật từ 28 lên 68, mua vì đâu, bán vì đâu?
 - TOP +0 | 33 tổng | Techcombank, MB, VPBank, ACB: 4 ngân hàng tư nhân lớn, quý 3 ai đều hơn
 - TOP +0 | 25 tổng | MWG, FRT, DGW, PNJ: bán lẻ quý 3, ba mã lãi tăng 66-101%, một mã chuyển lỗ
+- TOP +0 | 24 tổng | Vietcombank, BIDV, VietinBank: 3 ngân hàng quốc doanh, 3 nhịp lãi khác nhau
 - ĐÁY +0 | Vinhomes, Khang Điền, Nam Long, Đất Xanh: địa ốc quý 3, 1 mã lãi vọt, 3 mã giảm 
 - ĐÁY +0 | Vinamilk, Masan, Sabeco, Quảng Ngãi: tiêu dùng quý 3, ổn định thật không
 - ĐÁY +0 | Kinh Bắc, IDICO, Sonadezi Châu Đức: khu công nghiệp quý 3, lãi theo đợt
 
-## @2 Cổ Phiếu Mỗi Ngày – Shorts: +1154 view 7 ngày, trung vị +0/video
+## @2 Cổ Phiếu Mỗi Ngày – Shorts: +1345 view 7 ngày, trung vị +0/video
 - TOP +586 | 586 tổng | 7 mã cùng một tin nóng = 1 khoản cược #shorts
 - TOP +322 | 322 tổng | 2022: vì sao VN-Index rơi từ 1.528 về 911? #shorts
+- TOP +260 | 260 tổng | Mẹ mua đỉnh 49 triệu – chờ gần 9 năm #shorts
 - TOP +138 | 138 tổng | Vay 1,4 tỷ mua đất đảo – mỗi tháng trả lãi gần 12 triệu #shorts
-- TOP +83 | 83 tổng | Năm 2022 anh bị bán – giải chấp 3 lần #shorts
-- TOP +11 | 61 tổng | Trước apec gấp đôi? – lần trước giảm 30 – 40% #shorts
-- ĐÁY +0 | #chungkhoan #chungkhoanhuynguyen #cophieu
+- TOP +30 | 83 tổng | Năm 2022 anh bị bán – giải chấp 3 lần #shorts
+- ĐÁY +0 | Nhóm giàu nhất về nhất… rồi thua ở ngày thứ ba #shorts
 - ĐÁY +0 | Con gái gọi video xin 50 triệu – 3 chi tiết lộ kẻ gian #shorts
 - ĐÁY +0 | Hải phòng: 87 lên 122 điểm – lần đầu vào top 20 #shorts
 
-## @3 Huy Invest – video dài: +10 view 7 ngày, trung vị +0/video
+## @3 Huy Invest – video dài: +11 view 7 ngày, trung vị +0/video
 - TOP +7 | 73 tổng | DCM: P/E 6,49, P/B 1,49, ROE 24,2% – Phân bón: lãi theo giá urê
 - TOP +2 | 83 tổng | Định giá MSR và 3 lệnh thật lãi 241,7 triệu: vonfram, lợi nhuận quý, điểm bán
+- TOP +1 | 12 tổng | SAB: P/E 11,70, P/B 2,62, ROE 20,1% – Bia: ổn định hay chững?
 - TOP +1 | 1 tổng | Chi phí đi Đài Loan 130 triệu: Mấy tháng mới hoàn vốn?
-- TOP +0 | 11 tổng | SAB: P/E 11,70, P/B 2,62, ROE 20,1% – Bia: ổn định hay chững?
 - TOP +0 | 5 tổng | VJC: P/E 46,49, P/B 3,84, ROE 8,7% – Hàng không: P/E cao vì sao?
 - ĐÁY +0 | BMP: P/E 8,99, P/B 3,55, ROE 41,1% – Nhựa: ROE 41% vì đâu?
 - ĐÁY +0 | Nếu Chiến Tranh Hạt Nhân Nổ Ra: Kệ Siêu Thị Trống Trơn, VN-Index Mất 11%, 5 Tỷ N
 - ĐÁY +0 | Nếu Eo Biển Hormuz Bị Đóng: Thật Tệ Khi Xăng Vượt 30 Nghìn, Phí Ship Tăng Và VN-
 
-## @3 Huy Invest – Shorts: +1479 view 7 ngày, trung vị +0/video
+## @3 Huy Invest – Shorts: +1620 view 7 ngày, trung vị +0/video
 - TOP +1000 | 1000 tổng | Kế hoạch 3 bước – hai vợ chồng tự vạch ra #shorts
+- TOP +328 | 328 tổng | Vàng giảm, nhà hạ, sao chi tiêu vẫn thêm 800 nghìn mỗi tháng? #shorts
 - TOP +285 | 285 tổng | Em là luật sư – chuyên đòi tiền #shorts
-- TOP +192 | 192 tổng | 3 dấu hiệu doanh nghiệp đang 'tua đồng hồ' #shorts
-- TOP +6 | 315 tổng | Lẻ quá, – anh làm tròn 2 đồng nhé #shorts
 - TOP +3 | 19 tổng | Trung Quốc nắm 80% vonfram thế giới, Việt Nam đứng thứ 2 #shorts
-- ĐÁY +0 | Lãi tăng 1.038% nhưng đừng vội mua: bẫy lãi ảo mùa BCTC #shorts
+- TOP +3 | 830 tổng | Pha loãng cổ phiếu là gì? Hiểu bằng chiếc bánh pizza #shorts
 - ĐÁY +0 | Cách đỉnh – 52 tuần #shorts
-- ĐÁY +-10 | Công ty đóng cửa từ 2023, năm nay mới được đếm #shorts
+- ĐÁY +0 | 3 dấu hiệu doanh nghiệp đang 'tua đồng hồ' #shorts
+- ĐÁY +-1 | Công ty đóng cửa từ 2023, năm nay mới được đếm #shorts
 
 ## @4 Lướt Sóng Thần – video dài: +1 view 7 ngày, trung vị +0/video
-- TOP +1 | 8 tổng | Phố Wall 1929: Dow Jones mất 89% và 25 năm để hòa vốn
+- TOP +1 | 7 tổng | Black Monday 1987: Dow Jones mất 22,6% trong một ngày
+- TOP +0 | 8 tổng | Phố Wall 1929: Dow Jones mất 89% và 25 năm để hòa vốn
 - TOP +0 | 8 tổng | VN-Index 2007: từ 1.170 điểm về 235 điểm, mất gần 80%
 - TOP +0 | 8 tổng | South Sea Bubble 1720: Newton mất 20.000 bảng vì cổ phiếu
 - TOP +0 | 33 tổng | VN-Index 2000–2003: bong bóng đầu tiên của chứng khoán Việt Nam
-- TOP +0 | 15 tổng | Hoa tulip Hà Lan 1637: củ hoa đắt hơn nhà, có thật không?
 - ĐÁY +0 | VN-Index 2021–2022: từ đỉnh 1.536 về 911, mất 41% trong 10 tháng
 - ĐÁY +0 | Bong bóng dot-com 2000: Nasdaq mất 78%, Pets.com sống 268 ngày
 - ĐÁY +0 | Lãi suất tiết kiệm 2008: Lãi 19% có bù nổi lạm phát 26,8%?
 
-## @4 Lướt Sóng Thần – Shorts: +2 view 7 ngày, trung vị +0/video
-- TOP +1 | 43 tổng | Hỏi 1 câu, AI trả lời kèm bối cảnh thị trường – VNSI Research #shorts
+## @4 Lướt Sóng Thần – Shorts: +1 view 7 ngày, trung vị +0/video
 - TOP +1 | 34 tổng | Mua ở đỉnh Nikkei 29/12/1989: 100 triệu còn 18 triệu, chờ 34 năm mới hòa
 - TOP +0 | 70 tổng | Margin – con dao hai lưỡi: giảm 30% mất 60% vốn, khi nào bị call margin? Quy trì
 - TOP +0 | 242 tổng | Peter Lynch: 18 triệu thành 14 tỷ USD trong 13 năm #shorts
 - TOP +0 | 4 tổng | Lỗ 50% phải lãi 100% mới hòa vốn – toán học của thua lỗ #shorts
-- ĐÁY +0 | VN-Index từng mất 80%: 1.170 về 235 điểm #shorts
+- TOP +0 | 19 tổng | 1 lệnh MSR lãi 241,7 triệu: mua ở đâu, giữ thế nào? #shorts
 - ĐÁY +0 | Pháp mang đô la sang Mỹ đòi đổi vàng #shorts
+- ĐÁY +0 | Hỏi 1 câu, AI trả lời kèm bối cảnh thị trường – VNSI Research #shorts
 - ĐÁY +0 | Anh nộp thêm tiền – trước 11 giờ nhé #shorts
 
-## @7 Y3 Vĩ Mô – video dài: +1 view 7 ngày, trung vị +0/video
-- TOP +1 | 21 tổng | Tín dụng tăng 16,69%: ACB, TPB, VIB, MSB ngân hàng nào hưởng thu nhập lãi?
+## @7 Y3 Vĩ Mô – video dài: +2 view 7 ngày, trung vị +0/video
+- TOP +2 | 22 tổng | Tín dụng tăng 16,69%: ACB, TPB, VIB, MSB ngân hàng nào hưởng thu nhập lãi?
 - TOP +0 | 10 tổng | Lãi suất tiền gửi 6,38%: HSG, NKG, FRT trả giá thế nào qua chi phí lãi vay?
 - TOP +0 | 5 tổng | Lạm phát CPI +5,08%: VNM, MSN, QNS giữ biên lợi nhuận ra sao?
 - TOP +0 | 9 tổng | Giá dầu Brent 108,74 USD: khí GAS, xăng dầu PLX, vận tải PVT ai hưởng lợi?
@@ -130,15 +130,15 @@ Số video đọc được: chinh 639, @5 Vĩ Mô Nóng 25, @6 Đầu Tư Tích 
 - ĐÁY +0 | GDP quý 3 tăng 9,95%: HPG, DHC, CTR hưởng lợi xây dựng thế nào?
 - ĐÁY +0 | Vì Sao Thật Tệ Khi Ôm Đô La Lúc Ai Cũng Sợ: 1 Tỷ Đổi Ở Giá 28.080 Còn 922 Triệu 
 
-## @7 Y3 Vĩ Mô – Shorts: +5 view 7 ngày, trung vị +0/video
+## @7 Y3 Vĩ Mô – Shorts: +4 view 7 ngày, trung vị +0/video
 - TOP +3 | 574 tổng | Có cả núi bạc mà vẫn vỡ nợ 4 lần #shorts
 - TOP +1 | 448 tổng | Nhà đầu tư Việt đã dùng AI nghiên cứu cổ phiếu chưa? #shorts
-- TOP +1 | 1 tổng | Đồng hồ dân số Việt Nam – còn khoảng 10 năm #shorts
 - TOP +0 | 415 tổng | 1 tỷ mua vàng – còn 757 triệu #shorts
 - TOP +0 | 294 tổng | Hạm đội khổng lồ thua vì chính cái to của mình #shorts
-- ĐÁY +0 | 11 giờ đêm, tin nhắn đòi nộp 200 triệu – vợ mới biết chồng chơi chứng khoán #sho
+- TOP +0 | 46 tổng | Chào bán 50 triệu đô – ông chủ 9.000 cửa hàng bật cười #shorts
 - ĐÁY +0 | Mua ở 41,1 triệu năm 2013 – chờ hơn 6 năm #shorts
 - ĐÁY +0 | Công ty đóng cửa từ 2023, năm nay mới được đếm #shorts
+- ĐÁY +0 | Đồng hồ dân số Việt Nam – còn khoảng 10 năm #shorts
 
 ## @8 Y2 Soi BCTC – video dài: +8 view 7 ngày, trung vị +0/video
 - TOP +4 | 41 tổng | Soi BCTC Vietcombank quý 3/2026: lãi quý chỉ nhích 0,1% – vì sao?
@@ -163,12 +163,12 @@ Số video đọc được: chinh 639, @5 Vĩ Mô Nóng 25, @6 Đầu Tư Tích 
 ## @9 Đầu Tư Cổ Phiếu – video dài: +0 view 7 ngày, trung vị +0/video
 - TOP +0 | 13 tổng | Vì Sao Thật Tệ Khi Là F0 Vào Đỉnh Năm 2021? Tưởng Nghỉ Việc Được, Ai Ngờ Bán Cả 
 
-## @9 Đầu Tư Cổ Phiếu – Shorts: +0 view 7 ngày, trung vị +0/video
+## @9 Đầu Tư Cổ Phiếu – Shorts: +24 view 7 ngày, trung vị +0/video
+- TOP +24 | 24 tổng | Vé tàu Tết tăng 4 đến 8%: về Vinh có thêm tàu #shorts
 - TOP +0 | 1200 tổng | 87% tài sản người việt – nằm ở nhà đất #shorts
 - TOP +0 | 633 tổng | Hai hàng xóm cùng chơi chứng khoán: 1 người lãi gấp đôi, 1 người mất ngủ #shorts
 - TOP +0 | 144 tổng | Đình chỉ giao dịch – từ đầu tháng 9/2022 #shorts
 - TOP +0 | 103 tổng | Mã của bạn đắt hay rẻ? Bảng P/E, P/B, ROE 40 cổ phiếu lớn miễn phí #shorts
-- TOP +0 | 623 tổng | Câu mật khẩu của cả nhà – cách chặn lừa đảo giả giọng #shorts
 - ĐÁY +0 | Vàng rẻ nhất năm – bắt đáy ngay? #shorts
 - ĐÁY +0 | 1 tỷ đổi đô la – còn 922 triệu #shorts
 - ĐÁY +0 | Mã cổ phiếu bạn đang cầm vì sao tăng giảm? Hỏi AI VNSI #shorts
