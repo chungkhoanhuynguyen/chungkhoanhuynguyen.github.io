@@ -629,6 +629,10 @@ try:
         _fz = sum(float(x) for x in re.findall(r"freeze_duration: ([\d.]+)", _bd))
         if b[-1] and _fz / b[-1] > 0.25: qc.append(("LỖI" if (NHIP[0] and _fz / b[-1] > 0.5) else "CẢNH BÁO") + " rủi ro trình chiếu: %.0f%% thời lượng hình đứng yên ≥2s – thêm chuyển động/thẻ số/nhân vật" % (100 * _fz / b[-1]))
     except Exception as _e: qc.append("CẢNH BÁO không đo được khung đen/đứng hình: %s" % _e)
+    try:   # 25/12: chữ thoại cuộc gọi chạm 2 nút Từ chối/Trả lời
+        import chat_ui as _cu
+        for _i, _y in _cu.kiem_call(raw): qc.append("LỖI cảnh %d cuộc gọi: chữ thoại tới y=%d, đè nút (tối đa %d) – rút bớt câu" % (_i + 1, _y, _cu.CALL_DAY))
+    except Exception as _e: qc.append("CẢNH BÁO chưa kiểm được chữ cuộc gọi: %s" % str(_e)[:60])
     if not os.path.exists(os.path.join(OUT, key + ".srt")): qc.append("LỖI thiếu file phụ đề .srt")
     try:   # QL1 20/11: gói tiêu đề + bìa (học youtube-agent-skill yt-package)
         import kiem_goi

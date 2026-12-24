@@ -1,1 +1,1 @@
-DP2212EN | kênh chính 27/12 | Release video-20261222_dp12 | QL1 xem khung đầu–cuối, bìa, phụ đề, âm lượng 23/12 08:55: ĐẠT | QL1 tự hẹn bằng dai_run.js; NV3 chỉ hẹn nếu mở Studio thấy CHƯA có tiêu đề này
+# CŨ (25/12 dựng lại: đổi ảnh có logo, sửa chữ cuộc gọi) DP2212EN | kênh chính 27/12 | Release video-20261222_dp12 | QL1 xem khung đầu–cuối, bìa, phụ đề, âm lượng 23/12 08:55: ĐẠT | QL1 tự hẹn bằng dai_run.js; NV3 chỉ hẹn nếu mở Studio thấy CHƯA có tiêu đề này

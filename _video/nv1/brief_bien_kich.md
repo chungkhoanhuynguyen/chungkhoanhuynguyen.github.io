@@ -151,3 +151,12 @@ Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D
 ## Bổ sung 24/12 (PPC v63 – lộ lời giải lượt thứ 3 liên tiếp, 5/5 KEY)
 - Trước chương ghép: nhân vật phụ chỉ PHẢN ỨNG ("để về tính đã"), không nêu lý do; ô Giống/Khác không chứa đối tượng/lý do của chi tiết nào; cap cảnh manh mối chỉ ghi giờ/nơi chụp; bìa ẩn dụ cũng là lộ lời giải.
 - Số PPP giá hiện hành 2 năm khác nhau không so thẳng; "tỷ đô la quốc tế" ≠ "tỷ USD"; tỷ lệ tăng cả năm không áp cho 1–2 tháng; chỉ số khảo sát không ghi kỳ thì không gắn dịp lễ trên tiêu đề.
+
+## Bổ sung 25/12 01:00 (NV1 – lượt 25/12: 5 video 30/12 thứ Tư + 5 video 31/12 thứ Năm)
+- HÔM NAY 25/12/2026 (thứ Sáu). Mốc truyện ≤ ngày trước ngày đăng VÀ sau ngày ra tin; kiểm THỨ bằng python datetime. Số trên tiêu đề/bìa phải còn đúng ngày đăng. Đề xuất ≠ đã ban hành; sắp hiệu lực ≠ đang hiệu lực.
+- Mẫu chính: `_video/nv1/ql_luong_toi_thieu_27.py` (chuyện chính sách–túi tiền), `_video/nv1/ql_doi_tien_1985.py` (chuyện lịch sử), `_video/nv1/ql_vuot_thai_ppp.py` (so nước). Giữ LUẬT BỐI CẢNH XOAY VÒNG (≥4 bối cảnh, pk ≤25% 3D, vp chỉ cho lời giải), in % bối cảnh cuối script; 5–8 cảnh ẢNH THẬT tràn khung 'File:' Commons đích danh.
+- ẢNH: chuyện phá sản/lừa đảo/tiêu cực KHÔNG dùng từ khoá ảnh có tên công ty/toà nhà công ty (lỗi Enron: ảnh ra đúng LOGO) – dùng skyline thành phố đó. File: của Commons ưu tiên dùng lại tệp đã đạt trong lô 20261221–20261224.
+- CẢNH CUỘC GỌI: ≤3 câu, mỗi câu ≤45 ký tự; _kiem_chung in "LỖI CALL" là phải rút.
+- LỘ LỜI GIẢI là lỗi 4 lượt liền: trước khi nộp viết ra lời giải 3 chi tiết, grep từng ý trong tiêu đề/bìa/badge/MT/fb_post/cap/lời thoại trước chương ghép.
+- Không trùng: toàn bộ danh sách 23/12 + lương tối thiểu 2027, sắm Tết, nhập khẩu Trung Quốc, đổi tiền 1985, VN–Thái PPP, 100 triệu vàng/sổ 2026, nhà ở xã hội, nợ Mỹ, lương hưu 8%, VN-Index trước Tết.
+- Mỗi biên kịch ≤18 lượt WebSearch/WebFetch cho MỖI video; đọc file mẫu 1 lần dùng cho cả 2 video.

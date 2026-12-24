@@ -21,6 +21,8 @@ for c in S:
             if len(x) > 30: print('CARD DAI', len(x), x)
     for x in c.get('bars', ()):
         if len(x[0]) > 16: print('BAR DAI', len(x[0]), x[0])
+import chat_ui
+for _i, _y in chat_ui.kiem_call(S): print('LỖI CALL cảnh', _i + 1, 'chữ thoại tới y=%d > %d' % (_y, chat_ui.CALL_DAY))
 if os.environ.get('SO'):
     import so_chu
     for c in S:

@@ -146,28 +146,47 @@ def frame(sc, t): return KINDS[sc["k"]](sc, t)
 
 # ---- QL1 10/11 tập 3: cuộc gọi đến + tờ giấy (hợp đồng) có gạch đỏ điều khoản ----
 import math
+CALL_DAY = 770   # đáy chữ thoại tối đa (nút tròn bắt đầu ~y 786)
+def call_bo_cuc(s, loi):
+    """Bố cục màn cuộc gọi theo chiều cao chữ thoại. 'day' > CALL_DAY = chữ sẽ đè nút (kiem_call báo LỖI)."""
+    def cao(fs):
+        lh = fs + 8; f = dx2.F("SemiBold", fs)
+        return sum(len(_wrap(s, "“" + l + "”", f, SW - 70)) * lh + 12 for l in loi) - (20 if loi else 0)
+    g = None
+    for fs, cy, r in ((24, 330, 90), (24, 270, 70), (24, 230, 54), (22, 230, 54), (20, 230, 54)):
+        yt = 560 if cy == 330 else cy + int(r * 1.9) + 14; yl = yt + 120 if cy == 330 else yt + 105
+        g = dict(fs=fs, lh=fs + 8, cach=12, cy=cy, r=r, y_ten=yt, y_loi=yl, day=yl + cao(fs))
+        if g["day"] <= CALL_DAY: break
+    return g
+def kiem_call(S):
+    """[(cảnh, đáy)] các cảnh call có chữ thoại chạm nút."""
+    s = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    return [(i, int(g["day"])) for i, c in enumerate(S) if c.get("k") == "call"
+            for g in [call_bo_cuc(s, (c.get("call") or {}).get("loi", []))] if g["day"] > CALL_DAY]
+
 def call(sc, t):
     im = _nen(sc); d = _than_may(im)
     scr = Image.new("RGB", (SW, SH)); s = ImageDraw.Draw(scr)
     for y in range(SH): s.line([0, y, SW, y], fill=(int(16 + 30 * y / SH), int(40 + 20 * y / SH), int(36 + 10 * y / SH)))
     c = sc.get("call", {}); ten = c.get("ten", "?"); mau = c.get("mau", (56, 189, 248))
     s.text((SW / 2, 110), c.get("nhan", "Cuộc gọi đến"), font=dx2.F("SemiBold", 24), fill=(200, 210, 220), anchor="mt")
-    cx, cy = SW / 2, 330
-    
+    # 25/12 NV1: đo chữ thoại TRƯỚC rồi mới đặt avatar/tên/cỡ chữ -> đáy chữ luôn trên 2 nút (lỗi 25/25 video chữ nằm dưới nút)
+    g = call_bo_cuc(s, c.get("loi", [])); fs, lh, cach = g["fs"], g["lh"], g["cach"]; q = g["r"]
+    cx, cy = SW / 2, g["cy"]
     for k in range(3):   # vòng sóng chuông
-        ph = ((t * 0.9) + k / 3) % 1; r = 90 + ph * 100
+        ph = ((t * 0.9) + k / 3) % 1; r = q + ph * q
         s.ellipse([cx - r, cy - r, cx + r, cy + r], outline=tuple(int(x * (1 - ph) + 30 * ph) for x in mau), width=3)
-    s.ellipse([cx - 90, cy - 90, cx + 90, cy + 90], fill=mau)
-    s.text((cx, cy), ten[:1].upper(), font=dx2.F("Black", 90), fill=DARK, anchor="mm")
-    s.text((cx, 560), ten, font=dx2.fit(s, ten, "Bold", SW - 60, 44), fill=(245, 246, 250), anchor="mt")
-    s.text((cx, 615), c.get("phu", "Di động"), font=dx2.F("SemiBold", 24), fill=(170, 180, 190), anchor="mt")
-    lines = c.get("loi", []); tms = _thoi_diem(sc, len(lines)); y = 680
+    s.ellipse([cx - q, cy - q, cx + q, cy + q], fill=mau)
+    s.text((cx, cy), ten[:1].upper(), font=dx2.F("Black", q), fill=DARK, anchor="mm")
+    s.text((cx, g["y_ten"]), ten, font=dx2.fit(s, ten, "Bold", SW - 60, 44), fill=(245, 246, 250), anchor="mt")
+    s.text((cx, g["y_ten"] + 55), c.get("phu", "Di động"), font=dx2.F("SemiBold", 24), fill=(170, 180, 190), anchor="mt")
+    lines = c.get("loi", []); tms = _thoi_diem(sc, len(lines)); y = g["y_loi"]
     for i, l in enumerate(lines):
         if t < tms[i]: break
         p = dx2.ease((t - tms[i]) / 0.3)
-        for w in _wrap(s, "“" + l + "”", dx2.F("SemiBold", 24), SW - 70):
-            s.text((cx, y), w, font=dx2.F("SemiBold", 24), fill=dx2.mix((235, 240, 245), p, (20, 50, 44)), anchor="mt"); y += 32
-        y += 12
+        for w in _wrap(s, "“" + l + "”", dx2.F("SemiBold", fs), SW - 70):
+            s.text((cx, y), w, font=dx2.F("SemiBold", fs), fill=dx2.mix((235, 240, 245), p, (20, 50, 44)), anchor="mt"); y += lh
+        y += cach
     for x0, col, lab in ((SW * 0.25, (239, 68, 68), "Từ chối"), (SW * 0.75, (34, 197, 94), "Trả lời")):
         b = 8 * math.sin(t * 6) if lab == "Trả lời" else 0
         s.ellipse([x0 - 46, SH - 170 - b, x0 + 46, SH - 78 - b], fill=col)
