@@ -1,0 +1,48 @@
+== SOÁT TỰ ĐỘNG KP40102 (2026-12-23 03:19 UTC) – thời lượng 242s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Không đâu."
+CẢNH BÁO cảnh 3: lặp từ liền nhau
+CẢNH BÁO cảnh 7: câu cụt thiếu chủ ngữ – "Quyền sở hữu là vậy."
+CẢNH BÁO cảnh 11: câu cụt thiếu chủ ngữ – "Ai đứng tên."
+CẢNH BÁO video chỉ 243 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 1 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:01:55 96 | nhờ chính ông Rogers giúp. Tới năm 96,
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+game boy console – Sammlung der Medien und Wissenschaft (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Game_Boy_and_Tetris.jpg
+game boy console – A7N8X (CC0) https://commons.wikimedia.org/wiki/File:Console_portatili.jpg
+game boy console – Raimond Spekking (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Nintendo_Game_Boy_DMG-01-0245.jpg
+vintage computer – Nick Bair from United States (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:IBM_Model_M_SSK_(19313574711).jpg
+vintage computer – ValorosoIT (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:IBM_5155_vintage_portable_computer,_IBM_PC_DOS,_ValorosoIT.jpg
+vintage computer – Ethan Long (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:IBM_Personal_Computer_XT_with_5153_Color_Monitor_(53998049768).jpg
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+suitcase airport – MOs810 (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Suitcase._The_airport_in_Poznan.jpg
+suitcase airport – Sandrine Z (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Belber_Suitcase.jpg
+suitcase airport – Sandrine Z (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Belber_Striped_Suitcase.jpg
+Ho Chi Minh City skyline – Jim 陳 (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_(night).jpg
+Ho Chi Minh City skyline – Pimnl (CC0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg
+two people handshake – Rufino (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Hermandad_-_friendship.jpg
+two people handshake – Official website of the supreme leader of Iran (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Ali_Khamenei_is_shaking_hand_with_his_left_hand.jpg
+two people handshake – Rufino (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Hermandad_-_friendship.jpg
+old ledger numbers archive – mooncow (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Documents_on_shelves_in_the_archive_store_(History_Centre)_at_the_Herbert.jpg
+old ledger numbers archive – Mannequin- from Basking Ridge, NJ, USA (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Old_book_-_Basking_Ridge_Historical_Society.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg
+balance scale old – Lilly_M (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_1.jpg
+Ho Chi Minh City skyline – Tri Nguyen (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_skyline.jpg
+== FILE
+KP40102.mp4 KP40102.srt KP40102_anh.txt KP40102_bia.png KP40102_canh.json KP40102_chuong.txt KP40102_khung1.png KP40102_qc.txt KP40102_soat.txt KP40102_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem KP40102_khung1.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+00:00:20.000 – cờ hoặc địa danh nước ngoài lạc đề
+00:00:40.000 – cờ hoặc địa danh nước ngoài lạc đề
+00:02:00.000 – cờ hoặc địa danh nước ngoài lạc đề

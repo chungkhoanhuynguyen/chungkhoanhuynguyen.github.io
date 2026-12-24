@@ -1,0 +1,48 @@
+== SOÁT TỰ ĐỘNG KP32601 (2026-12-23 03:13 UTC) – thời lượng 225s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 5: lặp từ liền nhau
+CẢNH BÁO cảnh 6: câu cụt thiếu chủ ngữ – "Trứng nở."
+CẢNH BÁO cảnh 11: câu cụt thiếu chủ ngữ – "Không."
+CẢNH BÁO cảnh 12: lặp từ liền nhau
+CẢNH BÁO video chỉ 226 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+silk fabric – Moheen Reeyad (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Rajshahi_silk_fabric,_Sopura_Silk_Mills_Ltd_(01).jpg
+silk fabric – Smriti tripathi (CC BY 3.0) https://commons.wikimedia.org/wiki/File:Indian-dupioni-silk-fabrics.JPG
+silk fabric – không rõ (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Textiles;_silk_manufacture_in_China,_gathering_the_silk_thre_Wellcome_V0024220.jpg
+silkworm cocoon – Sonikrishnan (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Silk_worm_rearing.jpg
+silkworm cocoon – Ole Palnatoke Andersen (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Bombyx_mori_larvae,_Bornholms_Sommerfuglepark_21.jpg
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+bamboo stick – ThrillZing (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Close-up_of_bamboo_stalks_and_leaves,_Disney%27s_Animal_Kingdom,_June_2006_-_ThrillZing.jpg
+bamboo stick – Basile Morin (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Bamboo_Forest,_Arashiyama,_Kyoto,_Japan.jpg
+bamboo stick – Naokijp (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:2021_Sagano_Bamboo_forest_in_Arashiyama,_Kyoto,_Japan.jpg
+Ho Chi Minh City skyline – Jim 陳 (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_(night).jpg
+calculator paper – 軍事用懐中電灯 (CC BY 4.0) https://commons.wikimedia.org/wiki/File:CASIO_ELECTRONIC_CALCULATOR_MG-770.jpg
+calculator paper – Joost J. Bakker  IJmuiden (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Prinztronic_SR99M_pocket_calculator_made_in_Japan_(51878786866).jpg
+calculator paper – Mister rf (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:TI_SR-10_Calculator.jpg
+weaving loom – 円周率３パーセント (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:NGO_Nishi_Toyota_Textile_20220416-07.jpg
+weaving loom – Hogarth (Public domain) https://commons.wikimedia.org/wiki/File:Hand-loom_weaving_(Bonhams).jpg
+weaving loom – Joyofmuseums (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Toyoda_Automatic_Loom_-_Joy_of_Museums_-_Toyota_Commemorative_Museum_of_Industry_and_Technology.jpg
+desk lamp – Sihyeon0621 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Incandescent_bulb_lamp_glowing_on_a_desk_at_night.jpg
+desk lamp – elPadawan (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Sir_Henry%27s_Night_Stand_(4145348386).jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg
+balance scale old – Lilly_M (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+mulberry tree – Krzysztof Ziarnek, Kenraiz (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Morus_alba_kz05.jpg
+mulberry tree – Suyash Dwivedi (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Morus_alba_flowers_in_India.jpg
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_1.jpg
+Ho Chi Minh City skyline – Pimnl (CC0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg
+== FILE
+KP32601.mp4 KP32601.srt KP32601_anh.txt KP32601_bia.png KP32601_canh.json KP32601_chuong.txt KP32601_khung1.png KP32601_qc.txt KP32601_soat.txt KP32601_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem KP32601_khung1.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+00:00:20.000 – ô số hoặc thẻ trống

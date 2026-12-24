@@ -1,0 +1,59 @@
+== SOÁT TỰ ĐỘNG KP80202 (2026-12-23 03:23 UTC) – thời lượng 247s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 2: câu cụt thiếu chủ ngữ – "Đa số cười."
+CẢNH BÁO cảnh 3: câu cụt thiếu chủ ngữ – "Tới trưa thì kệ trống."
+CẢNH BÁO cảnh 3: câu cụt thiếu chủ ngữ – "Thì ra thiếu thật."
+CẢNH BÁO cảnh 3: lặp từ liền nhau
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Làm phép tính là thấy."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Năm trăm cuộn một ngày."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Hơn một ngày là sạch."
+CẢNH BÁO cảnh 7: câu cụt thiếu chủ ngữ – "Chỉ thấy cái kệ trống."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Bốn câu để tự hỏi."
+CẢNH BÁO cảnh 9: câu cụt thiếu chủ ngữ – "Trữ thì vẫn nên trữ."
+CẢNH BÁO cảnh 9: câu cụt thiếu chủ ngữ – "Nhưng trữ lúc yên."
+CẢNH BÁO cảnh 9: câu cụt thiếu chủ ngữ – "Quỹ dự phòng vài tháng."
+CẢNH BÁO cảnh 12: câu cụt thiếu chủ ngữ – "Đừng vội cười người ta."
+CẢNH BÁO cảnh 14: câu cụt thiếu chủ ngữ – "Ông mất lâu rồi."
+CẢNH BÁO cảnh 14: câu cụt thiếu chủ ngữ – "Không ai cười ông nữa."
+CẢNH BÁO video chỉ 248 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+toilet paper shelves – Maurice Flesier (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Empty_toilet_paper_shelves_at_the_supermarket_in_Istanbul,_Turkey.jpg
+toilet paper shelves – Maksym Kozlenko (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:2020-03-04_Empty_supermarket_shelves_during_toilet_paper_shortage_in_Sydney_due_to_Coronavirus_fears.jpg
+Hanoi skyline – NKSTTSSHNVN (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Hanoi_Skyline_-_NKS.jpg
+supermarket aisle shelves – Wilfredo Rodríguez (Wilfredor) (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Aisle_in_L_Intermarche_supermarket_in_Quebec_City.jpg
+supermarket aisle shelves – Wolfmann (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:SPAR_kolonial_mat_varehandel_hyller_(Supermarket_interior_GROCERY_store_aisle_shelves)_Frokostblandinger_gryn_m%C3%BCsli_Axa_frukt_energi_4-korn_bl%C3%A5b%C3%A6r_(cereals_muesli)_etc_Tj%C3%B8me_NORWAY_2023-08-31_IMG_1095.jpg
+Hanoi skyline – Ongbac9999 (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Hanoi_Skyline_panorama.JPG
+closed bank building – Bidgee (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Old_Bank_building_on_Macquarie_St_(1).jpg
+closed bank building – Charles Bell (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Iconic_Columns_on_First_National_Bank_Building_-_panoramio.jpg
+closed bank building – Jim Evans (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Old_Houston_National_Bank_Building.jpg
+Hanoi skyline – Quangnlnhe182394 (CC0) https://commons.wikimedia.org/wiki/File:Hanoi_skyline_with_Ba_Vi_Mountain.jpg
+smartphone app – Sygmoral (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Smartphone_cracked_screen.jpg
+smartphone app – Land Rover MENA (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Smartphone_screen_with_Land_Rover_apps.jpg
+smartphone app – Océanos y dados (CC0) https://commons.wikimedia.org/wiki/File:Smartphone_Use.jpg
+vintage television – electromechanic812291 (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Bush_TV62_television_set,_UK,_1956.jpg
+vintage television – Matthew Paul  Argall from Australia (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Vintage_Rank-Arena_television_set_(Model_C1210)_(25065374823).jpg
+vintage television – Kelly Marine from Goleta, USA (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Television_-_Flickr_-_videocrab.jpg
+vintage gas station – Steven C. Price (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Williams-Vintage-Gas-Station.jpg
+vintage gas station – Matt Kieffer from London, United Kingdom (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Vintage_Texaco_Gas_Station_(16780658940).jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg
+balance scale old – Lilly_M (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+toilet paper shelves – Brandon Blinkenberg (CC BY 2.5) https://commons.wikimedia.org/wiki/File:Toiletpapier_(Gobran111).jpg
+toilet paper shelves – Christopher Corneschi (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Toilet_paper_shelves_empty_in_an_Australian_supermarket.jpg
+Hanoi skyline – Ongbac9999 (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Hanoi_skyline_panorama_1..JPG
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+== FILE
+KP80202.mp4 KP80202.srt KP80202_anh.txt KP80202_bia.png KP80202_canh.json KP80202_chuong.txt KP80202_khung1.png KP80202_qc.txt KP80202_soat.txt KP80202_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem KP80202_khung1.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+KHÔNG THẤY LỖI HÌNH

@@ -1,0 +1,51 @@
+== SOÁT TỰ ĐỘNG KP72401 (2026-12-23 02:55 UTC) – thời lượng 221s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Màu đen."
+CẢNH BÁO cảnh 5: câu cụt thiếu chủ ngữ – "Ba dấu hiệu."
+CẢNH BÁO cảnh 5: câu cụt thiếu chủ ngữ – "Trước đó không ai ngờ."
+CẢNH BÁO cảnh 6: lặp từ liền nhau
+CẢNH BÁO cảnh 7: câu cụt thiếu chủ ngữ – "Thử tính."
+CẢNH BÁO video chỉ 222 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 2 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:00:10 1.001 | Ngày thứ 1.001 là trước lễ Tạ ơn một hôm.
+  00:03:04 1.001 | Và sống mà lúc nào cũng sợ ngày thứ 1.001 thì cũng
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+turkey bird farm – Shadowmeld Photography (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Turkey_Birds_ABDS-TK-2.jpg
+turkey bird farm – Joe Mabel (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Kangaroo_Creek_Farm_018_-_Turkey.jpg
+turkey bird farm – SKas (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Domesticated_turkey.jpg
+white swan lake – Charles J. Sharp (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Mute_swans_(Cygnus_olor)_and_cygnets.jpg
+white swan lake – Giles Laurent (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:093_Wild_Mute_swan_at_Lake_Geneva_during_sunset_Photo_by_Giles_Laurent.jpg
+white swan lake – Michal Klajban (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Mute_swan_(Cygnus_olor)_looking_for_food_in_waves,_Windermere,_England.jpg
+black swan lake – W. Bulach (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:00_2102_Trauerschw%C3%A4ne_(Breisach_am_Rhein).jpg
+black swan lake – EllieRH (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Black_Swan_in_Australia.JPG
+black swan lake – TarnishedPath (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Swans_and_cygnets_(landscape).jpg
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+smooth line graph paper – Kondo Atsushi (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Shinko_Securities%27s_electronic_stock_board_nearby_Yaesu_side_of_Tokyo_Station_in_March_2009.jpg
+smooth line graph paper – nappa (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Electronic_stock_board_in_Yaesu,_Tokyo_2007.jpg
+smooth line graph paper – nappa (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Electronic_stock_board_in_Yaesu,_Tokyo_2007.jpg
+Ho Chi Minh City skyline – Jim 陳 (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_(night).jpg
+Ho Chi Minh City skyline – Pimnl (CC0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg
+umbrella rain street – Emmanuelkwizera (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:A_man_walks_through_heavy_rain_under_an_umbrella_in_Kigali,_Rwanda._Emmanuel_Kwizera.jpg
+umbrella rain street – MONNIN Jacques (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:M0354_000727-005_1.jpg
+sunrise ocean horizon – Mauritz de Haas (Public domain) https://commons.wikimedia.org/wiki/File:Mauritz_de_Haas_-_Sailboats_on_a_calm_sea.jpg
+sunrise ocean horizon – Granville Redmond (Public domain) https://commons.wikimedia.org/wiki/File:Granville_Redmond_-_Sailboats_on_calm_seas.jpg
+sunrise ocean horizon – Dimal27 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Horizon_becomes_colourful.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg
+balance scale old – Lilly_M (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_1.jpg
+Ho Chi Minh City skyline – Tri Nguyen (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_skyline.jpg
+== FILE
+KP72401.mp4 KP72401.srt KP72401_anh.txt KP72401_bia.png KP72401_canh.json KP72401_chuong.txt KP72401_khung1.png KP72401_qc.txt KP72401_soat.txt KP72401_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem KP72401_khung1.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+00:02:00.000 – ô số hoặc thẻ trống

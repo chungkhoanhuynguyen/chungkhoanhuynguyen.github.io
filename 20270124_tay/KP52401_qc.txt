@@ -1,0 +1,7 @@
+CẢNH BÁO cảnh 2: câu cụt thiếu chủ ngữ – "Ông tên Ferdinand de Lesseps."
+CẢNH BÁO cảnh 5: câu cụt thiếu chủ ngữ – "Sốt vàng da, sốt rét."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Người mất là ai?"
+CẢNH BÁO video chỉ 224 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 1 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:01:53 800.000.000 | Từ 500 lên 1.800 triệu,

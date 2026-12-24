@@ -1,0 +1,58 @@
+== SOÁT TỰ ĐỘNG KP82501 (2026-12-23 02:58 UTC) – thời lượng 227s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Không phải đèn dỏm."
+CẢNH BÁO cảnh 2: câu cụt thiếu chủ ngữ – "Nghe rất có lý."
+CẢNH BÁO cảnh 5: câu cụt thiếu chủ ngữ – "Đem về nhà mình."
+CẢNH BÁO cảnh 9: câu cụt thiếu chủ ngữ – "Không chỉ tiền."
+CẢNH BÁO video chỉ 228 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 2 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:00:08 1.865 | Cũng không ai câu trộm điện. Năm 1.865,
+  00:01:48 300.000 | Cái áo 300 nghìn còn 200,
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+light bulb led – Loadmaster (David R. Tribble)
+
+
+
+
+
+
+This image was made by L (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:LED-E27-Light-Bulb-1112_01.jpg
+light bulb led – R. Henrik Nilsson (CC BY 4.0) https://commons.wikimedia.org/wiki/File:2010s_IKEA_3_5W_E14_2700K_LED_light_bulb_made_in_China.jpg
+coal mine england – b3tarev3 from England (Public domain) https://commons.wikimedia.org/wiki/File:19th_Century_Coal_Workings_(10632709344).jpg
+coal mine england – Unknown authorUnknown author (Public domain) https://commons.wikimedia.org/wiki/File:Prospect_Pit,_Wigan.jpg
+coal mine england – Thomas Harrison Hair (1808-1875) (Public domain) https://commons.wikimedia.org/wiki/File:Pitmen_at_work.jpg
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+coal mine england – Thomas Harrison Hair (1808=1875) (Public domain) https://commons.wikimedia.org/wiki/File:Hair,_Port_Clarence_drop.jpg
+Ho Chi Minh City skyline – Jim 陳 (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_(night).jpg
+highway traffic – Mariordo Mario Roberto Duran Ortiz/Leticia Ferreira (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Traffic_jam_Marginal_Pinheiros_6122_SAO_07_2009.jpg
+highway traffic – Yoichi Okamoto (Public domain) https://commons.wikimedia.org/wiki/File:CONNECTICUT_AVENUE,_NW,_LOOKING_SOUTH.jpg
+highway traffic – Jim Pickerell (Public domain) https://commons.wikimedia.org/wiki/File:BUS_STRIKE_IN_WASHINGTON,_DISTRICT_OF_COLUMBIA,_DURING_MAY_1974,_RESULTED_IN_250,000_PEOPLE_HAVING_TO_FIND_ALTERNATE..._-_NARA_-_556709.jpg
+smartphone app – Sygmoral (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Smartphone_cracked_screen.jpg
+smartphone app – Land Rover MENA (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Smartphone_screen_with_Land_Rover_apps.jpg
+smartphone app – Océanos y dados (CC0) https://commons.wikimedia.org/wiki/File:Smartphone_Use.jpg
+Ho Chi Minh City skyline – Pimnl (CC0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg
+smartphone app – Skitterphoto (CC0) https://commons.wikimedia.org/wiki/File:Smartphone_display_screen.jpg
+steam locomotive vintage – David Maciulaitis from Auckland, New Zealand (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Boulton_%26_Watt_steam_engine,_Sydney_Powerhouse_Museum,_2014_(15240699214).jpg
+steam locomotive vintage – Petar Milošević (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Steam_locomotive_gear_(J%C5%BD_06-018;_Slovenia).jpg
+steam locomotive vintage – Kabelleger / David Gubler (http://www.bahnbilder.ch) (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:VRB_H_1-2_bei_Freibergen.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg
+balance scale old – Lilly_M (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+desk lamp night – Sihyeon0621 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Incandescent_bulb_lamp_glowing_on_a_desk_at_night.jpg
+desk lamp night – elPadawan (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Sir_Henry%27s_Night_Stand_(4145348386).jpg
+Ho Chi Minh City skyline – Tri Nguyen (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_skyline.jpg
+Ho Chi Minh City skyline – Xuanphuocle (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_2022_(3).jpg
+== FILE
+KP82501.mp4 KP82501.srt KP82501_anh.txt KP82501_bia.png KP82501_canh.json KP82501_chuong.txt KP82501_khung1.png KP82501_qc.txt KP82501_soat.txt KP82501_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem KP82501_khung1.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+KHÔNG THẤY LỖI HÌNH

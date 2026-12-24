@@ -1,0 +1,6 @@
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Chắc là muối."
+CẢNH BÁO cảnh 5: câu cụt thiếu chủ ngữ – "Venice nắm lấy đầu tiên."
+CẢNH BÁO cảnh 11: câu cụt thiếu chủ ngữ – "Bán đều thì đúng."
+CẢNH BÁO video chỉ 228 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.

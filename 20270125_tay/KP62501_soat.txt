@@ -1,0 +1,46 @@
+== SOÁT TỰ ĐỘNG KP62501 (2026-12-23 02:54 UTC) – thời lượng 236s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Cũng đúng."
+CẢNH BÁO cảnh 3: câu cụt thiếu chủ ngữ – "Nghe hơi lạ."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Trời mưa cũng trả."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Lễ tết cũng trả."
+CẢNH BÁO cảnh 9: câu cụt thiếu chủ ngữ – "Mà tiền thì không có."
+CẢNH BÁO cảnh 10: câu cụt thiếu chủ ngữ – "Nợ tới hạn lúc nào."
+CẢNH BÁO cảnh 11: câu cụt thiếu chủ ngữ – "Được mười thì thở nhẹ."
+CẢNH BÁO cảnh 13: câu cụt thiếu chủ ngữ – "Quản lý cũng chậm."
+CẢNH BÁO video chỉ 236 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.
+== ÂM LƯỢNG
+    I:         -11.3 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+toy store shelves – Mark Anderson (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Toys_%22R%22_Us_(closed),_Gateshead_-_geograph.org.uk_-_5892893.jpg
+toy store shelves – Phillip Pessar (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Toys_R_Us_Babies_R_Us_Closed_Miami_(42250163315).jpg
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+toy store shelves – Xnatedawgx (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Toys_%22R%22_Us_store_at_Denver_Premium_Outlets_2026-06-26.jpg
+Ho Chi Minh City skyline – Jim 陳 (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_(night).jpg
+Ho Chi Minh City skyline – Pimnl (CC0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg
+calculator notebook – Mister rf (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:TI_SR-10_Calculator.jpg
+calculator notebook – flamingo331 (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Calculator_(2198497019).jpg
+calculator notebook – Coyau (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Aurora_electronic_calculator_DT210_08.jpg
+calculator notebook – 軍事用懐中電灯 (CC BY 4.0) https://commons.wikimedia.org/wiki/File:CASIO_ELECTRONIC_CALCULATOR_MG-770.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg
+balance scale old – Lilly_M (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+teddy bear shelf – Dan Bollinger (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Teddy_Bear_-_13.jpg
+teddy bear shelf – W.carter (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Teddy_bear_hand_puppet_2.jpg
+teddy bear shelf – Diego Delso (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Comercio_de_peluches_en_Lima,_Per%C3%BA,_2015-07-28,_DD_47.JPG
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_1.jpg
+Ho Chi Minh City skyline – Tri Nguyen (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_skyline.jpg
+== FILE
+KP62501.mp4 KP62501.srt KP62501_anh.txt KP62501_bia.png KP62501_canh.json KP62501_chuong.txt KP62501_khung1.png KP62501_qc.txt KP62501_soat.txt KP62501_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem KP62501_khung1.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+00:01:00.000 – logo doanh nghiệp/ngân hàng thật
+00:02:00.000 – logo doanh nghiệp/ngân hàng thật

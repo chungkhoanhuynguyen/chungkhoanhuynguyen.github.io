@@ -1,0 +1,47 @@
+== SOÁT TỰ ĐỘNG KP50102 (2026-12-23 03:26 UTC) – thời lượng 247s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 2: câu cụt thiếu chủ ngữ – "Không ai lời ai lỗ."
+CẢNH BÁO cảnh 5: câu cụt thiếu chủ ngữ – "Chủ hụi phải bù."
+CẢNH BÁO cảnh 6: câu cụt thiếu chủ ngữ – "Nhìn dấu hiệu này."
+CẢNH BÁO cảnh 7: câu cụt thiếu chủ ngữ – "Chơi hụi không phạm luật."
+CẢNH BÁO cảnh 10: câu cụt thiếu chủ ngữ – "Có giấy có sổ không."
+CẢNH BÁO video chỉ 247 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 1 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:00:52 45 | rồi nhận về 45.
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+vietnam market women – McKay Savage from London, UK (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Vietnam_08_-_134-_Cai_Be_floating_market_(3185921110).jpg
+vietnam market women – Gzzz (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Market_tricycle_Vietnam.jpg
+vietnam market women – Franzfoto (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Can_Tho_City_-_Street_Market,_vegetable.jpg
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+Ho Chi Minh City skyline – Jim 陳 (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_(night).jpg
+dominoes falling – Helena Bonnevier (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Mynt_-_Ekonomiska_museet_-_Kungliga_myntkabinettet_-_DIG_61364.jpg
+dominoes falling – National Museum of American History (Public domain) https://commons.wikimedia.org/wiki/File:Argentina_1828_8_Escudos.jpg
+dominoes falling – anonymous (CC0) https://commons.wikimedia.org/wiki/File:India,_Kushan,_Vasudeva_II,_3rd_century_-_Coin_of_Kushan_King_Vasudeva_II_-_2011.212_-_Cleveland_Museum_of_Art.jpg
+dominoes falling – Anemonemma, Generalissima, 3df (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Coin_collection.jpg
+Ho Chi Minh City skyline – Pimnl (CC0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg
+signing contract pen paper – Blogtrepreneur (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg
+signing contract pen paper – Tony Webster from Portland, Oregon (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Document_File_Folders_(23665323559).jpg
+notebook pen desk – Shixart1985 (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Desk_with_notebook_pens_and_glasses.jpg
+notebook pen desk – www.Pixel.la Free Stock Photos (CC0) https://commons.wikimedia.org/wiki/File:Desk-laptop-notebook-pen_(23958719819).jpg
+notebook pen desk – Shixart1985 (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Writing_in_a_notebook_with_a_feather_pen_while_enjoying_coffee_at_a_desk_surrounded_by_flowers.jpg
+jars coins savings – Tyba198 (CC0) https://commons.wikimedia.org/wiki/File:Coins_and_beads.jpg
+jars coins savings – Daderot (Public domain) https://commons.wikimedia.org/wiki/File:Lucklum_hoard,_jar_with_120_coins,_c._1240_AD,_earthenware_and_silver_-_Braunschweigisches_Landesmuseum_-_DSC04589.JPG
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg
+balance scale old – Lilly_M (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_1.jpg
+Ho Chi Minh City skyline – Tri Nguyen (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_skyline.jpg
+== FILE
+KP50102.mp4 KP50102.srt KP50102_anh.txt KP50102_bia.png KP50102_canh.json KP50102_chuong.txt KP50102_khung1.png KP50102_qc.txt KP50102_soat.txt KP50102_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem KP50102_khung1.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+00:00:40.000 – ô số hoặc thẻ trống

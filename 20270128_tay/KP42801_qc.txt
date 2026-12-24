@@ -1,0 +1,10 @@
+CẢNH BÁO cảnh 3: câu cụt thiếu chủ ngữ – "Ai nghe cũng cười."
+CẢNH BÁO cảnh 3: câu cụt thiếu chủ ngữ – "Ông Silver thì không bỏ."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Bực mình lắm."
+CẢNH BÁO cảnh 6: câu cụt thiếu chủ ngữ – "Ế."
+CẢNH BÁO cảnh 6: câu cụt thiếu chủ ngữ – "Món hàng không đổi."
+CẢNH BÁO cảnh 9: câu cụt thiếu chủ ngữ – "Chút xíu thôi, mà đều."
+CẢNH BÁO cảnh 12: lặp từ liền nhau
+CẢNH BÁO video chỉ 226 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.

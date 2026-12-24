@@ -1,0 +1,13 @@
+CẢNH BÁO cảnh 2: câu cụt thiếu chủ ngữ – "Ông cũng gỡ."
+CẢNH BÁO cảnh 3: câu cụt thiếu chủ ngữ – "Nghe thì dễ lắm."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Mà không dễ."
+CẢNH BÁO cảnh 7: câu cụt thiếu chủ ngữ – "Rồi tới ngày bán."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Món hàng không đổi."
+CẢNH BÁO cảnh 9: câu cụt thiếu chủ ngữ – "Hãng làm gì?"
+CẢNH BÁO cảnh 9: câu cụt thiếu chủ ngữ – "Cái tên thì không."
+CẢNH BÁO cảnh 10: câu cụt thiếu chủ ngữ – "Lời nhiều là nhờ đâu?"
+CẢNH BÁO cảnh 11: câu cụt thiếu chủ ngữ – "Bốn câu để mang về."
+CẢNH BÁO cảnh 13: câu cụt thiếu chủ ngữ – "Kiên nhẫn là cần."
+CẢNH BÁO video chỉ 238 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.

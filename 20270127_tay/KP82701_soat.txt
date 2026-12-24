@@ -1,0 +1,50 @@
+== SOÁT TỰ ĐỘNG KP82701 (2026-12-23 03:03 UTC) – thời lượng 227s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 3: câu cụt thiếu chủ ngữ – "Mười phút phải xong hết."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Ai cũng bảo điên."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Đem về quán ăn."
+CẢNH BÁO video chỉ 227 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+airplane airport gate – Silver Dovelet (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Parked_Viva_Aerobus_airplane_at_a_gate_at_Calgary_International_Airport_(YYC).jpg
+airplane airport gate – Buckaroo bob 91 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Airplane_boarding_lobby.jpg
+airplane airport gate – Acroterion (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Southwest_Boeing_737-700_N947WN_BWI_MD1.jpg
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+airplane runway tropical – Special Collections from Callaghan NSW, Australia (Public domain) https://commons.wikimedia.org/wiki/File:Phosphate_conveyor,_Ocean_Island,_Nauru_(9626742272).jpg
+airplane runway tropical – DIAC images (CC BY 2.0) https://commons.wikimedia.org/wiki/File:IMA_transfer_to_Nauru_(7983319540).jpg
+airplane runway tropical – không rõ (Public domain) https://commons.wikimedia.org/wiki/File:Aerial_view_of_Nauru-mod.jpg
+airplane runway tropical – Philip A. Crowl and Edmund G. Love (Public domain) https://commons.wikimedia.org/wiki/File:Nauru_Island_under_attack_by_Liberator_bombers_of_the_Seventh_Air_Force.jpg
+Ho Chi Minh City skyline – Jim 陳 (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_(night).jpg
+airplane cockpit – flightlog (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Aircraft_instruments_OE-FMW_2013_02.jpg
+airplane cockpit – NASA Armstrong Flight Research Center / NASA (Public domain) https://commons.wikimedia.org/wiki/File:The_cockpit_and_instrument_panel_of_the_AD-1_aircraft_(E79-36067).jpg
+airplane cockpit – flightlog (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Aircraft_instruments_OE-FMW_2014_01.jpg
+Ho Chi Minh City skyline – Pimnl (CC0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg
+calculator paper – 軍事用懐中電灯 (CC BY 4.0) https://commons.wikimedia.org/wiki/File:CASIO_ELECTRONIC_CALCULATOR_MG-770.jpg
+calculator paper – Joost J. Bakker  IJmuiden (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Prinztronic_SR99M_pocket_calculator_made_in_Japan_(51878786866).jpg
+calculator paper – Mister rf (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:TI_SR-10_Calculator.jpg
+kitchen kettle – Afifa Afrin (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Dinner_table_arrangement_with_food_of_a_middle_class_Bangladeshi_family_01.jpg
+kitchen kettle – Jason M. C., Han (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Special_foods_%26_cuisines_in_Chongqing_-_Family_Dinner_3rd.jpg
+kitchen kettle – Gausanchennai (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Dining_table_1.jpg
+crowd airport – Sixflashphoto (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Boeing_737-700_of_Southwest_Airlines_preparing_to_Takeoff_KCMH_1.jpg
+crowd airport – Acroterion (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Southwest_Boeing_737-700_N955WN_BWI_MD3.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg
+balance scale old – Lilly_M (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+airplane sunset – Jarosław Góralczyk (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Sunset_above_the_sky_01.JPG
+airplane sunset – rumpleteaser from Nagoya, Japan (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Airplane_sky_(6088628530).jpg
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_1.jpg
+Ho Chi Minh City skyline – Tri Nguyen (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_skyline.jpg
+== FILE
+KP82701.mp4 KP82701.srt KP82701_anh.txt KP82701_bia.png KP82701_canh.json KP82701_chuong.txt KP82701_khung1.png KP82701_qc.txt KP82701_soat.txt KP82701_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem KP82701_khung1.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+00:02:00.000 – ô số hoặc thẻ trống

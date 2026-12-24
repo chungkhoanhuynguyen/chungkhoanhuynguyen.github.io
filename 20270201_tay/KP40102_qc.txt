@@ -1,0 +1,8 @@
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Không đâu."
+CẢNH BÁO cảnh 3: lặp từ liền nhau
+CẢNH BÁO cảnh 7: câu cụt thiếu chủ ngữ – "Quyền sở hữu là vậy."
+CẢNH BÁO cảnh 11: câu cụt thiếu chủ ngữ – "Ai đứng tên."
+CẢNH BÁO video chỉ 243 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 1 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:01:55 96 | nhờ chính ông Rogers giúp. Tới năm 96,

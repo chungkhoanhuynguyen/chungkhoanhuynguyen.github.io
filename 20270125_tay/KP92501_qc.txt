@@ -1,0 +1,7 @@
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Hết."
+CẢNH BÁO cảnh 11: câu cụt thiếu chủ ngữ – "Ai đo."
+CẢNH BÁO video chỉ 225 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 2 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:01:51 720 | Mỗi trưa bớt 720 nghìn.
+  00:01:51 720.000 | Mỗi trưa bớt 720 nghìn.

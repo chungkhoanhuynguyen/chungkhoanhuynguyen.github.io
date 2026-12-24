@@ -1,0 +1,55 @@
+== SOÁT TỰ ĐỘNG KP62701 (2026-12-23 03:01 UTC) – thời lượng 225s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Bốn mươi?"
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Năm mươi?"
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Mở hãng taxi, rồi bỏ."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Làm máy hút bụi, thua."
+CẢNH BÁO cảnh 5: câu cụt thiếu chủ ngữ – "Nhìn lại thì dễ thấy."
+CẢNH BÁO cảnh 6: câu cụt thiếu chủ ngữ – "Ông không mắng."
+CẢNH BÁO cảnh 9: câu cụt thiếu chủ ngữ – "Tới lúc nào thì dừng."
+CẢNH BÁO video chỉ 226 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 2 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:00:03 50 | anh chị đoán nó bao nhiêu tuổi? 40? 50?
+  00:01:23 1.000.000 | cái tay gắp bán được hơn 1 triệu chiếc.
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+hanafuda cards – Unknown authorUnknown author (Public domain) https://commons.wikimedia.org/wiki/File:Hand-painted_hanafuda_-_late_Edo_period.jpg
+hanafuda cards – Marcus Richert (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Hanafuda_Koi-Koi_Setup_2.jpg
+hanafuda cards – Marcus Richert (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Hanafuda_Koi-Koi_Setup_1.jpg
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+kyoto street – Redd Angelo reddangelo16 (CC0) https://commons.wikimedia.org/wiki/File:Women_Kimonos_Kyoto_Prefecture_(Unsplash).jpg
+kyoto street – Basile Morin (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Togetsu_Caf%C3%A9_old_building_with_yellow_lights_at_sunset_on_the_river_bank_of_Saganakanoshimacho_island,_Kyoto,_Japan.jpg
+kyoto street – David Monniaux (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Japan_Kyoto_Kinkakuji_DSC00117.jpg
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_1.jpg
+kyoto street – Basile Morin (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Katsura_River_bank_with_pleasure_boat_and_illuminated_building_at_sunset,_Kyoto,_Japan.jpg
+vintage toys – Elena Tartaglione (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Museo_Alpino_Duca_degli_Abruzzi,_Courmayeur_10.jpg
+vintage toys – Rundvald (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Joustra-Porsche-911-Turbo-Racing-Team.jpg
+vintage toys – Moxmarco (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Tin_toys_gas_pumps.jpg
+vintage toys – D J Shin (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Japanese_Vintage_Tin_-_Silver_Jet_-_2.jpg
+Ho Chi Minh City skyline – Jim 陳 (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_(night).jpg
+vintage toys – peterme (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Toy_cars_circa_1930s._Museu_do_Brinquedo_(Toy_Museum)_Sintra,_Portugal._30_September_2006_IMG_7767.jpg
+notebook pen desk – Shixart1985 (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Desk_with_notebook_pens_and_glasses.jpg
+notebook pen desk – www.Pixel.la Free Stock Photos (CC0) https://commons.wikimedia.org/wiki/File:Desk-laptop-notebook-pen_(23958719819).jpg
+notebook pen desk – Shixart1985 (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Writing_in_a_notebook_with_a_feather_pen_while_enjoying_coffee_at_a_desk_surrounded_by_flowers.jpg
+notebook pen desk – Shixart1985 (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Reading_materials_on_a_desk_with_glasses_a_pen_and_an_apple_nearby.jpg
+desk lamp – Sihyeon0621 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Incandescent_bulb_lamp_glowing_on_a_desk_at_night.jpg
+desk lamp – elPadawan (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Sir_Henry%27s_Night_Stand_(4145348386).jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg
+balance scale old – Lilly_M (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+hanafuda cards – fuzzcat (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Nintendo_Hanafuda.jpg
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_2.jpg
+Ho Chi Minh City skyline – Pimnl (CC0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg
+== FILE
+KP62701.mp4 KP62701.srt KP62701_anh.txt KP62701_bia.png KP62701_canh.json KP62701_chuong.txt KP62701_khung1.png KP62701_qc.txt KP62701_soat.txt KP62701_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem KP62701_khung1.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+00:00:20.000 – ảnh người thật/người nổi tiếng

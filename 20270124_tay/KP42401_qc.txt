@@ -1,0 +1,7 @@
+CẢNH BÁO cảnh 2: câu cụt thiếu chủ ngữ – "Tới nơi băng vẫn còn."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Rồi mọi thứ tệ hơn."
+CẢNH BÁO cảnh 9: câu cụt thiếu chủ ngữ – "Không phải."
+CẢNH BÁO video chỉ 232 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 1 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:00:49 1.809 | Từ năm 1.809 tới 13,

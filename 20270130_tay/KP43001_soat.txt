@@ -1,0 +1,44 @@
+== SOÁT TỰ ĐỘNG KP43001 (2026-12-23 03:13 UTC) – thời lượng 231s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Sửa mẫu?"
+CẢNH BÁO cảnh 3: câu cụt thiếu chủ ngữ – "Không đổ một giọt."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Cùng cái hộp ấy."
+CẢNH BÁO cảnh 7: câu cụt thiếu chủ ngữ – "Việc bán bùng lên."
+CẢNH BÁO cảnh 10: câu cụt thiếu chủ ngữ – "Rồi đời đổi."
+CẢNH BÁO video chỉ 231 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+plastic food containers – BrokenSphere (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Rectangular_plastic_food_containers.JPG
+plastic food containers – Choi Kwang-mo (CC0) https://commons.wikimedia.org/wiki/File:Plastic_food_containers_in_South_Korea.jpg
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+living room vintage – Andrey Korzun (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Interior_of_living_room_01.JPG
+living room vintage – Silar (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:02022_0033_Vintage_living_room_in_Galicia.jpg
+Ho Chi Minh City skyline – Jim 陳 (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_(night).jpg
+vintage magazine cover – Samuel Loxton (artist) (Public domain) https://commons.wikimedia.org/wiki/File:Western_Daily_Press_printing_press_1858.jpg
+vintage magazine cover – Samuel Loxton (artist) (Public domain) https://commons.wikimedia.org/wiki/File:Western_Daily_Press_printing_press_1908.jpg
+vintage magazine cover – không rõ (CC BY 4.0) https://commons.wikimedia.org/wiki/File:A_press_in_the_printing_house_Kaleva_1961_(JOKAKAL3B-9309).tif
+Ho Chi Minh City skyline – Pimnl (CC0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg
+vintage magazine cover – Miscellaneous Items in High Demand, PPOC, Library of Congres (Public domain) https://commons.wikimedia.org/wiki/File:Interior_view_of_newspaper_delivery_room_showing_man_taking_stack_of_newspapers_from_machine)_-_World-Telegram_photo_LCCN95506971.jpg
+Ho Chi Minh City skyline – Tri Nguyen (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_skyline.jpg
+notebook pen desk – Shixart1985 (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Desk_with_notebook_pens_and_glasses.jpg
+notebook pen desk – www.Pixel.la Free Stock Photos (CC0) https://commons.wikimedia.org/wiki/File:Desk-laptop-notebook-pen_(23958719819).jpg
+notebook pen desk – Shixart1985 (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Writing_in_a_notebook_with_a_feather_pen_while_enjoying_coffee_at_a_desk_surrounded_by_flowers.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg
+balance scale old – Lilly_M (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_1.jpg
+Ho Chi Minh City skyline – Xuanphuocle (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_2022_(3).jpg
+== FILE
+KP43001.mp4 KP43001.srt KP43001_anh.txt KP43001_bia.png KP43001_canh.json KP43001_chuong.txt KP43001_khung1.png KP43001_qc.txt KP43001_soat.txt KP43001_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem KP43001_khung1.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+KHÔNG THẤY LỖI HÌNH

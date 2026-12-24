@@ -1,0 +1,44 @@
+== SOÁT TỰ ĐỘNG KP22701 (2026-12-23 03:03 UTC) – thời lượng 235s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 6: câu cụt thiếu chủ ngữ – "Có người đã thử."
+CẢNH BÁO cảnh 13: câu cụt thiếu chủ ngữ – "Có thể lắm."
+CẢNH BÁO video chỉ 236 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.
+== ÂM LƯỢNG
+    I:         -11.3 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+vintage typewriter – Mathieu Landretti (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Numerical_Keys_on_a_Vintage_Typewriter.jpg
+vintage typewriter – Jorge Royan (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Vienna_-_Vintage_typewriter_-_0141.jpg
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+vintage typewriter – Jorge Royan (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Paris_-_A_vintage_Corona_folding_typewriter_-_2642.jpg
+vintage office desk – Jadon Barnes xjadonx (CC0) https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg
+vintage office desk – Ser Amantio di Nicolao (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Empty_office_in_a_coworking_building.jpg
+vintage office desk – Np6824 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Empty_room_of_office.jpg
+computer mouse old – ValorosoIT (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:IBM_5155_vintage_portable_computer,_IBM_PC_DOS,_ValorosoIT.jpg
+computer mouse old – Ethan Long (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:IBM_Personal_Computer_XT_with_5153_Color_Monitor_(53998049768).jpg
+computer mouse old – Nick Bair from United States (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:IBM_Model_M_SSK_(19313574711).jpg
+Ho Chi Minh City skyline – Jim 陳 (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_(night).jpg
+calendar page – Nesnad (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Desk_calendar_2022_July_11_-_03-53PM.jpeg
+calendar page – Władysław Bogaczewicz (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Kazimierz_Da%C5%84czak_-_kalendarz_z_dat%C4%85_%C5%9Bmiertelnego_postrza%C5%82u.tif
+smartphone app – Sygmoral (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Smartphone_cracked_screen.jpg
+smartphone app – Land Rover MENA (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Smartphone_screen_with_Land_Rover_apps.jpg
+smartphone app – Océanos y dados (CC0) https://commons.wikimedia.org/wiki/File:Smartphone_Use.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg
+balance scale old – Lilly_M (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+vintage typewriter – পাপৰি বৰা (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Vintage_Typewriter.jpg
+vintage typewriter – Bhullargraphic (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Vintage_Imperial_Typewriter_The_Good_Companion_Close_Up.jpg
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_1.jpg
+Ho Chi Minh City skyline – Pimnl (CC0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg
+== FILE
+KP22701.mp4 KP22701.srt KP22701_anh.txt KP22701_bia.png KP22701_canh.json KP22701_chuong.txt KP22701_khung1.png KP22701_qc.txt KP22701_soat.txt KP22701_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem KP22701_khung1.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+00:03:40.000 – chữ chìm vào nền tối khó đọc

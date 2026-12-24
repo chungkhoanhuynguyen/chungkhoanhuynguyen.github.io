@@ -1,0 +1,7 @@
+CẢNH BÁO cảnh 3: câu cụt thiếu chủ ngữ – "Câu nào cũng đúng."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Câu ấy chẳng tốn gì."
+CẢNH BÁO video chỉ 223 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 2 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:00:43 31 | 31 triệu lọ được lấy về,
+  00:00:43 31.000.000 | 31 triệu lọ được lấy về,

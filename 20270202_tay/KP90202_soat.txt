@@ -1,0 +1,49 @@
+== SOÁT TỰ ĐỘNG KP90202 (2026-12-23 03:18 UTC) – thời lượng 241s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 3: câu cụt thiếu chủ ngữ – "Gấp bảy mươi lăm lần."
+CẢNH BÁO cảnh 9: câu cụt thiếu chủ ngữ – "Câu thứ ba nhớ giùm."
+CẢNH BÁO cảnh 12: lặp từ liền nhau
+CẢNH BÁO cảnh 13: câu cụt thiếu chủ ngữ – "Vẫn phải tính."
+CẢNH BÁO video chỉ 242 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 1 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:00:33 75 | Bán ra 15 đô la. Gấp 75 lần.
+== ÂM LƯỢNG
+    I:         -11.3 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+gold rush miners – George H. Johnson (Public domain) https://commons.wikimedia.org/wiki/File:California_gold_miners_with_long_tom.jpg
+gold rush miners – Chassevent (Public domain) https://commons.wikimedia.org/wiki/File:Mexican-Californio_miner_during_the_California_Gold_Rush.jpg
+san francisco 1850 – Unknown authorUnknown author (Public domain) https://commons.wikimedia.org/wiki/File:SanFranciscoharbor1851c_sharp.jpg
+san francisco 1850 – Kuchel, Charles Conrad (Public domain) https://commons.wikimedia.org/wiki/File:JOHNSON1850_SAN_FRANCISCO_1850.jpg
+san francisco 1850 – George Henry Burgess (Public domain) https://commons.wikimedia.org/wiki/File:%27View_of_San_Francisco_in_1850%27,_1878,_oil_on_canvas_painting_by_George_Henry_Burgess,_1878.jpg
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+Ho Chi Minh City skyline – Jim 陳 (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_(night).jpg
+smartphone app – Sygmoral (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Smartphone_cracked_screen.jpg
+smartphone app – Land Rover MENA (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Smartphone_screen_with_Land_Rover_apps.jpg
+smartphone app – Océanos y dados (CC0) https://commons.wikimedia.org/wiki/File:Smartphone_Use.jpg
+smartphone app – Skitterphoto (CC0) https://commons.wikimedia.org/wiki/File:Smartphone_display_screen.jpg
+notebook pen desk – Shixart1985 (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Desk_with_notebook_pens_and_glasses.jpg
+notebook pen desk – www.Pixel.la Free Stock Photos (CC0) https://commons.wikimedia.org/wiki/File:Desk-laptop-notebook-pen_(23958719819).jpg
+notebook pen desk – Shixart1985 (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Writing_in_a_notebook_with_a_feather_pen_while_enjoying_coffee_at_a_desk_surrounded_by_flowers.jpg
+sutter mill gold – Nick Ares from Auburn, CA, United States (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Sutter%27s_Mill_(4094149651).jpg
+sutter mill gold – R. H. Vance (Public domain) https://commons.wikimedia.org/wiki/File:Sutters_Mill.jpg
+sutter mill gold – Guywelch2000 (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Sutter%E2%80%99s_Mill_site_commemorative_plaque,_Coloma,_California.jpg
+old bottles wooden table – Cindy Shebley (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Group_of_Vintage_Antique_Glass_Medicine_Bottles_(44192671320).jpg
+old bottles wooden table – Thomas Quine (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Antique_glass_bottles_(28463965743).jpg
+old bottles wooden table – Deror_avi (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Medicine_Bottles_IMG_9734.JPG
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg
+balance scale old – Lilly_M (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_1.jpg
+Ho Chi Minh City skyline – Pimnl (CC0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg
+== FILE
+KP90202.mp4 KP90202.srt KP90202_anh.txt KP90202_bia.png KP90202_canh.json KP90202_chuong.txt KP90202_khung1.png KP90202_qc.txt KP90202_soat.txt KP90202_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem KP90202_khung1.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+00:01:20.000 – Wells và Fargo

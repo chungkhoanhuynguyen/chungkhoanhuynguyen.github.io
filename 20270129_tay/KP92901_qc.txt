@@ -1,0 +1,9 @@
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Có thật."
+CẢNH BÁO cảnh 5: lặp từ liền nhau
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Vỏ thì rồi sẽ cũ."
+CẢNH BÁO cảnh 12: câu cụt thiếu chủ ngữ – "Chẳng ai biết trước được."
+CẢNH BÁO video chỉ 231 giây (kênh chính nên 8–12 phút)
+CẢNH BÁO 40 ký tự đầu (mobile) chưa có con số
+
+CẢNH BÁO whisper: 1 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:01:02 105 | 105 năm bán hàng từ xa, kho bãi,

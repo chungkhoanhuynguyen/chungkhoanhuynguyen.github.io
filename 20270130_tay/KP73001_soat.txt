@@ -1,0 +1,45 @@
+== SOÁT TỰ ĐỘNG KP73001 (2026-12-23 03:11 UTC) – thời lượng 234s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Bạn bè tưởng ông điên."
+CẢNH BÁO cảnh 7: câu cụt thiếu chủ ngữ – "Mẹo này già lắm rồi."
+CẢNH BÁO cảnh 9: lặp từ liền nhau
+CẢNH BÁO cảnh 14: câu cụt thiếu chủ ngữ – "Chắc chỉ để dễ ăn."
+CẢNH BÁO video chỉ 235 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 1 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:00:17 15 | học việc làm kẹo từ năm 15 tuổi.
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+chocolate bar – Veganbaking.net from USA (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Silikomart_Chocolate_Molds_(4275027189).jpg
+chocolate bar – Narek75 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Chocolate_Production_in_Armenia_1.jpg
+chocolate bar – Narek75 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Chocolate_Production_in_Armenia_03.jpg
+Hanoi skyline – NKSTTSSHNVN (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Hanoi_Skyline_-_NKS.jpg
+caramel candy – No machine-readable author provided. Rainer Zenz assumed (ba (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Caramel-2.jpg
+caramel candy – Evan-Amos (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Caramels.jpg
+caramel candy – Photo by and (c)2006 Derek Ramsey (Ram-Man) (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Caramel_Peanut_Candy_Apples_2592px.jpg
+Hanoi skyline – Ongbac9999 (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Hanoi_Skyline_panorama.JPG
+Hanoi skyline – Quangnlnhe182394 (CC0) https://commons.wikimedia.org/wiki/File:Hanoi_skyline_with_Ba_Vi_Mountain.jpg
+small town street – SharonPapierdreams (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Unadilla_Main_Street_Historic_District_Otoe_Co_NE_north_and_east_facades.jpg
+small town street – Faith Wilson from Woodinville, WA, U.S.A. (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Small_town_evening_(4691861030).jpg
+small town street – Aussie~mobs (Public domain) https://commons.wikimedia.org/wiki/File:Main_Street_in_Sarina,_looking_south,_Qld_-_1930s.jpg
+Hanoi skyline – Ongbac9999 (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Hanoi_skyline_panorama_1..JPG
+construction crane building – Lee Ann Ratledge (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Red_Tower_Crane_-_Knoxville,_Tennessee_-_October_18,_2014.jpg
+construction crane building – Dmitry Ivanov. (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Liebherr_tower_crane_at_reconstruction_of_the_GES-2_in_Moscow.jpg
+construction crane building – Dietmar Rabich (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Br%C3%BCckenbaustelle_der_Deutschen_Bahn_--_2016_--_2011.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg
+balance scale old – Lilly_M (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_1.jpg
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+== FILE
+KP73001.mp4 KP73001.srt KP73001_anh.txt KP73001_bia.png KP73001_canh.json KP73001_chuong.txt KP73001_khung1.png KP73001_qc.txt KP73001_soat.txt KP73001_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem KP73001_khung1.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+KHÔNG THẤY LỖI HÌNH

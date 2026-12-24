@@ -1,0 +1,25 @@
+total 146768
+drwxr-xr-x 2 runner runner     4096 Dec 24 21:24 .
+drwxr-xr-x 3 runner runner     4096 Dec 24 21:24 ..
+-rw-r--r-- 1 runner runner 94995425 Dec 24 21:24 DP2212EN.mp4
+-rw-r--r-- 1 runner runner    13391 Dec 24 21:24 DP2212EN.srt
+-rw-r--r-- 1 runner runner 20603915 Dec 24 21:24 DP2212EN_R1.mp4
+-rw-r--r-- 1 runner runner  7841964 Dec 24 21:24 DP2212EN_S1.mp4
+-rw-r--r-- 1 runner runner 10897392 Dec 24 21:24 DP2212EN_S2.mp4
+-rw-r--r-- 1 runner runner 11460705 Dec 24 21:24 DP2212EN_S3.mp4
+-rw-r--r-- 1 runner runner     4186 Dec 24 21:24 DP2212EN_anh.txt
+-rw-r--r-- 1 runner runner   583528 Dec 24 21:24 DP2212EN_bia.png
+-rw-r--r-- 1 runner runner   271535 Dec 24 21:24 DP2212EN_bia3.png
+-rw-r--r-- 1 runner runner   568330 Dec 24 21:24 DP2212EN_bia_b.png
+-rw-r--r-- 1 runner runner   582662 Dec 24 21:24 DP2212EN_bia_c.png
+-rw-r--r-- 1 runner runner     5292 Dec 24 21:24 DP2212EN_canh.json
+-rw-r--r-- 1 runner runner      257 Dec 24 21:24 DP2212EN_chuong.txt
+-rw-r--r-- 1 runner runner  1307204 Dec 24 21:24 DP2212EN_khung1.png
+-rw-r--r-- 1 runner runner      145 Dec 24 21:24 DP2212EN_qc.txt
+-rw-r--r-- 1 runner runner      388 Dec 24 21:24 DP2212EN_shorts.json
+-rw-r--r-- 1 runner runner  1075754 Dec 24 21:24 DP2212EN_shorts.png
+-rw-r--r-- 1 runner runner     5283 Dec 24 21:24 DP2212EN_soat.txt
+-rw-r--r-- 1 runner runner     8052 Dec 24 21:24 DP2212EN_wsp.txt
+-rw-r--r-- 1 runner runner        0 Dec 24 21:24 TRANG_THAI.txt
+-rw-r--r-- 1 runner runner     3893 Dec 24 21:24 meta.json
+run: https://github.com/chungkhoanhuynguyen/chungkhoanhuynguyen.github.io/actions/runs/51636745017
