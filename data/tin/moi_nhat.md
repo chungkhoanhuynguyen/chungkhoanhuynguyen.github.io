@@ -69,9 +69,9 @@
 - **[4] Trung Quốc khai trừ khỏi Đảng cựu Thị trưởng Trùng Khánh** – Tuổi Trẻ Thế giới · 12/23/2026 11:28
   Trung Quốc cho biết cựu Thị trưởng Trùng Khánh Hồ Hoành Hoa (Hu Henghua) đã lạm dụng chức quyền, đưa ra những quyết định trái quy định, gây tổn thất đặc biệt nghiêm trọng đến lợi ích của Đảng, Nhà nước và Nhân dân Trung 
   https://tuoitre.vn/trung-quoc-khai-tru-khoi-dang-cuu-thi-truong-trung-khanh-100261223220545467.htm
-- **[4] Dự luật chip mới của Mỹ: Vì sao cả Trung Quốc và châu Âu đều lên tiếng chỉ trích?** – Tuổi Trẻ Thế giới · 12/22/2026 8:08:
-  Gói dự luật kiểm soát xuất khẩu chip vừa được Quốc hội Mỹ thông qua với tỉ lệ áp đảo 331-0.
-  https://tuoitre.vn/du-luat-chip-moi-cua-my-vi-sao-ca-trung-quoc-va-chau-au-deu-len-tieng-chi-trich-100261222190958182.htm
+- **[4] Mỹ-Trung Quốc gia hạn đình chiến thương mại** – Thanh Niên Thế giới · Thu, 24 Dec 26 1
+  Chính quyền Tổng thống Mỹ Donald Trump ngày 23.12 thông báo Mỹ và Trung Quốc đã nhất trí gia hạn đình chiến thương mại song phương thêm 6 tháng, theo Reuters.
+  https://thanhnien.vn/my-trung-quoc-gia-han-dinh-chien-thuong-mai-185261224141233193.htm
 - **[4] Trung Quốc công bố kết quả điều tra, khai trừ đảng cựu Thị trưởng Trùng Khánh** – Thanh Niên Thế giới · Thu, 24 Dec 26 1
   Cựu Thị trưởng thành phố Trùng Khánh Hồ Hoành Hoa đã bị khai trừ khỏi đảng Cộng sản Trung Quốc (CPC), theo Tân Hoa xã dẫn tuyên bố ngày 23.12 từ cơ quan chống tham nhũng hàng đầu của nước này.
   https://thanhnien.vn/trung-quoc-cong-bo-ket-qua-dieu-tra-khai-tru-dang-cuu-thi-truong-trung-khanh-185261224114010294.htm
