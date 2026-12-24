@@ -160,3 +160,12 @@ Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D
 - LỘ LỜI GIẢI là lỗi 4 lượt liền: trước khi nộp viết ra lời giải 3 chi tiết, grep từng ý trong tiêu đề/bìa/badge/MT/fb_post/cap/lời thoại trước chương ghép.
 - Không trùng: toàn bộ danh sách 23/12 + lương tối thiểu 2027, sắm Tết, nhập khẩu Trung Quốc, đổi tiền 1985, VN–Thái PPP, 100 triệu vàng/sổ 2026, nhà ở xã hội, nợ Mỹ, lương hưu 8%, VN-Index trước Tết.
 - Mỗi biên kịch ≤18 lượt WebSearch/WebFetch cho MỖI video; đọc file mẫu 1 lần dùng cho cả 2 video.
+
+## Bổ sung 25/12 03:00 (lỗi người chấm bắt lượt 25/12 – 10 video 30–31/12)
+- LỘ LỜI GIẢI lần 5: chỗ hay lộ nhất là CẢNH "BA CÂU HỎI" ngay trước chương ghép (HU, NL, CD, VM, AN) và câu giới thiệu vật ở 60s đầu (KT "đã mười tám tuổi", VX "đã tạm ngừng thu"). Ba câu hỏi chỉ được hỏi "X thì liên quan gì?", không gợi hướng trả lời.
+- Số khuyến mãi/hiệu lực hết ĐÚNG NGÀY ĐĂNG không lên tiêu đề (CD 8,8% tới 31/12) – chọn cặp số còn hiệu lực sau ngày đăng.
+- Tiêu đề "0 đồng hay 3 triệu" phải nói rõ mỗi số là tiền gì (đo / sửa). Bìa số của ĐỀ XUẤT luôn có "?".
+- Lịch sử: tìm lệnh/văn bản SỬA sau đó (Mỹ 28/12/1933 bỏ mức giữ 100 đô của lệnh 5/4/1933), không dừng ở văn bản đầu.
+- Đề về quy định: tra văn bản cùng đề tài 60 ngày gần nhất trước khi viết (TK thiếu NĐ 436/2026; DL phải thay NĐ 88/2019 bằng NĐ 340/2025).
+- Không tự suy "có người thiệt" khi không nguồn nào nói; suy luận cách tính thì ghi trên màn "em hiểu theo khoản…, cần cơ quan … xác nhận".
+- Cảnh ngân hàng tránh chiều thứ Bảy/Chủ nhật (quầy nghỉ).
