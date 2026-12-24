@@ -1,0 +1,353 @@
+[
+ {
+  "key": "SN2412LAISUAT",
+  "tieu_de": "Lãi suất tiết kiệm hôm nay 9%: nhà mình có được hưởng thật?",
+  "hook": [
+   "LÃI 9% CÓ THẬT?",
+   "ĐỌC KỸ ĐIỀU KIỆN"
+  ],
+  "nhan": "ĐỌC BẢNG LÃI SUẤT · 21/12/2026",
+  "short_caption": "Ngày 21/12/2026 lãi tiết kiệm 12 tháng niêm yết cao nhất 7%/năm; mức 9–9,1% chỉ kèm điều kiện khách mới, kỳ hạn hoặc phê duyệt riêng. Nguồn: VnEconomy 21/12, Doanh nhân - Báo Pháp luật 19/12/2026.",
+  "tags": [
+   "laisuat",
+   "laisuattietkiem",
+   "laisuathomnay",
+   "guitietkiem",
+   "nganhang",
+   "huynguyenchungkhoan"
+  ],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ CHỌN GÌ?",
+   "loi": "Lãi 7% niêm yết rõ ràng và lãi 9% kèm điều kiện, anh chị A: gửi ngân hàng quen, hay B: chuyển sang nơi lãi cao?",
+   "loi_doc": "Lãi bảy phần trăm niêm yết rõ ràng và lãi chín phần trăm kèm điều kiện, anh chị A: gửi ngân hàng quen, hay B: chuyển sang nơi lãi cao?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ CHỌN GÌ?",
+    "dong": [
+     [
+      "A: NGÂN HÀNG QUEN",
+      64,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: NƠI LÃI CAO",
+      64,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "broll": [],
+  "broll_tim": "bank savings money counting cash",
+  "nguon_nen_ngan": "VnEconomy 21/12/2026; Doanh nhân - Báo Pháp luật 19/12/2026; Wikimedia Commons",
+  "canh": [
+   {
+    "chu_to": "LÃI 9% CÓ THẬT?",
+    "loi": "Anh chị có khoản tiền để dành, thấy quảng cáo lãi 9% mỗi năm, có nên tin ngay không? Xem đến cuối nhé, điều thứ hai mới bất ngờ. Khảo sát 33 ngân hàng vừa công bố ngày 21/12 cho thấy mức niêm yết kỳ hạn 12 tháng cao nhất chỉ 7% mỗi năm.",
+    "loi_doc": "Anh chị có khoản tiền để dành, thấy quảng cáo lãi chín phần trăm mỗi năm, có nên tin ngay không? Xem đến cuối nhé, điều thứ hai mới bất ngờ. Khảo sát ba mươi ba ngân hàng vừa công bố ngày hai mươi mốt tháng mười hai cho thấy mức niêm yết kỳ hạn mười hai tháng cao nhất chỉ bảy phần trăm mỗi năm.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "KỲ HẠN 12 THÁNG · 21/12",
+     "dong": [
+      [
+       "CAO NHẤT 7%/NĂM",
+       90,
+       "vang"
+      ],
+      [
+       "KHẢO SÁT 33 NGÂN HÀNG",
+       50,
+       "trang"
+      ]
+     ],
+     "nguon": "VnEconomy 21/12/2026"
+    },
+    "tu_khoa": [
+     "9%",
+     "7%"
+    ],
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "LÃI 9% CÓ THẬT?",
+      "ĐỌC KỸ ĐIỀU KIỆN"
+     ],
+     "lat": "ĐIỀU THỨ 2 MỚI BẤT NGỜ",
+     "tu": "điều thứ hai",
+     "phu": "VnEconomy 21/12/2026"
+    }
+   },
+   {
+    "chu_to": "AI TRẢ BAO NHIÊU",
+    "loi": "Cụ thể, mức 7% chỉ có ở ba nơi là MBV, Sacombank và VCBNeo. Ba ngân hàng vốn nhà nước BIDV, Vietcombank, VietinBank cùng trả 6,8%. VPBank 6,6%, còn Agribank 5,4% mỗi năm.",
+    "loi_doc": "Cụ thể, mức bảy phần trăm chỉ có ở ba nơi là MBV, Sacombank và VCBNeo. Ba ngân hàng vốn nhà nước BIDV, Vietcombank, VietinBank cùng trả sáu phẩy tám phần trăm. VPBank sáu phẩy sáu phần trăm, còn Agribank năm phẩy bốn phần trăm mỗi năm.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "LÃI 12 THÁNG TRỰC TUYẾN 21/12 (%/NĂM)",
+     "nguon": "VnEconomy 21/12/2026",
+     "hang": [
+      [
+       "MBV/SACOM/VCBNEO",
+       7.0
+      ],
+      [
+       "BIDV/VCB/VTB",
+       6.8
+      ],
+      [
+       "VPBANK",
+       6.6
+      ],
+      [
+       "AGRIBANK",
+       5.4
+      ]
+     ],
+     "noi": [
+      0
+     ],
+     "dv": "%",
+     "max": 8,
+     "min": 0,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "6,8%",
+     "5,4%"
+    ]
+   },
+   {
+    "chu_to": "LÃI ĐANG HẠ NHIỆT",
+    "loi": "Và lãi suất đang hạ nhiệt chứ không tăng. Ngày 16/11 còn năm ngân hàng niêm yết 7%, đến 21/12 chỉ còn ba. Theo SHS Research, lãi 12 tháng bình quân bốn nhóm ngân hàng đã giảm từ đỉnh 6,3% hồi tháng 6 xuống 5,6% trong tháng 11.",
+    "loi_doc": "Và lãi suất đang hạ nhiệt chứ không tăng. Ngày mười sáu tháng mười một còn năm ngân hàng niêm yết bảy phần trăm, đến hai mươi mốt tháng mười hai chỉ còn ba. Theo SHS Research, lãi mười hai tháng bình quân bốn nhóm ngân hàng đã giảm từ đỉnh sáu phẩy ba phần trăm hồi tháng sáu xuống năm phẩy sáu phần trăm trong tháng mười một.",
+    "anh": [],
+    "the": {
+     "loai": "duong",
+     "tieu": "LÃI 12 THÁNG BÌNH QUÂN (%/NĂM)",
+     "nguon": "Doanh nhân - Báo Pháp luật 19/12/2026 (SHS Research)",
+     "diem": [
+      6.3,
+      5.6
+     ],
+     "nhan": [
+      "T6/2026",
+      "T11/2026"
+     ],
+     "dv": "%",
+     "nd": 1,
+     "nhan_so": "Lãi niêm yết 12 tháng"
+    },
+    "tu_khoa": [
+     "6,3%",
+     "5,6%"
+    ]
+   },
+   {
+    "chu_to": "NHƯNG KHOAN",
+    "loi": "Nhưng khoan, vậy con số 9% lấy từ đâu? Cake by VPBank cộng thêm 2,2 điểm trên mức 6,9%, lên tối đa 9,1%, nhưng chỉ cho khách hàng mới, từ 1/12 đến 31/12. Vikki Bank trả tối đa 9% cho kỳ hạn 6 tháng, gửi từ 10 triệu.",
+    "loi_doc": "Nhưng khoan, vậy con số chín phần trăm lấy từ đâu? Cake by VPBank cộng thêm hai phẩy hai điểm trên mức sáu phẩy chín phần trăm, lên tối đa chín phẩy một phần trăm, nhưng chỉ cho khách hàng mới, từ ngày một đến ngày ba mươi mốt tháng mười hai. Vikki Bank trả tối đa chín phần trăm cho kỳ hạn sáu tháng, gửi từ mười triệu.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "LÃI 9% ĐI KÈM ĐIỀU KIỆN",
+     "dong": [
+      [
+       "CAKE 9,1%: KHÁCH MỚI, ĐẾN 31/12",
+       46,
+       "vang"
+      ],
+      [
+       "VIKKI 9%: KỲ HẠN 6 THÁNG, TỪ 10 TRIỆU",
+       42,
+       "trang"
+      ],
+      [
+       "CHỈ KHÁCH MỚI · CÓ THỜI HẠN",
+       46,
+       "do"
+      ]
+     ],
+     "nguon": "Doanh nhân - Báo Pháp luật 19/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "9,1%"
+    ],
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "CAKE BY VPBANK · %/NĂM",
+     "a": [
+      "NIÊM YẾT",
+      6.9
+     ],
+     "b": [
+      "KHÁCH MỚI TỐI ĐA",
+      9.1
+     ],
+     "dv": "%",
+     "tu_b": "9,1%",
+     "max": 10,
+     "nguon": "Doanh nhân - Báo Pháp luật 19/12/2026"
+    }
+   },
+   {
+    "chu_to": "1 TỶ CHÊNH BAO NHIÊU",
+    "loi": "Tính cho dễ hình dung. Gửi 1 tỷ đồng ở mức 9,1%, bài báo ước tiền lãi khoảng 91 triệu sau 12 tháng. Ở mức 6,8% thì chỉ khoảng 68 triệu.",
+    "loi_doc": "Tính cho dễ hình dung. Gửi một tỷ đồng ở mức chín phẩy một phần trăm, bài báo ước tiền lãi khoảng chín mươi mốt triệu sau mười hai tháng. Ở mức sáu phẩy tám phần trăm thì chỉ khoảng sáu mươi tám triệu.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "LÃI 12 THÁNG TRÊN 1 TỶ (TRIỆU ĐỒNG)",
+     "nguon": "Tính từ Doanh nhân - Báo Pháp luật 19/12/2026; VnEconomy 21/12/2026",
+     "hang": [
+      [
+       "MỨC 6,8%",
+       68
+      ],
+      [
+       "MỨC 9,1%",
+       91
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 100,
+     "min": 0,
+     "nd": 0
+    },
+    "tu_khoa": [
+     "91 triệu",
+     "68 triệu"
+    ],
+    "dt": {
+     "loai": "so_sanh",
+     "tieu": "GỬI 1 TỶ · 12 THÁNG · TRIỆU ĐỒNG",
+     "a": [
+      "6,8%/NĂM",
+      68
+     ],
+     "b": [
+      "9,1%/NĂM",
+      91
+     ],
+     "dv": "",
+     "tu_b": "91",
+     "max": 100,
+     "nguon": "Tính từ Doanh nhân - Báo Pháp luật 19/12/2026"
+    }
+   },
+   {
+    "chu_to": "CHO VAY VƯỢT TIỀN GỬI",
+    "loi": "Còn điều thứ hai mới thật sự bất ngờ: vì sao ngân hàng phải chào lãi cao? Đến 30/11, dư nợ tín dụng toàn hệ thống đạt 21,1 triệu tỷ, tăng 14,7%. Tiền huy động chỉ khoảng 20 triệu tỷ, tăng 14,1%. Tức là cho vay đang vượt tiền gửi hơn 1 triệu tỷ đồng.",
+    "loi_doc": "Còn điều thứ hai mới thật sự bất ngờ: vì sao ngân hàng phải chào lãi cao? Đến ba mươi tháng mười một, dư nợ tín dụng toàn hệ thống đạt hai mươi mốt phẩy một triệu tỷ, tăng mười bốn phẩy bảy phần trăm. Tiền huy động chỉ khoảng hai mươi triệu tỷ, tăng mười bốn phẩy một phần trăm. Tức là cho vay đang vượt tiền gửi hơn một triệu tỷ đồng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "ĐẾN 30/11/2026 (TRIỆU TỶ ĐỒNG)",
+     "nguon": "Doanh nhân - Báo Pháp luật 19/12/2026 (SHS Research)",
+     "hang": [
+      [
+       "DƯ NỢ TÍN DỤNG",
+       21.1
+      ],
+      [
+       "TIỀN HUY ĐỘNG",
+       20.04
+      ]
+     ],
+     "noi": [
+      0
+     ],
+     "dv": "",
+     "max": 22,
+     "min": 0,
+     "nd": 2
+    },
+    "tu_khoa": [
+     "21,1",
+     "vượt tiền gửi"
+    ]
+   },
+   {
+    "chu_to": "CÔNG BẰNG MÀ NÓI",
+    "loi": "Công bằng mà nói, mức trên 9% là ngoại lệ, không phải mặt bằng chung. Nó gắn với khách mới, số tiền, kỳ hạn hoặc phê duyệt riêng, và có hạn đến cuối tháng. Con số 91 triệu cũng chỉ là ước tính. Trước khi chuyển tiền, anh chị nên đọc kỹ điều kiện, nhất là quy định khi rút trước hạn.",
+    "loi_doc": "Công bằng mà nói, mức trên chín phần trăm là ngoại lệ, không phải mặt bằng chung. Nó gắn với khách mới, số tiền, kỳ hạn hoặc phê duyệt riêng, và có hạn đến cuối tháng. Con số chín mươi mốt triệu cũng chỉ là ước tính. Trước khi chuyển tiền, anh chị nên đọc kỹ điều kiện, nhất là quy định khi rút trước hạn.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "HAI MẶT CỦA LÃI CAO",
+     "dong": [
+      [
+       "9% LÀ NGOẠI LỆ",
+       70,
+       "do"
+      ],
+      [
+       "CÓ ĐIỀU KIỆN · CÓ THỜI HẠN",
+       48,
+       "trang"
+      ],
+      [
+       "ĐỌC KỸ QUY ĐỊNH RÚT TRƯỚC HẠN",
+       44,
+       "vang"
+      ]
+     ],
+     "nguon": "Doanh nhân - Báo Pháp luật 19/12/2026"
+    },
+    "tu_khoa": [
+     "ngoại lệ",
+     "rút trước hạn"
+    ]
+   }
+  ]
+ }
+]
