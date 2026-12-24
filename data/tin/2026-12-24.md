@@ -3,9 +3,6 @@
 - **[6] Bộ trưởng Chiến tranh Mỹ bị yêu cầu ra điều trần về cuộc chiến chống Iran** – Tuổi Trẻ Thế giới · 12/22/2026 11:28
   Bộ trưởng Pete Hegseth được yêu cầu giải trình về hàng loạt vấn đề liên quan đến cuộc chiến tại Iran, từ thương vong, chi phí quân sự đến chiến lược kết thúc xung đột.
   https://tuoitre.vn/bo-truong-chien-tranh-my-bi-yeu-cau-dieu-tran-ve-cuoc-chien-chong-iran-100261222230907662.htm
-- **[6] Iran tuyên bố tấn công hệ thống Patriot của Mỹ tại Kuwait** – Tuổi Trẻ Thế giới · 12/22/2026 10:21
-  Iran tuyên bố đã sử dụng tên lửa tấn công vị trí triển khai hệ thống Patriot của Mỹ tại một căn cứ không quân ở Kuwait.
-  https://tuoitre.vn/iran-tuyen-bo-tan-cong-he-thong-patriot-cua-my-tai-kuwait-100261222090916955.htm
 - **[6] Tàu sân bay Liêu Ninh của Trung Quốc lập kỷ lục triển khai dài ngày** – Thanh Niên Thế giới · Tue, 22 Dec 26 1
   Nhóm tác chiến tàu sân bay Liêu Ninh của Trung Quốc vừa hoàn thành đợt huấn luyện kéo dài hơn 2 tháng mà không ghé cảng, lập kỷ lục thời gian hoạt động liên tục trên biển từ trước đến nay của nhóm tàu này.
   https://thanhnien.vn/tau-san-bay-lieu-ninh-cua-trung-quoc-lap-ky-luc-trien-khai-dai-ngay-185261222172619835.htm
@@ -30,6 +27,9 @@
 - **[5] Ông Trump để ngỏ khả năng ký dự luật siết xuất khẩu chip AI** – VnExpress Kinh doanh · Wed, 23 Dec 2026
   Tổng thống Donald Trump đang cân nhắc ký dự luật siết xuất khẩu chip AI, nhưng cho rằng Mỹ chỉ nên cấm bán các dòng tiên tiến nhất cho Trung Quốc.
   https://vnexpress.net/ong-trump-de-ngo-kha-nang-ky-du-luat-siet-xuat-khau-chip-ai-5159443.html
+- **[5] Tin tức thế giới 24-12: Mỹ, Trung giữ nguyên thuế quan thêm 6 tháng; Liên hợp quốc chọn lãnh đạo tạm quyền** – Tuổi Trẻ Thế giới · 12/24/2026 6:17:
+  Liên hợp quốc bổ nhiệm lãnh đạo tạm quyền thay ông Guterres từ đầu năm 2027; Nga - Ukraine bắt đầu ngừng bắn dịp Giáng sinh.
+  https://tuoitre.vn/tin-tuc-the-gioi-24-12-my-trung-giu-nguyen-thue-quan-them-6-thang-lien-hop-quoc-chon-lanh-dao-tam-quyen-100261224060355849.htm
 - **[5] Phát hiện chip Nvidia trong drone Iran tấn công lực lượng Mỹ** – Tuổi Trẻ Thế giới · 12/23/2026 2:17:
   Bất chấp lệnh cấm xuất khẩu kéo dài hơn ba thập niên, chip của Mỹ vẫn có khả năng lọt vào Iran.
   https://tuoitre.vn/phat-hien-chip-nvidia-trong-drone-iran-tan-cong-luc-luong-my-100261223140607084.htm
@@ -63,6 +63,9 @@
 - **[4] Hơn 10 tỷ USD tiền số bị hack trong năm nay** – VnExpress Kinh doanh · Sun, 20 Dec 2026
   Các vụ tấn công vào sàn giao dịch và ví cá nhân khiến thiệt hại tiền số lập kỷ lục, riêng vụ hack Binance chiếm khoảng 6,4 tỷ USD.
   https://vnexpress.net/hon-10-ty-usd-tien-so-bi-hack-trong-nam-nay-5158078.html
+- **[4] Bộ trưởng Chiến tranh Mỹ tự tay phục vụ bữa ăn Giáng sinh cho quân nhân** – Tuổi Trẻ Thế giới · 12/24/2026 8:03:
+  Bộ trưởng Chiến tranh Mỹ Pete Hegseth đã đến căn cứ Fort Bliss để tự tay phục vụ suất ăn Giáng sinh cho 200 binh sĩ làm nhiệm vụ bảo vệ biên giới Mỹ - Mexico.
+  https://tuoitre.vn/bo-truong-chien-tranh-my-tu-tay-phuc-vu-bua-an-giang-sinh-cho-quan-nhan-100261224074152505.htm
 - **[4] Trung Quốc khai trừ khỏi Đảng cựu Thị trưởng Trùng Khánh** – Tuổi Trẻ Thế giới · 12/23/2026 11:28
   Trung Quốc cho biết cựu Thị trưởng Trùng Khánh Hồ Hoành Hoa (Hu Henghua) đã lạm dụng chức quyền, đưa ra những quyết định trái quy định, gây tổn thất đặc biệt nghiêm trọng đến lợi ích của Đảng, Nhà nước và Nhân dân Trung 
   https://tuoitre.vn/trung-quoc-khai-tru-khoi-dang-cuu-thi-truong-trung-khanh-100261223220545467.htm
@@ -72,6 +75,3 @@
 - **[4] Muốn xin nhập quốc tịch Mỹ phải khai tài khoản mạng xã hội trên 27 nền tảng** – Tuổi Trẻ Thế giới · 12/22/2026 12:05
   Từ ngày 19-1-2027, người xin nhập quốc tịch Mỹ sẽ phải kê khai các tài khoản mạng xã hội đã sử dụng cùng nhiều thông tin cá nhân khác.
   https://tuoitre.vn/muon-xin-nhap-quoc-tich-my-phai-khai-tai-khoan-mang-xa-hoi-tren-27-nen-tang-100261222111401163.htm
-- **[4] Đọc nhanh 23-12: Giá dầu tăng, cổ phiếu THD tăng gần 81% sau vài phiên** – Tuổi Trẻ Kinh doanh · 12/23/2026 7:45:
-  Chứng khoán Mỹ giảm điểm. Cổ phiếu Thaiholdings tăng gần 81% chỉ sau hơn một tuần, cổ phiếu Dược phẩm Cửu Long giảm hơn 12% trong một phiên.
-  https://tuoitre.vn/doc-nhanh-23-12-gia-dau-tang-co-phieu-thd-tang-gan-81-sau-vai-phien-100261223073322125.htm
