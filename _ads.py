@@ -84,7 +84,7 @@ print("gan GA4", g, "trang")
 
 # (26/11 Phòng Web, soát điện thoại) Nút/link chạm <24px trên khổ điện thoại: chữ F0 ở thanh menu, mã CP trong bảng/đoạn
 # "Mã cổ phiếu khác", chữ cái mục lục Từ điển F0, link chủ đề chân trang. Sửa gốc 1 chỗ: gắn 1 khối CSS chung mọi trang.
-TAP = ('<style id="tap24">@media(max-width:760px){.nav a{display:inline-block;padding:6px 0;min-width:24px;text-align:center}'
+TAP = ('<style id="tap24">@media(max-width:760px){input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea{font-size:16px!important}.nav a{display:inline-block;padding:6px 0;min-width:24px;text-align:center}'
        'td a[href^="/ma/"],p a[href^="/ma/"],li a[href^="/ma/"],.az a{display:inline-block;min-width:24px;min-height:24px;line-height:24px;text-align:center}'
        '.meta a[href^="#k"]{display:inline-block;min-width:24px;min-height:24px;line-height:24px;text-align:center}'
        '.kw a{display:inline-block;padding:5px 0}}</style>\n')

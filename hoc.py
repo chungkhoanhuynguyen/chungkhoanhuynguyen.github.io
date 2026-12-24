@@ -41,10 +41,10 @@ SER = ["LS", "TG", "BF", "KT"]
 import re as _rx
 CD = [("vang", "Vàng", "Giá vàng, vàng SJC và vàng trong danh mục: bài viết, video và công cụ",
        "Mọi thứ về vàng cho người đi làm: giá vàng SJC hôm nay và mức chênh với thế giới, mua vàng đỉnh lỗ bao nhiêu, vàng và chứng khoán đi cùng hay ngược chiều, nên giữ bao nhiêu phần tài sản bằng vàng.",
-       r"(?<!đỏ, )vàng|\bsjc\b|gia-vang|vang-", [("/gia-vang-sjc-hom-nay.html", "Giá vàng SJC hôm nay và chênh lệch thế giới"), ("/the-gioi-hang-hoa.html", "Giá vàng thế giới, dầu, USD hôm nay")]),
+       r"(?<!đỏ, )vàng|\bsjc\b|gia-vang|vang-", [("/gia-vang-sjc-hom-nay.html", "Giá vàng SJC hôm nay và chênh lệch thế giới"), ("/so-sanh-100-trieu.html", "100 triệu: tiết kiệm, vàng hay VN-Index"), ("/the-gioi-hang-hoa.html", "Giá vàng thế giới, dầu, USD hôm nay")]),
       ("lai-suat-tiet-kiem", "Lãi suất & tiết kiệm", "Lãi suất tiết kiệm, lãi vay và tác động tới túi tiền, cổ phiếu",
        "Lãi suất quyết định tiền gửi sinh lời bao nhiêu, khoản vay nặng hay nhẹ và vì sao cổ phiếu lên xuống theo. Gom các bài về gửi tiết kiệm, lãi suất thực, Fed, lãi suất ngân hàng và so sánh tiết kiệm với tích sản cổ phiếu.",
-       r"lãi suất|tiết kiệm|tiền gửi|lai-suat|tiet-kiem|tien-gui", [("/may-tinh-vay-mua-nha.html", "Máy tính vay mua nhà, đất"), ("/the-gioi-hang-hoa.html", "Lãi suất Mỹ, USD hôm nay")]),
+       r"lãi suất|tiết kiệm|tiền gửi|lai-suat|tiet-kiem|tien-gui", [("/lai-suat-tiet-kiem-ngan-hang.html", "Lãi suất tiết kiệm ngân hàng 6 và 12 tháng"), ("/so-sanh-100-trieu.html", "100 triệu: tiết kiệm, vàng hay VN-Index"), ("/may-tinh-vay-mua-nha.html", "Máy tính vay mua nhà, đất"), ("/the-gioi-hang-hoa.html", "Lãi suất Mỹ, USD hôm nay")]),
       ("nha-dat-va-vay", "Nhà đất & vay", "Nhà đất, vay mua nhà và cổ phiếu bất động sản",
        "Trước khi vay mua nhà, đất: trả mỗi tháng bao nhiêu, hết ưu đãi tăng thêm bao nhiêu, nợ bao nhiêu là quá sức. Kèm các bài về rủi ro đất nền, cổ phiếu bất động sản và cách đọc báo cáo tài chính doanh nghiệp địa ốc.",
        r"nhà đất|bất động sản|vay mua|đất nền|chung cư|mua nhà|nha-dat|bat-dong-san|dat-nen|vay-mua|mua-nha|chung-cu", [("/may-tinh-vay-mua-nha.html", "Máy tính vay mua nhà, đất"), ("/phep-thu-no.html", "Phép thử nợ của nhà mình (3 câu)")]),
