@@ -173,7 +173,7 @@
   "key": "KP60701",
   "lo": "20270107_tay",
   "title": "180 đô la thành 7 triệu: cô thư ký 75 năm không bán",
-  "nhanh": "dai-phu2"
+  "nhanh": "dai-phu1"
  },
  {
   "kenh": "@3",
@@ -243,7 +243,7 @@
   "key": "KP50801",
   "lo": "20270108_tay",
   "title": "Giá giảm 30% mà mất 60% tiền: chuyện vay mua cổ phiếu",
-  "nhanh": "dai-phu3"
+  "nhanh": "dai-phu1"
  },
  {
   "kenh": "@3",
@@ -300,7 +300,7 @@
   "key": "KP60901",
   "lo": "20270109_tay",
   "title": "Mất 43% tài sản vì một khoản phí nhỏ: chuyện John Bogle",
-  "nhanh": "dai-phu3"
+  "nhanh": "dai-phu1"
  },
  {
   "kenh": "@9",
@@ -310,7 +310,7 @@
   "key": "KP91001",
   "lo": "20270110_tay",
   "title": "380 cổ phiếu giảm sàn trong một buổi: Việt Nam 2012",
-  "nhanh": "dai-phu3"
+  "nhanh": "dai-phu1"
  },
  {
   "kenh": "@3",
@@ -320,7 +320,7 @@
   "key": "KP30601",
   "lo": "20270106_tay",
   "title": "Từ 19 lên 483 đô la trong 16 ngày: vụ GameStop",
-  "nhanh": "dai-phu3"
+  "nhanh": "dai-phu1"
  },
  {
   "kenh": "@2",
@@ -330,7 +330,7 @@
   "key": "KP20701",
   "lo": "20270107_tay",
   "title": "Người lao công để lại 8 triệu đô và 95 mã cổ phiếu",
-  "nhanh": "dai-phu3"
+  "nhanh": "dai-phu1"
  },
  {
   "kenh": "@4",
@@ -362,7 +362,7 @@
   "key": "KP71001",
   "lo": "20270110_tay",
   "title": "Bức thư ngày 2/1/2000 và con lắc của Howard Marks",
-  "nhanh": "dai-phu3"
+  "nhanh": "dai-phu1"
  },
  {
   "kenh": "@5",
@@ -371,7 +371,8 @@
   "gio": "20:30",
   "key": "KP51001",
   "lo": "20270110_tay",
-  "title": "100 triệu gửi ngân hàng 10 năm, mua được bao nhiêu?"
+  "title": "100 triệu gửi ngân hàng 10 năm, mua được bao nhiêu?",
+  "nhanh": "dai-phu1"
  },
  {
   "kenh": "@3",
@@ -380,7 +381,8 @@
   "gio": "11:30",
   "key": "KP30801",
   "lo": "20270108_tay",
-  "title": "1.000 bảng Anh và 200 năm: di chúc lạ của Franklin"
+  "title": "1.000 bảng Anh và 200 năm: di chúc lạ của Franklin",
+  "nhanh": "dai-phu1"
  },
  {
   "kenh": "@4",
@@ -389,7 +391,8 @@
   "gio": "17:30",
   "key": "KP40901",
   "lo": "20270109_tay",
-  "title": "5 cái bẫy trong đầu khiến người mới hay mua đỉnh"
+  "title": "5 cái bẫy trong đầu khiến người mới hay mua đỉnh",
+  "nhanh": "dai-phu1"
  },
  {
   "kenh": "@2",
@@ -398,7 +401,8 @@
   "gio": "20:30",
   "key": "KP20901",
   "lo": "20270109_tay",
-  "title": "Từ 18 triệu lên 14 tỷ đô: Peter Lynch chọn cổ phiếu"
+  "title": "Từ 18 triệu lên 14 tỷ đô: Peter Lynch chọn cổ phiếu",
+  "nhanh": "dai-phu1"
  },
  {
   "kenh": "@8",
@@ -407,7 +411,8 @@
   "gio": "11:30",
   "key": "KP81101",
   "lo": "20270111_tay",
-  "title": "Lãi 10.000 tỷ rồi lỗ 1.786 tỷ chỉ sau 1 năm"
+  "title": "Lãi 10.000 tỷ rồi lỗ 1.786 tỷ chỉ sau 1 năm",
+  "nhanh": "dai-phu1"
  },
  {
   "kenh": "@6",
@@ -416,7 +421,8 @@
   "gio": "17:30",
   "key": "KP61101",
   "lo": "20270111_tay",
-  "title": "1 người hàng xóm ngày nào cũng hỏi mua nhà anh chị"
+  "title": "1 người hàng xóm ngày nào cũng hỏi mua nhà anh chị",
+  "nhanh": "dai-phu1"
  },
  {
   "kenh": "@7",
