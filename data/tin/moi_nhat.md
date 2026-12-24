@@ -1,5 +1,8 @@
 # Tin nóng 2026-12-24 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
+- **[6] Mỹ - Trung Quốc tiếp tục gia hạn thỏa thuận đình chiến thương mại** – VnExpress Kinh doanh · Thu, 24 Dec 2026
+  Quan chúc Mỹ thông báo nước này và Trung Quốc sẽ gia hạn thêm 6 tháng với thỏa thuận về đất hiếm, khoáng sản, giảm thuế nhập khẩu hai bên đạt được năm ngoái.
+  https://vnexpress.net/my-trung-quoc-tiep-tuc-gia-han-thoa-thuan-dinh-chien-thuong-mai-5159640.html
 - **[6] Bộ trưởng Chiến tranh Mỹ bị yêu cầu ra điều trần về cuộc chiến chống Iran** – Tuổi Trẻ Thế giới · 12/22/2026 11:28
   Bộ trưởng Pete Hegseth được yêu cầu giải trình về hàng loạt vấn đề liên quan đến cuộc chiến tại Iran, từ thương vong, chi phí quân sự đến chiến lược kết thúc xung đột.
   https://tuoitre.vn/bo-truong-chien-tranh-my-bi-yeu-cau-dieu-tran-ve-cuoc-chien-chong-iran-100261222230907662.htm
@@ -21,9 +24,6 @@
 - **[5] Iran tuyên bố phóng tên lửa nhằm vào trận địa Patriot Mỹ** – VnExpress Thế giới · Tue, 22 Dec 2026
   Vệ binh Hồi giáo Iran thông báo tập kích trận địa Patriot của Mỹ tại Kuwait, nhằm đáp trả những vụ đối phương "vi phạm không phận".
   https://vnexpress.net/iran-tuyen-bo-phong-ten-lua-nham-vao-tran-dia-patriot-my-5158728.html
-- **[5] Elon Musk bắt đầu thực hiện cam kết rót 20 tỷ USD vào Tài khoản Trump cho trẻ em Mỹ** – VnExpress Thế giới · Tue, 22 Dec 2026
-  Elon Musk và SpaceX bắt đầu chuyển hai cổ phiếu cho mỗi trẻ em Mỹ đã đăng ký Tài khoản Trump, với tổng giá trị có thể vượt 20 tỷ USD nếu toàn bộ người đủ điều kiện đều nhận quà.
-  https://vnexpress.net/elon-musk-bat-dau-thuc-hien-cam-ket-rot-20-ty-usd-vao-tai-khoan-trump-cho-tre-em-my-5158667.html
 - **[5] Ông Trump để ngỏ khả năng ký dự luật siết xuất khẩu chip AI** – VnExpress Kinh doanh · Wed, 23 Dec 2026
   Tổng thống Donald Trump đang cân nhắc ký dự luật siết xuất khẩu chip AI, nhưng cho rằng Mỹ chỉ nên cấm bán các dòng tiên tiến nhất cho Trung Quốc.
   https://vnexpress.net/ong-trump-de-ngo-kha-nang-ky-du-luat-siet-xuat-khau-chip-ai-5159443.html
@@ -39,6 +39,9 @@
 - **[5] Iran tuyên bố tấn công hệ thống phòng thủ tên lửa Patriot Mỹ** – Thanh Niên Thế giới · Tue, 22 Dec 26 1
   Lực lượng Vệ binh cách mạng Hồi giáo Iran (IRGC) tuyên bố tấn công hệ thống phòng thủ tên lửa Patriot của Mỹ tại Kuwait trong động thái được cho là nhằm đáp trả Mỹ.
   https://thanhnien.vn/iran-tuyen-bo-tan-cong-he-thong-phong-thu-ten-lua-patriot-my-18526122211245749.htm
+- **[4] Những chủ trọ Mỹ lao đao vì chiến dịch truy quét nhập cư** – VnExpress Thế giới · Thu, 24 Dec 2026
+  Các cuộc truy quét nhập cư ráo riết khiến người thuê nhà rời đi, nhiều chủ nhà trọ Mỹ giảm nguồn thu, đối mặt nguy cơ bị tịch biên tài sản.
+  https://vnexpress.net/nhung-chu-tro-my-lao-dao-vi-chien-dich-truy-quet-nhap-cu-5159556.html
 - **[4] Nhật Bản dẫn độ trùm lừa đảo Trung Quốc sang Mỹ** – VnExpress Thế giới · Wed, 23 Dec 2026
   Nhật Bản dẫn độ người đàn ông Trung Quốc bị Mỹ truy nã với cáo buộc điều hành các trung tâm lừa đảo trực tuyến tại Đông Nam Á.
   https://vnexpress.net/nhat-ban-dan-do-trum-lua-dao-trung-quoc-sang-my-5159398.html
@@ -48,9 +51,6 @@
 - **[4] Nhóm nghị sĩ Mỹ kêu gọi bán 100 tiêm kích F-16 cho Ukraine** – VnExpress Thế giới · Tue, 22 Dec 2026
   Hơn 60 nghị sĩ Mỹ gửi thư kêu gọi bán ít nhất 100 tiêm kích F-16 cho Ukraine, đề nghị chính quyền ông Trump nhanh chóng thực hiện điều này.
   https://vnexpress.net/nhom-nghi-si-my-keu-goi-ban-100-tiem-kich-f-16-cho-ukraine-5158913.html
-- **[4] Bà Ngô Phương Ly khai mạc triển lãm mỹ thuật Việt Nam tại Singapore** – VnExpress Thế giới · Mon, 21 Dec 2026
-  Bà Ngô Phương Ly, phu nhân Tổng Bí thư, Chủ tịch nước Tô Lâm, cùng phu nhân Tổng thống Singapore dự triển lãm mỹ thuật Việt Nam tại nước này, thúc đẩy giao lưu nghệ thuật hai nước.
-  https://vnexpress.net/ba-ngo-phuong-ly-khai-mac-trien-lam-my-thuat-viet-nam-tai-singapore-5158652.html
 - **[4] Đuông dừa bị cấm nuôi vẫn rao bán công khai** – VnExpress Kinh doanh · Tue, 22 Dec 2026
   Đuông dừa bị cấm nuôi nhưng vẫn được rao bán trên mạng, thậm chí có nơi mời gọi đầu tư sinh lời, đe dọa vùng nguyên liệu dừa phục vụ xuất khẩu.
   https://vnexpress.net/duong-dua-bi-cam-nuoi-van-rao-ban-cong-khai-5158758.html
@@ -60,9 +60,9 @@
 - **[4] Thượng viện Mỹ thông qua dự luật kiểm soát xuất khẩu chip AI** – VnExpress Kinh doanh · Mon, 21 Dec 2026
   Giới chức Mỹ đang gấp rút tìm cách siết xuất khẩu chip sau bê bối ngoại tình của CEO Nvidia Jensen Huang.
   https://vnexpress.net/thuong-vien-my-thong-qua-du-luat-kiem-soat-xuat-khau-chip-ai-5158298.html
-- **[4] Hơn 10 tỷ USD tiền số bị hack trong năm nay** – VnExpress Kinh doanh · Sun, 20 Dec 2026
-  Các vụ tấn công vào sàn giao dịch và ví cá nhân khiến thiệt hại tiền số lập kỷ lục, riêng vụ hack Binance chiếm khoảng 6,4 tỷ USD.
-  https://vnexpress.net/hon-10-ty-usd-tien-so-bi-hack-trong-nam-nay-5158078.html
+- **[4] Bão tuyết bủa vây, đe dọa Giáng sinh của hàng triệu người Mỹ** – Tuổi Trẻ Thế giới · 12/24/2026 12:19
+  Thời tiết cực đoan khiến hoạt động hàng không, đường sắt và giao thông đường bộ khắp nước Mỹ gián đoạn ngay trước dịp Giáng sinh.
+  https://tuoitre.vn/bao-tuyet-bua-vay-de-doa-giang-sinh-cua-hang-trieu-nguoi-my-100261224112927524.htm
 - **[4] Bộ trưởng Chiến tranh Mỹ tự tay phục vụ bữa ăn Giáng sinh cho quân nhân** – Tuổi Trẻ Thế giới · 12/24/2026 8:03:
   Bộ trưởng Chiến tranh Mỹ Pete Hegseth đã đến căn cứ Fort Bliss để tự tay phục vụ suất ăn Giáng sinh cho 200 binh sĩ làm nhiệm vụ bảo vệ biên giới Mỹ - Mexico.
   https://tuoitre.vn/bo-truong-chien-tranh-my-tu-tay-phuc-vu-bua-an-giang-sinh-cho-quan-nhan-100261224074152505.htm
@@ -72,6 +72,6 @@
 - **[4] Dự luật chip mới của Mỹ: Vì sao cả Trung Quốc và châu Âu đều lên tiếng chỉ trích?** – Tuổi Trẻ Thế giới · 12/22/2026 8:08:
   Gói dự luật kiểm soát xuất khẩu chip vừa được Quốc hội Mỹ thông qua với tỉ lệ áp đảo 331-0.
   https://tuoitre.vn/du-luat-chip-moi-cua-my-vi-sao-ca-trung-quoc-va-chau-au-deu-len-tieng-chi-trich-100261222190958182.htm
-- **[4] Muốn xin nhập quốc tịch Mỹ phải khai tài khoản mạng xã hội trên 27 nền tảng** – Tuổi Trẻ Thế giới · 12/22/2026 12:05
-  Từ ngày 19-1-2027, người xin nhập quốc tịch Mỹ sẽ phải kê khai các tài khoản mạng xã hội đã sử dụng cùng nhiều thông tin cá nhân khác.
-  https://tuoitre.vn/muon-xin-nhap-quoc-tich-my-phai-khai-tai-khoan-mang-xa-hoi-tren-27-nen-tang-100261222111401163.htm
+- **[4] Trung Quốc công bố kết quả điều tra, khai trừ đảng cựu Thị trưởng Trùng Khánh** – Thanh Niên Thế giới · Thu, 24 Dec 26 1
+  Cựu Thị trưởng thành phố Trùng Khánh Hồ Hoành Hoa đã bị khai trừ khỏi đảng Cộng sản Trung Quốc (CPC), theo Tân Hoa xã dẫn tuyên bố ngày 23.12 từ cơ quan chống tham nhũng hàng đầu của nước này.
+  https://thanhnien.vn/trung-quoc-cong-bo-ket-qua-dieu-tra-khai-tru-dang-cuu-thi-truong-trung-khanh-185261224114010294.htm
