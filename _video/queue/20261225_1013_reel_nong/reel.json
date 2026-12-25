@@ -1,0 +1,347 @@
+[
+ {
+  "key": "SN2512VNINDEX",
+  "tieu_de": "VN-Index thủng mốc 1.600: chạy sang vàng có thật sự an toàn?",
+  "hook": [
+   "THỦNG MỐC 1.600",
+   "CHẠY SANG VÀNG?"
+  ],
+  "nhan": "ĐỌC BẢNG ĐIỆN · 24/12/2026",
+  "short_caption": "VN-Index phiên 24/12/2026 giảm 34,48 điểm còn 1.571,11; vàng SJC sáng 25/12 mua vào 131,5 – bán ra 135,5 triệu đồng/lượng. Nguồn: HTV, VietnamPlus 25/12, VOH 24/12/2026.",
+  "tags": [
+   "vnindex",
+   "chungkhoan",
+   "chungkhoanhomnay",
+   "giavang",
+   "vangsjc",
+   "huynguyenchungkhoan"
+  ],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ CHỌN GÌ?",
+   "loi": "Giữa lúc bảng điện đỏ và vàng tăng, anh chị A: ngồi yên giữ cổ phiếu, hay B: chuyển sang vàng?",
+   "loi_doc": "Giữa lúc bảng điện đỏ và vàng tăng, anh chị A: ngồi yên giữ cổ phiếu, hay B: chuyển sang vàng?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ CHỌN GÌ?",
+    "dong": [
+     [
+      "A: GIỮ CỔ PHIẾU",
+      64,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: SANG VÀNG",
+      64,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "broll": [],
+  "broll_tim": "stock exchange trading",
+  "nguon_nen_ngan": "HTV, VietnamPlus 25/12/2026; VOH 24/12/2026; Wikimedia Commons",
+  "canh": [
+   {
+    "chu_to": "THỦNG MỐC 1.600",
+    "loi": "Anh chị đang giữ cổ phiếu, thấy bảng điện đỏ rực, có nên rút hết tiền chạy sang vàng cho yên tâm không? Xem đến cuối nhé, điều thứ hai mới bất ngờ. Phiên 24/12, VN-Index rơi hơn 34 điểm, xuống 1.571 điểm, thủng mốc 1.600.",
+    "loi_doc": "Anh chị đang giữ cổ phiếu, thấy bảng điện đỏ rực, có nên rút hết tiền chạy sang vàng cho yên tâm không? Xem đến cuối nhé, điều thứ hai mới bất ngờ. Phiên hai mươi tư tháng mười hai, VN-Index rơi hơn ba mươi tư điểm, xuống một nghìn năm trăm bảy mươi mốt điểm, thủng mốc một nghìn sáu trăm.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "PHIÊN 24/12/2026",
+     "dong": [
+      [
+       "VN-INDEX 1.571,11",
+       84,
+       "do"
+      ],
+      [
+       "GIẢM 34,48 ĐIỂM (2,15%)",
+       54,
+       "trang"
+      ]
+     ],
+     "nguon": "HTV 25/12/2026"
+    },
+    "tu_khoa": [
+     "34 điểm",
+     "1.600"
+    ],
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "THỦNG MỐC 1.600",
+      "CHẠY SANG VÀNG?"
+     ],
+     "lat": "ĐIỀU THỨ 2 MỚI BẤT NGỜ",
+     "tu": "điều thứ hai",
+     "phu": "HTV 25/12/2026"
+    }
+   },
+   {
+    "chu_to": "HAI PHIÊN RƠI",
+    "loi": "Chuyện bắt đầu từ hôm trước. Ngày 22/12, chỉ số còn gần 1.620 điểm. Ngày 23/12 mất 14 điểm, áp lực bán khởi từ nhóm Vingroup rồi lan sang ngân hàng, chứng khoán, dầu khí. Đến 24/12 thì mốc 1.600 không giữ được nữa.",
+    "loi_doc": "Chuyện bắt đầu từ hôm trước. Ngày hai mươi hai tháng mười hai, chỉ số còn gần một nghìn sáu trăm hai mươi điểm. Ngày hai mươi ba mất mười bốn điểm, áp lực bán khởi từ nhóm Vingroup rồi lan sang ngân hàng, chứng khoán, dầu khí. Đến ngày hai mươi tư thì mốc một nghìn sáu trăm không giữ được nữa.",
+    "anh": [],
+    "the": {
+     "loai": "duong",
+     "tieu": "VN-INDEX ĐÓNG CỬA (ĐIỂM)",
+     "nguon": "VOH 24/12/2026; HTV 25/12/2026",
+     "diem": [
+      1619.59,
+      1605.59,
+      1571.11
+     ],
+     "nhan": [
+      "22/12",
+      "23/12",
+      "24/12"
+     ],
+     "dv": "",
+     "nd": 2,
+     "nhan_so": "VN-Index"
+    },
+    "tu_khoa": [
+     "1.620",
+     "14 điểm"
+    ]
+   },
+   {
+    "chu_to": "288 MÃ GIẢM",
+    "loi": "Phiên 24/12, sàn TP.HCM có 288 mã giảm mà chỉ 46 mã tăng. Tức là cứ một mã xanh thì có khoảng sáu mã đỏ. Người cầm danh mục nào cũng khó tránh được cảm giác xót tiền.",
+    "loi_doc": "Phiên hai mươi tư tháng mười hai, sàn Thành phố Hồ Chí Minh có hai trăm tám mươi tám mã giảm mà chỉ bốn mươi sáu mã tăng. Tức là cứ một mã xanh thì có khoảng sáu mã đỏ. Người cầm danh mục nào cũng khó tránh được cảm giác xót tiền.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "HOSE PHIÊN 24/12 (SỐ MÃ)",
+     "nguon": "HTV 25/12/2026",
+     "hang": [
+      [
+       "MÃ TĂNG",
+       46
+      ],
+      [
+       "MÃ GIẢM",
+       288
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 320,
+     "min": 0,
+     "nd": 0
+    },
+    "tu_khoa": [
+     "288",
+     "46"
+    ]
+   },
+   {
+    "chu_to": "VÀNG LẠI TĂNG",
+    "loi": "Cùng lúc đó, vàng miếng SJC tăng thêm 1 triệu đồng. Sáng 25/12, giá bán ra lên 135,5 triệu đồng mỗi lượng. Bên đỏ bên xanh như vậy, nhiều người nghĩ ngay: bán cổ phiếu, mua vàng là xong.",
+    "loi_doc": "Cùng lúc đó, vàng miếng SJC tăng thêm một triệu đồng. Sáng hai mươi lăm tháng mười hai, giá bán ra lên một trăm ba mươi lăm phẩy năm triệu đồng mỗi lượng. Bên đỏ bên xanh như vậy, nhiều người nghĩ ngay: bán cổ phiếu, mua vàng là xong.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "VÀNG SJC BÁN RA (TRIỆU ĐỒNG/LƯỢNG)",
+     "nguon": "VOH 24/12/2026; VietnamPlus 25/12/2026",
+     "hang": [
+      [
+       "SÁNG 24/12",
+       134.5
+      ],
+      [
+       "SÁNG 25/12",
+       135.5
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 150,
+     "min": 0,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "1 triệu",
+     "135,5"
+    ]
+   },
+   {
+    "chu_to": "NHƯNG KHOAN",
+    "loi": "Nhưng khoan, đó là giá tiệm bán cho mình. Còn giá tiệm mua lại chỉ 131,5 triệu. Mua một lượng rồi bán lại ngay trong buổi sáng, anh chị đã hụt 4 triệu đồng, dù giá vàng chưa giảm đồng nào.",
+    "loi_doc": "Nhưng khoan, đó là giá tiệm bán cho mình. Còn giá tiệm mua lại chỉ một trăm ba mươi mốt phẩy năm triệu. Mua một lượng rồi bán lại ngay trong buổi sáng, anh chị đã hụt bốn triệu đồng, dù giá vàng chưa giảm đồng nào.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG SJC SÁNG 25/12 (TRIỆU/LƯỢNG)",
+     "dong": [
+      [
+       "MUA VÀO 135,5",
+       70,
+       "vang"
+      ],
+      [
+       "BÁN LẠI 131,5",
+       70,
+       "trang"
+      ],
+      [
+       "HỤT NGAY 4 TRIỆU",
+       70,
+       "do"
+      ]
+     ],
+     "nguon": "VietnamPlus 25/12/2026"
+    },
+    "tu_khoa": [
+     "khoan",
+     "4 triệu"
+    ]
+   },
+   {
+    "chu_to": "ĐIỀU BẤT NGỜ",
+    "loi": "Và đây là điều thứ hai, điều bất ngờ nhất. Lấy 100 triệu đồng mà so. Nếu tiền đi đúng theo VN-Index, sau hai phiên vừa rồi mất khoảng 3 triệu. Còn 100 triệu mua vàng miếng rồi bán lại ngay cũng hụt gần 3 triệu. Hai con số gần như bằng nhau.",
+    "loi_doc": "Và đây là điều thứ hai, điều bất ngờ nhất. Lấy một trăm triệu đồng mà so. Nếu tiền đi đúng theo VN-Index, sau hai phiên vừa rồi mất khoảng ba triệu. Còn một trăm triệu mua vàng miếng rồi bán lại ngay cũng hụt gần ba triệu. Hai con số gần như bằng nhau.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "HỤT TRÊN 100 TRIỆU (TRIỆU ĐỒNG)",
+     "nguon": "Tính từ VOH, HTV, VietnamPlus 24–25/12/2026",
+     "hang": [
+      [
+       "VN-INDEX 2 PHIÊN",
+       2.99
+      ],
+      [
+       "VÀNG MUA BÁN NGAY",
+       2.95
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 4,
+     "min": 0,
+     "nd": 2
+    },
+    "tu_khoa": [
+     "100 triệu",
+     "3 triệu"
+    ]
+   },
+   {
+    "chu_to": "ĐẮT HƠN THẾ GIỚI",
+    "loi": "Chưa hết, vàng thế giới quy đổi khoảng 114,4 triệu mỗi lượng. Vàng SJC trong nước đang cao hơn chừng 21 triệu. Khoảng chênh này mà co lại thì người mua sau chịu thiệt, kể cả khi vàng thế giới đứng yên.",
+    "loi_doc": "Chưa hết, vàng thế giới quy đổi khoảng một trăm mười bốn phẩy bốn triệu mỗi lượng. Vàng SJC trong nước đang cao hơn chừng hai mươi mốt triệu. Khoảng chênh này mà co lại thì người mua sau chịu thiệt, kể cả khi vàng thế giới đứng yên.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "VÀNG SÁNG 25/12 (TRIỆU ĐỒNG/LƯỢNG)",
+     "nguon": "VietnamPlus 25/12/2026",
+     "hang": [
+      [
+       "THẾ GIỚI QUY ĐỔI",
+       114.4
+      ],
+      [
+       "SJC BÁN RA",
+       135.5
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 150,
+     "min": 0,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "114,4",
+     "21 triệu"
+    ]
+   },
+   {
+    "chu_to": "CÔNG BẰNG MÀ NÓI",
+    "loi": "Công bằng mà nói, cổ phiếu cũng không hề an toàn. Chỉ số chỉ là mức chung, có mã rơi sâu hơn nhiều, và chưa ai biết chắc đáy ở đâu. Khối ngoại phiên 24/12 mua ròng gần 175 tỷ đồng nhưng vẫn chưa đỡ nổi thị trường. Còn vàng giữ lâu có thể bù được khoản chênh, nếu giá tiếp tục đi lên.",
+    "loi_doc": "Công bằng mà nói, cổ phiếu cũng không hề an toàn. Chỉ số chỉ là mức chung, có mã rơi sâu hơn nhiều, và chưa ai biết chắc đáy ở đâu. Khối ngoại phiên hai mươi tư mua ròng gần một trăm bảy mươi lăm tỷ đồng nhưng vẫn chưa đỡ nổi thị trường. Còn vàng giữ lâu có thể bù được khoản chênh, nếu giá tiếp tục đi lên.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "HAI MẶT CỦA HAI KÊNH TIỀN",
+     "dong": [
+      [
+       "CỔ PHIẾU: CHƯA RÕ ĐÁY",
+       56,
+       "do"
+      ],
+      [
+       "VÀNG: HỤT NGAY KHI MUA",
+       56,
+       "vang"
+      ],
+      [
+       "ĐỔI KÊNH CŨNG TỐN PHÍ",
+       50,
+       "trang"
+      ]
+     ],
+     "nguon": "HTV 25/12/2026; VietnamPlus 25/12/2026"
+    },
+    "tu_khoa": [
+     "Công bằng",
+     "175 tỷ"
+    ]
+   }
+  ]
+ }
+]
