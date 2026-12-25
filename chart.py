@@ -12,6 +12,7 @@ D = "data/c/"
 IDX = {"VNINDEX": "Chỉ số VN-Index", "VN30": "Chỉ số VN30", "VN100": "Chỉ số VN100", "HNX": "Chỉ số HNX-Index",
        "HNX30": "Chỉ số HNX30", "UPCOM": "Chỉ số UPCoM-Index", "VN30F1M": "Hợp đồng tương lai VN30 tháng gần nhất"}
 FL = {"HOSE": "H", "HNX": "X", "UPCOM": "U"}
+if (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=7)).strftime("%Y-%m-%d") >= "2026-12-28": FL["HNX"] = "H"  # cổ phiếu HNX giao dịch tại HOSE từ 28/12/2026 (TT 139/2025/TT-BTC), kể cả khi nguồn chưa đổi nhãn
 FOLD = 25
 import re
 def ten(n):

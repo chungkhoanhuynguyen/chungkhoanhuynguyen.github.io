@@ -91,8 +91,10 @@ function info(){var e=cur.e,sym=cur.sym,b=cur.bars,c=b.map(function(x){return x.
  h+=isIdx(e)?'<div class="ci"><b>Toàn cảnh thị trường</b><p>Độ rộng, nhóm dẫn dắt, định giá P/E, P/B và bản đồ nhiệt sàn HOSE cập nhật trong phiên.</p><a class="ci-a" href="#thitruong">Xem mục Thị trường hôm nay →</a></div>':kqCard(sym);
  h+=lockCard(sym);$('chinfo').innerHTML=h}
 function infoTV(e){$('chinfo').innerHTML='<div class="ci"><b>Biểu đồ TradingView</b><p>Mã sàn '+FL[e[1]]+' hiển thị bằng biểu đồ TradingView, có sẵn công cụ vẽ và hơn 100 chỉ báo (nút “Các chỉ báo” phía trên biểu đồ).</p></div>'+kqCard(e[0])+lockCard(e[0])}
+/* ma chua co du lieu gia rieng (UPCoM, HNX, ma vua chuyen sang HOSE) dung bieu do TradingView */
+function TV(e){return e[1]==='X'||e[1]==='U'||(e[1]==='H'&&!e[3])}
 function tv(e){if(chart){chart.remove();chart=null}var el=$('chv'),m=mob();el.style.height=(sec.classList.contains('chmax')?Math.max(320,window.innerHeight-el.getBoundingClientRect().top-40):m?440:560)+'px';
- var cfg={autosize:true,symbol:(e[1]==='X'?'HNX:':'UPCOM:')+e[0],interval:'D',timezone:'Asia/Ho_Chi_Minh',theme:'light',style:'1',locale:'vi_VN',allow_symbol_change:false,hide_side_toolbar:m,withdateranges:true,details:false,hotlist:false,calendar:false,save_image:false,support_host:'https://www.tradingview.com','page-uri':location.host+location.pathname,utm_source:location.hostname,utm_medium:'widget',utm_campaign:'advanced-chart'};
+ var cfg={autosize:true,symbol:(e[1]==='X'?'HNX:':e[1]==='H'?'HOSE:':'UPCOM:')+e[0],interval:'D',timezone:'Asia/Ho_Chi_Minh',theme:'light',style:'1',locale:'vi_VN',allow_symbol_change:false,hide_side_toolbar:m,withdateranges:true,details:false,hotlist:false,calendar:false,save_image:false,support_host:'https://www.tradingview.com','page-uri':location.host+location.pathname,utm_source:location.hostname,utm_medium:'widget',utm_campaign:'advanced-chart'};
  el.innerHTML='<iframe title="Biểu đồ '+esc(e[0])+'" src="https://www.tradingview-widget.com/embed-widget/advanced-chart/?locale=vi_VN#'+encodeURIComponent(JSON.stringify(cfg))+'" style="width:100%;height:100%;border:0;display:block" allowtransparency="true"></iframe>';
  var tc=document.querySelector('#chc .ch-tvc');if(!tc){tc=document.createElement('p');tc.className='ch-tvc';$('chc').appendChild(tc)}tc.innerHTML='Biểu đồ <a href="https://www.tradingview.com/" target="_blank" rel="noopener nofollow">TradingView</a>';$('chlg').innerHTML=''}
 var EVC={tien:'t',cp:'c',dhcd:'d',ph:'p',cb:'w'},NWL={bctc:'BCTC',quyen:'Cổ tức & quyền',dhcd:'ĐHCĐ & nghị quyết',ns:'Nhân sự',nb:'Giao dịch nội bộ',khac:'Công bố khác'};
@@ -105,15 +107,15 @@ function evCard(sym){var box=$('chinfo');if(!box)return;var old=box.querySelecto
  box.insertAdjacentHTML('beforeend',h)}
 function markWatch(){var on=H.watch.has(st.sym);$('chw').setAttribute('aria-pressed',on);$('chw').textContent=on?'★ Đang theo dõi':'☆ Theo dõi'}
 function chip(c,lab){return '<button type="button" class="qk'+(c===st.sym?' on':'')+'" data-q="'+esc(c)+'">'+esc(lab||c)+'</button>'}
-function chips(){var h='<span class="qk-l">Chỉ số</span>'+['VNINDEX','VN30','VN30F1M','HNX'].map(function(c){return chip(c,IDXN[c])}).join('');
+function chips(){var h='<span class="qk-l">Chỉ số</span>'+['VNINDEX','VN30','VN30F1M','HNX'].filter(function(c){return c!=='HNX'||H.vnNow().d<'2026-12-28'}).map(function(c){return chip(c,IDXN[c])}).join('');
  var wl=H.watch.list();if(wl.length)h+='<span class="qk-l">★ Theo dõi</span>'+wl.slice(0,12).map(function(c){return chip(c)}).join('');
  if(TOP&&TOP.length)h+='<span class="qk-l">Top 10 khỏe</span>'+TOP.map(function(c){return chip(c)}).join('');$('chk').innerHTML=h}
 function open(sym,scroll,user){sym=String(sym||'').toUpperCase().replace(/[^A-Z0-9]/g,'');if(!sym)return;init();
  if(scroll)H.scrollTo(sec);
  var tok=++seq;H.syms().then(function(){if(tok!==seq)return;var e=SM[sym];if(!e){msg('Không tìm thấy mã '+sym+'.');return}
   st.sym=sym;save();setHead(e);markWatch();chips();if(user){try{history.replaceState(null,'','#ma='+sym)}catch(_){}}
-  var tc=document.querySelector('#chc .ch-tvc');if(tc&&e[1]!=='X'&&e[1]!=='U')tc.remove();
-  if(e[1]==='X'||e[1]==='U'){sec.classList.add('tvmode');tv(e);kq().then(function(){if(tok===seq){infoTV(e);evn().then(function(){if(tok===seq)evCard(e[0])})}});return}
+  var tc=document.querySelector('#chc .ch-tvc');if(tc&&!TV(e))tc.remove();
+  if(TV(e)){sec.classList.add('tvmode');tv(e);kq().then(function(){if(tok===seq){infoTV(e);evn().then(function(){if(tok===seq)evCard(e[0])})}});return}
   sec.classList.remove('tvmode');if(!e[3]){msg('Mã '+sym+' chưa có dữ liệu biểu đồ.');$('chinfo').innerHTML='';return}
   if(!chart)$('chv').innerHTML='<div class="ch-load">Đang tải biểu đồ '+esc(sym)+'…</div>';
   Promise.all([H.lib(),H.bars(sym),kq(),top()]).then(function(a){if(tok!==seq)return;cur={sym:sym,e:e,bars:a[1]};render(false);head();info();chips();if(!isIdx(e))evn().then(function(){if(tok===seq)evCard(sym)})}).catch(function(){if(tok===seq)msg('Chưa tải được dữ liệu '+sym+', anh chị thử lại sau ít phút.')})}).catch(function(){msg('Chưa tải được danh sách mã, thử lại sau ít phút.')})}
@@ -126,7 +128,7 @@ function init(){if(inited)return;inited=true;
  $('chk').addEventListener('click',function(ev){var b=ev.target.closest('[data-q]');if(b)open(b.dataset.q,false,true)});
  $('chw').addEventListener('click',function(){H.watch.toggle(st.sym)});H.watch.on(function(){markWatch();chips()});
  $('chf').addEventListener('click',function(){var on=!sec.classList.contains('chmax');sec.classList.toggle('chmax',on);var g=sec.closest('.grp');if(g)g.classList.toggle('cvoff',on);document.documentElement.style.overflow=on?'hidden':'';this.setAttribute('aria-pressed',String(on));this.textContent=on?'✕ Thu nhỏ':'⤢ Phóng to';
-  if(on)$('chc').scrollTop=0;var e=SM[st.sym];if(e&&(e[1]==='X'||e[1]==='U'))tv(e);else if(cur)render(true);if(!on)H.scrollTo(sec)});
+  if(on)$('chc').scrollTop=0;var e=SM[st.sym];if(e&&TV(e))tv(e);else if(cur)render(true);if(!on)H.scrollTo(sec)});
  document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&sec.classList.contains('chmax'))$('chf').click()});
  $('chinfo').addEventListener('click',function(ev){var b=ev.target.closest('[data-kq]');if(!b)return;var s=$('kqs');if(s){s.value=b.dataset.kq;s.dispatchEvent(new Event('input',{bubbles:true}))}var t=$('bctc');if(t)H.scrollTo(t)});
  H.suggest($('chq'),$('chl'),function(c){open(c,false,true)});

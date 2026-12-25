@@ -264,7 +264,7 @@ var mob=function(){return W.matchMedia&&matchMedia('(max-width:760px)').matches}
 var wl=ls.get('hn_watch',[]);if(!Array.isArray(wl))wl=[];wl=wl.filter(function(x){return /^[A-Z0-9]{2,10}$/.test(x)}).slice(0,30);
 var wcb=[];var watch={list:function(){return wl.slice()},has:function(s){return wl.indexOf(s)>=0},toggle:function(s){var i=wl.indexOf(s);if(i>=0)wl.splice(i,1);else{wl.unshift(s);wl=wl.slice(0,30)}ls.set('hn_watch',wl);wcb.forEach(function(f){try{f(wl)}catch(e){}});return i<0},on:function(f){wcb.push(f)}};
 /* danh sách mã: [mã, sàn H/X/U/I, tên, có dữ liệu chart, thanh khoản, VN30] */
-var S=null,SM={};function syms(){if(S)return Promise.resolve(S);return get('data/c/syms.bin').then(function(j){S=j.s||[];S.forEach(function(x){SM[x[0]]=x});return S})}
+var S=null,SM={};function syms(){if(S)return Promise.resolve(S);return get('data/c/syms.bin').then(function(j){S=j.s||[];var hs=new Date(Date.now()+252e5).toISOString().slice(0,10)>='2026-12-28';/* 28/12/2026: co phieu HNX giao dich tai HOSE, bien do 7% */S.forEach(function(x){if(hs&&x[1]==='X')x[1]='H';SM[x[0]]=x});return S})}
 function find(v){var u=String(v||'').toUpperCase().replace(/[^A-Z0-9]/g,''),n=norm(v).trim(),a=[];if(!S||(!u&&n.length<2))return a;
  S.forEach(function(x){var r=9;if(u){if(x[0]===u)r=0;else if(x[0].indexOf(u)===0)r=1;else if(u.length>1&&x[0].indexOf(u)>0)r=3}if(r===9&&n.length>1){var nn=' '+norm(x[2]);if(nn.indexOf(' '+n)>=0)r=4;else if(nn.indexOf(n)>=0)r=5}if(r<9)a.push([r,x])});
  a.sort(function(p,q){return p[0]-q[0]||(q[1][4]||0)-(p[1][4]||0)||(p[0]>=4?p[1][2].length-q[1][2].length:p[1][0].length-q[1][0].length)||(p[1][0]<q[1][0]?-1:1)});return a.slice(0,8).map(function(z){return z[1]})}

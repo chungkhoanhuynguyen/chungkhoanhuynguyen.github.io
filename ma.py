@@ -22,6 +22,11 @@ def pc(x): return "–" if x is None else ("+" if x >= 0 else "−") + nf(abs(x)
 def dmy(d): y, m, dd = d.split("-"); return f"{int(dd)}/{int(m)}/{y}"
 
 S = {x[0]: x for x in D("data/c/syms.bin")["s"]}
+import datetime as _dt
+if (_dt.datetime.now(_dt.timezone.utc) + _dt.timedelta(hours=7)).strftime("%Y-%m-%d") >= "2026-12-28":  # cổ phiếu HNX giao dịch tại HOSE
+    for _x in S.values():
+        if _x[1] == "X": _x[1] = "H"
+SAN3 = "HOSE, HNX, UPCoM" if any(_x[1] == "X" for _x in S.values()) else "HOSE, UPCoM"
 fv = D("data/fund.bin"); fv = fv.get("v", fv); FL = fv["f"]
 FD = {k: dict(zip(FL, a)) for k, a in fv["d"].items()}
 KQ = {}
@@ -85,8 +90,8 @@ def head(title, desc, url, ld):
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{url}">
 <meta property="og:type" content="article"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{B}/img/og.png"><meta property="og:locale" content="vi_VN">
 <link rel="icon" href="/img/fav-32.png"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=Playfair+Display:wght@800;900&display=swap">
-<style>{CSS}.mt{{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0 18px}}.mt td,.mt th{{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left}}.mt th{{font-weight:700}}.mt th[scope=row]{{font-weight:400}}.mt td.r,.mt th.r{{text-align:right;font-variant-numeric:tabular-nums}}.mt td.n{{color:var(--mute);font-size:13px;text-align:right}}.up{{color:#0a8a4a}}.dn{{color:#c0392b}}.az{{columns:4 120px;font-size:15px;line-height:1.9}}.az a{{text-decoration:none}}.tag{{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:2px 8px;background:#f1eef6}}{soi3.CSS}</style><script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head><body>
-<header class="top"><div class="in"><a class="brand" href="/">HUY NGUYỄN <b>·</b> CHỨNG KHOÁN</a><nav class="nav"><a href="/#timnhanh">🔎 Tìm</a><a href="/mo-tai-khoan-chung-khoan.html">Mở TK</a><a href="/ma/">Mã CP</a><a href="/f0/">F0</a><a href="/hoc/">Bài học</a></nav></div></header>"""
+<style>{CSS}.mt{{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0 18px}}.mt td,.mt th{{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left}}.mt th{{font-weight:700}}.mt th[scope=row]{{font-weight:400}}.mt td.r,.mt th.r{{text-align:right;font-variant-numeric:tabular-nums}}.mt td.n{{color:var(--mute);font-size:13px;text-align:right}}.up{{color:#087a40}}.dn{{color:#c0392b}}.az{{columns:4 120px;font-size:15px;line-height:1.9}}.az a{{text-decoration:none}}.tag{{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:2px 8px;background:#f1eef6}}{soi3.CSS}</style><script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head><body>
+<header class="top"><div class="in"><a class="brand" href="/">HUY NGUYỄN<span class="bx"> <b>·</b> CHỨNG KHOÁN</span></a><nav class="nav"><a href="/#timnhanh">🔎 Tìm</a><a href="/mo-tai-khoan-chung-khoan.html">Mở TK</a><a href="/ma/">Mã CP</a><a href="/f0/">F0</a><a href="/hoc/">Bài học</a></nav></div></header>"""
 FOOT = """<footer>© Chứng Khoán Huy Nguyễn · <a href="/">chungkhoanhuynguyen.com</a><br>Thông tin tổng hợp từ dữ liệu thị trường và báo cáo tài chính, tham khảo, không phải khuyến nghị mua bán.<br><a href="/gioi-thieu.html">Giới thiệu</a> · <a href="/tac-gia-huy-nguyen.html">Tác giả</a> · <a href="/lien-he.html">Liên hệ</a> · <a href="/chinh-sach-bao-mat.html">Chính sách bảo mật</a> · <a href="/dich-vu-kenh-youtube.html">Dịch vụ kênh YouTube</a></footer></body></html>"""
 
 os.makedirs(os.path.join(ROOT, "ma"), exist_ok=True)
@@ -341,10 +346,10 @@ for s in SYMS:
 soi3.tat_ca(); print("soi3: the tren", len(N3), "trang ma")
 url = B + "/ma/"
 ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Danh sách mã cổ phiếu Việt Nam", "url": url, "inLanguage": "vi"}
-P = [head("Danh sách mã cổ phiếu HOSE, HNX, UPCoM: giá, P/E, định giá | Chứng Khoán Huy Nguyễn",
+P = [head(f"Danh sách mã cổ phiếu {SAN3}: giá, P/E, định giá | Chứng Khoán Huy Nguyễn",
           f"Tra cứu {len(made)} mã cổ phiếu Việt Nam: giá hôm nay, P/E, P/B, ROE, cổ tức, xu hướng giá và đánh giá kết quả kinh doanh, cập nhật mỗi ngày.", url, ld),
      '<main><div class="bc"><a href="/">Trang chủ</a> › Mã cổ phiếu</div><h1>Danh sách mã cổ phiếu Việt Nam</h1>',
-     f'<p class="meta">{len(made)} mã có thanh khoản trên HOSE, HNX, UPCoM · cập nhật {dmy(today)}</p>']
+     f'<p class="meta">{len(made)} mã có thanh khoản trên {SAN3} · cập nhật {dmy(today)}</p>']
 for code, nm in (("H", "HOSE"), ("X", "HNX"), ("U", "UPCoM")):
     L = [t for t in made if S[t][1] == code]
     if L: P.append(f"<h2>Sàn {nm}</h2><div class='az'>" + "".join(f'<a href="/ma/{t}.html">{t}</a><br>' for t in L) + "</div>")

@@ -1,0 +1,34 @@
+{
+"gio-giao-dich-chung-khoan":[
+["Đặt mua một mã trên HOSE lúc 14:50 thì có khớp không?","Không. Phiên ATC trên HOSE kết thúc lúc 14:45, sau đó chỉ còn giao dịch thỏa thuận tới 15:00. Lệnh thường lúc này chỉ có thể nằm chờ phiên sau, nếu công ty chứng khoán cho đặt trước."],
+["Cũng 14:50 nhưng là mã UPCoM thì sao?","Vẫn khớp được nếu có người bán ở mức giá đó. UPCoM khớp lệnh liên tục tới 15:00 và không có phiên ATC."],
+["Mua thứ Tư 3/2/2027, thị trường nghỉ Tết đúng dự kiến 4–10/2. Ngày nào bán được?","Chiều thứ Sáu 12/2/2027. T+1 là thứ Năm 11/2, T+2 là thứ Sáu 12/2, vì chỉ đếm ngày có giao dịch. Ngày nghỉ chính thức do Sở Giao dịch công bố."]],
+"cach-mo-tai-khoan-chung-khoan":[
+["Dùng tài khoản ngân hàng của vợ hoặc chồng để nạp, rút tiền chứng khoán được không?","Không nên. Tài khoản ngân hàng liên kết phải đứng đúng tên người mở tài khoản chứng khoán, nếu không sẽ vướng lúc rút tiền."],
+["Có người nhắn xin mã OTP để “mở tài khoản hộ cho nhanh”. Đưa hay không?","Không đưa, kể cả khi người đó xưng là nhân viên. Mã OTP dùng để ký hợp đồng và xác nhận giao dịch, đưa mã là đưa quyền ký."],
+["Mua 100 cổ phiếu giá 21.000 đồng, phí ví dụ 0,15%. Cần khoảng bao nhiêu tiền?","2.103.150 đồng. Tiền cổ phiếu là 100 × 21.000 = 2.100.000 đồng, phí là 0,15% × 2.100.000 = 3.150 đồng. Mức phí thật xem ở biểu phí của từng công ty."]],
+"mua-trung-binh-gia-dca":[
+["Mỗi tháng góp 2 triệu. Tháng một giá 20.000 đồng, tháng hai giá 10.000 đồng. Giá vốn là bao nhiêu?","Khoảng 13.333 đồng, không phải 15.000. Tháng một mua được 100 cổ phiếu, tháng hai mua được 200. Tổng 4 triệu chia cho 300 cổ phiếu."],
+["Giá giảm 20%, tháng này mua gấp đôi để kéo giá vốn xuống. Đó có phải DCA không?","Không. Đó là bình quân giá xuống. DCA giữ nguyên số tiền mỗi kỳ và mua theo lịch, không nhìn giá để tăng tiền."],
+["Lợi nhuận doanh nghiệp đi xuống nhiều quý liền. Có góp tiếp cho đủ kế hoạch không?","Dừng lại để xem lại doanh nghiệp trước. DCA chỉ giúp chuyện chọn thời điểm, không cứu được một doanh nghiệp yếu dần."]],
+"ky-luat-dau-tu":[
+["Tài khoản lỗ 50% thì phải lãi bao nhiêu phần trăm mới về vốn?","100%. Ví dụ 100 triệu còn 50 triệu, phải lãi thêm 50 triệu trên số vốn 50 triệu còn lại."],
+["Mua giá 50.000 đồng, tự đặt mốc cắt lỗ 8%. Hôm đó giá đóng cửa 45.500 đồng và bán ở giá này. Lỗ thật là bao nhiêu?","9%, chưa tính phí và thuế. Mốc 8% nằm ở 46.000 đồng nhưng giá không dừng đúng mốc. Vì vậy khi tính số tiền chịu mất nên để dư một khoảng. Mốc 8% chỉ là ví dụ."],
+["Giá chạm mốc đã đặt, anh chị nghĩ “đợi về giá mua rồi bán”. Sai ở đâu?","Mốc bị dời vì cảm xúc, không phải vì có thông tin mới. Kế hoạch viết lúc bình tĩnh là để dùng đúng vào lúc này."]],
+"co-phieu-tot-de-dau-tu-dai-han":[
+["Lợi nhuận quý này gấp ba nhờ bán một mảnh đất. Đã đạt tiêu chí “lãi tăng đều” chưa?","Chưa. Bán đất là khoản thu một lần, quý sau không lặp lại. Cần nhìn lợi nhuận từ việc kinh doanh chính qua nhiều năm."],
+["Báo cáo ghi lãi 100 tỷ nhưng dòng tiền kinh doanh âm. Nên hỏi gì tiếp?","Tiền lãi đang nằm ở đâu. Thường là khách còn nợ hoặc hàng còn trong kho. Nếu tình trạng này kéo dài nhiều năm, lợi nhuận trên giấy đáng nghi hơn."],
+["Hai công ty cùng ROE 20%, một bên vay rất nhiều, một bên gần như không vay. Có như nhau không?","Không. ROE lấy lợi nhuận chia vốn chủ sở hữu, nên vay nhiều có thể đẩy ROE lên. Cùng ROE, bên vay nhiều chịu rủi ro lớn hơn khi lãi suất tăng hoặc doanh thu giảm."]],
+"san-hose-hnx-upcom-la-gi":[
+["Giá tham chiếu 20.000 đồng. Giá trần trên HOSE và UPCoM là bao nhiêu?","HOSE 21.400 đồng (+7%), UPCoM 23.000 đồng (+15%). Biên độ rộng hơn nghĩa là lãi nhanh hơn và lỗ cũng nhanh hơn trong một phiên."],
+["Anh chị giữ 2.000 cổ phiếu, mã này mỗi phiên chỉ khớp khoảng 200. Muốn bán hết mất bao lâu?","Ít nhất 10 phiên, kể cả khi mọi lệnh mua trong phiên đều khớp với mình. Vì vậy cần xem khối lượng khớp trước khi mua, không đợi tới lúc bán."],
+["Từ 28/12/2026, cổ phiếu niêm yết trên HNX giao dịch ở đâu?","Ở HOSE, theo thông báo ngày 1/10/2026 của Sở Giao dịch Chứng khoán Việt Nam. Biên độ ±7% áp dụng ngay từ phiên đầu. Phiên 28/12 chỉ giao dịch lô chẵn 100 cổ phiếu, chưa bán được lô lẻ."]],
+"chung-quyen-la-gi":[
+["Chứng quyền có giá thực hiện 25.000 đồng, tỷ lệ chuyển đổi 2:1. Giá cổ phiếu tính lúc đáo hạn là 29.000 đồng. Mỗi chứng quyền nhận bao nhiêu?","2.000 đồng, tức (29.000 − 25.000) ÷ 2. Nếu đã mua chứng quyền giá 1.500 đồng thì lãi 500 đồng, chưa tính phí và thuế."],
+["Vẫn chứng quyền đó nhưng giá tính lúc đáo hạn chỉ là 24.000 đồng thì sao?","Mất toàn bộ tiền mua, vì giá thấp hơn giá thực hiện. Người giữ cổ phiếu còn cổ phiếu để chờ, người giữ chứng quyền thì hết hạn là hết."],
+["Giá cổ phiếu đứng yên cả tháng, vì sao chứng quyền vẫn có thể giảm giá?","Vì thời gian còn lại ngắn đi, cơ hội để giá cổ phiếu vượt giá thực hiện cũng ít đi. Phần giá trị đó mất dần tới ngày đáo hạn."]],
+"luong-thuc-te-la-gi":[
+["Lương tăng 7%, giá cả tăng 5,09%. Lương thực tế tăng bao nhiêu?","Khoảng 1,8%. Lấy 1,07 chia 1,0509 rồi trừ 1. Lấy 7 trừ 5,09 được 1,91%, gần đúng nhưng hơi cao hơn."],
+["Lương 10 triệu giữ nguyên một năm, giá cả tăng 5%. Sức mua còn bằng bao nhiêu tiền năm ngoái?","Khoảng 9,52 triệu, tức 10 triệu chia 1,05. Lương không giảm đồng nào nhưng mua được ít hơn gần nửa triệu mỗi tháng."],
+["Tin báo GDP tăng 9,95%. Có phải lương ai cũng tăng chừng đó không?","Không. GDP tính cả lợi nhuận doanh nghiệp, thuế và khấu hao. Theo số trong bài, thu nhập lao động tăng 9,85% trước khi trừ giá cả, trừ xong còn khoảng 4,5%."]]
+}

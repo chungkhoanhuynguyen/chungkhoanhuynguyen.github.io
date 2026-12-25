@@ -38,13 +38,14 @@ def scan(ex, cols):
 C = ["name", "close", "change", "change_abs", "open", "high", "low", "volume", "Value.Traded", "type", "market_cap_basic", "SMA50", "SMA200", "sector"]
 P = lambda x: int(round(x / 10))          # giá VND -> nghìn đồng x100
 rows = []; LIVE = {}
+_HOSE = ("HOSE", "HNX") if (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=7)).strftime("%Y-%m-%d") >= "2026-12-28" else ("HOSE",)  # HNX nhập HOSE 28/12/2026
 for ex in ("HOSE", "HNX", "UPCOM"):
     for x in scan(ex, C):
         s, c, ch, cha, o, hi, lo, vol, val, typ, mc, m50, m200, sec = x["d"]
         if not c: continue
         ref = c - (cha or 0)
         LIVE[s] = [P(o or c), P(hi or c), P(lo or c), P(c), int(round((vol or 0) / 100)), P(ref), int(round((val or 0) / 1e8))]
-        if ex == "HOSE" and typ == "stock" and mc is not None and ch is not None:
+        if ex in _HOSE and typ == "stock" and mc is not None and ch is not None:
             rows.append(dict(s=s, c=c, ch=ch, mc=mc, m50=m50, m200=m200, n=nganh(s, sec), v=val or 0))
 rows.sort(key=lambda r: -r["mc"])
 now = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(hours=7)

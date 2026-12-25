@@ -5797,7 +5797,7 @@
 [
 "<b>23/12/2026</b> (thứ Tư): phiên cuối cùng cổ phiếu niêm yết giao dịch trên HNX.",
 "<b>24–25/12/2026</b>: các cổ phiếu này tạm ngừng giao dịch để chuyển giao. Các thị trường khác do HNX tổ chức vẫn chạy bình thường.",
-"<b>28/12/2026</b> (thứ Hai): giao dịch chính thức tại HOSE, nghĩa là có phiên ATO, theo giờ và biên độ của HOSE."
+"<b>28/12/2026</b> (thứ Hai): giao dịch chính thức tại HOSE, nghĩa là có phiên ATO, theo giờ và biên độ ±7% của HOSE. Phiên đầu chỉ giao dịch lô chẵn 100 cổ phiếu, chưa có lô lẻ và thỏa thuận."
 ]
 ],
 [
@@ -5966,7 +5966,7 @@
 "cach-doc-bang-gia-chung-khoan"
 ],
 "add": [],
-"mod": "2026-11-16"
+"mod": "2026-12-25"
 },
 {
 "slug": "vn30-la-gi",
@@ -8217,7 +8217,7 @@
 ],
 [
 "p",
-"Sau khi chuyển, HOSE sẽ có khoảng 741 mã (442 + 299, em tự cộng theo danh sách hiện tại). Biên độ phiên đầu và các chi tiết khác chờ thông báo chính thức – xem <a href=\"/f0/co-phieu-hnx-chuyen-sang-hose.html\">cổ phiếu HNX chuyển sang HOSE cần làm gì</a>."
+"Sau khi chuyển, HOSE sẽ có khoảng 741 mã (442 + 299, em tự cộng theo danh sách hiện tại). Phiên đầu áp dụng ngay biên độ ±7%, giá tham chiếu là giá đóng cửa ngày 23/12 tại HNX, chưa giao dịch lô lẻ – xem <a href=\"/f0/co-phieu-hnx-chuyen-sang-hose.html\">cổ phiếu HNX chuyển sang HOSE cần làm gì</a>."
 ],
 [
 "h2",
@@ -8369,7 +8369,7 @@
 "cat-lo-la-gi",
 "mo-tai-khoan-chung-khoan-tren-dien-thoai"
 ],
-"mod": "2026-11-25"
+"mod": "2026-12-25"
 },
 {
 "slug": "macd-la-gi",
@@ -40772,12 +40772,53 @@
 ],
 [
 "h2",
+"Phiên đầu 28/12 giao dịch theo luật nào?"
+],
+[
+"p",
+"HOSE đã công bố quy định ngày 11/12/2026. Riêng phiên đầu có vài điểm khác ngày thường:"
+],
+[
+"table",
+[
+[
+"Mục",
+"Phiên đầu 28/12/2026"
+],
+[
+"Giá tham chiếu",
+"Giá đóng cửa ngày 23/12 tại HNX"
+],
+[
+"Biên độ",
+"±7%"
+],
+[
+"Lô giao dịch",
+"Chỉ lô chẵn 100 cổ phiếu,<br>tối đa 500.000 mỗi lệnh"
+],
+[
+"Lô lẻ 1–99",
+"Chưa giao dịch phiên này"
+],
+[
+"Thỏa thuận",
+"Chưa giao dịch phiên này"
+]
+]
+],
+[
+"p",
+"Ví dụ mã đóng cửa ngày 23/12 ở 10.000 đồng: phiên 28/12 giá trần 10.700, giá sàn 9.300. Ai đang giữ số lẻ dưới 100 cổ phiếu thì đợi từ phiên sau mới bán được."
+],
+[
+"h2",
 "Sang HOSE, cái gì có thể khác?"
 ],
 [
 "ul",
 [
-"<b>Biên độ giá:</b> HNX hiện ±10%, HOSE ±7% (xem <a href=\"/f0/bien-do-gia-tran-san.html\">biên độ giá trần sàn</a>). Biên độ phiên đầu trên HOSE phải chờ thông báo chính thức – đừng tự mặc định.",
+"<b>Biên độ giá:</b> HNX hiện ±10%, HOSE ±7% (xem <a href=\"/f0/bien-do-gia-tran-san.html\">biên độ giá trần sàn</a>). Biên độ ±7% áp dụng ngay từ phiên đầu 28/12.",
 "<b>Bước giá:</b> HOSE dùng 10 đồng (giá dưới 10.000), 50 đồng (10.000–dưới 50.000), 100 đồng (từ 50.000) (Vietstock 10/2026).",
 "<b>Loại lệnh:</b> HOSE có phiên mở cửa ATO, dùng lệnh MTL thay cho MP; một số lệnh quen dùng trên HNX có thể không còn. Xem <a href=\"/f0/cac-loai-lenh-chung-khoan.html\">các loại lệnh chứng khoán</a>.",
 "<b>Lệnh chờ, lệnh điều kiện:</b> không nên mặc định được chuyển nguyên trạng sang HOSE – kiểm tra lại trên ứng dụng trước 28/12."
@@ -40807,7 +40848,7 @@
 "ul",
 [
 "Liệt kê các mã HNX trong danh mục, đánh dấu mã có dùng vay ký quỹ.",
-"Kiểm tra tỷ lệ ký quỹ: nếu giá giảm 7–10% trong phiên đầu trên HOSE, tài khoản có bị gọi bổ sung không? (xem <a href=\"/f0/ty-le-ky-quy-la-gi.html\">tỷ lệ ký quỹ</a>).",
+"Kiểm tra tỷ lệ ký quỹ: nếu giá giảm hết biên độ 7% trong phiên đầu trên HOSE, tài khoản có bị gọi bổ sung không? (xem <a href=\"/f0/ty-le-ky-quy-la-gi.html\">tỷ lệ ký quỹ</a>).",
 "Huỷ hoặc đặt lại lệnh chờ, lệnh điều kiện sau thông báo chính thức của công ty chứng khoán.",
 "Ghi nhớ 4 ngày không giao dịch (24–27/12) khi tính chuyện cần tiền cuối năm.",
 "Sáng 28/12 xem giá tham chiếu và biên độ trên bảng giá trước khi đặt lệnh."
@@ -40815,7 +40856,7 @@
 ],
 [
 "p",
-"<small>Nguồn: Thông tư 139/2025/TT-BTC (30/12/2025); thông báo VNX qua Vietnam+ 30/9/2026, Dân trí 30/9/2026, Market Times 20/10/2026, Vietstock 10/2026; số mã, vốn hóa, khối lượng khớp bình quân 10 phiên: dữ liệu chungkhoanhuynguyen.com ngày 16/11/2026 (em tự tính). Ví dụ PVS, IDC chỉ để minh hoạ lịch. Bài chia sẻ kiến thức, không phải khuyến nghị.</small>"
+"<small>Nguồn: Thông tư 139/2025/TT-BTC (30/12/2025); thông báo VNX qua Vietnam+ 30/9/2026, Dân trí 30/9/2026, Market Times 20/10/2026, Vietstock 10/2026; quy định phiên đầu: <a href=\"https://mekongasean.vn/quy-dinh-ve-cac-co-phieu-chuyen-tu-san-hnx-sang-hose-62858.html\" target=\"_blank\" rel=\"noopener nofollow\">Mekong ASEAN 12/12/2026</a>, <a href=\"https://znews.vn/co-phieu-hnx-sang-hose-khong-con-duoc-giao-dich-bien-do-10-post1702792.html\" target=\"_blank\" rel=\"noopener nofollow\">Znews 11/12/2026</a>; số mã, vốn hóa, khối lượng khớp bình quân 10 phiên: dữ liệu chungkhoanhuynguyen.com ngày 16/11/2026 (em tự tính). Ví dụ PVS, IDC chỉ để minh hoạ lịch. Bài chia sẻ kiến thức, không phải khuyến nghị.</small>"
 ]
 ],
 "faq": [
@@ -40829,7 +40870,7 @@
 ],
 [
 "Sang HOSE biên độ giá là bao nhiêu?",
-"Biên độ HOSE hiện là ±7% (HNX ±10%). Biên độ và giá tham chiếu phiên đầu 28/12 theo thông báo chính thức của Sở."
+"Biên độ HOSE hiện là ±7% (HNX ±10%). Mức ±7% áp dụng ngay phiên đầu 28/12, tính trên giá đóng cửa ngày 23/12 tại HNX."
 ]
 ],
 "rel": [
@@ -40838,7 +40879,8 @@
 "bien-do-gia-tran-san",
 "cac-loai-lenh-chung-khoan",
 "lai-suat-margin"
-]
+],
+"mod": "2026-12-25"
 },
 {
 "slug": "chenh-lech-gia-vang-trong-nuoc-va-the-gioi",
