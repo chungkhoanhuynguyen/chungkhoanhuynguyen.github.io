@@ -39,6 +39,9 @@
 - **[4] Mỹ 'hạ sát sĩ quan tình báo Iran' ở Iraq, Tehran dọa trả thù** – VnExpress Thế giới · Wed, 23 Dec 2026
   Mỹ bị nghi tập kích ôtô tại Iraq, khiến chỉ huy dân quân địa phương và 3 người Iran thiệt mạng, động thái khiến Tehran tuyên bố sẽ đáp trả.
   https://vnexpress.net/my-ha-sat-si-quan-tinh-bao-iran-o-iraq-tehran-doa-tra-thu-5159397.html
+- **[4] Thuế VAT với nhiều hàng hóa, dịch vụ trở lại mức 10% từ đầu 2027** – VnExpress Kinh doanh · Fri, 25 Dec 2026
+  Hàng hóa, dịch vụ đang được giảm thuế giá trị gia tăng (VAT) xuống 8% sẽ trở lại mức 10% từ ngày 1/1/2027, theo Bộ Tài chính.
+  https://vnexpress.net/thue-vat-voi-nhieu-hang-hoa-dich-vu-tro-lai-muc-10-tu-dau-2027-5160306.html
 - **[4] Bốn bài toán đau đầu của các ngân hàng trung ương năm 2027** – VnExpress Kinh doanh · Fri, 25 Dec 2026
   Lạm phát, rủi ro kinh tế và an ninh từ AI, sức ép chính trị phải nới lỏng tiền tệ đặt bài toán cho các ngân hàng trung ương năm 2027.
   https://vnexpress.net/bon-bai-toan-dau-dau-cua-cac-ngan-hang-trung-uong-nam-2027-5159746.html
@@ -72,6 +75,3 @@
 - **[4] Mỹ-Trung Quốc gia hạn đình chiến thương mại** – Thanh Niên Thế giới · Thu, 24 Dec 26 1
   Chính quyền Tổng thống Mỹ Donald Trump ngày 23.12 thông báo Mỹ và Trung Quốc đã nhất trí gia hạn đình chiến thương mại song phương thêm 6 tháng, theo Reuters.
   https://thanhnien.vn/my-trung-quoc-gia-han-dinh-chien-thuong-mai-185261224141233193.htm
-- **[4] Trung Quốc công bố kết quả điều tra, khai trừ đảng cựu Thị trưởng Trùng Khánh** – Thanh Niên Thế giới · Thu, 24 Dec 26 1
-  Cựu Thị trưởng thành phố Trùng Khánh Hồ Hoành Hoa đã bị khai trừ khỏi đảng Cộng sản Trung Quốc (CPC), theo Tân Hoa xã dẫn tuyên bố ngày 23.12 từ cơ quan chống tham nhũng hàng đầu của nước này.
-  https://thanhnien.vn/trung-quoc-cong-bo-ket-qua-dieu-tra-khai-tru-dang-cuu-thi-truong-trung-khanh-185261224114010294.htm
