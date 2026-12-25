@@ -27,15 +27,15 @@ jobs:
           M=$(gh api "repos/${{ github.repository }}/commits?path=ma/VNM.html&per_page=1" --jq '.[0].commit.committer.date')
           H=$(date -u -d "$R" +%H)
           echo "rs.bin $R | ma/VNM.html $M"
-          # Chi dung lai trang khi bang moi hon trang /ma/ va bang lay sau gio dong cua (>= 08:00Z)
-          if [[ "$R" > "$M" && 10#$H -ge 8 ]]; then echo chay=true >> "$GITHUB_OUTPUT"; else echo chay=false >> "$GITHUB_OUTPUT"; fi
+          # Chi dung lai trang khi bang moi hon trang /ma/ va bang lay sau gio dong cua (08:00Z toi 02:00Z hom sau)
+          if [[ "$R" > "$M" && ( 10#$H -ge 8 || 10#$H -lt 2 ) ]]; then echo chay=true >> "$GITHUB_OUTPUT"; else echo chay=false >> "$GITHUB_OUTPUT"; fi
   hoc:
     needs: kiem
     if: needs.kiem.outputs.chay == 'true'
     concurrency:
       group: data-push
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -52,4 +52,5 @@ jobs:
           git config user.email "hn-bot@users.noreply.github.com"
           git add -A index.html img hoc f0 chu-de phep-thu-no.html lai-suat-tiet-kiem-ngan-hang.html so-sanh-100-trieu.html may-tinh-vay-mua-nha.html gia-vang-sjc-hom-nay.html soi-ma-mien-phi.html ma _hoc _video/queue sitemap.xml sitemap-f0.xml sitemap-ma.xml sitemap-hoc.xml sitemap-trang.xml mo-tai-khoan-chung-khoan.html dinh-gia-co-phieu.html tu-van-dau-tu-chung-khoan.html the-gioi-hang-hoa.html ket-qua-kinh-doanh-quy.html gioi-thieu.html tac-gia-huy-nguyen.html lien-he.html chinh-sach-bao-mat.html tim.json
           git diff --cached --quiet || git commit -m "Mo bai hoc $(date -u +%F)"
-          for i in 1 2 3 4 5; do git pull --rebase --autostash -X theirs -q && git push && break; git rebase --abort 2>/dev/null || true; sleep $((RANDOM % 20 + 5)); done
+          # Web 25/12: PHAI ghi ro nhanh; "git pull" tran tai moi nhanh (video-out...) mat 5-10 phut roi bi huy, /ma/ giu gia cu
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -X theirs -q origin "$GITHUB_REF_NAME" && git push && break; git rebase --abort 2>/dev/null || true; sleep $((RANDOM % 20 + 5)); done

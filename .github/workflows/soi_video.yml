@@ -29,4 +29,4 @@ jobs:
           git config user.name "bot"; git config user.email "bot@users.noreply.github.com"
           git add _kiem/soi && git commit -m "soi video $ID" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
           Claude-Session: https://claude.ai/code/session_01HdwfrC464x83xNtDevUcBX" || true
-          git pull --rebase -q || true; git push || true
+          git pull --rebase -q origin "$GITHUB_REF_NAME" || true; git push || true

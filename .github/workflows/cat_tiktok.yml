@@ -48,5 +48,5 @@ jobs:
             echo "$K" >> _video/tiktok/da_cat.txt; rm -rf $D; n=$((n+1))
           done < /tmp/ds.txt
           git config user.name chungkhoanhuynguyen; git config user.email noreply@github.com
-          git add _video/tiktok && git commit -qm "Kho TikTok $(date +%F) [skip ci]" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done || true
+          git add _video/tiktok && git commit -qm "Kho TikTok $(date +%F) [skip ci]" && for i in 1 2 3; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q && break; sleep 5; done || true
           echo "Kho: $(wc -l < _video/tiktok/kho.jsonl) doan"

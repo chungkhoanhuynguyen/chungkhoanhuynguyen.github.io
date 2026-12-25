@@ -56,4 +56,4 @@ jobs:
           git config user.email "hn-bot@users.noreply.github.com"
           git add -A data bao-cao-2026.html index.html
           git diff --cached --quiet || git commit -m "Cap nhat bang $(date -u +%F)"
-          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && break; sleep $((i*7)); done  # QL1 23/11: tranh push voi workflow khac
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q origin "$GITHUB_REF_NAME" && git push -q && break; sleep $((i*7)); done  # QL1 23/11: tranh push voi workflow khac

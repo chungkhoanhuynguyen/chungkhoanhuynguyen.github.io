@@ -66,7 +66,7 @@ jobs:
       - name: Luu ket qua
         run: |
           git config user.name "lighthouse-bot"; git config user.email "bot@users.noreply.github.com"
-          git add _kiem/toc_do.md && git commit -m "Lighthouse $(date +%F)" && git pull --rebase -q && git push || true
+          git add _kiem/toc_do.md && git commit -m "Lighthouse $(date +%F)" && git pull --rebase -q origin "$GITHUB_REF_NAME" && git push || true
       - name: Bao khi duoi nguong
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |

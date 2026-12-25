@@ -33,6 +33,6 @@ jobs:
             LO=$(grep '^lo=' /tmp/out | cut -d= -f2); [ -z "$LO" ] && break
             git add _video/queue/$LO _video/kp_gemini/*.json
             git commit -qm "Kenh phu tu dong $LO [skip ci]"
-            for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push -q && break; sleep 5; done
+            for i in 1 2 3 4 5; do git pull --rebase --autostash -q origin "$GITHUB_REF_NAME" && git push -q && break; sleep 5; done
             if [ "$CHI_VIET" != "1" ]; then sleep 15; gh workflow run video.yml -f batch=$LO; sleep 60; fi
           done

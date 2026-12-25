@@ -34,4 +34,4 @@ jobs:
         run: |
           cp OUT/catalog.json OUT/tom_tat.json _video/thu_vien/
           git config user.name chungkhoanhuynguyen; git config user.email noreply@github.com
-          git add _video/thu_vien/catalog.json _video/thu_vien/tom_tat.json && git commit -qm "Thu vien 3D: danh muc" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done || true
+          git add _video/thu_vien/catalog.json _video/thu_vien/tom_tat.json && git commit -qm "Thu vien 3D: danh muc" && for i in 1 2 3; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q && break; sleep 5; done || true
