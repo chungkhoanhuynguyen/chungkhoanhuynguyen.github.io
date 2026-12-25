@@ -9,6 +9,9 @@
 - **[5] Chàng trai Brazil suy sụp vì bị độn túi nâng ngực nữ** – VnExpress Thế giới · Wed, 23 Dec 2026
   Reciel Xavier rơi vào khủng hoảng khi dành dụm tiền sang Thổ Nhĩ Kỳ phẫu thuật độn ngực nam nhưng tỉnh dậy với bộ ngực phụ nữ.
   https://vnexpress.net/chang-trai-brazil-suy-sup-vi-bi-don-tui-nang-nguc-nu-5159346.html
+- **[5] Dự luật siết bán chip Mỹ sang Trung Quốc quy định những gì?** – VnExpress Kinh doanh · Sat, 26 Dec 2026
+  Dự luật mới của Mỹ yêu cầu chặt hơn về việc theo dấu chip, 'chưng cất' AI và sự hợp tác từ các đồng minh.
+  https://vnexpress.net/du-luat-siet-ban-chip-my-sang-trung-quoc-quy-dinh-nhung-gi-5160268.html
 - **[5] Xuất khẩu sầu riêng lập kỷ lục nhưng chủ yếu xuất sang Trung Quốc** – VnExpress Kinh doanh · Thu, 24 Dec 2026
   Xuất khẩu sầu riêng đạt 4,3 tỷ USD sau 11 tháng, vượt kỷ lục cả năm ngoái, nhưng gần 96% kim ngạch đến từ Trung Quốc.
   https://vnexpress.net/xuat-khau-sau-rieng-lap-ky-luc-nhung-chu-yeu-xuat-sang-trung-quoc-5159589.html
@@ -72,6 +75,3 @@
 - **[4] Điều gì xảy ra khi trẻ em hỏi AI về chuyện giới tính?** – Thanh Niên Thế giới · Thu, 24 Dec 26 1
   Tổ chức vận động chính sách và giáo dục cộng đồng (CFPC, trụ sở Utah, Mỹ) đã phối hợp với Quỹ Seismic (Mỹ) thực hiện chiến dịch cảnh báo về tác động của AI đối với trẻ em, trong đó có giáo dục giới tính.
   https://thanhnien.vn/dieu-gi-xay-ra-khi-tre-em-hoi-ai-ve-tinh-duc-185261224112204565.htm
-- **[4] Mỹ-Trung Quốc gia hạn đình chiến thương mại** – Thanh Niên Thế giới · Thu, 24 Dec 26 1
-  Chính quyền Tổng thống Mỹ Donald Trump ngày 23.12 thông báo Mỹ và Trung Quốc đã nhất trí gia hạn đình chiến thương mại song phương thêm 6 tháng, theo Reuters.
-  https://thanhnien.vn/my-trung-quoc-gia-han-dinh-chien-thuong-mai-185261224141233193.htm
