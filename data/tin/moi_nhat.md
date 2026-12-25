@@ -1,4 +1,4 @@
-# Tin nóng 2026-12-25 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-26 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[6] Mỹ - Trung Quốc tiếp tục gia hạn thỏa thuận đình chiến thương mại** – VnExpress Kinh doanh · Thu, 24 Dec 2026
   Quan chúc Mỹ thông báo nước này và Trung Quốc sẽ gia hạn thêm 6 tháng với thỏa thuận về đất hiếm, khoáng sản, giảm thuế nhập khẩu hai bên đạt được năm ngoái.
