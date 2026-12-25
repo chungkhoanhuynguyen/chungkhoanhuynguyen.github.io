@@ -54,19 +54,19 @@ function cityWin(w: number, h: number, night: boolean, seed: number) {
     for (let yy = H - bh + 6; yy < H - 6; yy += 10) for (let xx = bxx + 4; xx < bxx + bw - 4; xx += 9) if (r() < (night ? 0.45 : 0.2)) { x.fillStyle = night ? "#ffd27a" : "#c9dff0"; x.fillRect(xx, yy, 4, 5); } }
   const p = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: ctex(c) })); p.layers.set(NOINK); return p;
 }
-/** bảng điện chứng khoán: mã, giá, +/-%, xanh/đỏ/tím/vàng, kiểu bảng giá */
+/** màn hình chứng khoán KHÔNG CHỮ, KHÔNG SỐ (QL1 25/12: bản cũ hiện giá ngẫu nhiên dưới tên mã thật – cấm ghi mã/giá/chỉ số ở đây):
+ *  trái là đường nến minh hoạ, phải là các ô màu xanh/đỏ/tím/vàng như bảng giá nhìn từ xa */
 export function bangDien(w = 1024, h = 512, seed = 3, mood: "do" | "xanh" = "do") {
   const [c, x] = cvs(w, h), r = rng(seed); x.fillStyle = "#05070c"; x.fillRect(0, 0, w, h);
-  const MA = ["VNM", "HPG", "VCB", "FPT", "MWG", "SSI", "VHM", "TCB", "MBB", "GAS", "MSN", "VIC", "ACB", "STB", "VPB", "DGC", "PNJ", "REE", "GMD", "POW"];
-  x.fillStyle = "#f2d36b"; x.font = `900 ${h * 0.07}px ${F}`; x.fillText(mood === "do" ? "VN-INDEX 1.689,62  ▼ 13,39 (-0,79%)" : "VN-INDEX 1.712,40  ▲ 9,38 (+0,55%)", 16, h * 0.09);
-  x.fillStyle = mood === "do" ? "#ff4d5e" : "#2bd17e"; x.fillRect(16, h * 0.115, w - 32, 3);
-  const cols = 4, rows = 5, cw = (w - 32) / cols, rh = (h * 0.84) / rows;
-  for (let i = 0; i < cols * rows; i++) { const cxp = 16 + (i % cols) * cw, cyp = h * 0.15 + Math.floor(i / cols) * rh; const up = mood === "do" ? r() < 0.22 : r() < 0.7, zero = r() < 0.1;
-    const col = zero ? "#f2d36b" : up ? (r() < 0.1 ? "#d26bff" : "#2bd17e") : (r() < 0.1 ? "#4fd8ff" : "#ff4d5e");
-    x.fillStyle = "rgba(255,255,255,.04)"; x.fillRect(cxp + 2, cyp + 2, cw - 4, rh - 4);
-    x.fillStyle = "#e9eef5"; x.font = `800 ${rh * 0.32}px ${F}`; x.fillText(MA[i % MA.length], cxp + 10, cyp + rh * 0.42);
-    const p = (20 + r() * 120).toFixed(2).replace(".", ","), pc = ((zero ? 0 : up ? 1 : -1) * (r() * 6.9)).toFixed(2).replace(".", ",");
-    x.fillStyle = col; x.fillText(p, cxp + cw * 0.5, cyp + rh * 0.42); x.font = `700 ${rh * 0.26}px ${F}`; x.fillText((up && !zero ? "+" : "") + pc + "%", cxp + cw * 0.5, cyp + rh * 0.82); }
+  const pU = mood === "do" ? 0.4 : 0.62, UP = "#2bd17e", DN = "#ff4d5e";
+  const cw = w * 0.56, top = h * 0.08, bot = h * 0.9;
+  x.strokeStyle = "rgba(255,255,255,.07)"; x.lineWidth = 2; for (let k = 0; k <= 4; k++) { const y = top + (bot - top) * k / 4; x.beginPath(); x.moveTo(16, y); x.lineTo(cw, y); x.stroke(); }
+  const n = 30, O: number[][] = []; let v = 0; for (let i = 0; i < n; i++) { const o = v, cl = o + (r() < pU ? 1 : -1) * (0.3 + r()); O.push([o, cl, Math.max(o, cl) + r() * 0.6, Math.min(o, cl) - r() * 0.6]); v = cl; }
+  const hi = Math.max(...O.map((q) => q[2])), lo = Math.min(...O.map((q) => q[3])), Y = (q: number) => top + (hi - q) / (hi - lo) * (bot - top), bw = (cw - 24) / n;
+  O.forEach(([o, cl, a, b], i) => { const X = 20 + i * bw; x.fillStyle = cl >= o ? UP : DN; x.fillRect(X + bw * 0.44, Y(a), Math.max(2, bw * 0.12), Y(b) - Y(a)); x.fillRect(X + bw * 0.14, Y(Math.max(o, cl)), bw * 0.72, Math.max(3, Math.abs(Y(o) - Y(cl)))); });
+  const cols = 4, rows = 9, gx = cw + 22, gw = (w - gx - 14) / cols, gh = (bot - top) / rows;
+  for (let j = 0; j < rows; j++) { const up = r() < pU, zero = r() < 0.12, col = zero ? "#f2d36b" : up ? (r() < 0.12 ? "#d26bff" : UP) : (r() < 0.12 ? "#4fd8ff" : DN);
+    for (let i = 0; i < cols; i++) { x.globalAlpha = i === 0 ? 1 : 0.35 + r() * 0.5; x.fillStyle = i === 0 ? "#39424f" : col; x.fillRect(gx + i * gw + 3, top + j * gh + gh * 0.18, (gw - 6) * (i === 0 ? 1 : 0.55 + r() * 0.45), gh * 0.64); } x.globalAlpha = 1; }
   return ctex(c);
 }
 const gl = (t: THREE.Texture, w: number, h: number, k = 1.4) => { const m = new THREE.MeshBasicMaterial({ map: t, color: new THREE.Color(k, k, k) }); const p = new THREE.Mesh(new THREE.PlaneGeometry(w, h), m); p.layers.set(NOINK); return p; };

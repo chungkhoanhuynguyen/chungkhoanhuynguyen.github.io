@@ -28,7 +28,7 @@ KEY = 'CH3112HU'; CC = (WHITE, GOLD); CR = (WHITE, RED)
 R_, V_, X_, G_ = (239, 68, 68), (255, 196, 0), (56, 189, 248), (34, 197, 94)
 HCM = 'ov:Ho Chi Minh City skyline night||Ho Chi Minh City skyline'
 HN = 'ov:Hanoi skyline night||Hanoi skyline'
-CHO = 'File:Hanoi - Vegetables for sale.jpg'
+CHO = 'File:Hoang Mai apartment complexes in 2016.jpg'
 COM = 'File:White_rice_at_a_restaurant.jpg'
 XE = 'File:Lascar Ho Chi Minh City - The capital of motorbikes (4607953274).jpg'
 PHO = 'File:Old Quarter street scene, Hanoi (9) (38441045676).jpg'

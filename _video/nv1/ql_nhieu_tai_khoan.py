@@ -28,7 +28,7 @@ HP = 'File:Haiphong industrial park and docks in 2015 02.jpg'
 PHO = 'File:Old Quarter street scene, Hanoi (9) (38441045676).jpg'
 NHA = 'File:Hoang Mai apartment complexes in 2016.jpg'
 SG = 'File:Saigon at Blue Hour.jpg'
-CHO = 'File:Hanoi - Vegetables for sale.jpg'
+CHO = 'File:Khu chung cư K35 Tân Mai.jpg'
 CAM = {'pk': {'from': [[1.0, 1.3, 2.6], [1.0, 0.9, -1.8], 38], 'to': [[1.0, 1.25, 2.0], [1.0, 0.9, -1.8], 33]},
        'vp': {'from': [[0.9, 1.5, 4.4], [0.3, 1.3, -1.0], 44], 'to': [[0.6, 1.45, 3.4], [0.2, 1.35, -1.2], 39]},
        'cf': {'from': [[-27.4, 1.5, 2.3], [-27.7, 0.8, 5.2], 42], 'to': [[-27.6, 1.42, 3.0], [-27.7, 0.8, 5.2], 38]},

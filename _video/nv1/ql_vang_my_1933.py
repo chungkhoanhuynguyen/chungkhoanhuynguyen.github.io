@@ -114,7 +114,7 @@ S = [
  dict(k='bars', anh=FED, cap=('10 OUNCE VÀNG', 'TRƯỚC VÀ SAU CHỮ KÝ'), cols=CC, moc=True,
       top='EM TÍNH VÍ DỤ 10 OUNCE · GIÁ 20,67 VÀ 35 ĐÔ · FEDERAL RESERVE HISTORY',
       bars=[('Lúc nộp 1933', 206.7, R_, '206,7 ĐÔ'), ('Giá mới 2/1934', 350, G_, '350 ĐÔ')],
-      say=("Người nộp vàng mất gì? Em lấy ví dụ một người nộp mười ounce. Người đó nhận về gần hai trăm bảy đô tiền giấy. "
+      say=("Người nộp vàng mất gì? Em lấy ví dụ một người nộp mười ounce. Người đó nhận về gần hai trăm linh bảy đô tiền giấy. "
            "Chín tháng sau, từng ấy vàng được định giá ba trăm năm mươi đô.")),
  dict(k='giay', cap=('KHÔNG MẤT TỜ TIỀN NÀO', 'MẤT PHẦN VÀNG TĂNG GIÁ'), cols=CR, moc=True, giay=dict(
         tieu_de='PHẦN CHÊNH 143 ĐÔ VỀ TAY AI?', so='Thông cáo Nhà Trắng 31/1/1934 · ví dụ 10 ounce, em tính', dau='TIN CŨ', dieu=[
