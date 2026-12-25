@@ -1,0 +1,55 @@
+{
+ "CH0101GV": {
+  "kenh": "@chungkhoanhuynguyen",
+  "seri": "Vĩ mô chạm túi tiền",
+  "ngay": "2027-01-01",
+  "gio_goi_y": "12:00",
+  "gio": "12:00",
+  "nhac": "lofi",
+  "can_duyet": "QL1 tự duyệt (tu_duyet_video_dai_0112)",
+  "du_phong": "Trước khi đăng 1/1/2027 kiểm lại: giá SJC bán ra còn quanh 135 triệu/lượng không (tiêu đề \"135 Triệu\", thẻ ghi 24/12/2026); Cục Thống kê đã công bố lương quý 4/2026 chưa (nếu có trước giờ đăng thì cập nhật số 10,1 triệu).",
+  "tieu_de": "Giá Vàng 10 Năm: 36 Triệu Lên 135 Triệu, Lương Đuổi Kịp?",
+  "title": "Giá Vàng 10 Năm: 36 Triệu Lên 135 Triệu, Lương Đuổi Kịp?",
+  "mo_ta": "Giá vàng miếng SJC bán ra cuối năm 2016 là 36,1 triệu đồng/lượng, ngày 24/12/2026 là 135,5 triệu. Cùng 10 năm ấy, lương của người đi làm có đuổi kịp không? Ông Lợi, thợ điện ở Thủ Đức, mỗi dịp Tết Dương mua một chỉ vàng và ghi vào cuốn sổ nhỏ. Con gái ông, Ngân, mang cuốn sổ đi hỏi. Ba chi tiết, một lần trước và một phép thử 5 phút cho lương nhà mình. Số chỉ vàng và ngày mua của gia đình ông Lợi là ví dụ giả định để minh hoạ cách tính.\n\nNguồn số liệu (nên xem hết phim rồi đọc):\n• Giá bán ra vàng miếng SJC từng ngày: webgia.com (theo Công ty SJC), các trang ngày trong phim, mới nhất 24/12/2026; đối chiếu VnEconomy 30/12/2016\n• Lương bình quân tháng của lao động làm công hưởng lương – Điều tra lao động việc làm, Cục Thống kê: báo cáo quý 2/2013 (số quý 4/2012), báo cáo quý 4/2016, thông cáo báo chí 3/10/2026 (9 tháng năm 2026). Báo cáo cũ ghi \"tiền lương bình quân\", thông cáo mới ghi \"thu nhập bình quân\", gồm cả làm thêm, thưởng, phụ cấp\n• Hội đồng Vàng Thế giới 10/7/2025 – các đợt giảm giá dài của vàng; báo cáo nhu cầu vàng quý 3/2026\n• Vàng thế giới: giá đóng cửa hợp đồng tương lai vàng, tới 24/12/2026\n• Em tự tính: giá một chỉ = giá một lượng chia 10 (chỉ lẻ ngoài tiệm có thể đắt hơn một chút); số chỉ mua được = lương tháng chia giá bán ra một chỉ. Mốc A, B, C trong phép thử là mốc tự đặt.\n\nTin vĩ mô, chính sách chạm túi tiền cập nhật mỗi ngày: https://chungkhoanhuynguyen.com\nCần trao đổi riêng: Zalo 0365.188.286",
+  "tags": [
+   "giá vàng 10 năm",
+   "giá vàng SJC",
+   "giá vàng 2016",
+   "giá vàng hôm nay",
+   "lương mua được mấy chỉ vàng",
+   "thu nhập bình quân người lao động 2026",
+   "mua vàng tích lũy mỗi năm",
+   "giá vàng qua các năm",
+   "gia vang 10 nam",
+   "lương và giá vàng",
+   "chứng khoán Huy Nguyễn"
+  ],
+  "bia_hook": [
+   "1 THÁNG LƯƠNG",
+   "MUA MẤY CHỈ?"
+  ],
+  "badge": "GIÁ VÀNG 2016 VÀ 2026",
+  "bia_anh": "ov:Ho Chi Minh City skyline night||Ho Chi Minh City skyline",
+  "bia_hook_b": [
+   "LƯƠNG HAY VÀNG",
+   "AI CHẠY NHANH?"
+  ],
+  "badge_b": "TỪ 2016 TỚI 2026",
+  "bia_hook_c": [
+   "MỖI NĂM 1 CHỈ",
+   "10 NĂM SAU?"
+  ],
+  "badge_c": "SỔ CỦA ÔNG THỢ ĐIỆN",
+  "reel_hook": "VÀNG 10 NĂM: 36 LÊN 135 TRIỆU|LƯƠNG CÓ ĐUỔI KỊP???",
+  "fb_post": "Cuối năm 2016, một lượng vàng miếng SJC bán ra 36,1 triệu đồng. Ngày 24/12/2026: 135,5 triệu.\n👉 Ông Lợi, thợ điện ở Thủ Đức, mỗi năm mua một chỉ, ghi hết vào cuốn sổ nhỏ. Con gái ông hỏi: lương có đuổi kịp vàng không?\nBa chi tiết và một phép thử 5 phút cho lương nhà mình.\n🎬 Xem đầy đủ: {LINK}",
+  "chuong": [
+   "Mở đầu",
+   "Chương 1 – Cuốn sổ mua vàng của ông thợ điện",
+   "Chương 2 – Lần trước: vàng đi xuống gần 12 năm",
+   "Chương 3 – Huy Nguyễn ghép ba chi tiết",
+   "Chương 4 – Ba con đường cho Tết Dương này",
+   "Phép thử cho nhà mình",
+   "Kết"
+  ]
+ }
+}

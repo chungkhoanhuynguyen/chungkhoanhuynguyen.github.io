@@ -140,12 +140,16 @@ def chuan_bi(R, WORK):
         for q in qs:
             try: du += _commons_tim(q)
             except Exception as e: print("broll: tim Commons loi", e, flush=True)
-        du += KHO_DU_PHONG
+        # 26/12 (loi_short_nen_container_2512): clip cảng CHỈ dùng khi Short nói về cảng/xuất nhập khẩu; đề khác thiếu clip thì để nền tím chuyển động
+        _ch = (str(R.get("tieu_de", "")) + " " + " ".join(str(c.get("loi", "")) for c in R.get("canh", []))).lower()
+        if re.search(r"xuất khẩu|nhập khẩu|container|cảng biển|cước tàu|thuế quan", _ch): du += KHO_DU_PHONG
         for x in du:
             if len(clips) >= 3: break
             p = "%s/br%d.mp4" % (WORK, 100 + len(clips)); d, y = _tai1(x, p)
             if d: clips.append((p, d)); R["_nguon_nen"].append(_nguon(y)); print("broll du phong: %.1fs %s" % (d, y["url"][-80:]), flush=True)
     if not clips: print("broll: KHONG co clip nao -> nen tim chuyen dong", flush=True)
+    if not clips: R["_nen_loi"] = "LỖI nền: không tải được clip đúng đề nào, cả Short chạy nền tím – điền ≥2 clip vào \"broll\" rồi dựng lại"
+    elif len(clips) < 2: R["_nen_loi"] = "CẢNH BÁO nền: chỉ có 1 clip đúng đề, nền lặp lại nhiều – nên thêm clip vào \"broll\""
     R["_clips"] = clips
     return [None] * len(R["canh"])
 
@@ -217,10 +221,10 @@ def ve_lat(im, sp, t, T, loi):
         d.text((W / 2 - tw / 2, y + (1 - a0) * 30), s, font=f, fill=(VANG if k == 0 else TRANG) + (al,), stroke_width=8, stroke_fill=(10, 4, 20, al))
         y += int(f.size * 1.22)
     if t > t_l:   # cú lật: dấu đỏ dập xuống
-        a = dx2.ease((t - t_l) / 0.25); s = sp.get("lat", ""); f = F("Black", 84); tw = d.textlength(s, font=f)
+        a = dx2.ease((t - t_l) / 0.25); s = sp.get("lat", ""); f = fit(d, s, "Black", 880, 84); tw = d.textlength(s, font=f)   # 26/12: dải rộng tối đa ~1.000px kể cả nghiêng 5 độ
         st = Image.new("RGBA", (int(tw + 90), 150), (0, 0, 0, 0)); sd = ImageDraw.Draw(st)
         sd.rounded_rectangle([4, 4, st.width - 5, 145], 20, fill=(200, 30, 46, 235), outline=(255, 255, 255, 255), width=6)
-        sd.text((45, 24), s, font=f, fill=(255, 255, 255, 255))
+        sd.text((45, 74), s, font=f, fill=(255, 255, 255, 255), anchor="lm")
         st = st.rotate(-5, expand=True, resample=Image.BICUBIC); k = 1.6 - 0.6 * a
         st = st.resize((int(st.width * k), int(st.height * k)), Image.BILINEAR)
         if a < 1: st.putalpha(st.getchannel("A").point(lambda v: int(v * a)))

@@ -425,6 +425,9 @@ def main():
     open(os.path.join(OUT, key + "_mo_ta.txt"), "w", encoding="utf-8").write(
         cap + "\n\n📌 Huy Nguyễn Chứng Khoán\n🌐 chungkhoanhuynguyen.com\n💬 Zalo tư vấn: 0365 188 286\n" +
         (" ".join("#" + t.lstrip("#") for t in R.get("tags", [])) + "\n"))
+    _q = [R["_nen_loi"]] if DT and R.get("_nen_loi") else []
+    if "_reel_nong" in str(lo) and b[-1] < 120: _q.append("LỖI thời lượng %.0f giây – Short nóng kênh chính phải ≥120 giây" % b[-1])
+    if _q: open(os.path.join(OUT, key + "_qc.txt"), "a", encoding="utf-8").write("\n".join(_q) + "\n")
     if DT: dieu_tra.ghi_nguon(R, OUT, key)
     if NN: nguoi_noi.ghi_nguon(R, OUT, key); dieu_tra.ghi_nguon(R, OUT, key)
     if kho is not None and getattr(kho, "credit", None):

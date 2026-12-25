@@ -169,3 +169,14 @@ Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D
 - Đề về quy định: tra văn bản cùng đề tài 60 ngày gần nhất trước khi viết (TK thiếu NĐ 436/2026; DL phải thay NĐ 88/2019 bằng NĐ 340/2025).
 - Không tự suy "có người thiệt" khi không nguồn nào nói; suy luận cách tính thì ghi trên màn "em hiểu theo khoản…, cần cơ quan … xác nhận".
 - Cảnh ngân hàng tránh chiều thứ Bảy/Chủ nhật (quầy nghỉ).
+
+## Bổ sung 26/12 01:00 (NV1 – lượt 26/12: 5 video 1/1/2027 thứ Sáu, Tết Dương lịch)
+- HÔM NAY 26/12/2026 (thứ Bảy). Video đăng 1/1/2027. Mốc truyện ≤ 31/12 VÀ sau ngày ra tin; tin mới nhất đọc được là 25–26/12. 1/1/2027 ngân hàng, sàn, cơ quan nhà nước NGHỈ. Kiểm THỨ bằng python datetime (28/12 = thứ Hai, 31/12 = thứ Năm).
+- Mẫu chính: `_video/nv1/ql_luong_toi_thieu_27.py` (chính sách–túi tiền), `_video/nv1/ql_doi_tien_1985.py` (lịch sử), `_video/nv1/ql_vuot_indonesia.py` (so nước), `_video/nv1/ql_nhieu_tai_khoan.py` (tin ngân hàng). Đọc 1 mẫu hợp đề, không đọc cả 4.
+- Giữ LUẬT BỐI CẢNH XOAY VÒNG (≥4 bối cảnh, pk ≤25% 3D, vp chỉ lời giải), in % bối cảnh cuối script; ≥30% lời ở 3D; 5–8 cảnh ẢNH THẬT 'File:' Commons, ưu tiên tệp đã dùng trong lô 20261221–20261225; ảnh phải HỢP LỜI cảnh đó (sạp rau trong chuyện ngân hàng/lương hưu là lỗi QL1 25/12 bắt).
+- SỐ ĐỌC: 'hai trăm bảy đô' người nghe hiểu là 270 → số 101–109 cuối phải có 'linh' ('hai trăm linh bảy'); 'một trăm sáu triệu' → 'một trăm sáu mươi triệu'. kiem_loi nay báo LỖI.
+- CẢNH CUỘC GỌI ≤3 câu, mỗi câu ≤45 ký tự.
+- LỘ LỜI GIẢI là lỗi 5 lượt liền: viết 1 câu lời giải cho mỗi chi tiết, grep ý đó trong tiêu đề/bìa/badge/MT/fb_post/cap/lời trước chương ghép; "ba câu hỏi" chỉ hỏi "X thì liên quan gì?"; câu giới thiệu vật ở 60s đầu không giải luôn.
+- Đề xuất/dự thảo ≠ đã ban hành. Tra văn bản cùng đề 60 ngày gần nhất.
+- Không trùng: danh sách 23/12 + 25/12 + VAT riêng xăng dầu, năng suất lao động, khí thải xe máy, Indonesia, Mỹ 1933, đổi tiền lẻ Tết, trợ cấp nghỉ hưu, nhiều tài khoản, chứng chỉ tiền gửi, Anh 1992.
+- Mỗi biên kịch ≤18 lượt WebSearch/WebFetch; WebFetch chỉ mở được link do WebSearch trả về. WiData KHÔNG gọi.
