@@ -9,9 +9,6 @@
 - **[5] Chàng trai Brazil suy sụp vì bị độn túi nâng ngực nữ** – VnExpress Thế giới · Wed, 23 Dec 2026
   Reciel Xavier rơi vào khủng hoảng khi dành dụm tiền sang Thổ Nhĩ Kỳ phẫu thuật độn ngực nam nhưng tỉnh dậy với bộ ngực phụ nữ.
   https://vnexpress.net/chang-trai-brazil-suy-sup-vi-bi-don-tui-nang-nguc-nu-5159346.html
-- **[5] Chip Nvidia 'xuất hiện trong UAV Iran' tập kích căn cứ Mỹ** – VnExpress Thế giới · Wed, 23 Dec 2026
-  Mỹ phát hiện chip Nvidia trong loạt UAV Iran nhắm tới các căn cứ ở Trung Đông, dù Washington cấm bán chip cho Tehran từ lâu, theo New York Times.
-  https://vnexpress.net/chip-nvidia-xuat-hien-trong-uav-iran-tap-kich-can-cu-my-5159206.html
 - **[5] Xuất khẩu sầu riêng lập kỷ lục nhưng chủ yếu xuất sang Trung Quốc** – VnExpress Kinh doanh · Thu, 24 Dec 2026
   Xuất khẩu sầu riêng đạt 4,3 tỷ USD sau 11 tháng, vượt kỷ lục cả năm ngoái, nhưng gần 96% kim ngạch đến từ Trung Quốc.
   https://vnexpress.net/xuat-khau-sau-rieng-lap-ky-luc-nhung-chu-yeu-xuat-sang-trung-quoc-5159589.html
@@ -45,9 +42,9 @@
 - **[4] Bốn bài toán đau đầu của các ngân hàng trung ương năm 2027** – VnExpress Kinh doanh · Fri, 25 Dec 2026
   Lạm phát, rủi ro kinh tế và an ninh từ AI, sức ép chính trị phải nới lỏng tiền tệ đặt bài toán cho các ngân hàng trung ương năm 2027.
   https://vnexpress.net/bon-bai-toan-dau-dau-cua-cac-ngan-hang-trung-uong-nam-2027-5159746.html
-- **[4] Đuông dừa bị cấm nuôi vẫn rao bán công khai** – VnExpress Kinh doanh · Tue, 22 Dec 2026
-  Đuông dừa bị cấm nuôi nhưng vẫn được rao bán trên mạng, thậm chí có nơi mời gọi đầu tư sinh lời, đe dọa vùng nguyên liệu dừa phục vụ xuất khẩu.
-  https://vnexpress.net/duong-dua-bi-cam-nuoi-van-rao-ban-cong-khai-5158758.html
+- **[4] Mỹ, Nga thu về thêm 120 tỉ USD nhờ giá dầu khí tăng trong năm 2026** – Tuổi Trẻ Thế giới · 12/25/2026 3:47:
+  Trong năm 2026, các nước nhập khẩu dầu khí trên thế giới đã phải trả nhiều hơn 680 tỉ USD so với dự kiến trước đó.
+  https://tuoitre.vn/my-nga-thu-ve-them-120-ti-usd-nho-gia-dau-khi-tang-trong-nam-2026-100261225151110603.htm
 - **[4] Tin tức thế giới 25-12: Tổng thống Trump quyết định về dự luật chip, Trung Quốc cảnh báo 'đáp trả kiên quyết'** – Tuổi Trẻ Thế giới · 12/25/2026 6:28:
   Ông Putin nói lệnh ngừng bắn giữa Nga và Ukraine nhìn chung vẫn được duy trì; Động đất mạnh 6 độ ở phía nam Philippines.
   https://tuoitre.vn/tin-tuc-the-gioi-25-12-tong-thong-trump-quyet-dinh-ve-du-luat-chip-trung-quoc-canh-bao-dap-tra-kien-quyet-100261225052945614.htm
@@ -75,3 +72,6 @@
 - **[4] Mỹ-Trung Quốc gia hạn đình chiến thương mại** – Thanh Niên Thế giới · Thu, 24 Dec 26 1
   Chính quyền Tổng thống Mỹ Donald Trump ngày 23.12 thông báo Mỹ và Trung Quốc đã nhất trí gia hạn đình chiến thương mại song phương thêm 6 tháng, theo Reuters.
   https://thanhnien.vn/my-trung-quoc-gia-han-dinh-chien-thuong-mai-185261224141233193.htm
+- **[4] Trung Quốc công bố kết quả điều tra, khai trừ đảng cựu Thị trưởng Trùng Khánh** – Thanh Niên Thế giới · Thu, 24 Dec 26 1
+  Cựu Thị trưởng thành phố Trùng Khánh Hồ Hoành Hoa đã bị khai trừ khỏi đảng Cộng sản Trung Quốc (CPC), theo Tân Hoa xã dẫn tuyên bố ngày 23.12 từ cơ quan chống tham nhũng hàng đầu của nước này.
+  https://thanhnien.vn/trung-quoc-cong-bo-ket-qua-dieu-tra-khai-tru-dang-cuu-thi-truong-trung-khanh-185261224114010294.htm
