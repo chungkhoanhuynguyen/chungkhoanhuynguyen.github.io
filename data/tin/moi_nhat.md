@@ -24,6 +24,9 @@
 - **[5] Tin tức thế giới 24-12: Mỹ, Trung giữ nguyên thuế quan thêm 6 tháng; Liên hợp quốc chọn lãnh đạo tạm quyền** – Tuổi Trẻ Thế giới · 12/24/2026 6:17:
   Liên hợp quốc bổ nhiệm lãnh đạo tạm quyền thay ông Guterres từ đầu năm 2027; Nga - Ukraine bắt đầu ngừng bắn dịp Giáng sinh.
   https://tuoitre.vn/tin-tuc-the-gioi-24-12-my-trung-giu-nguyen-thue-quan-them-6-thang-lien-hop-quoc-chon-lanh-dao-tam-quyen-100261224060355849.htm
+- **[4] Cuộc thử nghiệm hé lộ ưu thế của Trung Quốc trước Mỹ trên vũ trụ** – VnExpress Thế giới · Sat, 26 Dec 2026
+  Trung Quốc dường như đã đi trước Mỹ khi phóng thử tên lửa đánh chặn trên không gian, công nghệ mà Washington chưa có hoặc chưa thử nghiệm.
+  https://vnexpress.net/cuoc-thu-nghiem-he-lo-uu-the-cua-trung-quoc-truoc-my-tren-vu-tru-5159629.html
 - **[4] Iran tuyên bố buộc Mỹ 'phóng tên lửa phá hủy UAV của mình'** – VnExpress Thế giới · Fri, 25 Dec 2026
   Iran cho biết đã ép UAV MQ-9A đáp xuống biển, buộc quân đội Mỹ phóng tên lửa phá hủy phi cơ để "xóa sổ bằng chứng về tổn thất".
   https://vnexpress.net/iran-tuyen-bo-buoc-my-phong-ten-lua-pha-huy-uav-cua-minh-5160036.html
@@ -72,6 +75,3 @@
 - **[4] Bão lớn, tuyết dày càn quét Mỹ, hơn 6.000 chuyến bay bị hoãn** – Thanh Niên Thế giới · Fri, 25 Dec 26 0
   Đợt bão mạnh đã gây mưa lớn, tuyết rơi dày và gió giật khắp nhiều khu vực ở Mỹ trong ngày 24.12, làm gián đoạn hàng ngàn chuyến bay và khiến gần 275.000 khách hàng mất điện.
   https://thanhnien.vn/bao-lon-tuyet-day-can-quet-my-hon-6000-chuyen-bay-bi-hoan-185261225070023153.htm
-- **[4] Điều gì xảy ra khi trẻ em hỏi AI về chuyện giới tính?** – Thanh Niên Thế giới · Thu, 24 Dec 26 1
-  Tổ chức vận động chính sách và giáo dục cộng đồng (CFPC, trụ sở Utah, Mỹ) đã phối hợp với Quỹ Seismic (Mỹ) thực hiện chiến dịch cảnh báo về tác động của AI đối với trẻ em, trong đó có giáo dục giới tính.
-  https://thanhnien.vn/dieu-gi-xay-ra-khi-tre-em-hoi-ai-ve-tinh-duc-185261224112204565.htm
