@@ -3,6 +3,9 @@
 - **[6] Mỹ - Trung Quốc tiếp tục gia hạn thỏa thuận đình chiến thương mại** – VnExpress Kinh doanh · Thu, 24 Dec 2026
   Quan chúc Mỹ thông báo nước này và Trung Quốc sẽ gia hạn thêm 6 tháng với thỏa thuận về đất hiếm, khoáng sản, giảm thuế nhập khẩu hai bên đạt được năm ngoái.
   https://vnexpress.net/my-trung-quoc-tiep-tuc-gia-han-thoa-thuan-dinh-chien-thuong-mai-5159640.html
+- **[5] Nhật Bản chi số tiền kỷ lục để duy trì lực lượng Mỹ đồn trú** – VnExpress Thế giới · Fri, 25 Dec 2026
+  Nhật Bản sẽ góp 10,25 tỷ USD vào chi phí duy trì lực lượng Mỹ đồn trú tại nước này trong 5 năm, tăng hơn 50% so với trước.
+  https://vnexpress.net/nhat-ban-chi-so-tien-ky-luc-de-duy-tri-luc-luong-my-don-tru-5160123.html
 - **[5] Chàng trai Brazil suy sụp vì bị độn túi nâng ngực nữ** – VnExpress Thế giới · Wed, 23 Dec 2026
   Reciel Xavier rơi vào khủng hoảng khi dành dụm tiền sang Thổ Nhĩ Kỳ phẫu thuật độn ngực nam nhưng tỉnh dậy với bộ ngực phụ nữ.
   https://vnexpress.net/chang-trai-brazil-suy-sup-vi-bi-don-tui-nang-nguc-nu-5159346.html
@@ -21,9 +24,6 @@
 - **[5] Tin tức thế giới 24-12: Mỹ, Trung giữ nguyên thuế quan thêm 6 tháng; Liên hợp quốc chọn lãnh đạo tạm quyền** – Tuổi Trẻ Thế giới · 12/24/2026 6:17:
   Liên hợp quốc bổ nhiệm lãnh đạo tạm quyền thay ông Guterres từ đầu năm 2027; Nga - Ukraine bắt đầu ngừng bắn dịp Giáng sinh.
   https://tuoitre.vn/tin-tuc-the-gioi-24-12-my-trung-giu-nguyen-thue-quan-them-6-thang-lien-hop-quoc-chon-lanh-dao-tam-quyen-100261224060355849.htm
-- **[5] Phát hiện chip Nvidia trong drone Iran tấn công lực lượng Mỹ** – Tuổi Trẻ Thế giới · 12/23/2026 2:17:
-  Bất chấp lệnh cấm xuất khẩu kéo dài hơn ba thập niên, chip của Mỹ vẫn có khả năng lọt vào Iran.
-  https://tuoitre.vn/phat-hien-chip-nvidia-trong-drone-iran-tan-cong-luc-luong-my-100261223140607084.htm
 - **[4] Iran tuyên bố buộc Mỹ 'phóng tên lửa phá hủy UAV của mình'** – VnExpress Thế giới · Fri, 25 Dec 2026
   Iran cho biết đã ép UAV MQ-9A đáp xuống biển, buộc quân đội Mỹ phóng tên lửa phá hủy phi cơ để "xóa sổ bằng chứng về tổn thất".
   https://vnexpress.net/iran-tuyen-bo-buoc-my-phong-ten-lua-pha-huy-uav-cua-minh-5160036.html
