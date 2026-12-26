@@ -1,0 +1,101 @@
+{
+ "ghi_chu": "NV1 27/12: clip nền SẴN CÓ cho Short 'dieu_tra' (tự dựng, không chữ số, không cần mạng). Nhóm đầu tiên khớp từ khoá trong tiêu đề (rồi trong lời) được dùng; thêm nhóm/clip thì ghi nguồn vào broll/NGUON.txt.",
+ "nhom": [
+  {
+   "ten": "chung khoan",
+   "tu_khoa": "chứng khoán|cổ phiếu|vn-index|vnindex|chỉ số",
+   "clip": [
+    {
+     "url": "broll/chungkhoan_1.mp4",
+     "tu": 0,
+     "den": 18,
+     "nguon": "Cảnh 3D tự dựng – xưởng Chứng Khoán Huy Nguyễn"
+    },
+    {
+     "url": "broll/chungkhoan_2.mp4",
+     "tu": 0,
+     "den": 18,
+     "nguon": "Cảnh 3D tự dựng – xưởng Chứng Khoán Huy Nguyễn"
+    },
+    {
+     "url": "broll/nganhang_1.mp4",
+     "tu": 0,
+     "den": 18,
+     "nguon": "Cảnh 3D tự dựng – xưởng Chứng Khoán Huy Nguyễn"
+    }
+   ]
+  },
+  {
+   "ten": "nha dat",
+   "tu_khoa": "chung cư|căn hộ|nhà ở|nhà đất|giá đất|giá nhà|đất nền|thuê nhà|tiền điện|giá điện",
+   "clip": [
+    {
+     "url": "broll/nha_2.mp4",
+     "tu": 0,
+     "den": 18,
+     "nguon": "Cảnh 3D tự dựng – xưởng Chứng Khoán Huy Nguyễn"
+    },
+    {
+     "url": "broll/nha_1.mp4",
+     "tu": 0,
+     "den": 18,
+     "nguon": "Cảnh 3D tự dựng – xưởng Chứng Khoán Huy Nguyễn"
+    },
+    {
+     "url": "broll/nganhang_1.mp4",
+     "tu": 0,
+     "den": 18,
+     "nguon": "Cảnh 3D tự dựng – xưởng Chứng Khoán Huy Nguyễn"
+    }
+   ]
+  },
+  {
+   "ten": "ngan hang tien vang",
+   "tu_khoa": "vàng|lãi suất|ngân hàng|tiết kiệm|gửi tiền|vay|tỷ giá|đô la|usd|tín dụng|thẻ",
+   "clip": [
+    {
+     "url": "broll/nganhang_1.mp4",
+     "tu": 0,
+     "den": 18,
+     "nguon": "Cảnh 3D tự dựng – xưởng Chứng Khoán Huy Nguyễn"
+    },
+    {
+     "url": "broll/nganhang_2.mp4",
+     "tu": 0,
+     "den": 18,
+     "nguon": "Cảnh 3D tự dựng – xưởng Chứng Khoán Huy Nguyễn"
+    },
+    {
+     "url": "broll/nha_1.mp4",
+     "tu": 0,
+     "den": 18,
+     "nguon": "Cảnh 3D tự dựng – xưởng Chứng Khoán Huy Nguyễn"
+    }
+   ]
+  },
+  {
+   "ten": "doi song",
+   "tu_khoa": "",
+   "clip": [
+    {
+     "url": "broll/quan_1.mp4",
+     "tu": 0,
+     "den": 18,
+     "nguon": "Cảnh 3D tự dựng – xưởng Chứng Khoán Huy Nguyễn"
+    },
+    {
+     "url": "broll/quan_2.mp4",
+     "tu": 0,
+     "den": 18,
+     "nguon": "Cảnh 3D tự dựng – xưởng Chứng Khoán Huy Nguyễn"
+    },
+    {
+     "url": "broll/nha_2.mp4",
+     "tu": 0,
+     "den": 18,
+     "nguon": "Cảnh 3D tự dựng – xưởng Chứng Khoán Huy Nguyễn"
+    }
+   ]
+  }
+ ]
+}

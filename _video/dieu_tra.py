@@ -62,8 +62,30 @@ def _pixabay(q):
             for h in d.get("hits", []) if h.get("videos", {}).get("medium", {}).get("url")]
 
 def _commons_tim(q, n=6):
-    d = _json("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "list": "search", "srsearch": q + " filetype:video", "srnamespace": 6, "srlimit": n, "format": "json"}))
-    return [{"url": "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(x["title"][5:].replace(" ", "_")), "tu": 2, "den": 22} for x in d["query"]["search"]]
+    """27/12: Commons giới hạn tốc độ -> trả chữ thường chứ không phải JSON; in nguyên lời lỗi, chờ rồi thử lại tối đa 3 lần."""
+    import time
+    u = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "list": "search", "srsearch": q + " filetype:video", "srnamespace": 6, "srlimit": n, "format": "json", "maxlag": 5})
+    for lan in range(3):
+        try:
+            d = _json(u)
+            if "query" in d: return [{"url": "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(x["title"][5:].replace(" ", "_")), "tu": 2, "den": 22} for x in d["query"]["search"]]
+            loi = str(d.get("error"))
+        except Exception as e:
+            loi = str(e)
+            try: loi += " | " + e.read(200).decode("utf-8", "ignore")
+            except Exception: pass
+        print("broll: Commons '%s' lan %d loi: %s" % (q, lan + 1, loi[:260]), flush=True)
+        if lan < 2: time.sleep(10 + 5 * lan)
+    return []
+
+def _kho_clip(R):
+    """27/12 (loi_short_nen_tim_2612): clip nền có sẵn trong repo theo nhóm đề (_video/kho_clip.json) – không cần mạng."""
+    try: kho = json.load(open(os.path.join(HERE, "kho_clip.json"), encoding="utf-8"))["nhom"]
+    except Exception as e: print("broll: khong doc duoc kho_clip.json", e, flush=True); return []
+    for chu in (str(R.get("tieu_de", "")).lower(), " ".join(str(c.get("loi", "")) for c in R.get("canh", [])).lower()):
+        for g in kho:
+            if g["tu_khoa"] and re.search(g["tu_khoa"], chu): print("broll: kho clip nhom", g["ten"], flush=True); return [dict(x) for x in g["clip"]]
+    return [dict(x) for x in kho[-1]["clip"]]
 
 def _nguon(x):
     if x.get("nguon"): return x["nguon"]
@@ -137,17 +159,21 @@ def chuan_bi(R, WORK):
         # 27/11: tìm clip ĐÚNG ĐỀ trước (broll_tim + từ khoá pexels của chính Short), clip cảng có sẵn chỉ là đường cùng
         du = list(R.get("broll_du_phong") or [])
         qs = ([R.get("broll_tim")] if R.get("broll_tim") else []) + [x["pexels"] for x in lst if isinstance(x, dict) and x.get("pexels")]
-        for q in qs:
+        for q in ([] if len(_kho_clip(R)) >= 2 else qs):   # kho có sẵn đủ clip thì không gọi Commons
             try: du += _commons_tim(q)
             except Exception as e: print("broll: tim Commons loi", e, flush=True)
         # 26/12 (loi_short_nen_container_2512): clip cảng CHỈ dùng khi Short nói về cảng/xuất nhập khẩu; đề khác thiếu clip thì để nền tím chuyển động
         _ch = (str(R.get("tieu_de", "")) + " " + " ".join(str(c.get("loi", "")) for c in R.get("canh", []))).lower()
         if re.search(r"xuất khẩu|nhập khẩu|container|cảng biển|cước tàu|thuế quan", _ch): du += KHO_DU_PHONG
+        if not re.search(r"xuất khẩu|nhập khẩu|container|cảng biển|cước tàu|thuế quan", _ch): du = list(R.get("broll_du_phong") or []) + _kho_clip(R) + du
         for x in du:
             if len(clips) >= 3: break
             p = "%s/br%d.mp4" % (WORK, 100 + len(clips)); d, y = _tai1(x, p)
             if d: clips.append((p, d)); R["_nguon_nen"].append(_nguon(y)); print("broll du phong: %.1fs %s" % (d, y["url"][-80:]), flush=True)
     if not clips: print("broll: KHONG co clip nao -> nen tim chuyen dong", flush=True)
+    if R["_nguon_nen"]:   # dòng nguồn trên màn phải khớp clip thật dùng
+        _tu = ["tự dựng" in str(x) for x in R["_nguon_nen"]]
+        if any(_tu): R["nguon_nen_ngan"] = str(R.get("nguon_nen_ngan", "Wikimedia Commons")).replace("Wikimedia Commons", "cảnh 3D tự dựng" if all(_tu) else "Wikimedia Commons, cảnh 3D tự dựng")
     if not clips: R["_nen_loi"] = "LỖI nền: không tải được clip đúng đề nào, cả Short chạy nền tím – điền ≥2 clip vào \"broll\" rồi dựng lại"
     elif len(clips) < 2: R["_nen_loi"] = "CẢNH BÁO nền: chỉ có 1 clip đúng đề, nền lặp lại nhiều – nên thêm clip vào \"broll\""
     R["_clips"] = clips
