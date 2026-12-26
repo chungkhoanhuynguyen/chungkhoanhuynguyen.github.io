@@ -1,7 +1,7 @@
-# Lịch đăng kênh chính 2026-12-25
+# Lịch đăng kênh chính 2026-12-26
 ĐỦ: 5 video dài mới (cần 5)
-- Cùng Chiếc Xe: 835 Triệu Ở Việt Nam, 1,2 Triệu Baht Ở Thái?
-- Bitcoin Sau Fed Tăng Lãi: 59.622 Đô Ngày 1/12, Giờ 46.845?
-- Lừa Đảo Cuối Năm: 6 Tháng Mất 1.500 Tỷ, Thưởng Tết Thật?
-- Lương Sàn 5,31 Triệu, Thợ May Campuchia 210 Đô: Ai Hơn Ai?
-- Giá vàng từ 190,2 về 135,5 triệu: Vì sao lãi tăng vàng giảm?
+- 329.200 Quán Ăn, Doanh Thu Tăng 6,55%: Vì Sao Vẫn Ế?
+- Mất Việc Cuối Năm: 706.000 Người Lĩnh Trợ Cấp Bao Nhiêu?
+- Argentina 2001: 1 Peso Bằng 1 Đô, Rồi 3,9 – Tiền Gửi Sao?
+- Đấu Giá Đất Thanh Oai: 68 Lô Trúng, Chỉ 13 Lô Nộp Đủ Tiền
+- Ngân Sách 2027: Chi 4,07 Triệu Tỷ, 43% Để Đầu Tư, Ai Trả?
