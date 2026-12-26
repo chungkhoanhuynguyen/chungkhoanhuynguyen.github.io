@@ -66,12 +66,12 @@
 - **[4] Bão tuyết bủa vây, đe dọa Giáng sinh của hàng triệu người Mỹ** – Tuổi Trẻ Thế giới · 12/24/2026 12:19
   Thời tiết cực đoan khiến hoạt động hàng không, đường sắt và giao thông đường bộ khắp nước Mỹ gián đoạn ngay trước dịp Giáng sinh.
   https://tuoitre.vn/bao-tuyet-bua-vay-de-doa-giang-sinh-cua-hang-trieu-nguoi-my-100261224112927524.htm
+- **[4] Từ 1-1-2027, thuế VAT đối với hàng hóa, dịch vụ trở lại mức 10%** – Tuổi Trẻ Kinh doanh · 12/26/2026 2:07:
+  Chính sách giảm 2% thuế giá trị gia tăng (VAT) theo Nghị quyết số 204 của Quốc hội sẽ hết hiệu lực vào ngày 31-12-2026, do vậy hàng hóa, dịch vụ đang được giảm thuế sẽ trở lại mức 10% từ ngày 1-1-2027.
+  https://tuoitre.vn/tu-1-1-2027-thue-vat-doi-voi-hang-hoa-dich-vu-tro-lai-muc-10-100261226130239484.htm
 - **[4] CEO OpenAI cảnh báo nguy cơ AI vượt tầm kiểm soát, kêu gọi Mỹ can thiệp** – Thanh Niên Thế giới · Fri, 25 Dec 26 1
   Tổng giám đốc (CEO) OpenAI Sam Altman tiếp tục kêu gọi chính phủ liên bang Mỹ tăng cường giám sát ngành công nghiệp trí tuệ nhân tạo (AI), cho rằng công nghệ này đã vượt qua năng lực của con người ở một số khía cạnh quan
   https://thanhnien.vn/ceo-openai-canh-bao-nguy-co-ai-vuot-tam-kiem-soat-keu-goi-my-can-thiep-185261225104553002.htm
 - **[4] Bão lớn, tuyết dày càn quét Mỹ, hơn 6.000 chuyến bay bị hoãn** – Thanh Niên Thế giới · Fri, 25 Dec 26 0
   Đợt bão mạnh đã gây mưa lớn, tuyết rơi dày và gió giật khắp nhiều khu vực ở Mỹ trong ngày 24.12, làm gián đoạn hàng ngàn chuyến bay và khiến gần 275.000 khách hàng mất điện.
   https://thanhnien.vn/bao-lon-tuyet-day-can-quet-my-hon-6000-chuyen-bay-bi-hoan-185261225070023153.htm
-- **[4] Điều gì xảy ra khi trẻ em hỏi AI về chuyện giới tính?** – Thanh Niên Thế giới · Thu, 24 Dec 26 1
-  Tổ chức vận động chính sách và giáo dục cộng đồng (CFPC, trụ sở Utah, Mỹ) đã phối hợp với Quỹ Seismic (Mỹ) thực hiện chiến dịch cảnh báo về tác động của AI đối với trẻ em, trong đó có giáo dục giới tính.
-  https://thanhnien.vn/dieu-gi-xay-ra-khi-tre-em-hoi-ai-ve-tinh-duc-185261224112204565.htm
