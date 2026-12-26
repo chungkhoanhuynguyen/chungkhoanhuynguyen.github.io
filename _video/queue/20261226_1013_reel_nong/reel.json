@@ -1,0 +1,356 @@
+[
+ {
+  "key": "SN2612VANG",
+  "tieu_de": "Giá vàng hôm nay: mua đúng ngày này năm ngoái, giờ lỗ bao nhiêu?",
+  "hook": [
+   "MUA VÀNG NĂM NGOÁI",
+   "GIỜ LỖ BAO NHIÊU?"
+  ],
+  "nhan": "GIÁ VÀNG · SÁNG 26/12/2026",
+  "short_caption": "Vàng miếng SJC sáng 26/12/2026 mua vào 131,5 – bán ra 135,5 triệu đồng/lượng; đúng ngày này năm 2025 là 156,8 – 158,8. Nguồn: Ngôi Sao 26/12/2026, Thời báo Tài chính Việt Nam 26/12/2025.",
+  "tags": [
+   "giavang",
+   "giavanghomnay",
+   "vangsjc",
+   "vangnhan",
+   "tietkiem",
+   "huynguyenchungkhoan"
+  ],
+  "toc": 1.1,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ CHỌN GÌ?",
+   "loi": "Nếu trong tủ đang có một lượng vàng mua từ năm ngoái, anh chị A: giữ tiếp, hay B: đổi sang gửi tiết kiệm?",
+   "loi_doc": "Nếu trong tủ đang có một lượng vàng mua từ năm ngoái, anh chị A: giữ tiếp, hay B: đổi sang gửi tiết kiệm?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "ANH CHỊ CHỌN GÌ?",
+    "dong": [
+     [
+      "A: GIỮ TIẾP",
+      64,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: GỬI TIẾT KIỆM",
+      64,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "broll": [],
+  "broll_tim": "gold bars",
+  "nguon_nen_ngan": "Ngôi Sao, VOH 26/12/2026; Thời báo Tài chính VN 26/12/2025; Wikimedia Commons",
+  "canh": [
+   {
+    "chu_to": "LỖ BAO NHIÊU?",
+    "loi": "Anh chị có mua một lượng vàng đúng ngày này năm ngoái không? Nếu sáng nay mang ra tiệm bán lại, mình còn bao nhiêu tiền? Xem đến cuối nhé, điều thứ hai mới bất ngờ. Sáng 26/12, vàng miếng SJC bán ra 135,5 triệu đồng mỗi lượng.",
+    "loi_doc": "Anh chị có mua một lượng vàng đúng ngày này năm ngoái không? Nếu sáng nay mang ra tiệm bán lại, mình còn bao nhiêu tiền? Xem đến cuối nhé, điều thứ hai mới bất ngờ. Sáng hai mươi sáu tháng mười hai, vàng miếng SJC bán ra một trăm ba mươi lăm phẩy năm triệu đồng mỗi lượng.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG MIẾNG SJC SÁNG 26/12/2026",
+     "dong": [
+      [
+       "BÁN RA 135,5",
+       84,
+       "vang"
+      ],
+      [
+       "TRIỆU ĐỒNG/LƯỢNG",
+       54,
+       "trang"
+      ]
+     ],
+     "nguon": "Ngôi Sao 26/12/2026"
+    },
+    "tu_khoa": [
+     "135,5",
+     "năm ngoái"
+    ],
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "MUA VÀNG NĂM NGOÁI",
+      "GIỜ LỖ BAO NHIÊU?"
+     ],
+     "lat": "ĐIỀU THỨ 2 MỚI BẤT NGỜ",
+     "tu": "điều thứ hai",
+     "phu": "Ngôi Sao 26/12/2026"
+    }
+   },
+   {
+    "chu_to": "MỘT NĂM TRƯỚC",
+    "loi": "Mình lật lại tờ báo đúng ngày 26/12/2025. Hôm đó vàng miếng SJC bán ra tới 158,8 triệu đồng một lượng. Tức là sau tròn một năm, giá niêm yết đã thấp hơn 23,3 triệu.",
+    "loi_doc": "Mình lật lại tờ báo đúng ngày hai mươi sáu tháng mười hai năm hai nghìn không trăm hai mươi lăm. Hôm đó vàng miếng SJC bán ra tới một trăm năm mươi tám phẩy tám triệu đồng một lượng. Tức là sau tròn một năm, giá niêm yết đã thấp hơn hai mươi ba phẩy ba triệu.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "SJC BÁN RA (TRIỆU ĐỒNG/LƯỢNG)",
+     "nguon": "Thời báo Tài chính VN 26/12/2025; Ngôi Sao 26/12/2026",
+     "hang": [
+      [
+       "26/12/2025",
+       158.8
+      ],
+      [
+       "26/12/2026",
+       135.5
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 180,
+     "min": 0,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "158,8",
+     "23,3 triệu"
+    ]
+   },
+   {
+    "chu_to": "CẦM VỀ 131,5",
+    "loi": "Nhưng người bán đâu có cầm về 135,5 triệu. Tiệm chỉ mua lại 131,5 triệu. Mua 158,8, bán lại 131,5, anh chị hụt 27,3 triệu đồng cho mỗi lượng. Khoản hụt ấy hơn 17% số tiền bỏ ra ban đầu.",
+    "loi_doc": "Nhưng người bán đâu có cầm về một trăm ba mươi lăm phẩy năm triệu. Tiệm chỉ mua lại một trăm ba mươi mốt phẩy năm triệu. Mua một trăm năm mươi tám phẩy tám, bán lại một trăm ba mươi mốt phẩy năm, anh chị hụt hai mươi bảy phẩy ba triệu đồng cho mỗi lượng. Khoản hụt ấy hơn mười bảy phần trăm số tiền bỏ ra ban đầu.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "1 LƯỢNG SJC SAU 1 NĂM (TRIỆU)",
+     "dong": [
+      [
+       "MUA VÀO 158,8",
+       70,
+       "vang"
+      ],
+      [
+       "BÁN LẠI 131,5",
+       70,
+       "trang"
+      ],
+      [
+       "HỤT 27,3 TRIỆU",
+       74,
+       "do"
+      ]
+     ],
+     "nguon": "Thời báo Tài chính VN 26/12/2025; Ngôi Sao 26/12/2026"
+    },
+    "tu_khoa": [
+     "27,3 triệu",
+     "17%"
+    ]
+   },
+   {
+    "chu_to": "THẾ GIỚI CŨNG RƠI",
+    "loi": "Vì sao lại như vậy? Giá trong nước đi theo giá thế giới. Đúng ngày này năm ngoái, mỗi ounce vàng thế giới gần 4.480 đô la. Sáng nay chỉ còn quanh 3.637 đô la, thấp hơn khoảng 19%.",
+    "loi_doc": "Vì sao lại như vậy? Giá trong nước đi theo giá thế giới. Đúng ngày này năm ngoái, mỗi ounce vàng thế giới gần bốn nghìn bốn trăm tám mươi đô la. Sáng nay chỉ còn quanh ba nghìn sáu trăm ba mươi bảy đô la, thấp hơn khoảng mười chín phần trăm.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "VÀNG THẾ GIỚI (USD/OUNCE)",
+     "nguon": "Thời báo Tài chính VN 26/12/2025; Ngôi Sao 26/12/2026",
+     "hang": [
+      [
+       "26/12/2025",
+       4479.5
+      ],
+      [
+       "26/12/2026",
+       3637
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 5000,
+     "min": 0,
+     "nd": 0
+    },
+    "tu_khoa": [
+     "4.480",
+     "3.637"
+    ]
+   },
+   {
+    "chu_to": "NHƯNG KHOAN",
+    "loi": "Nhưng khoan, đây mới là điều thứ hai. Giá vàng rẻ đi, mà khoảng chênh giữa mua và bán lại rộng gấp đôi. Năm ngoái, mua một lượng rồi bán lại ngay hụt 2 triệu. Sáng nay hụt tới 4 triệu.",
+    "loi_doc": "Nhưng khoan, đây mới là điều thứ hai. Giá vàng rẻ đi, mà khoảng chênh giữa mua và bán lại rộng gấp đôi. Năm ngoái, mua một lượng rồi bán lại ngay hụt hai triệu. Sáng nay hụt tới bốn triệu.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "CHÊNH MUA – BÁN SJC (TRIỆU/LƯỢNG)",
+     "nguon": "Thời báo Tài chính VN 26/12/2025; Ngôi Sao 26/12/2026",
+     "hang": [
+      [
+       "26/12/2025",
+       2
+      ],
+      [
+       "26/12/2026",
+       4
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 5,
+     "min": 0,
+     "nd": 0
+    },
+    "tu_khoa": [
+     "khoan",
+     "gấp đôi",
+     "4 triệu"
+    ]
+   },
+   {
+    "chu_to": "NHẪN RẺ HƠN?",
+    "loi": "Nhiều người thấy vậy thì chuyển sang vàng nhẫn. Sáng nay nhẫn PNJ bán 130,5 triệu, rẻ hơn nhẫn SJC tới 4,8 triệu. Nhưng lúc mua lại, PNJ chỉ trả 126 triệu, còn SJC trả 131,3 triệu. Vậy là mua rẻ thì bán ra cũng rẻ.",
+    "loi_doc": "Nhiều người thấy vậy thì chuyển sang vàng nhẫn. Sáng nay nhẫn PNJ bán một trăm ba mươi phẩy năm triệu, rẻ hơn nhẫn SJC tới bốn phẩy tám triệu. Nhưng lúc mua lại, PNJ chỉ trả một trăm hai mươi sáu triệu, còn SJC trả một trăm ba mươi mốt phẩy ba triệu. Vậy là mua rẻ thì bán ra cũng rẻ.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG NHẪN SÁNG 26/12 (TRIỆU/LƯỢNG)",
+     "dong": [
+      [
+       "PNJ: BÁN 130,5 – MUA LẠI 126",
+       46,
+       "vang"
+      ],
+      [
+       "SJC: BÁN 135,3 – MUA LẠI 131,3",
+       46,
+       "trang"
+      ],
+      [
+       "MUA RẺ, BÁN CŨNG RẺ",
+       56,
+       "do"
+      ]
+     ],
+     "nguon": "Ngôi Sao 26/12/2026"
+    },
+    "tu_khoa": [
+     "4,8 triệu",
+     "126 triệu"
+    ]
+   },
+   {
+    "chu_to": "NHÌN KHOẢNG CHÊNH",
+    "loi": "Thế nên con số đáng nhìn là khoảng chênh, chứ đừng chỉ nhìn giá bán. Cùng là vàng miếng sáng nay, tiệm Mi Hồng chênh 1,5 triệu, SJC chênh 4 triệu, còn Bảo Tín Minh Châu chênh tới 5,1 triệu.",
+    "loi_doc": "Thế nên con số đáng nhìn là khoảng chênh, chứ đừng chỉ nhìn giá bán. Cùng là vàng miếng sáng nay, tiệm Mi Hồng chênh một phẩy năm triệu, SJC chênh bốn triệu, còn Bảo Tín Minh Châu chênh tới năm phẩy một triệu.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "CHÊNH VÀNG MIẾNG 26/12 (TRIỆU/LƯỢNG)",
+     "nguon": "Ngôi Sao 26/12/2026",
+     "hang": [
+      [
+       "MI HỒNG",
+       1.5
+      ],
+      [
+       "SJC",
+       4
+      ],
+      [
+       "BẢO TÍN M.CHÂU",
+       5.1
+      ]
+     ],
+     "noi": [
+      2
+     ],
+     "dv": "",
+     "max": 6,
+     "min": 0,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "khoảng chênh",
+     "5,1 triệu"
+    ]
+   },
+   {
+    "chu_to": "CÔNG BẰNG MÀ NÓI",
+    "loi": "Công bằng mà nói, một năm chưa nói hết câu chuyện của vàng. Người mua từ lúc giá thấp hơn hôm nay thì vẫn đang có lãi. Chỉ là vàng cũng biết giảm, không phải cứ cất tủ là chắc thắng. Còn sắp tới lên hay xuống thì chưa ai biết chắc.",
+    "loi_doc": "Công bằng mà nói, một năm chưa nói hết câu chuyện của vàng. Người mua từ lúc giá thấp hơn hôm nay thì vẫn đang có lãi. Chỉ là vàng cũng biết giảm, không phải cứ cất tủ là chắc thắng. Còn sắp tới lên hay xuống thì chưa ai biết chắc.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "HAI MẶT CỦA VÀNG",
+     "dong": [
+      [
+       "MUA GIÁ THẤP: VẪN CÓ LÃI",
+       50,
+       "vang"
+      ],
+      [
+       "MUA GIÁ CAO: ĐANG HỤT",
+       50,
+       "do"
+      ],
+      [
+       "CẤT TỦ CHƯA CHẮC THẮNG",
+       50,
+       "trang"
+      ]
+     ],
+     "nguon": "Thời báo Tài chính VN 26/12/2025; Ngôi Sao 26/12/2026"
+    },
+    "tu_khoa": [
+     "Công bằng",
+     "vàng cũng biết giảm"
+    ]
+   }
+  ]
+ }
+]
