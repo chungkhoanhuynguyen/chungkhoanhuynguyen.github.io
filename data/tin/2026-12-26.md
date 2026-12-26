@@ -21,6 +21,9 @@
 - **[5] Ông Trump để ngỏ khả năng ký dự luật siết xuất khẩu chip AI** – VnExpress Kinh doanh · Wed, 23 Dec 2026
   Tổng thống Donald Trump đang cân nhắc ký dự luật siết xuất khẩu chip AI, nhưng cho rằng Mỹ chỉ nên cấm bán các dòng tiên tiến nhất cho Trung Quốc.
   https://vnexpress.net/ong-trump-de-ngo-kha-nang-ky-du-luat-siet-xuat-khau-chip-ai-5159443.html
+- **[5] Nhóm vũ trang thân Iran cảnh báo người dân lập tức tránh xa Đại sứ quán Mỹ ở Iraq** – Tuổi Trẻ Thế giới · 12/26/2026 9:54:
+  Nhóm vũ trang Kataib Hezbollah (KH) được Iran hậu thuẫn vừa phát cảnh báo yêu cầu người dân sống gần Đại sứ quán Mỹ tại thủ đô Baghdad rời khỏi khu vực.
+  https://tuoitre.vn/nhom-vu-trang-than-iran-canh-bao-nguoi-dan-lap-tuc-tranh-xa-dai-su-quan-my-o-iraq-10026122621332965.htm
 - **[5] Chiến sự Mỹ - Iran sẽ đi về đâu trong năm 2027?** – Tuổi Trẻ Thế giới · 12/26/2026 11:04
   Liệu bước đột phá ngoại giao có thể xảy ra khi cả Mỹ và Iran đều đang muốn chứng minh chiến thắng? Giá dầu sẽ neo ở mức giá nào trong năm 2027?
   https://tuoitre.vn/chien-su-my-iran-se-di-ve-dau-trong-nam-2027-100261226094746547.htm
@@ -72,6 +75,3 @@
 - **[4] CEO OpenAI cảnh báo nguy cơ AI vượt tầm kiểm soát, kêu gọi Mỹ can thiệp** – Thanh Niên Thế giới · Fri, 25 Dec 26 1
   Tổng giám đốc (CEO) OpenAI Sam Altman tiếp tục kêu gọi chính phủ liên bang Mỹ tăng cường giám sát ngành công nghiệp trí tuệ nhân tạo (AI), cho rằng công nghệ này đã vượt qua năng lực của con người ở một số khía cạnh quan
   https://thanhnien.vn/ceo-openai-canh-bao-nguy-co-ai-vuot-tam-kiem-soat-keu-goi-my-can-thiep-185261225104553002.htm
-- **[4] Bão lớn, tuyết dày càn quét Mỹ, hơn 6.000 chuyến bay bị hoãn** – Thanh Niên Thế giới · Fri, 25 Dec 26 0
-  Đợt bão mạnh đã gây mưa lớn, tuyết rơi dày và gió giật khắp nhiều khu vực ở Mỹ trong ngày 24.12, làm gián đoạn hàng ngàn chuyến bay và khiến gần 275.000 khách hàng mất điện.
-  https://thanhnien.vn/bao-lon-tuyet-day-can-quet-my-hon-6000-chuyen-bay-bi-hoan-185261225070023153.htm
