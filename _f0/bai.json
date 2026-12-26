@@ -125,7 +125,14 @@
 ],
 [
 "p",
-"Chỉ số so sánh tổng vốn hóa của các cổ phiếu hiện tại với tổng vốn hóa ở kỳ gốc, rồi nhân với 100. Quan trọng nhất: đây là chỉ số <b>tính theo vốn hóa</b>, nghĩa là cổ phiếu có vốn hóa càng lớn thì ảnh hưởng đến chỉ số càng nhiều. Một cổ phiếu lớn như ngân hàng hay tập đoàn bất động sản tăng 3% có thể nhích chỉ số nhiều hơn hàng chục cổ phiếu nhỏ giảm 3%."
+"Chỉ số so sánh tổng vốn hóa của các cổ phiếu hiện tại với tổng vốn hóa ở kỳ gốc, rồi nhân với 100. Quan trọng nhất: đây là chỉ số <b>tính theo vốn hóa</b>."
+],
+[
+"ul",
+[
+"Cổ phiếu có vốn hóa càng lớn thì ảnh hưởng đến chỉ số càng nhiều.",
+"Một cổ phiếu lớn như ngân hàng hay tập đoàn bất động sản tăng 3% có thể nhích chỉ số nhiều hơn hàng chục cổ phiếu nhỏ giảm 3%."
+]
 ],
 [
 "h2",
@@ -141,7 +148,14 @@
 ],
 [
 "p",
-"Theo dữ liệu giá đóng cửa tổng hợp, ngày 28/10/2026 VN-Index đóng cửa ở 1.766,65 điểm, trong khi mức đóng cửa cao nhất trong dữ liệu từ cuối năm 2023 là 1.927,94 điểm vào ngày 18/5/2026. Nghĩa là chỉ số đang thấp hơn đỉnh khoảng 8,4%. Để về lại đỉnh cần tăng khoảng 9,1%. Một ví dụ khác: ngày 17/3/2025 chỉ số là 1.336,26 điểm, đến 9/4/2025 còn 1.094,30 điểm (giảm 18,1%), rồi về lại đỉnh cũ vào cuối tháng 5/2025. Đây là mô tả quá khứ, không phải dự báo."
+"Theo dữ liệu giá đóng cửa tổng hợp, đây là hai ví dụ về khoảng cách tới đỉnh (mô tả quá khứ, không phải dự báo):"
+],
+[
+"ul",
+[
+"Ngày 28/10/2026 VN-Index đóng cửa ở 1.766,65 điểm; mức đóng cửa cao nhất trong dữ liệu từ cuối năm 2023 là 1.927,94 điểm ngày 18/5/2026. Chỉ số thấp hơn đỉnh khoảng 8,4%, để về lại đỉnh cần tăng khoảng 9,1%.",
+"Ngày 17/3/2025 chỉ số là 1.336,26 điểm, đến 9/4/2025 còn 1.094,30 điểm (giảm 18,1%), rồi về lại đỉnh cũ vào cuối tháng 5/2025."
+]
 ],
 [
 "h2",
@@ -162,6 +176,12 @@
 [
 "p",
 "Không mua trực tiếp “chỉ số”, nhưng có thể đầu tư gián tiếp qua quỹ ETF mô phỏng chỉ số hoặc qua chứng chỉ quỹ. Xem <a href='/f0/etf-la-gi.html'>ETF là gì</a>. Cách này giúp phân tán rủi ro hơn mua một cổ phiếu riêng lẻ, nhưng vẫn chịu biến động chung của thị trường."
+],
+[
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/vn-index-truoc-tet-10-nam-8-lan-tang-2-lan-giam.html\">VN-Index trước Tết: 10 năm 8 lần tăng, 2 lần giảm – có chắc?</a>"
+]
 ],
 [
 "h2",
@@ -196,10 +216,12 @@
 ]
 ],
 "rel": [
+"vn-index-truoc-tet-10-nam-8-lan-tang-2-lan-giam",
 "cach-doc-bang-gia-chung-khoan",
 "phan-tich-co-ban-va-ky-thuat",
 "chung-khoan-la-gi"
-]
+],
+"mod": "2026-12-26"
 },
 {
 "slug": "mo-tai-khoan-chung-khoan",
@@ -38536,6 +38558,12 @@
 ]
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/nha-o-xa-hoi-bac-ninh-16-4-trieu-m2-tran-50-trieu.html\">Nhà ở xã hội Bắc Ninh 16,44 triệu/m2, trần 50 triệu: mua nổi?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp khi vay mua nhà"
 ],
@@ -38601,6 +38629,7 @@
 ]
 ],
 "rel": [
+"nha-o-xa-hoi-bac-ninh-16-4-trieu-m2-tran-50-trieu",
 "nhnn-bom-rong-omo-lai-vay-mua-nha",
 "gia-chung-cu-ha-noi-cuoi-2026",
 "mua-nha-lai-suat-0-phan-tram",
@@ -38608,7 +38637,7 @@
 "viet-nam-dang-no-bao-nhieu",
 "tich-san-co-phieu-hay-gui-tiet-kiem"
 ],
-"mod": "2026-12-12"
+"mod": "2026-12-26"
 },
 {
 "slug": "luong-thuc-te-la-gi",
@@ -39634,6 +39663,12 @@
 "Một nước từng chạy nhanh nhất châu Á mà bị kẹt lại giữa đường. Các nhà kinh tế gọi hiện tượng đó là <b>bẫy thu nhập trung bình</b>. Em giải thích bằng số thật, rồi tính xem Việt Nam phải chạy nhanh cỡ nào để không đi lại con đường ấy."
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/viet-nam-vuot-thai-lan-gdp-ppp-2026.html\">Việt Nam vượt Thái Lan GDP PPP 2026: tổng hơn, đầu người mới 72%</a>"
+]
+],
+[
 "h2",
 "Bẫy thu nhập trung bình là gì?"
 ],
@@ -39847,6 +39882,7 @@
 ]
 ],
 "rel": [
+"viet-nam-vuot-thai-lan-gdp-ppp-2026",
 "viet-nam-vuot-thai-lan-gdp",
 "thang-du-thuong-mai-viet-nam-my",
 "dan-so-vang-la-gi",
@@ -39855,7 +39891,7 @@
 "viet-nam-dang-no-bao-nhieu",
 "lam-phat-va-chung-khoan"
 ],
-"mod": "2026-11-30"
+"mod": "2026-12-26"
 },
 {
 "slug": "87-phan-tram-tai-san-nam-o-nha-dat",
@@ -40340,6 +40376,12 @@
 ]
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/doi-tien-1985-10-dong-cu-lay-1-dong-moi-tien-cat-nha.html\">Đổi tiền 1985: 10 đồng cũ lấy 1 đồng mới, tiền cất nhà ra sao?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -40389,6 +40431,7 @@
 ]
 ],
 "rel": [
+"doi-tien-1985-10-dong-cu-lay-1-dong-moi-tien-cat-nha",
 "lai-suat-tiet-kiem-cuoi-nam-2026-10-phan-tram-so-500-trieu",
 "lai-suat-tiet-kiem-thang-12-2026-gui-100-trieu",
 "kieu-hoi-tp-hcm-2026-phi-chuyen-tien-tu-my",
@@ -40396,7 +40439,7 @@
 "luong-thuc-te-la-gi",
 "tich-san-co-phieu-hay-gui-tiet-kiem"
 ],
-"mod": "2026-12-19"
+"mod": "2026-12-26"
 },
 {
 "slug": "chi-so-dxy-la-gi",
@@ -46230,6 +46273,12 @@
 ]
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/no-cong-my-tra-lai-1142-ty-usd-lai-vay-viet-nam.html\">Nợ công Mỹ: lãi 1.142 tỷ USD hơn quốc phòng, vay nhà mình sao?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -46279,6 +46328,7 @@
 ]
 ],
 "rel": [
+"no-cong-my-tra-lai-1142-ty-usd-lai-vay-viet-nam",
 "nhap-sieu-2026-xuat-nhap-khau-11-thang-shark-phu",
 "fed-tang-lai-suat-thang-12-2026-ty-gia-usd-mua-do",
 "chi-phi-di-xuat-khau-lao-dong-nhat-ban-2026",
@@ -46289,7 +46339,7 @@
 "co-nen-bat-day-vang",
 "lai-suat-thuc-la-gi"
 ],
-"mod": "2026-12-18"
+"mod": "2026-12-26"
 },
 {
 "slug": "viet-nam-nhap-khau-gi-tu-my",
@@ -47011,6 +47061,12 @@
 ]
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/luong-huu-2026-tang-8-3-53-trieu-nguoi-nhan.html\">Lương hưu 2026 tăng 8%, 3,53 triệu người nhận: tuổi già đủ sống?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -47060,6 +47116,7 @@
 ]
 ],
 "rel": [
+"luong-huu-2026-tang-8-3-53-trieu-nguoi-nhan",
 "luong-huu-bi-cat-4-5-detroit-pha-san-de-danh-tuoi-gia",
 "tuoi-nghi-huu-nu-2028-cach-tinh-luong-huu",
 "rut-bao-hiem-xa-hoi-mot-lan-2026",
@@ -47071,7 +47128,7 @@
 "mua-trung-binh-gia-dca",
 "quy-du-phong-truoc-khi-dau-tu"
 ],
-"mod": "2026-12-25"
+"mod": "2026-12-26"
 },
 {
 "slug": "dau-gia-dat-tien-dat-truoc-bo-coc",
@@ -47764,6 +47821,7 @@
 ]
 ],
 "rel": [
+"viet-nam-vuot-thai-lan-gdp-ppp-2026",
 "gdp-2026-viet-nam-du-bao-9-phan-tram",
 "bay-thu-nhap-trung-binh-la-gi",
 "luong-thuc-te-la-gi",
@@ -47989,6 +48047,12 @@
 ]
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/viet-nam-vuot-thai-lan-gdp-ppp-2026.html\">Việt Nam vượt Thái Lan GDP PPP 2026: tổng hơn, đầu người mới 72%</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -48022,7 +48086,7 @@
 "<small>Nguồn: Cục Thống kê (GDP 2025, quý 3/2026, thu nhập lao động, xuất khẩu FDI); Ngân hàng Thế giới (cập nhật 11/2026); IMF WEO 10/2026; Tuổi Trẻ 28/4/2026; Báo Chính phủ 8/1/2026; The Nation 16/11/2026, 15/7/2026, 1/7/2025, 23/1/2026; Cổng TTĐT Hà Tĩnh 11/11/2025; VCCI 21/1/2026. Nhân vật là giả định; các phép chia em tự tính.</small>"
 ]
 ],
-"mod": "2026-12-14"
+"mod": "2026-12-26"
 },
 {
 "slug": "bong-bong-bat-dong-san-nhat-ban",
@@ -49370,6 +49434,8 @@
 ]
 ],
 "rel": [
+"chi-tieu-tet-2027-san-sang-chi-41-100-tien-gui-dan-cu",
+"vn-index-truoc-tet-10-nam-8-lan-tang-2-lan-giam",
 "ve-may-bay-tet-2027",
 "luong-toi-thieu-vung-2027",
 "luong-thuc-te-la-gi",
@@ -49682,6 +49748,18 @@
 ]
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/vn-index-truoc-tet-10-nam-8-lan-tang-2-lan-giam.html\">VN-Index trước Tết: 10 năm 8 lần tăng, 2 lần giảm – có chắc?</a>"
+]
+],
+[
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/chi-tieu-tet-2027-san-sang-chi-41-100-tien-gui-dan-cu.html\">Chi tiêu Tết 2027: sẵn sàng chi 41/100, có tiền sao chưa tiêu?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp với tiền thưởng Tết"
 ],
@@ -49718,7 +49796,7 @@
 ]
 ],
 "date": "2026-12-04",
-"mod": "2026-12-18"
+"mod": "2026-12-26"
 },
 {
 "slug": "du-no-margin-ky-luc",
@@ -50013,6 +50091,7 @@
 ]
 ],
 "rel": [
+"nhap-khau-tu-trung-quoc-11-thang-2026-240-ty-usd",
 "thuong-mai-dien-tu-2026-phi-san-nguoi-ban",
 "viet-nam-nhap-khau-gi-tu-my",
 "thang-du-thuong-mai-viet-nam-my",
@@ -50217,6 +50296,12 @@
 ]
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/nhap-khau-tu-trung-quoc-11-thang-2026-240-ty-usd.html\">Nhập khẩu từ Trung Quốc 2026: 240,05 tỷ USD, Việt Nam mua gì?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -50250,7 +50335,7 @@
 "<small>Nguồn: Tạp chí Thuế Hải quan 11/11/2026 (Cục Hải quan); Báo Đấu thầu 3/11/2026, Báo Văn Hóa 12/11/2026 (Cục Thống kê); China Daily 13/4/2026; Reuters qua New Straits Times 9/11/2026; VnEconomy 2/12/2024; Đại biểu Nhân dân 15/2/2025; VCCI 28/2/2025, 14/7/2025, 8/4/2026; Tuổi Trẻ 25/7/2025; Pháp luật 28/10/2026 (Metric); Bộ Công Thương 7/7/2025; tygiausd.org 1/12/2026; Doanh nghiệp Hội nhập 23/1/2026. Nhà Lộc là giả định; quy đổi em tự tính.</small>"
 ]
 ],
-"mod": "2026-12-06"
+"mod": "2026-12-26"
 },
 {
 "slug": "giu-tien-mat-bao-nhieu",
@@ -52882,6 +52967,7 @@
 ]
 ],
 "rel": [
+"muc-luong-toi-thieu-2027-nghi-dinh-399-ai-duoc-tang",
 "kinh-te-duc-2026-doanh-nghiep-pha-san-xuat-khau-eu",
 "luong-toi-thieu-vung-2027",
 "xuat-khau-dien-tu-fdi-gia-tri-o-lai-viet-nam",
@@ -53140,6 +53226,7 @@
 [
 "ul",
 [
+"<a href=\"/f0/muc-luong-toi-thieu-2027-nghi-dinh-399-ai-duoc-tang.html\">Mức lương tối thiểu 2027: vùng I 5,70 triệu, ai chắc được tăng?</a>",
 "<a href=\"/f0/kinh-te-duc-2026-doanh-nghiep-pha-san-xuat-khau-eu.html\">Kinh tế Đức 2026: phá sản tăng 7,3%, hàng Việt sang EU tăng 21,8%</a>"
 ]
 ],
@@ -53178,7 +53265,7 @@
 ]
 ],
 "date": "2026-12-05",
-"mod": "2026-12-18"
+"mod": "2026-12-26"
 },
 {
 "slug": "xuat-khau-dien-tu-fdi-gia-tri-o-lai-viet-nam",
@@ -55541,6 +55628,7 @@
 ]
 ],
 "rel": [
+"muc-luong-toi-thieu-2027-nghi-dinh-399-ai-duoc-tang",
 "thuong-tet-2027",
 "thu-nhap-binh-quan-bac-ninh-vi-sao-thua-ninh-binh",
 "chi-phi-di-xuat-khau-lao-dong-nhat-ban-2026",
@@ -55848,6 +55936,12 @@
 ]
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/muc-luong-toi-thieu-2027-nghi-dinh-399-ai-duoc-tang.html\">Mức lương tối thiểu 2027: vùng I 5,70 triệu, ai chắc được tăng?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp"
 ],
@@ -55883,7 +55977,7 @@
 ]
 ],
 "date": "2026-12-06",
-"mod": "2026-12-18"
+"mod": "2026-12-26"
 },
 {
 "slug": "bang-gia-dat-ha-noi-2026-chuyen-dat-vuon-len-dat-o",
@@ -58560,6 +58654,7 @@
 ]
 ],
 "rel": [
+"chi-tieu-tet-2027-san-sang-chi-41-100-tien-gui-dan-cu",
 "mo-quan-an-2026-329200-quan-diem-hoa-von-quan-com",
 "thuong-mai-dien-tu-2026-phi-san-nguoi-ban",
 "vang-nha-giam-sao-chi-tieu-van-tang",
@@ -58735,6 +58830,12 @@
 "Em hiểu là khách cân nhắc hơn, mua ở chỗ khác hơn, chứ không ngừng chi. Câu hỏi đúng với người bán như chị Diệp: khách của mình đang tiêu tiền ở đâu?"
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/chi-tieu-tet-2027-san-sang-chi-41-100-tien-gui-dan-cu.html\">Chi tiêu Tết 2027: sẵn sàng chi 41/100, có tiền sao chưa tiêu?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp khi đọc số bán lẻ"
 ],
@@ -58783,7 +58884,7 @@
 ]
 ],
 "date": "2026-12-12",
-"mod": "2026-12-25"
+"mod": "2026-12-26"
 },
 {
 "slug": "lua-dao-deepfake-cuoc-goi-video-gia-nguoi-than",
@@ -59005,6 +59106,7 @@
 ]
 ],
 "rel": [
+"tong-ket-dau-tu-2026-100-trieu-vang-so-tiet-kiem",
 "ty-suat-cho-thue-can-ho-ha-noi-2-4-gui-so-5-4",
 "lai-suat-tiet-kiem-cuoi-nam-2026-10-phan-tram-so-500-trieu",
 "ngan-hang-dong-tai-khoan-khong-giao-dich-3-nam",
@@ -59231,6 +59333,12 @@
 ]
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/tong-ket-dau-tu-2026-100-trieu-vang-so-tiet-kiem.html\">Tổng kết đầu tư 2026: 100 triệu để vàng, sổ hay VN-Index?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp khi sổ tiết kiệm đáo hạn"
 ],
@@ -59270,7 +59378,7 @@
 ]
 ],
 "date": "2026-12-12",
-"mod": "2026-12-25"
+"mod": "2026-12-26"
 },
 {
 "slug": "gia-dat-nen-2026-giu-dat-hay-ban",
@@ -60752,6 +60860,7 @@
 ]
 ],
 "rel": [
+"luong-huu-2026-tang-8-3-53-trieu-nguoi-nhan",
 "luong-huu-bi-cat-4-5-detroit-pha-san-de-danh-tuoi-gia",
 "de-danh-bao-nhieu-cho-tuoi-gia",
 "dan-so-vang-la-gi",
@@ -60924,6 +61033,12 @@
 ]
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/luong-huu-2026-tang-8-3-53-trieu-nguoi-nhan.html\">Lương hưu 2026 tăng 8%, 3,53 triệu người nhận: tuổi già đủ sống?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp khi tính lương hưu cho bố mẹ"
 ],
@@ -60964,7 +61079,7 @@
 ]
 ],
 "date": "2026-12-13",
-"mod": "2026-12-25"
+"mod": "2026-12-26"
 },
 {
 "slug": "doanh-nghiep-giai-the-2026-nguoi-lao-dong-duoc-gi",
@@ -62045,6 +62160,7 @@
 ]
 ],
 "rel": [
+"no-cong-my-tra-lai-1142-ty-usd-lai-vay-viet-nam",
 "fed-tang-giam-lai-suat-tac-dong",
 "ty-gia-trung-tam-la-gi",
 "ty-gia-tang-anh-huong-co-phieu",
@@ -62231,6 +62347,12 @@
 "DXY là chỉ số đo sức mạnh đồng đô so với 6 đồng tiền lớn; em hiểu là DXY cao thì giá đô trong nước dễ chịu sức ép (<a href=\"/f0/chi-so-dxy-la-gi.html\">chỉ số DXY là gì</a>). Giả định để so, không phải dự báo: mức tăng 8,5% như 2022 rơi vào khoản 39.225.000 đồng/tháng thì nhà chú Bảy thêm khoảng <b>3,33 triệu</b>/tháng."
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/no-cong-my-tra-lai-1142-ty-usd-lai-vay-viet-nam.html\">Nợ công Mỹ: lãi 1.142 tỷ USD hơn quốc phòng, vay nhà mình sao?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp khi đổi đô cho con du học"
 ],
@@ -62293,7 +62415,8 @@
 "<small>Nguồn: VnExpress 10/12/2026; VietnamPlus 10/12/2026 và 18/9/2026; Báo Pháp luật Việt Nam 29/10/2026; Thời báo Tài chính Việt Nam 10/12/2026; Dân trí 9/12/2026; Báo Văn hóa 29/12/2025; VnEconomy 12/1/2026; Nhà Đầu tư 21/10/2025, 7/11/2022, 15/12/2022; Thị trường Tài chính Tiền tệ 30/8/2023. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
 ]
 ],
-"date": "2026-12-14"
+"date": "2026-12-14",
+"mod": "2026-12-26"
 },
 {
 "slug": "nvidia-giam-co-phieu-ai-ban-thao-dau-tu-theo-hoi-nhom",
@@ -64534,6 +64657,7 @@
 ]
 ],
 "rel": [
+"nhap-khau-tu-trung-quoc-11-thang-2026-240-ty-usd",
 "doi-dat-lay-ha-tang-hop-dong-bt-shark-phu",
 "xuat-khau-dien-tu-fdi-gia-tri-o-lai-viet-nam",
 "xuat-khau-dien-tu-2026-bong-bong-ai",
@@ -64797,6 +64921,12 @@
 ]
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/nhap-khau-tu-trung-quoc-11-thang-2026-240-ty-usd.html\">Nhập khẩu từ Trung Quốc 2026: 240,05 tỷ USD, Việt Nam mua gì?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp khi đọc tin nhập siêu 2026"
 ],
@@ -64836,7 +64966,7 @@
 ]
 ],
 "date": "2026-12-18",
-"mod": "2026-12-19"
+"mod": "2026-12-26"
 },
 {
 "slug": "dien-khi-lng-21300-mw-lo-hen-2030-tien-dien",
@@ -68305,6 +68435,7 @@
 ]
 ],
 "rel": [
+"doi-tien-1985-10-dong-cu-lay-1-dong-moi-tien-cat-nha",
 "lai-suat-thuc-la-gi",
 "luong-thuc-te-la-gi",
 "lam-phat-va-chung-khoan",
@@ -68572,8 +68703,8 @@
 ],
 [
 "Gửi 12 tháng",
-"5,4% tại quầy; trực tuyến<br>có nơi 6,8% (Báo Nghệ An,<br>Báo Lâm Đồng 2/12/2026)",
-"rút trước hạn mất lãi;<br>cảnh giác đường link lạ"
+"5,4% tại quầy;<br>trực tuyến có nơi<br>6,8% (Báo Nghệ An,<br>Báo Lâm Đồng<br>2/12/2026)",
+"rút trước hạn<br>mất lãi; cảnh giác<br>đường link lạ"
 ],
 [
 "Chia vài sổ nhỏ",
@@ -68585,6 +68716,12 @@
 "khỏi rút sổ<br>trước hạn",
 "phần ấy<br>lãi thấp"
 ]
+]
+],
+[
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/doi-tien-1985-10-dong-cu-lay-1-dong-moi-tien-cat-nha.html\">Đổi tiền 1985: 10 đồng cũ lấy 1 đồng mới, tiền cất nhà ra sao?</a>"
 ]
 ],
 [
@@ -68635,7 +68772,7 @@
 "<small>Nguồn: VnEconomy 26/6/2008, 25/12/2008; Báo cáo Chính phủ KT-XH tháng 6 và 6 tháng 2008 (29/6/2008), năm 2008; VnExpress 5/5/2008, 19/11/2008, 12/1/2009, 30/12/2009; Tạp chí Công Thương 6/1/2009; VOV 30/12/2008; Tổng cục Thống kê 29/5/2009; VTC News 23/3/2018; Thị trường Tài chính Tiền tệ, Báo Pháp luật 3/12/2026; VietnamBiz 18/12/2026; Báo Nghệ An, Báo Lâm Đồng 2/12/2026. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
 ]
 ],
-"mod": "2026-12-22"
+"mod": "2026-12-26"
 },
 {
 "slug": "thue-hang-my-0-phan-tram-tuyen-bo-chung-viet-my-dui-ga",
@@ -68996,6 +69133,7 @@
 ]
 ],
 "rel": [
+"tong-ket-dau-tu-2026-100-trieu-vang-so-tiet-kiem",
 "mua-vang-dinh-lo-bao-nhieu",
 "chenh-lech-gia-vang-trong-nuoc-va-the-gioi",
 "co-nen-bat-day-vang",
@@ -69209,6 +69347,12 @@
 ]
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/tong-ket-dau-tu-2026-100-trieu-vang-so-tiet-kiem.html\">Tổng kết đầu tư 2026: 100 triệu để vàng, sổ hay VN-Index?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp khi đọc tin giá vàng nhẫn"
 ],
@@ -69257,7 +69401,7 @@
 "<small>Nguồn: Người Quan Sát, Báo Lâm Đồng 19/12/2025; CafeF 19/12/2026; Kenh14 (theo VTC News) 19/12/2026; Thời báo Tài chính Việt Nam 29/1/2026; Báo Nghệ An 17/12/2025; VnEconomy 25/12/2013; Báo Đầu tư 30/6/2025; giá đóng cửa hợp đồng tương lai vàng 19/12/2025, 29/1/2026, 18/12/2026 (dữ liệu chungkhoanhuynguyen.com). Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
 ]
 ],
-"mod": "2026-12-22"
+"mod": "2026-12-26"
 },
 {
 "slug": "rut-bhxh-mot-lan-dieu-kien-va-nhung-gi-bi-mat",
@@ -108224,6 +108368,7 @@
 ]
 ],
 "rel": [
+"nha-o-xa-hoi-bac-ninh-16-4-trieu-m2-tran-50-trieu",
 "du-an-ao-suat-noi-bo-dat-coc",
 "ba-lan-ranh-do-bat-dong-san-la-gi",
 "bat-dong-san-trung-quoc-2026-vay-mua-can-ho-thu-hai",
@@ -108376,6 +108521,12 @@
 ]
 ],
 [
+"ul",
+[
+"Đọc thêm: <a href=\"/f0/nha-o-xa-hoi-bac-ninh-16-4-trieu-m2-tran-50-trieu.html\">Nhà ở xã hội Bắc Ninh 16,44 triệu/m2, trần 50 triệu: mua nổi?</a>"
+]
+],
+[
 "h2",
 "Bẫy hay gặp khi đặt cọc mua nhà trên giấy"
 ],
@@ -108409,7 +108560,8 @@
 "p",
 "<small>Nguồn: Caixin 3/2/2024; Asia Times 1/2024; công bố của Hằng Đại 17/7/2023 (Wikipedia tổng hợp); Table Media 29/1/2024; Luật Kinh doanh bất động sản 29/2023/QH15 (Điều 23, 25, 26); CafeLand về luật sửa đổi thông qua 21/11/2026, hiệu lực 1/7/2027. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
 ]
-]
+],
+"mod": "2026-12-26"
 },
 {
 "slug": "bao-hiem-tien-gui-350-trieu-so-900-trieu-bai-hoc-sip-2013",
@@ -108880,5 +109032,2996 @@
 "<small>Nguồn: NBC 5 Dallas–Fort Worth 2/2021; CBS News 2/2021; Texas Tribune 2/2021; NPR 21/2/2021; Gizmodo 2/2021; Legal Planet (UC Berkeley, UCLA) 24/2/2021. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
 ]
 ]
+},
+{
+"slug": "luong-huu-2026-tang-8-3-53-trieu-nguoi-nhan",
+"kw": "lương hưu 2026",
+"grp": 9,
+"title": "Lương hưu 2026 tăng 8%, 3,53 triệu người nhận: tuổi già đủ sống?",
+"desc": "Lương hưu 2026 tăng 8% từ 1/7, BHXH ước 3,53 triệu người nhận. Cách tính lương hưu, trợ cấp hưu trí xã hội, BHXH tự nguyện 2027 cho người làm tự do.",
+"faq": [
+[
+"Lương hưu 2026 tăng bao nhiêu phần trăm?",
+"Tăng 8% so với mức tháng 6/2026, áp dụng từ 1/7/2026 theo Nghị định 162/2026/NĐ-CP, cho hơn 3,5 triệu người hưởng lương hưu, trợ cấp BHXH hằng tháng (VOV 3/7/2026)."
+],
+[
+"Trợ cấp hưu trí xã hội 2026 là bao nhiêu, ai được nhận?",
+"Mức chung 540.000 đồng/tháng từ 5/10/2026 (Nghị định 335/2026/NĐ-CP), cho người từ đủ 75 tuổi không có lương hưu, hoặc 70 đến dưới 75 tuổi thuộc hộ nghèo, cận nghèo. Một số địa phương tự trả cao hơn (Thị trường Tài chính Tiền tệ 7/10/2026; VnEconomy 7/7/2026)."
+],
+[
+"BHXH tự nguyện 2027 đóng thấp nhất bao nhiêu?",
+"Từ 1/1/2027 thu nhập thấp nhất được chọn bằng chuẩn nghèo nông thôn, 2,2 triệu đồng; đóng 22% là 484.000 đồng/tháng. Người không thuộc nhóm ưu tiên được Nhà nước hỗ trợ 20%, tự đóng 387.200 đồng (BHXH Việt Nam, An ninh Thủ đô 20/11/2026; em tính)."
+]
+],
+"rel": [
+"luong-huu-bi-cat-4-5-detroit-pha-san-de-danh-tuoi-gia",
+"de-danh-bao-nhieu-cho-tuoi-gia",
+"tuoi-nghi-huu-nu-2028-cach-tinh-luong-huu",
+"tro-cap-that-nghiep-2026-cach-tinh-60-luong-dong-bao-hiem",
+"rut-bhxh-mot-lan-dieu-kien-va-nhung-gi-bi-mat",
+"tich-san-sau-nghi-huu"
+],
+"body": [
+[
+"p",
+"Bác Lực (chuyện giả định), 63 tuổi, nghỉ hưu từ xí nghiệp may ở Nam Định, tháng 12/2026 nhận lương hưu <b>4.098.600 đồng</b>, sổ chi hai ông bà 4,8 triệu. Con gái bác, chị Nhung, 35 tuổi, làm tự do ở Hà Nội, chưa đóng bảo hiểm xã hội (BHXH) ngày nào. Bác hỏi: con già thì sống bằng gì?"
+],
+[
+"table",
+[
+[
+"Nhà bác Lực, tháng 12<br>(giả định, em tính)",
+"Số tiền"
+],
+[
+"Ăn uống, chợ",
+"3.000.000 đ"
+],
+[
+"Điện nước, thuốc, hiếu hỉ",
+"1.800.000 đ"
+],
+[
+"Lương hưu",
+"4.098.600 đ"
+],
+[
+"Còn thiếu mỗi tháng",
+"701.400 đ"
+]
+]
+],
+[
+"p",
+"Đọc xong, anh chị biết lương hưu 2026 tăng bao nhiêu và cách tự tính; người không có lương hưu được trợ cấp gì; người làm tự do đóng BHXH tự nguyện 2027 tối thiểu bao nhiêu."
+],
+[
+"h2",
+"Lương hưu 2026 tăng bao nhiêu, ai được tăng?"
+],
+[
+"p",
+"Tăng <b>8%</b> so với mức tháng 6/2026, từ 1/7/2026, theo Nghị định 162/2026/NĐ-CP, cho hơn 3,5 triệu người hưởng lương hưu, trợ cấp BHXH, trợ cấp hằng tháng (VOV 3/7/2026)."
+],
+[
+"table",
+[
+[
+"Lần tăng",
+"Mức tăng",
+"Đối chiếu"
+],
+[
+"1/7/2024<br>NĐ 75/2024",
+"+15%",
+"Khoảng 3,3 triệu người<br>CPI 2024: +3,63%"
+],
+[
+"1/7/2026<br>NĐ 162/2026",
+"+8%",
+"Hơn 3,5 triệu người"
+]
+]
+],
+[
+"p",
+"Tăng theo phần trăm thì lương hưu thấp được thêm ít: bác Lực thêm 303.600 đồng, người ở mức 6,7 triệu thêm khoảng 536 nghìn (em tính). Cả nước có khoảng 16,5 triệu người từ 60 tuổi (VietnamPlus 1/10/2026), nhưng 3,53 triệu gồm cả người dưới 60, nên không chia ra tỷ lệ được."
+],
+[
+"h2",
+"Cách tính lương hưu thế nào?"
+],
+[
+"p",
+"Lương hưu bằng tỷ lệ hưởng nhân bình quân tiền lương đã đóng BHXH. Theo Luật BHXH 2024 (từ 1/7/2025), cần đóng tối thiểu 15 năm; mỗi năm đóng thêm được 2%, tối đa 75% (SGGP 5/7/2025)."
+],
+[
+"ul",
+[
+"Nữ: 15 năm được 45%.",
+"Nam: 20 năm được 45%; đóng 15 đến dưới 20 năm thì 15 năm được 40%, mỗi năm thêm 1%."
+]
+],
+[
+"table",
+[
+[
+"Lương hưu bác Lực<br>(em tính)",
+"Số"
+],
+[
+"25 năm đóng, luật cũ",
+"45% + 5 × 2% = 55%"
+],
+[
+"× lương đóng 6 triệu<br>(giả định)",
+"3.300.000 đ"
+],
+[
+"Sau +15% từ 1/7/2024",
+"3.795.000 đ"
+],
+[
+"Sau +8% từ 1/7/2026",
+"4.098.600 đ"
+]
+]
+],
+[
+"p",
+"Bác nghỉ đầu năm 2024 nên tính theo luật cũ. Em chưa tính hệ số trượt giá, tức hệ số quy lương các năm cũ lên bằng giá hiện nay."
+],
+[
+"h2",
+"Đóng BHXH sát lương tối thiểu vùng thì lương hưu bao nhiêu?"
+],
+[
+"p",
+"Theo công thức, khoảng 1,89–2,13 triệu đồng/tháng (em tính); đóng bắt buộc trước 1/7/2025 và đủ 20 năm thì được nâng lên mức thấp nhất 2,53 triệu. Lương tối thiểu vùng là mức lương thấp nhất doanh nghiệp được trả; vùng II năm 2026 là 4,73 triệu (SGGP 10/11/2025)."
+],
+[
+"table",
+[
+[
+"Nam, lương đóng<br>4,73 triệu",
+"Công thức<br>(em tính)",
+"Nhận thực tế"
+],
+[
+"Đóng 20 năm, 45%",
+"Tối đa ≈ 2,13 triệu",
+"Nâng lên 2,53 triệu<br>nếu đóng bắt buộc<br>trước 1/7/2025"
+],
+[
+"Đóng 15 năm, 40%",
+"≈ 1,89 triệu",
+"≈ 1,89 triệu<br>(không có mức sàn)"
+]
+]
+],
+[
+"p",
+"Gọi là tối đa vì em giả định cả 20 năm đều đóng bằng sàn năm 2026, chưa tính hệ số trượt giá. Mức nâng lên là tấm lưới của Điều 141 Luật BHXH 2024: lương hưu thấp nhất bằng mức tham chiếu, tức mức tiền Chính phủ quy định để tính một số chế độ BHXH (Thư viện Pháp luật 27/7/2026)."
+],
+[
+"p",
+"Em hiểu là mức tham chiếu hiện bằng lương cơ sở, tức mức lương làm căn cứ tính lương khu vực nhà nước, 2.530.000 đồng từ 1/7/2026 (Nghị định 161/2026/NĐ-CP). Với sổ chi giả định 2,4 triệu mỗi người già ở quê, một suất như vậy chỉ vừa cho một người."
+],
+[
+"h2",
+"Trợ cấp hưu trí xã hội 2026 bao nhiêu, ai được nhận?"
+],
+[
+"p",
+"Mức chung <b>540.000 đồng/tháng</b> từ 5/10/2026 (Nghị định 335/2026/NĐ-CP), trước là 500.000 đồng. Người nhận: từ đủ 75 tuổi không có lương hưu, hoặc 70 đến dưới 75 tuổi thuộc hộ nghèo, cận nghèo (TTTC Tiền tệ 7/10/2026); vài địa phương trả cao hơn (VnEconomy 7/7/2026)."
+],
+[
+"p",
+"Ước 2,6 triệu người hưởng năm 2026 (Báo Lào Cai 8/12/2026). Mẹ chị Nhung 61 tuổi, nếu không thuộc hộ nghèo, cận nghèo, còn 14 năm nữa mới tới lượt (em tính); và 540 nghìn là khoản đỡ, chưa phải khoản sống."
+],
+[
+"h2",
+"BHXH tự nguyện 2027 đóng bao nhiêu, về già nhận bao nhiêu?"
+],
+[
+"p",
+"Thấp nhất <b>484.000 đồng/tháng</b> từ 1/1/2027. BHXH tự nguyện là loại người làm tự do tự chọn mức thu nhập để đóng 22%; mức thấp nhất bằng chuẩn nghèo nông thôn 2,2 triệu (Nghị định 351/2025/NĐ-CP; An ninh Thủ đô 20/11/2026)."
+],
+[
+"table",
+[
+[
+"Nhóm người đóng",
+"Nhà nước<br>hỗ trợ",
+"Tự đóng/tháng<br>(em tính)"
+],
+[
+"Hộ nghèo",
+"50%",
+"242.000 đ"
+],
+[
+"Hộ cận nghèo",
+"40%",
+"290.400 đ"
+],
+[
+"Dân tộc thiểu số",
+"30%",
+"338.800 đ"
+],
+[
+"Người khác (chị Nhung)",
+"20%",
+"387.200 đ"
+]
+]
+],
+[
+"p",
+"Đóng thấp thì nhận thấp. Nữ đóng mức thấp nhất đủ 15 năm được 45% × 2,2 triệu = 990.000 đồng/tháng; đóng 25 năm được 65%, khoảng 1.430.000 đồng (em tính theo tiền hôm nay, chưa tính trượt giá và phần một số địa phương như Hà Nội hỗ trợ thêm)."
+],
+[
+"h2",
+"Lương hưu có phải ai cũng như ai?"
+],
+[
+"p",
+"Không. Theo BHXH Việt Nam, tháng 4/2026 gần <b>564 nghìn người</b> nhận dưới 3 triệu đồng một tháng, trong khi hơn 11.500 người nhận từ 20 triệu trở lên."
+],
+[
+"table",
+[
+[
+"Trước đợt tăng 8%",
+"Số"
+],
+[
+"Nhận dưới 3 triệu/tháng",
+"Gần 564 nghìn người"
+],
+[
+"Nhận từ 20 triệu trở lên",
+"Hơn 11.500 người"
+],
+[
+"Bình quân, hưởng từ quỹ BHXH",
+"Khoảng 6,7 triệu"
+]
+]
+],
+[
+"p",
+"Số lấy từ Người Quan Sát (27/4 và 12/6/2026), khác kỳ với con số 3,53 triệu, đừng cộng trừ với nhau. Bác Lực thấp vì lương đóng thấp: tháng 6 bác nhận 3.795.000 đồng (em tính)."
+],
+[
+"h2",
+"Người làm tự do lo tuổi già bằng đường nào?"
+],
+[
+"p",
+"Có ba đường, em không chọn thay chị Nhung. Không đổi gì thì tuổi già của chị chỉ có tiền tự để dành và, từ 75 tuổi, trợ cấp 540 nghìn."
+],
+[
+"table",
+[
+[
+"Đường",
+"Được",
+"Cái giá"
+],
+[
+"Đóng BHXH<br>tự nguyện",
+"Lương hưu suốt đời,<br>kèm thẻ BHYT",
+"Đóng thấp thì<br>nhận thấp"
+],
+[
+"Tự để dành<br>riêng",
+"Linh hoạt,<br>rút được khi cần",
+"Dễ tiêu mất,<br>không kèm thẻ BHYT"
+],
+[
+"Kết hợp<br>cả hai",
+"Đủ 15 năm trở lên,<br>thêm khoản riêng",
+"Phải chia tiền<br>cho hai việc"
+]
+]
+],
+[
+"p",
+"Thẻ BHYT (bảo hiểm y tế) bác Lực đang có do quỹ BHXH đóng. Tự để dành bao nhiêu thì đủ, xem bài <a href=\"/f0/de-danh-bao-nhieu-cho-tuoi-gia.html\">để dành bao nhiêu cho tuổi già</a>; vì sao không dồn vào một nguồn, xem chuyện <a href=\"/f0/luong-huu-bi-cat-4-5-detroit-pha-san-de-danh-tuoi-gia.html\">lương hưu Detroit bị cắt 4,5%</a>."
+],
+[
+"h2",
+"Bẫy hay gặp khi tính lương hưu"
+],
+[
+"ul",
+[
+"Nghĩ tăng 8% là ai cũng thêm nhiều: lương hưu 3,8 triệu chỉ thêm khoảng 300 nghìn.",
+"Lấy bình quân 6,7 triệu áp cho nhà mình: lương đóng thấp thì lương hưu thấp, như bác Lực.",
+"Đóng tự nguyện mức thấp nhất rồi tin là đủ sống: 15 năm, nữ (45%) chỉ ra khoảng 990 nghìn, nam (40%) khoảng 880 nghìn mỗi tháng."
+]
+],
+[
+"h2",
+"Phép thử 5 phút: tới tuổi nghỉ hưu anh chị có bao nhiêu năm đóng?"
+],
+[
+"ol",
+[
+"Tra số năm đã đóng BHXH trên VssID, ứng dụng điện thoại của BHXH Việt Nam để xem quá trình đóng.",
+"Cộng số năm còn đi làm tới tuổi nghỉ hưu; theo lộ trình, mốc cuối là nam 62, nữ 60 (xem <a href=\"/f0/tuoi-nghi-huu-nu-2028-cach-tinh-luong-huu.html\">tuổi nghỉ hưu nữ 2028</a>).",
+"Xếp nhóm: A từ 20 năm trở lên, B từ 15 đến dưới 20 năm, C dưới 15 năm.",
+"Nếu là C, ghi ra tuổi già nhà mình sống bằng nguồn nào, mỗi tháng bao nhiêu."
+]
+],
+[
+"p",
+"Mốc 15 năm là của luật; mốc 20 năm em tự đặt, không phải lời khuyên chung."
+],
+[
+"p",
+"Muốn tính lương hưu và khoản còn thiếu cho tuổi già nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: VOV 3/7/2026; Báo Lào Cai 8/12/2026; Người Quan Sát 27/4, 12/6/2026 (BHXH Việt Nam); VietnamPlus 1/10/2026; Thị trường Tài chính Tiền tệ 7/10/2026; VnEconomy 7/7/2026; Thư viện Pháp luật 27/7/2026; SGGP 5/7/2025, 10/11/2025; An ninh Thủ đô 20/11/2026; Nhà đầu tư 1/7/2024; Cục Thống kê. Nhân vật và số trong ví dụ là giả định, em tự tính. Xem video: Lương Hưu Tăng 8%, 3,53 Triệu Người Nhận: Tuổi Già Đủ Sống? (sắp lên kênh YouTube Chứng Khoán Huy Nguyễn ngày 28/12).</small>"
+]
+],
+"date": "2026-12-26",
+"tl": "<b>Tóm tắt:</b> Từ 1/7/2026 lương hưu tăng 8%; BHXH Việt Nam ước năm 2026 có <b>3,53 triệu người</b> hưởng lương hưu, trợ cấp BHXH hằng tháng. Có lương hưu chưa chắc đủ sống, vì lương hưu đi theo lương đóng và số năm đóng; người chưa đóng ngày nào phải đợi tới 75 tuổi mới có trợ cấp."
+},
+{
+"slug": "no-cong-my-tra-lai-1142-ty-usd-lai-vay-viet-nam",
+"kw": "nợ công Mỹ",
+"grp": 8,
+"title": "Nợ công Mỹ: lãi 1.142 tỷ USD hơn quốc phòng, vay nhà mình sao?",
+"desc": "Nợ công Mỹ tài khoá 2026: lãi ròng 1.142 tỷ USD, hơn quốc phòng 917 tỷ (CBO). Fed lên 4%–4,25%, tỷ giá 25.717: lãi vay Việt Nam chạm qua đâu?",
+"faq": [
+[
+"Mỹ trả lãi nợ công bao nhiêu một năm?",
+"Năm tài khoá 2026 (10/2025–9/2026), lãi ròng trên nợ công Mỹ là 1.142 tỷ USD, hơn chi quân sự Bộ Quốc phòng 917 tỷ (CBO 9/11/2026). Em tự tính khoảng 3,13 tỷ USD mỗi ngày."
+],
+[
+"Fed lãi suất 2026 đang ở mức nào?",
+"Ngày 9/12/2026, Fed tăng 0,25 điểm phần trăm lên 4%–4,25%, lần tăng thứ hai trong năm sau tháng 9 (Thị trường Tài chính Tiền tệ 10/12/2026)."
+],
+[
+"Lãi Mỹ cao thì lãi vay ở Việt Nam có tăng không?",
+"Chưa đủ dữ liệu để nói tăng hay giảm bao nhiêu. Chuyên gia trên Thời báo Ngân hàng (9/12/2026) nói lãi cho vay có thể giảm chậm và có chọn lọc; em hiểu tác động đi qua tỷ giá, không đi thẳng vào khoản vay."
+]
+],
+"rel": [
+"fed-tang-lai-suat-thang-12-2026-ty-gia-usd-mua-do",
+"ty-gia-trung-tam-la-gi",
+"tien-dong-mat-gia-2026-ty-gia-25717-baht-mat-7-3-phan-tram",
+"lai-suat-tha-noi-bai-hoc-hoa-don-dien-texas-13927-do",
+"fed-tang-giam-lai-suat-tac-dong",
+"trai-phieu-chinh-phu-dao-han-2035-no-cong"
+],
+"body": [
+[
+"p",
+"Bảy giờ sáng thứ Hai, anh Sơn (chuyện giả định), 40 tuổi, chủ xưởng nhỏ nhập linh kiện ở Đà Nẵng, nhận hai tin: nước Mỹ trả hơn <b>3 tỷ USD tiền lãi mỗi ngày</b>, và hóa đơn linh kiện tháng tới 12.000 USD. Xưởng đang vay 800 triệu đồng vốn lưu động, tức tiền mua hàng trước khi thu về."
+],
+[
+"ul",
+[
+"Ở quán cà phê, anh hỏi người quen: Mỹ nợ thì dính gì khoản vay nhà mình?",
+"Chiều đó, ngân hàng đưa tờ chào vay bằng đô, lãi ghi thấp hơn vay tiền đồng; vợ anh, chị Duyên, kế toán, dặn mang về tính."
+]
+],
+[
+"p",
+"Đọc xong, anh chị biết: Mỹ trả lãi bao nhiêu, vì sao tăng; lãi Mỹ chạm lãi vay Việt Nam qua đâu; và cách soi khoản vay nhà mình trong 5 phút."
+],
+[
+"h2",
+"Nợ công Mỹ trả lãi bao nhiêu một năm?"
+],
+[
+"p",
+"Tài khoá 2026 (1/10/2025–30/9/2026), lãi ròng trên nợ công Mỹ là <b>1.142 tỷ USD</b>, tăng khoảng 11,1% từ 1.028 tỷ (CBO 9/11/2026). Nợ công là tiền chính phủ đi vay; CBO là Văn phòng Ngân sách Quốc hội Mỹ; lãi ròng là lãi phải trả sau khi trừ lãi chính phủ thu về."
+],
+[
+"table",
+[
+[
+"Năm tài khoá 2026<br>(CBO 9/11/2026)",
+"Tỷ USD"
+],
+[
+"Lãi ròng trên nợ công",
+"1.142"
+],
+[
+"Chi quân sự<br>Bộ Quốc phòng",
+"917"
+],
+[
+"Tổng chi ngân sách",
+"7.396"
+]
+]
+],
+[
+"p",
+"Em tự tính: lãi khoảng 3,13 tỷ USD mỗi ngày, hơn quốc phòng 225 tỷ cả năm; cứ 7 USD Mỹ chi ra, hơn 1 USD là lãi."
+],
+[
+"table",
+[
+[
+"Cùng là “lãi Mỹ”",
+"Con số",
+"Nguồn, kỳ"
+],
+[
+"Lãi ròng nợ công<br>(cách đo CBO)",
+"1.142 tỷ USD",
+"CBO 9/11/2026<br>tài khoá 2026"
+],
+[
+"Lãi ròng toàn<br>ngân sách (cách<br>đo Bộ Tài chính)",
+"khoảng<br>1.050 tỷ USD",
+"IBTimes UK<br>19/12/2026"
+]
+]
+],
+[
+"p",
+"Hai cách đo khác nhau, đừng cộng trừ hay ghép; bài này dùng số CBO."
+],
+[
+"h2",
+"Vì sao Mỹ trả lãi nợ ngày càng nhiều?"
+],
+[
+"p",
+"Vì nợ lớn hơn và lãi suất dài hạn cao hơn, theo CBO. Tổng nợ Mỹ tới 16/12/2026 là 40,86 nghìn tỷ USD (Bộ Tài chính Mỹ, IBTimes UK 19/12/2026)."
+],
+[
+"p",
+"Ngày 9/12/2026, Fed (Cục Dự trữ Liên bang Mỹ) tăng lãi 0,25 điểm lên 4%–4,25%, lần thứ hai trong năm, vì lạm phát 3,8%, không phải vì nợ (Thị trường Tài chính Tiền tệ 10/12/2026). Xem <a href=\"/f0/fed-tang-lai-suat-thang-12-2026-ty-gia-usd-mua-do.html\">Fed tăng lãi suất tháng 12/2026, sao giá đô lại giảm</a>."
+],
+[
+"h2",
+"Lãi Mỹ cao thì lãi vay Việt Nam có tăng không?"
+],
+[
+"p",
+"Chưa đủ dữ liệu để nói lãi vay tiền đồng tăng hay giảm bao nhiêu vì Mỹ, em không đoán. Em hiểu là nó chạm tới qua một chuỗi, mỗi mắt xích có nguồn riêng:"
+],
+[
+"ol",
+[
+"Lãi đô cao làm tiền đồng kém hấp dẫn hơn tương đối (PGS.TS Nguyễn Văn Phương, ĐH Kinh tế – ĐHQG Hà Nội, Thời báo Ngân hàng 9/12/2026).",
+"Từ đó tỷ giá bị đẩy lên, hóa đơn trả bằng đô có thể đắt hơn (cùng bài).",
+"Lãi cho vay có thể giảm chậm và có chọn lọc (TS Bùi Thị Lâm, cùng bài).",
+"Một nhóm phân tích: áp lực tỷ giá có thể làm chậm việc hạ lãi suất – giảm chậm, chưa nói sẽ tăng (Thị trường Tài chính Tiền tệ 14/12/2026)."
+]
+],
+[
+"p",
+"Khoản 800 triệu của xưởng vay lãi thả nổi, tức ba tháng ngân hàng tính lại lãi một lần; thứ đáng nhìn là ngày tính lại ấy. Với người gửi tiết kiệm hay vay mua nhà, em hiểu là lãi cho vay giảm chậm thì lãi tiền gửi cũng khó đổi nhanh. Xem <a href=\"/f0/lai-suat-tha-noi-bai-hoc-hoa-don-dien-texas-13927-do.html\">lãi suất thả nổi rẻ thật?</a>."
+],
+[
+"h2",
+"Tỷ giá USD năm 2026 đã đi thế nào?"
+],
+[
+"p",
+"Tỷ giá trung tâm, mức Ngân hàng Nhà nước công bố mỗi sáng, là <b>25.717 đồng/USD</b> ngày 17/12/2026 (CafeF), từ 25.121 ngày 31/12/2025, tăng khoảng 2,4%, em tự tính. Biên độ ±5% nghĩa là ngân hàng chỉ được bán đô cao hơn mức này tối đa 5%."
+],
+[
+"table",
+[
+[
+"Cách đo",
+"So với cuối 2025",
+"Nguồn, ngày"
+],
+[
+"Giá đô ở ngân hàng",
+"thấp hơn trên 1%",
+"NHNN, Thời báo<br>Ngân hàng 9/12"
+],
+[
+"Tỷ giá trung tâm",
+"+2,4% (em tính)",
+"31/12/2025 →<br>17/12/2026"
+]
+]
+],
+[
+"p",
+"Hai dòng đo hai thứ khác nhau, đừng ghép: theo giá ngân hàng bán (NHNN nêu ngày 9/12), đô rẻ hơn cuối 2025; theo tỷ giá trung tâm NHNN công bố, đô đắt hơn 2,4%. Tức là mua đô ở quầy chưa đắt hơn đầu năm, còn mức chuẩn đã nhích lên. Xem <a href=\"/f0/ty-gia-trung-tam-la-gi.html\">tỷ giá trung tâm là gì</a>."
+],
+[
+"h2",
+"Hóa đơn nhập và khoản vay bằng đô nặng thêm bao nhiêu?"
+],
+[
+"p",
+"Hóa đơn 12.000 USD (giả định) quy theo tỷ giá trung tâm 17/12/2026 khoảng <b>308,6 triệu đồng</b>; mua đô ở ngân hàng còn cao hơn. Giả định tờ chào vay đề nghị thay khoản 800 triệu bằng 30.000 USD, quy ra khoảng 771,5 triệu, em tự tính."
+],
+[
+"table",
+[
+[
+"Ví dụ giả định<br>(tỷ giá 25.717)",
+"Em tự tính"
+],
+[
+"Hóa đơn 12.000 USD",
+"≈308,6 triệu đồng"
+],
+[
+"Đô lên 100 đồng",
+"thêm 1,2 triệu"
+],
+[
+"Vay đô 30.000 USD<br>(thay 800 triệu)",
+"≈771,5 triệu đồng"
+],
+[
+"Nếu đô lên 3%",
+"nợ thêm ≈23,1 triệu"
+]
+]
+],
+[
+"p",
+"Mức tăng là giả định để so, không phải dự báo. Theo PGS Phương (Thời báo Ngân hàng, đăng lại trên Thị trường Tài chính Tiền tệ 9/12/2026), doanh nghiệp không có nguồn thu đô tương ứng nên tránh vay ngoại tệ."
+],
+[
+"h2",
+"Năm 2022 Fed tăng lãi, Việt Nam đã ra sao?"
+],
+[
+"p",
+"Năm 2022, Fed tăng lãi 7 lần liên tiếp lên 4,25%–4,5% (Nhà đầu tư 15/12/2022); tiền đồng có lúc mất giá khoảng 8,6%, cuối năm còn 3,81% (Báo Đầu tư 1/1/2023). Năm 2026 Fed mới tăng 2 lần, lên 4%–4,25%. Quá khứ không bảo đảm tương lai."
+],
+[
+"h2",
+"Anh Sơn có mấy đường cho xưởng?"
+],
+[
+"p",
+"Có ba đường, em không chọn thay. Phòng ngừa tỷ giá là trả phí để chốt trước giá đô ngày trả nợ:"
+],
+[
+"table",
+[
+[
+"Đường",
+"Được",
+"Cái giá"
+],
+[
+"Giữ vay tiền đồng",
+"Thu đồng, nợ đồng,<br>không rủi ro tỷ giá",
+"Lãi thả nổi,<br>đổi theo kỳ"
+],
+[
+"Vay đô, mua<br>phòng ngừa tỷ giá",
+"Lãi ghi thấp hơn<br>trên giấy",
+"Phí chốt trước<br>giá đô ngày trả"
+],
+[
+"Bàn với nhà<br>cung cấp",
+"Chốt giá, chốt<br>ngày thanh toán",
+"Mất công thương<br>lượng mỗi lô"
+]
+]
+],
+[
+"h2",
+"Bẫy hay gặp khi đọc tin nợ công Mỹ"
+],
+[
+"ul",
+[
+"<b>Nghĩ Fed tăng lãi vì nợ:</b> Fed tăng vì lạm phát 3,8%, cao hơn mục tiêu 2%.",
+"<b>Nghĩ lãi Mỹ cộng thẳng vào khoản vay:</b> lãi vay tiền đồng đổi theo hợp đồng và kỳ điều chỉnh.",
+"<b>So lãi đô với lãi đồng mà quên tỷ giá:</b> đô lên 3% thì 30.000 USD nợ nặng thêm khoảng 23,1 triệu (ví dụ giả định)."
+]
+],
+[
+"h2",
+"Phép thử 5 phút cho khoản vay nhà mình"
+],
+[
+"ol",
+[
+"Liệt kê khoản vay, khoản chi lớn nhất năm tới; đánh dấu khoản tính bằng đô.",
+"Xếp nhà mình: A – thu chi và vay đều tiền đồng; B – mua hàng nhập theo đô nhưng vay tiền đồng; C – vay đô mà thu nhập tiền đồng. Mốc em tự đặt, không phải lời khuyên chung.",
+"Ghi ngày điều chỉnh lãi trong hợp đồng; thêm cột tỷ giá ngày đặt hàng, ngày trả tiền.",
+"Theo dõi tỷ giá trung tâm mỗi sáng và các cuộc họp tới của Fed."
+]
+],
+[
+"p",
+"Muốn tính khoản vay nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: CBO, Monthly Budget Review – tài khoá 2026 (9/11/2026); IBTimes UK 19/12/2026 (theo Bộ Tài chính Mỹ); Thị trường Tài chính Tiền tệ 9/12, 10/12, 14/12/2026 và 31/12/2025; Thời báo Ngân hàng (đăng lại 9/12/2026); CafeF 17/12/2026; Nhà đầu tư 15/12/2022; Báo Đầu tư 1/1/2023. Nhân vật và số trong ví dụ là giả định, em tự tính. Xem video: “Mỹ Trả Lãi 1.142 Tỷ Đô, Quốc Phòng 917 Tỷ: Vay Nhà Mình Sao?” (sắp lên kênh YouTube Chứng Khoán Huy Nguyễn ngày 28/12).</small>"
+]
+],
+"date": "2026-12-26",
+"tl": "<b>Tóm tắt:</b> Tài khoá 2026 của Mỹ (10/2025–9/2026), lãi ròng trên nợ công là <b>1.142 tỷ USD</b>, hơn chi quân sự 917 tỷ (CBO 9/11/2026). Khoản lãi ấy không cộng vào khoản vay nhà mình; em hiểu là lãi đô cao đẩy tỷ giá, làm hóa đơn nhập đắt lên và lãi vay trong nước giảm chậm hơn."
+},
+{
+"slug": "tong-ket-dau-tu-2026-100-trieu-vang-so-tiet-kiem",
+"kw": "tổng kết đầu tư 2026",
+"grp": 7,
+"title": "Tổng kết đầu tư 2026: 100 triệu để vàng, sổ hay VN-Index?",
+"desc": "Tổng kết đầu tư 2026: 100 triệu đầu năm ở vàng SJC 152,8, sổ 12 tháng 5,2%, đô la hay VN-Index, tính bằng giá bán lại được còn bao nhiêu?",
+"faq": [
+[
+"100 triệu gửi tiết kiệm 12 tháng năm 2026 được bao nhiêu lãi?",
+"Với lãi khoảng 5,2%/năm (mức 12 tháng tại quầy các ngân hàng lớn, Thị trường Tài chính Tiền tệ 1/1 và 6/1/2026), đủ kỳ nhận 5,2 triệu lãi, tổng 105,2 triệu (em tính). Rút trước hạn chỉ được tối đa lãi không kỳ hạn thấp nhất (Thông tư 04/2022/TT-NHNN); đến hạn ngày nghỉ thì đợi ngày làm việc sau đó hoặc hỏi quầy."
+],
+[
+"Mua vàng SJC đầu năm 2026, bán cuối năm còn bao nhiêu?",
+"100 triệu mua theo giá bán ra 152,8 triệu/lượng (Báo Văn hóa 2/1/2026) được khoảng 0,6545 lượng; bán theo giá mua vào 131,5 triệu sáng 21/12/2026 (Báo Lào Cai) còn khoảng 86,1 triệu (em tính)."
+],
+[
+"VN-Index 2026 tăng hay giảm?",
+"Từ phiên đầu năm 5/1/2026 (1.788,40 điểm) đến 22/12/2026 (1.619,59 điểm), VN-Index giảm khoảng 9,4%; cập nhật đến 25/12/2026 (1.573,14 điểm) giảm khoảng 12,0% (em tính, dữ liệu giá đóng cửa). Quá khứ không bảo đảm tương lai."
+]
+],
+"rel": [
+"gia-vang-nhan-mua-155-2-trieu-mot-nam-sau-ban-130-5-trieu",
+"lai-suat-tiet-kiem-thang-12-2026-gui-100-trieu",
+"tich-san-co-phieu-hay-gui-tiet-kiem",
+"mua-vang-dinh-lo-bao-nhieu",
+"lai-suat-tiet-kiem-qua-dinh-gui-ky-han-nao",
+"vn-index-la-gi"
+],
+"body": [
+[
+"p",
+"Đầu năm, anh Thắng (chuyện giả định), 38 tuổi, thợ điện lạnh ở TP.HCM, muốn mua vàng; vợ là chị Hoa thì gửi 100 triệu vào sổ 12 tháng. Nhớ vàng lên đỉnh cuối tháng 1, anh xếp bốn kênh theo cảm giác, trước khi bấm máy:"
+],
+[
+"ol",
+[
+"Nhất: vàng miếng.",
+"Nhì: đô la.",
+"Ba: cổ phiếu, đi theo VN-Index.",
+"Bét: sổ tiết kiệm, vì lãi chỉ khoảng 5,2%/năm."
+]
+],
+[
+"p",
+"Trưa 21/12/2026 anh mới tính: 100 triệu vàng còn khoảng <b>88,7 triệu</b>, đã thua sổ, mà vẫn tính chưa đúng. Đọc xong, anh chị biết:"
+],
+[
+"ul",
+[
+"Bốn ngả của 100 triệu cuối năm 2026 còn bao nhiêu, mỗi số kèm ngày.",
+"Vì sao 88,7 triệu của anh Thắng vẫn cao hơn tiền cầm về thật.",
+"Bài học lần trước: VN-Index 2021–2022."
+]
+],
+[
+"h2",
+"100 triệu đầu năm 2026 để ở đâu thì cuối năm còn nhiều nhất?"
+],
+[
+"p",
+"Ba ngả đô la, VN-Index, vàng đều hụt vốn khi tính bằng giá bán lại được tháng 12/2026. Sổ không hụt gốc, nhưng lãi <b>5,2 triệu</b> chỉ nhận đủ khi đến hạn năm 2027, nên hàng sổ khác mốc với ba hàng kia."
+],
+[
+"table",
+[
+[
+"Ngả của 100 triệu",
+"Còn lại<br>(triệu, em tính)",
+"Giá và ngày<br>dùng để tính"
+],
+[
+"Đô la<br>(cùng 1 ngân hàng)",
+"khoảng 98,0",
+"mua vào 25.850<br>(17/12/2026)"
+],
+[
+"Đi theo VN-Index",
+"khoảng 90,6",
+"1.619,59 điểm<br>(22/12/2026)"
+],
+[
+"Vàng miếng SJC",
+"khoảng 86,1",
+"mua vào 131,5<br>(21/12/2026)"
+],
+[
+"Sổ 12 tháng 5,2%<br>(khác mốc)",
+"105,2 khi đủ kỳ",
+"đến hạn 2/1/2027"
+]
+]
+],
+[
+"p",
+"Ngày 2/1/2026 ngân hàng, sàn nghỉ Tết Dương lịch, nên đây là phép tính \"nếu\": sổ gửi trực tuyến; vàng, đô la lấy giá báo đăng ngày 2/1 (vàng SJC bán ra 152,8 triệu, Báo Văn hóa; đô la bán ra 26.377 đồng, Thương hiệu và Công luận); VN-Index lấy phiên đầu năm 5/1: 1.788,40 điểm."
+],
+[
+"p",
+"Cập nhật 25/12/2026: VN-Index đóng cửa 1.573,14 điểm, 100 triệu theo chỉ số còn khoảng 88,0 triệu. VN-Index là thước đo giá chung của cổ phiếu trên sàn, chưa tính phí, thuế và cổ tức (tiền công ty chia cho cổ đông)."
+],
+[
+"h2",
+"Giá USD 2026: đổi 100 triệu ra đô la cuối năm còn bao nhiêu?"
+],
+[
+"p",
+"Khoảng <b>98,0 triệu</b> (em tính). Ở giá bán ra 26.377 đồng/USD được khoảng 3.791 USD; bán lại giá mua tiền mặt 25.850 đồng lúc 15h30 ngày 17/12/2026 (CafeF), cùng một ngân hàng. Mua bán đô la chỉ làm ở ngân hàng hoặc nơi được phép."
+],
+[
+"h2",
+"Giá vàng SJC 2026: vì sao 100 triệu còn 86,1 chứ không phải 88,7?"
+],
+[
+"p",
+"Vì khi anh chị bán, tiệm trả theo giá <b>mua vào</b>, không theo giá bán ra. Sáng 21/12/2026, vàng miếng SJC mua vào 131,5, bán ra 135,5 triệu/lượng (Báo Lào Cai, Báo Lâm Đồng 21/12/2026)."
+],
+[
+"table",
+[
+[
+"Vàng miếng SJC",
+"Em tính"
+],
+[
+"Mua được ngày 2/1<br>(100 ÷ 152,8)",
+"khoảng 0,6545 lượng"
+],
+[
+"Tính theo giá bán ra 135,5<br>(cách anh Thắng tính)",
+"khoảng 88,7 triệu"
+],
+[
+"Tiền cầm về thật<br>(giá mua vào 131,5)",
+"khoảng 86,1 triệu"
+],
+[
+"Giá bán ra trừ giá mua vào<br>ngày 2/1/2026",
+"2 triệu/lượng"
+],
+[
+"Giá bán ra trừ giá mua vào<br>ngày 21/12/2026",
+"4 triệu/lượng"
+]
+]
+],
+[
+"p",
+"Mua vào là giá tiệm mua lại của khách; bán ra là giá tiệm bán cho khách. Khoảng cách giữa giá bán ra và giá mua vào đã tăng gấp đôi, từ 2 lên 4 triệu/lượng. Dữ liệu SJC chiều 26/12/2026 vẫn là 131,5 – 135,5 triệu."
+],
+[
+"h2",
+"Vàng thế giới 2026 lên đỉnh ngày nào, cuối năm ra sao?"
+],
+[
+"p",
+"Đỉnh đóng cửa là ngày 29/1/2026: <b>5.318,4 USD/ounce</b>, cao hơn ngày 2/1 (4.329,6) khoảng 22,8%; đến 24/12/2026 còn 3.646,7, thấp hơn ngày 2/1 khoảng 15,8% (em tính). Ounce là đơn vị cân vàng thế giới, khoảng 8,3 chỉ; trí nhớ của anh Thắng dừng ở đỉnh, giá thì đi tiếp."
+],
+[
+"h2",
+"VN-Index 2026 và lần trước 2021–2022: kênh về nhất có giữ ngôi?"
+],
+[
+"p",
+"Lần trước thì không. Năm 2021 VN-Index tăng <b>35,73%</b> (Báo Pháp luật Việt Nam 31/12/2021), năm 2022 giảm 32,78% (Vietnam News 12/1/2023). Năm 2025 vàng thế giới tăng khoảng 64,4%, VN-Index khoảng 40,9% (em tính), năm 2026 cả hai đổi chiều."
+],
+[
+"p",
+"Quá khứ không bảo đảm tương lai; em không đoán năm 2027."
+],
+[
+"h2",
+"Sổ tiết kiệm 12 tháng đến hạn ngày nghỉ thì rút thế nào?"
+],
+[
+"p",
+"Đợi đến ngày làm việc <b>sau</b> ngày đến hạn, hoặc hỏi quầy cách ngân hàng mình tính; đừng rút trước ngày đến hạn. Sổ của chị Hoa đến hạn 2/1/2027, thứ Bảy, nên ngày làm việc tiếp theo là thứ Hai 4/1/2027 (em tính theo lịch, nếu không có lịch nghỉ khác)."
+],
+[
+"p",
+"Rút trước hạn thì lãi tối đa bằng lãi không kỳ hạn thấp nhất của nơi nhận gửi (Thông tư 04/2022/TT-NHNN), tức gần như mất phần lãi; nguồn em có không nêu mức cụ thể. Đủ kỳ, lãi 5,2 triệu trả một lần, như thêm khoảng 433 nghìn đồng mỗi tháng."
+],
+[
+"h2",
+"100 triệu cuối năm 2026 có những đường nào?"
+],
+[
+"p",
+"Có 3 đường, em không chọn thay nhà nào; bảng chỉ để soi, không dự báo kênh nào về nhất năm 2027."
+],
+[
+"table",
+[
+[
+"Đường",
+"Được",
+"Cái giá"
+],
+[
+"Gửi tiếp sổ<br>khi đến hạn",
+"biết trước<br>tiền lãi",
+"phải để đủ kỳ,<br>rút sớm mất lãi"
+],
+[
+"Chia nhiều ngả",
+"không dồn hết<br>vào một kênh",
+"ngả nào cũng phải<br>tính giá bán lại"
+],
+[
+"Khoản cần dùng<br>trong năm: để chỗ<br>ít lên xuống",
+"không bị ép bán<br>lúc giá thấp",
+"có thể lỡ phần tăng<br>của kênh khác"
+]
+]
+],
+[
+"h2",
+"Bẫy hay gặp khi tổng kết đầu tư cuối năm"
+],
+[
+"ul",
+[
+"<b>Tính bằng giá bán ra:</b> vàng tính theo 135,5 được 88,7 triệu, nhưng tiền cầm về theo giá mua vào chỉ khoảng 86,1 triệu.",
+"<b>Nhớ ngày đỉnh, quên giá hôm nay:</b> vàng thế giới 29/1 cao hơn 2/1 khoảng 22,8%, đến 24/12 lại thấp hơn 2/1 khoảng 15,8%.",
+"<b>Rút sổ ngay trước ngày đến hạn:</b> chỉ còn lãi không kỳ hạn, mất gần hết 5,2 triệu."
+]
+],
+[
+"h2",
+"Phép thử 5 phút: tiền để dành nhà mình còn bao nhiêu phần trăm?"
+],
+[
+"ol",
+[
+"Lấy giá bán lại được hôm nay của từng khoản để dành (vàng theo giá tiệm mua vào).",
+"Cộng lại, chia cho số tiền đã bỏ ra.",
+"A: từ 100% trở lên. B: từ 95% đến dưới 100%. C: dưới 95%.",
+"Mốc 95% và 100% là mốc em tự đặt, không phải lời khuyên chung."
+]
+],
+[
+"p",
+"Em theo dõi tiếp: ngày đến hạn của sổ, khoảng cách giá bán ra – mua vào của vàng, lãi 12 tháng khi tái tục (gửi tiếp kỳ mới). Bảng lãi và tích sản em gom ở <a href=\"/bao-cao-2026.html#tichsan\">báo cáo 2026</a>."
+],
+[
+"h2",
+"Đọc thêm về vàng và tiết kiệm"
+],
+[
+"ul",
+[
+"<a href=\"/f0/gia-vang-nhan-mua-155-2-trieu-mot-nam-sau-ban-130-5-trieu.html\">Vàng nhẫn mua 155,2 triệu, một năm sau bán 130,5</a>",
+"<a href=\"/f0/lai-suat-tiet-kiem-thang-12-2026-gui-100-trieu.html\">Lãi suất tiết kiệm tháng 12/2026: gửi 100 triệu</a>",
+"<a href=\"/f0/tich-san-co-phieu-hay-gui-tiet-kiem.html\">Tích sản cổ phiếu hay gửi tiết kiệm</a>"
+]
+],
+[
+"p",
+"Muốn tính 100 triệu của nhà mình theo giá bán lại được hôm nay, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Báo Văn hóa 2/1/2026; Báo Lào Cai, Báo Lâm Đồng 21/12/2026; Thị trường Tài chính Tiền tệ 30/12/2025, 1/1/2026, 6/1/2026; Thương hiệu và Công luận 2/1/2026; CafeF 17/12/2026; Thông tư 04/2022/TT-NHNN; Báo Pháp luật Việt Nam 31/12/2021; Vietnam News 12/1/2023; VN-Index, vàng thế giới, giá SJC 26/12/2026: dữ liệu giá đóng cửa chungkhoanhuynguyen.com. Nhân vật và số trong ví dụ là giả định, em tự tính. Xem video: 100 Triệu Đầu 2026: Vàng 152,8 Hay Sổ 5,2% – Ai Thắng? (sắp lên kênh YouTube Chứng Khoán Huy Nguyễn ngày 28/12).</small>"
+]
+],
+"date": "2026-12-26",
+"tl": "<b>Tóm tắt:</b> 100 triệu bỏ ra đầu năm 2026, tính bằng giá bán lại được cuối năm: đô la còn khoảng 98,0 triệu (17/12), theo VN-Index khoảng 90,6 triệu (22/12), vàng miếng SJC khoảng 86,1 triệu (21/12). Sổ 12 tháng 5,2% không hụt gốc, đủ kỳ ngày 2/1/2027 nhận <b>105,2 triệu</b> (em tính)."
+},
+{
+"slug": "vn-index-truoc-tet-10-nam-8-lan-tang-2-lan-giam",
+"kw": "VN-Index trước Tết",
+"grp": 8,
+"title": "VN-Index trước Tết: 10 năm 8 lần tăng, 2 lần giảm – có chắc?",
+"desc": "VN-Index trước Tết 10 mùa (Tết 2017–2026): 8 lần tăng, 2 lần giảm, trung bình +3,94%. Vào từ 15/1 chỉ 6 năm tăng. Số lịch sử, em tự tính.",
+"faq": [
+[
+"VN-Index trước Tết có luôn tăng không?",
+"Không. 10 mùa từ Tết 2017 tới Tết 2026, đo từ phiên gần 28/12 tới phiên cuối trước Tết, có 8 mùa tăng, 2 mùa giảm (Tết 2022 −1,03%, Tết 2025 −0,79%), em tự tính từ giá đóng cửa. Mười mùa là quá ít để gọi là quy luật."
+],
+[
+"Thưởng Tết về giữa tháng Một mới vào chứng khoán thì các năm trước ra sao?",
+"Vào phiên đầu tiên kể từ 15/1 rồi giữ tới phiên cuối trước Tết: 10 năm có 6 năm tăng, 4 năm giảm, trung bình +0,79%; xấu nhất mùa Tết 2021 −6,64% (em tự tính từ giá đóng cửa)."
+],
+[
+"Lịch nghỉ Tết chứng khoán 2027 thế nào?",
+"Mùng 1 Tết Đinh Mùi là thứ Bảy 6/2/2027 (VTC News 26/11/2026). Lịch nghỉ giao dịch chính thức của sàn, anh chị chờ thông báo của Sở Giao dịch."
+]
+],
+"rel": [
+"vn-index-la-gi",
+"phien-giam-manh-nhat-vn-index-nen-lam-gi",
+"thuong-tet-2027",
+"cach-rut-tien-tu-tai-khoan-chung-khoan",
+"sut-giam-tai-khoan-drawdown-la-gi",
+"ke-hoach-khi-vn-index-giam-20-phan-tram"
+],
+"body": [
+[
+"p",
+"Chiều thứ Tư, anh Hiếu (chuyện giả định), 29 tuổi, nhân viên kinh doanh ở TP.HCM, nhận email công ty: thưởng Tết <b>30 triệu</b>, chi ngày 15/1. Anh vừa mở tài khoản chứng khoán được hai tuần, vừa xem một video nói trước Tết mùa nào chứng khoán cũng tăng."
+],
+[
+"ul",
+[
+"Anh định chuyển hết 30 triệu vào tài khoản ngay ngày nhận để “đón sóng”, tức mua trước một đợt giá lên.",
+"Chị Vy, chị gái anh, người giữ tiền chung của nhà, chỉ hỏi: ai đã đếm xem mùa nào cũng tăng thật chưa?",
+"Tờ giấy chị dán trên tủ lạnh ghi: chi Tết 12 triệu, lấy từ thưởng của anh Hiếu."
+]
+],
+[
+"p",
+"Đọc xong, anh chị biết: VN-Index trước Tết 10 năm qua tăng giảm bao nhiêu từng mùa; tiền về giữa tháng Một thì kết quả đổi ra sao; và vì sao tiền tiêu Tết có thể phải bán lúc thấp."
+],
+[
+"h2",
+"VN-Index trước Tết 10 năm qua tăng hay giảm?"
+],
+[
+"p",
+"Tăng <b>8 lần, giảm 2 lần</b> trong 10 mùa từ Tết 2017 tới Tết 2026 (em tự tính). <a href=\"/f0/vn-index-la-gi.html\">VN-Index</a> là chỉ số chung của sàn TP.HCM; giá đóng cửa là giá chốt cuối mỗi phiên, tức mỗi ngày giao dịch."
+],
+[
+"p",
+"Cách đo: từ phiên cuối cùng trước hoặc đúng 28/12 tới phiên cuối trước mùng 1 Tết (âm lịch, ghi trong ngoặc)."
+],
+[
+"table",
+[
+[
+"Mùa Tết<br>(mùng 1)",
+"Điểm 28/12 →<br>trước Tết",
+"Thay đổi"
+],
+[
+"Tết 2017 (28/1)",
+"663,50 → 697,28",
+"+5,09%"
+],
+[
+"Tết 2018 (16/2)",
+"976,72 → 1.059,73",
+"+8,50%"
+],
+[
+"Tết 2019 (5/2)",
+"892,54 → 908,67",
+"+1,81%"
+],
+[
+"Tết 2020 (25/1)",
+"963,51 → 991,46",
+"+2,90%"
+],
+[
+"Tết 2021 (12/2)",
+"1.091,33 → 1.114,93",
+"+2,16%"
+],
+[
+"Tết 2022 (1/2)",
+"1.494,39 → 1.478,96",
+"−1,03%"
+],
+[
+"Tết 2023 (22/1)",
+"1.015,66 → 1.108,08",
+"+9,10%"
+],
+[
+"Tết 2024 (10/2)",
+"1.128,93 → 1.198,53",
+"+6,17%"
+],
+[
+"Tết 2025 (29/1)",
+"1.275,14 → 1.265,05",
+"−0,79%"
+],
+[
+"Tết 2026 (17/2)",
+"1.729,80 → 1.824,09",
+"+5,45%"
+]
+]
+],
+[
+"p",
+"Trung bình 10 mùa +3,94%, trung vị khoảng +4,00% (trung vị là mùa đứng giữa khi xếp từ thấp lên cao). Mười mùa là quá ít để gọi là quy luật."
+],
+[
+"h2",
+"Mùa trước Tết nào tăng mạnh nhất, mùa nào giảm?"
+],
+[
+"p",
+"Mạnh nhất là mùa Tết 2023: từ 1.015,66 điểm (28/12/2022) lên 1.108,08 (19/1/2023), tăng <b>9,10%</b>. Hai mùa giảm là Tết 2022 (−1,03%) và Tết 2025 (−0,79%, từ 1.275,14 ngày 27/12/2024 xuống 1.265,05 ngày 24/1/2025)."
+],
+[
+"table",
+[
+[
+"Nếu 30 triệu đi như…",
+"Lãi, lỗ (em tính)"
+],
+[
+"Trung bình 10 mùa +3,94%",
+"≈ +1,18 triệu"
+],
+[
+"Mùa Tết 2023 +9,10%",
+"≈ +2,73 triệu"
+],
+[
+"Mùa Tết 2022 −1,03%",
+"≈ −0,31 triệu"
+]
+]
+],
+[
+"p",
+"Số trên chưa trừ phí, thuế, và không cho biết mùa tới rơi vào hàng nào."
+],
+[
+"h2",
+"Thưởng Tết về 15/1 mới vào thì các năm trước ra sao?"
+],
+[
+"p",
+"Vào ở phiên đầu tiên kể từ 15/1 rồi giữ tới phiên cuối trước Tết thì 10 năm có <b>6 năm tăng, 4 năm giảm</b>, trung bình chỉ +0,79% (em tự tính). Ngày chi thưởng của anh Hiếu muộn hơn 28/12 gần ba tuần."
+],
+[
+"table",
+[
+[
+"Mùa Tết",
+"Vào gần 28/12",
+"Vào từ 15/1"
+],
+[
+"Tết 2017",
+"+5,09%",
+"+2,85%"
+],
+[
+"Tết 2018",
+"+8,50%",
+"−0,35%"
+],
+[
+"Tết 2019",
+"+1,81%",
+"−0,11%"
+],
+[
+"Tết 2020",
+"+2,90%",
+"+2,47%"
+],
+[
+"Tết 2021",
+"+2,16%",
+"−6,64%"
+],
+[
+"Tết 2022",
+"−1,03%",
+"+1,80%"
+],
+[
+"Tết 2023",
+"+9,10%",
+"+3,88%"
+],
+[
+"Tết 2024",
+"+6,17%",
+"+3,85%"
+],
+[
+"Tết 2025",
+"−0,79%",
+"+2,34%"
+],
+[
+"Tết 2026",
+"+5,45%",
+"−2,18%"
+],
+[
+"Trung bình",
+"+3,94%",
+"+0,79%"
+]
+]
+],
+[
+"p",
+"Năm xấu nhất là mùa Tết 2021: vào ngày 15/1/2021 ở 1.194,20 điểm, tới 9/2/2021 còn 1.114,93, mất <b>6,64%</b>. Với 30 triệu là gần 2 triệu đồng (em tính, chưa trừ phí, thuế)."
+],
+[
+"h2",
+"Có mùa nào giữa chừng thấp hơn ngày 28/12 không?"
+],
+[
+"p",
+"Có, <b>6 trong 10 mùa</b> có ít nhất một phiên đóng cửa thấp hơn mức phiên gần 28/12 (em tự tính). Đây là chuyện tờ giấy trên tủ lạnh: 12 triệu tiền Tết phải rút ra trước Tết."
+],
+[
+"table",
+[
+[
+"Mùa Tết",
+"Phiên đóng cửa thấp nhất,<br>so với phiên gần 28/12"
+],
+[
+"Tết 2019",
+"−1,60%"
+],
+[
+"Tết 2020",
+"−1,51%"
+],
+[
+"Tết 2021 (28/1/2021)",
+"−6,18%"
+],
+[
+"Tết 2022",
+"−3,71%"
+],
+[
+"Tết 2023",
+"−0,84%"
+],
+[
+"Tết 2025",
+"−3,61%"
+]
+]
+],
+[
+"p",
+"Thấp nhất là phiên 28/1/2021: riêng phiên ấy VN-Index mất 73,23 điểm, đóng cửa 1.023,94, tức thấp hơn mức 28/12/2020 (1.091,33) khoảng 6,18%. VnExpress International 28/1/2021 gọi đó là phiên giảm tệ nhất từ trước tới khi đó, sau khi Covid-19 quay lại cộng đồng."
+],
+[
+"p",
+"Tới 9/2/2021 chỉ số lên lại 1.114,93, cả mùa vẫn +2,16%; nhưng ai phải bán đúng 28/1/2021 để có tiền tiêu Tết thì chịu lỗ, dù cuối mùa chỉ số đã lên lại (xem thêm <a href=\"/f0/phien-giam-manh-nhat-vn-index-nen-lam-gi.html\">10 phiên VN-Index giảm sâu nhất 3 năm qua</a>)."
+],
+[
+"h2",
+"Tết 2027 giống và khác mùa Tết 2021 ở đâu?"
+],
+[
+"p",
+"Giống 2 điểm, khác 1 điểm đã có số; tháng Một 2027 chưa tới nên chưa so được. Mùng 1 Tết Đinh Mùi là thứ Bảy 6/2/2027 (VTC News 26/11/2026); lịch nghỉ giao dịch chính thức của sàn, anh chị chờ thông báo của Sở Giao dịch."
+],
+[
+"table",
+[
+[
+"Điểm so",
+"Mùa Tết 2021",
+"Mùa Tết 2027"
+],
+[
+"Giống: Tết rơi<br>vào tháng Hai",
+"12/2/2021",
+"6/2/2027"
+],
+[
+"Giống: 28/12 tới<br>phiên cuối trước Tết",
+"hơn 5 tuần",
+"hơn 5 tuần<br>(lịch dự kiến)"
+],
+[
+"Khác: VN-Index<br>năm trước đó",
+"2020: +14,87%",
+"2026 tới 25/12:<br>−11,84%"
+],
+[
+"Tháng Một",
+"Covid-19<br>bùng lại",
+"chưa tới"
+]
+]
+],
+[
+"p",
+"Mốc gần nhất trong dữ liệu của em: VN-Index đóng cửa 1.573,14 điểm ngày 25/12/2026, thấp hơn 1.784,49 ngày 31/12/2025 khoảng 11,84% (em tính). Mùa Tết 2027 thế nào, em không đoán."
+],
+[
+"h2",
+"Ba đường cho 30 triệu thưởng Tết là gì?"
+],
+[
+"p",
+"Ba đường hay gặp, đường nào cũng có cái giá; em không chọn thay nhà anh Hiếu."
+],
+[
+"table",
+[
+[
+"Đường",
+"Được",
+"Cái giá"
+],
+[
+"Để yên tới sau Tết,<br>gửi kỳ hạn ngắn",
+"Tiền Tết không<br>bị động tới",
+"Bỏ qua phần tăng<br>nếu mùa tốt"
+],
+[
+"Tách 12 triệu<br>tiêu Tết riêng",
+"Phần còn lại<br>mới đầu tư",
+"Khoản thử sức<br>nhỏ hơn"
+],
+[
+"Vào cả 30 triệu<br>ngày 15/1",
+"Trọn phần tăng<br>nếu mùa tốt",
+"Có thể phải bán<br>lúc thấp"
+]
+]
+],
+[
+"h2",
+"Bẫy hay gặp khi nghe “trước Tết mùa nào cũng tăng”"
+],
+[
+"ul",
+[
+"<b>Tin con số trung bình:</b> +3,94% che mất từng mùa, từ −1,03% tới +9,10%.",
+"<b>Quên ngày tiền về:</b> vào từ 15/1 thì trung bình chỉ +0,79%.",
+"<b>Để tiền tiêu Tết trong chứng khoán:</b> 6/10 mùa có lúc thấp hơn mức 28/12."
+]
+],
+[
+"h2",
+"Phép thử 5 phút: sụt 10% ngay trước Tết thì anh chị ở đâu?"
+],
+[
+"ol",
+[
+"Ghi danh sách chi Tết: cần bao nhiêu, cần ngày nào.",
+"Tính số tiền định bỏ vào chứng khoán, sau khi để riêng phần chi Tết.",
+"Giả sử khoản đó sụt 10% ngay trước Tết (mốc em tự đặt, không phải lời khuyên chung, cũng không phải dự đoán). Quy ra tiền: 30 triệu sụt 10% là mất 3 triệu.",
+"Chọn chỗ của mình: A, vẫn để yên vì tiền chi Tết đã để riêng, khoản này một năm nữa mới cần; B, khó chịu, phải bớt chi Tết; C, phải bán ra để có tiền tiêu Tết.",
+"Hỏi kỹ bên công ty chứng khoán của mình bán thì mấy ngày làm việc tiền về (xem <a href=\"/f0/cach-rut-tien-tu-tai-khoan-chung-khoan.html\">cách rút tiền về ngân hàng</a>), và xem lịch nghỉ Tết khi Sở Giao dịch thông báo."
+]
+],
+[
+"p",
+"Muốn tính khoản thưởng Tết nhà mình tách bao nhiêu cho chi Tết, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: em tự tính từ giá đóng cửa VN-Index (12/2015 – 11/2023 từ dữ liệu giá công khai; từ 12/2023 dữ liệu giá của kênh, đến 25/12/2026); VnExpress International 28/1/2021; Báo Đầu tư 13/2/2018; SGGP 19/1/2023; VTC News 26/11/2026. Nhân vật và số trong ví dụ là giả định, em tự tính. Xem video: “VN-Index trước Tết” (sắp lên kênh YouTube Chứng Khoán Huy Nguyễn ngày 28/12).</small>"
+]
+],
+"date": "2026-12-26",
+"tl": "<b>Tóm tắt:</b> 10 mùa gần nhất (Tết 2017 – Tết 2026), đo từ phiên gần 28/12 tới phiên cuối trước Tết, VN-Index <b>8 lần tăng, 2 lần giảm</b>, trung bình +3,94%. Nhưng vào từ 15/1 thì chỉ 6 năm tăng, trung bình +0,79%. Số lịch sử, quá khứ không bảo đảm tương lai."
+},
+{
+"slug": "nha-o-xa-hoi-bac-ninh-16-4-trieu-m2-tran-50-trieu",
+"kw": "nhà ở xã hội",
+"grp": 9,
+"title": "Nhà ở xã hội Bắc Ninh 16,44 triệu/m2, trần 50 triệu: mua nổi?",
+"desc": "Nhà ở xã hội Bắc Ninh 16,44 triệu/m2, trần thu nhập vợ chồng 50 triệu (NĐ 136/2026). Căn 60 m2 vay 80%, lãi 5,4%: tháng đầu 6,18 triệu, tự có 197 triệu.",
+"faq": [
+[
+"Điều kiện thu nhập mua nhà ở xã hội 2026 là bao nhiêu?",
+"Theo Nghị định 136/2026/NĐ-CP (hiệu lực 7/4/2026): độc thân tối đa 25 triệu, độc thân nuôi con chưa thành niên 35 triệu, hai vợ chồng 50 triệu đồng/tháng, thu nhập thực nhận bình quân 12 tháng liền kề. UBND cấp tỉnh có thể đặt hệ số điều chỉnh riêng."
+],
+[
+"Lãi vay mua nhà ở xã hội Ngân hàng Chính sách xã hội là bao nhiêu?",
+"5,4%/năm, thời hạn tối đa 25 năm, vay tối đa 80% giá trị hợp đồng (Điều 48 NĐ 100/2024 sửa bởi NĐ 261/2025, Thư viện pháp luật 26/1/2026). Căn 986,4 triệu vay 80%, trả gốc đều, tháng đầu khoảng 6,18 triệu (em tự tính)."
+],
+[
+"Nhà ở xã hội Bắc Ninh giá bao nhiêu?",
+"Dự án Thống Nhất Smart City có 658 căn bán, căn thường 16,44 triệu/m2 đã gồm VAT 5% và bảo trì 2% (CafeF 29/10/2026, theo Sở Xây dựng TP Bắc Ninh). Căn 60 m2 khoảng 986,4 triệu (em tự tính)."
+]
+],
+"rel": [
+"tinh-tien-tra-gop-vay-mua-nha",
+"het-uu-dai-lai-suat-vay-mua-nha",
+"mua-nha-tren-giay-giu-cho-240-trieu-coc-toi-da-5",
+"lai-vay-mua-nha-het-uu-dai-7-len-11-vay-2-ty-tra-them",
+"giau-nha-dat-thieu-tien-mat"
+],
+"body": [
+[
+"p",
+"Anh Đạt (chuyện giả định), tổ trưởng ở Yên Phong, Bắc Ninh: thu nhập hai vợ chồng bình quân mỗi tháng <b>51 triệu</b>, vượt trần đúng 1 triệu là đứng ngoài. Anh Khải cùng xưởng, vợ là chị Mai, hai vợ chồng 32 triệu/tháng: đủ điều kiện nhưng chưa chắc mua được. Đọc xong, anh chị biết:"
+],
+[
+"ul",
+[
+"Ai đủ điều kiện thu nhập theo NĐ 136/2026 và giá căn ở Bắc Ninh.",
+"Vay Ngân hàng Chính sách xã hội 5,4% thì mỗi tháng trả bao nhiêu.",
+"Vì sao người đủ chuẩn vẫn có thể chưa mua được."
+]
+],
+[
+"h2",
+"Điều kiện mua nhà ở xã hội 2026: trần thu nhập bao nhiêu?"
+],
+[
+"p",
+"Hai vợ chồng không quá <b>50 triệu đồng/tháng</b>, tính theo thu nhập thực nhận bình quân 12 tháng liền kề, theo Nghị định 136/2026/NĐ-CP (ký và hiệu lực 7/4/2026). Nghị định cho UBND cấp tỉnh đặt hệ số điều chỉnh riêng."
+],
+[
+"table",
+[
+[
+"Đối tượng",
+"NĐ 261/2025<br>(mức cũ)",
+"NĐ 136/2026<br>(hiện hành)"
+],
+[
+"Độc thân",
+"20 triệu",
+"25 triệu"
+],
+[
+"Độc thân nuôi con<br>chưa thành niên",
+"30 triệu",
+"35 triệu"
+],
+[
+"Hai vợ chồng",
+"40 triệu",
+"50 triệu"
+]
+]
+],
+[
+"p",
+"Thu nhập thực nhận là tiền về tay, người có hợp đồng lao động thì công ty xác nhận bảng lương. Tháng nào tăng ca nhiều, bình quân có thể đội lên như nhà anh Đạt. Đây là tóm tắt theo báo, không phải tư vấn pháp lý; hồ sơ cụ thể anh chị hỏi Sở Xây dựng nơi nộp."
+],
+[
+"h2",
+"Nhà ở xã hội Bắc Ninh giá bao nhiêu một căn?"
+],
+[
+"p",
+"Căn 60 m2 khoảng <b>986,4 triệu</b> (em tự tính: 60 × 16,44), gần 31 tháng thu nhập nhà anh Khải. Theo CafeF 29/10/2026 (Sở Xây dựng TP Bắc Ninh), dự án có 658 căn bán, giá gồm VAT 5%, bảo trì 2%. Căn thường em hiểu là căn không có giá riêng theo vị trí; báo không giải thích."
+],
+[
+"table",
+[
+[
+"Căn giả định",
+"Số"
+],
+[
+"Diện tích",
+"60 m2"
+],
+[
+"Giá căn thường",
+"16,44 triệu/m2"
+],
+[
+"Giá cả căn (em tính)",
+"986,4 triệu"
+]
+]
+],
+[
+"h2",
+"Lãi vay nhà ở xã hội 5,4% thì mỗi tháng trả bao nhiêu?"
+],
+[
+"p",
+"Vay 80% (789 triệu), 25 năm, trả gốc đều thì tháng đầu khoảng <b>6,18 triệu</b>, bằng 19% thu nhập 32 triệu (em tự tính). Trả gốc đều là gốc chia đều mỗi tháng, lãi tính trên số còn nợ nên giảm dần."
+],
+[
+"table",
+[
+[
+"Cách vay (em tính)",
+"Tháng đầu",
+"Trên 32 triệu"
+],
+[
+"Vay cả căn 986 triệu",
+"7,73 triệu",
+"24%"
+],
+[
+"Vay 80%: 789 triệu",
+"6,18 triệu",
+"19%"
+]
+]
+],
+[
+"p",
+"Theo Thư viện pháp luật 26/1/2026 (Điều 48 NĐ 100/2024, sửa bởi NĐ 261/2025), Ngân hàng Chính sách xã hội (ngân hàng Nhà nước cho người thu nhập thấp vay) cho vay 5,4%/năm, tối đa 25 năm, tối đa 80% giá trị hợp đồng. Xem thêm <a href=\"/f0/tinh-tien-tra-gop-vay-mua-nha.html\">bài tính trả góp vay mua nhà</a>."
+],
+[
+"h2",
+"Đủ điều kiện rồi, sao vẫn chưa mua được?"
+],
+[
+"p",
+"Vì thiếu tiền tự có và phải tranh suất. Phần 20% phải tự có là khoảng <b>197 triệu</b>; hộp tiền chị Mai để dành 4 năm có khoảng 90 triệu (giả định), còn thiếu hơn 100 triệu. Tối thứ Ba, chị Mai hỏi ba câu:"
+],
+[
+"ul",
+[
+"Nhà mình có thật sự đủ điều kiện không? Có, theo mức chung 50 triệu; em chưa thấy Bắc Ninh công bố hệ số riêng.",
+"Còn kịp nộp đợt này không? Không: theo CafeF, đợt Thống Nhất nhận hồ sơ 15/11 đến 15/12/2026, đã đóng.",
+"Mua nổi không? Trả góp tháng đầu chiếm khoảng 19% thu nhập; nổi hay không còn tùy chi tiêu nhà mình. Tiền trả trước và một suất trúng thì chưa có."
+]
+],
+[
+"p",
+"Lần trước ở Hà Nội: theo VietNamNet 23/6/2026, Kim Chung có 929 căn (bán, thuê, thuê mua; 589 căn bán), nhận 3.654 hồ sơ hợp lệ. Nguồn không tách hồ sơ theo loại căn; chia trên tổng 929 căn là khoảng <b>3,9 hồ sơ</b> một căn (em tự tính). Bắc Ninh chưa thấy công bố."
+],
+[
+"table",
+[
+[
+"So hai dự án",
+"Kim Chung<br>(Hà Nội)",
+"Thống Nhất<br>(Bắc Ninh)"
+],
+[
+"Giá/m2 gồm VAT,<br>bảo trì",
+"18,4 triệu<br>(tạm tính)",
+"16,44 triệu"
+],
+[
+"Căn bán",
+"589",
+"658"
+],
+[
+"Căn thuê, thuê mua",
+"340 (em tính:<br>929 − 589)",
+"báo không nêu"
+],
+[
+"Hồ sơ hợp lệ",
+"3.654 (không<br>tách loại căn)",
+"chưa thấy<br>công bố"
+]
+]
+],
+[
+"p",
+"Bản tin dán ở căng tin nhà máy anh Khải in to dòng Đề án 1 triệu căn nhà ở xã hội \"đạt gần 93%\". Theo Vietnam+ 7/11/2026 (Bộ Xây dựng), số ấy gộp căn đã xong, đang xây và mới được chấp thuận; căn hoàn thành đến tháng 10/2026 khoảng 226 nghìn, chưa tới 23% mục tiêu (em tự tính)."
+],
+[
+"h2",
+"Thiếu tiền trả trước nhà ở xã hội thì có những đường nào?"
+],
+[
+"p",
+"Có 3 đường, đường nào cũng có cái giá; em không chọn thay nhà anh Khải. Số tháng chờ là em tự tính với giả định dồn 5 triệu/tháng, gần gấp ba mức để dành trước giờ."
+],
+[
+"table",
+[
+[
+"Đường",
+"Được",
+"Cái giá"
+],
+[
+"Để dành,<br>nộp đợt sau",
+"không thêm nợ",
+"chờ khoảng<br>22 tháng"
+],
+[
+"Mượn người thân",
+"kịp đợt mở bán<br>gần nhất",
+"thêm một<br>khoản nợ"
+],
+[
+"Tìm nhà thuê mua",
+"ở trước,<br>trả tiền dần",
+"phải tìm dự án<br>có căn thuê mua"
+]
+]
+],
+[
+"p",
+"Thuê mua là ở trước, trả dần, hết hạn thì nhà thành của mình. Một lối khác: theo LuatVietnam 26/6/2026, Công văn 5341/NHNN-CSTT (văn bản Ngân hàng Nhà nước gửi các ngân hàng) cho người mua nhà ở xã hội vay ngân hàng thương mại 6,5%/năm, từ 1/7 đến hết 31/12/2026."
+],
+[
+"h2",
+"Bẫy hay gặp khi đọc tin nhà ở xã hội"
+],
+[
+"ul",
+[
+"<b>Chỉ nhìn trần thu nhập:</b> đủ chuẩn mới là vé vào cửa; còn 20% tiền tự có và số hồ sơ tranh suất.",
+"<b>Đọc \"gần 93%\" thành nhà đã xây xong:</b> căn hoàn thành mới khoảng 226 nghìn.",
+"<b>Đọc tỷ lệ hồ sơ/căn khi nguồn không tách loại căn:</b> 3.654 hồ sơ chia 929 căn là 3,9; nếu chỉ tính 589 căn bán sẽ khác, báo không nói rõ."
+]
+],
+[
+"h2",
+"Phép thử 5 phút: nhà mình mua nhà ở xã hội nổi không?"
+],
+[
+"ol",
+[
+"Cộng thu nhập thực nhận bình quân 12 tháng của hai vợ chồng, so với 50 triệu hoặc mức tỉnh mình.",
+"Lấy giá/m2 nhân diện tích ra giá căn, rồi tính 20% giá căn.",
+"Lấy tiền mặt đang có chia cho 20% ấy: A đủ hoặc hơn, B từ một nửa đến gần đủ, C chưa tới một nửa. Mốc em tự đặt, không phải lời khuyên chung.",
+"Chia tiền vay cho 300 tháng, cộng lãi tháng đầu, đặt cạnh thu nhập.",
+"Ghi lại hạn nộp hồ sơ Sở Xây dựng nơi mình làm việc thông báo."
+]
+],
+[
+"p",
+"Nhà anh Khải: 90 triệu trên 197 triệu, khoảng 46%, rơi vào nhóm C. Muốn tính tiền trả trước và trả góp nhà ở xã hội của nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"ul",
+[
+"<a href=\"/f0/tinh-tien-tra-gop-vay-mua-nha.html\">Tính tiền trả góp vay mua nhà</a>",
+"<a href=\"/f0/mua-nha-tren-giay-giu-cho-240-trieu-coc-toi-da-5.html\">Mua nhà trên giấy: cọc tối đa 5%</a>",
+"<a href=\"/f0/het-uu-dai-lai-suat-vay-mua-nha.html\">Hết ưu đãi lãi vay mua nhà</a>"
+]
+],
+[
+"p",
+"<small>Nguồn: CafeF 29/10/2026 (theo Sở Xây dựng TP Bắc Ninh); Nghị định 136/2026/NĐ-CP (Thư viện pháp luật; Thương hiệu &amp; Công luận 9/4/2026); LuatVietnam 11/10/2025, 26/6/2026; Thư viện pháp luật 26/1/2026; Vietnam+ (TTXVN) 26/6/2026, 7/11/2026; VietNamNet 23/6/2026. Nhân vật và số trong ví dụ là giả định, em tự tính. Xem video: Nhà Ở Xã Hội Bắc Ninh 16,4 Triệu/m2, Trần 50 Triệu: Mua Nổi? (sắp lên kênh YouTube Chứng Khoán Huy Nguyễn ngày 28/12).</small>"
+]
+],
+"date": "2026-12-26",
+"tl": "<b>Tóm tắt:</b> Nhà ở xã hội Thống Nhất Smart City (Bắc Ninh) căn thường <b>16,44 triệu/m2</b>; trần thu nhập hai vợ chồng 50 triệu/tháng theo NĐ 136/2026. Căn 60 m2 vay 80%, lãi 5,4%: tháng đầu trả khoảng 19% thu nhập 32 triệu; cái khó là 197 triệu tiền tự có (em tự tính)."
+},
+{
+"slug": "doi-tien-1985-10-dong-cu-lay-1-dong-moi-tien-cat-nha",
+"kw": "đổi tiền 1985",
+"grp": 7,
+"title": "Đổi tiền 1985: 10 đồng cũ lấy 1 đồng mới, tiền cất nhà ra sao?",
+"desc": "Đổi tiền 1985: ngày 14/9/1985, 10 đồng cũ đổi 1 đồng mới, mỗi hộ đổi ngay tối đa 2.000 đồng; lạm phát 1986 là 774,5%. Tiền mặt cất nhà 2026 ra sao?",
+"faq": [
+[
+"Đổi tiền năm 1985 tỷ lệ bao nhiêu?",
+"Ngày 14/9/1985, 10 đồng cũ đổi 1 đồng mới, theo Quyết định 02-HĐBT/TĐ ngày 13/9/1985 (Tạp chí Công Thương 3/10/2023). Mỗi hộ gia đình đổi ngay tối đa 2.000 đồng mới; hộ độc thân 1.500, hộ kinh doanh môn bài bậc 1, 2 là 5.000."
+],
+[
+"Lạm phát năm 1986 ở Việt Nam là bao nhiêu?",
+"Khoảng 774,5% (Tạp chí Công Thương 3/10/2023), tức giá mới gấp khoảng 8,7 lần giá cũ: 100 đồng cuối năm chỉ mua được hàng đầu năm giá khoảng 11,4 đồng (em tự tính)."
+],
+[
+"Giữ tiền mặt ở nhà năm 2026 có bị mất giá không?",
+"Không mất tờ nào nhưng mất sức mua: CPI tháng 11/2026 tăng 2,94% so với tháng 12/2025 (Nhân Dân 3/12/2026, Cục Thống kê). 120 triệu cất từ cuối 12/2025 chỉ mua được như khoảng 116,6 triệu (em tự tính)."
+]
+],
+"rel": [
+"lai-suat-thuc-la-gi",
+"giu-tien-mat-bao-nhieu",
+"lam-phat-2008-gia-ca-tang-26-8-lai-tiet-kiem-19-ai-mat-tien",
+"khung-hoang-argentina-2001-phong-toa-tien-gui-so-tiet-kiem",
+"tien-dong-mat-gia-2026-ty-gia-25717-baht-mat-7-3-phan-tram",
+"lai-suat-tiet-kiem-thang-12-2026-gui-100-trieu"
+],
+"body": [
+[
+"p",
+"Minh (chuyện giả định), 27 tuổi, cất 120 triệu tiền cưới trong hộp ở nhà. Bà nội Minh là bà Lài, năm 1985 bán vải ở chợ Đồng Xuân, lấy ra một hộp bánh sắt gỉ, nắp ghi bút chì số <b>2.000</b>. Đọc xong, anh chị biết:"
+],
+[
+"ul",
+[
+"Đổi tiền 1985 diễn ra thế nào, con số 2.000 trên nắp hộp là gì.",
+"Sổ tiết kiệm năm ấy lợi hơn tiền mặt ở đâu, vướng ở đâu.",
+"Tiền mặt cất nhà năm 2026 mất sức mua bao nhiêu."
+]
+],
+[
+"h2",
+"Đổi tiền năm 1985 diễn ra thế nào?"
+],
+[
+"p",
+"Sáng thứ Bảy 14/9/1985, tiền cũ được thu đổi theo tỷ lệ <b>10 đồng cũ lấy 1 đồng mới</b>, theo Quyết định 02-HĐBT/TĐ ngày 13/9/1985 (Tạp chí Công Thương 3/10/2023). Việc này nằm trong cuộc tổng điều chỉnh giá - lương - tiền năm 1985, tức sắp xếp lại cùng lúc giá, lương và tiền."
+],
+[
+"p",
+"Đây là chuyện lịch sử, không phải tin về một đợt đổi tiền mới."
+],
+[
+"table",
+[
+[
+"Hộp bà Lài (giả định)",
+"Em tính"
+],
+[
+"Tiền hàng trong hộp",
+"35.000 đồng cũ"
+],
+[
+"Theo tỷ lệ 10 ăn 1",
+"3.500 đồng mới"
+]
+]
+],
+[
+"h2",
+"Đổi tiền 1985, mỗi hộ được đổi ngay bao nhiêu?"
+],
+[
+"p",
+"Mỗi hộ gia đình đổi ngay tối đa <b>2.000 đồng mới</b>; các loại hộ khác có mức riêng (Tạp chí Công Thương 3/10/2023). Môn bài là thuế người buôn bán nộp, chia theo bậc; sạp của bà nhỏ nên đổi theo mức hộ gia đình."
+],
+[
+"table",
+[
+[
+"Loại hộ",
+"Đổi ngay tối đa"
+],
+[
+"Mỗi hộ gia đình",
+"2.000 đồng mới"
+],
+[
+"Hộ độc thân, mỗi người<br>hộ tập thể",
+"1.500 đồng mới"
+],
+[
+"Hộ kinh doanh<br>môn bài bậc 1, 2",
+"5.000 đồng mới"
+]
+]
+],
+[
+"p",
+"Vậy hộp 3.500 đồng mới trên giấy chỉ có 2.000 đồng cầm về ngay, 1.500 đồng còn lại không cầm về ngay được (em tự tính). Đó là con số bút chì trên nắp hộp."
+],
+[
+"h2",
+"Sổ tiết kiệm năm 1985 đổi theo tỷ lệ nào?"
+],
+[
+"p",
+"Sổ gửi từ tháng 6/1981 đến hết 1984 được tính <b>6 đồng cũ ăn 1 đồng mới</b>, không phải 10 ăn 1 như tiền mặt, theo Thông tư 8-NH/TT ngày 28/10/1985 của Ngân hàng Nhà nước (Thư viện Pháp luật). Cái lợi của sổ năm ấy nằm ở tỷ lệ đổi này."
+],
+[
+"table",
+[
+[
+"6.000 đồng cũ (giả định)",
+"Đồng mới (em tính)"
+],
+[
+"Tiền mặt trong hộp, 10 ăn 1",
+"600"
+],
+[
+"Sổ gửi năm 1983, 6 ăn 1",
+"1.000"
+]
+]
+],
+[
+"p",
+"Cái giá đi kèm: theo hồi ức một chuyên gia trên báo Người Lao Động (Tuổi Trẻ đăng lại 29/4/2019), thời đó người gửi tiết kiệm chỉ được rút 20–30%, phải làm đơn. Tức sổ đổi được nhiều đồng mới hơn, nhưng không rút hết ra tiêu ngay được, và giá năm sau vẫn tăng gấp nhiều lần."
+],
+[
+"h2",
+"Lạm phát năm 1986 là bao nhiêu?"
+],
+[
+"p",
+"Khoảng <b>774,5%</b> (Tạp chí Công Thương 3/10/2023). Lạm phát là mức giá chung tăng lên, nên cùng số tiền mua được ít hàng hơn. Tăng 774,5% nghĩa là giá mới gấp khoảng 8,7 lần giá cũ (em tự tính)."
+],
+[
+"table",
+[
+[
+"Đọc con số 774,5%",
+"Em tính"
+],
+[
+"Giá cũ",
+"100%"
+],
+[
+"Giá mới: 100% + 774,5%",
+"874,5%, gấp ~8,7 lần"
+],
+[
+"100 đồng cuối năm mua<br>được hàng đầu năm giá",
+"khoảng 11,4 đồng"
+]
+]
+],
+[
+"p",
+"Bà Lài kể cuối năm 1986 mỗi phiên chợ thu nhiều tiền hơn hẳn, nhưng nhập hàng lại được ít vải hơn. Chuyên gia trên báo Người Lao Động cũng kể: tiền lẻ mệnh giá nhỏ đổi ra ít, giá bị làm tròn lên, quả ớt 1 đồng bán thành 2 đồng."
+],
+[
+"h2",
+"Tiền mặt cất nhà năm 2026 mất giá bao nhiêu?"
+],
+[
+"p",
+"Hộp 120 triệu cất từ cuối 12/2025 nay chỉ mua được lượng hàng như khoảng <b>116,6 triệu</b>, mất khoảng 3,4 triệu sức mua (em tự tính). Theo Cục Thống kê (Nhân Dân 3/12/2026), chỉ số giá tiêu dùng (CPI) tháng 11/2026 tăng 2,94% so với tháng 12/2025."
+],
+[
+"p",
+"CPI đo giá một giỏ hàng hóa, dịch vụ gia đình hay mua: bát phở, tiền điện, tiền nhà. Số 2,94% so giá tháng 11/2026 với tháng 12/2025; còn 4,44% là bình quân 11 tháng 2026 so với bình quân cùng kỳ 2025. Hai cách đo khác nhau, đừng cộng trừ hay ghép."
+],
+[
+"table",
+[
+[
+"Số",
+"Mức",
+"Nguồn"
+],
+[
+"CPI 11/2026<br>so 12/2025",
+"+2,94%",
+"Nhân Dân 3/12/2026"
+],
+[
+"CPI bình quân<br>11 tháng 2026",
+"+4,44%",
+"Nhân Dân 3/12/2026"
+],
+[
+"Lãi 12 tháng tại<br>quầy, 4 NH lớn",
+"5,4%/năm",
+"VietnamBiz<br>22/12/2026"
+]
+]
+],
+[
+"p",
+"Lãi tiết kiệm là tiền ngân hàng trả thêm vì mình gửi. Lưu ý: lãi 5,4% là của 12 tháng tới, CPI là của năm đã qua; giá năm 2027 chưa ai công bố, em không đoán. Cách đặt lãi cạnh giá cả, em viết kỹ ở bài <a href=\"/f0/lai-suat-thuc-la-gi.html\">lãi suất thực là gì</a>."
+],
+[
+"h2",
+"Tiền để dành trong hộp có những đường nào?"
+],
+[
+"p",
+"Có 3 đường, đường nào cũng có cái giá; em không chọn thay Minh. Số lãi là em tự tính trên 120 triệu, mức 5,4%/năm ngày 22/12/2026."
+],
+[
+"table",
+[
+[
+"Đường",
+"Được",
+"Cái giá"
+],
+[
+"Giữ tiền mặt<br>ở nhà",
+"cần là có ngay",
+"sức mua mòn dần,<br>lãi bằng 0"
+],
+[
+"Gửi có kỳ hạn",
+"lãi khoảng<br>6,48 triệu/năm",
+"rút trước hạn có thể<br>mất phần lớn lãi"
+],
+[
+"Chia hai phần",
+"có tiền tiêu,<br>phần kia có lãi",
+"phải tính đúng<br>ngày cần tiền"
+]
+]
+],
+[
+"h2",
+"Bẫy hay gặp khi nghe chuyện đổi tiền 1985"
+],
+[
+"ul",
+[
+"<b>Nhầm mệnh giá với sức mua khi so tiền xưa và nay:</b> 2.000 đồng năm 1985 và 2.000 đồng bây giờ chỉ giống con số, lượng hàng mua được khác hẳn.",
+"<b>Tin tin đồn \"sắp đổi tiền\":</b> năm 1985 có quyết định và thông tư đánh số rõ; tin không kèm văn bản chính thức thì chưa phải tin.",
+"<b>Thấy sổ đổi lợi hơn mà quên giới hạn rút:</b> 6 ăn 1 nhưng chỉ rút được 20–30%, theo hồi ức trên báo."
+]
+],
+[
+"h2",
+"Phép thử 5 phút: tiền mặt nhà mình bằng mấy tháng chi tiêu?"
+],
+[
+"ol",
+[
+"Đếm tiền mặt đang cất trong nhà.",
+"Cộng chi tiêu một tháng của cả nhà.",
+"Lấy số thứ nhất chia số thứ hai.",
+"A dưới 1 tháng, B từ 1 đến 3 tháng, C trên 3 tháng. Mốc em tự đặt, không phải lời khuyên chung."
+]
+],
+[
+"p",
+"Ví dụ nhà chi 15 triệu/tháng (giả định), hộp 120 triệu bằng 8 tháng, rơi vào nhóm C. Ba điều em theo dõi tiếp:"
+],
+[
+"ul",
+[
+"CPI hằng tháng, Cục Thống kê công bố đầu tháng sau.",
+"Lãi tiết kiệm đúng kỳ hạn nhà mình cần.",
+"Ngày mình thật sự cần dùng khoản tiền ấy."
+]
+],
+[
+"p",
+"Đọc thêm <a href=\"/f0/giu-tien-mat-bao-nhieu.html\">nhà mình nên giữ bao nhiêu tiền mặt</a> và <a href=\"/bao-cao-2026.html#tichsan\">mục tích sản</a>. Muốn tính sức mua tiền để dành của nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Tạp chí Công Thương 3/10/2023 (Quyết định 02-HĐBT/TĐ ngày 13/9/1985); Thông tư 8-NH/TT ngày 28/10/1985 của Ngân hàng Nhà nước (Thư viện Pháp luật); Người Lao Động (Tuổi Trẻ đăng lại 29/4/2019); Nhân Dân 3/12/2026 (Cục Thống kê, Bộ Tài chính); VietnamBiz 22/12/2026. Nhân vật và số trong ví dụ là giả định, em tự tính. Xem video: Đổi Tiền 1985: 10 Đồng Cũ Lấy 1 Đồng Mới, Tiền Cất Nhà Sao? (sắp lên kênh YouTube Chứng Khoán Huy Nguyễn ngày 29/12).</small>"
+]
+],
+"date": "2026-12-26",
+"tl": "<b>Tóm tắt:</b> Ngày 14/9/1985, cả nước thu đổi tiền: <b>10 đồng cũ = 1 đồng mới</b>, mỗi hộ gia đình đổi ngay tối đa 2.000 đồng mới. Năm 1986 giá cả tăng 774,5% (Tạp chí Công Thương). Tiền cất hộp năm 2026 không mất tờ nào, nhưng mua được ít đi."
+},
+{
+"slug": "nhap-khau-tu-trung-quoc-11-thang-2026-240-ty-usd",
+"kw": "nhập khẩu từ Trung Quốc 2026",
+"grp": 8,
+"title": "Nhập khẩu từ Trung Quốc 2026: 240,05 tỷ USD, Việt Nam mua gì?",
+"desc": "Nhập khẩu từ Trung Quốc 11 tháng 2026: 240,05 tỷ USD, xuất 90,5 tỷ (Hải quan). Điện tử 94,05 tỷ, máy móc 43,23 tỷ; cả nước chỉ nhập siêu 7,81 tỷ.",
+"faq": [
+[
+"Việt Nam nhập gì từ Trung Quốc nhiều nhất?",
+"11 tháng 2026, máy tính, điện tử và linh kiện 94,05 tỷ USD, máy móc thiết bị 43,23 tỷ, cộng lại khoảng 57,2% hàng nhập từ Trung Quốc, em tự tính (Cục Hải quan, Báo Văn hoá 21/12/2026)."
+],
+[
+"Việt Nam nhập siêu từ Trung Quốc bao nhiêu năm 2026?",
+"11 tháng 2026, nhập siêu với Trung Quốc 149,53 tỷ USD (Cục Thống kê, Thời báo Tài chính Việt Nam 3/12/2026). Cả nước tính chung mọi thị trường chỉ nhập siêu 7,81 tỷ."
+],
+[
+"Cán cân thương mại 2026 của Việt Nam thế nào?",
+"11 tháng 2026 xuất khẩu 564,68 tỷ USD, nhập khẩu 572,49 tỷ, nhập siêu 7,81 tỷ (Cục Thống kê, Báo Đấu thầu 3/12/2026). Năm 2019 cả nước còn xuất siêu 11,12 tỷ."
+]
+],
+"rel": [
+"nhap-khau-tu-trung-quoc-2026",
+"nhap-sieu-2026-xuat-nhap-khau-11-thang-shark-phu",
+"thang-du-thuong-mai-viet-nam-my",
+"xuat-khau-dien-tu-fdi-gia-tri-o-lai-viet-nam",
+"xuat-khau-det-may-2026-luong-cong-nhan",
+"xuat-khau-dien-tu-2026-bong-bong-ai"
+],
+"body": [
+[
+"p",
+"Tối thứ Ba, chị Diệp (chuyện giả định), 35 tuổi, bán quần áo online ở Hà Đông, đọc tin: nước ta mua của Trung Quốc <b>240 tỷ USD</b> hàng trong 11 tháng, bán sang chỉ 90,5 tỷ. Chị lo: tiền cứ chảy sang bên đó, nước mình có nghèo đi không, và shop nhỏ của chị bán sao lại hàng rẻ?"
+],
+[
+"ul",
+[
+"Khoa, em trai chị, kỹ thuật viên nhà máy linh kiện ở Bắc Giang cũ (nay thuộc thành phố Bắc Ninh), cười: chị nhìn chợ, em nhìn cổng nhà máy.",
+"Hai chị em chưa rõ số hàng ấy là đồ bày bán, hay thứ đi vào nhà máy."
+]
+],
+[
+"p",
+"Đọc xong, anh chị biết: Việt Nam nhập gì từ Trung Quốc; vì sao riêng Trung Quốc nhập siêu gần 150 tỷ mà cả nước chỉ gần 8 tỷ; và nhà mình đứng ở khúc nào của dòng hàng."
+],
+[
+"h2",
+"Nhập khẩu từ Trung Quốc 2026 bao nhiêu?"
+],
+[
+"p",
+"11 tháng 2026: <b>240,05 tỷ USD</b>, tăng 43,1% (Cục Hải quan, Báo Văn hoá 21/12/2026). Trung Quốc là thị trường nước ta nhập nhiều nhất; tổng nhập khẩu cả nước 572,49 tỷ, nên cứ 10 đồng nhập thì hơn 4 đồng mua từ Trung Quốc (em tính 41,9%)."
+],
+[
+"table",
+[
+[
+"11 tháng 2026",
+"Tỷ USD",
+"Nguồn"
+],
+[
+"Nhập từ<br>Trung Quốc",
+"240,05",
+"Hải quan, Báo<br>Văn hoá 21/12"
+],
+[
+"Xuất sang<br>Trung Quốc",
+"90,5",
+"Hải quan, Báo<br>Văn hoá 21/12"
+],
+[
+"Nhập siêu với<br>Trung Quốc",
+"149,53",
+"Cục Thống kê,<br>TBTCVN 3/12"
+],
+[
+"Em trừ<br>240,05 − 90,5",
+"149,55",
+"em tự tính"
+]
+]
+],
+[
+"p",
+"Em trừ tay ra 149,55, lệch 0,02 vì 90,5 đã làm tròn; bài dùng số công bố 149,53. Chia đều 334 ngày (1/1–30/11), mỗi ngày khoảng 720 triệu USD hàng, em tự tính."
+],
+[
+"h2",
+"Việt Nam nhập gì từ Trung Quốc?"
+],
+[
+"p",
+"Chủ yếu là đồ cho nhà máy: máy tính, điện tử, linh kiện <b>94,05 tỷ USD</b> và máy móc, thiết bị 43,23 tỷ, cộng lại khoảng 57,2% hàng mua từ Trung Quốc, em tự tính (Hải quan, Báo Văn hoá 21/12/2026)."
+],
+[
+"table",
+[
+[
+"Nhóm hàng nhập từ<br>Trung Quốc, 11 tháng",
+"Tỷ USD"
+],
+[
+"Máy tính, điện tử,<br>linh kiện",
+"94,05"
+],
+[
+"Máy móc, thiết bị",
+"43,23"
+],
+[
+"Vải các loại",
+"hơn 10"
+]
+]
+],
+[
+"p",
+"Đó là thứ vào dây chuyền, không bày ở sạp: ở cổng nhà máy của Khoa, thùng vào là linh kiện, thùng ra là thành phẩm. Cuộn vải ở xưởng may chị Diệp đặt hàng cũng là vải nhập, thành chiếc váy chị bán. Xem <a href=\"/f0/nhap-khau-tu-trung-quoc-2026.html\">số 10 tháng: nhập 212 tỷ USD hàng Trung Quốc</a>."
+],
+[
+"h2",
+"Bao nhiêu hàng nhập là hàng tiêu dùng?"
+],
+[
+"p",
+"Chưa tới 6%: tính chung mọi thị trường, hàng tiêu dùng chỉ <b>5,9%</b> nhập khẩu cả nước 11 tháng; 94,1% là tư liệu sản xuất, tức máy móc, nguyên liệu để làm ra hàng khác (Báo Đấu thầu, Báo Đầu tư 3/12/2026). Báo không tách riêng hàng Trung Quốc."
+],
+[
+"p",
+"Ai đứng tên mua? Doanh nghiệp có vốn nước ngoài, gọi là FDI, nhập 426,12 tỷ USD, khoảng 74% nhập khẩu cả nước, em tự tính. Theo Hải quan (Báo Đầu tư 10/7/2026), khối này tăng nhập nguyên liệu để đáp ứng đơn từ Mỹ, châu Âu và Đông Bắc Á."
+],
+[
+"h2",
+"Nhập siêu Trung Quốc 150 tỷ, sao cả nước chỉ nhập siêu 7,81 tỷ?"
+],
+[
+"p",
+"Vì phần mua dư từ Trung Quốc được bù bằng phần bán dư sang nơi khác, lớn nhất là Mỹ, nơi nước ta xuất siêu (bán nhiều hơn mua). 11 tháng 2026, Mỹ là nơi nước ta xuất nhiều nhất, <b>179,03 tỷ USD</b>, xuất siêu sang Mỹ 157,67 tỷ (Cục Thống kê, Thời báo Tài chính Việt Nam 3/12/2026)."
+],
+[
+"table",
+[
+[
+"Cán cân 11 tháng 2026",
+"Tỷ USD"
+],
+[
+"Riêng với Trung Quốc",
+"nhập siêu 149,53"
+],
+[
+"Riêng với Mỹ",
+"xuất siêu 157,67"
+],
+[
+"Cả nước, mọi thị trường",
+"nhập siêu 7,81"
+]
+]
+],
+[
+"p",
+"Xuất khẩu cả nước 564,68 tỷ, nhập 572,49 tỷ, em trừ ra đúng 7,81 tỷ (Cục Thống kê, Báo Đấu thầu 3/12/2026). Báo cáo không tách linh kiện Trung Quốc trong hàng đi Mỹ, nên em không nói số đó. Xem <a href=\"/f0/nhap-sieu-2026-xuat-nhap-khau-11-thang-shark-phu.html\">nhập siêu 2026: 11 tháng 7,81 tỷ USD</a>."
+],
+[
+"h2",
+"Năm 2019 cũng nhập nhiều từ Trung Quốc, khác gì?"
+],
+[
+"p",
+"Khác lớn nhất: năm 2019 cả nước <b>xuất siêu 11,12 tỷ USD</b> (Hải quan, số chốt, Vietstock 14/1/2020), còn 11 tháng 2026 nhập siêu 7,81 tỷ. Các số 2019 khác theo Tổng cục Thống kê (The Leader 28/12/2019; VnEconomy 27/12/2019, số ước). Quá khứ không bảo đảm tương lai."
+],
+[
+"table",
+[
+[
+"",
+"Năm 2019",
+"11 tháng 2026"
+],
+[
+"Nhập từ<br>Trung Quốc",
+"tăng 15%,<br>lớn nhất",
+"tăng 43,1%,<br>lớn nhất"
+],
+[
+"Cán cân cả nước",
+"xuất siêu 11,12",
+"nhập siêu 7,81"
+],
+[
+"Xuất khẩu<br>DN trong nước",
+"tăng 17,7%<br>(số ước)",
+"tăng 9%"
+]
+]
+],
+[
+"h2",
+"Nhập nhiều từ Trung Quốc, nước mình có nghèo đi không?"
+],
+[
+"p",
+"Không đơn giản là tiền chảy đi: em hiểu phần lớn là mua đầu vào rồi thành hàng bán sang Mỹ, châu Âu, Đông Bắc Á. Mặt tốt là nguyên liệu sẵn và việc làm ở các nhà máy như chỗ Khoa (chuyện giả định); bằng chứng bằng số là khối FDI nhập khoảng 74% hàng để làm hàng xuất."
+],
+[
+"p",
+"Mặt cần theo dõi: phần giá trị giữ lại trong nước còn hạn chế (Việt Báo 5/12/2026, theo Thương hiệu & Công luận), và doanh nghiệp trong nước năm nay chỉ tăng xuất khẩu 9%. Xem <a href=\"/f0/xuat-khau-dien-tu-fdi-gia-tri-o-lai-viet-nam.html\">phần Việt Nam ở đâu trong 240 tỷ USD điện tử</a>."
+],
+[
+"h2",
+"Shop quần áo nhỏ như chị Diệp có mấy đường?"
+],
+[
+"p",
+"Có ba đường, em không chọn thay; hàng tiêu dùng nhập chỉ 5,9% tổng số nhưng là phần cạnh tranh thẳng với shop quần áo online như chị:"
+],
+[
+"table",
+[
+[
+"Đường",
+"Được",
+"Cái giá"
+],
+[
+"Đua giá với<br>hàng nhập sẵn",
+"Bán nhanh,<br>quay vòng vốn",
+"Lời mỏng,<br>khó trụ lâu"
+],
+[
+"Mẫu riêng, đặt<br>xưởng trong nước",
+"Khách nhớ shop,<br>khó bị so giá",
+"Vốn đọng lâu,<br>phải đặt sớm"
+],
+[
+"Kết hợp: phổ thông<br>+ mẫu riêng dịp Tết",
+"Có hàng bán đều,<br>có hàng giữ khách",
+"Quản lý hai<br>nguồn hàng"
+]
+]
+],
+[
+"h2",
+"Bẫy hay gặp khi đọc tin nhập siêu Trung Quốc"
+],
+[
+"ul",
+[
+"<b>Lẫn riêng và chung:</b> nhập siêu 149,53 tỷ là riêng với Trung Quốc; cả nước 11 tháng nhập siêu 7,81 tỷ.",
+"<b>Nghĩ 240 tỷ đổ hết ra chợ:</b> cả nước, hàng tiêu dùng chỉ 5,9% nhập khẩu.",
+"<b>Coi nhập siêu là mất tiền:</b> phần lớn là đầu vào; khối FDI nhập khoảng 74% để làm hàng xuất đi Mỹ, châu Âu, Đông Bắc Á."
+]
+],
+[
+"h2",
+"Phép thử 5 phút: thu nhập nhà mình đi qua khúc nào?"
+],
+[
+"ol",
+[
+"Viết ra các nguồn thu nhập trong nhà, xếp vào nhóm A, B hoặc C dưới đây.",
+"A – có người làm ở nhà máy, khu công nghiệp làm hàng xuất khẩu: xem số xuất khẩu sang Mỹ (11 tháng 179,03 tỷ USD) khi có số cả năm.",
+"B – có người buôn bán hàng nhập hoặc hàng may từ vải nhập: xem tỷ trọng hàng tiêu dùng trong nhập khẩu (đang 5,9%).",
+"C – nhà mình chỉ là người mua cuối: xem xuất khẩu của doanh nghiệp trong nước (đang tăng 9%), phần giữ lại cho mình.",
+"Ghi số 11 tháng 2026 ở trên làm điểm so, đầu tháng 1/2027 đối chiếu số cả năm."
+]
+],
+[
+"p",
+"Muốn soi thu nhập nhà mình gắn với dòng hàng này ra sao, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: Báo Văn hoá 21/12/2026 (sơ bộ Cục Hải quan); Thời báo Tài chính Việt Nam 3/12/2026, Báo Đấu thầu 3/12/2026, Báo Đầu tư 3/12/2026 (Cục Thống kê); Báo Đầu tư 10/7/2026 (Hải quan); Việt Báo 5/12/2026; The Leader 28/12/2019; Vietstock 14/1/2020; VnEconomy 27/12/2019. Nhân vật và số trong ví dụ là giả định, em tự tính. Xem video: “Nhập Khẩu Từ Trung Quốc 240 Tỷ USD, Xuất 90,5 Tỷ: Mua Gì?” (sắp lên kênh YouTube Chứng Khoán Huy Nguyễn ngày 29/12).</small>"
+]
+],
+"date": "2026-12-26",
+"tl": "<b>Tóm tắt:</b> 11 tháng 2026, Việt Nam nhập khẩu từ Trung Quốc <b>240,05 tỷ USD</b>, xuất sang 90,5 tỷ (sơ bộ Cục Hải quan). Hơn một nửa là điện tử, linh kiện, máy móc cho nhà máy. Cán cân thương mại cả nước (chênh lệch bán ra và mua vào) chỉ nhập siêu, tức mua nhiều hơn bán, 7,81 tỷ."
+},
+{
+"slug": "muc-luong-toi-thieu-2027-nghi-dinh-399-ai-duoc-tang",
+"kw": "mức lương tối thiểu 2027",
+"grp": 9,
+"title": "Mức lương tối thiểu 2027: vùng I 5,70 triệu, ai chắc được tăng?",
+"desc": "Mức lương tối thiểu 2027 theo NĐ 399/2026: vùng I 5,70, vùng II 5,08 triệu. Lương trên sàn chưa chắc tăng; trừ 10,5% bảo hiểm còn về tay bao nhiêu?",
+"faq": [
+[
+"Lương tối thiểu vùng 2027 mỗi vùng bao nhiêu?",
+"Từ 1/1/2027 theo Nghị định 399/2026/NĐ-CP: vùng I 5,70 triệu, vùng II 5,08 triệu, vùng III 4,45 triệu, vùng IV 4,04 triệu đồng/tháng, tăng 310–390 nghìn, bình quân 7,8% (VietnamPlus, Nhân Dân 3/11/2026)."
+],
+[
+"Lương hợp đồng đã cao hơn mức tối thiểu mới có được tăng không?",
+"Không bắt buộc. Nghị định coi lương tối thiểu là mức thấp nhất làm cơ sở thỏa thuận trả lương, thỏa thuận có lợi hơn tiếp tục giữ; tăng hay không do công ty, quy chế lương và thỏa ước lao động tập thể."
+],
+[
+"Lương tối thiểu tăng 350 nghìn thì về tay thêm bao nhiêu?",
+"Khoảng 313.250 đồng nếu lương hợp đồng đúng bằng sàn vùng II cũ: người lao động đóng 10,5% bảo hiểm trên phần tăng, tức trừ thêm 36.750 đồng (em tính, chưa tính tăng ca)."
+]
+],
+"rel": [
+"luong-toi-thieu-vung-2027",
+"luong-thuc-te-la-gi",
+"thu-nhap-binh-quan-bac-ninh-vi-sao-thua-ninh-binh",
+"xuat-khau-det-may-2026-luong-cong-nhan",
+"tro-cap-that-nghiep-2026-cach-tinh-60-luong-dong-bao-hiem",
+"luong-toi-thieu-vung-2026-5-31-trieu-so-campuchia-210-do"
+],
+"body": [
+[
+"p",
+"Tối thứ Sáu, chị Thơm (chuyện giả định), 32 tuổi, công nhân may ở Bắc Ninh, đọc thông báo lương sàn vùng II tăng 350 nghìn. Chồng chị, anh Lực, công nhân điện tử, nhẩm ngay: hai vợ chồng, cả nhà thêm <b>700 nghìn</b> mỗi tháng. Soát hai tờ phiếu lương, con số chỉ còn chưa tới một nửa."
+],
+[
+"table",
+[
+[
+"Phép nhẩm và phiếu lương",
+"Tháng 1/2027 (em tính)"
+],
+[
+"Anh Lực nhẩm: 2 × 350 nghìn",
+"+700.000 đ"
+],
+[
+"Phiếu chị Thơm: 350 nghìn<br>trừ 10,5% bảo hiểm",
+"+313.250 đ"
+],
+[
+"Phiếu anh Lực, nếu công ty<br>giữ nguyên lương",
+"+0 đ"
+]
+]
+],
+[
+"p",
+"Đọc xong, anh chị biết lương tối thiểu vùng 2027 mỗi vùng bao nhiêu, ai chắc chắn được kéo lên, và sau bảo hiểm, tiền trọ, giá ăn uống thì phần tăng còn lại bao nhiêu."
+],
+[
+"h2",
+"Lương tối thiểu vùng 2027 mỗi vùng bao nhiêu?"
+],
+[
+"p",
+"Vùng I 5,70 triệu, vùng II 5,08 triệu, vùng III 4,45 triệu, vùng IV 4,04 triệu đồng/tháng, áp dụng từ 1/1/2027. Nghị định 399/2026/NĐ-CP ký 2/11/2026, thay Nghị định 293/2025, tăng 310–390 nghìn, bình quân <b>7,8%</b> (VietnamPlus, Nhân Dân 3/11/2026)."
+],
+[
+"table",
+[
+[
+"Vùng",
+"2026 → 2027",
+"Tăng (em tính)"
+],
+[
+"I",
+"5,31 → 5,70 triệu",
+"+390 nghìn (7,3%)"
+],
+[
+"II",
+"4,73 → 5,08 triệu",
+"+350 nghìn (7,4%)"
+],
+[
+"III",
+"4,14 → 4,45 triệu",
+"+310 nghìn (7,5%)"
+],
+[
+"IV",
+"3,70 → 4,04 triệu",
+"+340 nghìn (9,2%)"
+]
+]
+],
+[
+"p",
+"Lương tối thiểu vùng là mức lương thấp nhất doanh nghiệp được trả cho người làm theo hợp đồng lao động, chia bốn vùng theo nơi làm việc. Con số bình quân 7,8% là của nguồn, không phải trung bình cộng bốn vùng."
+],
+[
+"p",
+"Nay vùng lương xếp theo từng xã, phường, không còn cấp huyện. Phường Việt Yên và phường Nếnh, nơi hai vợ chồng làm, đều thuộc vùng II; Bắc Ninh không có vùng I (Luật sư Việt Nam 4/11/2026)."
+],
+[
+"h2",
+"Lương hợp đồng đã cao hơn sàn có được tăng không?"
+],
+[
+"p",
+"Không bắt buộc. Theo Nghị định, lương tối thiểu là mức thấp nhất làm cơ sở để thỏa thuận trả lương, thỏa thuận có lợi hơn cho người lao động thì tiếp tục giữ; tăng hay không là do công ty (VietnamPlus 3/11/2026)."
+],
+[
+"table",
+[
+[
+"Lương hợp đồng<br>vùng II hiện nay",
+"Từ 1/1/2027"
+],
+[
+"Dưới 5.080.000 đ",
+"Nâng ít nhất bằng sàn mới"
+],
+[
+"Ví dụ 4.900.000 đ",
+"Chỉ thêm 180.000 đ (em tính)"
+],
+[
+"4.730.000 đ (chị Thơm)",
+"Thêm 350.000 đ"
+],
+[
+"5.600.000 đ (anh Lực)",
+"Do công ty, thỏa ước"
+]
+]
+],
+[
+"p",
+"Anh Lực làm chuyền điện tử sáu năm, lương hợp đồng 5,6 triệu đã cao hơn sàn mới. Anh cần xem quy chế lương, tức bảng công ty quy định bậc nào lương bao nhiêu, và thỏa ước lao động tập thể, tức bản thỏa thuận giữa công ty với công đoàn (tổ chức đại diện người lao động)."
+],
+[
+"p",
+"Chuyện này không mới. Lần tăng từ 1/1/2020 (Nghị định 90/2019), vùng II từ 3,71 lên 3,92 triệu, và Nhà đầu tư (15/12/2019) đã viết: không phải mọi người lao động đều được tăng lương khi lương tối thiểu vùng tăng."
+],
+[
+"h2",
+"Trừ 10,5% bảo hiểm, lương sàn tăng 350 nghìn về tay bao nhiêu?"
+],
+[
+"p",
+"Khoảng <b>313.250 đồng</b> (em tính). Người lao động đóng tổng 10,5% trên lương đóng bảo hiểm, gồm mức lương, phụ cấp lương, khoản bổ sung, không gồm tiền tăng ca (LuatVietnam 23/7/2026; VnEconomy 27/6/2025):"
+],
+[
+"ul",
+[
+"Bảo hiểm xã hội (BHXH, để có lương hưu, ốm đau, thai sản): 8%.",
+"Bảo hiểm y tế (BHYT, khám chữa bệnh): 1,5%.",
+"Bảo hiểm thất nghiệp (BHTN, trợ cấp khi mất việc): 1%."
+]
+],
+[
+"table",
+[
+[
+"Phiếu chị Thơm<br>(giả định)",
+"Tháng 11/2026",
+"Tháng 1/2027<br>(em tính)"
+],
+[
+"Lương hợp đồng",
+"4.730.000",
+"5.080.000"
+],
+[
+"Trừ bảo hiểm 10,5%",
+"−496.650",
+"−533.400"
+],
+[
+"Còn lại",
+"4.233.350",
+"4.546.600"
+]
+]
+],
+[
+"p",
+"Chênh lệch dòng cuối là 313.250 đồng. Ví dụ giữ nguyên tiền tăng ca, chuyên cần 2,5 triệu để dễ so; thực tế tăng ca tính theo lương giờ nên có thể nhích theo lương mới. Phần trừ thêm 36.750 đồng không mất đi: nó vào quỹ hưu trí, BHYT và BHTN của chính chị."
+],
+[
+"h2",
+"Tiền trọ tăng vì lương công nhân tăng có đúng không?"
+],
+[
+"p",
+"Nghị định lương không nói gì về giá trọ, lý do ấy là của chủ trọ. Phòng chị Thơm từ 1,5 lên 1,6 triệu, tăng khoảng 6,7% (em tính), trong khi chỉ số giá nhà ở thuê bình quân 9 tháng 2026 tăng 4,91% (Cục Thống kê 3/10/2026)."
+],
+[
+"table",
+[
+[
+"Mỗi tháng (em tính)",
+"Tháng 1/2027",
+"Sau 12 tháng<br>(giả định)"
+],
+[
+"Hai phiếu về tay thêm",
+"+313.250 đ",
+"+313.250 đ"
+],
+[
+"Tiền phòng tăng",
+"−100.000 đ",
+"−100.000 đ"
+],
+[
+"Ăn uống đắt thêm<br>(4 triệu × 4,35%)",
+"0 đ",
+"−174.000 đ"
+],
+[
+"Còn dư mỗi tháng",
+"+213.250 đ",
+"≈ +39.000 đ"
+]
+]
+],
+[
+"p",
+"Bình quân 11 tháng 2026, giá tiêu dùng tăng 4,44%, nhóm hàng ăn và dịch vụ ăn uống tăng 4,35% (Cục Thống kê, 3/12/2026). Cột sau 12 tháng giả định tiền ăn giữ nhịp tăng ấy, là giả định để so, không phải dự báo."
+],
+[
+"h2",
+"Nhà chị Thơm có những đường nào?"
+],
+[
+"p",
+"Có ba đường, em không chọn thay nhà chị Thơm. Mỗi đường đều có được, có mất:"
+],
+[
+"table",
+[
+[
+"Đường",
+"Được",
+"Cái giá"
+],
+[
+"Hỏi phòng nhân sự,<br>công đoàn",
+"Biết bậc trên sàn<br>có được nâng không",
+"Mất công hỏi,<br>có thể vẫn giữ nguyên"
+],
+[
+"Nói chuyện<br>với chủ trọ",
+"Đưa chỉ số giá thuê,<br>xin tăng ít hơn",
+"Chủ trọ có thể<br>không đồng ý"
+],
+[
+"Tách phần dư<br>ngày nhận lương",
+"Giữ được phần tăng<br>trước khi tiêu",
+"Chi tiêu khác<br>phải co lại"
+]
+]
+],
+[
+"p",
+"Muốn xem cách tính phần dư cho người ở ghép, có cả tiền điện phòng trọ, anh chị đọc bài <a href=\"/f0/luong-toi-thieu-vung-2027.html\">lương tối thiểu vùng 2027: công nhân dư bao nhiêu</a>. Lương trên phiếu khác sức mua thật thế nào, xem <a href=\"/f0/luong-thuc-te-la-gi.html\">lương thực tế là gì</a>."
+],
+[
+"h2",
+"Bẫy hay gặp khi đọc tin tăng lương tối thiểu"
+],
+[
+"ul",
+[
+"Tra vùng theo tên huyện cũ hoặc nơi mình ở trọ: vùng lương nay tính theo xã, phường nơi xưởng đặt.",
+"Quên dòng trừ 10,5%: sàn tăng 350 nghìn, về tay khoảng 313 nghìn.",
+"Tin mọi khoản tăng đi kèm đều do nghị định: giá trọ là chuyện của chủ trọ, nghị định lương không nói gì."
+]
+],
+[
+"h2",
+"Phép thử 5 phút cho phiếu lương nhà mình"
+],
+[
+"ol",
+[
+"Lấy phiếu lương gần nhất, tìm dòng mức lương theo hợp đồng, không phải dòng thực nhận.",
+"Tra vùng theo xã, phường nơi xưởng đặt, ghi sàn mới của vùng đó.",
+"Xếp nhóm: A thấp hơn sàn mới, chắc được nâng ít nhất bằng sàn; B bằng hoặc cao hơn, tăng hay không do công ty; C không có hợp đồng lao động, nghị định này khó bảo vệ anh chị.",
+"Cầm phiếu tháng 1/2027, soát dòng trừ bảo hiểm có khớp 10,5% lương hợp đồng mới."
+]
+],
+[
+"p",
+"Mốc A/B/C là mốc em tự đặt để soi, không phải lời khuyên chung. Nghị định cũng cấm doanh nghiệp cắt chế độ tăng ca, làm đêm để bù phần lương sàn tăng."
+],
+[
+"p",
+"Muốn tính phiếu lương tháng Một và phần dư thật của nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: VietnamPlus 3/11/2026; Nhân Dân 3/11/2026 (Nghị định 399/2026/NĐ-CP); Luật sư Việt Nam 4/11/2026; LuatVietnam 23/7/2026; VnEconomy 27/6/2025 (Nghị định 158/2025/NĐ-CP); Thị trường Tài chính Tiền tệ, Đại biểu Nhân dân 3/12/2026 và Cục Thống kê 3/10/2026; Thị trường Tài chính Tiền tệ 20/11/2019; Nhà đầu tư 15/12/2019. Nhân vật và số trong ví dụ là giả định, em tự tính. Xem video: Lương Tối Thiểu Vùng 2027 4,73 Lên 5,08 Triệu: Ai Được Tăng? (sắp lên kênh YouTube Chứng Khoán Huy Nguyễn ngày 29/12).</small>"
+]
+],
+"date": "2026-12-26",
+"tl": "<b>Tóm tắt:</b> Từ 1/1/2027, theo Nghị định 399/2026/NĐ-CP, lương tối thiểu vùng II lên 5,08 triệu, vùng I 5,70 triệu. Nhưng chỉ ai có lương hợp đồng dưới sàn mới chắc được kéo lên; người đúng sàn cũ, trừ 10,5% bảo hiểm, về tay thêm khoảng <b>313 nghìn</b>."
+},
+{
+"slug": "viet-nam-vuot-thai-lan-gdp-ppp-2026",
+"kw": "Việt Nam vượt Thái Lan GDP PPP 2026",
+"grp": 8,
+"title": "Việt Nam vượt Thái Lan GDP PPP 2026: tổng hơn, đầu người mới 72%",
+"desc": "Việt Nam vượt Thái Lan về GDP theo sức mua 2026: 2.059 tỷ so với 1.984 tỷ đô la quốc tế (IMF ước). GDP/người: 19.974 so với 27.724, khoảng 72%.",
+"faq": [
+[
+"Việt Nam đã vượt Thái Lan về GDP chưa?",
+"Theo sức mua (PPP) thì có: IMF (10/2026) ước năm 2026 Việt Nam 2.059 tỷ, Thái Lan 1.984 tỷ đô la quốc tế. Theo tỷ giá thị trường thì chưa: năm 2026 Thái Lan khoảng 599 tỷ USD, Việt Nam 542 tỷ; IMF dự báo Việt Nam vượt vào năm 2028."
+],
+[
+"Sức mua tương đương (PPP) là gì?",
+"Là cách quy GDP các nước về cùng một mặt bằng giá để so. Đơn vị là đô la quốc tế: một đồng đô tưởng tượng mua được cùng một rổ hàng ở mọi nước, không phải USD đổi theo tỷ giá."
+],
+[
+"Thu nhập bình quân người Việt Nam so với Thái Lan thế nào?",
+"GDP bình quân đầu người (giá trị làm ra chia đầu người) không phải thu nhập: năm 2026 theo sức mua Việt Nam 19.974, Thái Lan 27.724 đô la quốc tế (IMF ước). Số gần với túi tiền hơn là lương bình quân tháng người làm công năm 2024: Việt Nam 355 USD, Thái Lan 468 USD, bằng khoảng 76% (ILOSTAT)."
+]
+],
+"rel": [
+"viet-nam-vuot-thai-lan-gdp",
+"bay-thu-nhap-trung-binh-la-gi",
+"luong-thuc-te-la-gi",
+"tien-dong-mat-gia-2026-ty-gia-25717-baht-mat-7-3-phan-tram",
+"gdp-2026-viet-nam-du-bao-9-phan-tram",
+"gia-xe-may-2026-vario-160-bang-may-thang-luong"
+],
+"body": [
+[
+"p",
+"Tối thứ Tư 23/12, anh Tuấn (chuyện giả định), 38 tuổi, thợ điện ở Đông Anh, Hà Nội, đọc tin Việt Nam vượt Thái Lan về kinh tế tính theo sức mua. Cùng lúc, anh Chai, cai thợ cũ ở Bangkok nơi anh từng làm <b>3 năm</b> (ba cái Tết không về), nhắn: tháng Ba sang làm lại không?"
+],
+[
+"ul",
+[
+"Chị Hằng, vợ anh, hỏi: vượt Thái Lan rồi, anh còn sang đó làm gì?",
+"Trong ví anh vẫn kẹp tờ phiếu lương tháng cuối ở Bangkok, cuối năm 2019, ghi bằng baht."
+]
+],
+[
+"p",
+"Đọc xong, anh chị biết: Việt Nam vượt Thái Lan theo thước nào, “đô la quốc tế” là gì; chia từng người thì đã bằng chưa; và lương người làm công hai nước chênh bao nhiêu."
+],
+[
+"h2",
+"Việt Nam vượt Thái Lan về GDP theo cách tính nào?"
+],
+[
+"p",
+"Theo GDP tính bằng sức mua tương đương (PPP): IMF ước năm 2026 Việt Nam <b>2.059 tỷ</b>, Thái Lan <b>1.984 tỷ</b> đô la quốc tế (IMF World Economic Outlook 10/2026, The Nation 23/12/2026). GDP là tổng giá trị hàng hoá, dịch vụ cả nước làm ra trong một năm."
+],
+[
+"p",
+"PPP quy mọi nước về cùng mặt bằng giá. Đô la quốc tế là đồng đô “tưởng tượng” mua được cùng một rổ hàng ở mọi nước, không phải USD theo tỷ giá. Số 2026 là số ước, năm chưa chốt."
+],
+[
+"table",
+[
+[
+"Năm 2026<br>(IMF ước, 10/2026)",
+"Việt Nam",
+"Thái Lan"
+],
+[
+"GDP theo sức mua<br>(tỷ đô la quốc tế)",
+"2.059",
+"1.984"
+],
+[
+"GDP danh nghĩa<br>(tỷ USD)",
+"542",
+"599"
+],
+[
+"GDP/người theo sức<br>mua (đô la quốc tế)",
+"19.974",
+"27.724"
+],
+[
+"GDP/người danh<br>nghĩa (USD)",
+"5.259",
+"8.372"
+],
+[
+"Dân số (triệu người)",
+"103,08",
+"71,56"
+]
+]
+],
+[
+"h2",
+"Vì sao đổi theo tỷ giá thì Thái Lan vẫn lớn hơn?"
+],
+[
+"p",
+"Vì giá ở Việt Nam rẻ hơn nên quy theo sức mua, quy mô Việt Nam được tính to lên. Đổi theo tỷ giá thị trường (GDP danh nghĩa), năm 2026 Thái Lan khoảng <b>599 tỷ USD</b>, Việt Nam 542 tỷ; IMF dự báo Việt Nam vượt cả theo tỷ giá vào năm 2028 (The Nation 23/12/2026)."
+],
+[
+"p",
+"Nói dễ hiểu: thước sức mua tính một khoản tiền mua được bao nhiêu hàng ngay trong nước, chứ không tính nó đổi được bao nhiêu đô. Tiêu ở nhà thì thước này sát đời sống hơn; còn sang Bangkok làm hay mua hàng nhập, tiền Việt vẫn đổi theo tỷ giá."
+],
+[
+"h2",
+"Việt Nam vượt Thái Lan từ năm 2025 hay 2026?"
+],
+[
+"p",
+"Tuỳ bản số của IMF: bảng 10/2026 ghi năm 2026 mới vượt, còn tháng 4/2026 Cục Thống kê dẫn số IMF nói năm 2025 Việt Nam đã nhỉnh hơn khoảng 4 tỷ (Tuổi Trẻ News 28/4/2026). Số ước còn được tính lại; hai bản đặt cạnh nhau, đừng cộng trừ hay ghép số giữa hai bản."
+],
+[
+"table",
+[
+[
+"Nguồn, kỳ<br>(tỷ, sức mua)",
+"Năm 2025<br>VN / Thái",
+"Năm 2026<br>VN / Thái"
+],
+[
+"Cục Thống kê<br>dẫn IMF<br>(Tuổi Trẻ News<br>28/4/2026)",
+"≈1.885 /<br>≈1.881",
+"≈2.099 /<br>≈1.964"
+],
+[
+"Bảng IMF<br>10/2026",
+"1.837,5 /<br>1.879,9",
+"2.059 /<br>1.984"
+]
+]
+],
+[
+"h2",
+"GDP bình quân đầu người Việt Nam so với Thái Lan bao nhiêu?"
+],
+[
+"p",
+"GDP bình quân đầu người là giá trị cả nước làm ra chia cho số dân, không phải lương hay thu nhập mỗi người nhận. Theo sức mua, năm 2026 Việt Nam khoảng <b>19.974</b> đô la quốc tế, Thái Lan 27.724, tức bằng khoảng <b>72%</b> (IMF ước, em tính tỷ lệ)."
+],
+[
+"p",
+"Theo tỷ giá là 5.259 so với 8.372 USD, khoảng 63%. Dân Việt Nam đông gấp khoảng 1,44 lần Thái Lan (IMF), nên tổng lớn hơn mà chia đầu người vẫn thấp hơn; chuyện thoát nghèo rồi nhưng mắc kẹt lâu ở mức thu nhập trung bình, em có viết ở bài <a href=\"/f0/bay-thu-nhap-trung-binh-la-gi.html\">bẫy thu nhập trung bình</a>."
+],
+[
+"h2",
+"Lương người làm công Việt Nam và Thái Lan chênh bao nhiêu?"
+],
+[
+"p",
+"Năm 2024, người làm công ở Việt Nam bình quân nhận khoảng <b>355 USD</b>/tháng, Thái Lan 468 USD, tức bằng khoảng 76% (ILOSTAT, Tổ chức Lao động Quốc tế, cập nhật 19/12/2026; em tính tỷ lệ). Tính theo sức mua, tỷ lệ ấy chỉ nhích lên khoảng 79%."
+],
+[
+"table",
+[
+[
+"Lương tháng 2024<br>(ILOSTAT)",
+"Việt Nam",
+"Thái Lan"
+],
+[
+"Theo tỷ giá (USD)",
+"355",
+"468"
+],
+[
+"Theo sức mua (đô la<br>quốc tế, giá 2021)",
+"1.198",
+"1.515"
+],
+[
+"Việt Nam so với Thái<br>(em tính)",
+"≈76% theo<br>tỷ giá",
+"≈79% theo<br>sức mua"
+]
+]
+],
+[
+"p",
+"Đây là bình quân cả nước, chỉ để so tương đối, không phải lương anh Tuấn. Lương sau trượt giá, xem <a href=\"/f0/luong-thuc-te-la-gi.html\">lương thực tế là gì</a>."
+],
+[
+"h2",
+"Người thợ được mời sang Thái Lan có những đường nào?"
+],
+[
+"p",
+"Ba đường hay gặp, đường nào cũng có cái giá; em không chọn thay nhà anh Tuấn."
+],
+[
+"table",
+[
+[
+"Đường",
+"Được",
+"Cái giá"
+],
+[
+"Sang Bangkok<br>làm tiếp",
+"Tiền công<br>cao hơn",
+"Xa con, ăn ở<br>đắt hơn"
+],
+[
+"Ở nhà làm<br>thợ điện",
+"Gần gia đình,<br>chi tiêu rẻ hơn",
+"Phải tự nâng<br>tay nghề"
+],
+[
+"Đi có hạn, đặt<br>trước số năm",
+"Biết trước số<br>tiền để dành",
+"Vẫn xa nhà<br>những năm ấy"
+]
+]
+],
+[
+"h2",
+"Bẫy hay gặp khi đọc tin Việt Nam vượt Thái Lan"
+],
+[
+"ul",
+[
+"<b>Ghép số hai thước:</b> 2.059 tỷ là đô la quốc tế, 542 tỷ là USD theo tỷ giá; không so chéo.",
+"<b>Coi tổng là túi tiền:</b> tổng vượt nhưng GDP bình quân đầu người mới bằng khoảng 72% Thái Lan, lương người làm công khoảng 76%.",
+"<b>Coi số ước là số chốt:</b> bản IMF 4/2026 và 10/2026 đã lệch nhau về năm vượt."
+]
+],
+[
+"h2",
+"Phép thử 5 phút: thu nhập mỗi người nhà mình ở đâu?"
+],
+[
+"ol",
+[
+"Cộng thu nhập một tháng của cả nhà.",
+"Chia cho số người ăn chung một nồi cơm.",
+"So với Khảo sát mức sống dân cư 2025 (Cục Thống kê, Dân trí 13/7/2026): thành thị gần 7,4 triệu, nông thôn gần 5,2 triệu đồng/người/tháng.",
+"Xếp chỗ: A, trên 7,4 triệu; B, từ 5,2 đến 7,4 triệu; C, dưới 5,2 triệu. Đây là mốc em tự đặt để soi, không phải lời khuyên chung.",
+"Nếu ở C, ghi ra phần nào có thể tăng trước: tay nghề, giờ làm hay nguồn thu thêm."
+]
+],
+[
+"p",
+"Muốn tính thu nhập mỗi người hay tiền công còn lại sau ăn ở khi đi làm xa của nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: IMF World Economic Outlook 10/2026 (IMF DataMapper); The Nation (Thái Lan) 23/12/2026; Tuổi Trẻ News 28/4/2026; Tuổi Trẻ 30/10/2026; ILOSTAT, Tổ chức Lao động Quốc tế, cập nhật 19/12/2026; Dân trí 13/7/2026 (Cục Thống kê). Nhân vật và số trong ví dụ là giả định, em tự tính. Xem video: “Việt Nam vượt Thái Lan sức mua” (sắp lên kênh YouTube Chứng Khoán Huy Nguyễn ngày 29/12).</small>"
+]
+],
+"date": "2026-12-26",
+"tl": "<b>Tóm tắt:</b> Theo IMF (bản 10/2026, số ước), GDP theo sức mua năm 2026 của Việt Nam là <b>2.059 tỷ</b> đô la quốc tế, Thái Lan 1.984 tỷ. Nhưng GDP bình quân đầu người mới bằng khoảng 72% Thái Lan; theo tỷ giá thị trường, Thái Lan vẫn lớn hơn."
+},
+{
+"slug": "chi-tieu-tet-2027-san-sang-chi-41-100-tien-gui-dan-cu",
+"kw": "chi tiêu Tết 2027",
+"grp": 9,
+"title": "Chi tiêu Tết 2027: sẵn sàng chi 41/100, có tiền sao chưa tiêu?",
+"desc": "Chi tiêu Tết 2027: chỉ số sẵn sàng chi 41/100 (khảo sát), tiền gửi dân cư 9 tháng tăng 12,35%, bán lẻ 11 tháng tăng 13,9%. Chia tiền Tết sao cho đủ?",
+"faq": [
+[
+"Chỉ số sẵn sàng chi tiêu Tết 2027 là bao nhiêu?",
+"41/100, theo khảo sát được lãnh đạo Numerator Việt Nam dẫn trên VietnamFinance 19/12/2026. Bài không nêu thời điểm khảo sát và không nói bao nhiêu điểm là bình thường."
+],
+[
+"Tiền gửi dân cư 2026 tăng bao nhiêu?",
+"Đến cuối tháng 9/2026, tiền gửi dân cư tăng 12,35% so với cuối 2025; riêng quý III tăng khoảng 543.000 tỷ đồng (số Ngân hàng Nhà nước, VnBusiness 11/12 và Báo Pháp luật Việt Nam 12/12/2026)."
+],
+[
+"Chia tiền Tết thế nào để còn quỹ dự phòng?",
+"Một cách là ba phong bì: Tết có mức trần, quỹ dự phòng để riêng, khoản sắp phải chi như học phí. Ví dụ giả định 120 triệu: Tết 20, dự phòng 90 (khoảng 5,6 tháng chi tiêu 16 triệu), học phí 10 (em tính)."
+]
+],
+"rel": [
+"thuong-tet-2027",
+"quy-du-phong-truoc-khi-dau-tu",
+"suc-mua-cuoi-nam-2026-cho-truyen-thong-vang-khach",
+"vay-tieu-dung-tet-tran-20-vay-tien-mat-45-55-phan-tram",
+"vang-nha-giam-sao-chi-tieu-van-tang"
+],
+"body": [
+[
+"p",
+"Tối thứ Sáu 18/12/2026, lương vừa về, anh Phong (chuyện giả định), 41 tuổi, nhân viên văn phòng ở TP.HCM, chuyển ngay <b>20 triệu</b> vào sổ tiết kiệm; ví còn chưa tới 3 triệu. Cùng phút đó, vợ anh là chị Ngân gửi danh sách sắm Tết, mùng 1 Tết là thứ Bảy 6/2/2027."
+],
+[
+"table",
+[
+[
+"Sổ tiền nhà anh Phong<br>(giả định)",
+"Số tiền"
+],
+[
+"Thu nhập hai vợ chồng",
+"34 triệu/tháng"
+],
+[
+"Chi tiêu cả nhà 4 người",
+"16 triệu/tháng"
+],
+[
+"Sổ tiết kiệm<br>(gồm 20 triệu vừa gửi)",
+"90 triệu"
+],
+[
+"Thưởng cuối năm",
+"30 triệu"
+],
+[
+"Cộng tiền có trước Tết",
+"120 triệu"
+],
+[
+"Tết năm ngoái<br>(sổ chi của chị Ngân)",
+"20 triệu"
+]
+]
+],
+[
+"p",
+"Tối thứ Bảy, cả nhà đi ăn lẩu mừng sinh nhật bé út, quán kín bàn, phải chờ hơn 20 phút. Anh Phong lẩm bẩm: ai cũng than hết tiền, sao quán nào cũng đông? Đọc xong, anh chị biết:"
+],
+[
+"ul",
+[
+"Vì sao sẵn sàng chi 41/100 mà quán vẫn kín bàn.",
+"Tiền gửi dân cư 2026 tăng bao nhiêu.",
+"Ba cách chia tiền Tết, mỗi cách được gì, mất gì."
+]
+],
+[
+"h2",
+"Chỉ số sẵn sàng chi tiêu 41/100 nghĩa là gì?"
+],
+[
+"p",
+"Là điểm đo mức sẵn lòng chi tiền của người Việt trong khảo sát được lãnh đạo Numerator Việt Nam, một công ty nghiên cứu thị trường, dẫn (VietnamFinance 19/12/2026); bài không nêu thời điểm khảo sát. Bài không nói mức bình thường; em chỉ đọc <b>41/100</b> như dấu hiệu dè dặt."
+],
+[
+"table",
+[
+[
+"Khảo sát (Numerator VN dẫn)",
+"Kết quả"
+],
+[
+"Sẵn sàng chi tiêu",
+"41/100"
+],
+[
+"Lạc quan tìm việc làm",
+"37/100"
+],
+[
+"Ưu tiên gửi tiết kiệm<br>khi thu nhập tăng",
+"56% người được hỏi"
+],
+[
+"Có thói quen so giá",
+"71%"
+],
+[
+"Thu nhập bình quân hộ<br>(bài không ghi năm)",
+"hơn 20 triệu/tháng"
+]
+]
+],
+[
+"p",
+"Nguồn: VietnamFinance 19/12, VnBusiness 14/12/2026. Nhà anh Phong (giả định) thu 34 triệu/tháng, cao hơn mức bình quân hộ ấy, vậy mà vẫn dè dặt."
+],
+[
+"h2",
+"Sắm Tết 2027: người ta có thật sự bớt tiêu không?"
+],
+[
+"p",
+"Số tiền đã chi thì chưa thấy bớt. Theo Cục Thống kê, tổng mức bán lẻ hàng hóa và doanh thu dịch vụ tiêu dùng 11 tháng 2026 tăng <b>13,9%</b>; trừ yếu tố giá vẫn tăng 8,4%, nhanh hơn mức 6,8% cùng kỳ 2025 (Thời báo Tài chính Việt Nam 3/12, Thương hiệu và Công luận 6/12/2026)."
+],
+[
+"table",
+[
+[
+"Số Cục Thống kê,<br>11 tháng",
+"Tăng so<br>cùng kỳ",
+"Ghi chú"
+],
+[
+"Bán lẻ và dịch vụ<br>tiêu dùng 2026",
+"13,9%",
+"gồm cả<br>phần giá tăng"
+],
+[
+"Như trên,<br>trừ yếu tố giá",
+"8,4%",
+"năm 2026"
+],
+[
+"Trừ yếu tố giá,<br>cùng kỳ 2025",
+"6,8%",
+"để so"
+],
+[
+"Lưu trú, ăn uống<br>2026",
+"17,3%",
+"gồm cả<br>khách du lịch"
+]
+]
+],
+[
+"p",
+"Quán lẩu kín bàn tối thứ Bảy không phải ảo giác của anh Phong. Khảo sát đo cảm giác và ý định; sổ bán lẻ đo tiền đã tiêu thật. Người ta nói dè dặt nhưng vẫn tiêu, chỉ tiêu kỹ hơn."
+],
+[
+"h2",
+"Tiền gửi dân cư 2026 tăng bao nhiêu?"
+],
+[
+"p",
+"Đến cuối tháng 9/2026, tiền gửi của dân cư tăng <b>12,35%</b> so với cuối năm 2025, theo số Ngân hàng Nhà nước (VnBusiness 11/12, Báo Pháp luật Việt Nam 12/12/2026). Riêng quý III tăng khoảng 543.000 tỷ đồng."
+],
+[
+"table",
+[
+[
+"Số NHNN, quý III/2026",
+"Thay đổi"
+],
+[
+"Tiền gửi dân cư,<br>9 tháng so cuối 2025",
+"tăng 12,35%"
+],
+[
+"Tiền gửi dân cư,<br>riêng quý III",
+"tăng khoảng 543.000 tỷ"
+],
+[
+"Tài khoản thanh toán<br>cá nhân, so quý II",
+"giảm 3,6%"
+]
+]
+],
+[
+"p",
+"Hai số cùng quý, nhưng báo cáo không nói tiền chạy từ tài khoản thanh toán sang tiền gửi. Một cách hiểu: nhiều nhà cũng như anh Phong, lương về là chuyển sang sổ. Tài khoản thanh toán (quẹt thẻ, chuyển khoản) gần như không có lãi."
+],
+[
+"h2",
+"Giá cả năm 2026 tăng bao nhiêu so với năm ngoái?"
+],
+[
+"p",
+"CPI bình quân 11 tháng 2026 tăng <b>4,44%</b>, riêng tháng 11 cao hơn cùng kỳ 3,14% (Cục Thống kê, Thị trường Tài chính Tiền tệ 3/12/2026). CPI (chỉ số giá tiêu dùng) đo giá một giỏ hàng người dân hay mua; bài báo không có số riêng cho giỏ hàng Tết."
+],
+[
+"h2",
+"Lần trước: Trung Quốc 2022 dồn tiền vào ngân hàng ra sao?"
+],
+[
+"p",
+"Năm 2022, tiền gửi hộ gia đình Trung Quốc tăng thêm <b>17,84 nghìn tỷ nhân dân tệ</b> (Báo Pháp luật Việt Nam 9/2/2023), bán lẻ cả năm giảm 0,2% (Cục Thống kê Trung Quốc 18/1/2023), khi đi lại còn hạn chế vì dịch. Ở ta bán lẻ 11 tháng vẫn tăng; quá khứ không bảo đảm tương lai."
+],
+[
+"h2",
+"Có tiền sao chưa dám tiêu: nỗi lo nằm ở đâu?"
+],
+[
+"p",
+"Một cách hiểu là nỗi lo việc làm, không phải thiếu tiền. Cùng khảo sát, mức lạc quan về khả năng tìm việc chỉ <b>37/100</b>, thấp hơn mức sẵn sàng chi tiêu; khảo sát không đo riêng từng lý do, nên đây chỉ là cách em ghép số."
+],
+[
+"p",
+"Thứ chống nỗi lo mất việc là quỹ dự phòng: khoản để riêng, đủ sống mấy tháng nếu thu nhập dừng. Nhà anh Phong có sẵn, chỉ chưa đặt tên."
+],
+[
+"h2",
+"Chia tiền Tết 2027 thế nào để còn quỹ dự phòng?"
+],
+[
+"p",
+"Có 3 đường, tính trên 120 triệu và chi tiêu 16 triệu/tháng (giả định, em tính). Em không chọn thay nhà anh Phong."
+],
+[
+"table",
+[
+[
+"Đường",
+"Được",
+"Cái giá"
+],
+[
+"Tết 30 triệu",
+"cả nhà vui,<br>về quê ở lâu",
+"dự phòng 90 triệu,<br>khoảng 5,6 tháng"
+],
+[
+"Tết 12 triệu",
+"dự phòng 108 triệu,<br>khoảng 6,75 tháng",
+"con thiệt,<br>vợ chồng căng"
+],
+[
+"Ba phong bì:<br>Tết 20, dự phòng 90,<br>học phí 10 (triệu)",
+"Tết có trần,<br>học phí kỳ hai sẵn",
+"bằng 20 triệu Tết<br>năm ngoái, giá tăng<br>nên bớt vài món"
+]
+]
+],
+[
+"h2",
+"Bẫy hay gặp khi chia tiền Tết"
+],
+[
+"ul",
+[
+"<b>Đọc 41/100 như sức mua đã sụp:</b> khảo sát đo ý định; bán lẻ 11 tháng 2026 vẫn tăng 13,9%.",
+"<b>Cắt Tết gần bằng không vì lo mất việc:</b> thứ chống nỗi lo ấy là quỹ dự phòng có số tháng rõ.",
+"<b>Khóa hết tiền vào sổ, ví còn chưa tới 3 triệu:</b> cần tiền gấp thì rút sớm, mất phần lãi."
+]
+],
+[
+"h2",
+"Phép thử 5 phút: quỹ dự phòng sau Tết đủ mấy tháng?"
+],
+[
+"ol",
+[
+"Lấy tổng tiền để dành, trừ tiền Tết định tiêu.",
+"Chia cho chi tiêu một tháng của cả nhà.",
+"A: từ 6 tháng trở lên. B: từ 3 đến dưới 6 tháng. C: dưới 3 tháng.",
+"Mốc 3 và 6 tháng là mốc em tự đặt, không phải lời khuyên chung. Ra C, thử hỏi: Tết này cắt khoản nào trước?"
+]
+],
+[
+"p",
+"Em theo dõi tiếp: CPI tháng 12 (Cục Thống kê công bố đầu tháng 1/2027), số tiền gửi dân cư mới của Ngân hàng Nhà nước. Tiết kiệm, tích sản cả năm em gom ở <a href=\"/bao-cao-2026.html#tichsan\">báo cáo 2026</a>."
+],
+[
+"h2",
+"Đọc thêm về chi tiêu Tết"
+],
+[
+"ul",
+[
+"<a href=\"/f0/thuong-tet-2027.html\">Thưởng Tết 2027</a>",
+"<a href=\"/f0/quy-du-phong-truoc-khi-dau-tu.html\">Quỹ dự phòng trước khi đầu tư</a>",
+"<a href=\"/f0/suc-mua-cuoi-nam-2026-cho-truyen-thong-vang-khach.html\">Sức mua cuối năm 2026: chợ truyền thống vắng khách</a>"
+]
+],
+[
+"p",
+"Muốn tính quỹ dự phòng và phong bì Tết của nhà mình, anh chị nhắn Zalo 0365.188.286, em tính cùng, anh chị tự quyết."
+],
+[
+"p",
+"<small>Nguồn: VietnamFinance 19/12/2026; VnBusiness 11/12, 14/12/2026; Báo Pháp luật Việt Nam 12/12/2026, 9/2/2023; Thị trường Tài chính Tiền tệ, Thời báo Tài chính Việt Nam 3/12/2026; Thương hiệu và Công luận 6/12/2026; Cục Thống kê Trung Quốc 13/1, 18/1/2023. Nhân vật và số trong ví dụ là giả định, em tự tính. Xem video: Sắm Tết 2027: Sẵn Sàng Chi 41/100, Có Tiền Sao Chưa Tiêu? (sắp lên kênh YouTube Chứng Khoán Huy Nguyễn ngày 29/12).</small>"
+]
+],
+"date": "2026-12-26",
+"tl": "<b>Tóm tắt:</b> Khảo sát được lãnh đạo Numerator Việt Nam dẫn cho chỉ số sẵn sàng chi tiêu chỉ <b>41/100</b>, nhưng số Cục Thống kê cho thấy bán lẻ 11 tháng 2026 vẫn tăng 13,9%. Người ta nói dè dặt mà vẫn tiêu, chỉ kỹ hơn."
 }
 ]
