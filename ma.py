@@ -85,10 +85,13 @@ def _co_bctc(s):  # B3 (huong_seo_0312): mã thanh khoản thấp vẫn có tran
 SYMS = sorted(s for s, x in S.items() if x[1] in EXN and s in FD and os.path.exists(os.path.join(ROOT, "data/c", s + ".bin")) and ((FD[s].get("v10") or 0) >= 20000 or _co_bctc(s)))
 SYMS = [s for s in SYMS if len(bars(s)) >= 30]  # NV2 14/11: bỏ mã mới niêm yết <30 phiên (vd DVV) để không sinh link /ma/ tới trang chưa có
 
+def og(url):  # D4 (Web 26/12): ảnh chia sẻ riêng cho từng mã, từng công cụ (img/og/…, tạo bằng _kiem/anh_og.py); chưa có thì dùng ảnh chung
+    f = "img/og/" + (url[len(B) + 1:].replace("/", "-").removesuffix(".html").rstrip("-") or "trang-chu") + ".png"
+    return B + "/" + (f if os.path.exists(os.path.join(ROOT, f)) else "img/og.png")
 def head(title, desc, url, ld):
     return f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://bgapidatafeed.vps.com.vn https://eu.i.posthog.com https://eu-assets.i.posthog.com; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{url}">
-<meta property="og:type" content="article"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{B}/img/og.png"><meta property="og:locale" content="vi_VN">
+<meta property="og:type" content="article"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{og(url)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="vi_VN"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/img/fav-32.png"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=Playfair+Display:wght@800;900&display=swap">
 <style>{CSS}.mt{{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0 18px}}.mt td,.mt th{{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left}}.mt th{{font-weight:700}}.mt th[scope=row]{{font-weight:400}}.mt td.r,.mt th.r{{text-align:right;font-variant-numeric:tabular-nums}}.mt td.n{{color:var(--mute);font-size:13px;text-align:right}}.up{{color:#087a40}}.dn{{color:#c0392b}}.az{{columns:4 120px;font-size:15px;line-height:1.9}}.az a{{text-decoration:none}}.tag{{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:2px 8px;background:#f1eef6}}{soi3.CSS}</style><script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head><body>
 <header class="top"><div class="in"><a class="brand" href="/">HUY NGUYỄN<span class="bx"> <b>·</b> CHỨNG KHOÁN</span></a><nav class="nav"><a href="/#timnhanh">🔎 Tìm</a><a href="/mo-tai-khoan-chung-khoan.html">Mở TK</a><a href="/ma/">Mã CP</a><a href="/f0/">F0</a><a href="/hoc/">Bài học</a></nav></div></header>"""
@@ -371,7 +374,7 @@ def page(fn, title, desc, h1, body, ld_extra=None):
     return url
 CTA = ('<div class="cta"><a class="btn b1" href="/mo-tai-khoan-chung-khoan.html">Mở tài khoản chứng khoán</a>'
        '<a class="btn b2" href="https://zalo.me/0365188286" rel="noopener">Tư vấn 1:1 qua Zalo</a><a class="btn b2" href="https://zalo.me/g/jbnbiq994" rel="noopener">Nhóm Zalo cộng đồng</a><a class="btn b2" href="/#hoidap">Hỏi đáp PRO</a></div>')
-NAV = ('<h2>Khám phá thêm</h2><ul><li><a href="/dinh-gia-co-phieu.html">Định giá cổ phiếu</a></li>'
+NAV = ('<h2>Khám phá thêm</h2><ul><li><a href="/ban-tin-sang.html">Bản tin sáng 5 dòng và lịch sự kiện</a></li><li><a href="/dinh-gia-co-phieu.html">Định giá cổ phiếu</a></li>'
        '<li><a href="/bao-cao-2026.html">Báo cáo lệnh 2016–2026</a></li><li><a href="/tu-van-dau-tu-chung-khoan.html">Tư vấn đầu tư chứng khoán</a></li><li><a href="/hoc/">Học chứng khoán</a></li><li><a href="/f0/">Cẩm nang F0</a></li><li><a href="/the-gioi-hang-hoa.html">Thế giới &amp; hàng hóa</a></li><li><a href="/gia-vang-sjc-hom-nay.html">Giá vàng SJC hôm nay</a></li><li><a href="/lai-suat-tiet-kiem-ngan-hang.html">Lãi suất tiết kiệm ngân hàng</a></li><li><a href="/so-sanh-100-trieu.html">100 triệu: tiết kiệm, vàng hay VN-Index</a></li><li><a href="/may-tinh-vay-mua-nha.html">Máy tính vay mua nhà</a></li><li><a href="/phep-thu-no.html">Phép thử nợ 3 câu</a></li><li><a href="/chu-de/">Đọc theo chủ đề</a></li><li><a href="/ma/">Tra cứu mã cổ phiếu</a></li></ul>')
 EXTRA = []
 # 2) Định giá cổ phiếu
@@ -727,8 +730,20 @@ body = ["<p>Chọn số tiền và tháng bắt đầu: trang cho thấy số ti
 EXTRA.append(page("so-sanh-100-trieu.html", "100 triệu: gửi tiết kiệm, mua vàng hay VN-Index? | Chứng Khoán Huy Nguyễn",
      "Chọn tháng bắt đầu, xem 100 triệu gửi tiết kiệm, mua vàng SJC hoặc đi theo VN-Index đến nay thành bao nhiêu, có lúc thấp nhất còn mấy. Số thật từ 2017.",
      "100 triệu: gửi tiết kiệm, mua vàng hay theo VN-Index?", body, _faq(fqs)))
+# ---- C6 + C7 (Web 26/12): bản tin sáng 5 dòng + lịch sự kiện 7 ngày; info.yml chạy bts.py để thay khối số trong ngày
+import bts
+fqt = [("Bản tin cập nhật lúc nào?", "Trang tự cập nhật nhiều lần mỗi ngày làm việc, lần đầu thường trước 8 giờ sáng. Giờ cập nhật ghi ngay đầu trang, mỗi con số ghi ngày của nó."),
+       ("Vì sao chứng khoán Mỹ ghi phiên hôm trước?", "Thị trường Mỹ đóng cửa khoảng 3 đến 4 giờ sáng giờ Việt Nam. Sáng nay anh chị đọc được là phiên của ngày hôm trước bên Mỹ."),
+       ("Ngày giao dịch không hưởng quyền là gì?", "Là ngày bắt đầu mua cổ phiếu thì không còn nhận quyền của đợt đó, ví dụ cổ tức. Muốn nhận quyền phải mua trước ngày này.")]
+body = ["<p>Năm dòng số cần biết trước giờ mở cửa: VN-Index, chứng khoán thế giới, vàng, USD và dầu, lãi suất. Bên dưới là lịch cổ tức, họp cổ đông 7 ngày tới. Chỉ có số đã xảy ra, không dự báo.</p>",
+        "<!--bts-->" + bts.khoi() + "<!--/bts-->",
+        "<p class='vgt'>Nguồn: dữ liệu giao dịch HOSE, giá quốc tế tổng hợp theo phiên, giá SJC, thông cáo của Fed, công bố thông tin của Sở Giao dịch. Xem kỹ hơn: <a href='/#thitruong'>thị trường hôm nay</a> · <a href='/the-gioi-hang-hoa.html'>thế giới và hàng hóa</a> · <a href='/gia-vang-sjc-hom-nay.html'>giá vàng SJC</a>.</p>",
+        "<h2>Đang cầm mã có trong lịch?</h2><p>Gõ mã để xem đèn xanh, vàng, đỏ cho 3 dòng báo cáo tài chính hay giấu rủi ro nhất: <a href='/soi-ma-mien-phi.html'><b>soi mã miễn phí</b></a>.</p>",
+        _fq(fqt), "<p><small class='n'>Thông tin tham khảo, không phải khuyến nghị đầu tư.</small></p>", bts.CSS, "<script src='/bts.js' defer></script>", CTA, NAV]
+EXTRA.append(page(bts.TRANG, bts.tieu_de(), "Bản tin chứng khoán sáng: VN-Index phiên gần nhất, chứng khoán Mỹ và châu Á, giá vàng SJC, USD, dầu, lãi suất Fed, lịch cổ tức và họp cổ đông 7 ngày tới.",
+     "Bản tin chứng khoán sáng", body, _faq(fqt)))
 sp = os.path.join(ROOT, "sitemap.xml"); sm = open(sp, encoding="utf-8").read()
-sm = re.sub(r"<url><loc>" + re.escape(B) + r"/(ma/[^<]*|thi-truong-chung-khoan-hom-nay\.html|dinh-gia-co-phieu\.html|tu-van-dau-tu-chung-khoan\.html|gioi-thieu\.html|tac-gia-huy-nguyen\.html|lien-he\.html|chinh-sach-bao-mat\.html|the-gioi-hang-hoa\.html|ket-qua-kinh-doanh-quy\.html|soi-ma-mien-phi\.html|gia-vang-sjc-hom-nay\.html|may-tinh-vay-mua-nha\.html|phep-thu-no\.html|lai-suat-tiet-kiem-ngan-hang\.html|so-sanh-100-trieu\.html|dich-vu-kenh-youtube\.html)</loc>.*?</url>\n", "", sm)
+sm = re.sub(r"<url><loc>" + re.escape(B) + r"/(ma/[^<]*|thi-truong-chung-khoan-hom-nay\.html|dinh-gia-co-phieu\.html|tu-van-dau-tu-chung-khoan\.html|gioi-thieu\.html|tac-gia-huy-nguyen\.html|lien-he\.html|chinh-sach-bao-mat\.html|the-gioi-hang-hoa\.html|ket-qua-kinh-doanh-quy\.html|soi-ma-mien-phi\.html|gia-vang-sjc-hom-nay\.html|may-tinh-vay-mua-nha\.html|phep-thu-no\.html|lai-suat-tiet-kiem-ngan-hang\.html|so-sanh-100-trieu\.html|ban-tin-sang\.html|dich-vu-kenh-youtube\.html)</loc>.*?</url>\n", "", sm)
 add = "".join(f"<url><loc>{u}</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>\n" for u in EXTRA) + f"<url><loc>{B}/ma/</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>\n" + \
       "".join(f"<url><loc>{B}/ma/{t}.html</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>\n" for t in made)
 sm = sm.replace("</urlset>", add + "</urlset>")

@@ -76,18 +76,27 @@ def series(sym):
         m, ts, cl = r["meta"], r["timestamp"], r["indicators"]["quote"][0]["close"]
     except Exception:
         return None
-    off = m.get("gmtoffset", 0)
+    # (Web 26/12) đổi giờ theo múi giờ sàn từng ngày: dùng 1 gmtoffset cho cả 3 năm làm mọi phiên mùa hè của hàng hoá, DXY lùi 1 ngày
+    try:
+        tz = ZoneInfo(m["exchangeTimezoneName"])
+    except Exception:
+        tz = datetime.timezone(datetime.timedelta(seconds=m.get("gmtoffset", 0)))
+    def ngay(t):
+        d = datetime.datetime.fromtimestamp(t, tz).date()
+        # cuối tuần: giá niêm yết lại của phiên thứ Sáu, trừ Bitcoin giao dịch cả tuần
+        return d - datetime.timedelta(days=d.weekday() - 4) if d.weekday() > 4 and sym != "BTC-USD" else d
     pts = {}
     for t, c in zip(ts, cl):
         if c is None:
             continue
-        d = datetime.datetime.fromtimestamp(t + off, datetime.timezone.utc).date()
-        pts[d] = c
-    # phiên mới nhất: nếu nến cuối chưa có giá đóng cửa thì dùng giá khớp gần nhất
+        pts[ngay(t)] = c
+    # phiên mới nhất: chỉ khi nến cuối CHƯA có giá đóng cửa mới dùng giá khớp gần nhất.
+    # (Web 26/12) Không ghi đè nến đã có: lúc đổi kỳ hạn hợp đồng, giá khớp là của hợp đồng sau
+    # (Brent 24/12: đóng cửa 90,80 nhưng giá khớp 88,22 → web từng báo nhầm −2,68%).
     p, t = m.get("regularMarketPrice"), m.get("regularMarketTime")
     if p and t:
-        d = datetime.datetime.fromtimestamp(t + off, datetime.timezone.utc).date()
-        if not pts or d >= max(pts):
+        d = ngay(t)
+        if not pts or d > max(pts):
             pts[d] = p
     ks = sorted(pts)
     return ks, [pts[k] for k in ks]

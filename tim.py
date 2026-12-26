@@ -3,7 +3,7 @@ import os, re, glob, json, html
 ROOT = os.path.dirname(os.path.abspath(__file__)); out = []
 MUC = [("Top 10 cổ phiếu khỏe nhất", "/#top-10-co-phieu-khoe"), ("Sức mạnh dòng tiền", "/#dongtien"),
        ("Bảng giá chứng khoán 3 sàn", "/#banggia"), ("Soi chart cổ phiếu", "/#soichart"), ("So sánh 2 mã cổ phiếu", "/#sosanh"), ("Vĩ mô Việt Nam", "/#vimo"),
-       ("Thị trường thế giới, hàng hóa", "/the-gioi-hang-hoa.html"), ("Đánh giá BCTC kết quả kinh doanh quý", "/#bctc"), ("Kết quả kinh doanh quý toàn thị trường: xếp hạng lợi nhuận", "/ket-qua-kinh-doanh-quy.html"), ("Tin tức doanh nghiệp và vĩ mô", "/#tintuc"),
+       ("Bản tin sáng 5 dòng, lịch sự kiện 7 ngày", "/ban-tin-sang.html"), ("Thị trường thế giới, hàng hóa", "/the-gioi-hang-hoa.html"), ("Đánh giá BCTC kết quả kinh doanh quý", "/#bctc"), ("Kết quả kinh doanh quý toàn thị trường: xếp hạng lợi nhuận", "/ket-qua-kinh-doanh-quy.html"), ("Tin tức doanh nghiệp và vĩ mô", "/#tintuc"),
        ("Báo cáo phân tích công ty chứng khoán", "/#baocao"), ("Lịch sự kiện, cổ tức, họp ĐHCĐ", "/#lichsk"), ("Bảng theo dõi cổ phiếu", "/#bang"),
        ("Hỏi đáp chuyên sâu PRO", "/#hoidap"), ("Tư vấn đầu tư 1:1", "/tu-van-dau-tu-chung-khoan.html"), 
        ("Cộng đồng Zalo miễn phí", "/#congdong"), ("Công cụ quản trị rủi ro, tính lãi lỗ", "/#congcu"), ("Seri phân tích cơ bản cho người mới", "/#seri"),

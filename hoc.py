@@ -94,7 +94,10 @@ def _ngan(t, n=64):
     for sep in (": ", " – ", " - ", ", "):
         if sep in t and len(t.split(sep)[0]) >= 25 and len(t.split(sep)[0]) <= n: return t.split(sep)[0]
     return t[:n].rsplit(" ", 1)[0].rstrip(",:–-") + "…"
-def head(title, desc, url, img, ld):
+def head(title, desc, url, img, ld, nhom=None):
+    if img.endswith("/img/og.png"):  # D4 (Web 26/12): ảnh chia sẻ riêng (img/og/…, tạo bằng _kiem/anh_og.py), chưa có thì giữ ảnh chung
+        for _k in (url[len(B) + 1:].replace("/", "-").removesuffix(".html").rstrip("-"), f"f0-nhom-{nhom}"):
+            if os.path.exists(os.path.join(ROOT, "img/og", _k + ".png")): img = f"{B}/img/og/{_k}.png"; break
     return f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{url}">
 <meta property="og:type" content="article"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{img}"><meta property="og:locale" content="vi_VN"><meta name="twitter:card" content="summary_large_image">
@@ -286,7 +289,7 @@ for x in F:
          "publisher": {"@type": "Organization", "name": "Chứng Khoán Huy Nguyễn", "logo": {"@type": "ImageObject", "url": B + "/img/icon-512.png"}}},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in x["faq"]]}]
          + [{"@type": "VideoObject", "name": v[1][:100], "description": x["desc"], "thumbnailUrl": "https://i.ytimg.com/vi/%s/hqdefault.jpg" % v[0], "uploadDate": v[2] + "T12:00:00+07:00", "contentUrl": "https://www.youtube.com/watch?v=" + v[0], "embedUrl": "https://www.youtube.com/embed/" + v[0], **_iso(v[0])} for v in YTM.get(x["slug"], [])[:2]]}
-    p = [head(x["title"] + " | Chứng Khoán Huy Nguyễn", x["desc"], (B + "/f0/%s.html" % x["canon"]) if x.get("canon") else url, B + "/img/og.png", ld), "<main><article>",
+    p = [head(x["title"] + " | Chứng Khoán Huy Nguyễn", x["desc"], (B + "/f0/%s.html" % x["canon"]) if x.get("canon") else url, B + "/img/og.png", ld, x.get("grp", 1)), "<main><article>",
          '<div class="bc"><a href="/">Trang chủ</a> › <a href="/f0/">Cẩm nang F0</a> › <a href="%s">%s</a></div>' % (HP(x.get("grp", 1)), GN[x.get("grp", 1)]),
          f'<h1>{e(x["title"])}</h1><div class="meta">{"Cẩm nang chứng khoán cho người mới" if x.get("grp",1)<=8 else "Tiền bạc dễ hiểu, có nguồn kiểm lại"} · <a href="/tac-gia-huy-nguyen.html">Huy Nguyễn</a></div>',
          (f'<div class="sum">{x["tl"]}</div>' if x.get("tl") else f'<div class="sum"><b>Tóm tắt:</b> {e(x["desc"])}</div>') + (f'<div class="sum">📌 <b>Bài đầy đủ hơn cùng chủ đề:</b> <a href="/f0/{x["canon"]}.html">{e(_F0T.get(x["canon"], x["canon"]))}</a></div>' if x.get("canon") else ""),
@@ -338,7 +341,7 @@ for g in GN:
             {"@type": "ListItem", "position": 3, "name": GN[g], "item": url}]},
         {"@type": "CollectionPage", "name": HT[g], "url": url, "inLanguage": "vi", "description": HI[g][:155],
          "hasPart": [{"@type": "Article", "headline": x["title"][:110], "url": B + FP(x)} for x in L]}]}
-    p = [head(HT[g][:65], (HI[g][:152] + "…") if len(HI[g]) > 155 else HI[g], url, B + "/img/og.png", ld), "<main>",
+    p = [head(HT[g][:65], (HI[g][:152] + "…") if len(HI[g]) > 155 else HI[g], url, B + "/img/og.png", ld, g), "<main>",
          f'<div class="bc"><a href="/">Trang chủ</a> › <a href="/f0/">Cẩm nang F0</a> › {GN[g]}</div><h1>{e(HT[g])}</h1>',
          f'<p>{e(HI[g])}</p><p class="meta">{len(L)} bài · {BC(g)} trong cẩm nang cho người mới.</p>',
          '<ol class="f0l">' + "".join(f'<li><a href="{FP(x)}"><b>{e(x["title"])}</b></a><br><small>{e(x["desc"])}</small></li>' for x in L) + '</ol>',

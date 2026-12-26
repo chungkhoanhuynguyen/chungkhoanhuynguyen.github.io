@@ -30,9 +30,10 @@ jobs:
         timeout-minutes: 3
       - run: python sjc.py || true
         timeout-minutes: 3
+      - run: python bts.py || true   # Web 26/12: ban tin sang
       - run: |
           git config user.name "hn-bot"
           git config user.email "hn-bot@users.noreply.github.com"
-          git add -A data gia-vang-sjc-hom-nay.html
+          git add -A data gia-vang-sjc-hom-nay.html ban-tin-sang.html
           git diff --cached --quiet || git commit -m "Cap nhat tin su kien $(date -u +%F)"
           for i in 1 2 3 4 5; do git pull --rebase -X theirs -q origin "$GITHUB_REF_NAME" && git push -q && break; sleep $((i*7)); done  # QL1 23/11: tranh push voi workflow khac

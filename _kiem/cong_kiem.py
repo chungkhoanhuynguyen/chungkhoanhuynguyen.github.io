@@ -19,6 +19,7 @@ PAGES = {  # trang: các khối bắt buộc (bộ chọn CSS)
     "/dinh-gia-co-phieu.html": [],
     "/ket-qua-kinh-doanh-quy.html": [],
     "/mo-tai-khoan-chung-khoan.html": [],
+    "/ban-tin-sang.html": ["#bts-5 li", "#lich", "#bts-gui"],
 }
 h = first("hoc/*.html")
 if h: PAGES[h] = ["section.cc form[action='/soi-ma-mien-phi.html']", ".vid iframe"]
