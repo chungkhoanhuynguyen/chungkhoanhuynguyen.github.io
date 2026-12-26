@@ -12,9 +12,6 @@
 - **[5] Nhật Bản chi số tiền kỷ lục để duy trì lực lượng Mỹ đồn trú** – VnExpress Thế giới · Fri, 25 Dec 2026
   Nhật Bản sẽ góp 10,25 tỷ USD vào chi phí duy trì lực lượng Mỹ đồn trú tại nước này trong 5 năm, tăng hơn 50% so với trước.
   https://vnexpress.net/nhat-ban-chi-so-tien-ky-luc-de-duy-tri-luc-luong-my-don-tru-5160123.html
-- **[5] Chàng trai Brazil suy sụp vì bị độn túi nâng ngực nữ** – VnExpress Thế giới · Wed, 23 Dec 2026
-  Reciel Xavier rơi vào khủng hoảng khi dành dụm tiền sang Thổ Nhĩ Kỳ phẫu thuật độn ngực nam nhưng tỉnh dậy với bộ ngực phụ nữ.
-  https://vnexpress.net/chang-trai-brazil-suy-sup-vi-bi-don-tui-nang-nguc-nu-5159346.html
 - **[5] Dự luật siết bán chip Mỹ sang Trung Quốc quy định những gì?** – VnExpress Kinh doanh · Sat, 26 Dec 2026
   Dự luật mới của Mỹ yêu cầu chặt hơn về việc theo dấu chip, 'chưng cất' AI và sự hợp tác từ các đồng minh.
   https://vnexpress.net/du-luat-siet-ban-chip-my-sang-trung-quoc-quy-dinh-nhung-gi-5160268.html
@@ -24,9 +21,15 @@
 - **[5] Ông Trump để ngỏ khả năng ký dự luật siết xuất khẩu chip AI** – VnExpress Kinh doanh · Wed, 23 Dec 2026
   Tổng thống Donald Trump đang cân nhắc ký dự luật siết xuất khẩu chip AI, nhưng cho rằng Mỹ chỉ nên cấm bán các dòng tiên tiến nhất cho Trung Quốc.
   https://vnexpress.net/ong-trump-de-ngo-kha-nang-ky-du-luat-siet-xuat-khau-chip-ai-5159443.html
+- **[5] Chiến sự Mỹ - Iran sẽ đi về đâu trong năm 2027?** – Tuổi Trẻ Thế giới · 12/26/2026 11:04
+  Liệu bước đột phá ngoại giao có thể xảy ra khi cả Mỹ và Iran đều đang muốn chứng minh chiến thắng? Giá dầu sẽ neo ở mức giá nào trong năm 2027?
+  https://tuoitre.vn/chien-su-my-iran-se-di-ve-dau-trong-nam-2027-100261226094746547.htm
 - **[5] Campuchia chỉ thị khẩn, giới hạn giao dịch liên ngân hàng ở mức 500 USD do lo ngại tấn công mạng** – Tuổi Trẻ Thế giới · 12/25/2026 9:44:
   Campuchia áp hạn mức 500 USD mỗi giao dịch chuyển tiền liên ngân hàng và thanh toán QR trong hai tuần.
   https://tuoitre.vn/campuchia-chi-thi-khan-gioi-han-giao-dich-lien-ngan-hang-o-muc-500-usd-do-lo-ngai-tan-cong-mang-100261225092234785.htm
+- **[5] IRGC gửi 'thông điệp Giáng sinh' tới Mỹ, dọa phá hủy hạ tầng AI** – Thanh Niên Thế giới · Sat, 26 Dec 26 1
+  Lực lượng Vệ binh cách mạng Hồi giáo Iran (IRGC) đe dọa phá hủy cơ sở hạ tầng trí tuệ nhân tạo (AI) có liên hệ với Mỹ tại Trung Đông, sau lời cảnh báo của Tổng thống Mỹ Donald Trump.
+  https://thanhnien.vn/irgc-gui-thong-diep-giang-sinh-toi-my-doa-pha-huy-ha-tang-ai-185261226100311526.htm
 - **[4] Cuộc thử nghiệm hé lộ ưu thế của Trung Quốc trước Mỹ trên vũ trụ** – VnExpress Thế giới · Sat, 26 Dec 2026
   Trung Quốc dường như đã đi trước Mỹ khi phóng thử tên lửa đánh chặn trên không gian, công nghệ mà Washington chưa có hoặc chưa thử nghiệm.
   https://vnexpress.net/cuoc-thu-nghiem-he-lo-uu-the-cua-trung-quoc-truoc-my-tren-vu-tru-5159629.html
@@ -48,6 +51,9 @@
 - **[4] Bốn bài toán đau đầu của các ngân hàng trung ương năm 2027** – VnExpress Kinh doanh · Fri, 25 Dec 2026
   Lạm phát, rủi ro kinh tế và an ninh từ AI, sức ép chính trị phải nới lỏng tiền tệ đặt bài toán cho các ngân hàng trung ương năm 2027.
   https://vnexpress.net/bon-bai-toan-dau-dau-cua-cac-ngan-hang-trung-uong-nam-2027-5159746.html
+- **[4] Mỹ 'đánh thức' phi đội ném bom hơn 100 tuổi, chuẩn bị đón siêu oanh tạc cơ tàng hình B-21 Raider** – Tuổi Trẻ Thế giới · 12/26/2026 10:59
+  Sau hơn 8 năm ngừng hoạt động, Không quân Mỹ tái kích hoạt Phi đội ném bom số 394 để huấn luyện lực lượng vận hành oanh tạc cơ tàng hình thế hệ mới B-21 Raider.
+  https://tuoitre.vn/my-danh-thuc-phi-doi-nem-bom-hon-100-tuoi-chuan-bi-don-sieu-oanh-tac-co-tang-hinh-b-21-raider-100261226092904424.htm
 - **[4] Tin tức thế giới 26-12: Lệnh ngừng bắn Nga - Ukraine kết thúc; Hồ sơ Epstein tiếp tục gây chia rẽ nước Mỹ** – Tuổi Trẻ Thế giới · 12/26/2026 6:21:
   Nga - Ukraine kết thúc 48 giờ ngừng bắn dịp Giáng sinh; Bộ Tư pháp Mỹ và phe Dân chủ đối đầu vì hồ sơ Epstein.
   https://tuoitre.vn/tin-tuc-the-gioi-26-12-lenh-ngung-ban-nga-ukraine-ket-thuc-ho-so-epstein-tiep-tuc-gay-chia-re-nuoc-my-100261226055842351.htm
@@ -60,9 +66,6 @@
 - **[4] Bão tuyết bủa vây, đe dọa Giáng sinh của hàng triệu người Mỹ** – Tuổi Trẻ Thế giới · 12/24/2026 12:19
   Thời tiết cực đoan khiến hoạt động hàng không, đường sắt và giao thông đường bộ khắp nước Mỹ gián đoạn ngay trước dịp Giáng sinh.
   https://tuoitre.vn/bao-tuyet-bua-vay-de-doa-giang-sinh-cua-hang-trieu-nguoi-my-100261224112927524.htm
-- **[4] Bộ trưởng Chiến tranh Mỹ tự tay phục vụ bữa ăn Giáng sinh cho quân nhân** – Tuổi Trẻ Thế giới · 12/24/2026 8:03:
-  Bộ trưởng Chiến tranh Mỹ Pete Hegseth đã đến căn cứ Fort Bliss để tự tay phục vụ suất ăn Giáng sinh cho 200 binh sĩ làm nhiệm vụ bảo vệ biên giới Mỹ - Mexico.
-  https://tuoitre.vn/bo-truong-chien-tranh-my-tu-tay-phuc-vu-bua-an-giang-sinh-cho-quan-nhan-100261224074152505.htm
 - **[4] CEO OpenAI cảnh báo nguy cơ AI vượt tầm kiểm soát, kêu gọi Mỹ can thiệp** – Thanh Niên Thế giới · Fri, 25 Dec 26 1
   Tổng giám đốc (CEO) OpenAI Sam Altman tiếp tục kêu gọi chính phủ liên bang Mỹ tăng cường giám sát ngành công nghiệp trí tuệ nhân tạo (AI), cho rằng công nghệ này đã vượt qua năng lực của con người ở một số khía cạnh quan
   https://thanhnien.vn/ceo-openai-canh-bao-nguy-co-ai-vuot-tam-kiem-soat-keu-goi-my-can-thiep-185261225104553002.htm
@@ -72,6 +75,3 @@
 - **[4] Điều gì xảy ra khi trẻ em hỏi AI về chuyện giới tính?** – Thanh Niên Thế giới · Thu, 24 Dec 26 1
   Tổ chức vận động chính sách và giáo dục cộng đồng (CFPC, trụ sở Utah, Mỹ) đã phối hợp với Quỹ Seismic (Mỹ) thực hiện chiến dịch cảnh báo về tác động của AI đối với trẻ em, trong đó có giáo dục giới tính.
   https://thanhnien.vn/dieu-gi-xay-ra-khi-tre-em-hoi-ai-ve-tinh-duc-185261224112204565.htm
-- **[4] Mỹ-Trung Quốc gia hạn đình chiến thương mại** – Thanh Niên Thế giới · Thu, 24 Dec 26 1
-  Chính quyền Tổng thống Mỹ Donald Trump ngày 23.12 thông báo Mỹ và Trung Quốc đã nhất trí gia hạn đình chiến thương mại song phương thêm 6 tháng, theo Reuters.
-  https://thanhnien.vn/my-trung-quoc-gia-han-dinh-chien-thuong-mai-185261224141233193.htm
