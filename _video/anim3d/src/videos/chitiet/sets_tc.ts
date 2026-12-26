@@ -183,7 +183,7 @@ export function buildNganHang() {
   g.add(bx(7.7, 0.04, 0.04, tm("#9aa3ad"), 0, 1.7, -1.3));
   // bảng số thứ tự phát sáng + ghế chờ + cây + biển thông tin lãi suất
   g.add(bx(1.5, 0.5, 0.08, tm("#111"), 3.8, 2.3, -2.9)); { const [c, x] = cvs(384, 128); x.fillStyle = "#050505"; x.fillRect(0, 0, 384, 128); x.fillStyle = "#ff3b30"; x.font = `900 64px ${F}`; x.fillText("1024 → 3", 20, 88); const s = gl(ctex(c), 1.4, 0.44, 1.5); s.position.set(3.8, 2.3, -2.85); g.add(s); }
-  g.add(plane(1.2, 1.5, paperTex([["LÃI SUẤT", "#c8202f", 60], ["TIẾT KIỆM", "#1f3d6a", 48], ["1 tháng ... 2,4%", "#222", 34], ["6 tháng ... 4,2%", "#222", 34], ["12 tháng .. 5,1%", "#222", 34], ["(minh hoạ)", "#888", 26]], 1.2, 1.5, "#fffdf3"), -4.2, 1.6, -2.95));
+  g.add(plane(1.2, 1.5, paperTex([["LÃI SUẤT", "#c8202f", 60], ["TIẾT KIỆM", "#1f3d6a", 48], ["Kỳ hạn ngắn", "#222", 34], ["Kỳ hạn dài", "#222", 34], ["Hỏi tại quầy", "#c8202f", 38]], 1.2, 1.5, "#fffdf3"), -4.2, 1.6, -2.95));
   for (let k = 0; k < 5; k++) put(g, "dining_chair_02", -3.2 + k * 0.6, 0, 2.6, Math.PI, { h: 0.9 });
   put(g, "potted_plant_02", 4.8, 0, 2.4, 0, { h: 1.0 }); put(g, "potted_plant_02", -5.0, 0, -0.4, 0, { h: 1.0 }); put(g, "security_camera_01", -5.2, 3.0, -2.7, 2.4, { h: 0.25, blob: 0 });
   for (const x of [-3, 0, 3]) g.add(bx(1.2, 0.05, 0.25, glow(2.0, 2.1, 2.2), x, 3.35, 0.2));
