@@ -51,6 +51,9 @@
 - **[4] Bốn bài toán đau đầu của các ngân hàng trung ương năm 2027** – VnExpress Kinh doanh · Fri, 25 Dec 2026
   Lạm phát, rủi ro kinh tế và an ninh từ AI, sức ép chính trị phải nới lỏng tiền tệ đặt bài toán cho các ngân hàng trung ương năm 2027.
   https://vnexpress.net/bon-bai-toan-dau-dau-cua-cac-ngan-hang-trung-uong-nam-2027-5159746.html
+- **[4] Ông Elon Musk nói nghị sĩ Mỹ 'phản quốc' vì đòi điều tra Starlink ở Ukraine** – Tuổi Trẻ Thế giới · 12/26/2026 3:37:
+  Tỉ phú Elon Musk gọi một nghị sĩ là "kẻ phản bội", sau khi ông này đòi điều tra việc hạn chế Starlink tại Ukraine.
+  https://tuoitre.vn/ong-elon-musk-noi-nghi-si-my-phan-quoc-vi-doi-dieu-tra-starlink-o-ukraine-100261226133807756.htm
 - **[4] Mỹ 'đánh thức' phi đội ném bom hơn 100 tuổi, chuẩn bị đón siêu oanh tạc cơ tàng hình B-21 Raider** – Tuổi Trẻ Thế giới · 12/26/2026 10:59
   Sau hơn 8 năm ngừng hoạt động, Không quân Mỹ tái kích hoạt Phi đội ném bom số 394 để huấn luyện lực lượng vận hành oanh tạc cơ tàng hình thế hệ mới B-21 Raider.
   https://tuoitre.vn/my-danh-thuc-phi-doi-nem-bom-hon-100-tuoi-chuan-bi-don-sieu-oanh-tac-co-tang-hinh-b-21-raider-100261226092904424.htm
@@ -72,6 +75,3 @@
 - **[4] CEO OpenAI cảnh báo nguy cơ AI vượt tầm kiểm soát, kêu gọi Mỹ can thiệp** – Thanh Niên Thế giới · Fri, 25 Dec 26 1
   Tổng giám đốc (CEO) OpenAI Sam Altman tiếp tục kêu gọi chính phủ liên bang Mỹ tăng cường giám sát ngành công nghiệp trí tuệ nhân tạo (AI), cho rằng công nghệ này đã vượt qua năng lực của con người ở một số khía cạnh quan
   https://thanhnien.vn/ceo-openai-canh-bao-nguy-co-ai-vuot-tam-kiem-soat-keu-goi-my-can-thiep-185261225104553002.htm
-- **[4] Bão lớn, tuyết dày càn quét Mỹ, hơn 6.000 chuyến bay bị hoãn** – Thanh Niên Thế giới · Fri, 25 Dec 26 0
-  Đợt bão mạnh đã gây mưa lớn, tuyết rơi dày và gió giật khắp nhiều khu vực ở Mỹ trong ngày 24.12, làm gián đoạn hàng ngàn chuyến bay và khiến gần 275.000 khách hàng mất điện.
-  https://thanhnien.vn/bao-lon-tuyet-day-can-quet-my-hon-6000-chuyen-bay-bi-hoan-185261225070023153.htm
