@@ -180,3 +180,11 @@ Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D
 - Đề xuất/dự thảo ≠ đã ban hành. Tra văn bản cùng đề 60 ngày gần nhất.
 - Không trùng: danh sách 23/12 + 25/12 + VAT riêng xăng dầu, năng suất lao động, khí thải xe máy, Indonesia, Mỹ 1933, đổi tiền lẻ Tết, trợ cấp nghỉ hưu, nhiều tài khoản, chứng chỉ tiền gửi, Anh 1992.
 - Mỗi biên kịch ≤18 lượt WebSearch/WebFetch; WebFetch chỉ mở được link do WebSearch trả về. WiData KHÔNG gọi.
+
+## Bổ sung 27/12 01:00 (NV1 – lượt 27/12: 5 video 2/1/2027 thứ Bảy, giữa kỳ nghỉ Tết Dương lịch)
+- HÔM NAY 27/12/2026 (Chủ nhật). Video đăng 2/1/2027 (thứ Bảy). Mốc truyện ≤ 1/1/2027 VÀ sau ngày ra tin; tin mới nhất đọc được là 26–27/12. 1/1–3/1 ngân hàng, sàn, cơ quan nhà nước NGHỈ. Kiểm THỨ bằng python datetime.
+- Giữ mọi luật 25/12 và 26/12 (bối cảnh xoay vòng ≥4, pk ≤25% 3D, ≥30% lời ở 3D, 5–8 ảnh 'File:' Commons hợp lời, cuộc gọi ≤3 câu × ≤45 ký tự, số 101–109 có "linh", ba câu hỏi không gợi hướng).
+- NẾN/biểu đồ ở chương đầu KHÔNG chạy tới mốc thời gian của manh mối. Phép tính gia đình thử cả LÚC BÌNH THƯỜNG. Mua rải nhiều lần thì "chờ mấy năm" chỉ nói cho từng lần mua. Tin nước ngoài: tên nước ở ĐẦU tiêu đề.
+- LỘ LỜI GIẢI: ghi 1 câu lời giải mỗi chi tiết ở comment đầu script, grep ý đó trong tiêu đề/bìa/badge/MT/fb_post/cap/lời trước chương ghép.
+- Không trùng: danh sách 23–26/12 + kế hoạch tiền 2027, VAT 10%, 10 năm vàng–lương, Campuchia 500 đô, Philippines–Hàn Quốc.
+- Mỗi biên kịch ≤18 lượt WebSearch/WebFetch; WebFetch chỉ mở được link do WebSearch trả về. WiData KHÔNG gọi.
