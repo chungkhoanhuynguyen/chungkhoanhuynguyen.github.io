@@ -188,3 +188,7 @@ Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D
 - LỘ LỜI GIẢI: ghi 1 câu lời giải mỗi chi tiết ở comment đầu script, grep ý đó trong tiêu đề/bìa/badge/MT/fb_post/cap/lời trước chương ghép.
 - Không trùng: danh sách 23–26/12 + kế hoạch tiền 2027, VAT 10%, 10 năm vàng–lương, Campuchia 500 đô, Philippines–Hàn Quốc.
 - Mỗi biên kịch ≤18 lượt WebSearch/WebFetch; WebFetch chỉ mở được link do WebSearch trả về. WiData KHÔNG gọi.
+
+## Bổ sung 27/12 01:20 (lỗi người chấm bắt lượt 27/12 – 5 video 2/1)
+- Định nghĩa của cơ quan này không gán cho số của cơ quan khác (TC). So hai kênh giữ tiền: thử đổi cả mốc BẮT ĐẦU (VD). Trợ giá/ưu đãi nước ngoài: có dành cho người nước ngoài không (ML). Giá/thuế đổi: so cả với kỳ gần nhất (TD). Ngưỡng luật: đủ mọi điều kiện đi kèm (XC).
+- Tiêu đề không dùng số tự chia; số giả định của nhân vật trên bìa là cấm.
