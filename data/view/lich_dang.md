@@ -1,7 +1,6 @@
-# Lịch đăng kênh chính 2026-12-26
-ĐỦ: 5 video dài mới (cần 5)
-- 329.200 Quán Ăn, Doanh Thu Tăng 6,55%: Vì Sao Vẫn Ế?
-- Mất Việc Cuối Năm: 706.000 Người Lĩnh Trợ Cấp Bao Nhiêu?
-- Argentina 2001: 1 Peso Bằng 1 Đô, Rồi 3,9 – Tiền Gửi Sao?
-- Đấu Giá Đất Thanh Oai: 68 Lô Trúng, Chỉ 13 Lô Nộp Đủ Tiền
-- Ngân Sách 2027: Chi 4,07 Triệu Tỷ, 43% Để Đầu Tư, Ai Trả?
+# Lịch đăng kênh chính 2026-12-27
+THIẾU: 4 video dài mới (cần 5)
+- Síp 2013: Tiền Gửi Lớn Mất 47,5% – Sổ 900 Triệu Có Sao?
+- Nợ Thái Giảm Còn 85,2%, Tiệm Cầm Đồ Lại Tăng 18%: Vì Sao?
+- Nhật Bỏ Trống 9 Triệu Căn Nhà, Cho Không Ai Lấy: Vì Sao?
+- Nhà 5 Tỷ Cho Thuê Lời 2,4%, Gửi Sổ 5,4%: Vì Sao Vẫn Giữ?
