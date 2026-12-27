@@ -21,18 +21,15 @@
 - **[5] Xuất khẩu sầu riêng lập kỷ lục nhưng chủ yếu xuất sang Trung Quốc** – VnExpress Kinh doanh · Thu, 24 Dec 2026
   Xuất khẩu sầu riêng đạt 4,3 tỷ USD sau 11 tháng, vượt kỷ lục cả năm ngoái, nhưng gần 96% kim ngạch đến từ Trung Quốc.
   https://vnexpress.net/xuat-khau-sau-rieng-lap-ky-luc-nhung-chu-yeu-xuat-sang-trung-quoc-5159589.html
-- **[5] Ông Trump để ngỏ khả năng ký dự luật siết xuất khẩu chip AI** – VnExpress Kinh doanh · Wed, 23 Dec 2026
-  Tổng thống Donald Trump đang cân nhắc ký dự luật siết xuất khẩu chip AI, nhưng cho rằng Mỹ chỉ nên cấm bán các dòng tiên tiến nhất cho Trung Quốc.
-  https://vnexpress.net/ong-trump-de-ngo-kha-nang-ky-du-luat-siet-xuat-khau-chip-ai-5159443.html
+- **[5] Bộ trưởng Chiến tranh Mỹ bị chỉ trích vì tuyển dư hàng ngàn binh sĩ** – Tuổi Trẻ Thế giới · 12/27/2026 1:13:
+  Mỹ tuyển vượt chỉ tiêu hàng ngàn binh sĩ, gây thêm áp lực lên ngân sách quốc phòng giữa xung đột với Iran.
+  https://tuoitre.vn/bo-truong-chien-tranh-my-bi-chi-trich-vi-tuyen-du-hang-ngan-binh-si-100261227113135048.htm
 - **[5] Nhóm vũ trang thân Iran cảnh báo người dân lập tức tránh xa Đại sứ quán Mỹ ở Iraq** – Tuổi Trẻ Thế giới · 12/26/2026 9:54:
   Nhóm vũ trang Kataib Hezbollah (KH) được Iran hậu thuẫn vừa phát cảnh báo yêu cầu người dân sống gần Đại sứ quán Mỹ tại thủ đô Baghdad rời khỏi khu vực.
   https://tuoitre.vn/nhom-vu-trang-than-iran-canh-bao-nguoi-dan-lap-tuc-tranh-xa-dai-su-quan-my-o-iraq-10026122621332965.htm
 - **[5] Chiến sự Mỹ - Iran sẽ đi về đâu trong năm 2027?** – Tuổi Trẻ Thế giới · 12/26/2026 11:04
   Liệu bước đột phá ngoại giao có thể xảy ra khi cả Mỹ và Iran đều đang muốn chứng minh chiến thắng? Giá dầu sẽ neo ở mức giá nào trong năm 2027?
   https://tuoitre.vn/chien-su-my-iran-se-di-ve-dau-trong-nam-2027-100261226094746547.htm
-- **[5] Campuchia chỉ thị khẩn, giới hạn giao dịch liên ngân hàng ở mức 500 USD do lo ngại tấn công mạng** – Tuổi Trẻ Thế giới · 12/25/2026 9:44:
-  Campuchia áp hạn mức 500 USD mỗi giao dịch chuyển tiền liên ngân hàng và thanh toán QR trong hai tuần.
-  https://tuoitre.vn/campuchia-chi-thi-khan-gioi-han-giao-dich-lien-ngan-hang-o-muc-500-usd-do-lo-ngai-tan-cong-mang-100261225092234785.htm
 - **[5] IRGC gửi 'thông điệp Giáng sinh' tới Mỹ, dọa phá hủy hạ tầng AI** – Thanh Niên Thế giới · Sat, 26 Dec 26 1
   Lực lượng Vệ binh cách mạng Hồi giáo Iran (IRGC) đe dọa phá hủy cơ sở hạ tầng trí tuệ nhân tạo (AI) có liên hệ với Mỹ tại Trung Đông, sau lời cảnh báo của Tổng thống Mỹ Donald Trump.
   https://thanhnien.vn/irgc-gui-thong-diep-giang-sinh-toi-my-doa-pha-huy-ha-tang-ai-185261226100311526.htm
@@ -51,9 +48,6 @@
 - **[4] Những gia đình Mỹ chật vật sắm đồ chơi Giáng sinh cho con** – VnExpress Thế giới · Fri, 25 Dec 2026
   Chính sách thuế và cuộc chiến với Iran đã khiến giá đồ chơi ở Mỹ tăng mạnh, buộc nhiều phụ huynh phải cân nhắc kỹ hơn quà Giáng sinh cho con cái.
   https://vnexpress.net/nhung-gia-dinh-my-chat-vat-sam-do-choi-giang-sinh-cho-con-5159660.html
-- **[4] Những chủ trọ Mỹ lao đao vì chiến dịch truy quét nhập cư** – VnExpress Thế giới · Thu, 24 Dec 2026
-  Các cuộc truy quét nhập cư ráo riết khiến người thuê nhà rời đi, nhiều chủ nhà trọ Mỹ giảm nguồn thu, đối mặt nguy cơ bị tịch biên tài sản.
-  https://vnexpress.net/nhung-chu-tro-my-lao-dao-vi-chien-dich-truy-quet-nhap-cu-5159556.html
 - **[4] Hai ngân hàng đầu tiên được cấp phép ở trung tâm tài chính** – VnExpress Kinh doanh · Sun, 27 Dec 2026
   Techcombank International và MB Global vừa được cấp phép thành lập và hoạt động tại Trung tâm tài chính quốc tế Việt Nam tại TP HCM (VIFC-HCMC).
   https://vnexpress.net/hai-ngan-hang-dau-tien-duoc-cap-phep-o-trung-tam-tai-chinh-5160651.html
@@ -75,3 +69,9 @@
 - **[4] Tin tức thế giới 26-12: Lệnh ngừng bắn Nga - Ukraine kết thúc; Hồ sơ Epstein tiếp tục gây chia rẽ nước Mỹ** – Tuổi Trẻ Thế giới · 12/26/2026 6:21:
   Nga - Ukraine kết thúc 48 giờ ngừng bắn dịp Giáng sinh; Bộ Tư pháp Mỹ và phe Dân chủ đối đầu vì hồ sơ Epstein.
   https://tuoitre.vn/tin-tuc-the-gioi-26-12-lenh-ngung-ban-nga-ukraine-ket-thuc-ho-so-epstein-tiep-tuc-gay-chia-re-nuoc-my-100261226055842351.htm
+- **[4] Mỹ, Nga thu về thêm 120 tỉ USD nhờ giá dầu khí tăng trong năm 2026** – Tuổi Trẻ Thế giới · 12/25/2026 3:47:
+  Trong năm 2026, các nước nhập khẩu dầu khí trên thế giới đã phải trả nhiều hơn 680 tỉ USD so với dự kiến trước đó.
+  https://tuoitre.vn/my-nga-thu-ve-them-120-ti-usd-nho-gia-dau-khi-tang-trong-nam-2026-100261225151110603.htm
+- **[4] VIFC-HCMC trao giấy phép cho 2 ngân hàng thành viên, mở đường cho những giao dịch đầu tiên trong 2027** – Tuổi Trẻ Kinh doanh · 12/27/2026 3:17:
+  Trung tâm tài chính quốc tế Việt Nam tại TP.HCM (VIFC-HCMC) tổ chức Lễ trao Giấy phép thành lập và hoạt động cho Ngân hàng TNHH MTV Kỹ Thương Quốc tế (Techcombank International) và Ngân hàng TNHH Một thành viên MB Toàn c
+  https://tuoitre.vn/vifc-hcmc-trao-giay-phep-cho-2-ngan-hang-thanh-vien-mo-duong-cho-nhung-giao-dich-dau-tien-trong-2027-100261227134624243.htm
