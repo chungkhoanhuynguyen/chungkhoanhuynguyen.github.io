@@ -33,6 +33,9 @@
 - **[5] IRGC gửi 'thông điệp Giáng sinh' tới Mỹ, dọa phá hủy hạ tầng AI** – Thanh Niên Thế giới · Sat, 26 Dec 26 1
   Lực lượng Vệ binh cách mạng Hồi giáo Iran (IRGC) đe dọa phá hủy cơ sở hạ tầng trí tuệ nhân tạo (AI) có liên hệ với Mỹ tại Trung Đông, sau lời cảnh báo của Tổng thống Mỹ Donald Trump.
   https://thanhnien.vn/irgc-gui-thong-diep-giang-sinh-toi-my-doa-pha-huy-ha-tang-ai-185261226100311526.htm
+- **[4] Iraq cảnh báo dùng 'nắm đấm thép' với dân quân thân Iran** – VnExpress Thế giới · Sun, 27 Dec 2026
+  Cơ quan Chống khủng bố Iraq cảnh cáo nhóm vũ trang Kataib Hezbollah, sau khi dân quân thân Iran yêu cầu người dân Baghdad tránh xa đại sứ quán Mỹ.
+  https://vnexpress.net/iraq-canh-bao-dung-nam-dam-thep-voi-dan-quan-than-iran-5160625.html
 - **[4] Cuộc thử nghiệm hé lộ ưu thế của Trung Quốc trước Mỹ trên vũ trụ** – VnExpress Thế giới · Sat, 26 Dec 2026
   Trung Quốc dường như đã đi trước Mỹ khi phóng thử tên lửa đánh chặn trên không gian, công nghệ mà Washington chưa có hoặc chưa thử nghiệm.
   https://vnexpress.net/cuoc-thu-nghiem-he-lo-uu-the-cua-trung-quoc-truoc-my-tren-vu-tru-5159629.html
@@ -72,6 +75,3 @@
 - **[4] Từ 1-1-2027, thuế VAT đối với hàng hóa, dịch vụ trở lại mức 10%** – Tuổi Trẻ Kinh doanh · 12/26/2026 2:07:
   Chính sách giảm 2% thuế giá trị gia tăng (VAT) theo Nghị quyết số 204 của Quốc hội sẽ hết hiệu lực vào ngày 31-12-2026, do vậy hàng hóa, dịch vụ đang được giảm thuế sẽ trở lại mức 10% từ ngày 1-1-2027.
   https://tuoitre.vn/tu-1-1-2027-thue-vat-doi-voi-hang-hoa-dich-vu-tro-lai-muc-10-100261226130239484.htm
-- **[4] CEO OpenAI cảnh báo nguy cơ AI vượt tầm kiểm soát, kêu gọi Mỹ can thiệp** – Thanh Niên Thế giới · Fri, 25 Dec 26 1
-  Tổng giám đốc (CEO) OpenAI Sam Altman tiếp tục kêu gọi chính phủ liên bang Mỹ tăng cường giám sát ngành công nghiệp trí tuệ nhân tạo (AI), cho rằng công nghệ này đã vượt qua năng lực của con người ở một số khía cạnh quan
-  https://thanhnien.vn/ceo-openai-canh-bao-nguy-co-ai-vuot-tam-kiem-soat-keu-goi-my-can-thiep-185261225104553002.htm
