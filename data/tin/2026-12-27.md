@@ -57,6 +57,9 @@
 - **[4] Bốn bài toán đau đầu của các ngân hàng trung ương năm 2027** – VnExpress Kinh doanh · Fri, 25 Dec 2026
   Lạm phát, rủi ro kinh tế và an ninh từ AI, sức ép chính trị phải nới lỏng tiền tệ đặt bài toán cho các ngân hàng trung ương năm 2027.
   https://vnexpress.net/bon-bai-toan-dau-dau-cua-cac-ngan-hang-trung-uong-nam-2027-5159746.html
+- **[4] Kệ ai đeo đuổi AI, chàng trai người Mỹ đi làm... cái xô** – Tuổi Trẻ Thế giới · 12/27/2026 6:05:
+  Không chip xử lý, không AI, một chiếc xô nhựa màu xanh đơn giản vẫn có thể trở thành hiện tượng mạng khiến nhiều người háo hức muốn sở hữu.
+  https://tuoitre.vn/ke-ai-deo-duoi-ai-chang-trai-nguoi-my-di-lam-cai-xo-100261226043003445.htm
 - **[4] Kyrgyzstan, Kazakhstan và Tajikistan siết kiểm dịch biên giới sau khi Trung Quốc có ca nhiễm MERS** – Tuổi Trẻ Thế giới · 12/27/2026 11:15
   Kyrgyzstan, Kazakhstan và Tajikistan tăng cường kiểm dịch tại biên giới sau khi Trung Quốc ghi nhận 3 ca nhiễm MERS.
   https://tuoitre.vn/kyrgyzstan-kazakhstan-va-tajikistan-siet-kiem-dich-bien-gioi-sau-khi-trung-quoc-co-ca-nhiem-mers-100261227094157885.htm
@@ -72,6 +75,3 @@
 - **[4] Mỹ, Nga thu về thêm 120 tỉ USD nhờ giá dầu khí tăng trong năm 2026** – Tuổi Trẻ Thế giới · 12/25/2026 3:47:
   Trong năm 2026, các nước nhập khẩu dầu khí trên thế giới đã phải trả nhiều hơn 680 tỉ USD so với dự kiến trước đó.
   https://tuoitre.vn/my-nga-thu-ve-them-120-ti-usd-nho-gia-dau-khi-tang-trong-nam-2026-100261225151110603.htm
-- **[4] VIFC-HCMC trao giấy phép cho 2 ngân hàng thành viên, mở đường cho những giao dịch đầu tiên trong 2027** – Tuổi Trẻ Kinh doanh · 12/27/2026 3:17:
-  Trung tâm tài chính quốc tế Việt Nam tại TP.HCM (VIFC-HCMC) tổ chức Lễ trao Giấy phép thành lập và hoạt động cho Ngân hàng TNHH MTV Kỹ Thương Quốc tế (Techcombank International) và Ngân hàng TNHH Một thành viên MB Toàn c
-  https://tuoitre.vn/vifc-hcmc-trao-giay-phep-cho-2-ngan-hang-thanh-vien-mo-duong-cho-nhung-giao-dich-dau-tien-trong-2027-100261227134624243.htm
