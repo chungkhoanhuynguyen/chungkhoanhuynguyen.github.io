@@ -1,5 +1,8 @@
 # Tin nóng 2026-12-27 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
+- **[6] Đồ chơi AI bội thu ở Trung Quốc** – VnExpress Kinh doanh · Sun, 27 Dec 2026
+  Doanh số đồ chơi AI tăng vọt, mang về hàng tỷ USD tại Trung Quốc, nơi phụ huynh bận rộn cần sản phẩm có thể trò chuyện cùng con.
+  https://vnexpress.net/do-choi-ai-boi-thu-o-trung-quoc-5160641.html
 - **[6] Mỹ - Trung Quốc tiếp tục gia hạn thỏa thuận đình chiến thương mại** – VnExpress Kinh doanh · Thu, 24 Dec 2026
   Quan chúc Mỹ thông báo nước này và Trung Quốc sẽ gia hạn thêm 6 tháng với thỏa thuận về đất hiếm, khoáng sản, giảm thuế nhập khẩu hai bên đạt được năm ngoái.
   https://vnexpress.net/my-trung-quoc-tiep-tuc-gia-han-thoa-thuan-dinh-chien-thuong-mai-5159640.html
@@ -51,12 +54,18 @@
 - **[4] Những chủ trọ Mỹ lao đao vì chiến dịch truy quét nhập cư** – VnExpress Thế giới · Thu, 24 Dec 2026
   Các cuộc truy quét nhập cư ráo riết khiến người thuê nhà rời đi, nhiều chủ nhà trọ Mỹ giảm nguồn thu, đối mặt nguy cơ bị tịch biên tài sản.
   https://vnexpress.net/nhung-chu-tro-my-lao-dao-vi-chien-dich-truy-quet-nhap-cu-5159556.html
+- **[4] Hai ngân hàng đầu tiên được cấp phép ở trung tâm tài chính** – VnExpress Kinh doanh · Sun, 27 Dec 2026
+  Techcombank International và MB Global vừa được cấp phép thành lập và hoạt động tại Trung tâm tài chính quốc tế Việt Nam tại TP HCM (VIFC-HCMC).
+  https://vnexpress.net/hai-ngan-hang-dau-tien-duoc-cap-phep-o-trung-tam-tai-chinh-5160651.html
 - **[4] Thuế VAT với nhiều hàng hóa, dịch vụ trở lại mức 10% từ đầu 2027** – VnExpress Kinh doanh · Fri, 25 Dec 2026
   Hàng hóa, dịch vụ đang được giảm thuế giá trị gia tăng (VAT) xuống 8% sẽ trở lại mức 10% từ ngày 1/1/2027, theo Bộ Tài chính.
   https://vnexpress.net/thue-vat-voi-nhieu-hang-hoa-dich-vu-tro-lai-muc-10-tu-dau-2027-5160306.html
 - **[4] Bốn bài toán đau đầu của các ngân hàng trung ương năm 2027** – VnExpress Kinh doanh · Fri, 25 Dec 2026
   Lạm phát, rủi ro kinh tế và an ninh từ AI, sức ép chính trị phải nới lỏng tiền tệ đặt bài toán cho các ngân hàng trung ương năm 2027.
   https://vnexpress.net/bon-bai-toan-dau-dau-cua-cac-ngan-hang-trung-uong-nam-2027-5159746.html
+- **[4] Kyrgyzstan, Kazakhstan và Tajikistan siết kiểm dịch biên giới sau khi Trung Quốc có ca nhiễm MERS** – Tuổi Trẻ Thế giới · 12/27/2026 11:15
+  Kyrgyzstan, Kazakhstan và Tajikistan tăng cường kiểm dịch tại biên giới sau khi Trung Quốc ghi nhận 3 ca nhiễm MERS.
+  https://tuoitre.vn/kyrgyzstan-kazakhstan-va-tajikistan-siet-kiem-dich-bien-gioi-sau-khi-trung-quoc-co-ca-nhiem-mers-100261227094157885.htm
 - **[4] Ông Elon Musk nói nghị sĩ Mỹ 'phản quốc' vì đòi điều tra Starlink ở Ukraine** – Tuổi Trẻ Thế giới · 12/26/2026 3:37:
   Tỉ phú Elon Musk gọi một nghị sĩ là "kẻ phản bội", sau khi ông này đòi điều tra việc hạn chế Starlink tại Ukraine.
   https://tuoitre.vn/ong-elon-musk-noi-nghi-si-my-phan-quoc-vi-doi-dieu-tra-starlink-o-ukraine-100261226133807756.htm
@@ -66,12 +75,3 @@
 - **[4] Tin tức thế giới 26-12: Lệnh ngừng bắn Nga - Ukraine kết thúc; Hồ sơ Epstein tiếp tục gây chia rẽ nước Mỹ** – Tuổi Trẻ Thế giới · 12/26/2026 6:21:
   Nga - Ukraine kết thúc 48 giờ ngừng bắn dịp Giáng sinh; Bộ Tư pháp Mỹ và phe Dân chủ đối đầu vì hồ sơ Epstein.
   https://tuoitre.vn/tin-tuc-the-gioi-26-12-lenh-ngung-ban-nga-ukraine-ket-thuc-ho-so-epstein-tiep-tuc-gay-chia-re-nuoc-my-100261226055842351.htm
-- **[4] Mỹ, Nga thu về thêm 120 tỉ USD nhờ giá dầu khí tăng trong năm 2026** – Tuổi Trẻ Thế giới · 12/25/2026 3:47:
-  Trong năm 2026, các nước nhập khẩu dầu khí trên thế giới đã phải trả nhiều hơn 680 tỉ USD so với dự kiến trước đó.
-  https://tuoitre.vn/my-nga-thu-ve-them-120-ti-usd-nho-gia-dau-khi-tang-trong-nam-2026-100261225151110603.htm
-- **[4] Tin tức thế giới 25-12: Tổng thống Trump quyết định về dự luật chip, Trung Quốc cảnh báo 'đáp trả kiên quyết'** – Tuổi Trẻ Thế giới · 12/25/2026 6:28:
-  Ông Putin nói lệnh ngừng bắn giữa Nga và Ukraine nhìn chung vẫn được duy trì; Động đất mạnh 6 độ ở phía nam Philippines.
-  https://tuoitre.vn/tin-tuc-the-gioi-25-12-tong-thong-trump-quyet-dinh-ve-du-luat-chip-trung-quoc-canh-bao-dap-tra-kien-quyet-100261225052945614.htm
-- **[4] Từ 1-1-2027, thuế VAT đối với hàng hóa, dịch vụ trở lại mức 10%** – Tuổi Trẻ Kinh doanh · 12/26/2026 2:07:
-  Chính sách giảm 2% thuế giá trị gia tăng (VAT) theo Nghị quyết số 204 của Quốc hội sẽ hết hiệu lực vào ngày 31-12-2026, do vậy hàng hóa, dịch vụ đang được giảm thuế sẽ trở lại mức 10% từ ngày 1-1-2027.
-  https://tuoitre.vn/tu-1-1-2027-thue-vat-doi-voi-hang-hoa-dich-vu-tro-lai-muc-10-100261226130239484.htm
