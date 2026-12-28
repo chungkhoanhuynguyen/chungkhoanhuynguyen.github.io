@@ -13,6 +13,19 @@ CSS = re.search(r'CSS = """(.*?)"""', src, re.S).group(1)
 EXN = {"H": "HOSE", "X": "HNX", "U": "UPCoM"}
 now = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(hours=7)
 today = now.strftime("%Y-%m-%d")
+# (28/12) lastmod thật: chỉ đổi ngày khi nội dung trang đổi (bỏ qua ngày giờ in trên trang). Trước đây mọi trang bị ghi "hôm nay" mỗi lượt nên Google khó tin ngày cập nhật.
+import hashlib
+_LMP = os.path.join(ROOT, "_hoc/lastmod.json")
+try: _LM0 = json.load(open(_LMP, encoding="utf-8"))
+except Exception: _LM0 = {}
+LM = {}
+def ghi(fn, t):
+    k = "/" + fn.replace("index.html", "")
+    n = re.sub(r"\d{4}-\d\d-\d\d|\d{1,2}/\d{1,2}/\d{4}|\d{1,2}:\d\d", "", t)
+    h = hashlib.md5(n.encode()).hexdigest()[:12]; o = _LM0.get(k)
+    d = o[1] if o and o[0] == h and o[1] <= today else today
+    LM[k] = [h, d]
+    open(os.path.join(ROOT, fn), "w", encoding="utf-8").write(t.replace(f'"dateModified": "{today}"', f'"dateModified": "{d}"'))
 
 def nf(x, d=2):
     if x is None: return "–"
@@ -344,7 +357,7 @@ for s in SYMS:
     P.append('<p>Mới đầu tư? Đọc <a href="/f0/pe-la-gi.html">P/E là gì</a>, <a href="/f0/cach-doc-bang-gia-chung-khoan.html">cách đọc bảng giá</a> và <a href="/f0/">cẩm nang F0</a>.</p>')
     P.append("</article></main>" + FOOT)
     fn = f"ma/{s}.html"; keep.add(fn); made.append(s)
-    open(os.path.join(ROOT, fn), "w", encoding="utf-8").write("\n".join(P))
+    ghi(fn, "\n".join(P))
 
 soi3.tat_ca(); print("soi3: the tren", len(N3), "trang ma")
 url = B + "/ma/"
@@ -357,7 +370,7 @@ for code, nm in (("H", "HOSE"), ("X", "HNX"), ("U", "UPCoM")):
     L = [t for t in made if S[t][1] == code]
     if L: P.append(f"<h2>Sàn {nm}</h2><div class='az'>" + "".join(f'<a href="/ma/{t}.html">{t}</a><br>' for t in L) + "</div>")
 P.append("</main>" + FOOT)
-open(os.path.join(ROOT, "ma/index.html"), "w", encoding="utf-8").write("\n".join(P))
+ghi("ma/index.html", "\n".join(P))
 for f in os.listdir(os.path.join(ROOT, "ma")):
     if f != "index.html" and "ma/" + f not in keep: os.remove(os.path.join(ROOT, "ma", f))
 
@@ -370,7 +383,7 @@ def page(fn, title, desc, h1, body, ld_extra=None):
         {"@type": "WebPage", "name": title, "description": desc, "url": url, "inLanguage": "vi", "dateModified": today,
          "publisher": {"@type": "Organization", "name": "Chứng Khoán Huy Nguyễn", "url": B + "/"}}] + (ld_extra or [])}
     P = [head(title, desc, url, ld), "<main><article>", f'<div class="bc"><a href="/">Trang chủ</a> › {e(h1)}</div><h1>{e(h1)}</h1>'] + body + ["</article></main>" + FOOT]
-    open(os.path.join(ROOT, fn), "w", encoding="utf-8").write("\n".join(P))
+    ghi(fn, "\n".join(P))
     return url
 CTA = ('<div class="cta"><a class="btn b1" href="/mo-tai-khoan-chung-khoan.html">Mở tài khoản chứng khoán</a>'
        '<a class="btn b2" href="https://zalo.me/0365188286" rel="noopener">Tư vấn 1:1 qua Zalo</a><a class="btn b2" href="https://zalo.me/g/jbnbiq994" rel="noopener">Nhóm Zalo cộng đồng</a><a class="btn b2" href="/#hoidap">Hỏi đáp PRO</a></div>')
@@ -744,8 +757,8 @@ EXTRA.append(page(bts.TRANG, bts.tieu_de(), "Bản tin chứng khoán sáng: VN-
      "Bản tin chứng khoán sáng", body, _faq(fqt)))
 sp = os.path.join(ROOT, "sitemap.xml"); sm = open(sp, encoding="utf-8").read()
 sm = re.sub(r"<url><loc>" + re.escape(B) + r"/(ma/[^<]*|thi-truong-chung-khoan-hom-nay\.html|dinh-gia-co-phieu\.html|tu-van-dau-tu-chung-khoan\.html|gioi-thieu\.html|tac-gia-huy-nguyen\.html|lien-he\.html|chinh-sach-bao-mat\.html|the-gioi-hang-hoa\.html|ket-qua-kinh-doanh-quy\.html|soi-ma-mien-phi\.html|gia-vang-sjc-hom-nay\.html|may-tinh-vay-mua-nha\.html|phep-thu-no\.html|lai-suat-tiet-kiem-ngan-hang\.html|so-sanh-100-trieu\.html|ban-tin-sang\.html|dich-vu-kenh-youtube\.html)</loc>.*?</url>\n", "", sm)
-add = "".join(f"<url><loc>{u}</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>\n" for u in EXTRA) + f"<url><loc>{B}/ma/</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>\n" + \
-      "".join(f"<url><loc>{B}/ma/{t}.html</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>\n" for t in made)
+add = "".join(f"<url><loc>{u}</loc><lastmod>{LM[u[len(B):]][1]}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>\n" for u in EXTRA) + f"<url><loc>{B}/ma/</loc><lastmod>{LM['/ma/'][1]}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>\n" + \
+      "".join(f"<url><loc>{B}/ma/{t}.html</loc><lastmod>{LM[f'/ma/{t}.html'][1]}</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>\n" for t in made)
 sm = sm.replace("</urlset>", add + "</urlset>")
 open(sp, "w", encoding="utf-8").write(sm)
 # Web 10/12 (SEO_AUDIT mục 8): sitemap con theo nhóm để đo lập chỉ mục từng nhóm trong GSC; sitemap.xml vẫn đủ mọi URL (không đổi)
@@ -755,5 +768,7 @@ for _u in re.findall(r"<url>.*?</url>", sm, re.S):
     _grp["f0" if _l.startswith("/f0/") else "ma" if _l.startswith("/ma/") else "hoc" if _l.startswith(("/hoc/", "/chu-de/")) else "trang"].append(_u)
 for _k, _v in _grp.items():
     open(os.path.join(ROOT, f"sitemap-{_k}.xml"), "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(_v) + "\n</urlset>\n")
+json.dump(LM, open(_LMP, "w", encoding="utf-8"), indent=0, sort_keys=True)
+print("lastmod giu ngay cu:", sum(v[1] != today for v in LM.values()), "/", len(LM))
 print("sitemap nhom:", {k: len(v) for k, v in _grp.items()})
 print("ma:", len(made), "trang")
