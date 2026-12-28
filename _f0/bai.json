@@ -114,7 +114,7 @@
 "viet_day": true,
 "add": [],
 "title": "VN-Index là gì? Chỉ số chứng khoán phản ánh điều gì",
-"desc": "VN-Index là gì, tính thế nào, vì sao VN-Index tăng mà cổ phiếu của mình vẫn giảm, VN30 và HNX-Index khác gì.",
+"desc": "VN-Index là gì, tính thế nào, vì sao VN-Index tăng mà cổ phiếu của mình vẫn giảm, VN30 và UPCoM-Index khác gì.",
 "body": [
 [
 "p",
@@ -166,7 +166,7 @@
 "ul",
 [
 "<b>VN30:</b> gồm 30 cổ phiếu vốn hóa và thanh khoản lớn nhất HOSE, đại diện nhóm cổ phiếu vốn hóa lớn. Xem <a href='/f0/vn30-la-gi.html'>VN30 là gì</a>.",
-"<b>HNX-Index:</b> đại diện sàn Hà Nội.",
+"<b>HNX-Index:</b> chỉ số cũ của sàn Hà Nội, dừng tính từ 28/12/2026 khi cổ phiếu HNX <a href=\"/f0/co-phieu-hnx-chuyen-sang-hose.html\">chuyển sang HOSE</a>.",
 "<b>UPCoM-Index:</b> đại diện thị trường UPCoM, thanh khoản thường thấp hơn."
 ]
 ],
@@ -222,7 +222,7 @@
 "phan-tich-co-ban-va-ky-thuat",
 "chung-khoan-la-gi"
 ],
-"mod": "2026-12-26"
+"mod": "2026-12-28"
 },
 {
 "slug": "mo-tai-khoan-chung-khoan",
@@ -2509,8 +2509,8 @@
 "grp": 2,
 "slug": "cac-loai-lenh-chung-khoan",
 "kw": "các loại lệnh chứng khoán",
-"title": "Các loại lệnh chứng khoán: LO, ATO, ATC, MP và giờ giao dịch",
-"desc": "Các loại lệnh chứng khoán LO, ATO, ATC, MP, PLO là gì, dùng lúc nào, giờ giao dịch từng phiên trên HOSE, HNX, UPCoM. Giải thích dễ hiểu kèm ví dụ cho F0.",
+"title": "Các loại lệnh chứng khoán: LO, ATO, ATC, MTL (MP) và giờ giao dịch",
+"desc": "Các loại lệnh chứng khoán LO, ATO, ATC, MTL (trước là MP) là gì, dùng lúc nào, giờ giao dịch từng phiên trên HOSE, UPCoM. Giải thích dễ hiểu kèm ví dụ cho F0.",
 "body": [
 [
 "p",
@@ -2538,11 +2538,11 @@
 ],
 [
 "h2",
-"Lệnh thị trường MP, MTL, MOK, MAK và PLO"
+"Lệnh thị trường MTL (trước đây là MP)"
 ],
 [
 "p",
-"<b>Lệnh thị trường</b> là lệnh \"mua ngay ở giá tốt nhất đang có\". Trên HOSE thường gọi là MP; trên HNX có MTL (phần chưa khớp chuyển thành LO), MOK (khớp hết hoặc hủy), MAK (khớp được bao nhiêu thì khớp, phần còn lại hủy). <b>PLO</b> là lệnh sau giờ trên HNX, khớp ở giá đóng cửa. Tên gọi và cách hiển thị có thể khác một chút tùy sàn và ứng dụng, anh chị xem lại trong mục đặt lệnh. Lệnh thị trường dễ bị khớp giá xấu khi cổ phiếu ít người giao dịch, nên F0 hạn chế dùng."
+"<b>Lệnh thị trường</b> là lệnh \"mua ngay ở giá tốt nhất đang có\". Trên HOSE lệnh này là <b>MTL</b> (thay cho MP trước đây): khớp ngay phần có thể khớp, phần còn lại chuyển thành lệnh LO. UPCoM chỉ nhận lệnh LO. Các lệnh MOK, MAK và lệnh sau giờ PLO là của sàn HNX; từ 28/12/2026 cổ phiếu HNX đã <a href=\"/f0/co-phieu-hnx-chuyen-sang-hose.html\">chuyển sang HOSE</a> nên dùng các loại lệnh của HOSE. Tên gọi và cách hiển thị có thể khác một chút tùy sàn và ứng dụng, anh chị xem lại trong mục đặt lệnh. Lệnh thị trường dễ bị khớp giá xấu khi cổ phiếu ít người giao dịch, nên F0 hạn chế dùng."
 ],
 [
 "h2",
@@ -2552,8 +2552,8 @@
 "ul",
 [
 "<b>HOSE</b>: 9h00–9h15 phiên mở cửa (ATO); 9h15–11h30 khớp liên tục; 11h30–13h00 nghỉ trưa; 13h00–14h30 khớp liên tục; 14h30–14h45 phiên đóng cửa (ATC); đến 15h00 giao dịch thỏa thuận.",
-"<b>HNX</b>: tương tự HOSE về khớp liên tục và ATC, sau đó có phiên PLO đến 15h00.",
-"<b>UPCoM</b>: khớp lệnh liên tục buổi sáng và chiều, không có ATO/ATC như HOSE.",
+"<b>Cổ phiếu HNX cũ</b>: theo giờ HOSE từ 28/12/2026, có phiên mở cửa ATO và không còn phiên khớp lệnh sau giờ.",
+"<b>UPCoM</b>: khớp lệnh liên tục 9h00–11h30 và 13h00–15h00, không có ATO/ATC như HOSE.",
 "Giờ có thể được điều chỉnh theo quy định mới, nên kiểm tra lại trên ứng dụng giao dịch."
 ]
 ],
@@ -2596,7 +2596,8 @@
 "cach-mua-co-phieu-lan-dau",
 "bien-do-gia-tran-san",
 "lo-chan-lo-le"
-]
+],
+"mod": "2026-12-28"
 },
 {
 "grp": 2,
@@ -2693,7 +2694,7 @@
 "slug": "lo-chan-lo-le",
 "kw": "lô chẵn lô lẻ",
 "title": "Lô chẵn, lô lẻ là gì? Bước giá cổ phiếu cho người mới",
-"desc": "Lô chẵn là bội số của 100 cổ phiếu, lô lẻ dưới 100 cổ phiếu. Cách mua bán lô lẻ, bước giá trên HOSE, HNX, UPCoM và ví dụ tính tiền cho người mới bắt đầu.",
+"desc": "Lô chẵn là bội số của 100 cổ phiếu, lô lẻ dưới 100 cổ phiếu. Cách mua bán lô lẻ, bước giá trên HOSE, UPCoM và ví dụ tính tiền cho người mới bắt đầu.",
 "body": [
 [
 "p",
@@ -2727,7 +2728,7 @@
 "ul",
 [
 "<b>HOSE</b>: giá dưới 10.000đ bước 10đ; từ 10.000đ đến dưới 50.000đ bước 50đ; từ 50.000đ trở lên bước 100đ. ETF và chứng quyền bước 10đ.",
-"<b>HNX và UPCoM</b>: bước giá 100đ cho cổ phiếu.",
+"<b>UPCoM</b>: bước giá 100đ cho cổ phiếu. Cổ phiếu HNX trước đây cũng bước 100đ, từ 28/12/2026 đã <a href=\"/f0/co-phieu-hnx-chuyen-sang-hose.html\">chuyển sang HOSE</a> nên theo bước giá HOSE.",
 "Ví dụ: cổ phiếu HOSE giá 20.000đ thì đặt được 20.050đ, không đặt được 20.020đ."
 ]
 ],
@@ -2771,7 +2772,8 @@
 "cac-loai-lenh-chung-khoan",
 "bien-do-gia-tran-san",
 "dau-tu-chung-khoan-voi-10-trieu"
-]
+],
+"mod": "2026-12-28"
 },
 {
 "grp": 2,
@@ -4261,7 +4263,7 @@
 "slug": "ipo-va-niem-yet-la-gi",
 "kw": "IPO là gì",
 "title": "IPO là gì? Niêm yết, lên sàn chứng khoán khác nhau thế nào",
-"desc": "IPO là gì, niêm yết là gì, quy trình lên sàn HOSE, HNX, UPCoM, cách mua cổ phiếu IPO, biên độ ngày đầu và rủi ro người mới cần biết.",
+"desc": "IPO là gì, niêm yết là gì, quy trình lên sàn HOSE, UPCoM, cách mua cổ phiếu IPO, biên độ ngày đầu và rủi ro người mới cần biết.",
 "body": [
 [
 "p",
@@ -4276,19 +4278,19 @@
 [
 "Công ty cổ phần hóa hoặc chuẩn bị đủ điều kiện về vốn, lợi nhuận, số cổ đông.",
 "Chào bán cổ phiếu lần đầu ra công chúng (IPO), có thể qua đấu giá hoặc bảo lãnh phát hành.",
-"Đăng ký giao dịch trên UPCoM hoặc niêm yết trên HNX, HOSE.",
+"Đăng ký giao dịch trên UPCoM hoặc niêm yết trên HOSE.",
 "Ngày giao dịch đầu tiên, cổ phiếu có biên độ rộng hơn bình thường."
 ]
 ],
 [
 "h2",
-"Ba sàn khác nhau thế nào?"
+"Các sàn khác nhau thế nào?"
 ],
 [
 "ul",
 [
 "<b>HOSE</b>: điều kiện niêm yết cao nhất, thường là doanh nghiệp lớn.",
-"<b>HNX</b>: doanh nghiệp quy mô vừa.",
+"<b>HNX</b>: trước đây dành cho doanh nghiệp quy mô vừa, từ 28/12/2026 cổ phiếu niêm yết đã <a href=\"/f0/co-phieu-hnx-chuyen-sang-hose.html\">chuyển hết sang HOSE</a>.",
 "<b>UPCoM</b>: điều kiện thấp nhất, là nơi đăng ký giao dịch của nhiều công ty chưa đủ điều kiện niêm yết."
 ]
 ],
@@ -4348,7 +4350,8 @@
 "bien-do-gia-tran-san",
 "chung-khoan-la-gi",
 "tam-ly-fomo-va-hoang-loan"
-]
+],
+"mod": "2026-12-28"
 },
 {
 "grp": 6,
@@ -5731,7 +5734,7 @@
 "kw": "giờ giao dịch chứng khoán",
 "grp": 2,
 "title": "Giờ giao dịch chứng khoán: lịch phiên và ngày nghỉ 2026–2027",
-"desc": "Giờ giao dịch HOSE, HNX, UPCoM từng phiên ATO, liên tục, ATC; lịch nghỉ 24/11/2026, Tết 2027; cổ phiếu HNX chuyển sang HOSE từ 28/12/2026.",
+"desc": "Giờ giao dịch HOSE, UPCoM từng phiên ATO, liên tục, ATC; lịch nghỉ 24/11/2026, Tết 2027; cổ phiếu HNX chuyển sang HOSE từ 28/12/2026.",
 "body": [
 [
 "p",
@@ -5751,50 +5754,43 @@
 [
 "Phiên",
 "HOSE",
-"HNX",
 "UPCoM"
 ],
 [
 "Mở cửa (ATO)",
 "9:00–9:15",
-"Không có",
 "Không có"
 ],
 [
 "Liên tục sáng",
 "9:15–11:30",
-"9:00–11:30",
 "9:00–11:30"
 ],
 [
 "Nghỉ trưa",
-"11:30–13:00",
 "11:30–13:00",
 "11:30–13:00"
 ],
 [
 "Liên tục chiều",
 "13:00–14:30",
-"13:00–14:30",
 "13:00–15:00"
 ],
 [
 "Đóng cửa (ATC)",
-"14:30–14:45",
 "14:30–14:45",
 "Không có"
 ],
 [
 "Sau 14:45",
 "Thỏa thuận<br>tới 15:00",
-"Sau giờ<br>tới 15:00",
 "—"
 ]
 ]
 ],
 [
 "p",
-"Thị trường mở <b>thứ Hai đến thứ Sáu</b>. Giao dịch thỏa thuận (lô lớn giữa hai bên) chạy song song trong giờ. Trên HNX, phiên sau giờ 14:45–15:00 chỉ nhận lệnh giới hạn LO từ khi chạy hệ thống KRX. Lệnh đặt lúc nghỉ trưa vẫn được nhận và chờ tới 13:00."
+"Thị trường mở <b>thứ Hai đến thứ Sáu</b>. Giao dịch thỏa thuận (lô lớn giữa hai bên) chạy song song trong giờ. Cổ phiếu HNX cũ theo giờ HOSE từ 28/12/2026, không còn phiên khớp lệnh sau giờ 14:45–15:00. Lệnh đặt lúc nghỉ trưa vẫn được nhận và chờ tới 13:00."
 ],
 [
 "h2",
@@ -5804,7 +5800,7 @@
 "ul",
 [
 "<b>Khớp lệnh liên tục:</b> lệnh mua gặp lệnh bán phù hợp là khớp ngay, giá nhảy từng giây. Đây là lúc anh chị nhìn thấy giá thật để đặt lệnh giới hạn (LO).",
-"<b>ATO (mở cửa) và ATC (đóng cửa):</b> gom mọi lệnh trong 15 phút rồi khớp <b>một lần</b> ở một mức giá, mức giá khớp được nhiều cổ phiếu nhất. Giá đóng cửa của HOSE và HNX chính là giá ATC.",
+"<b>ATO (mở cửa) và ATC (đóng cửa):</b> gom mọi lệnh trong 15 phút rồi khớp <b>một lần</b> ở một mức giá, mức giá khớp được nhiều cổ phiếu nhất. Giá đóng cửa của HOSE chính là giá ATC.",
 "<b>UPCoM không có ATO/ATC:</b> giá tham chiếu hôm sau là giá bình quân gia quyền cả ngày, nên một lệnh lớn lúc 14:59 không kéo được giá tham chiếu như trên HOSE."
 ]
 ],
@@ -5826,7 +5822,7 @@
 ],
 [
 "p",
-"Nếu anh chị đang giữ mã niêm yết trên HNX, cần nhớ hai điều: không bán được trong hai ngày 24–25/12, và từ 28/12 biên độ dao động trong phiên đổi từ ±10% (HNX) sang ±7% (HOSE). So sánh ba sàn bằng số có ở bài <a href=\"/f0/san-hose-hnx-upcom-la-gi.html\">sàn HOSE, HNX, UPCoM khác nhau thế nào</a>."
+"Nếu anh chị đang giữ mã từng niêm yết trên HNX, cần nhớ: từ 28/12 biên độ dao động trong phiên đổi từ ±10% (HNX) sang ±7% (HOSE). So sánh các sàn bằng số có ở bài <a href=\"/f0/san-hose-hnx-upcom-la-gi.html\">sàn HOSE, HNX, UPCoM khác nhau thế nào</a>."
 ],
 [
 "h2",
@@ -5953,9 +5949,9 @@
 "ul",
 [
 "Mua bán trong phiên liên tục bằng lệnh giới hạn LO, khi đã nhìn thấy giá khớp.",
-"Muốn chắc bán được trong ngày: đặt trước 14:30 trên HOSE/HNX, trước 15:00 trên UPCoM.",
+"Muốn chắc bán được trong ngày: đặt trước 14:30 trên HOSE, trước 15:00 trên UPCoM.",
 "Trước kỳ nghỉ dài: đếm ngày T+2 theo phiên giao dịch, không theo ngày lịch.",
-"Đang giữ mã HNX: ghi lịch 23/12 (phiên cuối ở HNX) và 28/12/2026 (bắt đầu ở HOSE, biên độ ±7%).",
+"Đang giữ mã HNX cũ: từ 28/12/2026 mua bán theo giờ và biên độ ±7% của HOSE.",
 "Tra giá, lợi nhuận từng quý của mã trước khi đặt lệnh tại <a href=\"/ma/\">trang tra mã</a> và <a href=\"/ket-qua-kinh-doanh-quy.html\">kết quả kinh doanh quý</a>."
 ]
 ],
@@ -5990,7 +5986,7 @@
 "cach-doc-bang-gia-chung-khoan"
 ],
 "add": [],
-"mod": "2026-12-25"
+"mod": "2026-12-28"
 },
 {
 "slug": "vn30-la-gi",
@@ -6701,7 +6697,7 @@
 "Nhập mã cổ phiếu, ví dụ FPT.",
 "Chọn loại lệnh: người mới nên dùng <a href=\"/f0/cac-loai-lenh-chung-khoan.html\">lệnh LO</a> (lệnh giới hạn) để không mua đắt hơn giá mình đặt.",
 "Nhập giá muốn mua, nằm trong biên độ trần sàn của ngày.",
-"Nhập khối lượng: trên HOSE, HNX đặt theo lô chẵn 100 cổ phiếu; dưới 100 cổ phiếu là lô lẻ.",
+"Nhập khối lượng: trên HOSE, UPCoM đặt theo lô chẵn 100 cổ phiếu; dưới 100 cổ phiếu là lô lẻ.",
 "Kiểm tra sức mua đủ tiền, xác nhận lệnh."
 ]
 ],
@@ -6800,7 +6796,8 @@
 "lo-chan-lo-le"
 ],
 "add": [],
-"grp": 2
+"grp": 2,
+"mod": "2026-12-28"
 },
 {
 "slug": "co-phieu-quy-la-gi",
@@ -8134,7 +8131,7 @@
 "kw": "sàn HOSE là gì, sàn HOSE HNX UPCoM khác nhau thế nào",
 "grp": 1,
 "title": "Sàn HOSE là gì? So với HNX, UPCoM: giờ giao dịch, biên độ",
-"desc": "Sàn HOSE chiếm 84% vốn hóa, mã UPCoM trung vị chỉ khớp 196 cp/phiên. So 3 sàn: giờ, biên độ, thanh khoản; HNX chuyển sang HOSE 28/12.",
+"desc": "Sàn HOSE chiếm 84% vốn hóa, mã UPCoM trung vị chỉ khớp 196 cp/phiên. So các sàn: giờ, biên độ, thanh khoản; HNX đã chuyển sang HOSE từ 28/12.",
 "body": [
 [
 "p",
@@ -8150,23 +8147,23 @@
 ],
 [
 "p",
-"HOSE là Sở Giao dịch Chứng khoán TP.HCM – \"chợ\" lớn nhất để mua bán cổ phiếu ở Việt Nam. Nơi đây có 442 mã, gồm các tên quen như Vingroup (VIC), Vinhomes (VHM), Vietcombank (VCB), VietinBank (CTG), BIDV (BID), và chiếm khoảng <b>84%</b> tổng vốn hóa (giá trị cả công ty trên sàn) của ba sàn."
+"HOSE là Sở Giao dịch Chứng khoán TP.HCM – \"chợ\" lớn nhất để mua bán cổ phiếu ở Việt Nam. Trước ngày 28/12/2026 nơi đây có 442 mã, gồm các tên quen như Vingroup (VIC), Vinhomes (VHM), Vietcombank (VCB), VietinBank (CTG), BIDV (BID), và chiếm khoảng <b>84%</b> tổng vốn hóa (giá trị cả công ty trên sàn) của ba sàn. Từ 28/12/2026 HOSE nhận thêm 299 mã từ HNX."
 ],
 [
 "ul",
 [
 "<b>HOSE</b>: Sở Giao dịch Chứng khoán TP.HCM – doanh nghiệp lớn, điều kiện niêm yết (được đưa lên sàn) cao nhất.",
-"<b>HNX</b>: Sở Giao dịch Chứng khoán Hà Nội – phần lớn doanh nghiệp vừa và nhỏ.",
+"<b>HNX</b>: Sở Giao dịch Chứng khoán Hà Nội – trước đây phần lớn là doanh nghiệp vừa và nhỏ; từ 28/12/2026 không còn cổ phiếu niêm yết.",
 "<b>UPCoM</b>: thị trường của công ty đại chúng chưa niêm yết, do HNX vận hành – điều kiện thấp nhất."
 ]
 ],
 [
 "h2",
-"Ba sàn khác nhau bao nhiêu, nhìn bằng số?"
+"Các sàn khác nhau bao nhiêu, nhìn bằng số?"
 ],
 [
 "p",
-"Khác nhau nhiều nhất ở độ lớn và độ \"dễ bán\". Bảng tính trên toàn bộ mã của mỗi sàn:"
+"Khác nhau nhiều nhất ở độ lớn và độ \"dễ bán\". Bảng tính trên toàn bộ mã của mỗi sàn, trước khi HNX chuyển sang HOSE:"
 ],
 [
 "table",
@@ -8174,7 +8171,7 @@
 [
 "Tiêu chí",
 "HOSE",
-"HNX",
+"HNX<br>(tới 23/12)",
 "UPCoM"
 ],
 [
@@ -8241,11 +8238,11 @@
 ],
 [
 "p",
-"Sau khi chuyển, HOSE sẽ có khoảng 741 mã (442 + 299, em tự cộng theo danh sách hiện tại). Phiên đầu áp dụng ngay biên độ ±7%, giá tham chiếu là giá đóng cửa ngày 23/12 tại HNX, chưa giao dịch lô lẻ – xem <a href=\"/f0/co-phieu-hnx-chuyen-sang-hose.html\">cổ phiếu HNX chuyển sang HOSE cần làm gì</a>."
+"Sau khi chuyển, HOSE có khoảng 741 mã (442 + 299, em tự cộng theo danh sách trước ngày chuyển). Phiên đầu áp dụng ngay biên độ ±7%, giá tham chiếu là giá đóng cửa ngày 23/12 tại HNX, chưa giao dịch lô lẻ – xem <a href=\"/f0/co-phieu-hnx-chuyen-sang-hose.html\">cổ phiếu HNX chuyển sang HOSE cần làm gì</a>."
 ],
 [
 "h2",
-"Biên độ ±7%, ±10%, ±15% nghĩa là gì?"
+"Biên độ ±7%, ±15% nghĩa là gì?"
 ],
 [
 "p",
@@ -8265,11 +8262,6 @@
 "18.600"
 ],
 [
-"HNX ±10%",
-"22.000",
-"18.000"
-],
-[
 "UPCoM ±15%",
 "23.000",
 "17.000"
@@ -8286,7 +8278,7 @@
 ],
 [
 "p",
-"Cả ba sàn mở 9:00, nghỉ trưa 11:30–13:00, thứ Hai đến thứ Sáu. Khác nhau ở phiên mở cửa, đóng cửa:"
+"HOSE và UPCoM cùng mở 9:00, nghỉ trưa 11:30–13:00, thứ Hai đến thứ Sáu. Khác nhau ở phiên mở cửa, đóng cửa:"
 ],
 [
 "table",
@@ -8294,30 +8286,25 @@
 [
 "Phiên",
 "HOSE",
-"HNX",
 "UPCoM"
 ],
 [
 "Mở cửa<br>(ATO)",
 "9:00–<br>9:15",
-"Không",
 "Không"
 ],
 [
 "Khớp liên<br>tục sáng",
 "9:15–<br>11:30",
-"9:00–<br>11:30",
 "9:00–<br>11:30"
 ],
 [
 "Khớp liên<br>tục chiều",
 "13:00–<br>14:30",
-"13:00–<br>14:30",
 "13:00–<br>15:00"
 ],
 [
 "Đóng cửa<br>(ATC)",
-"14:30–<br>14:45",
 "14:30–<br>14:45",
 "Không"
 ]
@@ -8325,7 +8312,7 @@
 ],
 [
 "p",
-"ATO, ATC là phiên gom lệnh rồi khớp một mức giá chung lúc mở và đóng cửa. Giá tham chiếu UPCoM hôm sau là giá bình quân trong ngày. Chi tiết: <a href=\"/f0/gio-giao-dich-chung-khoan.html\">giờ giao dịch chứng khoán</a>."
+"ATO, ATC là phiên gom lệnh rồi khớp một mức giá chung lúc mở và đóng cửa. Giá tham chiếu UPCoM hôm sau là giá bình quân trong ngày. Cổ phiếu HNX cũ theo giờ HOSE từ 28/12/2026. Chi tiết: <a href=\"/f0/gio-giao-dich-chung-khoan.html\">giờ giao dịch chứng khoán</a>."
 ],
 [
 "h2",
@@ -8333,7 +8320,7 @@
 ],
 [
 "p",
-"HOSE yêu cầu cao nhất về vốn điều lệ, số năm có lãi và số cổ đông, nên tập trung doanh nghiệp lớn. HNX yêu cầu thấp hơn, phần lớn là doanh nghiệp vừa và nhỏ."
+"HOSE yêu cầu cao nhất về vốn điều lệ, số năm có lãi và số cổ đông, nên tập trung doanh nghiệp lớn. Trước đây HNX yêu cầu thấp hơn, phần lớn là doanh nghiệp vừa và nhỏ."
 ],
 [
 "p",
@@ -8367,17 +8354,17 @@
 ],
 [
 "p",
-"Chưa có tài khoản để xem bảng giá ba sàn: <a href=\"/mo-tai-khoan-chung-khoan.html\">hướng dẫn mở tài khoản chứng khoán từng bước</a>."
+"Chưa có tài khoản để xem bảng giá các sàn: <a href=\"/mo-tai-khoan-chung-khoan.html\">hướng dẫn mở tài khoản chứng khoán từng bước</a>."
 ]
 ],
 "faq": [
 [
 "Sàn HOSE là gì?",
-"HOSE là Sở Giao dịch Chứng khoán TP.HCM, sàn lớn nhất Việt Nam với 442 mã và khoảng 84% vốn hóa ba sàn; biên độ giá ±7% mỗi phiên, có phiên ATO và ATC."
+"HOSE là Sở Giao dịch Chứng khoán TP.HCM, sàn lớn nhất Việt Nam với khoảng 741 mã sau khi nhận 299 mã từ HNX ngày 28/12/2026; biên độ giá ±7% mỗi phiên, có phiên ATO và ATC."
 ],
 [
 "Giờ giao dịch các sàn có khác nhau không?",
-"Cả ba sàn giao dịch 9:00–15:00, nghỉ trưa 11:30–13:00. HOSE có phiên mở cửa ATO 9:00–9:15 và đóng cửa ATC 14:30–14:45; HNX có ATC; UPCoM khớp liên tục tới 15:00, không có ATO/ATC."
+"HOSE và UPCoM cùng giao dịch 9:00–15:00, nghỉ trưa 11:30–13:00. HOSE có phiên mở cửa ATO 9:00–9:15 và đóng cửa ATC 14:30–14:45, áp dụng cho cả các mã HNX cũ; UPCoM khớp liên tục tới 15:00, không có ATO/ATC."
 ],
 [
 "Cổ phiếu sàn nào rủi ro nhất?",
@@ -8393,7 +8380,7 @@
 "cat-lo-la-gi",
 "mo-tai-khoan-chung-khoan-tren-dien-thoai"
 ],
-"mod": "2026-12-25"
+"mod": "2026-12-28"
 },
 {
 "slug": "macd-la-gi",
@@ -10075,8 +10062,8 @@
 [
 "ul",
 [
-"ATO: phiên khớp lệnh định kỳ mở cửa 9h00–9h15 (HOSE).",
-"ATC: phiên khớp lệnh định kỳ đóng cửa 14h30–14h45 (HOSE và HNX).",
+"ATO: phiên khớp lệnh định kỳ mở cửa 9h00–9h15 (HOSE, gồm cả các mã HNX chuyển sang từ 28/12/2026).",
+"ATC: phiên khớp lệnh định kỳ đóng cửa 14h30–14h45 (HOSE).",
 "UPCoM không có phiên ATO, ATC, chỉ khớp lệnh liên tục."
 ]
 ],
@@ -10132,7 +10119,8 @@
 "gio-giao-dich-chung-khoan",
 "cach-dat-lenh-mua-ban-co-phieu",
 "san-hose-hnx-upcom-la-gi"
-]
+],
+"mod": "2026-12-28"
 },
 {
 "slug": "call-margin-la-gi",
@@ -17140,7 +17128,7 @@
 [
 "ul",
 [
-"Cổ phiếu niêm yết trên các sàn HOSE, HNX, UPCoM, chịu giám sát của Ủy ban Chứng khoán Nhà nước. Xem <a href=\"/f0/san-hose-hnx-upcom-la-gi.html\">sàn HOSE, HNX, UPCoM</a>.",
+"Cổ phiếu giao dịch trên các sàn HOSE, UPCoM, chịu giám sát của Ủy ban Chứng khoán Nhà nước. Xem <a href=\"/f0/san-hose-hnx-upcom-la-gi.html\">sàn HOSE, HNX, UPCoM</a>.",
 "Bạn mở tài khoản đứng tên mình tại công ty chứng khoán được cấp phép; tiền nằm trong tài khoản của bạn, cổ phiếu được lưu ký tập trung.",
 "Giá cổ phiếu lên xuống theo cung cầu và kết quả kinh doanh doanh nghiệp. Lỗ vì giá giảm là rủi ro đầu tư, không phải bị lừa."
 ]
@@ -17224,7 +17212,7 @@
 "sai-lam-cua-f0",
 "cach-mo-tai-khoan-chung-khoan"
 ],
-"mod": "2026-11-30"
+"mod": "2026-12-28"
 },
 {
 "slug": "dau-tu-chung-khoan-cho-nguoi-di-lam",
@@ -18946,7 +18934,7 @@
 ],
 [
 "p",
-"Đây là loại được niêm yết và giao dịch hằng ngày trên HOSE, HNX, UPCoM."
+"Đây là loại được niêm yết và giao dịch hằng ngày trên HOSE, UPCoM."
 ],
 [
 "h2",
@@ -19019,7 +19007,8 @@
 "dai-hoi-co-dong-la-gi",
 "chia-tach-co-phieu-thuong-phat-hanh-them"
 ],
-"add": []
+"add": [],
+"mod": "2026-12-28"
 },
 {
 "slug": "ung-truoc-tien-ban-la-gi",
@@ -19831,7 +19820,7 @@
 [
 "ul",
 [
-"Biên độ giá mỗi phiên là ±7% trên HOSE, ±10% trên HNX và ±15% trên UPCoM. Cổ phiếu thanh khoản thấp có thể giảm sàn nhiều phiên liền mà không có người mua, lệnh bán không khớp. Xem <a href='/f0/bien-do-gia-tran-san.html'>biên độ giá trần sàn</a>.",
+"Biên độ giá mỗi phiên là ±7% trên HOSE (gồm cả các mã HNX chuyển sang từ 28/12/2026) và ±15% trên UPCoM. Cổ phiếu thanh khoản thấp có thể giảm sàn nhiều phiên liền mà không có người mua, lệnh bán không khớp. Xem <a href='/f0/bien-do-gia-tran-san.html'>biên độ giá trần sàn</a>.",
 "Giao dịch T+2: cổ phiếu mua hôm nay chưa bán được ngay, nên điểm cắt lỗ phải tính cho cả những phiên chờ hàng về. Xem <a href='/f0/t-2-la-gi.html'>T+2 là gì</a>.",
 "Một số công ty chứng khoán có lệnh điều kiện để tự động bán khi chạm giá; hãy kiểm tra điều kiện, thời hạn hiệu lực và phí trước khi dùng. Xem <a href='/f0/lenh-dieu-kien-la-gi.html'>lệnh điều kiện</a>.",
 "Với người tích sản dài hạn, tiêu chí bán thường dựa vào doanh nghiệp (lợi nhuận, nợ xấu, quản trị) nhiều hơn là một con số phần trăm của giá."
@@ -19874,7 +19863,8 @@
 "phan-bo-von-va-quan-tri-danh-muc",
 "bien-do-gia-tran-san"
 ],
-"add": []
+"add": [],
+"mod": "2026-12-28"
 },
 {
 "slug": "co-nen-mua-co-phieu-khi-thi-truong-giam",
@@ -20813,7 +20803,7 @@
 ],
 [
 "p",
-"Niêm yết là việc cổ phiếu được đăng ký giao dịch trên sàn chính thức như HOSE hoặc HNX. Hủy niêm yết là việc cổ phiếu bị rút khỏi sàn đó. Cổ phiếu không biến mất và bạn vẫn là cổ đông của công ty, nhưng khả năng mua bán thuận tiện trên sàn bị mất hoặc thay đổi. Cổ phiếu có thể chuyển sang giao dịch trên thị trường khác như UPCoM hoặc không còn giao dịch tập trung."
+"Niêm yết là việc cổ phiếu được đăng ký giao dịch trên sàn chính thức là HOSE (trước 28/12/2026 còn có HNX). Hủy niêm yết là việc cổ phiếu bị rút khỏi sàn đó. Cổ phiếu không biến mất và bạn vẫn là cổ đông của công ty, nhưng khả năng mua bán thuận tiện trên sàn bị mất hoặc thay đổi. Cổ phiếu có thể chuyển sang giao dịch trên thị trường khác như UPCoM hoặc không còn giao dịch tập trung."
 ],
 [
 "h2",
@@ -20890,7 +20880,7 @@
 "dau-hieu-co-phieu-bi-lam-gia"
 ],
 "add": [],
-"mod": "2026-11-15"
+"mod": "2026-12-28"
 },
 {
 "slug": "cach-nhan-biet-tin-don-chung-khoan",
@@ -40804,7 +40794,7 @@
 ],
 [
 "p",
-"Đây không phải chuyện của vài mã. Theo Thông tư 139/2025/TT-BTC sửa đổi Thông tư 57/2021 về tái cấu trúc thị trường, <b>toàn bộ cổ phiếu niêm yết trên HNX</b> chuyển sang HOSE. Theo dữ liệu trên web, HNX hiện có <b>299 mã</b> cổ phiếu niêm yết, tổng vốn hóa khoảng <b>446.000 tỷ đồng</b> – chỉ bằng khoảng 5% vốn hóa HOSE (8,4 triệu tỷ), nhưng rất nhiều nhà đầu tư nhỏ đang cầm."
+"Đây không phải chuyện của vài mã. Theo Thông tư 139/2025/TT-BTC sửa đổi Thông tư 57/2021 về tái cấu trúc thị trường, <b>toàn bộ cổ phiếu niêm yết trên HNX</b> chuyển sang HOSE. Theo dữ liệu trên web trước ngày chuyển, HNX có <b>299 mã</b> cổ phiếu niêm yết, tổng vốn hóa khoảng <b>446.000 tỷ đồng</b> – chỉ bằng khoảng 5% vốn hóa HOSE (8,4 triệu tỷ), nhưng rất nhiều nhà đầu tư nhỏ đang cầm."
 ],
 [
 "h2",
@@ -40931,9 +40921,9 @@
 [
 "ul",
 [
-"<b>Biên độ giá:</b> HNX hiện ±10%, HOSE ±7% (xem <a href=\"/f0/bien-do-gia-tran-san.html\">biên độ giá trần sàn</a>). Biên độ ±7% áp dụng ngay từ phiên đầu 28/12.",
+"<b>Biên độ giá:</b> HNX trước đây ±10%, HOSE ±7% (xem <a href=\"/f0/bien-do-gia-tran-san.html\">biên độ giá trần sàn</a>). Biên độ ±7% áp dụng ngay từ phiên đầu 28/12.",
 "<b>Bước giá:</b> HOSE dùng 10 đồng (giá dưới 10.000), 50 đồng (10.000–dưới 50.000), 100 đồng (từ 50.000) (Vietstock 10/2026).",
-"<b>Loại lệnh:</b> HOSE có phiên mở cửa ATO, dùng lệnh MTL thay cho MP; một số lệnh quen dùng trên HNX có thể không còn. Xem <a href=\"/f0/cac-loai-lenh-chung-khoan.html\">các loại lệnh chứng khoán</a>.",
+"<b>Loại lệnh:</b> HOSE có phiên mở cửa ATO, dùng lệnh MTL thay cho MP; các lệnh MOK, MAK và khớp lệnh sau giờ của HNX không có trên HOSE. Xem <a href=\"/f0/cac-loai-lenh-chung-khoan.html\">các loại lệnh chứng khoán</a>.",
 "<b>Lệnh chờ, lệnh điều kiện:</b> không nên mặc định được chuyển nguyên trạng sang HOSE – kiểm tra lại trên ứng dụng trước 28/12."
 ]
 ],
@@ -40983,7 +40973,7 @@
 ],
 [
 "Sang HOSE biên độ giá là bao nhiêu?",
-"Biên độ HOSE hiện là ±7% (HNX ±10%). Mức ±7% áp dụng ngay phiên đầu 28/12, tính trên giá đóng cửa ngày 23/12 tại HNX."
+"Biên độ HOSE hiện là ±7% (HNX trước đây ±10%). Mức ±7% áp dụng ngay phiên đầu 28/12, tính trên giá đóng cửa ngày 23/12 tại HNX."
 ]
 ],
 "rel": [
@@ -40993,7 +40983,7 @@
 "cac-loai-lenh-chung-khoan",
 "lai-suat-margin"
 ],
-"mod": "2026-12-25"
+"mod": "2026-12-28"
 },
 {
 "slug": "chenh-lech-gia-vang-trong-nuoc-va-the-gioi",
