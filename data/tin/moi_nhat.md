@@ -1,5 +1,8 @@
 # Tin nóng 2026-12-28 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
+- **[6] Không quân Mỹ 'tích đạn 10 năm, đốt 40 ngày' trong xung đột với Iran** – VnExpress Thế giới · Mon, 28 Dec 2026
+  Không quân Mỹ dường như dùng hết lượng đạn tích trữ 5-10 năm trong 40 ngày đầu chiến dịch tấn công Iran, gây cạn kiệt nghiêm trọng kho dự trữ.
+  https://vnexpress.net/khong-quan-my-tich-dan-10-nam-dot-40-ngay-trong-xung-dot-voi-iran-5160931.html
 - **[6] Đồ chơi AI bội thu ở Trung Quốc** – VnExpress Kinh doanh · Sun, 27 Dec 2026
   Doanh số đồ chơi AI tăng vọt, mang về hàng tỷ USD tại Trung Quốc, nơi phụ huynh bận rộn cần sản phẩm có thể trò chuyện cùng con.
   https://vnexpress.net/do-choi-ai-boi-thu-o-trung-quoc-5160641.html
@@ -15,6 +18,9 @@
 - **[5] Nhật Bản chi số tiền kỷ lục để duy trì lực lượng Mỹ đồn trú** – VnExpress Thế giới · Fri, 25 Dec 2026
   Nhật Bản sẽ góp 10,25 tỷ USD vào chi phí duy trì lực lượng Mỹ đồn trú tại nước này trong 5 năm, tăng hơn 50% so với trước.
   https://vnexpress.net/nhat-ban-chi-so-tien-ky-luc-de-duy-tri-luc-luong-my-don-tru-5160123.html
+- **[5] Trung Quốc hoàn tất điều tra các rào cản thương mại của Mỹ** – VnExpress Kinh doanh · Mon, 28 Dec 2026
+  Sau 9 tháng, giới chức Trung Quốc hoàn thành hai cuộc điều tra về chính sách thương mại của Mỹ, nhưng chưa công bố kết quả.
+  https://vnexpress.net/trung-quoc-hoan-tat-dieu-tra-cac-rao-can-thuong-mai-cua-my-5160872.html
 - **[5] Hacker dùng AI thao túng lệnh chuyển tiền tại 50 công ty thanh toán Trung Quốc** – VnExpress Kinh doanh · Sun, 27 Dec 2026
   Thay vì đột nhập trực tiếp vào ngân hàng, các hacker nhắm vào hơn 50 tổ chức gửi lệnh thanh toán tới hệ thống nhà băng tại Trung Quốc.
   https://vnexpress.net/hacker-dung-ai-thao-tung-lenh-chuyen-tien-tai-50-cong-ty-thanh-toan-trung-quoc-5160741.html
@@ -51,12 +57,9 @@
 - **[4] Iran tuyên bố buộc Mỹ 'phóng tên lửa phá hủy UAV của mình'** – VnExpress Thế giới · Fri, 25 Dec 2026
   Iran cho biết đã ép UAV MQ-9A đáp xuống biển, buộc quân đội Mỹ phóng tên lửa phá hủy phi cơ để "xóa sổ bằng chứng về tổn thất".
   https://vnexpress.net/iran-tuyen-bo-buoc-my-phong-ten-lua-pha-huy-uav-cua-minh-5160036.html
-- **[4] Iran khoe nhà máy chế tạo drone ngầm giữa căng thẳng với Mỹ** – VnExpress Thế giới · Fri, 25 Dec 2026
-  Iran công bố video các cơ sở chế tạo drone FPV, cho biết chúng được ứng dụng công nghệ tàng hình và đạt tốc độ tối đa 300 km/h.
-  https://vnexpress.net/iran-khoe-nha-may-che-tao-drone-ngam-giua-cang-thang-voi-my-5159952.html
-- **[4] Những gia đình Mỹ chật vật sắm đồ chơi Giáng sinh cho con** – VnExpress Thế giới · Fri, 25 Dec 2026
-  Chính sách thuế và cuộc chiến với Iran đã khiến giá đồ chơi ở Mỹ tăng mạnh, buộc nhiều phụ huynh phải cân nhắc kỹ hơn quà Giáng sinh cho con cái.
-  https://vnexpress.net/nhung-gia-dinh-my-chat-vat-sam-do-choi-giang-sinh-cho-con-5159660.html
+- **[4] Ông Trump lại giục Fed giảm lãi suất** – VnExpress Kinh doanh · Mon, 28 Dec 2026
+  Tổng thống Mỹ tiếp tục chỉ trích ngân hàng trung ương nước này, đồng thời thúc giục họ quay về giảm lãi suất.
+  https://vnexpress.net/ong-trump-lai-giuc-fed-giam-lai-suat-5160923.html
 - **[4] Hai ngân hàng đầu tiên được cấp phép ở trung tâm tài chính** – VnExpress Kinh doanh · Sun, 27 Dec 2026
   Techcombank International và MB Global vừa được cấp phép thành lập và hoạt động tại Trung tâm tài chính quốc tế Việt Nam tại TP HCM (VIFC-HCMC).
   https://vnexpress.net/hai-ngan-hang-dau-tien-duoc-cap-phep-o-trung-tam-tai-chinh-5160651.html
@@ -72,6 +75,3 @@
 - **[4] Iran dành nhiều tiền cho quốc phòng, tuyên bố không giảm tốc hạt nhân** – Tuổi Trẻ Thế giới · 12/27/2026 9:21:
   Tổng thống Iran công bố đề xuất ngân sách năm tài khóa mới, phân bổ đến 12,9% cho chi tiêu quốc phòng, trong khi quan chức ngành hạt nhân nước này tuyên bố sẽ tiếp tục hoạt động hạt nhân mạnh mẽ hơn trước.
   https://tuoitre.vn/iran-danh-nhieu-tien-cho-quoc-phong-tuyen-bo-khong-giam-toc-hat-nhan-100261227202224024.htm
-- **[4] Kệ ai đeo đuổi AI, chàng trai người Mỹ đi làm... cái xô** – Tuổi Trẻ Thế giới · 12/27/2026 6:05:
-  Không chip xử lý, không AI, một chiếc xô nhựa màu xanh đơn giản vẫn có thể trở thành hiện tượng mạng khiến nhiều người háo hức muốn sở hữu.
-  https://tuoitre.vn/ke-ai-deo-duoi-ai-chang-trai-nguoi-my-di-lam-cai-xo-100261226043003445.htm
