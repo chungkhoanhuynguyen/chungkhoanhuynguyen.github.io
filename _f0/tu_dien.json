@@ -16,7 +16,7 @@
 ],
 [
 "Biên độ giá (trần, sàn)",
-"Mức tăng giảm tối đa trong phiên: HOSE ±7%, HNX ±10%, UPCoM ±15%.",
+"Mức tăng giảm tối đa trong phiên: HOSE ±7% (gồm cả các mã HNX chuyển sang từ 28/12/2026), UPCoM ±15%.",
 "bien-do-gia-tran-san"
 ],
 [
@@ -316,7 +316,7 @@
 ],
 [
 "Sàn HOSE, HNX, UPCoM",
-"Ba nơi giao dịch cổ phiếu tại Việt Nam.",
+"Các sàn tại Việt Nam. Từ 28/12/2026 cổ phiếu niêm yết trên HNX đã chuyển hết sang HOSE.",
 "san-hose-hnx-upcom-la-gi"
 ],
 [

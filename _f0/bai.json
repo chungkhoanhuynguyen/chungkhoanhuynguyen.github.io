@@ -3,7 +3,7 @@
 "slug": "chung-khoan-la-gi",
 "kw": "chứng khoán là gì",
 "title": "Chứng khoán là gì? Giải thích dễ hiểu cho người mới bắt đầu (F0)",
-"desc": "Chứng khoán là gì, cổ phiếu là gì, vì sao giá lên xuống, ba sàn ở Việt Nam và lộ trình bắt đầu cho người mới. Giải thích bằng ví dụ thực tế.",
+"desc": "Chứng khoán là gì, cổ phiếu là gì, vì sao giá lên xuống, các sàn ở Việt Nam và lộ trình bắt đầu cho người mới. Giải thích bằng ví dụ thực tế.",
 "body": [
 [
 "p",
@@ -40,13 +40,13 @@
 ],
 [
 "h2",
-"Ba sàn chứng khoán ở Việt Nam"
+"Các sàn chứng khoán ở Việt Nam"
 ],
 [
 "ul",
 [
 "HOSE: doanh nghiệp lớn, biên độ dao động ±7% mỗi phiên.",
-"HNX: biên độ ±10%.",
+"HNX: từ 28/12/2026 không còn cổ phiếu niêm yết, toàn bộ 299 mã đã <a href=\"/f0/co-phieu-hnx-chuyen-sang-hose.html\">chuyển sang HOSE</a> và theo biên độ ±7%. HNX còn lo trái phiếu, phái sinh và vận hành UPCoM.",
 "UPCoM: thị trường cho doanh nghiệp đại chúng chưa niêm yết, biên độ ±15%."
 ]
 ],
@@ -104,7 +104,8 @@
 "Một lời nhắc cuối: không có cách nào để biết chắc giá ngày mai. Điều anh chị kiểm soát được là số tiền bỏ vào, doanh nghiệp mình hiểu và kỷ luật khi giá biến động."
 ]
 ],
-"grp": 1
+"grp": 1,
+"mod": "2026-12-28"
 },
 {
 "slug": "vn-index-la-gi",
@@ -1465,7 +1466,7 @@
 ],
 [
 "p",
-"HOSE ±7%, HNX ±10%, UPCoM ±15% so với giá tham chiếu. Ngày đầu tiên lên sàn biên độ rộng hơn."
+"HOSE ±7%, UPCoM ±15% so với giá tham chiếu. Cổ phiếu HNX đã <a href=\"/f0/co-phieu-hnx-chuyen-sang-hose.html\">chuyển sang HOSE từ 28/12/2026</a> nên cũng theo biên độ ±7%, không còn ±10%. Ngày đầu tiên lên sàn biên độ rộng hơn."
 ],
 [
 "h2",
@@ -1591,7 +1592,7 @@
 ]
 ]
 ],
-"mod": "2026-12-13"
+"mod": "2026-12-28"
 },
 {
 "slug": "pe-la-gi",
@@ -2602,7 +2603,7 @@
 "slug": "bien-do-gia-tran-san",
 "kw": "biên độ giá trần sàn",
 "title": "Biên độ giá trần sàn là gì? Cách tính giá trần, giá sàn",
-"desc": "Biên độ giá trần sàn trên HOSE 7%, HNX 10%, UPCoM 15% là gì, giá tham chiếu tính thế nào, màu tím và xanh lam trên bảng giá nghĩa là gì. Có ví dụ dễ hiểu.",
+"desc": "Biên độ giá trần sàn trên HOSE 7%, UPCoM 15% là gì, giá tham chiếu tính thế nào, màu tím và xanh lam trên bảng giá nghĩa là gì. Có ví dụ dễ hiểu.",
 "body": [
 [
 "p",
@@ -2614,7 +2615,7 @@
 ],
 [
 "p",
-"<b>Giá tham chiếu</b> là mốc để tính trần, sàn. Trên HOSE và HNX, giá tham chiếu thường là giá đóng cửa của phiên trước. Trên UPCoM, giá tham chiếu là giá bình quân gia quyền của phiên trước. Bảng giá hiển thị giá tham chiếu bằng màu vàng."
+"<b>Giá tham chiếu</b> là mốc để tính trần, sàn. Trên HOSE, giá tham chiếu thường là giá đóng cửa của phiên trước. Trên UPCoM, giá tham chiếu là giá bình quân gia quyền của phiên trước. Bảng giá hiển thị giá tham chiếu bằng màu vàng."
 ],
 [
 "h2",
@@ -2624,7 +2625,7 @@
 "ul",
 [
 "<b>HOSE</b>: ±7% so với giá tham chiếu.",
-"<b>HNX</b>: ±10%.",
+"<b>Cổ phiếu HNX cũ</b>: ±7%. Trước đây HNX có biên độ ±10%, nhưng từ 28/12/2026 toàn bộ 299 mã niêm yết đã <a href=\"/f0/co-phieu-hnx-chuyen-sang-hose.html\">chuyển sang HOSE</a>.",
 "<b>UPCoM</b>: ±15%.",
 "Ngày đầu niêm yết hoặc giao dịch trở lại sau thời gian dài, biên độ rộng hơn nhiều (ví dụ HOSE ±20%)."
 ]
@@ -2661,7 +2662,7 @@
 "ul",
 [
 "Giá trần, giá sàn = giá tham chiếu cộng trừ biên độ của từng sàn.",
-"HOSE ±7%, HNX ±10%, UPCoM ±15%.",
+"HOSE ±7% (gồm cả các mã HNX chuyển sang từ 28/12/2026), UPCoM ±15%.",
 "Tím là trần, xanh lam là sàn; đừng mua đuổi hay bán tháo chỉ vì màu sắc."
 ]
 ]
@@ -2684,7 +2685,8 @@
 "cach-doc-bang-gia-chung-khoan",
 "cac-loai-lenh-chung-khoan",
 "lo-chan-lo-le"
-]
+],
+"mod": "2026-12-28"
 },
 {
 "grp": 2,
@@ -9435,7 +9437,7 @@
 "slug": "gia-tham-chieu-la-gi",
 "kw": "giá tham chiếu là gì",
 "grp": 2,
-"title": "Giá tham chiếu là gì? Cách tính trên HOSE, HNX, UPCoM",
+"title": "Giá tham chiếu là gì? Cách tính trên HOSE và UPCoM",
 "desc": "Giá tham chiếu là gì, vì sao bảng giá có màu vàng, cách tính giá tham chiếu từng sàn và trường hợp giá tham chiếu bị điều chỉnh khi chia cổ tức.",
 "body": [
 [
@@ -9449,7 +9451,7 @@
 [
 "ul",
 [
-"HOSE và HNX: là giá đóng cửa của phiên giao dịch gần nhất trước đó.",
+"HOSE (gồm cả các mã HNX chuyển sang từ 28/12/2026): là giá đóng cửa của phiên giao dịch gần nhất trước đó.",
 "UPCoM: là giá bình quân gia quyền theo khối lượng của phiên giao dịch gần nhất trước đó."
 ]
 ],
@@ -9459,7 +9461,7 @@
 ],
 [
 "p",
-"Giá trần = giá tham chiếu × (1 + biên độ), giá sàn = giá tham chiếu × (1 − biên độ). Biên độ thông thường là ±7% trên HOSE, ±10% trên HNX và ±15% trên UPCoM. Chi tiết xem bài <a href=\"/f0/bien-do-gia-tran-san.html\">biên độ giá trần sàn</a>."
+"Giá trần = giá tham chiếu × (1 + biên độ), giá sàn = giá tham chiếu × (1 − biên độ). Biên độ thông thường là ±7% trên HOSE và ±15% trên UPCoM. Cổ phiếu HNX trước đây ±10%, từ 28/12/2026 đã <a href=\"/f0/co-phieu-hnx-chuyen-sang-hose.html\">chuyển sang HOSE</a> nên theo ±7%. Chi tiết xem bài <a href=\"/f0/bien-do-gia-tran-san.html\">biên độ giá trần sàn</a>."
 ],
 [
 "h2",
@@ -9519,7 +9521,7 @@
 ],
 [
 "p",
-"Ngày giao dịch đầu tiên của cổ phiếu mới, giá tham chiếu do tổ chức niêm yết đề xuất cùng tổ chức tư vấn, và biên độ rộng hơn ngày thường: ±20% trên HOSE, ±30% trên HNX và ±40% trên UPCoM. Từ phiên thứ hai, biên độ trở về mức thông thường."
+"Ngày giao dịch đầu tiên của cổ phiếu mới, giá tham chiếu do tổ chức niêm yết đề xuất cùng tổ chức tư vấn, và biên độ rộng hơn ngày thường: ±20% trên HOSE và ±40% trên UPCoM. Từ phiên thứ hai, biên độ trở về mức thông thường."
 ],
 [
 "h2",
@@ -9537,12 +9539,12 @@
 "ul",
 [
 "Giá tham chiếu là mốc cố định của cả phiên, quyết định trần và sàn.",
-"HOSE, HNX lấy giá đóng cửa phiên trước; UPCoM lấy giá bình quân gia quyền phiên trước.",
+"HOSE lấy giá đóng cửa phiên trước; UPCoM lấy giá bình quân gia quyền phiên trước.",
 "Ngày không hưởng quyền, giá tham chiếu được điều chỉnh giảm, nhưng tài sản của cổ đông không mất."
 ]
 ]
 ],
-"mod": "2026-12-11"
+"mod": "2026-12-28"
 },
 {
 "slug": "giao-dich-noi-bo-la-gi",
@@ -19251,7 +19253,7 @@
 ],
 [
 "p",
-"Mỗi phiên giá chỉ được tăng tối đa so với giá tham chiếu: HOSE ±7%, HNX ±10%, UPCoM ±15%. Tăng trần là giá đóng cửa ở mức cao nhất cho phép, thường còn lượng lớn lệnh mua chưa khớp (\"dư mua trần\"). Xem <a href=\"/f0/bien-do-gia-tran-san.html\">biên độ giá trần sàn</a>."
+"Mỗi phiên giá chỉ được tăng tối đa so với giá tham chiếu: HOSE ±7%, UPCoM ±15%. Cổ phiếu HNX đã <a href=\"/f0/co-phieu-hnx-chuyen-sang-hose.html\">chuyển sang HOSE từ 28/12/2026</a> nên cũng theo ±7%. Tăng trần là giá đóng cửa ở mức cao nhất cho phép, thường còn lượng lớn lệnh mua chưa khớp (\"dư mua trần\"). Xem <a href=\"/f0/bien-do-gia-tran-san.html\">biên độ giá trần sàn</a>."
 ],
 [
 "h2",
@@ -19324,7 +19326,7 @@
 ],
 [
 "Biên độ giá trần ở các sàn là bao nhiêu?",
-"HOSE ±7%, HNX ±10%, UPCoM ±15% so với giá tham chiếu."
+"HOSE ±7%, UPCoM ±15% so với giá tham chiếu. Các mã HNX cũ đã sang HOSE từ 28/12/2026 nên cũng theo ±7%."
 ],
 [
 "Làm sao biết cổ phiếu tăng có cơ sở?",
@@ -19337,7 +19339,8 @@
 "bien-do-gia-tran-san",
 "sai-lam-cua-f0"
 ],
-"add": []
+"add": [],
+"mod": "2026-12-28"
 },
 {
 "slug": "thu-nhap-ngoai-lai-ngan-hang",
