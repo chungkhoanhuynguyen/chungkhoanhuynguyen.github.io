@@ -1,5 +1,8 @@
 # Tin nóng 2026-12-29 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
+- **[7] Giá vàng thế giới lao dốc sau tin Mỹ tập kích Cuba** – VnExpress Kinh doanh · Mon, 28 Dec 2026
+  Giá vàng giao ngay giảm hơn 40 USD mỗi ounce trong phiên giao dịch đầu ngày 28/12 tại Mỹ, sau thông báo tập kích Cuba của ông Trump.
+  https://vnexpress.net/gia-vang-the-gioi-lao-doc-sau-tin-my-tap-kich-cuba-5161237.html
 - **[6] Không quân Mỹ 'tích đạn 10 năm, đốt 40 ngày' trong xung đột với Iran** – VnExpress Thế giới · Mon, 28 Dec 2026
   Không quân Mỹ dường như dùng hết lượng đạn tích trữ 5-10 năm trong 40 ngày đầu chiến dịch tấn công Iran, gây cạn kiệt nghiêm trọng kho dự trữ.
   https://vnexpress.net/khong-quan-my-tich-dan-10-nam-dot-40-ngay-trong-xung-dot-voi-iran-5160931.html
@@ -42,6 +45,9 @@
 - **[5] IRGC gửi 'thông điệp Giáng sinh' tới Mỹ, dọa phá hủy hạ tầng AI** – Thanh Niên Thế giới · Sat, 26 Dec 26 1
   Lực lượng Vệ binh cách mạng Hồi giáo Iran (IRGC) đe dọa phá hủy cơ sở hạ tầng trí tuệ nhân tạo (AI) có liên hệ với Mỹ tại Trung Đông, sau lời cảnh báo của Tổng thống Mỹ Donald Trump.
   https://thanhnien.vn/irgc-gui-thong-diep-giang-sinh-toi-my-doa-pha-huy-ha-tang-ai-185261226100311526.htm
+- **[4] Ông Trump đã ra lệnh tấn công vào 9 nước trong nửa đầu nhiệm kỳ hai** – VnExpress Thế giới · Tue, 29 Dec 2026
+  Từ khi nhậm chức tháng 1/2025, Tổng thống Trump đã phát động chiến dịch tấn công ở ít nhất 9 quốc gia, từ Nam Mỹ cho đến Trung Đông, châu Phi.
+  https://vnexpress.net/ong-trump-da-ra-lenh-tan-cong-vao-9-nuoc-trong-nua-dau-nhiem-ky-hai-5161222.html
 - **[4] Iraq cảnh báo dùng 'nắm đấm thép' với dân quân thân Iran** – VnExpress Thế giới · Sun, 27 Dec 2026
   Cơ quan Chống khủng bố Iraq cảnh cáo nhóm vũ trang Kataib Hezbollah, sau khi dân quân thân Iran yêu cầu người dân Baghdad tránh xa đại sứ quán Mỹ.
   https://vnexpress.net/iraq-canh-bao-dung-nam-dam-thep-voi-dan-quan-than-iran-5160625.html
@@ -69,9 +75,3 @@
 - **[4] Kệ ai đeo đuổi AI, chàng trai người Mỹ đi làm... cái xô** – Tuổi Trẻ Thế giới · 12/27/2026 6:05:
   Không chip xử lý, không AI, một chiếc xô nhựa màu xanh đơn giản vẫn có thể trở thành hiện tượng mạng khiến nhiều người háo hức muốn sở hữu.
   https://tuoitre.vn/ke-ai-deo-duoi-ai-chang-trai-nguoi-my-di-lam-cai-xo-100261226043003445.htm
-- **[4] Kyrgyzstan, Kazakhstan và Tajikistan siết kiểm dịch biên giới sau khi Trung Quốc có ca nhiễm MERS** – Tuổi Trẻ Thế giới · 12/27/2026 11:15
-  Kyrgyzstan, Kazakhstan và Tajikistan tăng cường kiểm dịch tại biên giới sau khi Trung Quốc ghi nhận 3 ca nhiễm MERS.
-  https://tuoitre.vn/kyrgyzstan-kazakhstan-va-tajikistan-siet-kiem-dich-bien-gioi-sau-khi-trung-quoc-co-ca-nhiem-mers-100261227094157885.htm
-- **[4] Giá vàng giảm mạnh sau tin Mỹ tấn công Cuba** – Tuổi Trẻ Kinh doanh · 12/28/2026 4:16:
-  Giá vàng thế giới đã giảm đến 41,3 USD/ounce, chỉ còn 3.597 USD/ounce sau tin Mỹ tấn công Cuba.
-  https://tuoitre.vn/gia-vang-giam-manh-sau-tin-my-tan-cong-cuba-100261228153624707.htm
