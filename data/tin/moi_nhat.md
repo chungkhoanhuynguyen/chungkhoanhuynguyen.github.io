@@ -1,4 +1,4 @@
-# Tin nóng 2026-12-28 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-29 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[6] Không quân Mỹ 'tích đạn 10 năm, đốt 40 ngày' trong xung đột với Iran** – VnExpress Thế giới · Mon, 28 Dec 2026
   Không quân Mỹ dường như dùng hết lượng đạn tích trữ 5-10 năm trong 40 ngày đầu chiến dịch tấn công Iran, gây cạn kiệt nghiêm trọng kho dự trữ.
@@ -15,9 +15,6 @@
 - **[5] Iran tuyên bố hỗ trợ tàu Trung Quốc vượt Hormuz an toàn** – VnExpress Thế giới · Sat, 26 Dec 2026
   Tehran đã triển khai các biện pháp nhằm bảo đảm tàu thuyền Trung Quốc đi qua eo biển Hormuz an toàn, theo Chủ tịch Quốc hội Iran.
   https://vnexpress.net/iran-tuyen-bo-ho-tro-tau-trung-quoc-vuot-hormuz-an-toan-5160390.html
-- **[5] Nhật Bản chi số tiền kỷ lục để duy trì lực lượng Mỹ đồn trú** – VnExpress Thế giới · Fri, 25 Dec 2026
-  Nhật Bản sẽ góp 10,25 tỷ USD vào chi phí duy trì lực lượng Mỹ đồn trú tại nước này trong 5 năm, tăng hơn 50% so với trước.
-  https://vnexpress.net/nhat-ban-chi-so-tien-ky-luc-de-duy-tri-luc-luong-my-don-tru-5160123.html
 - **[5] Trung Quốc hoàn tất điều tra các rào cản thương mại của Mỹ** – VnExpress Kinh doanh · Mon, 28 Dec 2026
   Sau 9 tháng, giới chức Trung Quốc hoàn thành hai cuộc điều tra về chính sách thương mại của Mỹ, nhưng chưa công bố kết quả.
   https://vnexpress.net/trung-quoc-hoan-tat-dieu-tra-cac-rao-can-thuong-mai-cua-my-5160872.html
@@ -75,3 +72,6 @@
 - **[4] Kyrgyzstan, Kazakhstan và Tajikistan siết kiểm dịch biên giới sau khi Trung Quốc có ca nhiễm MERS** – Tuổi Trẻ Thế giới · 12/27/2026 11:15
   Kyrgyzstan, Kazakhstan và Tajikistan tăng cường kiểm dịch tại biên giới sau khi Trung Quốc ghi nhận 3 ca nhiễm MERS.
   https://tuoitre.vn/kyrgyzstan-kazakhstan-va-tajikistan-siet-kiem-dich-bien-gioi-sau-khi-trung-quoc-co-ca-nhiem-mers-100261227094157885.htm
+- **[4] Giá vàng giảm mạnh sau tin Mỹ tấn công Cuba** – Tuổi Trẻ Kinh doanh · 12/28/2026 4:16:
+  Giá vàng thế giới đã giảm đến 41,3 USD/ounce, chỉ còn 3.597 USD/ounce sau tin Mỹ tấn công Cuba.
+  https://tuoitre.vn/gia-vang-giam-manh-sau-tin-my-tan-cong-cuba-100261228153624707.htm
