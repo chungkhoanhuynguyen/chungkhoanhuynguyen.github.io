@@ -9,6 +9,9 @@
 - **[6] Đồng minh của Iran tại Iraq tuyên bố tấn công căn cứ Mỹ ở Kuwait** – Thanh Niên Thế giới · Sat, 26 Dec 26 0
   Lực lượng dân quân đồng minh mạnh nhất của Iran tại Iraq hôm 25.12 tuyên bố đã tấn công một căn cứ của Mỹ ở Kuwait vào ngày 24.12, theo Reuters.
   https://thanhnien.vn/dong-minh-cua-iran-tai-iraq-tuyen-bo-tan-cong-can-cu-my-o-kuwait-185261226081058467.htm
+- **[5] Loạt nước chỉ trích Mỹ tấn công Cuba** – VnExpress Thế giới · Mon, 28 Dec 2026
+  Nga, Belarus và Iran gọi cuộc tập kích của Mỹ vào Cuba là hành vi gây hấn, trong khi Italy gọi đây là "giai đoạn khủng hoảng mới" với Havana.
+  https://vnexpress.net/loat-nuoc-chi-trich-my-tan-cong-cuba-5161137.html
 - **[5] Iran tuyên bố hỗ trợ tàu Trung Quốc vượt Hormuz an toàn** – VnExpress Thế giới · Sat, 26 Dec 2026
   Tehran đã triển khai các biện pháp nhằm bảo đảm tàu thuyền Trung Quốc đi qua eo biển Hormuz an toàn, theo Chủ tịch Quốc hội Iran.
   https://vnexpress.net/iran-tuyen-bo-ho-tro-tau-trung-quoc-vuot-hormuz-an-toan-5160390.html
@@ -24,6 +27,9 @@
 - **[5] Dự luật siết bán chip Mỹ sang Trung Quốc quy định những gì?** – VnExpress Kinh doanh · Sat, 26 Dec 2026
   Dự luật mới của Mỹ yêu cầu chặt hơn về việc theo dấu chip, 'chưng cất' AI và sự hợp tác từ các đồng minh.
   https://vnexpress.net/du-luat-siet-ban-chip-my-sang-trung-quoc-quy-dinh-nhung-gi-5160268.html
+- **[5] Bỉ đề xuất tháo dỡ máy bay quân sự Mỹ để lấy phụ tùng hỗ trợ Ukraine** – Tuổi Trẻ Thế giới · 12/28/2026 5:53:
+  Ngày 27-12, Bộ trưởng Quốc phòng Bỉ Theo Francken đề xuất tháo dỡ máy bay quân sự Mỹ đã ngừng hoạt động để lấy phụ tùng. Mục đích là khắc phục tình trạng thiếu linh kiện bảo dưỡng phi đội tiêm kích F-16 của Ukraine.
+  https://tuoitre.vn/bi-de-xuat-thao-do-may-bay-quan-su-my-de-lay-phu-tung-ho-tro-ukraine-100261228095454768.htm
 - **[5] Tổng thống Trump gọi Fed là 'kẻ thù lớn nhất' của nước Mỹ** – Tuổi Trẻ Thế giới · 12/28/2026 7:26:
   Tổng thống Trump nhấn mạnh 'Mỹ cần có mức lãi suất thấp nhất thế giới', khi ông chỉ trích Cục Dự trữ liên bang Mỹ (Fed).
   https://tuoitre.vn/tong-thong-trump-goi-fed-la-ke-thu-lon-nhat-cua-nuoc-my-1002612280702132.htm
@@ -33,9 +39,6 @@
 - **[5] Nhóm vũ trang thân Iran cảnh báo người dân lập tức tránh xa Đại sứ quán Mỹ ở Iraq** – Tuổi Trẻ Thế giới · 12/26/2026 9:54:
   Nhóm vũ trang Kataib Hezbollah (KH) được Iran hậu thuẫn vừa phát cảnh báo yêu cầu người dân sống gần Đại sứ quán Mỹ tại thủ đô Baghdad rời khỏi khu vực.
   https://tuoitre.vn/nhom-vu-trang-than-iran-canh-bao-nguoi-dan-lap-tuc-tranh-xa-dai-su-quan-my-o-iraq-10026122621332965.htm
-- **[5] Chiến sự Mỹ - Iran sẽ đi về đâu trong năm 2027?** – Tuổi Trẻ Thế giới · 12/26/2026 11:04
-  Liệu bước đột phá ngoại giao có thể xảy ra khi cả Mỹ và Iran đều đang muốn chứng minh chiến thắng? Giá dầu sẽ neo ở mức giá nào trong năm 2027?
-  https://tuoitre.vn/chien-su-my-iran-se-di-ve-dau-trong-nam-2027-100261226094746547.htm
 - **[5] Con trai ông Trump không ủng hộ đánh Iran, lý giải thất bại của đảng Cộng hòa** – Thanh Niên Thế giới · Mon, 28 Dec 26 0
   Ông Donald Trump Jr., con trai cả của Tổng thống Mỹ Donald Trump, thừa nhận việc vận động tranh cử cho đảng Cộng hòa ngày càng khó khăn, đồng thời nêu nguyên nhân khiến đảng này thất thế trong cuộc bầu cử giữa kỳ hồi thá
   https://thanhnien.vn/con-trai-ong-trump-khong-ung-ho-danh-iran-ly-giai-that-bai-cua-dang-cong-hoa-185261228072054246.htm
@@ -48,9 +51,6 @@
 - **[4] Cuộc thử nghiệm hé lộ ưu thế của Trung Quốc trước Mỹ trên vũ trụ** – VnExpress Thế giới · Sat, 26 Dec 2026
   Trung Quốc dường như đã đi trước Mỹ khi phóng thử tên lửa đánh chặn trên không gian, công nghệ mà Washington chưa có hoặc chưa thử nghiệm.
   https://vnexpress.net/cuoc-thu-nghiem-he-lo-uu-the-cua-trung-quoc-truoc-my-tren-vu-tru-5159629.html
-- **[4] Iran tuyên bố buộc Mỹ 'phóng tên lửa phá hủy UAV của mình'** – VnExpress Thế giới · Fri, 25 Dec 2026
-  Iran cho biết đã ép UAV MQ-9A đáp xuống biển, buộc quân đội Mỹ phóng tên lửa phá hủy phi cơ để "xóa sổ bằng chứng về tổn thất".
-  https://vnexpress.net/iran-tuyen-bo-buoc-my-phong-ten-lua-pha-huy-uav-cua-minh-5160036.html
 - **[4] Ông Trump lại giục Fed giảm lãi suất** – VnExpress Kinh doanh · Mon, 28 Dec 2026
   Tổng thống Mỹ tiếp tục chỉ trích ngân hàng trung ương nước này, đồng thời thúc giục họ quay về giảm lãi suất.
   https://vnexpress.net/ong-trump-lai-giuc-fed-giam-lai-suat-5160923.html
