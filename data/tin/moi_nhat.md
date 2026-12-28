@@ -24,9 +24,6 @@
 - **[5] Dự luật siết bán chip Mỹ sang Trung Quốc quy định những gì?** – VnExpress Kinh doanh · Sat, 26 Dec 2026
   Dự luật mới của Mỹ yêu cầu chặt hơn về việc theo dấu chip, 'chưng cất' AI và sự hợp tác từ các đồng minh.
   https://vnexpress.net/du-luat-siet-ban-chip-my-sang-trung-quoc-quy-dinh-nhung-gi-5160268.html
-- **[5] Xuất khẩu sầu riêng lập kỷ lục nhưng chủ yếu xuất sang Trung Quốc** – VnExpress Kinh doanh · Thu, 24 Dec 2026
-  Xuất khẩu sầu riêng đạt 4,3 tỷ USD sau 11 tháng, vượt kỷ lục cả năm ngoái, nhưng gần 96% kim ngạch đến từ Trung Quốc.
-  https://vnexpress.net/xuat-khau-sau-rieng-lap-ky-luc-nhung-chu-yeu-xuat-sang-trung-quoc-5159589.html
 - **[5] Tổng thống Trump gọi Fed là 'kẻ thù lớn nhất' của nước Mỹ** – Tuổi Trẻ Thế giới · 12/28/2026 7:26:
   Tổng thống Trump nhấn mạnh 'Mỹ cần có mức lãi suất thấp nhất thế giới', khi ông chỉ trích Cục Dự trữ liên bang Mỹ (Fed).
   https://tuoitre.vn/tong-thong-trump-goi-fed-la-ke-thu-lon-nhat-cua-nuoc-my-1002612280702132.htm
@@ -75,3 +72,6 @@
 - **[4] Kệ ai đeo đuổi AI, chàng trai người Mỹ đi làm... cái xô** – Tuổi Trẻ Thế giới · 12/27/2026 6:05:
   Không chip xử lý, không AI, một chiếc xô nhựa màu xanh đơn giản vẫn có thể trở thành hiện tượng mạng khiến nhiều người háo hức muốn sở hữu.
   https://tuoitre.vn/ke-ai-deo-duoi-ai-chang-trai-nguoi-my-di-lam-cai-xo-100261226043003445.htm
+- **[4] Kyrgyzstan, Kazakhstan và Tajikistan siết kiểm dịch biên giới sau khi Trung Quốc có ca nhiễm MERS** – Tuổi Trẻ Thế giới · 12/27/2026 11:15
+  Kyrgyzstan, Kazakhstan và Tajikistan tăng cường kiểm dịch tại biên giới sau khi Trung Quốc ghi nhận 3 ca nhiễm MERS.
+  https://tuoitre.vn/kyrgyzstan-kazakhstan-va-tajikistan-siet-kiem-dich-bien-gioi-sau-khi-trung-quoc-co-ca-nhiem-mers-100261227094157885.htm
