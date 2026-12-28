@@ -6,9 +6,6 @@
 - **[6] Đồ chơi AI bội thu ở Trung Quốc** – VnExpress Kinh doanh · Sun, 27 Dec 2026
   Doanh số đồ chơi AI tăng vọt, mang về hàng tỷ USD tại Trung Quốc, nơi phụ huynh bận rộn cần sản phẩm có thể trò chuyện cùng con.
   https://vnexpress.net/do-choi-ai-boi-thu-o-trung-quoc-5160641.html
-- **[6] Mỹ - Trung Quốc tiếp tục gia hạn thỏa thuận đình chiến thương mại** – VnExpress Kinh doanh · Thu, 24 Dec 2026
-  Quan chúc Mỹ thông báo nước này và Trung Quốc sẽ gia hạn thêm 6 tháng với thỏa thuận về đất hiếm, khoáng sản, giảm thuế nhập khẩu hai bên đạt được năm ngoái.
-  https://vnexpress.net/my-trung-quoc-tiep-tuc-gia-han-thoa-thuan-dinh-chien-thuong-mai-5159640.html
 - **[6] Đồng minh của Iran tại Iraq tuyên bố tấn công căn cứ Mỹ ở Kuwait** – Thanh Niên Thế giới · Sat, 26 Dec 26 0
   Lực lượng dân quân đồng minh mạnh nhất của Iran tại Iraq hôm 25.12 tuyên bố đã tấn công một căn cứ của Mỹ ở Kuwait vào ngày 24.12, theo Reuters.
   https://thanhnien.vn/dong-minh-cua-iran-tai-iraq-tuyen-bo-tan-cong-can-cu-my-o-kuwait-185261226081058467.htm
@@ -75,3 +72,6 @@
 - **[4] Iran dành nhiều tiền cho quốc phòng, tuyên bố không giảm tốc hạt nhân** – Tuổi Trẻ Thế giới · 12/27/2026 9:21:
   Tổng thống Iran công bố đề xuất ngân sách năm tài khóa mới, phân bổ đến 12,9% cho chi tiêu quốc phòng, trong khi quan chức ngành hạt nhân nước này tuyên bố sẽ tiếp tục hoạt động hạt nhân mạnh mẽ hơn trước.
   https://tuoitre.vn/iran-danh-nhieu-tien-cho-quoc-phong-tuyen-bo-khong-giam-toc-hat-nhan-100261227202224024.htm
+- **[4] Kệ ai đeo đuổi AI, chàng trai người Mỹ đi làm... cái xô** – Tuổi Trẻ Thế giới · 12/27/2026 6:05:
+  Không chip xử lý, không AI, một chiếc xô nhựa màu xanh đơn giản vẫn có thể trở thành hiện tượng mạng khiến nhiều người háo hức muốn sở hữu.
+  https://tuoitre.vn/ke-ai-deo-duoi-ai-chang-trai-nguoi-my-di-lam-cai-xo-100261226043003445.htm
