@@ -1,4 +1,4 @@
-# Tin nóng 2026-12-27 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-28 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[6] Đồ chơi AI bội thu ở Trung Quốc** – VnExpress Kinh doanh · Sun, 27 Dec 2026
   Doanh số đồ chơi AI tăng vọt, mang về hàng tỷ USD tại Trung Quốc, nơi phụ huynh bận rộn cần sản phẩm có thể trò chuyện cùng con.
@@ -15,12 +15,18 @@
 - **[5] Nhật Bản chi số tiền kỷ lục để duy trì lực lượng Mỹ đồn trú** – VnExpress Thế giới · Fri, 25 Dec 2026
   Nhật Bản sẽ góp 10,25 tỷ USD vào chi phí duy trì lực lượng Mỹ đồn trú tại nước này trong 5 năm, tăng hơn 50% so với trước.
   https://vnexpress.net/nhat-ban-chi-so-tien-ky-luc-de-duy-tri-luc-luong-my-don-tru-5160123.html
+- **[5] Hacker dùng AI thao túng lệnh chuyển tiền tại 50 công ty thanh toán Trung Quốc** – VnExpress Kinh doanh · Sun, 27 Dec 2026
+  Thay vì đột nhập trực tiếp vào ngân hàng, các hacker nhắm vào hơn 50 tổ chức gửi lệnh thanh toán tới hệ thống nhà băng tại Trung Quốc.
+  https://vnexpress.net/hacker-dung-ai-thao-tung-lenh-chuyen-tien-tai-50-cong-ty-thanh-toan-trung-quoc-5160741.html
 - **[5] Dự luật siết bán chip Mỹ sang Trung Quốc quy định những gì?** – VnExpress Kinh doanh · Sat, 26 Dec 2026
   Dự luật mới của Mỹ yêu cầu chặt hơn về việc theo dấu chip, 'chưng cất' AI và sự hợp tác từ các đồng minh.
   https://vnexpress.net/du-luat-siet-ban-chip-my-sang-trung-quoc-quy-dinh-nhung-gi-5160268.html
 - **[5] Xuất khẩu sầu riêng lập kỷ lục nhưng chủ yếu xuất sang Trung Quốc** – VnExpress Kinh doanh · Thu, 24 Dec 2026
   Xuất khẩu sầu riêng đạt 4,3 tỷ USD sau 11 tháng, vượt kỷ lục cả năm ngoái, nhưng gần 96% kim ngạch đến từ Trung Quốc.
   https://vnexpress.net/xuat-khau-sau-rieng-lap-ky-luc-nhung-chu-yeu-xuat-sang-trung-quoc-5159589.html
+- **[5] Tổng thống Trump gọi Fed là 'kẻ thù lớn nhất' của nước Mỹ** – Tuổi Trẻ Thế giới · 12/28/2026 7:26:
+  Tổng thống Trump nhấn mạnh 'Mỹ cần có mức lãi suất thấp nhất thế giới', khi ông chỉ trích Cục Dự trữ liên bang Mỹ (Fed).
+  https://tuoitre.vn/tong-thong-trump-goi-fed-la-ke-thu-lon-nhat-cua-nuoc-my-1002612280702132.htm
 - **[5] Bộ trưởng Chiến tranh Mỹ bị chỉ trích vì tuyển dư hàng ngàn binh sĩ** – Tuổi Trẻ Thế giới · 12/27/2026 1:13:
   Mỹ tuyển vượt chỉ tiêu hàng ngàn binh sĩ, gây thêm áp lực lên ngân sách quốc phòng giữa xung đột với Iran.
   https://tuoitre.vn/bo-truong-chien-tranh-my-bi-chi-trich-vi-tuyen-du-hang-ngan-binh-si-100261227113135048.htm
@@ -30,6 +36,9 @@
 - **[5] Chiến sự Mỹ - Iran sẽ đi về đâu trong năm 2027?** – Tuổi Trẻ Thế giới · 12/26/2026 11:04
   Liệu bước đột phá ngoại giao có thể xảy ra khi cả Mỹ và Iran đều đang muốn chứng minh chiến thắng? Giá dầu sẽ neo ở mức giá nào trong năm 2027?
   https://tuoitre.vn/chien-su-my-iran-se-di-ve-dau-trong-nam-2027-100261226094746547.htm
+- **[5] Con trai ông Trump không ủng hộ đánh Iran, lý giải thất bại của đảng Cộng hòa** – Thanh Niên Thế giới · Mon, 28 Dec 26 0
+  Ông Donald Trump Jr., con trai cả của Tổng thống Mỹ Donald Trump, thừa nhận việc vận động tranh cử cho đảng Cộng hòa ngày càng khó khăn, đồng thời nêu nguyên nhân khiến đảng này thất thế trong cuộc bầu cử giữa kỳ hồi thá
+  https://thanhnien.vn/con-trai-ong-trump-khong-ung-ho-danh-iran-ly-giai-that-bai-cua-dang-cong-hoa-185261228072054246.htm
 - **[5] IRGC gửi 'thông điệp Giáng sinh' tới Mỹ, dọa phá hủy hạ tầng AI** – Thanh Niên Thế giới · Sat, 26 Dec 26 1
   Lực lượng Vệ binh cách mạng Hồi giáo Iran (IRGC) đe dọa phá hủy cơ sở hạ tầng trí tuệ nhân tạo (AI) có liên hệ với Mỹ tại Trung Đông, sau lời cảnh báo của Tổng thống Mỹ Donald Trump.
   https://thanhnien.vn/irgc-gui-thong-diep-giang-sinh-toi-my-doa-pha-huy-ha-tang-ai-185261226100311526.htm
@@ -57,21 +66,12 @@
 - **[4] Bốn bài toán đau đầu của các ngân hàng trung ương năm 2027** – VnExpress Kinh doanh · Fri, 25 Dec 2026
   Lạm phát, rủi ro kinh tế và an ninh từ AI, sức ép chính trị phải nới lỏng tiền tệ đặt bài toán cho các ngân hàng trung ương năm 2027.
   https://vnexpress.net/bon-bai-toan-dau-dau-cua-cac-ngan-hang-trung-uong-nam-2027-5159746.html
+- **[4] Tin tức thế giới 28-12: Tổng thống Trump có bước đi bất ngờ về dự luật chip; Iran nói Mỹ ra đề nghị mới** – Tuổi Trẻ Thế giới · 12/28/2026 6:11:
+  Phần Lan xác nhận vật thể bị bắn hạ là tên lửa hành trình Nga; Ông Trump chọn cách để dự luật chip tự động thành luật.
+  https://tuoitre.vn/tin-tuc-the-gioi-28-12-tong-thong-trump-co-buoc-di-bat-ngo-ve-du-luat-chip-iran-noi-my-ra-de-nghi-moi-100261228045721977.htm
+- **[4] Iran dành nhiều tiền cho quốc phòng, tuyên bố không giảm tốc hạt nhân** – Tuổi Trẻ Thế giới · 12/27/2026 9:21:
+  Tổng thống Iran công bố đề xuất ngân sách năm tài khóa mới, phân bổ đến 12,9% cho chi tiêu quốc phòng, trong khi quan chức ngành hạt nhân nước này tuyên bố sẽ tiếp tục hoạt động hạt nhân mạnh mẽ hơn trước.
+  https://tuoitre.vn/iran-danh-nhieu-tien-cho-quoc-phong-tuyen-bo-khong-giam-toc-hat-nhan-100261227202224024.htm
 - **[4] Kệ ai đeo đuổi AI, chàng trai người Mỹ đi làm... cái xô** – Tuổi Trẻ Thế giới · 12/27/2026 6:05:
   Không chip xử lý, không AI, một chiếc xô nhựa màu xanh đơn giản vẫn có thể trở thành hiện tượng mạng khiến nhiều người háo hức muốn sở hữu.
   https://tuoitre.vn/ke-ai-deo-duoi-ai-chang-trai-nguoi-my-di-lam-cai-xo-100261226043003445.htm
-- **[4] Kyrgyzstan, Kazakhstan và Tajikistan siết kiểm dịch biên giới sau khi Trung Quốc có ca nhiễm MERS** – Tuổi Trẻ Thế giới · 12/27/2026 11:15
-  Kyrgyzstan, Kazakhstan và Tajikistan tăng cường kiểm dịch tại biên giới sau khi Trung Quốc ghi nhận 3 ca nhiễm MERS.
-  https://tuoitre.vn/kyrgyzstan-kazakhstan-va-tajikistan-siet-kiem-dich-bien-gioi-sau-khi-trung-quoc-co-ca-nhiem-mers-100261227094157885.htm
-- **[4] Ông Elon Musk nói nghị sĩ Mỹ 'phản quốc' vì đòi điều tra Starlink ở Ukraine** – Tuổi Trẻ Thế giới · 12/26/2026 3:37:
-  Tỉ phú Elon Musk gọi một nghị sĩ là "kẻ phản bội", sau khi ông này đòi điều tra việc hạn chế Starlink tại Ukraine.
-  https://tuoitre.vn/ong-elon-musk-noi-nghi-si-my-phan-quoc-vi-doi-dieu-tra-starlink-o-ukraine-100261226133807756.htm
-- **[4] Mỹ 'đánh thức' phi đội ném bom hơn 100 tuổi, chuẩn bị đón siêu oanh tạc cơ tàng hình B-21 Raider** – Tuổi Trẻ Thế giới · 12/26/2026 10:59
-  Sau hơn 8 năm ngừng hoạt động, Không quân Mỹ tái kích hoạt Phi đội ném bom số 394 để huấn luyện lực lượng vận hành oanh tạc cơ tàng hình thế hệ mới B-21 Raider.
-  https://tuoitre.vn/my-danh-thuc-phi-doi-nem-bom-hon-100-tuoi-chuan-bi-don-sieu-oanh-tac-co-tang-hinh-b-21-raider-100261226092904424.htm
-- **[4] Tin tức thế giới 26-12: Lệnh ngừng bắn Nga - Ukraine kết thúc; Hồ sơ Epstein tiếp tục gây chia rẽ nước Mỹ** – Tuổi Trẻ Thế giới · 12/26/2026 6:21:
-  Nga - Ukraine kết thúc 48 giờ ngừng bắn dịp Giáng sinh; Bộ Tư pháp Mỹ và phe Dân chủ đối đầu vì hồ sơ Epstein.
-  https://tuoitre.vn/tin-tuc-the-gioi-26-12-lenh-ngung-ban-nga-ukraine-ket-thuc-ho-so-epstein-tiep-tuc-gay-chia-re-nuoc-my-100261226055842351.htm
-- **[4] Mỹ, Nga thu về thêm 120 tỉ USD nhờ giá dầu khí tăng trong năm 2026** – Tuổi Trẻ Thế giới · 12/25/2026 3:47:
-  Trong năm 2026, các nước nhập khẩu dầu khí trên thế giới đã phải trả nhiều hơn 680 tỉ USD so với dự kiến trước đó.
-  https://tuoitre.vn/my-nga-thu-ve-them-120-ti-usd-nho-gia-dau-khi-tang-trong-nam-2026-100261225151110603.htm
