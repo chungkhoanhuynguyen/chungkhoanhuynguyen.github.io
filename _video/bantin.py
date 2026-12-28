@@ -111,7 +111,7 @@ def main():
     ms_hist = [x for x in mwh.get("ms", []) if x is not None]; ms = ms_hist[-1] if ms_hist else 50
     tin = [dict(ma=x[3], loai=x[4], tieu_de=x[5], gio=x[2]) for x in nw["n"] if x[1] == ngay][:40]
     du = dict(ngay=ngay, cap_nhat=mw.get("updated"), suc_manh_dong_tien=ms, dong_tien_20=ms_hist[-20:], do_rong=mw["breadth"],
-              keo_len=mw["up"][:5], de_xuong=mw["dn"][:5], nganh=mw.get("sec", []), a50=mw.get("a50"), a200=mw.get("a200"),
+              keo_len=mw["up"][:5], de_xuong=mw["dn"][:5], nganh=mw.get("sec", []),
               top10=[{k: x[k] for k in ("s", "close", "d1", "r3", "r6", "r12", "fromhi")} for x in rs["top"][:10]], tin=tin, vn_index=vimo.get("vn"), the_gioi=the_gioi_data(wm, mac))
     json.dump(du, open(os.path.join(od, "du_lieu.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     the_dong_tien(ms, ms_hist, os.path.join(hd, "dong_tien.png"))

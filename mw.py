@@ -1,4 +1,4 @@
-# Thị trường trong phiên (15 phút/lần): độ rộng, nhóm dẫn dắt, bản đồ nhiệt, thanh khoản, tỷ lệ mã trên MA
+# Thị trường trong phiên (15 phút/lần): độ rộng, nhóm dẫn dắt, bản đồ nhiệt, thanh khoản
 # + bảng giá 3 sàn và nến trong phiên cho Soi chart. Dữ liệu ghi dạng .bin (đã nén, xáo trộn).
 import json, time, datetime, urllib.request, os, base64
 import hncodec
@@ -35,18 +35,18 @@ def scan(ex, cols):
     return post({"filter": [{"left": "exchange", "operation": "equal", "right": ex}], "columns": cols,
                  "sort": {"sortBy": "Value.Traded", "sortOrder": "desc"}, "range": [0, 2000]})
 
-C = ["name", "close", "change", "change_abs", "open", "high", "low", "volume", "Value.Traded", "type", "market_cap_basic", "SMA50", "SMA200", "sector"]
+C = ["name", "close", "change", "change_abs", "open", "high", "low", "volume", "Value.Traded", "type", "market_cap_basic", "sector"]
 P = lambda x: int(round(x / 10))          # giá VND -> nghìn đồng x100
 rows = []; LIVE = {}
 _HOSE = ("HOSE", "HNX") if (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=7)).strftime("%Y-%m-%d") >= "2026-12-28" else ("HOSE",)  # HNX nhập HOSE 28/12/2026
 for ex in ("HOSE", "HNX", "UPCOM"):
     for x in scan(ex, C):
-        s, c, ch, cha, o, hi, lo, vol, val, typ, mc, m50, m200, sec = x["d"]
+        s, c, ch, cha, o, hi, lo, vol, val, typ, mc, sec = x["d"]
         if not c: continue
         ref = c - (cha or 0)
         LIVE[s] = [P(o or c), P(hi or c), P(lo or c), P(c), int(round((vol or 0) / 100)), P(ref), int(round((val or 0) / 1e8))]
         if ex in _HOSE and typ == "stock" and mc is not None and ch is not None:
-            rows.append(dict(s=s, c=c, ch=ch, mc=mc, m50=m50, m200=m200, n=nganh(s, sec), v=val or 0))
+            rows.append(dict(s=s, c=c, ch=ch, mc=mc, n=nganh(s, sec), v=val or 0))
 rows.sort(key=lambda r: -r["mc"])
 now = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(hours=7)
 today = now.strftime("%Y-%m-%d"); hm = now.strftime("%H:%M")
@@ -78,9 +78,6 @@ up = [[r["s"], round(r["pt"], 2)] for r in lead[:10] if r["pt"] > 0]
 dn = [[r["s"], round(r["pt"], 2)] for r in lead[::-1][:10] if r["pt"] < 0]
 heat = [[r["s"], round(r["mc"] / 1e9), round(r["ch"], 2), r["n"]] for r in rows[:60]]
 topv = [[r["s"], round(r["v"] / 1e9, 1), round(r["ch"], 2)] for r in sorted(rows, key=lambda r: -r["v"])[:10]]
-w50 = [r for r in rows if r["m50"]]; w200 = [r for r in rows if r["m200"]]
-a50 = round(100 * sum(1 for r in w50 if r["c"] > r["m50"]) / max(1, len(w50)), 1)
-a200 = round(100 * sum(1 for r in w200 if r["c"] > r["m200"]) / max(1, len(w200)), 1)
 intr = old.get("intraday", []) if old.get("date") == today else []
 in_session = now.weekday() < 5 and ("09:00" <= hm <= "15:05")
 if in_session and (not intr or intr[-1][0] != hm): intr.append([hm, adv, unc, dec])
@@ -89,7 +86,7 @@ for r in rows[:150]:
     g = nganh_ch.setdefault(r["n"], [0, 0]); g[0] += r["mc"] * r["ch"]; g[1] += r["mc"]
 sec = sorted([[k, round(v[0] / v[1], 2)] for k, v in nganh_ch.items() if v[1] > 0], key=lambda x: -x[1])
 hncodec.dump(dict(updated=now.strftime("%H:%M %d/%m/%Y"), date=today, n=len(rows), breadth=[adv, unc, dec], intraday=intr,
-                  up=up, dn=dn, heat=heat, topv=topv, a50=a50, a200=a200, sec=sec,
+                  up=up, dn=dn, heat=heat, topv=topv, sec=sec,
                   vn=[round(vn_close, 2) if vn_close else None, round(vn_ch, 2) if vn_ch is not None else None], vn_prev=vn),
              "data/mw.bin")
 hncodec.drop("data/mw.json")

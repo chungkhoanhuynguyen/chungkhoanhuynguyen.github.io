@@ -1,6 +1,7 @@
 name: Ma hoa cong thuc (chay tay)
 # Khoa: secrets.MWH_KEY. Bam chay khi co cong thuc moi can ma hoa:
 #  - mwh.py (goc kho)          -> mwh.enc
+#  - _ts/va.enc (ban va khoa bang _ts/khoa.crt) -> sua thang trong cac tep .enc, khong dua ban doc duoc len kho
 #  - _ts/rs_all.py, _ts/update_ct.py -> _ts/<ten>.enc
 # Ban doc duoc bi xoa ngay trong commit ma hoa. Lan dau tao luon cap khoa _ts/khoa.crt (de khoa) + _ts/khoa.enc (de mo) cho so lenh tu kho rieng.
 on: workflow_dispatch
@@ -30,6 +31,20 @@ jobs:
           for t in rs_all update_ct; do
             if [ -f "_ts/$t.py" ]; then khoa "_ts/$t.py" "_ts/$t.enc"; rm "_ts/$t.py"; elif [ -f "/tmp/$t.py" ]; then khoa "/tmp/$t.py" "_ts/$t.enc"; fi
           done
+          if [ -f _ts/va.enc ]; then
+            python3 - <<'PY'
+          import sys; sys.path.insert(0, "_ts")
+          import bi_mat
+          for i, v in enumerate(bi_mat.so_lenh("_ts/va.enc")):
+              s = bi_mat._mo(v["tep"]).decode()
+              for a, b in v["thay"]:
+                  if s.count(a) != 1: raise SystemExit("ban va khong khop")
+                  s = s.replace(a, b)
+              compile(s, "<ct>", "exec"); open("/tmp/va_%d.py" % i, "w", encoding="utf-8").write(s); open("/tmp/va_%d.ten" % i, "w").write(v["tep"])
+          PY
+            for f in /tmp/va_*.py; do khoa "$f" "$(cat "${f%.py}.ten")"; done
+            git rm -q _ts/va.enc
+          fi
           if [ -f mwh.py ]; then khoa mwh.py mwh.enc; git rm -q mwh.py; fi
           if [ ! -f _ts/khoa.crt ]; then
             openssl req -x509 -newkey rsa:3072 -nodes -keyout /tmp/k.pem -out _ts/khoa.crt -days 36500 -subj /CN=hn -sha256 2>/dev/null
