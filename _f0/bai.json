@@ -2531,8 +2531,8 @@
 [
 "ul",
 [
-"<b>ATO</b>: đặt trong phiên định giá mở cửa, khớp tại một mức giá chung lúc mở cửa. Lệnh ATO được ưu tiên khớp trước lệnh LO.",
-"<b>ATC</b>: đặt trong phiên định giá đóng cửa, khớp tại giá đóng cửa. Hay dùng khi muốn chắc chắn mua hoặc bán trong ngày.",
+"<b>ATO</b>: đặt trong phiên định giá mở cửa, khớp tại một mức giá chung lúc mở cửa. Lệnh ATO được khớp trước các lệnh LO thông thường, nhưng không vượt được lệnh LO mua giá trần hoặc bán giá sàn đã vào hệ thống trước đó.",
+"<b>ATC</b>: đặt trong phiên định giá đóng cửa, khớp tại giá đóng cửa, thứ tự ưu tiên giống ATO. Hay dùng khi muốn mua hoặc bán xong trong ngày, nhưng không chắc khớp hết.",
 "Hai lệnh này không ghi giá cụ thể, nên anh chị chấp nhận mức giá mà thị trường xác định."
 ]
 ],
@@ -10073,7 +10073,7 @@
 ],
 [
 "p",
-"Trong phiên định kỳ, lệnh ATO/ATC được ưu tiên khớp trước lệnh giới hạn (LO). Nếu không khớp hết, phần còn lại của lệnh ATO bị hủy sau phiên mở cửa, lệnh ATC bị hủy sau phiên đóng cửa."
+"Trong phiên định kỳ, lệnh ATO/ATC được khớp trước các lệnh giới hạn (LO) thông thường. Riêng lệnh LO <b>mua giá trần</b> hoặc <b>bán giá sàn</b> đã vào hệ thống trước đó thì ATO/ATC không được vượt lên. Quy định này áp dụng từ khi thị trường chạy hệ thống KRX (5/5/2025); trước đó ATO/ATC đứng trước mọi lệnh LO. Vì vậy ở mã đang dư mua giá trần, đặt ATO/ATC sau vẫn có thể không mua được. Nếu không khớp hết, phần còn lại của lệnh ATO bị hủy sau phiên mở cửa, lệnh ATC bị hủy sau phiên đóng cửa."
 ],
 [
 "h2",
@@ -10082,7 +10082,7 @@
 [
 "ul",
 [
-"Muốn chắc chắn mua hoặc bán được ngay đầu phiên, chấp nhận giá mở cửa.",
+"Muốn mua hoặc bán ngay đầu phiên và chấp nhận giá mở cửa, dù không chắc khớp hết.",
 "Muốn giao dịch theo giá đóng cửa, ví dụ khi đánh giá xu hướng theo giá cuối ngày.",
 "Cổ phiếu thanh khoản tốt, khối lượng đặt không quá lớn so với thị trường."
 ]
@@ -10112,6 +10112,10 @@
 [
 "Lệnh ATC khớp giá nào?",
 "Khớp tại một mức giá đóng cửa chung cho cả phiên, là mức giá có khối lượng khớp lớn nhất."
+],
+[
+"Đặt ATO/ATC có chắc khớp không?",
+"Không. Lệnh ATO/ATC đứng trước lệnh LO thông thường, nhưng xếp sau lệnh LO mua giá trần hoặc bán giá sàn đã nhập trước. Phần không khớp bị hủy khi hết phiên định kỳ."
 ]
 ],
 "rel": [
