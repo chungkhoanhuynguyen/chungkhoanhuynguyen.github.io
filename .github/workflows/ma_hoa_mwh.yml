@@ -1,6 +1,11 @@
-name: Ma hoa cong thuc dong tien (chay 1 lan)
+name: Ma hoa cong thuc (chay tay)
+# Khoa: secrets.MWH_KEY. Bam chay khi co cong thuc moi can ma hoa:
+#  - mwh.py (goc kho)          -> mwh.enc
+#  - _ts/rs_all.py, _ts/update_ct.py -> _ts/<ten>.enc
+# Ban doc duoc bi xoa ngay trong commit ma hoa. Lan dau tao luon cap khoa _ts/khoa.crt (de khoa) + _ts/khoa.enc (de mo) cho so lenh tu kho rieng.
 on: workflow_dispatch
 permissions: {contents: write}
+concurrency: {group: data-push}
 jobs:
   mh:
     runs-on: ubuntu-latest
@@ -8,10 +13,32 @@ jobs:
       - uses: actions/checkout@v5
       - env: {K: "${{ secrets.MWH_KEY }}"}
         run: |
+          set -euo pipefail
           [ -n "$K" ] || { echo "thieu khoa"; exit 1; }
-          [ -f mwh.py ] || { echo "da ma hoa roi"; exit 0; }
-          openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass env:K -in mwh.py -out mwh.enc
-          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:K -in mwh.enc | cmp - mwh.py
-          git rm -q mwh.py && git add mwh.enc
+          [ "${#K}" -ge 24 ] && echo "do dai khoa: dat" || echo "::warning::khoa ngan hon 24 ky tu"
+          E="openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -pass env:K"
           git config user.name hn-bot; git config user.email hn-bot@users.noreply.github.com
-          git commit -qm "Ma hoa cong thuc suc manh dong tien [skip ci]" && for i in 1 2 3 4 5; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q && break; sleep 5; done
+          khoa() { $E -salt -in "$1" -out "$2"; $E -d -in "$2" | cmp - "$1"; }
+          # Lan dau: lay cong thuc dang nhung trong rs_all.py va update.py
+          python3 - <<'PY'
+          import re, zlib, base64, os
+          for f, ra in (("rs_all.py", "rs_all"), ("update.py", "update_ct")):
+              m = re.search(r"_B = \((.*?)\n\)", open(f, encoding="utf-8").read(), re.S)
+              if m and not os.path.exists("_ts/%s.enc" % ra):
+                  open("/tmp/%s.py" % ra, "wb").write(zlib.decompress(base64.b85decode("".join(re.findall(r'"([^"]*)"', m.group(1))))))
+          PY
+          for t in rs_all update_ct; do
+            if [ -f "_ts/$t.py" ]; then khoa "_ts/$t.py" "_ts/$t.enc"; rm "_ts/$t.py"; elif [ -f "/tmp/$t.py" ]; then khoa "/tmp/$t.py" "_ts/$t.enc"; fi
+          done
+          if [ -f mwh.py ]; then khoa mwh.py mwh.enc; git rm -q mwh.py; fi
+          if [ ! -f _ts/khoa.crt ]; then
+            openssl req -x509 -newkey rsa:3072 -nodes -keyout /tmp/k.pem -out _ts/khoa.crt -days 36500 -subj /CN=hn -sha256 2>/dev/null
+            khoa /tmp/k.pem _ts/khoa.enc
+            echo '{"thu": 1}' | openssl cms -encrypt -aes256 -binary -outform DER -out /tmp/t.enc _ts/khoa.crt
+            python3 -c "import sys; sys.path.insert(0, '_ts'); import bi_mat; assert bi_mat.so_lenh('/tmp/t.enc') == {'thu': 1}; print('cap khoa: mo thu dat')"
+          fi
+          rm -rf /tmp/k.pem /tmp/*.py _ts/__pycache__
+          git add -A _ts mwh.enc
+          git diff --cached --quiet && { echo "khong co gi moi"; exit 0; }
+          git commit -qm "Ma hoa cong thuc [skip ci]"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q && exit 0; sleep 5; done; exit 1

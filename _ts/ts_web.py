@@ -4,7 +4,8 @@ Chạy sau update.py (workflow Cap nhat bang). Danh mục và lệnh từ 28/10/
 mỗi lần có lệnh tích sản mới chỉ cần thêm 1 dòng vào "lenh" (mua/bán theo % tài khoản tại giá đóng cửa ngày đó)."""
 import json, re, sys, datetime as D, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-import hncodec
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import hncodec, bi_mat, che_so
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 cfg = json.load(open(os.path.join(R, 'data/ts_cfg.json'), encoding='utf-8'))
 P = os.path.join(R, 'bao-cao-2026.html')
@@ -102,12 +103,13 @@ for s in u:
     if not mm: continue
     p = px(s, last) / float(mm.group(4)) * 0.9985 - 1
     t = t[:mm.start()] + mm.group(1) + str(round(w_now[s] * 100)) + '%' + mm.group(3) + ('pos' if p >= 0 else 'neg') + mm.group(6) + vf(p) + t[mm.end():]
-# 4) đầu cơ V306TMVN: tự tính từ sổ lệnh room (data/dc_lenh.json do lượt lọc hằng ngày ở kho riêng chép sang)
+# 4) đầu cơ V306TMVN: tự tính từ sổ lệnh room (data/dc_lenh.enc do lượt lọc hằng ngày ở kho riêng gửi sang)
 import base64
 KE = 'hn-bc-208'
 def xr(b): return bytes(b[i] ^ ord(KE[i % len(KE)]) ^ ((i * 7) & 255) for i in range(len(b)))
-try: DC = json.load(open(os.path.join(R, 'data/dc_lenh.json'), encoding='utf-8'))
-except Exception: DC = {'mo': [], 'xong': []}
+# 28/12: sổ lệnh nhận ở dạng mã hoá (data/dc_lenh.enc)
+DCF = os.path.join(R, 'data/dc_lenh.enc')
+DC = bi_mat.so_lenh(DCF) if os.path.exists(DCF) else {'mo': [], 'xong': []}
 lenh_dc = [dict(p, mo=True) for p in DC.get('mo', [])] + [dict(p, mo=False) for p in DC.get('xong', [])]
 lenh_dc = [p for p in lenh_dc if p.get('ngay_mua') and p['ngay_mua'] > B]
 def phien_sau(d):
@@ -174,7 +176,7 @@ if mm:
         cl = cl or ('win' if k > 0 else 'loss'); np_ = len([x for x in ngay if p['ngay_mua'] <= x <= p['ngay_ban']]) - 1
         rows += ('<tr data-auto="1" data-y="%s"><td class="sym">%s</td><td>%s</td><td class="n">%s</td><td>%s</td><td class="n">%s</td><td class="n">%d</td><td class="n %s">%s</td><td><span class="tag %s">%s</span></td></tr>'
                  % (p['ngay_mua'][:4], p['ma'], dmy(p['ngay_mua']), nf(p['gia']), dmy(p['ngay_ban']), nf(p['gia_ban']), np_, 'pos' if k > 0 else 'neg', vf(k), cl, tx))
-    body = rows + body
+    body = che_so.che(rows + body)  # 3 lệnh đầu là số thật, còn lại là ô trống
     b1 = b1[:mm.start(1)] + base64.b64encode(xr(body.encode())).decode() + b1[mm.end(1):]
 t = t[:s1] + b1 + t[e1:]
 t = re.sub(r'(cắt lỗ từ 01/01/2016 đến )\d\d/\d\d/\d{4}', lambda mm: mm.group(1) + ds, t, count=1)

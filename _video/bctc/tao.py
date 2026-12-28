@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # Video BCTC quý – 1 mã/video cho kênh phụ Y2. Xoay vòng VN30 + ngân hàng, mỗi mã 1 lần/quý.
-# Ngân hàng: chỉ nêu "vùng giá mua ≤ X" (data/bank_mua.json do kho riêng đẩy sang). Cảnh cuối: quan điểm cá nhân + câu hỏi mở.
+# KHÔNG nêu vùng giá mua (28/12: giá mua tích sản chỉ gửi riêng khách 1:1). Cảnh cuối: quan điểm cá nhân + câu hỏi mở.
 import os, sys, json, datetime
 CW = os.environ.get('CW', os.path.abspath(os.path.dirname(__file__) + '/../..')); os.environ['CW'] = CW
 sys.path.insert(0, CW + '/_video/nv1')
@@ -12,47 +12,23 @@ gen.doc = lambda t: _doc(re.sub(r"(?<![\d.,])(\d+),(\d{2,})(?!\d)", _r1, t))  # 
 VN30 = "ACB BCM BID BVH CTG FPT GAS GVR HDB HPG LPB MBB MSN MWG PLX SAB SHB SSB SSI STB TCB TPB VCB VHM VIB VIC VJC VNM VPB VRE".split()
 KENH = "Y2 Soi Báo Cáo Tài Chính (@chungkhoanhuynguyen8)"
 SO = CW + '/_video/bctc/da_lam.json'
-def bank_mua():
-    try: return json.load(open(CW + '/data/bank_mua.json', encoding='utf-8'))
-    except Exception: return {}
 def ds_ma():
     q = max(x['q'] for x in KQ.values() if x.get('q'))
     banks = sorted(s for s, x in KQ.items() if x.get('form') == 'bank' and x.get('q') == q and fund(s).get('mc', 0) >= 3000)
     L = [s for s in VN30 if s in KQ and KQ[s].get('q') == q] + [b for b in banks if b not in VN30]
     return q, L
-CG = CW + '/data/can_gia.json'
 def chon(n=1):
-    """Lấy n mã chưa làm trong quý. Ngân hàng chưa có giá mua: xin giá (can_gia.json) và để lần sau; xin 2 lần không có thì làm không kèm giá."""
+    """Lấy n mã chưa làm trong quý, vốn hóa lớn trước."""
     q, L = ds_ma(); so = json.load(open(SO)) if os.path.exists(SO) else {}
-    da = so.get(q, []); BM = bank_mua().get('m', {})
-    try: cg = json.load(open(CG))
-    except Exception: cg = {'s': [], 'lan': {}}
+    da = so.get(q, [])
     L = sorted([s for s in L if s not in da], key=lambda s: -(fund(s).get('mc', 0) or 0))
-    out = []
-    for s in L:
-        if len(out) >= n: break
-        if KQ[s]['form'] == 'bank' and s not in BM and cg['lan'].get(s, 0) < 2:
-            if s not in cg['s']: cg['s'].append(s)
-            cg['lan'][s] = cg['lan'].get(s, 0) + 1; continue
-        out.append(s)
-    cg['s'] = [s for s in cg['s'] if s not in out and s not in BM]
-    json.dump(cg, open(CG, 'w'), ensure_ascii=False)
-    return q, out, so
+    return q, L[:n], so
 def g2(v): return vn(v, 2).rstrip('0').rstrip(',')
 def mot(key, s, ngay, gio, PX):
     x = KQ[s]; gen.NGAY_DL = x.get('date') or datetime.date.today().strftime('%d/%m/%Y')
     sc, M = gen.doc_bctc(key, s, ngay, gio, PX)
     bank = x['form'] == 'bank'; ten = gen.TEN.get(s, s); c = close(s)
     end = sc.pop()
-    X = bank_mua().get('m', {}).get(s)
-    if bank and X:
-        say = ("Phần định giá. Theo quan điểm đầu tư cá nhân của Chứng Khoán Huy Nguyễn, với kết quả kinh doanh %s và mặt bằng P/B hiện tại, vùng giá mua hợp lý của %s là từ %s nghìn đồng trở xuống. "
-               "Giá đóng cửa gần nhất khoảng %s nghìn đồng, %s. Đây là vùng giá để tích lũy dài hạn, không phải điểm mua ngắn hạn, và vùng giá có thể được điều chỉnh khi có báo cáo quý mới.") % (
-            x['q'], s, g2(X), gen.gia(c), "đang nằm trong vùng này" if c <= X else "cao hơn vùng này khoảng %s%%" % vn((c / X - 1) * 100, 1))
-        sc.append(S_('bignum', 'Định giá – vùng giá mua', ('VÙNG GIÁ MUA', s), say, moc=True, value=X, fmt='{:,.2f}', unit='',
-                     top='%s – VÙNG GIÁ MUA ≤' % s, sub='giá hiện tại %s' % gen.gia(c), col=GREEN))
-        M['bia_hook'] = [s + " MUA ≤ " + g2(X), M['bia_hook'][0]]
-        M['title'] = M['tieu_de'] = ("%s %s: %s | vùng giá mua ≤ %s" % (s, x['q'], M['bia_hook'][1].lower(), g2(X)))[:100]
     q_end = ("Định giá trong video theo quan điểm đầu tư cá nhân của Chứng Khoán Huy Nguyễn, và em biết chắc sẽ có anh chị không đồng tình. "
              "Vậy em hỏi thẳng: với giá khoảng %s nghìn đồng hôm nay, anh chị thấy %s đang rẻ hay đắt? "
              "Anh chị bình luận giúp em đúng một con số: mức giá anh chị sẵn sàng mua %s. Người định giá thấp nhất và cao nhất, em sẽ ghim lên đầu và phân tích lại ở video sau. "

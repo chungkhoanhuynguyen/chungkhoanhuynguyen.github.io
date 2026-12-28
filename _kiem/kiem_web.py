@@ -44,6 +44,11 @@ MIN = int(open(os.path.join(ROOT, "_kiem/sitemap_min.txt")).read().strip()) if o
 if n < MIN * 0.95: loi.append(f"sitemap chỉ còn {n} URL (mốc {MIN}) – có thể bị ghi đè thiếu")
 for u in re.findall(r"<loc>https://chungkhoanhuynguyen\.com(/[^<]*)</loc>", sm):
     if not exists(u, ROOT + "/index.html"): loi.append(f"sitemap trỏ tới trang không tồn tại: {u}")
+# (28/12 anh Huy: không để người ngoài chép phương pháp) tệp chỉ được nằm trong kho ở dạng mã hoá (.enc)
+for f in ("mwh.py", "_ts/rs_all.py", "_ts/update_ct.py", "_ts/khoa.pem", "data/dc_lenh.json", "data/bank_mua.json", "nhandinhthitruong/data.json"):
+    if os.path.exists(os.path.join(ROOT, f)): loi.append(f"{f}: tệp nội bộ chưa mã hoá đang nằm trong kho công khai")
+sys.path.insert(0, os.path.join(ROOT, "_ts")); import che_so
+if any(x > che_so.CON for x in che_so.so_dong_that(open(che_so.P, encoding="utf-8").read())): loi.append("/bao-cao-2026.html: sổ lệnh quá 3 dòng (chạy python3 _ts/che_so.py)")
 print(f"Đã kiểm {len(pages)} trang, sitemap {n} URL: {len(loi)} LỖI, {len(canh)} cảnh báo")
 for x in loi[:80]: print("LỖI   ", x)
 for x in canh[:40]: print("CẢNH BÁO", x)

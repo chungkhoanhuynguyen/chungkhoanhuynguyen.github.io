@@ -48,8 +48,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: python update.py
+        env: {K: "${{ secrets.MWH_KEY }}"}   # 28/12: cong thuc va so lenh da ma hoa, chi mo trong luc chay
       - run: python mw.py || true
       - run: python _ts/ts_web.py || echo "::error::ts_web.py loi - bang tich san chua cap nhat"
+        env: {K: "${{ secrets.MWH_KEY }}"}
       - run: python _ts/bang_td.py || echo "::error::bang_td.py loi - bang theo doi trang chu chua cap nhat"
       - run: |
           git config user.name "hn-bot"

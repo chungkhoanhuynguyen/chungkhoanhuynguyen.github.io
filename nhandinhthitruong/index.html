@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="vi"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#1c0b3f"><title>Nhận định thị trường · Huy Nguyễn</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -31,10 +31,7 @@ details .the{margin:0 10px 10px;background:rgba(255,255,255,.04)}
 form{display:flex;flex-direction:column;gap:10px}input{min-height:48px;border-radius:12px;border:1px solid var(--vien);background:rgba(0,0,0,.25);color:#fff;padding:0 14px;font:600 16px 'Be Vietnam Pro',sans-serif}
 input:focus{outline:2px solid var(--vang);outline-offset:1px}.an{position:absolute;left:-9999px}
 .loi{color:var(--do);font-size:14px;min-height:20px}.cn{color:var(--mo);font-size:12px;margin-top:-4px}
-</style><meta name="google-adsense-account" content="ca-pub-1473458130993450">
-<script id="tre3p">(function(w,d){var u=0;function L(){if(u)return;u=1;[["https://www.googletagmanager.com/gtag/js?id=G-SZC87T98J3"],["https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1473458130993450",1]].forEach(function(a){var s=d.createElement("script");s.async=true;s.src=a[0];if(a[1])s.crossOrigin="anonymous";d.head.appendChild(s)})}["pointerdown","keydown","touchstart","scroll"].forEach(function(e){w.addEventListener(e,L,{once:true,passive:true})});w.addEventListener("load",function(){setTimeout(L,4000)})})(window,document)</script>
-<script src="/ph.js" defer></script>
-</head><body><div class="wrap">
+</style></head><body><div class="wrap">
 <div id="khoa" class="khoa"><div class="logo">HN</div><h1>Nhận định thị trường</h1><p>Trang riêng của Huy Nguyễn</p>
 <form id="f" autocomplete="on"><input class="an" type="text" name="username" autocomplete="username" value="huynguyen" tabindex="-1" aria-hidden="true"><input id="mk" name="password" type="password" placeholder="Mật khẩu" autocomplete="current-password" required><button type="submit">Mở trang</button><div class="loi" id="loi"></div></form></div>
 <div id="nd" style="display:none">
@@ -59,7 +56,7 @@ function the(x){const d=document.createElement('div');d.className='the '+(x.buoi
  const b=document.createElement('button');b.textContent='Sao chép';b.onclick=async()=>{try{await navigator.clipboard.writeText(x.tin);b.textContent='Đã chép ✓';b.classList.add('ok');setTimeout(()=>{b.textContent='Sao chép';b.classList.remove('ok')},1800)}catch(e){b.textContent='Không chép được'}};
  h.append(n,b);const p=document.createElement('pre');p.textContent=x.tin;d.append(h,p);return d}
 function tinTuc(ds,g){const o=document.getElementById('tt');o.innerHTML='';const l=ds.filter(x=>x.g===g);if(!l.length){o.innerHTML='<div class="the">Chưa có tin nóng mục này.</div>';return}
- l.forEach(x=>{const a=document.createElement('a');a.className='tin';a.href=x.u;a.target='_blank';a.rel='noopener';const t=document.createElement('b');t.textContent=x.t;const s=document.createElement('span');s.textContent=x.s;const i=document.createElement('i');i.textContent=x.n;a.append(t,s,i);o.appendChild(a)})}
+ l.forEach(x=>{const a=document.createElement('a');a.className='tin';a.href=/^https?:\/\//.test(x.u)?x.u:'#';a.target='_blank';a.rel='noopener';const t=document.createElement('b');t.textContent=x.t;const s=document.createElement('span');s.textContent=x.s;const i=document.createElement('i');i.textContent=x.n;a.append(t,s,i);o.appendChild(a)})}
 function hien(g){document.getElementById('khoa').style.display='none';document.getElementById('nd').style.display='block';document.getElementById('thoat').style.display='block';
  document.getElementById('cn').textContent=g.cap_nhat?'Cập nhật '+g.cap_nhat:'15 phiên gần nhất';
  const ds=g.ds||[],ngays=[...new Set(ds.map(x=>x.phien))];const moi=document.getElementById('moi'),cu=document.getElementById('cu');moi.innerHTML=cu.innerHTML='';
