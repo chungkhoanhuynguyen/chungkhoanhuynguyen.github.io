@@ -54,6 +54,9 @@
 - **[4] Cuộc thử nghiệm hé lộ ưu thế của Trung Quốc trước Mỹ trên vũ trụ** – VnExpress Thế giới · Sat, 26 Dec 2026
   Trung Quốc dường như đã đi trước Mỹ khi phóng thử tên lửa đánh chặn trên không gian, công nghệ mà Washington chưa có hoặc chưa thử nghiệm.
   https://vnexpress.net/cuoc-thu-nghiem-he-lo-uu-the-cua-trung-quoc-truoc-my-tren-vu-tru-5159629.html
+- **[4] Người Mỹ chi 7 tỷ USD mua đồ chơi 'hộp mù'** – VnExpress Kinh doanh · Tue, 29 Dec 2026
+  Người Mỹ thắt chặt chi tiêu không thiết yếu nhưng đồ chơi hộp mù (blind box) là ngoại lệ, với doanh số tăng 70% lên 7 tỷ USD năm 2026.
+  https://vnexpress.net/nguoi-my-chi-7-ty-usd-mua-do-choi-hop-mu-5161082.html
 - **[4] Ông Trump lại giục Fed giảm lãi suất** – VnExpress Kinh doanh · Mon, 28 Dec 2026
   Tổng thống Mỹ tiếp tục chỉ trích ngân hàng trung ương nước này, đồng thời thúc giục họ quay về giảm lãi suất.
   https://vnexpress.net/ong-trump-lai-giuc-fed-giam-lai-suat-5160923.html
@@ -72,6 +75,3 @@
 - **[4] Iran dành nhiều tiền cho quốc phòng, tuyên bố không giảm tốc hạt nhân** – Tuổi Trẻ Thế giới · 12/27/2026 9:21:
   Tổng thống Iran công bố đề xuất ngân sách năm tài khóa mới, phân bổ đến 12,9% cho chi tiêu quốc phòng, trong khi quan chức ngành hạt nhân nước này tuyên bố sẽ tiếp tục hoạt động hạt nhân mạnh mẽ hơn trước.
   https://tuoitre.vn/iran-danh-nhieu-tien-cho-quoc-phong-tuyen-bo-khong-giam-toc-hat-nhan-100261227202224024.htm
-- **[4] Kệ ai đeo đuổi AI, chàng trai người Mỹ đi làm... cái xô** – Tuổi Trẻ Thế giới · 12/27/2026 6:05:
-  Không chip xử lý, không AI, một chiếc xô nhựa màu xanh đơn giản vẫn có thể trở thành hiện tượng mạng khiến nhiều người háo hức muốn sở hữu.
-  https://tuoitre.vn/ke-ai-deo-duoi-ai-chang-trai-nguoi-my-di-lam-cai-xo-100261226043003445.htm
