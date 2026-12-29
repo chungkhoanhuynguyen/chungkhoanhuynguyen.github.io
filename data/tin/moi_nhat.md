@@ -9,15 +9,15 @@
 - **[6] Đồ chơi AI bội thu ở Trung Quốc** – VnExpress Kinh doanh · Sun, 27 Dec 2026
   Doanh số đồ chơi AI tăng vọt, mang về hàng tỷ USD tại Trung Quốc, nơi phụ huynh bận rộn cần sản phẩm có thể trò chuyện cùng con.
   https://vnexpress.net/do-choi-ai-boi-thu-o-trung-quoc-5160641.html
-- **[6] Đồng minh của Iran tại Iraq tuyên bố tấn công căn cứ Mỹ ở Kuwait** – Thanh Niên Thế giới · Sat, 26 Dec 26 0
-  Lực lượng dân quân đồng minh mạnh nhất của Iran tại Iraq hôm 25.12 tuyên bố đã tấn công một căn cứ của Mỹ ở Kuwait vào ngày 24.12, theo Reuters.
-  https://thanhnien.vn/dong-minh-cua-iran-tai-iraq-tuyen-bo-tan-cong-can-cu-my-o-kuwait-185261226081058467.htm
 - **[5] Loạt nước chỉ trích Mỹ tấn công Cuba** – VnExpress Thế giới · Mon, 28 Dec 2026
   Nga, Belarus và Iran gọi cuộc tập kích của Mỹ vào Cuba là hành vi gây hấn, trong khi Italy gọi đây là "giai đoạn khủng hoảng mới" với Havana.
   https://vnexpress.net/loat-nuoc-chi-trich-my-tan-cong-cuba-5161137.html
 - **[5] Iran tuyên bố hỗ trợ tàu Trung Quốc vượt Hormuz an toàn** – VnExpress Thế giới · Sat, 26 Dec 2026
   Tehran đã triển khai các biện pháp nhằm bảo đảm tàu thuyền Trung Quốc đi qua eo biển Hormuz an toàn, theo Chủ tịch Quốc hội Iran.
   https://vnexpress.net/iran-tuyen-bo-ho-tro-tau-trung-quoc-vuot-hormuz-an-toan-5160390.html
+- **[5] Mỹ thâm hụt thương mại hàng hóa kỷ lục** – VnExpress Kinh doanh · Tue, 29 Dec 2026
+  Làn sóng xây hạ tầng AI khiến Mỹ tăng nhập khẩu vật liệu và thiết bị công nghệ cao, đẩy thâm hụt thương mại hàng hóa lên kỷ lục.
+  https://vnexpress.net/my-tham-hut-thuong-mai-hang-hoa-ky-luc-5161321.html
 - **[5] Trung Quốc hoàn tất điều tra các rào cản thương mại của Mỹ** – VnExpress Kinh doanh · Mon, 28 Dec 2026
   Sau 9 tháng, giới chức Trung Quốc hoàn thành hai cuộc điều tra về chính sách thương mại của Mỹ, nhưng chưa công bố kết quả.
   https://vnexpress.net/trung-quoc-hoan-tat-dieu-tra-cac-rao-can-thuong-mai-cua-my-5160872.html
@@ -27,6 +27,9 @@
 - **[5] Dự luật siết bán chip Mỹ sang Trung Quốc quy định những gì?** – VnExpress Kinh doanh · Sat, 26 Dec 2026
   Dự luật mới của Mỹ yêu cầu chặt hơn về việc theo dấu chip, 'chưng cất' AI và sự hợp tác từ các đồng minh.
   https://vnexpress.net/du-luat-siet-ban-chip-my-sang-trung-quoc-quy-dinh-nhung-gi-5160268.html
+- **[5] Ngoại trưởng Trung Quốc Vương Nghị bình luận về quan hệ Mỹ - Trung** – Tuổi Trẻ Thế giới · 12/29/2026 1:00:
+  Ngoại trưởng Trung Quốc Vương Nghị bình luận 2026 là một năm lịch sử và là cột mốc quan trọng trong quan hệ Mỹ - Trung, trong đó lãnh đạo hai nước đã gặp nhau 4 lần. Tuy nhiên, ông cũng lên án cuộc tấn công của Mỹ nhằm v
+  https://tuoitre.vn/ngoai-truong-trung-quoc-vuong-nghi-binh-luan-ve-quan-he-my-trung-100261229115019039.htm
 - **[5] Tướng Mỹ kể lại chi tiết chiến dịch tấn công Cuba** – Tuổi Trẻ Thế giới · 12/29/2026 7:40:
   Chủ tịch Hội đồng Tham mưu trưởng liên quân Mỹ Dan Caine cho biết đã chuẩn bị phương án cho kịch bản Cuba trả đũa, cũng như sẵn sàng sơ tán các nhà ngoại giao Mỹ.
   https://tuoitre.vn/tuong-my-ke-lai-chi-tiet-chien-dich-tan-cong-cuba-100261229073505041.htm
@@ -36,9 +39,6 @@
 - **[5] Tổng thống Trump gọi Fed là 'kẻ thù lớn nhất' của nước Mỹ** – Tuổi Trẻ Thế giới · 12/28/2026 7:26:
   Tổng thống Trump nhấn mạnh 'Mỹ cần có mức lãi suất thấp nhất thế giới', khi ông chỉ trích Cục Dự trữ liên bang Mỹ (Fed).
   https://tuoitre.vn/tong-thong-trump-goi-fed-la-ke-thu-lon-nhat-cua-nuoc-my-1002612280702132.htm
-- **[5] Bộ trưởng Chiến tranh Mỹ bị chỉ trích vì tuyển dư hàng ngàn binh sĩ** – Tuổi Trẻ Thế giới · 12/27/2026 1:13:
-  Mỹ tuyển vượt chỉ tiêu hàng ngàn binh sĩ, gây thêm áp lực lên ngân sách quốc phòng giữa xung đột với Iran.
-  https://tuoitre.vn/bo-truong-chien-tranh-my-bi-chi-trich-vi-tuyen-du-hang-ngan-binh-si-100261227113135048.htm
 - **[5] Con trai ông Trump không ủng hộ đánh Iran, lý giải thất bại của đảng Cộng hòa** – Thanh Niên Thế giới · Mon, 28 Dec 26 0
   Ông Donald Trump Jr., con trai cả của Tổng thống Mỹ Donald Trump, thừa nhận việc vận động tranh cử cho đảng Cộng hòa ngày càng khó khăn, đồng thời nêu nguyên nhân khiến đảng này thất thế trong cuộc bầu cử giữa kỳ hồi thá
   https://thanhnien.vn/con-trai-ong-trump-khong-ung-ho-danh-iran-ly-giai-that-bai-cua-dang-cong-hoa-185261228072054246.htm
