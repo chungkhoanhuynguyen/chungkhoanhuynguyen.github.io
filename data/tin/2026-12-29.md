@@ -1,7 +1,7 @@
 # Tin nóng 2026-12-29 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[7] Giá vàng thế giới lao dốc sau tin Mỹ tập kích Cuba** – VnExpress Kinh doanh · Mon, 28 Dec 2026
-  Giá vàng giao ngay giảm hơn 40 USD mỗi ounce trong phiên giao dịch đầu ngày 28/12 tại Mỹ, sau thông báo tập kích Cuba của ông Trump.
+  Giá vàng giao ngay giảm hơn 40 USD mỗi ounce trong phiên giao dịch ngày 28/12 tại Mỹ, sau thông báo tập kích Cuba của ông Trump.
   https://vnexpress.net/gia-vang-the-gioi-lao-doc-sau-tin-my-tap-kich-cuba-5161237.html
 - **[6] Không quân Mỹ 'tích đạn 10 năm, đốt 40 ngày' trong xung đột với Iran** – VnExpress Thế giới · Mon, 28 Dec 2026
   Không quân Mỹ dường như dùng hết lượng đạn tích trữ 5-10 năm trong 40 ngày đầu chiến dịch tấn công Iran, gây cạn kiệt nghiêm trọng kho dự trữ.
@@ -27,6 +27,9 @@
 - **[5] Dự luật siết bán chip Mỹ sang Trung Quốc quy định những gì?** – VnExpress Kinh doanh · Sat, 26 Dec 2026
   Dự luật mới của Mỹ yêu cầu chặt hơn về việc theo dấu chip, 'chưng cất' AI và sự hợp tác từ các đồng minh.
   https://vnexpress.net/du-luat-siet-ban-chip-my-sang-trung-quoc-quy-dinh-nhung-gi-5160268.html
+- **[5] Tướng Mỹ kể lại chi tiết chiến dịch tấn công Cuba** – Tuổi Trẻ Thế giới · 12/29/2026 7:40:
+  Chủ tịch Hội đồng Tham mưu trưởng liên quân Mỹ Dan Caine cho biết đã chuẩn bị phương án cho kịch bản Cuba trả đũa, cũng như sẵn sàng sơ tán các nhà ngoại giao Mỹ.
+  https://tuoitre.vn/tuong-my-ke-lai-chi-tiet-chien-dich-tan-cong-cuba-100261229073505041.htm
 - **[5] Bỉ đề xuất tháo dỡ máy bay quân sự Mỹ để lấy phụ tùng hỗ trợ Ukraine** – Tuổi Trẻ Thế giới · 12/28/2026 5:53:
   Ngày 27-12, Bộ trưởng Quốc phòng Bỉ Theo Francken đề xuất tháo dỡ máy bay quân sự Mỹ đã ngừng hoạt động để lấy phụ tùng. Mục đích là khắc phục tình trạng thiếu linh kiện bảo dưỡng phi đội tiêm kích F-16 của Ukraine.
   https://tuoitre.vn/bi-de-xuat-thao-do-may-bay-quan-su-my-de-lay-phu-tung-ho-tro-ukraine-100261228095454768.htm
@@ -36,9 +39,6 @@
 - **[5] Bộ trưởng Chiến tranh Mỹ bị chỉ trích vì tuyển dư hàng ngàn binh sĩ** – Tuổi Trẻ Thế giới · 12/27/2026 1:13:
   Mỹ tuyển vượt chỉ tiêu hàng ngàn binh sĩ, gây thêm áp lực lên ngân sách quốc phòng giữa xung đột với Iran.
   https://tuoitre.vn/bo-truong-chien-tranh-my-bi-chi-trich-vi-tuyen-du-hang-ngan-binh-si-100261227113135048.htm
-- **[5] Nhóm vũ trang thân Iran cảnh báo người dân lập tức tránh xa Đại sứ quán Mỹ ở Iraq** – Tuổi Trẻ Thế giới · 12/26/2026 9:54:
-  Nhóm vũ trang Kataib Hezbollah (KH) được Iran hậu thuẫn vừa phát cảnh báo yêu cầu người dân sống gần Đại sứ quán Mỹ tại thủ đô Baghdad rời khỏi khu vực.
-  https://tuoitre.vn/nhom-vu-trang-than-iran-canh-bao-nguoi-dan-lap-tuc-tranh-xa-dai-su-quan-my-o-iraq-10026122621332965.htm
 - **[5] Con trai ông Trump không ủng hộ đánh Iran, lý giải thất bại của đảng Cộng hòa** – Thanh Niên Thế giới · Mon, 28 Dec 26 0
   Ông Donald Trump Jr., con trai cả của Tổng thống Mỹ Donald Trump, thừa nhận việc vận động tranh cử cho đảng Cộng hòa ngày càng khó khăn, đồng thời nêu nguyên nhân khiến đảng này thất thế trong cuộc bầu cử giữa kỳ hồi thá
   https://thanhnien.vn/con-trai-ong-trump-khong-ung-ho-danh-iran-ly-giai-that-bai-cua-dang-cong-hoa-185261228072054246.htm
@@ -51,9 +51,6 @@
 - **[4] Iraq cảnh báo dùng 'nắm đấm thép' với dân quân thân Iran** – VnExpress Thế giới · Sun, 27 Dec 2026
   Cơ quan Chống khủng bố Iraq cảnh cáo nhóm vũ trang Kataib Hezbollah, sau khi dân quân thân Iran yêu cầu người dân Baghdad tránh xa đại sứ quán Mỹ.
   https://vnexpress.net/iraq-canh-bao-dung-nam-dam-thep-voi-dan-quan-than-iran-5160625.html
-- **[4] Cuộc thử nghiệm hé lộ ưu thế của Trung Quốc trước Mỹ trên vũ trụ** – VnExpress Thế giới · Sat, 26 Dec 2026
-  Trung Quốc dường như đã đi trước Mỹ khi phóng thử tên lửa đánh chặn trên không gian, công nghệ mà Washington chưa có hoặc chưa thử nghiệm.
-  https://vnexpress.net/cuoc-thu-nghiem-he-lo-uu-the-cua-trung-quoc-truoc-my-tren-vu-tru-5159629.html
 - **[4] Người Mỹ chi 7 tỷ USD mua đồ chơi 'hộp mù'** – VnExpress Kinh doanh · Tue, 29 Dec 2026
   Người Mỹ thắt chặt chi tiêu không thiết yếu nhưng đồ chơi hộp mù (blind box) là ngoại lệ, với doanh số tăng 70% lên 7 tỷ USD năm 2026.
   https://vnexpress.net/nguoi-my-chi-7-ty-usd-mua-do-choi-hop-mu-5161082.html
@@ -75,3 +72,6 @@
 - **[4] Iran dành nhiều tiền cho quốc phòng, tuyên bố không giảm tốc hạt nhân** – Tuổi Trẻ Thế giới · 12/27/2026 9:21:
   Tổng thống Iran công bố đề xuất ngân sách năm tài khóa mới, phân bổ đến 12,9% cho chi tiêu quốc phòng, trong khi quan chức ngành hạt nhân nước này tuyên bố sẽ tiếp tục hoạt động hạt nhân mạnh mẽ hơn trước.
   https://tuoitre.vn/iran-danh-nhieu-tien-cho-quoc-phong-tuyen-bo-khong-giam-toc-hat-nhan-100261227202224024.htm
+- **[4] Kệ ai đeo đuổi AI, chàng trai người Mỹ đi làm... cái xô** – Tuổi Trẻ Thế giới · 12/27/2026 6:05:
+  Không chip xử lý, không AI, một chiếc xô nhựa màu xanh đơn giản vẫn có thể trở thành hiện tượng mạng khiến nhiều người háo hức muốn sở hữu.
+  https://tuoitre.vn/ke-ai-deo-duoi-ai-chang-trai-nguoi-my-di-lam-cai-xo-100261226043003445.htm
