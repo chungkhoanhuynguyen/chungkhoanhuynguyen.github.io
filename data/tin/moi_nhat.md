@@ -24,6 +24,9 @@
 - **[5] Dự luật siết bán chip Mỹ sang Trung Quốc quy định những gì?** – VnExpress Kinh doanh · Sat, 26 Dec 2026
   Dự luật mới của Mỹ yêu cầu chặt hơn về việc theo dấu chip, 'chưng cất' AI và sự hợp tác từ các đồng minh.
   https://vnexpress.net/du-luat-siet-ban-chip-my-sang-trung-quoc-quy-dinh-nhung-gi-5160268.html
+- **[5] Bộ Công an Trung Quốc có động thái sau khi AI tấn công hệ thống tài chính** – Tuổi Trẻ Thế giới · 12/29/2026 6:31:
+  Trong vụ tấn công mạng mới đây, một doanh nghiệp tại thành phố Urumqi ở tây bắc Trung Quốc đã trình báo cảnh sát về 'hàng trăm giao dịch bất thường' diễn ra trong 17 tiếng đồng hồ.
+  https://tuoitre.vn/bo-cong-an-trung-quoc-co-dong-thai-sau-khi-ai-tan-cong-he-thong-tai-chinh-100261229180711669.htm
 - **[5] Ngoại trưởng Trung Quốc Vương Nghị bình luận về quan hệ Mỹ - Trung** – Tuổi Trẻ Thế giới · 12/29/2026 1:00:
   Ngoại trưởng Trung Quốc Vương Nghị bình luận 2026 là một năm lịch sử và là cột mốc quan trọng trong quan hệ Mỹ - Trung, trong đó lãnh đạo hai nước đã gặp nhau 4 lần. Tuy nhiên, ông cũng lên án cuộc tấn công của Mỹ nhằm v
   https://tuoitre.vn/ngoai-truong-trung-quoc-vuong-nghi-binh-luan-ve-quan-he-my-trung-100261229115019039.htm
@@ -66,12 +69,9 @@
 - **[4] Kệ ai đeo đuổi AI, chàng trai người Mỹ đi làm... cái xô** – Tuổi Trẻ Thế giới · 12/27/2026 6:05:
   Không chip xử lý, không AI, một chiếc xô nhựa màu xanh đơn giản vẫn có thể trở thành hiện tượng mạng khiến nhiều người háo hức muốn sở hữu.
   https://tuoitre.vn/ke-ai-deo-duoi-ai-chang-trai-nguoi-my-di-lam-cai-xo-100261226043003445.htm
+- **[4] Ngân hàng dồn dập huy động nhiều nghìn tỉ đồng trái phiếu, lãi suất sát 10%/năm** – Tuổi Trẻ Kinh doanh · 12/29/2026 4:54:
+  Cận kề thời điểm khép lại năm 2026, SHB, MB và LPBank liên tiếp huy động hàng nghìn tỉ đồng qua phát hành trái phiếu, với kỳ hạn 6-7 năm, lãi suất phát hành từ 9-9,7%/năm.
+  https://tuoitre.vn/ngan-hang-don-dap-huy-dong-nhieu-nghin-ti-dong-trai-phieu-lai-suat-sat-10-nam-100261229154332662.htm
 - **[4] Đọc nhanh 29-12: 3 thành viên lãnh đạo một ngân hàng từ nhiệm khi thay đổi mô hình kinh doanh** – Tuổi Trẻ Kinh doanh · 12/29/2026 7:35:
   Chứng khoán Mỹ, giá dầu đi xuống; Trong nước, 3 thành viên Hội đồng quản trị Ngân hàng Kiên Long xin từ nhiệm; TTC Land hoàn tất nhận chuyển nhượng 51% vốn doanh nghiệp sở hữu dự án Đảo Kim Quy.
   https://tuoitre.vn/doc-nhanh-29-12-3-thanh-vien-lanh-dao-mot-ngan-hang-tu-nhiem-khi-thay-doi-mo-hinh-kinh-doanh-100261229065907365.htm
-- **[4] Giá vàng sẽ chịu tác động ra sao khi căng thẳng địa chính trị gia tăng?** – Tuổi Trẻ Kinh doanh · 12/28/2026 11:08
-  Nhiều nhà đầu tư đặt câu hỏi: Với diễn biến địa chính trị hiện nay, liệu giá vàng có giảm sâu như khi xảy ra cuộc chiến Mỹ - Iran?
-  https://tuoitre.vn/gia-vang-se-chiu-tac-dong-ra-sao-khi-cang-thang-dia-chinh-tri-gia-tang-100261228222947539.htm
-- **[4] Giá vàng giảm mạnh sau tin Mỹ tấn công Cuba** – Tuổi Trẻ Kinh doanh · 12/28/2026 4:16:
-  Giá vàng thế giới đã giảm đến 41,3 USD/ounce, chỉ còn 3.597 USD/ounce sau tin Mỹ tấn công Cuba.
-  https://tuoitre.vn/gia-vang-giam-manh-sau-tin-my-tan-cong-cuba-100261228153624707.htm
