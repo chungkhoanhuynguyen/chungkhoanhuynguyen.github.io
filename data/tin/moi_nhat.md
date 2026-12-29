@@ -1,4 +1,4 @@
-# Tin nóng 2026-12-29 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2026-12-30 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[7] Giá vàng thế giới lao dốc sau tin Mỹ tập kích Cuba** – VnExpress Kinh doanh · Mon, 28 Dec 2026
   Giá vàng giao ngay giảm hơn 40 USD mỗi ounce trong phiên giao dịch ngày 28/12 tại Mỹ, sau thông báo tập kích Cuba của ông Trump.
@@ -48,6 +48,9 @@
 - **[4] Iraq cảnh báo dùng 'nắm đấm thép' với dân quân thân Iran** – VnExpress Thế giới · Sun, 27 Dec 2026
   Cơ quan Chống khủng bố Iraq cảnh cáo nhóm vũ trang Kataib Hezbollah, sau khi dân quân thân Iran yêu cầu người dân Baghdad tránh xa đại sứ quán Mỹ.
   https://vnexpress.net/iraq-canh-bao-dung-nam-dam-thep-voi-dan-quan-than-iran-5160625.html
+- **[4] Các thị trường tăng mua, xuất khẩu rau quả lần đầu vượt 10 tỷ USD** – VnExpress Kinh doanh · Wed, 30 Dec 2026
+  Xuất khẩu rau quả Việt Nam lần đầu vượt 10 tỷ USD, cả 10 thị trường lớn nhất tăng mua mạnh, nổi bật Trung Quốc, Mỹ, Hà Lan, Đức.
+  https://vnexpress.net/cac-thi-truong-tang-mua-xuat-khau-rau-qua-lan-dau-vuot-10-ty-usd-5161472.html
 - **[4] Người Mỹ chi 7 tỷ USD mua đồ chơi 'hộp mù'** – VnExpress Kinh doanh · Tue, 29 Dec 2026
   Người Mỹ thắt chặt chi tiêu không thiết yếu nhưng đồ chơi hộp mù (blind box) là ngoại lệ, với doanh số tăng 70% lên 7 tỷ USD năm 2026.
   https://vnexpress.net/nguoi-my-chi-7-ty-usd-mua-do-choi-hop-mu-5161082.html
@@ -72,6 +75,3 @@
 - **[4] Bão đe dọa giao thông dịp lễ ở Mỹ** – Thanh Niên Thế giới · Tue, 29 Dec 26 0
   Truyền thông Mỹ đưa tin một cơn bão đông bắc đang tăng cấp nhanh ngoài khơi Bờ Đông Mỹ. Dự báo bão sẽ gây ảnh hưởng đến 60 triệu người ở ít nhất 14 bang phía đông Mỹ đến ngày 29.12, đạt đỉnh điểm trong ngày 28.12 (giờ đị
   https://thanhnien.vn/bao-de-doa-giao-thong-dip-le-o-my-185261228220135097.htm
-- **[4] Iran hé lộ những bước tiến đáng chú ý về hạt nhân** – Thanh Niên Thế giới · Mon, 28 Dec 26 1
-  Iran vừa công bố 3 thành tựu mới trong khoa học và công nghệ hạt nhân, bao gồm những tiến bộ trong chẩn đoán, điều trị ung thư và phát triển một giống lúa cải tiến.
-  https://thanhnien.vn/iran-he-lo-nhung-buoc-tien-dang-chu-y-ve-hat-nhan-185261228093906428.htm
