@@ -1,5 +1,8 @@
 # Tin nóng 2026-12-30 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
+- **[8] Giá vàng thế giới quay đầu giảm do tình hình Mỹ - Iran nóng lên, giá trong nước đứng im** – Tuổi Trẻ Kinh doanh · 12/30/2026 12:14
+  Sau cả ngày giằng co quanh ngưỡng 3.600 USD/ounce, tối 29-12, giá vàng thế giới quay đầu giảm hơn 38 USD/ounce do tình hình Mỹ - Iran nóng lên và nhà đầu tư lo Fed sẽ tiếp tục tăng lãi suất.
+  https://tuoitre.vn/gia-vang-the-gioi-quay-dau-giam-do-tinh-hinh-my-iran-nong-len-gia-trong-nuoc-dung-im-100261230000144232.htm
 - **[7] Giá vàng thế giới lao dốc sau tin Mỹ tập kích Cuba** – VnExpress Kinh doanh · Mon, 28 Dec 2026
   Giá vàng giao ngay giảm hơn 40 USD mỗi ounce trong phiên giao dịch ngày 28/12 tại Mỹ, sau thông báo tập kích Cuba của ông Trump.
   https://vnexpress.net/gia-vang-the-gioi-lao-doc-sau-tin-my-tap-kich-cuba-5161237.html
@@ -63,9 +66,6 @@
 - **[4] Iran: Mỹ dùng đề xuất đàm phán để dọn đường cho cuộc tấn công mới** – Tuổi Trẻ Thế giới · 12/29/2026 8:46:
   Iran cho rằng việc đề xuất đàm phán trực tiếp của Mỹ bị rò rỉ trên truyền thông là động thái tuyên truyền nhằm tạo cớ cho một cuộc tấn công quân sự mới nhằm vào nước này.
   https://tuoitre.vn/iran-my-dung-de-xuat-dam-phan-de-don-duong-cho-cuoc-tan-cong-moi-100261229202908903.htm
-- **[4] Tin tức thế giới 28-12: Tổng thống Trump có bước đi bất ngờ về dự luật chip; Iran nói Mỹ ra đề nghị mới** – Tuổi Trẻ Thế giới · 12/28/2026 6:11:
-  Phần Lan xác nhận vật thể bị bắn hạ là tên lửa hành trình Nga; Ông Trump chọn cách để dự luật chip tự động thành luật.
-  https://tuoitre.vn/tin-tuc-the-gioi-28-12-tong-thong-trump-co-buoc-di-bat-ngo-ve-du-luat-chip-iran-noi-my-ra-de-nghi-moi-100261228045721977.htm
 - **[4] Ngân hàng dồn dập huy động nhiều nghìn tỉ đồng trái phiếu, lãi suất sát 10%/năm** – Tuổi Trẻ Kinh doanh · 12/29/2026 4:54:
   Cận kề thời điểm khép lại năm 2026, SHB, MB và LPBank liên tiếp huy động hàng nghìn tỉ đồng qua phát hành trái phiếu, với kỳ hạn 6-7 năm, lãi suất phát hành từ 9-9,7%/năm.
   https://tuoitre.vn/ngan-hang-don-dap-huy-dong-nhieu-nghin-ti-dong-trai-phieu-lai-suat-sat-10-nam-100261229154332662.htm
