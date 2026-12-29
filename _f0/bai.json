@@ -55812,7 +55812,7 @@
 ],
 [
 "p",
-"Người thuê trọ được hưởng giá điện sinh hoạt bậc thang. Chủ trọ không kê khai số người ở hoặc hợp đồng dưới 12 tháng thì tính giá bậc 3: 2.380 đồng/kWh chưa VAT, cộng thuế tối đa 10% là 2.618 đồng (em tính; Dân trí 24/6/2026)."
+"Người thuê trọ được hưởng giá điện sinh hoạt bậc thang. Hợp đồng dưới 12 tháng mà chủ trọ không kê khai đủ số người ở thì cả công tơ tính giá bậc 2, mức 101–200 kWh (Thông tư 60/2025/TT-BCT). Từ 1/11/2026 mức này là 2.289 đồng/kWh chưa VAT, cộng thuế tối đa 10% là khoảng 2.518 đồng (em tính)."
 ],
 [
 "table",
@@ -55826,18 +55826,18 @@
 "600.000 đồng"
 ],
 [
-"Tính giá bậc 3<br>có VAT (em tính)",
-"392.700 đồng"
+"Tính giá bậc 2<br>có VAT 10% (em tính)",
+"≈378.000 đồng"
 ],
 [
 "Chênh mỗi phòng",
-"≈207.000 đồng"
+"≈222.000 đồng"
 ]
 ]
 ],
 [
 "p",
-"Chia đôi, mỗi người đang trả dư khoảng 100 nghìn (em tính). Đây là khoản riêng, chưa chắc đòi được, nên em không cộng vào phần dư nhờ tăng lương. Bậc giá mới có ở bài <a href=\"/f0/gia-dien-5-bac-2026.html\">giá điện 5 bậc</a>."
+"Chia đôi, mỗi người đang trả dư khoảng 110 nghìn (em tính). Đây là khoản riêng, chưa chắc đòi được, nên em không cộng vào phần dư nhờ tăng lương. Bậc giá mới có ở bài <a href=\"/f0/gia-dien-5-bac-2026.html\">giá điện 5 bậc</a>."
 ],
 [
 "h2",
@@ -55970,11 +55970,11 @@
 ],
 [
 "p",
-"<small>Nguồn: VietnamPlus 3/11/2026 (Nghị định 399/2026/NĐ-CP); VOV 16/7/2026; Luật sư Việt Nam 4/11/2026; SGGP 22/11/2026; Tuổi Trẻ 22/4/2026, 24/6/2026, 29/12/2022; VnEconomy 22/7/2026, 13/1/2025; Nhân Dân 3/12/2026, 12/6/2022; CAND 3/12/2026; Luật Việt Nam 1/2/2026; Dân trí 24/6/2026; Tiền Phong 5/2/2024; Báo Bắc Giang 26/3/2025; Thời báo Tài chính Việt Nam 17/6/2022. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
+"<small>Nguồn: VietnamPlus 3/11/2026 (Nghị định 399/2026/NĐ-CP); VOV 16/7/2026; Luật sư Việt Nam 4/11/2026; SGGP 22/11/2026; Tuổi Trẻ 22/4/2026, 24/6/2026, 29/12/2022; VnEconomy 22/7/2026, 13/1/2025; Nhân Dân 3/12/2026, 12/6/2022; CAND 3/12/2026; Luật Việt Nam 1/2/2026; Thông tư 60/2025/TT-BCT (LuatVietnam); CafeF 5/11/2026 (biểu giá điện 5 bậc); Tiền Phong 5/2/2024; Báo Bắc Giang 26/3/2025; Thời báo Tài chính Việt Nam 17/6/2022. Nhân vật và số trong ví dụ là giả định, em tự tính.</small>"
 ]
 ],
 "date": "2026-12-06",
-"mod": "2026-12-26"
+"mod": "2026-12-29"
 },
 {
 "slug": "bang-gia-dat-ha-noi-2026-chuyen-dat-vuon-len-dat-o",
