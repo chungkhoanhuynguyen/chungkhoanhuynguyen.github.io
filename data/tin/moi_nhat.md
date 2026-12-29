@@ -42,9 +42,6 @@
 - **[5] Con trai ông Trump không ủng hộ đánh Iran, lý giải thất bại của đảng Cộng hòa** – Thanh Niên Thế giới · Mon, 28 Dec 26 0
   Ông Donald Trump Jr., con trai cả của Tổng thống Mỹ Donald Trump, thừa nhận việc vận động tranh cử cho đảng Cộng hòa ngày càng khó khăn, đồng thời nêu nguyên nhân khiến đảng này thất thế trong cuộc bầu cử giữa kỳ hồi thá
   https://thanhnien.vn/con-trai-ong-trump-khong-ung-ho-danh-iran-ly-giai-that-bai-cua-dang-cong-hoa-185261228072054246.htm
-- **[5] IRGC gửi 'thông điệp Giáng sinh' tới Mỹ, dọa phá hủy hạ tầng AI** – Thanh Niên Thế giới · Sat, 26 Dec 26 1
-  Lực lượng Vệ binh cách mạng Hồi giáo Iran (IRGC) đe dọa phá hủy cơ sở hạ tầng trí tuệ nhân tạo (AI) có liên hệ với Mỹ tại Trung Đông, sau lời cảnh báo của Tổng thống Mỹ Donald Trump.
-  https://thanhnien.vn/irgc-gui-thong-diep-giang-sinh-toi-my-doa-pha-huy-ha-tang-ai-185261226100311526.htm
 - **[4] Ông Trump đã ra lệnh tấn công vào 9 nước trong nửa đầu nhiệm kỳ hai** – VnExpress Thế giới · Tue, 29 Dec 2026
   Từ khi nhậm chức tháng 1/2025, Tổng thống Trump đã phát động chiến dịch tấn công ở ít nhất 9 quốc gia, từ Nam Mỹ cho đến Trung Đông, châu Phi.
   https://vnexpress.net/ong-trump-da-ra-lenh-tan-cong-vao-9-nuoc-trong-nua-dau-nhiem-ky-hai-5161222.html
@@ -63,9 +60,6 @@
 - **[4] Thuế VAT với nhiều hàng hóa, dịch vụ trở lại mức 10% từ đầu 2027** – VnExpress Kinh doanh · Fri, 25 Dec 2026
   Hàng hóa, dịch vụ đang được giảm thuế giá trị gia tăng (VAT) xuống 8% sẽ trở lại mức 10% từ ngày 1/1/2027, theo Bộ Tài chính.
   https://vnexpress.net/thue-vat-voi-nhieu-hang-hoa-dich-vu-tro-lai-muc-10-tu-dau-2027-5160306.html
-- **[4] Bốn bài toán đau đầu của các ngân hàng trung ương năm 2027** – VnExpress Kinh doanh · Fri, 25 Dec 2026
-  Lạm phát, rủi ro kinh tế và an ninh từ AI, sức ép chính trị phải nới lỏng tiền tệ đặt bài toán cho các ngân hàng trung ương năm 2027.
-  https://vnexpress.net/bon-bai-toan-dau-dau-cua-cac-ngan-hang-trung-uong-nam-2027-5159746.html
 - **[4] Tin tức thế giới 28-12: Tổng thống Trump có bước đi bất ngờ về dự luật chip; Iran nói Mỹ ra đề nghị mới** – Tuổi Trẻ Thế giới · 12/28/2026 6:11:
   Phần Lan xác nhận vật thể bị bắn hạ là tên lửa hành trình Nga; Ông Trump chọn cách để dự luật chip tự động thành luật.
   https://tuoitre.vn/tin-tuc-the-gioi-28-12-tong-thong-trump-co-buoc-di-bat-ngo-ve-du-luat-chip-iran-noi-my-ra-de-nghi-moi-100261228045721977.htm
@@ -75,3 +69,9 @@
 - **[4] Kệ ai đeo đuổi AI, chàng trai người Mỹ đi làm... cái xô** – Tuổi Trẻ Thế giới · 12/27/2026 6:05:
   Không chip xử lý, không AI, một chiếc xô nhựa màu xanh đơn giản vẫn có thể trở thành hiện tượng mạng khiến nhiều người háo hức muốn sở hữu.
   https://tuoitre.vn/ke-ai-deo-duoi-ai-chang-trai-nguoi-my-di-lam-cai-xo-100261226043003445.htm
+- **[4] Đọc nhanh 29-12: 3 thành viên lãnh đạo một ngân hàng từ nhiệm khi thay đổi mô hình kinh doanh** – Tuổi Trẻ Kinh doanh · 12/29/2026 7:35:
+  Chứng khoán Mỹ, giá dầu đi xuống; Trong nước, 3 thành viên Hội đồng quản trị Ngân hàng Kiên Long xin từ nhiệm; TTC Land hoàn tất nhận chuyển nhượng 51% vốn doanh nghiệp sở hữu dự án Đảo Kim Quy.
+  https://tuoitre.vn/doc-nhanh-29-12-3-thanh-vien-lanh-dao-mot-ngan-hang-tu-nhiem-khi-thay-doi-mo-hinh-kinh-doanh-100261229065907365.htm
+- **[4] Giá vàng sẽ chịu tác động ra sao khi căng thẳng địa chính trị gia tăng?** – Tuổi Trẻ Kinh doanh · 12/28/2026 11:08
+  Nhiều nhà đầu tư đặt câu hỏi: Với diễn biến địa chính trị hiện nay, liệu giá vàng có giảm sâu như khi xảy ra cuộc chiến Mỹ - Iran?
+  https://tuoitre.vn/gia-vang-se-chiu-tac-dong-ra-sao-khi-cang-thang-dia-chinh-tri-gia-tang-100261228222947539.htm
