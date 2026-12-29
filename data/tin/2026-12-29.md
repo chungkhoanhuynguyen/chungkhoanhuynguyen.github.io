@@ -12,9 +12,6 @@
 - **[5] Loạt nước chỉ trích Mỹ tấn công Cuba** – VnExpress Thế giới · Mon, 28 Dec 2026
   Nga, Belarus và Iran gọi cuộc tập kích của Mỹ vào Cuba là hành vi gây hấn, trong khi Italy gọi đây là "giai đoạn khủng hoảng mới" với Havana.
   https://vnexpress.net/loat-nuoc-chi-trich-my-tan-cong-cuba-5161137.html
-- **[5] Iran tuyên bố hỗ trợ tàu Trung Quốc vượt Hormuz an toàn** – VnExpress Thế giới · Sat, 26 Dec 2026
-  Tehran đã triển khai các biện pháp nhằm bảo đảm tàu thuyền Trung Quốc đi qua eo biển Hormuz an toàn, theo Chủ tịch Quốc hội Iran.
-  https://vnexpress.net/iran-tuyen-bo-ho-tro-tau-trung-quoc-vuot-hormuz-an-toan-5160390.html
 - **[5] Mỹ thâm hụt thương mại hàng hóa kỷ lục** – VnExpress Kinh doanh · Tue, 29 Dec 2026
   Làn sóng xây hạ tầng AI khiến Mỹ tăng nhập khẩu vật liệu và thiết bị công nghệ cao, đẩy thâm hụt thương mại hàng hóa lên kỷ lục.
   https://vnexpress.net/my-tham-hut-thuong-mai-hang-hoa-ky-luc-5161321.html
@@ -75,3 +72,6 @@
 - **[4] Giá vàng sẽ chịu tác động ra sao khi căng thẳng địa chính trị gia tăng?** – Tuổi Trẻ Kinh doanh · 12/28/2026 11:08
   Nhiều nhà đầu tư đặt câu hỏi: Với diễn biến địa chính trị hiện nay, liệu giá vàng có giảm sâu như khi xảy ra cuộc chiến Mỹ - Iran?
   https://tuoitre.vn/gia-vang-se-chiu-tac-dong-ra-sao-khi-cang-thang-dia-chinh-tri-gia-tang-100261228222947539.htm
+- **[4] Giá vàng giảm mạnh sau tin Mỹ tấn công Cuba** – Tuổi Trẻ Kinh doanh · 12/28/2026 4:16:
+  Giá vàng thế giới đã giảm đến 41,3 USD/ounce, chỉ còn 3.597 USD/ounce sau tin Mỹ tấn công Cuba.
+  https://tuoitre.vn/gia-vang-giam-manh-sau-tin-my-tan-cong-cuba-100261228153624707.htm
