@@ -57,21 +57,21 @@
 - **[4] Hai ngân hàng đầu tiên được cấp phép ở trung tâm tài chính** – VnExpress Kinh doanh · Sun, 27 Dec 2026
   Techcombank International và MB Global vừa được cấp phép thành lập và hoạt động tại Trung tâm tài chính quốc tế Việt Nam tại TP HCM (VIFC-HCMC).
   https://vnexpress.net/hai-ngan-hang-dau-tien-duoc-cap-phep-o-trung-tam-tai-chinh-5160651.html
-- **[4] Thuế VAT với nhiều hàng hóa, dịch vụ trở lại mức 10% từ đầu 2027** – VnExpress Kinh doanh · Fri, 25 Dec 2026
-  Hàng hóa, dịch vụ đang được giảm thuế giá trị gia tăng (VAT) xuống 8% sẽ trở lại mức 10% từ ngày 1/1/2027, theo Bộ Tài chính.
-  https://vnexpress.net/thue-vat-voi-nhieu-hang-hoa-dich-vu-tro-lai-muc-10-tu-dau-2027-5160306.html
+- **[4] Iran: Mỹ dùng đề xuất đàm phán để dọn đường cho cuộc tấn công mới** – Tuổi Trẻ Thế giới · 12/29/2026 8:46:
+  Iran cho rằng việc đề xuất đàm phán trực tiếp của Mỹ bị rò rỉ trên truyền thông là động thái tuyên truyền nhằm tạo cớ cho một cuộc tấn công quân sự mới nhằm vào nước này.
+  https://tuoitre.vn/iran-my-dung-de-xuat-dam-phan-de-don-duong-cho-cuoc-tan-cong-moi-100261229202908903.htm
 - **[4] Tin tức thế giới 28-12: Tổng thống Trump có bước đi bất ngờ về dự luật chip; Iran nói Mỹ ra đề nghị mới** – Tuổi Trẻ Thế giới · 12/28/2026 6:11:
   Phần Lan xác nhận vật thể bị bắn hạ là tên lửa hành trình Nga; Ông Trump chọn cách để dự luật chip tự động thành luật.
   https://tuoitre.vn/tin-tuc-the-gioi-28-12-tong-thong-trump-co-buoc-di-bat-ngo-ve-du-luat-chip-iran-noi-my-ra-de-nghi-moi-100261228045721977.htm
-- **[4] Iran dành nhiều tiền cho quốc phòng, tuyên bố không giảm tốc hạt nhân** – Tuổi Trẻ Thế giới · 12/27/2026 9:21:
-  Tổng thống Iran công bố đề xuất ngân sách năm tài khóa mới, phân bổ đến 12,9% cho chi tiêu quốc phòng, trong khi quan chức ngành hạt nhân nước này tuyên bố sẽ tiếp tục hoạt động hạt nhân mạnh mẽ hơn trước.
-  https://tuoitre.vn/iran-danh-nhieu-tien-cho-quoc-phong-tuyen-bo-khong-giam-toc-hat-nhan-100261227202224024.htm
-- **[4] Kệ ai đeo đuổi AI, chàng trai người Mỹ đi làm... cái xô** – Tuổi Trẻ Thế giới · 12/27/2026 6:05:
-  Không chip xử lý, không AI, một chiếc xô nhựa màu xanh đơn giản vẫn có thể trở thành hiện tượng mạng khiến nhiều người háo hức muốn sở hữu.
-  https://tuoitre.vn/ke-ai-deo-duoi-ai-chang-trai-nguoi-my-di-lam-cai-xo-100261226043003445.htm
 - **[4] Ngân hàng dồn dập huy động nhiều nghìn tỉ đồng trái phiếu, lãi suất sát 10%/năm** – Tuổi Trẻ Kinh doanh · 12/29/2026 4:54:
   Cận kề thời điểm khép lại năm 2026, SHB, MB và LPBank liên tiếp huy động hàng nghìn tỉ đồng qua phát hành trái phiếu, với kỳ hạn 6-7 năm, lãi suất phát hành từ 9-9,7%/năm.
   https://tuoitre.vn/ngan-hang-don-dap-huy-dong-nhieu-nghin-ti-dong-trai-phieu-lai-suat-sat-10-nam-100261229154332662.htm
-- **[4] Đọc nhanh 29-12: 3 thành viên lãnh đạo một ngân hàng từ nhiệm khi thay đổi mô hình kinh doanh** – Tuổi Trẻ Kinh doanh · 12/29/2026 7:35:
-  Chứng khoán Mỹ, giá dầu đi xuống; Trong nước, 3 thành viên Hội đồng quản trị Ngân hàng Kiên Long xin từ nhiệm; TTC Land hoàn tất nhận chuyển nhượng 51% vốn doanh nghiệp sở hữu dự án Đảo Kim Quy.
-  https://tuoitre.vn/doc-nhanh-29-12-3-thanh-vien-lanh-dao-mot-ngan-hang-tu-nhiem-khi-thay-doi-mo-hinh-kinh-doanh-100261229065907365.htm
+- **[4] Ngoại trưởng Trung Quốc đánh giá mối quan hệ với Mỹ, phản ứng vụ tấn công Cuba** – Thanh Niên Thế giới · Tue, 29 Dec 26 1
+  Ngoại trưởng Trung Quốc Vương Nghị hôm nay 29.12 đã ca ngợi một năm 'lịch sử' trong quan hệ với Mỹ, theo AFP.
+  https://thanhnien.vn/ngoai-truong-trung-quoc-danh-gia-moi-quan-he-voi-my-phan-ung-vu-tan-cong-cuba-18526122917265766.htm
+- **[4] Bão đe dọa giao thông dịp lễ ở Mỹ** – Thanh Niên Thế giới · Tue, 29 Dec 26 0
+  Truyền thông Mỹ đưa tin một cơn bão đông bắc đang tăng cấp nhanh ngoài khơi Bờ Đông Mỹ. Dự báo bão sẽ gây ảnh hưởng đến 60 triệu người ở ít nhất 14 bang phía đông Mỹ đến ngày 29.12, đạt đỉnh điểm trong ngày 28.12 (giờ đị
+  https://thanhnien.vn/bao-de-doa-giao-thong-dip-le-o-my-185261228220135097.htm
+- **[4] Iran hé lộ những bước tiến đáng chú ý về hạt nhân** – Thanh Niên Thế giới · Mon, 28 Dec 26 1
+  Iran vừa công bố 3 thành tựu mới trong khoa học và công nghệ hạt nhân, bao gồm những tiến bộ trong chẩn đoán, điều trị ung thư và phát triển một giống lúa cải tiến.
+  https://thanhnien.vn/iran-he-lo-nhung-buoc-tien-dang-chu-y-ve-hat-nhan-185261228093906428.htm
