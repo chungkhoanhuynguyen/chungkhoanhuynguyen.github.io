@@ -42,9 +42,6 @@
 - **[4] Washington nới lệnh cấm máy bay thương mại Mỹ di chuyển qua Cuba** – VnExpress Thế giới · Wed, 30 Dec 2026
   FAA nới một phần lệnh cấm máy bay thương mại Mỹ bay qua không phận Cuba, nhưng nhiều hãng vẫn hủy chuyến vì lo ngại căng thẳng.
   https://vnexpress.net/washington-noi-lenh-cam-may-bay-thuong-mai-my-di-chuyen-qua-cuba-5161639.html
-- **[4] Va nhau giữa sân bay, hai tiêm kích F-16 Mỹ cháy dữ dội** – VnExpress Thế giới · Wed, 30 Dec 2026
-  Hai tiêm kích F-16 va chạm khi đang di chuyển trên đường lăn sân bay Arizona, gây cháy và buộc phi công bỏ máy bay thoát hiểm.
-  https://vnexpress.net/va-nhau-giua-san-bay-hai-tiem-kich-f-16-my-chay-du-doi-5161628.html
 - **[4] Ông Trump đã ra lệnh tấn công vào 9 nước trong nửa đầu nhiệm kỳ hai** – VnExpress Thế giới · Tue, 29 Dec 2026
   Từ khi nhậm chức tháng 1/2025, Tổng thống Trump đã phát động chiến dịch tấn công ở ít nhất 9 quốc gia, từ Nam Mỹ cho đến Trung Đông, châu Phi.
   https://vnexpress.net/ong-trump-da-ra-lenh-tan-cong-vao-9-nuoc-trong-nua-dau-nhiem-ky-hai-5161222.html
@@ -75,3 +72,6 @@
 - **[4] Hai chiến đấu cơ F-16 va chạm tại Mỹ** – Thanh Niên Thế giới · Wed, 30 Dec 26 0
   Hai chiến đấu cơ F-16 va chạm khi đang di chuyển trên đường băng vào ngày 29.12 tại một căn cứ của không lực Vệ binh Quốc gia Mỹ tại bang Arizona (Mỹ).
   https://thanhnien.vn/hai-chien-dau-co-f-16-va-cham-tai-my-185261230092425722.htm
+- **[4] Cuba, Nga, Trung Quốc nói gì tại Liên Hiệp Quốc về vụ Mỹ tấn công Cuba?** – Thanh Niên Thế giới · Wed, 30 Dec 26 0
+  Tại cuộc họp khẩn cấp của Hội đồng Bảo an Liên Hiệp Quốc ở New York hôm 29.12, Cuba, Nga, Trung Quốc cũng như Mỹ đã lên tiếng về vụ Mỹ tấn công Cuba hôm 28.12.
+  https://thanhnien.vn/cuba-nga-trung-quoc-noi-gi-tai-lien-hiep-quoc-ve-vu-my-tan-cong-cuba-185261230072224777.htm
