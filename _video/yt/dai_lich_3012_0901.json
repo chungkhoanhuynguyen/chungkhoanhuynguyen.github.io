@@ -39,61 +39,6 @@
   "yt": "eZWlm1YjUpU"
  },
  {
-  "kenh": "@9",
-  "handle": "chungkhoanhuynguyen9",
-  "ten_kenh": "Đầu Tư Cổ Phiếu",
-  "ngay": "2026-12-30",
-  "gio": "11:30",
-  "key": "KP91201",
-  "lo": "20270112_tay",
-  "title": "2 người mua cùng 1 cổ phiếu, chỉ 1 người đang đầu tư",
-  "nhanh": "dai-l1"
- },
- {
-  "kenh": "@2",
-  "handle": "chungkhoanhuynguyen2",
-  "ten_kenh": "Cổ Phiếu Mỗi Ngày",
-  "ngay": "2026-12-30",
-  "gio": "14:30",
-  "key": "KP21101",
-  "lo": "20270111_tay",
-  "title": "Cổ tức 30% mà sáng ra giá mất 5.500 đồng, vì sao?",
-  "nhanh": "dai-l1"
- },
- {
-  "kenh": "@6",
-  "handle": "chungkhoanhuynguyen6",
-  "ten_kenh": "Đầu Tư Tích Sản",
-  "ngay": "2026-12-30",
-  "gio": "14:30",
-  "key": "KP61301",
-  "lo": "20270113_tay",
-  "title": "Hetty Green: bà già áo đen cho New York vay 1,1 triệu đô",
-  "nhanh": "dai-l1"
- },
- {
-  "kenh": "@3",
-  "handle": "chungkhoanhuynguyen3",
-  "ten_kenh": "Huy Invest",
-  "ngay": "2026-12-30",
-  "gio": "17:30",
-  "key": "KP31001",
-  "lo": "20270110_tay",
-  "title": "Lỗ 50% thì phải lãi 100%: phép tính ít ai làm trước",
-  "nhanh": "dai-l1"
- },
- {
-  "kenh": "@7",
-  "handle": "chungkhoanhuynguyen7",
-  "ten_kenh": "Vĩ Mô Chứng Khoán Dễ Hiểu",
-  "ngay": "2026-12-30",
-  "gio": "17:30",
-  "key": "KP71401",
-  "lo": "20270114_tay",
-  "title": "1 nước trúng mỏ dầu rồi tự cấm tiêu: Na Uy",
-  "nhanh": "dai-l1"
- },
- {
   "kenh": "@8",
   "handle": "chungkhoanhuynguyen8",
   "ten_kenh": "Soi Báo Cáo Tài Chính",
@@ -105,28 +50,6 @@
   "nhanh": "dai-l1",
   "xong": "29/12",
   "yt": "D85kJj78i0w"
- },
- {
-  "kenh": "@2",
-  "handle": "chungkhoanhuynguyen2",
-  "ten_kenh": "Cổ Phiếu Mỗi Ngày",
-  "ngay": "2026-12-30",
-  "gio": "20:30",
-  "key": "KP21201",
-  "lo": "20270112_tay",
-  "title": "Cổ phiếu 5 lần lãi trông rất rẻ, mà vẫn mua hớ?",
-  "nhanh": "dai-l1"
- },
- {
-  "kenh": "@9",
-  "handle": "chungkhoanhuynguyen9",
-  "ten_kenh": "Đầu Tư Cổ Phiếu",
-  "ngay": "2026-12-30",
-  "gio": "20:30",
-  "key": "KP91401",
-  "lo": "20270114_tay",
-  "title": "Marvel phá sản: cổ phiếu 35 còn 2 đô, rồi bán được 4 tỷ",
-  "nhanh": "dai-l1"
  },
  {
   "kenh": "@main",
@@ -2033,5 +1956,89 @@
   "title": "Trái phiếu chính phủ là gì? Vì sao lãi 4% mà vẫn có thể lỗ",
   "nhanh": "dai-l13",
   "ngay_cu": "2027-01-09"
+ },
+ {
+  "kenh": "@9",
+  "handle": "chungkhoanhuynguyen9",
+  "ten_kenh": "Đầu Tư Cổ Phiếu",
+  "ngay": "2027-01-17",
+  "gio": "11:30",
+  "key": "KP91201",
+  "lo": "20270112_tay",
+  "title": "2 người mua cùng 1 cổ phiếu, chỉ 1 người đang đầu tư",
+  "nhanh": "dai-l1",
+  "ngay_cu": "2026-12-30"
+ },
+ {
+  "kenh": "@2",
+  "handle": "chungkhoanhuynguyen2",
+  "ten_kenh": "Cổ Phiếu Mỗi Ngày",
+  "ngay": "2027-01-17",
+  "gio": "14:30",
+  "key": "KP21101",
+  "lo": "20270111_tay",
+  "title": "Cổ tức 30% mà sáng ra giá mất 5.500 đồng, vì sao?",
+  "nhanh": "dai-l1",
+  "ngay_cu": "2026-12-30"
+ },
+ {
+  "kenh": "@6",
+  "handle": "chungkhoanhuynguyen6",
+  "ten_kenh": "Đầu Tư Tích Sản",
+  "ngay": "2027-01-17",
+  "gio": "14:30",
+  "key": "KP61301",
+  "lo": "20270113_tay",
+  "title": "Hetty Green: bà già áo đen cho New York vay 1,1 triệu đô",
+  "nhanh": "dai-l1",
+  "ngay_cu": "2026-12-30"
+ },
+ {
+  "kenh": "@3",
+  "handle": "chungkhoanhuynguyen3",
+  "ten_kenh": "Huy Invest",
+  "ngay": "2027-01-17",
+  "gio": "17:30",
+  "key": "KP31001",
+  "lo": "20270110_tay",
+  "title": "Lỗ 50% thì phải lãi 100%: phép tính ít ai làm trước",
+  "nhanh": "dai-l1",
+  "ngay_cu": "2026-12-30"
+ },
+ {
+  "kenh": "@7",
+  "handle": "chungkhoanhuynguyen7",
+  "ten_kenh": "Vĩ Mô Chứng Khoán Dễ Hiểu",
+  "ngay": "2027-01-17",
+  "gio": "17:30",
+  "key": "KP71401",
+  "lo": "20270114_tay",
+  "title": "1 nước trúng mỏ dầu rồi tự cấm tiêu: Na Uy",
+  "nhanh": "dai-l1",
+  "ngay_cu": "2026-12-30"
+ },
+ {
+  "kenh": "@2",
+  "handle": "chungkhoanhuynguyen2",
+  "ten_kenh": "Cổ Phiếu Mỗi Ngày",
+  "ngay": "2027-01-17",
+  "gio": "20:30",
+  "key": "KP21201",
+  "lo": "20270112_tay",
+  "title": "Cổ phiếu 5 lần lãi trông rất rẻ, mà vẫn mua hớ?",
+  "nhanh": "dai-l1",
+  "ngay_cu": "2026-12-30"
+ },
+ {
+  "kenh": "@9",
+  "handle": "chungkhoanhuynguyen9",
+  "ten_kenh": "Đầu Tư Cổ Phiếu",
+  "ngay": "2027-01-18",
+  "gio": "20:30",
+  "key": "KP91401",
+  "lo": "20270114_tay",
+  "title": "Marvel phá sản: cổ phiếu 35 còn 2 đô, rồi bán được 4 tỷ",
+  "nhanh": "dai-l1",
+  "ngay_cu": "2026-12-30"
  }
 ]
