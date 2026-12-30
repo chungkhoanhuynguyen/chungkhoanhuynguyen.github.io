@@ -24,9 +24,9 @@
 - **[5] Hacker dùng AI thao túng lệnh chuyển tiền tại 50 công ty thanh toán Trung Quốc** – VnExpress Kinh doanh · Sun, 27 Dec 2026
   Thay vì đột nhập trực tiếp vào ngân hàng, các hacker nhắm vào hơn 50 tổ chức gửi lệnh thanh toán tới hệ thống nhà băng tại Trung Quốc.
   https://vnexpress.net/hacker-dung-ai-thao-tung-lenh-chuyen-tien-tai-50-cong-ty-thanh-toan-trung-quoc-5160741.html
-- **[5] Dự luật siết bán chip Mỹ sang Trung Quốc quy định những gì?** – VnExpress Kinh doanh · Sat, 26 Dec 2026
-  Dự luật mới của Mỹ yêu cầu chặt hơn về việc theo dấu chip, 'chưng cất' AI và sự hợp tác từ các đồng minh.
-  https://vnexpress.net/du-luat-siet-ban-chip-my-sang-trung-quoc-quy-dinh-nhung-gi-5160268.html
+- **[5] Tin tức thế giới 30-12: Mỹ dỡ lệnh cấm bay qua không phận Cuba; Các cường quốc kêu gọi Mỹ không tấn công Cuba lần nữa** – Tuổi Trẻ Thế giới · 12/30/2026 6:21:
+  Các lãnh đạo tập đoàn công nghệ lớn ra điều trần trước Quốc hội Mỹ về AI; Nhiều tiếng nổ vang lên tại Kiev.
+  https://tuoitre.vn/tin-tuc-the-gioi-30-12-my-do-lenh-cam-bay-qua-khong-phan-cuba-cac-cuong-quoc-keu-goi-my-khong-tan-cong-cuba-lan-nua-100261230052356982.htm
 - **[5] Bộ Công an Trung Quốc có động thái sau khi AI tấn công hệ thống tài chính** – Tuổi Trẻ Thế giới · 12/29/2026 6:31:
   Trong vụ tấn công mạng mới đây, một doanh nghiệp tại thành phố Urumqi ở tây bắc Trung Quốc đã trình báo cảnh sát về 'hàng trăm giao dịch bất thường' diễn ra trong 17 tiếng đồng hồ.
   https://tuoitre.vn/bo-cong-an-trung-quoc-co-dong-thai-sau-khi-ai-tan-cong-he-thong-tai-chinh-100261229180711669.htm
@@ -39,18 +39,18 @@
 - **[5] Bỉ đề xuất tháo dỡ máy bay quân sự Mỹ để lấy phụ tùng hỗ trợ Ukraine** – Tuổi Trẻ Thế giới · 12/28/2026 5:53:
   Ngày 27-12, Bộ trưởng Quốc phòng Bỉ Theo Francken đề xuất tháo dỡ máy bay quân sự Mỹ đã ngừng hoạt động để lấy phụ tùng. Mục đích là khắc phục tình trạng thiếu linh kiện bảo dưỡng phi đội tiêm kích F-16 của Ukraine.
   https://tuoitre.vn/bi-de-xuat-thao-do-may-bay-quan-su-my-de-lay-phu-tung-ho-tro-ukraine-100261228095454768.htm
-- **[5] Tổng thống Trump gọi Fed là 'kẻ thù lớn nhất' của nước Mỹ** – Tuổi Trẻ Thế giới · 12/28/2026 7:26:
-  Tổng thống Trump nhấn mạnh 'Mỹ cần có mức lãi suất thấp nhất thế giới', khi ông chỉ trích Cục Dự trữ liên bang Mỹ (Fed).
-  https://tuoitre.vn/tong-thong-trump-goi-fed-la-ke-thu-lon-nhat-cua-nuoc-my-1002612280702132.htm
 - **[5] Con trai ông Trump không ủng hộ đánh Iran, lý giải thất bại của đảng Cộng hòa** – Thanh Niên Thế giới · Mon, 28 Dec 26 0
   Ông Donald Trump Jr., con trai cả của Tổng thống Mỹ Donald Trump, thừa nhận việc vận động tranh cử cho đảng Cộng hòa ngày càng khó khăn, đồng thời nêu nguyên nhân khiến đảng này thất thế trong cuộc bầu cử giữa kỳ hồi thá
   https://thanhnien.vn/con-trai-ong-trump-khong-ung-ho-danh-iran-ly-giai-that-bai-cua-dang-cong-hoa-185261228072054246.htm
+- **[4] Washington nới lệnh cấm máy bay thương mại Mỹ di chuyển qua Cuba** – VnExpress Thế giới · Wed, 30 Dec 2026
+  FAA nới một phần lệnh cấm máy bay thương mại Mỹ bay qua không phận Cuba, nhưng nhiều hãng vẫn hủy chuyến vì lo ngại căng thẳng.
+  https://vnexpress.net/washington-noi-lenh-cam-may-bay-thuong-mai-my-di-chuyen-qua-cuba-5161639.html
+- **[4] Va nhau giữa sân bay, hai tiêm kích F-16 Mỹ cháy dữ dội** – VnExpress Thế giới · Wed, 30 Dec 2026
+  Hai tiêm kích F-16 va chạm khi đang di chuyển trên đường lăn sân bay Arizona, gây cháy và buộc phi công bỏ máy bay thoát hiểm.
+  https://vnexpress.net/va-nhau-giua-san-bay-hai-tiem-kich-f-16-my-chay-du-doi-5161628.html
 - **[4] Ông Trump đã ra lệnh tấn công vào 9 nước trong nửa đầu nhiệm kỳ hai** – VnExpress Thế giới · Tue, 29 Dec 2026
   Từ khi nhậm chức tháng 1/2025, Tổng thống Trump đã phát động chiến dịch tấn công ở ít nhất 9 quốc gia, từ Nam Mỹ cho đến Trung Đông, châu Phi.
   https://vnexpress.net/ong-trump-da-ra-lenh-tan-cong-vao-9-nuoc-trong-nua-dau-nhiem-ky-hai-5161222.html
-- **[4] Iraq cảnh báo dùng 'nắm đấm thép' với dân quân thân Iran** – VnExpress Thế giới · Sun, 27 Dec 2026
-  Cơ quan Chống khủng bố Iraq cảnh cáo nhóm vũ trang Kataib Hezbollah, sau khi dân quân thân Iran yêu cầu người dân Baghdad tránh xa đại sứ quán Mỹ.
-  https://vnexpress.net/iraq-canh-bao-dung-nam-dam-thep-voi-dan-quan-than-iran-5160625.html
 - **[4] Các thị trường tăng mua, xuất khẩu rau quả lần đầu vượt 10 tỷ USD** – VnExpress Kinh doanh · Wed, 30 Dec 2026
   Xuất khẩu rau quả Việt Nam lần đầu vượt 10 tỷ USD, cả 10 thị trường lớn nhất tăng mua mạnh, nổi bật Trung Quốc, Mỹ, Hà Lan, Đức.
   https://vnexpress.net/cac-thi-truong-tang-mua-xuat-khau-rau-qua-lan-dau-vuot-10-ty-usd-5161472.html
@@ -66,12 +66,12 @@
 - **[4] Iran: Mỹ dùng đề xuất đàm phán để dọn đường cho cuộc tấn công mới** – Tuổi Trẻ Thế giới · 12/29/2026 8:46:
   Iran cho rằng việc đề xuất đàm phán trực tiếp của Mỹ bị rò rỉ trên truyền thông là động thái tuyên truyền nhằm tạo cớ cho một cuộc tấn công quân sự mới nhằm vào nước này.
   https://tuoitre.vn/iran-my-dung-de-xuat-dam-phan-de-don-duong-cho-cuoc-tan-cong-moi-100261229202908903.htm
+- **[4] Đọc nhanh 30-12: Bà Nguyễn Mai Chi được đề cử vào HĐQT Vinamilk** – Tuổi Trẻ Kinh doanh · 12/30/2026 7:19:
+  Chứng khoán Mỹ và giá dầu giảm nhẹ sau phiên 29-12. Trong nước, nhiều tin tức đáng chú ý liên quan đến Vinamilk, Tasco, Rau quả Thực phẩm An Giang...
+  https://tuoitre.vn/doc-nhanh-30-12-ba-nguyen-mai-chi-duoc-de-cu-vao-hdqt-vinamilk-100261230064808606.htm
 - **[4] Ngân hàng dồn dập huy động nhiều nghìn tỉ đồng trái phiếu, lãi suất sát 10%/năm** – Tuổi Trẻ Kinh doanh · 12/29/2026 4:54:
   Cận kề thời điểm khép lại năm 2026, SHB, MB và LPBank liên tiếp huy động hàng nghìn tỉ đồng qua phát hành trái phiếu, với kỳ hạn 6-7 năm, lãi suất phát hành từ 9-9,7%/năm.
   https://tuoitre.vn/ngan-hang-don-dap-huy-dong-nhieu-nghin-ti-dong-trai-phieu-lai-suat-sat-10-nam-100261229154332662.htm
-- **[4] Ngoại trưởng Trung Quốc đánh giá mối quan hệ với Mỹ, phản ứng vụ tấn công Cuba** – Thanh Niên Thế giới · Tue, 29 Dec 26 1
-  Ngoại trưởng Trung Quốc Vương Nghị hôm nay 29.12 đã ca ngợi một năm 'lịch sử' trong quan hệ với Mỹ, theo AFP.
-  https://thanhnien.vn/ngoai-truong-trung-quoc-danh-gia-moi-quan-he-voi-my-phan-ung-vu-tan-cong-cuba-18526122917265766.htm
-- **[4] Bão đe dọa giao thông dịp lễ ở Mỹ** – Thanh Niên Thế giới · Tue, 29 Dec 26 0
-  Truyền thông Mỹ đưa tin một cơn bão đông bắc đang tăng cấp nhanh ngoài khơi Bờ Đông Mỹ. Dự báo bão sẽ gây ảnh hưởng đến 60 triệu người ở ít nhất 14 bang phía đông Mỹ đến ngày 29.12, đạt đỉnh điểm trong ngày 28.12 (giờ đị
-  https://thanhnien.vn/bao-de-doa-giao-thong-dip-le-o-my-185261228220135097.htm
+- **[4] Hai chiến đấu cơ F-16 va chạm tại Mỹ** – Thanh Niên Thế giới · Wed, 30 Dec 26 0
+  Hai chiến đấu cơ F-16 va chạm khi đang di chuyển trên đường băng vào ngày 29.12 tại một căn cứ của không lực Vệ binh Quốc gia Mỹ tại bang Arizona (Mỹ).
+  https://thanhnien.vn/hai-chien-dau-co-f-16-va-cham-tai-my-185261230092425722.htm
