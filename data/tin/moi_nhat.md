@@ -36,9 +36,6 @@
 - **[5] Tướng Mỹ kể lại chi tiết chiến dịch tấn công Cuba** – Tuổi Trẻ Thế giới · 12/29/2026 7:40:
   Chủ tịch Hội đồng Tham mưu trưởng liên quân Mỹ Dan Caine cho biết đã chuẩn bị phương án cho kịch bản Cuba trả đũa, cũng như sẵn sàng sơ tán các nhà ngoại giao Mỹ.
   https://tuoitre.vn/tuong-my-ke-lai-chi-tiet-chien-dich-tan-cong-cuba-100261229073505041.htm
-- **[5] Bỉ đề xuất tháo dỡ máy bay quân sự Mỹ để lấy phụ tùng hỗ trợ Ukraine** – Tuổi Trẻ Thế giới · 12/28/2026 5:53:
-  Ngày 27-12, Bộ trưởng Quốc phòng Bỉ Theo Francken đề xuất tháo dỡ máy bay quân sự Mỹ đã ngừng hoạt động để lấy phụ tùng. Mục đích là khắc phục tình trạng thiếu linh kiện bảo dưỡng phi đội tiêm kích F-16 của Ukraine.
-  https://tuoitre.vn/bi-de-xuat-thao-do-may-bay-quan-su-my-de-lay-phu-tung-ho-tro-ukraine-100261228095454768.htm
 - **[5] Con trai ông Trump không ủng hộ đánh Iran, lý giải thất bại của đảng Cộng hòa** – Thanh Niên Thế giới · Mon, 28 Dec 26 0
   Ông Donald Trump Jr., con trai cả của Tổng thống Mỹ Donald Trump, thừa nhận việc vận động tranh cử cho đảng Cộng hòa ngày càng khó khăn, đồng thời nêu nguyên nhân khiến đảng này thất thế trong cuộc bầu cử giữa kỳ hồi thá
   https://thanhnien.vn/con-trai-ong-trump-khong-ung-ho-danh-iran-ly-giai-that-bai-cua-dang-cong-hoa-185261228072054246.htm
@@ -72,6 +69,9 @@
 - **[4] Ngân hàng dồn dập huy động nhiều nghìn tỉ đồng trái phiếu, lãi suất sát 10%/năm** – Tuổi Trẻ Kinh doanh · 12/29/2026 4:54:
   Cận kề thời điểm khép lại năm 2026, SHB, MB và LPBank liên tiếp huy động hàng nghìn tỉ đồng qua phát hành trái phiếu, với kỳ hạn 6-7 năm, lãi suất phát hành từ 9-9,7%/năm.
   https://tuoitre.vn/ngan-hang-don-dap-huy-dong-nhieu-nghin-ti-dong-trai-phieu-lai-suat-sat-10-nam-100261229154332662.htm
+- **[4] Iran cảnh báo Hàn Quốc về kế hoạch triển khai quân gần eo biển Hormuz** – Thanh Niên Thế giới · Wed, 30 Dec 26 1
+  Chosun Biz ngày 30.12 đưa tin Iran lên tiếng phản đối kế hoạch mở rộng phạm vi hoạt động của Đơn vị hải quân Cheonghae của Hàn Quốc đến vùng biển gần eo biển Hormuz, đồng thời cảnh báo Seoul về những hệ quả liên quan.
+  https://thanhnien.vn/iran-canh-bao-han-quoc-ve-ke-hoach-trien-khai-quan-gan-eo-bien-hormuz-185261230115731715.htm
 - **[4] Hai chiến đấu cơ F-16 va chạm tại Mỹ** – Thanh Niên Thế giới · Wed, 30 Dec 26 0
   Hai chiến đấu cơ F-16 va chạm khi đang di chuyển trên đường băng vào ngày 29.12 tại một căn cứ của không lực Vệ binh Quốc gia Mỹ tại bang Arizona (Mỹ).
   https://thanhnien.vn/hai-chien-dau-co-f-16-va-cham-tai-my-185261230092425722.htm
