@@ -38,15 +38,46 @@ def scan(ex, cols):
 C = ["name", "close", "change", "change_abs", "open", "high", "low", "volume", "Value.Traded", "type", "market_cap_basic", "sector"]
 P = lambda x: int(round(x / 10))          # giá VND -> nghìn đồng x100
 rows = []; LIVE = {}
-_HOSE = ("HOSE", "HNX") if (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=7)).strftime("%Y-%m-%d") >= "2026-12-28" else ("HOSE",)  # HNX nhập HOSE 28/12/2026
-for ex in ("HOSE", "HNX", "UPCOM"):
+# HNX nhập HOSE 28/12/2026. Nguồn vẫn còn dòng HNX cũ của các mã đã chuyển (giá đứng từ trước ngày chuyển):
+# đọc thêm sàn HNX là đếm một mã hai lần và lấy nhầm giá cũ, nên chỉ đọc HOSE và UPCoM.
+for ex in ("HOSE", "UPCOM"):
     for x in scan(ex, C):
         s, c, ch, cha, o, hi, lo, vol, val, typ, mc, sec = x["d"]
         if not c: continue
         ref = c - (cha or 0)
         LIVE[s] = [P(o or c), P(hi or c), P(lo or c), P(c), int(round((vol or 0) / 100)), P(ref), int(round((val or 0) / 1e8))]
-        if ex in _HOSE and typ == "stock" and mc is not None and ch is not None:
+        if ex == "HOSE" and typ == "stock" and mc is not None and ch is not None:
             rows.append(dict(s=s, c=c, ch=ch, mc=mc, n=nganh(s, sec), v=val or 0))
+
+# Mã HOSE nguồn trên chưa có dòng mới (phần lớn là mã HNX vừa chuyển): lấy giá từ bảng giá VPS, lỗi thì dùng phiên gần nhất trong recent.bin
+def bu():
+    thieu = [x[0] for x in (hncodec.load("data/c/syms.bin", {}) or {}).get("s", []) if x[1] == "H" and x[0] not in LIVE]
+    cu = (hncodec.load("data/sec.bin", {}) or {}).get("m", {}); fd = (hncodec.load("data/fund.bin", {}) or {}).get("v", {})
+    rc = (hncodec.load("data/c/recent.bin", {}) or {}).get("b", {}); im = fd["f"].index("mc") if fd.get("f") else 0; co = 0
+    for i in range(0, len(thieu), 100):
+        try:
+            u = urllib.request.Request("https://bgapidatafeed.vps.com.vn/getliststockdata/" + ",".join(thieu[i:i+100]), headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(u, timeout=20) as q: L = json.load(q)
+        except Exception as e:
+            print("VPS lỗi", type(e).__name__); L = []
+        for x in L:
+            try:
+                f = lambda k: float(x.get(k) or 0)
+                s, ref = x["sym"], f("r"); c = f("lastPrice") or ref; v = f("lot") * 10; val = v * (f("avePrice") or c) * 1000
+                if s not in thieu or ref <= 0: continue
+            except Exception: continue
+            Z = lambda y: int(round(y * 100))
+            LIVE[s] = [Z(f("openPrice") or c), Z(f("highPrice") or c), Z(f("lowPrice") or c), Z(c), int(round(v / 100)), Z(ref), int(round(val / 1e8))]
+            mc = (fd.get("d", {}).get(s) or [None] * (im + 1))[im]; co += 1
+            if v > 0 and mc and not s.startswith(("FU", "E1")):
+                rows.append(dict(s=s, c=c * 1000, ch=(c / ref - 1) * 100, mc=mc * 1e9, n=cu.get(s) or nganh(s, None), v=val))
+    for s in thieu:
+        b = rc.get(s) or []
+        if s not in LIVE and len(b) > 1:
+            LIVE[s] = b[-1][1:5] + [b[-1][5], b[-2][4], int(round(b[-1][5] * b[-1][4] / 1e5))]
+    print("bù", len(thieu), "mã, VPS có", co)
+bu()
+if len({r["s"] for r in rows}) != len(rows): raise SystemExit("một mã bị đếm hai lần, giữ bản cũ")
 rows.sort(key=lambda r: -r["mc"])
 now = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(hours=7)
 today = now.strftime("%Y-%m-%d"); hm = now.strftime("%H:%M")
@@ -91,7 +122,7 @@ hncodec.dump(dict(updated=now.strftime("%H:%M %d/%m/%Y"), date=today, n=len(rows
              "data/mw.bin")
 hncodec.drop("data/mw.json")
 if len(rows) > 100:  # bản đồ ngành cho trang /ma/ (mục "Cổ phiếu cùng ngành")
-    hncodec.dump({"updated": now.strftime("%H:%M %d/%m/%Y"), "m": {r["s"]: r["n"] for r in rows}}, "data/sec.bin")
+    hncodec.dump({"updated": now.strftime("%H:%M %d/%m/%Y"), "m": {**(hncodec.load("data/sec.bin", {}) or {}).get("m", {}), **{r["s"]: r["n"] for r in rows}}}, "data/sec.bin")
 
 # Bảng giá + nến trong phiên. Ngày nghỉ (giá cao/thấp/đóng của VN-Index trùng phiên trước) thì giữ bản cũ.
 def last_bar(sym):
@@ -103,7 +134,7 @@ def last_bar(sym):
         return [d.isoformat(), j["o"][-1], j["h"][-1], j["l"][-1], j["c"][-1]]
     return None
 lb = last_bar("VNINDEX")
-stale = bool(lb and "VNINDEX" in LIVE and all(abs(a - b) <= 1 for a, b in zip(LIVE["VNINDEX"][1:4], lb[2:5])))
+stale = bool(lb and lb[0] < today and "VNINDEX" in LIVE and all(abs(a - b) <= 1 for a, b in zip(LIVE["VNINDEX"][1:4], lb[2:5])))
 write = now.weekday() < 5 and hm >= "09:00" and bool(LIVE) and not stale
 why = "ghi bảng giá"
 if write:
