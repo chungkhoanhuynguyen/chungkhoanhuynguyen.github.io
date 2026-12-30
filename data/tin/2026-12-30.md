@@ -33,12 +33,12 @@
 - **[5] Ngoại trưởng Trung Quốc Vương Nghị bình luận về quan hệ Mỹ - Trung** – Tuổi Trẻ Thế giới · 12/29/2026 1:00:
   Ngoại trưởng Trung Quốc Vương Nghị bình luận 2026 là một năm lịch sử và là cột mốc quan trọng trong quan hệ Mỹ - Trung, trong đó lãnh đạo hai nước đã gặp nhau 4 lần. Tuy nhiên, ông cũng lên án cuộc tấn công của Mỹ nhằm v
   https://tuoitre.vn/ngoai-truong-trung-quoc-vuong-nghi-binh-luan-ve-quan-he-my-trung-100261229115019039.htm
-- **[5] Tướng Mỹ kể lại chi tiết chiến dịch tấn công Cuba** – Tuổi Trẻ Thế giới · 12/29/2026 7:40:
-  Chủ tịch Hội đồng Tham mưu trưởng liên quân Mỹ Dan Caine cho biết đã chuẩn bị phương án cho kịch bản Cuba trả đũa, cũng như sẵn sàng sơ tán các nhà ngoại giao Mỹ.
-  https://tuoitre.vn/tuong-my-ke-lai-chi-tiet-chien-dich-tan-cong-cuba-100261229073505041.htm
 - **[5] Con trai ông Trump không ủng hộ đánh Iran, lý giải thất bại của đảng Cộng hòa** – Thanh Niên Thế giới · Mon, 28 Dec 26 0
   Ông Donald Trump Jr., con trai cả của Tổng thống Mỹ Donald Trump, thừa nhận việc vận động tranh cử cho đảng Cộng hòa ngày càng khó khăn, đồng thời nêu nguyên nhân khiến đảng này thất thế trong cuộc bầu cử giữa kỳ hồi thá
   https://thanhnien.vn/con-trai-ong-trump-khong-ung-ho-danh-iran-ly-giai-that-bai-cua-dang-cong-hoa-185261228072054246.htm
+- **[4] Ông Kim tuyên bố củng cố năng lực hạt nhân sau khi Mỹ tập kích Cuba** – VnExpress Thế giới · Wed, 30 Dec 2026
+  Lãnh đạo Triều Tiên Kim Jong-un lên án việc Mỹ tấn công Cuba, đồng thời tuyên bố sẽ củng cố vị thế cường quốc hạt nhân của nước này.
+  https://vnexpress.net/ong-kim-tuyen-bo-cung-co-nang-luc-hat-nhan-sau-khi-my-tap-kich-cuba-5161993.html
 - **[4] Washington nới lệnh cấm máy bay thương mại Mỹ di chuyển qua Cuba** – VnExpress Thế giới · Wed, 30 Dec 2026
   FAA nới một phần lệnh cấm máy bay thương mại Mỹ bay qua không phận Cuba, nhưng nhiều hãng vẫn hủy chuyến vì lo ngại căng thẳng.
   https://vnexpress.net/washington-noi-lenh-cam-may-bay-thuong-mai-my-di-chuyen-qua-cuba-5161639.html
@@ -54,6 +54,15 @@
 - **[4] Ông Trump lại giục Fed giảm lãi suất** – VnExpress Kinh doanh · Mon, 28 Dec 2026
   Tổng thống Mỹ tiếp tục chỉ trích ngân hàng trung ương nước này, đồng thời thúc giục họ quay về giảm lãi suất.
   https://vnexpress.net/ong-trump-lai-giuc-fed-giam-lai-suat-5160923.html
+- **[4] Đài Mỹ: Phó Tổng thống Vance không can dự vào kế hoạch tập kích Cuba** – Tuổi Trẻ Thế giới · 12/30/2026 10:17
+  Đài CBS dẫn nhiều nguồn thạo tin khẳng định ông Vance đã không tham gia quá sâu vào quá trình lên kế hoạch và triển khai chiến dịch không kích Havana.
+  https://tuoitre.vn/dai-my-pho-tong-thong-vance-khong-can-du-vao-ke-hoach-tap-kich-cuba-100261230215004797.htm
+- **[4] Mỹ - Iran khẩu chiến vì hành khách Iran mắc kẹt tại Thái Lan** – Tuổi Trẻ Thế giới · 12/30/2026 8:52:
+  Việc nhiều hành khách Iran mắc kẹt tại sân bay Phuket trong dịp Giáng sinh đã châm ngòi cho cuộc khẩu chiến giữa Mỹ và Iran.
+  https://tuoitre.vn/my-iran-khau-chien-vi-hanh-khach-iran-mac-ket-tai-thai-lan-100261230203817985.htm
+- **[4] Ông Medvedev chỉ ra ‘trở ngại' khiến Ukraine chưa chấp nhận kết cục chiến tranh** – Tuổi Trẻ Thế giới · 12/30/2026 8:14:
+  Ông Medvedev cho rằng Tổng thống Zelensky là 'trở ngại lớn nhất' đối với việc Ukraine chấp nhận kết cục của cuộc xung đột.
+  https://tuoitre.vn/ong-medvedev-chi-ra-tro-ngai-khien-ukraine-chua-chap-nhan-ket-cuc-chien-tranh-100261230195058171.htm
 - **[4] Lần đầu tiên 5 'ông trùm' AI ra điều trần trước Quốc hội Mỹ** – Tuổi Trẻ Thế giới · 12/30/2026 5:07:
   Lãnh đạo 5 tập đoàn công nghệ gồm OpenAI, Meta, Google, Anthropic và SpaceX sẽ cùng điều trần trước Quốc hội Mỹ về việc quản lý AI.
   https://tuoitre.vn/lan-dau-tien-5-ong-trum-ai-ra-dieu-tran-truoc-quoc-hoi-my-100261230154345949.htm
@@ -66,12 +75,3 @@
 - **[4] Đọc nhanh 30-12: Bà Nguyễn Mai Chi được đề cử vào HĐQT Vinamilk** – Tuổi Trẻ Kinh doanh · 12/30/2026 7:19:
   Chứng khoán Mỹ và giá dầu giảm nhẹ sau phiên 29-12. Trong nước, nhiều tin tức đáng chú ý liên quan đến Vinamilk, Tasco, Rau quả Thực phẩm An Giang...
   https://tuoitre.vn/doc-nhanh-30-12-ba-nguyen-mai-chi-duoc-de-cu-vao-hdqt-vinamilk-100261230064808606.htm
-- **[4] Iran cảnh báo Hàn Quốc về kế hoạch triển khai quân gần eo biển Hormuz** – Thanh Niên Thế giới · Wed, 30 Dec 26 1
-  Chosun Biz ngày 30.12 đưa tin Iran lên tiếng phản đối kế hoạch mở rộng phạm vi hoạt động của Đơn vị hải quân Cheonghae của Hàn Quốc đến vùng biển gần eo biển Hormuz, đồng thời cảnh báo Seoul về những hệ quả liên quan.
-  https://thanhnien.vn/iran-canh-bao-han-quoc-ve-ke-hoach-trien-khai-quan-gan-eo-bien-hormuz-185261230115731715.htm
-- **[4] Hai chiến đấu cơ F-16 va chạm tại Mỹ** – Thanh Niên Thế giới · Wed, 30 Dec 26 0
-  Hai chiến đấu cơ F-16 va chạm khi đang di chuyển trên đường băng vào ngày 29.12 tại một căn cứ của không lực Vệ binh Quốc gia Mỹ tại bang Arizona (Mỹ).
-  https://thanhnien.vn/hai-chien-dau-co-f-16-va-cham-tai-my-185261230092425722.htm
-- **[4] Cuba, Nga, Trung Quốc nói gì tại Liên Hiệp Quốc về vụ Mỹ tấn công Cuba?** – Thanh Niên Thế giới · Wed, 30 Dec 26 0
-  Tại cuộc họp khẩn cấp của Hội đồng Bảo an Liên Hiệp Quốc ở New York hôm 29.12, Cuba, Nga, Trung Quốc cũng như Mỹ đã lên tiếng về vụ Mỹ tấn công Cuba hôm 28.12.
-  https://thanhnien.vn/cuba-nga-trung-quoc-noi-gi-tai-lien-hiep-quoc-ve-vu-my-tan-cong-cuba-185261230072224777.htm
