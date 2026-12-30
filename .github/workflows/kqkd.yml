@@ -2,6 +2,7 @@ name: Cap nhat danh gia BCTC va vi mo
 on:
   schedule:
     - cron: "13 1 * * 1-6"
+    - cron: "13 2 * * 1-5"   # 30/12: GitHub hay tre 6-7 gio, them 1 luot de kip sau 15:00
     - cron: "23 10 * * 1-6"
     - cron: "23 14 * * 1-6"
   workflow_dispatch:
@@ -26,9 +27,15 @@ jobs:
           python _ts/chay.py mwh.enc
         timeout-minutes: 12
         continue-on-error: true
+      # 30/12 anh Huy: tin hieu da bao cho khach thi khong duoc tu xoa hay doi
+      - id: so
+        run: python _ts/so_tin_hieu.py
+        continue-on-error: true
       - run: |
           git config user.name "hn-bot"
           git config user.email "hn-bot@users.noreply.github.com"
           git add -A data; git add _nhanxet.json 2>/dev/null || true
           git diff --cached --quiet || git commit -m "Cap nhat danh gia BCTC $(date -u +%F)"
           for i in 1 2 3 4 5; do git pull --rebase -X theirs -q origin "$GITHUB_REF_NAME" && git push -q && break; sleep $((i*7)); done  # QL1 24/11: tranh push voi workflow khac
+      - if: steps.so.outcome != 'success'
+        run: echo "::error::So tin hieu khong khop, web dang giu ban da cong bo truoc do"; exit 1

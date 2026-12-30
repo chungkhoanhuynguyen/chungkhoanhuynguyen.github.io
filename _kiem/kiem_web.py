@@ -52,6 +52,10 @@ for f, duoc in (("mw", {"updated", "date", "n", "breadth", "intraday", "up", "dn
     la = set(hncodec.load(os.path.join(ROOT, "data", f + ".bin"), {}) or {}) - duoc
     if la: loi.append(f"data/{f}.bin: có {len(la)} trường ngoài danh sách được công khai")
 sys.path.insert(0, os.path.join(ROOT, "_ts")); import che_so
+try:  # 30/12: tín hiệu đã công bố không được tự xoá hay đổi
+    import so_tin_hieu as _so
+    loi += ["Sổ tín hiệu: " + x for x in _so.kiem(_so.doc_so(open(os.path.join(ROOT, "data/mwh_so.bin"), "rb").read()), hncodec.load(os.path.join(ROOT, "data/mwh.bin")))]
+except Exception as e: loi.append(f"Sổ tín hiệu: không kiểm được ({type(e).__name__})")
 if any(x > che_so.CON for x in che_so.so_dong_that(open(che_so.P, encoding="utf-8").read())): loi.append("/bao-cao-2026.html: sổ lệnh quá 3 dòng (chạy python3 _ts/che_so.py)")
 print(f"Đã kiểm {len(pages)} trang, sitemap {n} URL: {len(loi)} LỖI, {len(canh)} cảnh báo")
 for x in loi[:80]: print("LỖI   ", x)
