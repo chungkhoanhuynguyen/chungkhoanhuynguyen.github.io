@@ -117,7 +117,7 @@ function live(m){
  $('mw-sec').innerHTML=svg(360,h4,g4).replace('viewBox="0 0 360','viewBox="-4 0 368');
 }
 function load(){HN.get('data/mw.bin',1).then(live).catch(function(){$('mw-lead').innerHTML='<p class="note">Đang cập nhật số liệu thị trường.</p>'})}
-var mwOn=false;HN.near('thitruong',function(){mwOn=true;load();HN.get('data/mwh.bin').then(hist).catch(function(){})},500);
+var mwOn=false;HN.near('thitruong',function(){mwOn=true;load();HN.get('data/mwh.bin?t='+Math.floor(Date.now()/6e5),1).then(hist).catch(function(){})},500);
 setInterval(function(){if(mwOn&&!document.hidden&&HN.inSession())load()},300000);
 // máy tính tích lũy
 var A=$('tlA'),M=$('tlM');if(A&&M){var tr=function(v){return v>=1000?nf(v/1000,v%1000?2:0)+' tỷ':nf(v)+' triệu'};
