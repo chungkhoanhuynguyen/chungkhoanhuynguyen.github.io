@@ -1,0 +1,8 @@
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Máy tính?"
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Điện thoại?"
+CẢNH BÁO cảnh 5: câu cụt thiếu chủ ngữ – "Không ai mở thùng ra."
+CẢNH BÁO cảnh 7: câu cụt thiếu chủ ngữ – "Đem về nhà mình."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Tiền bạc cũng thế."
+CẢNH BÁO video chỉ 220 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.

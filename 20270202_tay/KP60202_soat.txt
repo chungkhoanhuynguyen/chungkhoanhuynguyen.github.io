@@ -1,0 +1,50 @@
+== SOÁT TỰ ĐỘNG KP60202 (2026-12-23 03:20 UTC) – thời lượng 238s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 3: câu cụt thiếu chủ ngữ – "Mừng chưa?"
+CẢNH BÁO cảnh 3: câu cụt thiếu chủ ngữ – "Người thợ thì không mừng."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Thế là thợ bỏ."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Vừa dạy xong thì đi."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Bà không cảm ơn."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Bà giận."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Có thứ không."
+CẢNH BÁO cảnh 14: câu cụt thiếu chủ ngữ – "Tiền lương là vậy."
+CẢNH BÁO video chỉ 239 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 1 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:00:19 10.000 | Sáng hôm sau 10 nghìn người đứng chật trước cổng,
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+model t assembly line – Peter Elfelt (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Assembly_line_Ford_T,_1923.jpg
+model t assembly line – Peter Elfelt (Public domain) https://commons.wikimedia.org/wiki/File:Ford_assembly_line_in_Copenhagen_1923.jpg
+model t assembly line – Richard Smith (CC BY 2.0) https://commons.wikimedia.org/wiki/File:1928_Model_A_Ford.jpg
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+worker factory machine – State Government Photographer (CC0) https://commons.wikimedia.org/wiki/File:Tecalemit_Factory(GN15033).jpg
+worker factory machine – FOTO:Fortepan — ID 91808: Adományozó/Donor: UVATERV. archive (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Worker,_factory,_lathe_Fortepan_91808.jpg
+worker factory machine – FOTO:Fortepan — ID 26334: Adományozó/Donor: Angyalföldi Hely (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Men,_tool,_work,_factory,_tableau,_yard,_lathe,_worker_Fortepan_26334.jpg
+Ho Chi Minh City skyline – Jim 陳 (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_(night).jpg
+Ho Chi Minh City skyline – Pimnl (CC0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg
+family dinner table – Gausanchennai (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Dining_table_1.jpg
+family dinner table – Derek Voller (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Beautifully_laid_and_decorated_dining_table_at_Lanhydrock_-_geograph.org.uk_-_4967035.jpg
+family dinner table – Afifa Afrin (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Dinner_table_arrangement_with_food_of_a_middle_class_Bangladeshi_family_01.jpg
+family dinner table – Jason M. C., Han (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Special_foods_%26_cuisines_in_Chongqing_-_Family_Dinner_3rd.jpg
+signing contract pen paper – Blogtrepreneur (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg
+signing contract pen paper – Tony Webster from Portland, Oregon (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Document_File_Folders_(23665323559).jpg
+old ledger numbers archive – mooncow (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Documents_on_shelves_in_the_archive_store_(History_Centre)_at_the_Herbert.jpg
+old ledger numbers archive – Mannequin- from Basking Ridge, NJ, USA (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Old_book_-_Basking_Ridge_Historical_Society.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg
+balance scale old – Lilly_M (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_1.jpg
+Ho Chi Minh City skyline – Tri Nguyen (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_skyline.jpg
+== FILE
+KP60202.mp4 KP60202.srt KP60202_anh.txt KP60202_bia.png KP60202_canh.json KP60202_chuong.txt KP60202_khung1.png KP60202_qc.txt KP60202_soat.txt KP60202_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem KP60202_khung1.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+KHÔNG THẤY LỖI HÌNH.

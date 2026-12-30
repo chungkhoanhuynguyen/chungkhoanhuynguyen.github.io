@@ -1,0 +1,7 @@
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Chắc là có."
+CẢNH BÁO cảnh 5: câu cụt thiếu chủ ngữ – "Bốn mươi nghìn lá thư."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Có người mất cả đời."
+CẢNH BÁO video chỉ 226 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 1 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:01:27 11 | Ngày 11 tháng bảy, vị cũ trở về,

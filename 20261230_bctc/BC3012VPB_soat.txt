@@ -1,0 +1,56 @@
+== SOÁT TỰ ĐỘNG BC3012VPB (2026-12-30 07:09 UTC) – thời lượng 464s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 1: câu quá dài (41 từ) – tách đôi
+CẢNH BÁO cảnh 2: câu quá dài (88 từ) – tách đôi
+CẢNH BÁO cảnh 2: câu quá dài (83 từ) – tách đôi
+CẢNH BÁO cảnh 3: câu quá dài (87 từ) – tách đôi
+CẢNH BÁO cảnh 3: câu quá dài (87 từ) – tách đôi
+CẢNH BÁO cảnh 5: câu quá dài (46 từ) – tách đôi
+CẢNH BÁO cảnh 7: câu quá dài (40 từ) – tách đôi
+CẢNH BÁO cảnh 8: lặp từ liền nhau
+LỖI cảnh 10: câu cuối phải là câu hỏi mở thuần, không xin bình luận
+LỖI cảnh 10: số lẻ 2 chữ số sau dấu phẩy ('tám phẩy tám mươi hai' ra phụ đề '8,8 12%' – CH2411NX V0; 'bốn phẩy mười lăm' NONG1711A) – nói làm tròn 1 chữ số, số chính xác để trên thẻ
+LỖI mở bài video dài: câu đầu là câu đưa tin ("VPB, mã VPB, báo lợi nhuận sau thuế công ty mẹ quý…") – mở bằng câu hỏi/tình huống người thật trước
+LỖI tiêu đề 71 ký tự > 60 (desktop cắt)
+CẢNH BÁO bìa lặp lại tiêu đề (75% từ trùng) – cùng lời hứa, khác chữ
+
+CẢNH BÁO whisper: 8 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:00:12 2.020 | Cổ phiếu đóng cửa ngày 2.020 sáuâm chínâm 30 ở
+  00:00:16 18.200 | khoảng 18,2 nghìn đồng,
+  00:00:45 2.020 | dữ liệu tổng hợp ngày 2.020 sáuâm chínâm 30.
+  00:03:57 18.200 | Với giá khoảng 18,2 nghìn đồng,
+  00:04:38 24,5 | Đỉnh 52 tuần của VPB khoảng 24,5 nghìn đồng,
+  00:04:38 24.500 | Đỉnh 52 tuần của VPB khoảng 24,5 nghìn đồng,
+  00:07:21 15 | với giá khoảng 18 phẩy 15 nghìn đồng hôm nay,
+  00:07:21 15.000 | với giá khoảng 18 phẩy 15 nghìn đồng hôm nay,
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+bank building – Bidgee (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Old_Bank_building_on_Macquarie_St_(1).jpg
+financial chart – VlPetrovCommons (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Directional-change_dissection_procedure.png
+Hanoi skyline – NKSTTSSHNVN (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Hanoi_Skyline_-_NKS.jpg
+Hanoi skyline – Ongbac9999 (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Hanoi_Skyline_panorama.JPG
+risk management – This is a work of the U.S. Federal Government. (Public domain) https://commons.wikimedia.org/wiki/File:Risk-management-framework.jpg
+Hanoi skyline – Quangnlnhe182394 (CC0) https://commons.wikimedia.org/wiki/File:Hanoi_skyline_with_Ba_Vi_Mountain.jpg
+VPBank – Didierlefort (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:VPBank_Ai_(17).jpg
+Hanoi skyline – Ongbac9999 (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Hanoi_skyline_panorama_1..JPG
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_1.jpg
+balance scale – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg
+checklist notebook – USFWSAlaska (Public domain) https://commons.wikimedia.org/wiki/File:Ready_for_Brood_Observations_(8727002900).jpg
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_2.jpg
+VPBank – Phan Minh Tuấn (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:ATM_VPBank,_Li%E1%BB%85u_Giai,_H%C3%A0_N%E1%BB%99i_001.JPG
+VPBank – Phan Minh Tuấn (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:VPBank,_Royal_City,_H%C3%A0_N%E1%BB%99i_001.JPG
+VPBank – Amenoc (CC0) https://commons.wikimedia.org/wiki/File:Royal_City_-_CGV_Cinemas_-_VPBank.jpg
+Ho Chi Minh City Stock Exchange – Ngô Trung (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:S%E1%BB%9F_GDCK_TPHCM_(HOSE).JPG
+== FILE
+BC3012VPB.mp4 BC3012VPB.srt BC3012VPB_R1.mp4 BC3012VPB_S1.mp4 BC3012VPB_S2.mp4 BC3012VPB_S3.mp4 BC3012VPB_anh.txt BC3012VPB_bia.png BC3012VPB_canh.json BC3012VPB_chuong.txt BC3012VPB_khung1.png BC3012VPB_qc.txt BC3012VPB_shorts.json BC3012VPB_shorts.png BC3012VPB_soat.txt BC3012VPB_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 503
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 503
+== GEMINI gemini-3.7-flash vòng 1 lỗi: TimeoutError: The read operation timed out
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem BC3012VPB_khung1.png, BC3012VPB_shorts.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+00:04:00.000 – ô số hoặc thẻ trống
+00:04:20.000 – ô số hoặc thẻ trống

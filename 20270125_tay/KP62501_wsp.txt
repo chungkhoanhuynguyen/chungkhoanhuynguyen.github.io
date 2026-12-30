@@ -1,0 +1,115 @@
+0.0 Nếu thấy một từ hàng ngày nào cũng có khách
+2.0 Trẻ con kéo tay bố mẹ vào
+4.0 anh chỉ có nghĩ nó sắp sắp không?
+6.0 Ai cũng bảo tại mua hàng qua mạng
+8.0 cũng đúng
+9.0 Nhưng mở số ra
+10.0 có một dòng nằm im từ 12 năm trước
+12.0 năm 2005
+14.0 3 nhà đầu tư lớn mua lại trối cửa hàng
+16.0 với giá 6,6 tỷ do la
+18.0 Phần lớn là tiền vai
+20.0 và khoản vai ấy ghi lên vai chính công ty được mua
+23.0 từ đó mỗi năm cửa hàng phải trả 400 triệu tiền lại
+26.0 trước khi làm bất cứ điều gì khác
+28.0 Nói hơi lạ
+30.0 giống như có người vai tiền mua quán quán chị
+32.0 rồi bắt chính quán trả nợ
+34.0 Quán vẫn bán từng người tô phở khách vẫn từng
+38.0 Chỉ khác là mỗi tháng có thêm một khoản lại treo trên đầu
+41.0 tháng nào bán đắt thì chịu được
+43.0 tháng lấy thì sao?
+44.0 chia ra cho dễ thấy
+46.0 mỗi sáng chưa bán được con bút bè nào
+48.0 công ty đã nợ hơn 1 triệu do la tiền lại
+50.0 trời mưa cũng trả
+52.0 lấy tết cũng trả
+54.0 bán tốt thì tiền trại đi trả lại
+56.0 bán xấu thì phải vai thêm để trả lại
+58.0 từ những điều nhỏ bắt đầu lỗ ra
+60.0 từ hàng cũ đi đèn vàng kệ sọc xịp
+62.0 trang vua hàng trên mạng thì trả vào dối
+64.0 đối thủ bỏ tiền làm rau hàng nhanh
+66.0 hạ giá đồ chơi
+68.0 còn họ tiền đã đi trả lại mất rồi
+70.0 món nợ không giết ai ngày
+72.0 nó lấy đi khả năng sở mình
+74.0 tại ví dụ hai quán cùng lời 30 triệu mỗi tháng
+76.0 quán kia không nợ giữ được 30
+78.0 quán này trả lại 25 còn 5
+80.0 tháng sau cùng bất khách
+82.0 cùng hút 10 triệu
+84.0 quán kia buồn một chút
+86.0 quán này thì ấm 5 triệu
+88.0 và phải đi vai thêm
+90.0 có người sẽ hỏi mọi ba nhà đồ tư kia có lơi không
+92.0 họ mất hết 1,3 tỷ đô la vốn đã bỏ vào
+94.0 nhưng trong những năm ấy
+96.0 họ cũng thu từ chính công ty khoảng 470 triệu tiền phí
+98.0 và lại
+100.0 con người đứng quay, người xếp kẹ thì mất việc
+102.0 khi đọc một thiêng vụ cứ hỏi
+104.0 họng rồi chỉ ai đau nhất
+106.0 tháng 9 năm 2017
+108.0 công ty nột đơn phá sản
+110.0 ngay trước mùa bán đồ chơi lớn nhất năm
+112.0 là ở chỗ
+114.0 lúc ấy họ vẫn bán 15%
+116.0 đồ chơi của cả nước Mỹ
+118.0 cả ngành đồ chơi vẫn đang tăng
+120.0 họ không hết khách
+122.0 họ hết tiền
+124.0 cuối cùng đến từ 1 tiền đồn
+126.0 nghe nói công ty sắp vỡ nợ
+128.0 các hãng đồ chơi sợ
+130.0 đòi trả tiền trước 10 rau hào
+132.0 mà tiền thì không có
+134.0 kệ chống ngay trước ràng xinh
+136.0 người yếu vì nợ thì chỉ cần người khác
+138.0 lo một chút là đồ thật
+140.0 tìm chóng cơ, tiền lại ăn mất mấy phần lợi nhuận
+142.0 đợ tới hạ lúc nào
+144.0 từ năm sâu nhất trong 10 năm qua
+146.0 năm mấy con trà nổi lại không
+148.0 và vay để làm gì
+150.0 thưa ấy có nẻ ra tiền không
+152.0 vay để xây sửa khác hẳn vay để đồ chủ
+154.0 có một phép chia rất gọn bằng người làm nghề hay dù
+156.0 lấy lợi nhuận trước khi trả lại
+158.0 chia cho tiền lại
+160.0 được 10 thì thở nhẹ
+162.0 được 2 thì hôi hộp
+164.0 dưới 1 là phải vay để trả lại
+166.0 con số nào đủ thì mỗi ngành mỗi khác
+168.0 mỗi xo với chính các công ty cùng nghề
+170.0 cũng 1 món nợ mà đặt vào 2 nơi thì khác nhau
+172.0 bán đồ chơi thì cả năm sống
+174.0 nhờ vài tuần cuối năm
+176.0 thu lên số như sống
+178.0 bán điện, bán nước thì tháng nào cũng thu đều
+180.0 ra an ninh cũng vậy
+182.0 người ăn lương hoa hồng
+184.0 nên vay ít hơn người lương cứng
+186.0 dù cả năm kiếm bằng nhau
+188.0 nói cho công bằng nợ không phải thủ phạm duy nhất
+190.0 vua hàng qua mạng đổi cả thời quen
+192.0 trẻ con chơi máy tính bảng nhiều hơn
+194.0 quả hình cũng chấp
+196.0 tinh ti được mua lại bằng tiền vay mà sống khỏe
+198.0 nhưng khi nhiều chuyện khó tới cùng lúc
+200.0 người vắc nặng nhất nhã trước
+202.0 những ngày cuối
+204.0 nhiều người lớn dẫn con tới mua món cuối cùng
+206.0 vì hơi nhỏ họ từng đứng ở đúng lối đi ấy
+208.0 cửa hàng giảm giá hết
+210.0 chỉ còn vài con gỗ bông trên kệ
+212.0 gưa bé hỏi sao lại đóng cửa
+214.0 đông người thế này coma
+216.0 cơ hề khó trả lời thật và ai đọc đầy đủ
+218.0 có nguồn 5 phần mô tả
+220.0 báo cáo tài chính hơn 400 mã xem biễn phí
+222.0 trên trừng khoán Huyên Nguyện Trường Cò
+224.0 tân người hỏi chuyện đầu tư
+226.0 anh chị nhấn ra lô số 0365-188-286
+230.0 khoản ợ lớn nhất của nhà mình đang giúp anh chị làm ra tiền
+232.0 hay đang lấy mất khả năng sửa máy nhà

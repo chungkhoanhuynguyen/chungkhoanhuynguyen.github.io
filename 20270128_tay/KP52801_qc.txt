@@ -1,0 +1,8 @@
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Không phải kẻ trộm làm."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Vấn đề là thế này."
+CẢNH BÁO cảnh 6: câu cụt thiếu chủ ngữ – "Nhân viên chẳng xấu."
+CẢNH BÁO cảnh 11: câu cụt thiếu chủ ngữ – "Thư của khách thì không."
+CẢNH BÁO cảnh 12: câu cụt thiếu chủ ngữ – "Số thì đẹp."
+CẢNH BÁO video chỉ 226 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.

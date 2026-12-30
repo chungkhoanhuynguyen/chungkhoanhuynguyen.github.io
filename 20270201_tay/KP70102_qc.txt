@@ -1,0 +1,8 @@
+CẢNH BÁO cảnh 6: câu cụt thiếu chủ ngữ – "Liều thật."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Thử cộng một khách."
+CẢNH BÁO cảnh 10: câu cụt thiếu chủ ngữ – "Thấy vậy thì chậm lại."
+CẢNH BÁO cảnh 11: câu cụt thiếu chủ ngữ – "Bốn câu mang về."
+CẢNH BÁO cảnh 11: câu cụt thiếu chủ ngữ – "Câu đầu làm nên Barbie."
+CẢNH BÁO video chỉ 251 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.

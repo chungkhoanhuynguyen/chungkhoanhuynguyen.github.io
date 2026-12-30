@@ -1,0 +1,8 @@
+CẢNH BÁO cảnh 3: câu cụt thiếu chủ ngữ – "Gấp bảy mươi lăm lần."
+CẢNH BÁO cảnh 9: câu cụt thiếu chủ ngữ – "Câu thứ ba nhớ giùm."
+CẢNH BÁO cảnh 12: lặp từ liền nhau
+CẢNH BÁO cảnh 13: câu cụt thiếu chủ ngữ – "Vẫn phải tính."
+CẢNH BÁO video chỉ 242 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 1 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:00:33 75 | Bán ra 15 đô la. Gấp 75 lần.

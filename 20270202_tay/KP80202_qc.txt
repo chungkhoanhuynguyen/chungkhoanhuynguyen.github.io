@@ -1,0 +1,18 @@
+CẢNH BÁO cảnh 2: câu cụt thiếu chủ ngữ – "Đa số cười."
+CẢNH BÁO cảnh 3: câu cụt thiếu chủ ngữ – "Tới trưa thì kệ trống."
+CẢNH BÁO cảnh 3: câu cụt thiếu chủ ngữ – "Thì ra thiếu thật."
+CẢNH BÁO cảnh 3: lặp từ liền nhau
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Làm phép tính là thấy."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Năm trăm cuộn một ngày."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Hơn một ngày là sạch."
+CẢNH BÁO cảnh 7: câu cụt thiếu chủ ngữ – "Chỉ thấy cái kệ trống."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Bốn câu để tự hỏi."
+CẢNH BÁO cảnh 9: câu cụt thiếu chủ ngữ – "Trữ thì vẫn nên trữ."
+CẢNH BÁO cảnh 9: câu cụt thiếu chủ ngữ – "Nhưng trữ lúc yên."
+CẢNH BÁO cảnh 9: câu cụt thiếu chủ ngữ – "Quỹ dự phòng vài tháng."
+CẢNH BÁO cảnh 12: câu cụt thiếu chủ ngữ – "Đừng vội cười người ta."
+CẢNH BÁO cảnh 14: câu cụt thiếu chủ ngữ – "Ông mất lâu rồi."
+CẢNH BÁO cảnh 14: câu cụt thiếu chủ ngữ – "Không ai cười ông nữa."
+CẢNH BÁO video chỉ 248 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.

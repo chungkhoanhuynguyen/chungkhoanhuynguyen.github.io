@@ -1,0 +1,48 @@
+== SOÁT TỰ ĐỘNG KP93101 (2026-12-23 03:12 UTC) – thời lượng 235s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Nên không ai nhớ."
+CẢNH BÁO cảnh 4: lặp từ liền nhau
+CẢNH BÁO cảnh 5: lặp từ liền nhau
+CẢNH BÁO cảnh 7: câu cụt thiếu chủ ngữ – "Giờ so thử."
+CẢNH BÁO cảnh 7: câu cụt thiếu chủ ngữ – "Rẻ hơn gần một nửa."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Đáng lắm."
+CẢNH BÁO cảnh 11: câu cụt thiếu chủ ngữ – "Sáu tháng liền."
+CẢNH BÁO video chỉ 235 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+car dealership showroom – Ermell (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:BMW_i8_Heck_17RM0779.jpg
+car dealership showroom – Dietmar Rabich (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Berlin,_Flughafen_Tempelhof,_Berlin_E-Prix_2019,_Greentech_Festival,_BMW_i8_--_2019_--_4390.jpg
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+luxury car – mattbuck (category) (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:MotorExpo_2014_MMB_15_BMW_i8.jpg
+luxury car – Vauxford (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:2016_BMW_i8.jpg
+Ho Chi Minh City skyline – Jim 陳 (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_(night).jpg
+Ho Chi Minh City skyline – Pimnl (CC0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg
+old volvo car – Pedro Ribeiro Simões from Lisboa, Portugal (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Volvo_444_-Marreco-_(1947)_(49214483473).jpg
+old volvo car – jonsson from Göteborg, Sweden (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Volvo_Duett_(4696417023).jpg
+old volvo car – Andrzej Otrębski (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Goteborg_Volvo_Museum_28_PV445_Duett.jpg
+notebook pen desk – Shixart1985 (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Desk_with_notebook_pens_and_glasses.jpg
+notebook pen desk – www.Pixel.la Free Stock Photos (CC0) https://commons.wikimedia.org/wiki/File:Desk-laptop-notebook-pen_(23958719819).jpg
+notebook pen desk – Shixart1985 (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Writing_in_a_notebook_with_a_feather_pen_while_enjoying_coffee_at_a_desk_surrounded_by_flowers.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg
+balance scale old – Lilly_M (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+signing contract pen paper – Blogtrepreneur (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg
+signing contract pen paper – Tony Webster from Portland, Oregon (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Document_File_Folders_(23665323559).jpg
+traffic jam city evening – Yoichi Okamoto (Public domain) https://commons.wikimedia.org/wiki/File:CONNECTICUT_AVENUE,_NW,_LOOKING_SOUTH.jpg
+traffic jam city evening – Jim Pickerell (Public domain) https://commons.wikimedia.org/wiki/File:BUS_STRIKE_IN_WASHINGTON,_DISTRICT_OF_COLUMBIA,_DURING_MAY_1974,_RESULTED_IN_250,000_PEOPLE_HAVING_TO_FIND_ALTERNATE..._-_NARA_-_556709.jpg
+Ho Chi Minh City skyline – Tri Nguyen (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_skyline.jpg
+Ho Chi Minh City skyline – Xuanphuocle (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_2022_(3).jpg
+== FILE
+KP93101.mp4 KP93101.srt KP93101_anh.txt KP93101_bia.png KP93101_canh.json KP93101_chuong.txt KP93101_khung1.png KP93101_qc.txt KP93101_soat.txt KP93101_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem KP93101_khung1.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+00:00:20.000 – logo doanh nghiệp/ngân hàng thật

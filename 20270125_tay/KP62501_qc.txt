@@ -1,0 +1,11 @@
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Cũng đúng."
+CẢNH BÁO cảnh 3: câu cụt thiếu chủ ngữ – "Nghe hơi lạ."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Trời mưa cũng trả."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Lễ tết cũng trả."
+CẢNH BÁO cảnh 9: câu cụt thiếu chủ ngữ – "Mà tiền thì không có."
+CẢNH BÁO cảnh 10: câu cụt thiếu chủ ngữ – "Nợ tới hạn lúc nào."
+CẢNH BÁO cảnh 11: câu cụt thiếu chủ ngữ – "Được mười thì thở nhẹ."
+CẢNH BÁO cảnh 13: câu cụt thiếu chủ ngữ – "Quản lý cũng chậm."
+CẢNH BÁO video chỉ 236 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.

@@ -1,0 +1,6 @@
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Hợp lý quá mà."
+CẢNH BÁO video chỉ 227 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 2 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:00:07 1.933 | Năm 1933 cả nước Mỹ làm vậy.
+  00:00:44 1.933 | Năm 1933,

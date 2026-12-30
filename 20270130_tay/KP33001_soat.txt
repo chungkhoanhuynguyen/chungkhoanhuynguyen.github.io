@@ -1,0 +1,52 @@
+== SOÁT TỰ ĐỘNG KP33001 (2026-12-23 03:10 UTC) – thời lượng 227s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 2: câu cụt thiếu chủ ngữ – "Ông tên Momofuku Ando."
+CẢNH BÁO cảnh 2: câu cụt thiếu chủ ngữ – "Quỹ sập."
+CẢNH BÁO cảnh 3: câu cụt thiếu chủ ngữ – "Nghe thì dễ."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Ông đem mì chiên thử."
+CẢNH BÁO cảnh 4: lặp từ liền nhau
+CẢNH BÁO cảnh 5: câu cụt thiếu chủ ngữ – "Đắt gần sáu lần."
+CẢNH BÁO cảnh 6: câu cụt thiếu chủ ngữ – "Vậy mà bán chạy."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Chưa hết."
+CẢNH BÁO video chỉ 228 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+instant noodles bowl – Yumi Kimura from Yokohama, JAPAN (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Cup_Noodles.jpg
+instant noodles bowl – Kimhs5400(누리위키) (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Nongshimcupnoodle.jpg
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+wooden shed garden – Braveheart (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Garden_shed,_Raach_am_Hochgebirge.jpg
+wooden shed garden – Florent Pécassou (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Garden_chalet.JPG
+wooden shed garden – Garry Knight from London, England (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Garden_Sheds_(4854246300).jpg
+tempura frying oil – Kentin (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Frying_tempura_2014.jpg
+tempura frying oil – CNEcija12345 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Deep_fried_Tempura_dishesCNE_02.jpg
+tempura frying oil – CNEcija12345 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Deep_pan_fried_Tempura_dishesCNE_05.jpg
+Ho Chi Minh City skyline – Jim 陳 (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_(night).jpg
+tempura frying oil – Fred Cherrygarden (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Catfish_Tempura_in_Itakura.jpg
+Ho Chi Minh City skyline – Pimnl (CC0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg
+notebook pen desk – Shixart1985 (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Desk_with_notebook_pens_and_glasses.jpg
+notebook pen desk – www.Pixel.la Free Stock Photos (CC0) https://commons.wikimedia.org/wiki/File:Desk-laptop-notebook-pen_(23958719819).jpg
+notebook pen desk – Shixart1985 (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Writing_in_a_notebook_with_a_feather_pen_while_enjoying_coffee_at_a_desk_surrounded_by_flowers.jpg
+notebook pen desk – Shixart1985 (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Reading_materials_on_a_desk_with_glasses_a_pen_and_an_apple_nearby.jpg
+supermarket aisle shelves – Wilfredo Rodríguez (Wilfredor) (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Aisle_in_L_Intermarche_supermarket_in_Quebec_City.jpg
+supermarket aisle shelves – Wolfmann (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:SPAR_kolonial_mat_varehandel_hyller_(Supermarket_interior_GROCERY_store_aisle_shelves)_Frokostblandinger_gryn_m%C3%BCsli_Axa_frukt_energi_4-korn_bl%C3%A5b%C3%A6r_(cereals_muesli)_etc_Tj%C3%B8me_NORWAY_2023-08-31_IMG_1095.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg
+balance scale old – Lilly_M (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+instant noodles bowl – Quercus acuta (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Nissin_Cup_Noodle_(Seafood)_-_01.jpg
+instant noodles bowl – Quercus acuta (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Nissin_Cup_Noodle_(Cheese_curry)_-_01.jpg
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_1.jpg
+Ho Chi Minh City skyline – Tri Nguyen (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_skyline.jpg
+== FILE
+KP33001.mp4 KP33001.srt KP33001_anh.txt KP33001_bia.png KP33001_canh.json KP33001_chuong.txt KP33001_khung1.png KP33001_qc.txt KP33001_soat.txt KP33001_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem KP33001_khung1.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+KHÔNG THẤY LỖI HÌNH

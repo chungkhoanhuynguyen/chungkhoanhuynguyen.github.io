@@ -1,0 +1,7 @@
+CẢNH BÁO cảnh 5: lặp từ liền nhau
+CẢNH BÁO cảnh 6: câu cụt thiếu chủ ngữ – "Trứng nở."
+CẢNH BÁO cảnh 11: câu cụt thiếu chủ ngữ – "Không."
+CẢNH BÁO cảnh 12: lặp từ liền nhau
+CẢNH BÁO video chỉ 226 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.

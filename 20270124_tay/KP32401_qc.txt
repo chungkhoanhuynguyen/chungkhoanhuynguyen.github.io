@@ -1,0 +1,5 @@
+CẢNH BÁO cảnh 12: câu cụt thiếu chủ ngữ – "Một món góp thì nhẹ."
+CẢNH BÁO video chỉ 219 giây (kênh chính nên 8–12 phút)
+CẢNH BÁO 40 ký tự đầu (mobile) chưa có con số
+
+WHISPER: khớp mọi con số trên phụ đề.

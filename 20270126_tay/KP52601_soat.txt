@@ -1,0 +1,48 @@
+== SOÁT TỰ ĐỘNG KP52601 (2026-12-23 03:17 UTC) – thời lượng 218s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 2: câu cụt thiếu chủ ngữ – "Chuyện là thế này."
+CẢNH BÁO cảnh 13: câu cụt thiếu chủ ngữ – "Đời thật rối hơn nhiều."
+CẢNH BÁO video chỉ 218 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+vintage light bulb – Dmitry G (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Vintage_USSR_light_bulbs_with_E27_screw.JPG
+vintage light bulb – Hannes Grobe (CC BY 3.0) https://commons.wikimedia.org/wiki/File:Filament-bulbs_hg.jpg
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+old newspaper stack – Samuel Loxton (artist) (Public domain) https://commons.wikimedia.org/wiki/File:Western_Daily_Press_printing_press_1908.jpg
+old newspaper stack – không rõ (CC BY 4.0) https://commons.wikimedia.org/wiki/File:A_press_in_the_printing_house_Kaleva_1961_(JOKAKAL3B-9309).tif
+old newspaper stack – Miscellaneous Items in High Demand, PPOC, Library of Congres (Public domain) https://commons.wikimedia.org/wiki/File:Interior_view_of_newspaper_delivery_room_showing_man_taking_stack_of_newspapers_from_machine)_-_World-Telegram_photo_LCCN95506971.jpg
+old newspaper stack – Samuel Loxton (artist) (Public domain) https://commons.wikimedia.org/wiki/File:Western_Daily_Press_printing_press_1858.jpg
+worlds fair 1893 – Starks W. Lewis, Amateur, Brooklyn, N.Y. (Public domain) https://commons.wikimedia.org/wiki/File:World%27s_Columbian_Exposition_Administration_BuildingS03i2155l01.jpg
+worlds fair 1893 – Charles S. Graham (1852–1911). Printed by Winters Art Litho. (Public domain) https://commons.wikimedia.org/wiki/File:Electrical_building,_World%27s_Columbian_Exposition,_Chicago,_1892.jpg
+Ho Chi Minh City skyline – Jim 陳 (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_(night).jpg
+glass office tower – Guillaume Bolduc guibolduc (CC0) https://commons.wikimedia.org/wiki/File:Reflective_skyscraper_facade_(Unsplash).jpg
+glass office tower – Daniel Christensen (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Brickell_World_Plaza_glass_facade_construction_close_up.jpg
+glass office tower – Basile Morin (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Sunlight_on_the_curved_honeycomb_glass_fa%C3%A7ade_of_the_hotel_Andaz_mixed_with_interior_lighting_at_sunset_in_Singapore.jpg
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_1.jpg
+smartphone app – Sygmoral (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Smartphone_cracked_screen.jpg
+smartphone app – Land Rover MENA (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Smartphone_screen_with_Land_Rover_apps.jpg
+smartphone app – Océanos y dados (CC0) https://commons.wikimedia.org/wiki/File:Smartphone_Use.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg
+balance scale old – Lilly_M (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+desk lamp night – Sihyeon0621 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Incandescent_bulb_lamp_glowing_on_a_desk_at_night.jpg
+desk lamp night – elPadawan (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Sir_Henry%27s_Night_Stand_(4145348386).jpg
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_2.jpg
+Ho Chi Minh City skyline – Pimnl (CC0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg
+== FILE
+KP52601.mp4 KP52601.srt KP52601_anh.txt KP52601_bia.png KP52601_canh.json KP52601_chuong.txt KP52601_khung1.png KP52601_qc.txt KP52601_soat.txt KP52601_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem KP52601_khung1.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+00:00:20.000 – ô số hoặc thẻ trống
+00:01:20.000 – ô số hoặc thẻ trống
+00:02:00.000 – ô số hoặc thẻ trống
+00:02:20.000 – ô số hoặc thẻ trống

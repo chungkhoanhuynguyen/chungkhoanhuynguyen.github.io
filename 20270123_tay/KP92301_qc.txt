@@ -1,0 +1,7 @@
+CẢNH BÁO cảnh 6: câu cụt thiếu chủ ngữ – "Khán giả không khóc."
+CẢNH BÁO cảnh 6: câu cụt thiếu chủ ngữ – "Người góp tiền mới khóc."
+CẢNH BÁO cảnh 9: câu cụt thiếu chủ ngữ – "Chuyện ấy không xa đâu."
+CẢNH BÁO cảnh 10: câu cụt thiếu chủ ngữ – "Tiền không xấu."
+CẢNH BÁO video chỉ 221 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.

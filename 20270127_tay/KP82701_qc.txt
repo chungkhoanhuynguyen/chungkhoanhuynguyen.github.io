@@ -1,0 +1,6 @@
+CẢNH BÁO cảnh 3: câu cụt thiếu chủ ngữ – "Mười phút phải xong hết."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Ai cũng bảo điên."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Đem về quán ăn."
+CẢNH BÁO video chỉ 227 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.

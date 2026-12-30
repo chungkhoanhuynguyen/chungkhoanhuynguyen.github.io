@@ -1,0 +1,9 @@
+CẢNH BÁO cảnh 2: câu cụt thiếu chủ ngữ – "Nhóm gộp chung."
+CẢNH BÁO cảnh 2: câu cụt thiếu chủ ngữ – "Nhóm để riêng."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Nghĩ cũng dễ hiểu."
+CẢNH BÁO cảnh 7: câu cụt thiếu chủ ngữ – "Và không giấu nợ."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Tháng tới có gì lớn."
+CẢNH BÁO cảnh 9: câu cụt thiếu chủ ngữ – "Bốn câu để hỏi nhau."
+CẢNH BÁO video chỉ 239 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.

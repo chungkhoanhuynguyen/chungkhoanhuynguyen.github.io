@@ -1,0 +1,5 @@
+CẢNH BÁO cảnh 12: câu cụt thiếu chủ ngữ – "Mất một buổi tối."
+CẢNH BÁO video chỉ 237 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 1 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:01:55 1.769 | Chẳng liên quan gì tới mình cũng ký. Năm 1.769,

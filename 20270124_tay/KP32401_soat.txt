@@ -1,0 +1,39 @@
+== SOÁT TỰ ĐỘNG KP32401 (2026-12-23 02:48 UTC) – thời lượng 218s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 12: câu cụt thiếu chủ ngữ – "Một món góp thì nhẹ."
+CẢNH BÁO video chỉ 219 giây (kênh chính nên 8–12 phút)
+CẢNH BÁO 40 ký tự đầu (mobile) chưa có con số
+
+WHISPER: khớp mọi con số trên phụ đề.
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+antique sewing machine – Thomas Quine (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Antique_Singer_sewing_machine_(31063440508).jpg
+antique sewing machine – Annie Spratt anniespratt (CC0) https://commons.wikimedia.org/wiki/File:Antique_sewing_machine_(Unsplash).jpg
+Hanoi skyline – NKSTTSSHNVN (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Hanoi_Skyline_-_NKS.jpg
+vintage store window – Marine 69-71 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Pearce-Building-The_Old_Store-1894.jpg
+vintage store window – Jules Verne Times Two (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Two_women_with_dogs_peeking_into_a_vintage_clothes_shop,_Almirante_Reis_Avenue,_Lisbon,_Portugal_julesvernex2.jpg
+vintage store window – Infrogmation (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Cambronne_Street,_New_Orleans_-_Old_store_front_building,_May_2024.jpg
+Hanoi skyline – Ongbac9999 (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Hanoi_Skyline_panorama.JPG
+Hanoi skyline – Quangnlnhe182394 (CC0) https://commons.wikimedia.org/wiki/File:Hanoi_skyline_with_Ba_Vi_Mountain.jpg
+old sewing machine shop – Dennis van Zuijlekom from Ermelo, The Netherlands (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Singer_66K_Treadle_Sewing_Machine_(49632257211).png
+old sewing machine shop – muffinn from Worcester, UK (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Algarve_-_Silves_-_sewing_machines_display_(25708274852).jpg
+old sewing machine shop – U. A. Saarinen (CC BY 4.0) https://commons.wikimedia.org/wiki/File:A_sewing_machine_with_a_treadle_1953_(JOKAUAS2_2056-4).tif
+sewing thread spools – Krigore (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:A_needle_with_spools_of_thread.jpg
+sewing thread spools – www.photos-public-domain.com (CC0) https://commons.wikimedia.org/wiki/File:Needle_and_red_thread.jpg
+sewing thread spools – Didier Descouens (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Aiguille_os_246.1_Global.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg
+balance scale old – Lilly_M (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg
+Ho Chi Minh City Stock Exchange – Lengkeng91 at Vietnamese Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_tr%C6%B0%E1%BB%9Bc_S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_1.jpg
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+== FILE
+KP32401.mp4 KP32401.srt KP32401_anh.txt KP32401_bia.png KP32401_canh.json KP32401_chuong.txt KP32401_khung1.png KP32401_qc.txt KP32401_soat.txt KP32401_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem KP32401_khung1.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+00:00:20.000 – ảnh người thật/người nổi tiếng

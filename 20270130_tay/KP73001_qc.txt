@@ -1,0 +1,8 @@
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Bạn bè tưởng ông điên."
+CẢNH BÁO cảnh 7: câu cụt thiếu chủ ngữ – "Mẹo này già lắm rồi."
+CẢNH BÁO cảnh 9: lặp từ liền nhau
+CẢNH BÁO cảnh 14: câu cụt thiếu chủ ngữ – "Chắc chỉ để dễ ăn."
+CẢNH BÁO video chỉ 235 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 1 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:00:17 15 | học việc làm kẹo từ năm 15 tuổi.

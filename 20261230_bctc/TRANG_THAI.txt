@@ -1,0 +1,22 @@
+total 86912
+drwxr-xr-x 2 runner runner     4096 Dec 30 07:12 .
+drwxr-xr-x 3 runner runner     4096 Dec 30 07:12 ..
+-rw-r--r-- 1 runner runner 66360572 Dec 30 07:12 BC3012VPB.mp4
+-rw-r--r-- 1 runner runner    14654 Dec 30 07:12 BC3012VPB.srt
+-rw-r--r-- 1 runner runner  8666936 Dec 30 07:12 BC3012VPB_R1.mp4
+-rw-r--r-- 1 runner runner  2894704 Dec 30 07:12 BC3012VPB_S1.mp4
+-rw-r--r-- 1 runner runner  3926797 Dec 30 07:12 BC3012VPB_S2.mp4
+-rw-r--r-- 1 runner runner  4475786 Dec 30 07:12 BC3012VPB_S3.mp4
+-rw-r--r-- 1 runner runner     2307 Dec 30 07:12 BC3012VPB_anh.txt
+-rw-r--r-- 1 runner runner   695458 Dec 30 07:12 BC3012VPB_bia.png
+-rw-r--r-- 1 runner runner     1785 Dec 30 07:12 BC3012VPB_canh.json
+-rw-r--r-- 1 runner runner      358 Dec 30 07:12 BC3012VPB_chuong.txt
+-rw-r--r-- 1 runner runner  1302282 Dec 30 07:12 BC3012VPB_khung1.png
+-rw-r--r-- 1 runner runner     1821 Dec 30 07:12 BC3012VPB_qc.txt
+-rw-r--r-- 1 runner runner      324 Dec 30 07:12 BC3012VPB_shorts.json
+-rw-r--r-- 1 runner runner   594985 Dec 30 07:12 BC3012VPB_shorts.png
+-rw-r--r-- 1 runner runner     5159 Dec 30 07:12 BC3012VPB_soat.txt
+-rw-r--r-- 1 runner runner     8943 Dec 30 07:12 BC3012VPB_wsp.txt
+-rw-r--r-- 1 runner runner        0 Dec 30 07:12 TRANG_THAI.txt
+-rw-r--r-- 1 runner runner     2947 Dec 30 07:12 meta.json
+run: https://github.com/chungkhoanhuynguyen/chungkhoanhuynguyen.github.io/actions/runs/52696206506

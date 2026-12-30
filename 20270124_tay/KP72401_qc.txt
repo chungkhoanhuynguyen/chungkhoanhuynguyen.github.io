@@ -1,0 +1,10 @@
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Màu đen."
+CẢNH BÁO cảnh 5: câu cụt thiếu chủ ngữ – "Ba dấu hiệu."
+CẢNH BÁO cảnh 5: câu cụt thiếu chủ ngữ – "Trước đó không ai ngờ."
+CẢNH BÁO cảnh 6: lặp từ liền nhau
+CẢNH BÁO cảnh 7: câu cụt thiếu chủ ngữ – "Thử tính."
+CẢNH BÁO video chỉ 222 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 2 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:00:10 1.001 | Ngày thứ 1.001 là trước lễ Tạ ơn một hôm.
+  00:03:04 1.001 | Và sống mà lúc nào cũng sợ ngày thứ 1.001 thì cũng

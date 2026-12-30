@@ -1,0 +1,12 @@
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Bốn mươi?"
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Năm mươi?"
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Mở hãng taxi, rồi bỏ."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Làm máy hút bụi, thua."
+CẢNH BÁO cảnh 5: câu cụt thiếu chủ ngữ – "Nhìn lại thì dễ thấy."
+CẢNH BÁO cảnh 6: câu cụt thiếu chủ ngữ – "Ông không mắng."
+CẢNH BÁO cảnh 9: câu cụt thiếu chủ ngữ – "Tới lúc nào thì dừng."
+CẢNH BÁO video chỉ 226 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 2 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:00:03 50 | anh chị đoán nó bao nhiêu tuổi? 40? 50?
+  00:01:23 1.000.000 | cái tay gắp bán được hơn 1 triệu chiếc.

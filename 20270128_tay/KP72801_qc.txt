@@ -1,0 +1,9 @@
+CẢNH BÁO cảnh 1: lặp từ liền nhau
+CẢNH BÁO cảnh 2: câu cụt thiếu chủ ngữ – "Ông tên Abraham Wald."
+CẢNH BÁO cảnh 4: câu cụt thiếu chủ ngữ – "Khoan đã."
+CẢNH BÁO cảnh 6: câu cụt thiếu chủ ngữ – "Bảng xếp hạng cũng vậy."
+CẢNH BÁO cảnh 7: câu cụt thiếu chủ ngữ – "Có thật."
+CẢNH BÁO cảnh 11: câu cụt thiếu chủ ngữ – "Cuối năm cộng lại."
+CẢNH BÁO video chỉ 227 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.

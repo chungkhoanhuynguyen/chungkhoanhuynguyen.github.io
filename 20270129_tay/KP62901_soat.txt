@@ -1,0 +1,48 @@
+== SOÁT TỰ ĐỘNG KP62901 (2026-12-23 03:03 UTC) – thời lượng 227s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Hợp lý quá mà."
+CẢNH BÁO video chỉ 227 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 2 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:00:07 1.933 | Năm 1933 cả nước Mỹ làm vậy.
+  00:00:44 1.933 | Năm 1933,
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+breakfast cereal bowl – SomeBodyAnyBody05 (CC0) https://commons.wikimedia.org/wiki/File:Fiber_One_in_a_bowl_with_milk_and_a_spoon.jpg
+breakfast cereal bowl – Evan-Amos (CC0) https://commons.wikimedia.org/wiki/File:Froot-Loops-Cereal-Bowl.jpg
+breakfast cereal bowl – David Adam Kess (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:(a_glass_of_orange_juice_with_a_banana,_a_round_waffle,_a_bowl_of_chocolate_breakfast_cereal_with_milk).jpg
+Ho Chi Minh City skyline – Diego Delso (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG
+breakfast cereal bowl – Yvens Banatte yvensb (CC0) https://commons.wikimedia.org/wiki/File:Bowl_of_Cereal_(Unsplash).jpg
+old grocery shelf – Magicpiano (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:MoultonboroughNH_OldCountryStore.jpg
+old grocery shelf – Infrogmation (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Southern_Rhoades_General_Store,_New_Orleans,_22_May_2026_-_04.jpg
+old grocery shelf – Lowe, Jet, creator (Public domain) https://commons.wikimedia.org/wiki/File:Interior,_east_wing_-_Lower_Hamilton%27s_General_Store,_General_Store,_625%27_Northwest_of_Old_Faithful_Inn_and_2000%27_North_of_Grand_Loop_Road,_West_Thumb,_Teton_County,_WY_HABS_WYO,20-OFAIT,1A-12.tif
+vintage radio – Alex P. Kok (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Vacuum_tube_radio_receiver_Philips_208U-05_IMG_7719.jpg
+vintage radio – باسم (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Old_Radio_Leb.jpg
+vintage radio – Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Old_radio,_Winschoten_(2019).jpg
+Ho Chi Minh City skyline – Jim 陳 (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_(night).jpg
+vintage radio – Massimilianogalardi (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Ogonyok_radio_receiver.jpg
+Ho Chi Minh City skyline – Pimnl (CC0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg
+vintage radio – Alex P. Kok (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Vacuum_tube_radio_receiver_Philips_680A_IMG_7964.jpg
+empty shop street – Christine Johnstone (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Empty_shops,_Thorpe_Street,_Middleton_(geograph_2883240).jpg
+empty shop street – Michael Garlick (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Haverfordwest,_High_Street,_A_row_of_empty_shops_-_geograph.org.uk_-_6882639.jpg
+empty shop street – Eirian Evans (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Another_empty_shop_appears_on_Well_Street_-_geograph.org.uk_-_6979087.jpg
+calculator paper – 軍事用懐中電灯 (CC BY 4.0) https://commons.wikimedia.org/wiki/File:CASIO_ELECTRONIC_CALCULATOR_MG-770.jpg
+calculator paper – Joost J. Bakker  IJmuiden (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Prinztronic_SR99M_pocket_calculator_made_in_Japan_(51878786866).jpg
+calculator paper – Mister rf (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:TI_SR-10_Calculator.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg
+balance scale old – Lilly_M (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+Ho Chi Minh City skyline – Tri Nguyen (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_skyline.jpg
+Ho Chi Minh City skyline – Xuanphuocle (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_2022_(3).jpg
+== FILE
+KP62901.mp4 KP62901.srt KP62901_anh.txt KP62901_bia.png KP62901_canh.json KP62901_chuong.txt KP62901_khung1.png KP62901_qc.txt KP62901_soat.txt KP62901_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem KP62901_khung1.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+00:01:20.000 – ô số hoặc thẻ trống

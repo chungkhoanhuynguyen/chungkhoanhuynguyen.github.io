@@ -1,0 +1,47 @@
+== SOÁT TỰ ĐỘNG KP42601 (2026-12-23 03:12 UTC) – thời lượng 228s
+== QC (dòng LỖI = không được đăng)
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Chắc là muối."
+CẢNH BÁO cảnh 5: câu cụt thiếu chủ ngữ – "Venice nắm lấy đầu tiên."
+CẢNH BÁO cảnh 11: câu cụt thiếu chủ ngữ – "Bán đều thì đúng."
+CẢNH BÁO video chỉ 228 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.
+== ÂM LƯỢNG
+    I:         -11.2 LUFS
+== PHỤ ĐỀ ĐÁNG NGỜ
+== ẢNH DÙNG
+Ảnh minh hoạ (Wikimedia Commons):
+salt pans – Dey.sandip (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Salt_Pans_of_Marakkanam.jpg
+salt pans – Dey.sandip (CC BY 3.0) https://commons.wikimedia.org/wiki/File:Marakkanam_Salt_Pans.JPG
+Hanoi skyline – NKSTTSSHNVN (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Hanoi_Skyline_-_NKS.jpg
+salted fish – Wilfredo Rodríguez (Wilfredor) (CC0) https://commons.wikimedia.org/wiki/File:Salted_Fish_for_sale.jpg
+salted fish – PJeganathan (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Dried_fish_for_sales_in_Poompuhar_JEG6153.jpg
+salted fish – PJeganathan (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Dried_fish_for_sale_in_Poompuhar_JEG6150.jpg
+venice canal – This Photo was taken by Wolfgang Moroder.  
+
+Feel free to us (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Canal_Grande_Chiesa_della_Salute_e_Dogana_dal_ponte_dell_Accademia.jpg
+venice canal – Didier Descouens (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:(Venice)_Francesco_Albotto_-_Canal_Grande_con_San_Simeon_Piccolo_e_la_chiesa_degli_Scalzi_verso_Santa_Lucia_-_Pinacoteca_Querini_Stampalia.jpg
+venice canal – Didier Descouens (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:San_Geremia_(Venice)_view_from_Grand_canal.jpg
+Hanoi skyline – Ongbac9999 (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Hanoi_Skyline_panorama.JPG
+old map france – Johann Homann (Public domain) https://commons.wikimedia.org/wiki/File:1730_Homann_Map_of_Scandinavia,_Norway,_Sweden,_Denmark,_Finland_and_the_Baltics_-_Geographicus_-_Scandinavia-homann-1730.jpg
+old map france – Solomon Boulton / Jean Baptiste Bourguignon d'Anville (Public domain) https://commons.wikimedia.org/wiki/File:1794_Boulton_and_Anville_Wall_Map_of_Africa_(most_important_18th_cntry_map_of_Africa)_-_Geographicus_-_Africa2-boulton-1794.jpg
+refrigerator vintage – Irving Rusinow (Public domain) https://commons.wikimedia.org/wiki/File:Harmony_Community,_Putnam_County,_Georgia._This_housewife_is_enthusiastic_about_REA,_and_with_good_._._._-_NARA_-_521433.jpg
+refrigerator vintage – minato kaidou (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:%E5%86%B7%E8%94%B5%E5%BA%AB_(2512366079).jpg
+refrigerator vintage – Carol M. Highsmith (Public domain) https://commons.wikimedia.org/wiki/File:Interior_kitchen_of_a_small_home_in_Old_Havana,_Cuba_LCCN2010638982.tif
+roman coins – Gabinet Numizmatyczny D. Marciniak (CC BY 3.0) https://commons.wikimedia.org/wiki/File:02021_Hoard_of_Roman_silver_coins_from_Cichob%C3%B3rz.jpg
+roman coins – Hedda Gabler (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Roman_coins_and_Eastern_Roman_coins.jpg
+roman coins – Ad Meskens (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Roman_coins_Augst_museum.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg
+balance scale old – Lilly_M (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg
+balance scale old – Nikodem Nijaki (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+Hanoi skyline – Quangnlnhe182394 (CC0) https://commons.wikimedia.org/wiki/File:Hanoi_skyline_with_Ba_Vi_Mountain.jpg
+Hanoi skyline – Ongbac9999 (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Hanoi_skyline_panorama_1..JPG
+== FILE
+KP42601.mp4 KP42601.srt KP42601_anh.txt KP42601_bia.png KP42601_canh.json KP42601_chuong.txt KP42601_khung1.png KP42601_qc.txt KP42601_soat.txt KP42601_wsp.txt 
+== GEMINI gemini-flash-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.8-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-3.7-flash vòng 1 lỗi: HTTP 429
+== GEMINI gemini-pro-latest vòng 1 lỗi: HTTP 429
+== GEMINI gemini-2.5-flash vòng 1 lỗi: HTTP 404
+== GEMINI (gemini-flash-lite-latest) xem KP42601_khung1.png – soát sơ bộ, QL1 vẫn duyệt bằng mắt:
+00:01:00.000 – cờ hoặc địa danh nước ngoài lạc đề

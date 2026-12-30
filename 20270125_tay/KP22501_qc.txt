@@ -1,0 +1,7 @@
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Thiếu chăm chỉ?"
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Thiếu tài?"
+CẢNH BÁO cảnh 5: câu cụt thiếu chủ ngữ – "Chuyện ấy không xa đâu."
+CẢNH BÁO cảnh 7: câu cụt thiếu chủ ngữ – "Ông cứ làm."
+CẢNH BÁO video chỉ 218 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.

@@ -1,0 +1,10 @@
+CẢNH BÁO cảnh 1: câu cụt thiếu chủ ngữ – "Nên không ai nhớ."
+CẢNH BÁO cảnh 4: lặp từ liền nhau
+CẢNH BÁO cảnh 5: lặp từ liền nhau
+CẢNH BÁO cảnh 7: câu cụt thiếu chủ ngữ – "Giờ so thử."
+CẢNH BÁO cảnh 7: câu cụt thiếu chủ ngữ – "Rẻ hơn gần một nửa."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Đáng lắm."
+CẢNH BÁO cảnh 11: câu cụt thiếu chủ ngữ – "Sáu tháng liền."
+CẢNH BÁO video chỉ 235 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.

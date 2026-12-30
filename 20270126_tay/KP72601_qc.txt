@@ -1,0 +1,9 @@
+CẢNH BÁO cảnh 7: câu cụt thiếu chủ ngữ – "Tờ tiền nhìn gọn hẳn."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Đổi trứng lấy gạo."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Trả công bằng thức ăn."
+CẢNH BÁO cảnh 8: câu cụt thiếu chủ ngữ – "Hàng triệu người rời đi."
+CẢNH BÁO cảnh 10: câu cụt thiếu chủ ngữ – "Không ai lấy trộm cả."
+CẢNH BÁO cảnh 10: lặp từ liền nhau
+CẢNH BÁO video chỉ 222 giây (kênh chính nên 8–12 phút)
+
+WHISPER: khớp mọi con số trên phụ đề.

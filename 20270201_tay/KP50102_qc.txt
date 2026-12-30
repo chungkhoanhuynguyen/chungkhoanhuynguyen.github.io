@@ -1,0 +1,9 @@
+CẢNH BÁO cảnh 2: câu cụt thiếu chủ ngữ – "Không ai lời ai lỗ."
+CẢNH BÁO cảnh 5: câu cụt thiếu chủ ngữ – "Chủ hụi phải bù."
+CẢNH BÁO cảnh 6: câu cụt thiếu chủ ngữ – "Nhìn dấu hiệu này."
+CẢNH BÁO cảnh 7: câu cụt thiếu chủ ngữ – "Chơi hụi không phạm luật."
+CẢNH BÁO cảnh 10: câu cụt thiếu chủ ngữ – "Có giấy có sổ không."
+CẢNH BÁO video chỉ 247 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 1 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:00:52 45 | rồi nhận về 45.

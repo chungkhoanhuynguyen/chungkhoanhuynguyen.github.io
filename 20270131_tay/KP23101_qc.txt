@@ -1,0 +1,13 @@
+CẢNH BÁO cảnh 2: câu cụt thiếu chủ ngữ – "Hết."
+CẢNH BÁO cảnh 3: câu cụt thiếu chủ ngữ – "Năm triệu cất đi."
+CẢNH BÁO cảnh 3: câu cụt thiếu chủ ngữ – "Một năm sáu mươi triệu."
+CẢNH BÁO cảnh 5: câu cụt thiếu chủ ngữ – "Điện thoại thì cần."
+CẢNH BÁO cảnh 6: câu cụt thiếu chủ ngữ – "Đúng vậy."
+CẢNH BÁO video chỉ 240 giây (kênh chính nên 8–12 phút)
+
+CẢNH BÁO whisper: 5 số trên phụ đề không nghe ra – nghe lại từng đoạn:
+  00:00:18 2.005 | in năm 2005.
+  00:00:31 12.500.000 | 12,5 triệu cho nhà cửa, ăn uống, điện nước, đi lại.
+  00:00:35 7.500.000 | 7,5 triệu để ăn ngoài, đi chơi,
+  00:00:40 60.000.000 | 5 triệu cất đi. Một năm 60 triệu. 10 năm,
+  00:01:30 70 | Lương thấp thì chia 70, 20,
