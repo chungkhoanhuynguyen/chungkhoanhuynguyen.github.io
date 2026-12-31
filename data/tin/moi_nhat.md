@@ -1,8 +1,5 @@
 # Tin nóng 2026-12-31 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
-- **[7] Giá vàng thế giới lao dốc sau tin Mỹ tập kích Cuba** – VnExpress Kinh doanh · Mon, 28 Dec 2026
-  Giá vàng giao ngay giảm hơn 40 USD mỗi ounce trong phiên giao dịch ngày 28/12 tại Mỹ, sau thông báo tập kích Cuba của ông Trump.
-  https://vnexpress.net/gia-vang-the-gioi-lao-doc-sau-tin-my-tap-kich-cuba-5161237.html
 - **[7] Fed hướng đến kịch bản tiếp tục tăng lãi suất** – Thanh Niên Thế giới · Thu, 31 Dec 26 0
   Biên bản cuộc họp công bố ngày 30.12 cho thấy các quan chức Cục Dự trữ liên bang Mỹ (Fed) lo ngại lạm phát dai dẳng và nhận định cần tiếp tục tăng lãi suất.
   https://thanhnien.vn/fed-huong-den-kich-ban-tiep-tuc-tang-lai-suat-185261231092839565.htm
@@ -15,6 +12,9 @@
 - **[5] Tin tức thế giới 30-12: Mỹ dỡ lệnh cấm bay qua không phận Cuba; Các cường quốc kêu gọi Mỹ không tấn công Cuba lần nữa** – Tuổi Trẻ Thế giới · 12/30/2026 6:21:
   Các lãnh đạo tập đoàn công nghệ lớn ra điều trần trước Quốc hội Mỹ về AI; Nhiều tiếng nổ vang lên tại Kiev.
   https://tuoitre.vn/tin-tuc-the-gioi-30-12-my-do-lenh-cam-bay-qua-khong-phan-cuba-cac-cuong-quoc-keu-goi-my-khong-tan-cong-cuba-lan-nua-100261230052356982.htm
+- **[5] Từ ngày mai thuế VAT trở lại 10%: Lúa gạo, rau thịt có tăng giá?** – Tuổi Trẻ Kinh doanh · 12/31/2026 5:04:
+  Trước thắc mắc giá cả hàng hóa sẽ tăng khi chính sách giảm thuế VAT trở lại 10% từ 1-1-2027, luật sư lý giải một số mặt hàng có thay đổi nhưng nhiều hàng hóa, dịch vụ vẫn giữ nguyên chính sách thuế ưu đãi.
+  https://tuoitre.vn/tu-ngay-mai-thue-vat-tro-lai-10-lua-gao-rau-thit-co-tang-gia-100261231163313255.htm
 - **[5] Ông Trump cấm nhập khẩu xe hơi Trung Quốc đến năm 2042, Bắc Kinh phản ứng** – Thanh Niên Thế giới · Thu, 31 Dec 26 1
   Mỹ vừa thực hiện một trong những động thái quan trọng nhất trong lĩnh vực ô tô suốt nhiều thập niên qua, khi cấm ô tô Trung Quốc ít nhất đến năm 2042, khiến Bắc Kinh phản ứng gay gắt.
   https://thanhnien.vn/ong-trump-cam-nhap-khau-xe-hoi-trung-quoc-den-nam-2042-bac-kinh-phan-ung-185261231153309397.htm
@@ -30,6 +30,9 @@
 - **[4] Ông Trump đã ra lệnh tấn công vào 9 nước trong nửa đầu nhiệm kỳ hai** – VnExpress Thế giới · Tue, 29 Dec 2026
   Từ khi nhậm chức tháng 1/2025, Tổng thống Trump đã phát động chiến dịch tấn công ở ít nhất 9 quốc gia, từ Nam Mỹ cho đến Trung Đông, châu Phi.
   https://vnexpress.net/ong-trump-da-ra-lenh-tan-cong-vao-9-nuoc-trong-nua-dau-nhiem-ky-hai-5161222.html
+- **[4] Ông Trump ký luật cấm ôtô Trung Quốc** – VnExpress Kinh doanh · Thu, 31 Dec 2026
+  Ngày 30/12, một quan chức Nhà Trắng cho biết Tổng thống Mỹ Donald Trump đã ký luật cấm xe hơi Trung Quốc đến ít nhất là năm 2042.
+  https://vnexpress.net/ong-trump-ky-luat-cam-oto-trung-quoc-5162348.html
 - **[4] Các thị trường tăng mua, xuất khẩu rau quả lần đầu vượt 10 tỷ USD** – VnExpress Kinh doanh · Wed, 30 Dec 2026
   Xuất khẩu rau quả Việt Nam lần đầu vượt 10 tỷ USD, cả 10 thị trường lớn nhất tăng mua mạnh, nổi bật Trung Quốc, Mỹ, Hà Lan, Đức.
   https://vnexpress.net/cac-thi-truong-tang-mua-xuat-khau-rau-qua-lan-dau-vuot-10-ty-usd-5161472.html
@@ -57,9 +60,6 @@
 - **[4] Trung Quốc chỉ trích Đài Loan vì dự luật chip Mỹ** – Tuổi Trẻ Thế giới · 12/30/2026 3:09:
   Bắc Kinh cho rằng việc Đài Loan tuyên bố chấp hành các quy định hạn chế trong dự luật chip sắp có hiệu lực của Mỹ là động thái đi ngược lại lợi ích chính các doanh nghiệp trên đảo.
   https://tuoitre.vn/trung-quoc-chi-trich-dai-loan-vi-du-luat-chip-my-100261230144119574.htm
-- **[4] Iran: Mỹ dùng đề xuất đàm phán để dọn đường cho cuộc tấn công mới** – Tuổi Trẻ Thế giới · 12/29/2026 8:46:
-  Iran cho rằng việc đề xuất đàm phán trực tiếp của Mỹ bị rò rỉ trên truyền thông là động thái tuyên truyền nhằm tạo cớ cho một cuộc tấn công quân sự mới nhằm vào nước này.
-  https://tuoitre.vn/iran-my-dung-de-xuat-dam-phan-de-don-duong-cho-cuoc-tan-cong-moi-100261229202908903.htm
 - **[4] Giá vàng hôm nay 31-12: Vàng thế giới chạm đáy 5 tuần, SJC giảm sâu** – Tuổi Trẻ Kinh doanh · 12/31/2026 7:28:
   Giá vàng thế giới tiếp tục giảm sau khi Fed phát tín hiệu có thể tăng thêm lãi suất trong năm 2027. Trong nước, giá vàng miếng SJC thấp hơn 1,2 triệu đồng/lượng so với sáng qua.
   https://tuoitre.vn/gia-vang-hom-nay-31-12-vang-the-gioi-cham-day-5-tuan-sjc-giam-sau-100261231072316338.htm
