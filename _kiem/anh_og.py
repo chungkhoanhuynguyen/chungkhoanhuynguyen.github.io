@@ -18,6 +18,7 @@ V.update({
  "ban-tin-sang": ("Bản tin sáng", "5 dòng số trước giờ mở cửa", "VN-Index · Vàng · USD · Lịch 7 ngày"),
  "gia-vang-sjc-hom-nay": ("Giá vàng SJC", "Mua vào, bán ra và chênh lệch với thế giới", "Cập nhật nhiều lần mỗi ngày"),
  "lai-suat-tiet-kiem-ngan-hang": ("Lãi suất tiết kiệm", "So sánh các ngân hàng, kỳ 6 và 12 tháng", "Nhập số tiền, ra tiền lãi"),
+ "lai-suat-va-chung-khoan": ("Lãi suất 2027", "Nhóm cổ phiếu nào nhẹ, nhóm nào nặng?", "Vì sao · Con số cần theo dõi · Ba kịch bản"),
  "so-sanh-100-trieu": ("100 triệu", "Gửi tiết kiệm, mua vàng hay VN-Index?", "Số thật từ năm 2017"),
  "may-tinh-vay-mua-nha": ("Vay mua nhà", "Mỗi tháng phải trả bao nhiêu?", "Tính cả lúc hết lãi ưu đãi"),
  "phep-thu-no": ("Phép thử nợ", "3 câu để biết nhà mình nợ có nặng không", "Làm trong 1 phút"),
