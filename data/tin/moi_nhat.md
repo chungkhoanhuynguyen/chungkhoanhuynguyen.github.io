@@ -57,6 +57,9 @@
 - **[4] Trung Quốc chỉ trích Đài Loan vì dự luật chip Mỹ** – Tuổi Trẻ Thế giới · 12/30/2026 3:09:
   Bắc Kinh cho rằng việc Đài Loan tuyên bố chấp hành các quy định hạn chế trong dự luật chip sắp có hiệu lực của Mỹ là động thái đi ngược lại lợi ích chính các doanh nghiệp trên đảo.
   https://tuoitre.vn/trung-quoc-chi-trich-dai-loan-vi-du-luat-chip-my-100261230144119574.htm
+- **[4] Thuế VAT trở lại 10%, người dùng tính toán lại túi tiền** – Tuổi Trẻ Kinh doanh · 12/31/2026 11:19
+  Thuế giá trị gia tăng chính thức được điều chỉnh trở lại về mức 10% với nhiều hàng hóa, dịch vụ từ ngày 1-1-2027 thay mức 8%. Các nhà bán lẻ, đơn vị kinh doanh đẩy mạnh triển khai chương trình kích cầu tiêu dùng để giữ ổ
+  https://tuoitre.vn/thue-vat-tro-lai-10-nguoi-dung-tinh-toan-lai-tui-tien-100261231175658713.htm
 - **[4] Giá vàng hôm nay 31-12: Vàng thế giới chạm đáy 5 tuần, SJC giảm sâu** – Tuổi Trẻ Kinh doanh · 12/31/2026 7:28:
   Giá vàng thế giới tiếp tục giảm sau khi Fed phát tín hiệu có thể tăng thêm lãi suất trong năm 2027. Trong nước, giá vàng miếng SJC thấp hơn 1,2 triệu đồng/lượng so với sáng qua.
   https://tuoitre.vn/gia-vang-hom-nay-31-12-vang-the-gioi-cham-day-5-tuan-sjc-giam-sau-100261231072316338.htm
@@ -72,6 +75,3 @@
 - **[4] AI củng cố vị thế thống trị của doanh nghiệp Mỹ** – Thanh Niên Thế giới · Thu, 31 Dec 26 0
   Sự bùng nổ của ngành trí tuệ nhân tạo (AI) đã củng cố vị thế thống trị của Mỹ trong hàng ngũ 100 công ty niêm yết có giá trị nhất thế giới năm 2026, với 64 trong số này hiện đặt trụ sở tại Mỹ.
   https://thanhnien.vn/ai-cung-co-vi-the-thong-tri-cua-doanh-nghiep-my-185261230204220575.htm
-- **[4] Iran cảnh báo Hàn Quốc về kế hoạch triển khai quân gần eo biển Hormuz** – Thanh Niên Thế giới · Wed, 30 Dec 26 1
-  Chosun Biz ngày 30.12 đưa tin Iran lên tiếng phản đối kế hoạch mở rộng phạm vi hoạt động của Đơn vị hải quân Cheonghae của Hàn Quốc đến vùng biển gần eo biển Hormuz, đồng thời cảnh báo Seoul về những hệ quả liên quan.
-  https://thanhnien.vn/iran-canh-bao-han-quoc-ve-ke-hoach-trien-khai-quan-gan-eo-bien-hormuz-185261230115731715.htm
