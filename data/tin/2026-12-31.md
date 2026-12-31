@@ -9,15 +9,15 @@
 - **[5] Hy hữu: Bão cuốn căn nhà nổi 2 tầng đến tận đường băng sân bay quốc tế Mỹ, cách xa 1,3km** – Tuổi Trẻ Thế giới · 12/30/2026 3:36:
   Gió bão giật đứt dây neo, cuốn căn nhà nổi hai tầng cùng cầu tàu và một chiếc thuyền trôi dạt hơn 1km, trước khi mắc kẹt trên bãi đá sát đường băng một sân bay quốc tế ở Mỹ.
   https://tuoitre.vn/hy-huu-bao-cuon-can-nha-noi-2-tang-den-tan-duong-bang-san-bay-quoc-te-my-cach-xa-13km-10026123015194532.htm
-- **[5] Tin tức thế giới 30-12: Mỹ dỡ lệnh cấm bay qua không phận Cuba; Các cường quốc kêu gọi Mỹ không tấn công Cuba lần nữa** – Tuổi Trẻ Thế giới · 12/30/2026 6:21:
-  Các lãnh đạo tập đoàn công nghệ lớn ra điều trần trước Quốc hội Mỹ về AI; Nhiều tiếng nổ vang lên tại Kiev.
-  https://tuoitre.vn/tin-tuc-the-gioi-30-12-my-do-lenh-cam-bay-qua-khong-phan-cuba-cac-cuong-quoc-keu-goi-my-khong-tan-cong-cuba-lan-nua-100261230052356982.htm
 - **[5] Từ ngày mai thuế VAT trở lại 10%: Lúa gạo, rau thịt có tăng giá?** – Tuổi Trẻ Kinh doanh · 12/31/2026 5:04:
   Trước thắc mắc giá cả hàng hóa sẽ tăng khi chính sách giảm thuế VAT trở lại 10% từ 1-1-2027, luật sư lý giải một số mặt hàng có thay đổi nhưng nhiều hàng hóa, dịch vụ vẫn giữ nguyên chính sách thuế ưu đãi.
   https://tuoitre.vn/tu-ngay-mai-thue-vat-tro-lai-10-lua-gao-rau-thit-co-tang-gia-100261231163313255.htm
 - **[5] Ông Trump cấm nhập khẩu xe hơi Trung Quốc đến năm 2042, Bắc Kinh phản ứng** – Thanh Niên Thế giới · Thu, 31 Dec 26 1
   Mỹ vừa thực hiện một trong những động thái quan trọng nhất trong lĩnh vực ô tô suốt nhiều thập niên qua, khi cấm ô tô Trung Quốc ít nhất đến năm 2042, khiến Bắc Kinh phản ứng gay gắt.
   https://thanhnien.vn/ong-trump-cam-nhap-khau-xe-hoi-trung-quoc-den-nam-2042-bac-kinh-phan-ung-185261231153309397.htm
+- **[4] Iran cảnh báo 'đạn đã lên nòng', sẵn sàng đáp trả Mỹ** – VnExpress Thế giới · Thu, 31 Dec 2026
+  Tehran tuyên bố sẵn sàng đối phó mọi hành động quân sự của Washington, sau thông tin ông Trump đang xem xét nối lại tấn công quy mô lớn.
+  https://vnexpress.net/iran-canh-bao-dan-da-len-nong-san-sang-dap-tra-my-5162487.html
 - **[4] Ông Trump 'xem xét nghiêm túc' khả năng tập kích lớn vào Iran** – VnExpress Thế giới · Thu, 31 Dec 2026
   Báo Mỹ cho biết Tổng thống Trump đang cân nhắc nối lại chiến dịch quy mô lớn nhằm vào Iran, sau thời gian "tập kích nhằm mục đích phòng vệ".
   https://vnexpress.net/ong-trump-xem-xet-nghiem-tuc-kha-nang-tap-kich-lon-vao-iran-5162138.html
@@ -27,9 +27,6 @@
 - **[4] Washington nới lệnh cấm máy bay thương mại Mỹ di chuyển qua Cuba** – VnExpress Thế giới · Wed, 30 Dec 2026
   FAA nới một phần lệnh cấm máy bay thương mại Mỹ bay qua không phận Cuba, nhưng nhiều hãng vẫn hủy chuyến vì lo ngại căng thẳng.
   https://vnexpress.net/washington-noi-lenh-cam-may-bay-thuong-mai-my-di-chuyen-qua-cuba-5161639.html
-- **[4] Ông Trump đã ra lệnh tấn công vào 9 nước trong nửa đầu nhiệm kỳ hai** – VnExpress Thế giới · Tue, 29 Dec 2026
-  Từ khi nhậm chức tháng 1/2025, Tổng thống Trump đã phát động chiến dịch tấn công ở ít nhất 9 quốc gia, từ Nam Mỹ cho đến Trung Đông, châu Phi.
-  https://vnexpress.net/ong-trump-da-ra-lenh-tan-cong-vao-9-nuoc-trong-nua-dau-nhiem-ky-hai-5161222.html
 - **[4] Ông Trump ký luật cấm ôtô Trung Quốc** – VnExpress Kinh doanh · Thu, 31 Dec 2026
   Ngày 30/12, một quan chức Nhà Trắng cho biết Tổng thống Mỹ Donald Trump đã ký luật cấm xe hơi Trung Quốc đến ít nhất là năm 2042.
   https://vnexpress.net/ong-trump-ky-luat-cam-oto-trung-quoc-5162348.html
@@ -66,6 +63,9 @@
 - **[4] Hãng thời trang, dịch vụ gọi xe, vé máy bay… thông báo thuế VAT trở lại 10% từ 1-1-2027** – Tuổi Trẻ Kinh doanh · 12/30/2026 10:54
   Sau gần 5 năm áp dụng thuế VAT ở mức 8% nhằm kích thích tiêu dùng, từ ngày 1-1-2027, thuế VAT trở lại 10%.
   https://tuoitre.vn/hang-thoi-trang-dich-vu-goi-xe-ve-may-bay-thong-bao-thue-vat-tro-lai-10-tu-1-1-2027-100261230222718541.htm
+- **[4] Iran thừa nhận khó bán dầu, cảnh báo đáp trả mạnh nếu Mỹ tấn công** – Thanh Niên Thế giới · Thu, 31 Dec 26 2
+  Ngoại trưởng Iran Abbas Araghchi ngày 31.12 tuyên bố Tehran đã sẵn sàng đối phó với một cuộc xung đột mới, giữa lúc truyền thông Mỹ đưa tin chính quyền Tổng thống Donald Trump đang cân nhắc các phương án quân sự đối với 
+  https://thanhnien.vn/iran-thua-nhan-kho-ban-dau-canh-bao-dap-tra-manh-neu-my-tan-cong-185261231204124472.htm
 - **[4] Mỹ siết an ninh đêm giao thừa ở Quảng trường Thời đại giữa xung đột với Iran** – Thanh Niên Thế giới · Thu, 31 Dec 26 0
   Giới chức Mỹ tăng cường an ninh dịp đón năm mới tại Quảng trường Thời đại ở New York do Mỹ "phải hoạt động trong một môi trường có mức độ đe dọa cao trong phần lớn thời gian năm 2026".
   https://thanhnien.vn/my-siet-an-ninh-dem-giao-thua-o-quang-truong-thoi-dai-giua-xung-dot-voi-iran-185261231082931725.htm
