@@ -1,15 +1,16 @@
-# Lịch YouTube 30/12/2026 đến 17/1/2027 (cập nhật 29/12, 23:50)
+# Lịch YouTube 30/12/2026 đến 13/1/2027 (cập nhật 31/12, 21:30)
 
 Anh Huy duyệt danh sách 28/12 ("hẹn đi"). Tối 29/12 anh chọn "tải dần": kênh phụ KHÔNG xác minh số điện thoại, tải trong mức YouTube cho mỗi ngày, bài lỡ giờ thì lùi. Đừng hỏi lại chuyện xác minh.
 
 ## Đã xong
 - Kênh chính: đủ 40 video mới, 31/12 tới 9/1, đã đọc lại trong Studio (đúng giờ, đúng tiêu đề). 5 video ngày 30/12 có từ trước.
-- Kênh phụ: 10 video (@8 năm, @4 bốn, @7 một), đã đọc lại đúng.
+- Kênh phụ: 25 video mới (đủ 31/12, 1/1 còn thiếu 3, 2/1 có KP21701), đã đọc lại trong Studio, riêng 2 bài kênh @9 ngày 31/12 chỉ thấy YouTube báo đã lên lịch.
 
 ## Còn lại
-- 176 video kênh phụ, là các dòng chưa có `xong` trong `dai_lich_3012_0901.json` và `kp_lich_3012_0901.json`. Trường `ngay_cu` là ngày trong bản anh duyệt, `ngay`/`gio` là giờ mới.
-- Các kênh phụ dùng chung mức khoảng 10 lượt tải trong 24 giờ. Lượt gần nhất: 29/12 khoảng 03:17 đến 03:45 (9 bài), 22:28 (1 bài). Nên mỗi đêm tải khoảng 10 bài từ 04:00, ngày gần nhất trước, xong trước 08:30.
-- 30/12 còn 8 bài, sớm nhất 11:30. Bài nào tới lượt mà đã quá giờ thì đẩy xuống cuối hàng, giữ khung giờ, không đăng bù dồn.
+- 161 video kênh phụ, là các dòng chưa có `xong` trong `dai_lich_3012_0901.json` và `kp_lich_3012_0901.json`. `ngay_cu` là ngày trong bản anh duyệt, `ngay`/`gio` là giờ mới.
+- Mức tải thật: cả 8 kênh phụ gộp lại được 15 bài trong 24 giờ, bài thứ 16 bị chặn. Lịch đã xếp lại 15 bài mỗi ngày, hết 13/1, mỗi ngày khoảng 18 tới 23 video tính cả kênh chính (tới 9/1).
+- Đợt gần nhất: 31/12 từ 00:21 đến 00:47, nên đợt tới từ 00:30 ngày 1/1. Ưu tiên 3 bài 1/1: KP41401 (@4 14:30), CH2212TN_S1 (@3 15:30), KP91801 (@9 20:30), rồi 2/1.
+- Chỉ tải khi anh Huy nhắn và máy đang mở Chrome. Anh KHÔNG muốn nhắc mỗi sáng (31/12), đừng hỏi lại. Bài lỡ giờ thì đẩy xuống cuối hàng, không dồn.
 
 ## Cách làm
 1. Studio trong Chrome của anh, chuyển đúng kênh (đổi kênh là trang tải lại, phải dán lại runner).
