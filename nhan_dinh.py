@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""nhan_dinh.py (31/12/2026) – phần suy luận kinh tế: /lai-suat-va-chung-khoan.html, khối ở mục Vĩ mô trang chủ, 2 bảng ảnh có thương hiệu.
+"""nhan_dinh.py (31/12/2026) – phần suy luận kinh tế: /lai-suat-va-chung-khoan.html, khối ở mục Thị trường hôm nay trang chủ, 2 bảng ảnh có thương hiệu.
 Mọi chữ và số nằm trong data/nhan_dinh.json. Muốn cập nhật: sửa tệp đó (số, ngày, nguồn, câu suy luận) rồi đẩy lên.
 ma.py dựng trang; `python nhan_dinh.py` cập nhật khối trang chủ; `python _kiem/ve_bang.py` vẽ lại ảnh (workflow ve_bang.yml tự chạy cả ba)."""
 import os, re, json, html
@@ -76,13 +76,12 @@ def faq():
 
 
 def trang_chu():
-    """Khối kết luận + nút sang trang đầy đủ, nằm trong mục Vĩ mô của trang chủ, giữa <!--nd--> và <!--/nd-->."""
+    """Khối kết luận + nút sang trang đầy đủ, nằm trong mục Thị trường hôm nay của trang chủ, giữa <!--nd--> và <!--/nd-->."""
     p = os.path.join(ROOT, "index.html"); s = open(p, encoding="utf-8").read()
     k = ('<!--nd--><a class="nd-h" href="/' + TRANG + f'"><small>Suy luận kinh tế · {NGAY}</small><b>{e(D["ket_luan"])}</b><span>{e(D["ket_luan_phu"])} Xem vì sao, nhóm cổ phiếu nào nhẹ, nhóm nào nặng và ba kịch bản.</span><i>Đọc nhận định đầy đủ</i></a>'
          '<style>.nd-h{display:block;text-decoration:none;color:var(--fg);background:var(--panel);border:1px solid var(--gold);border-radius:14px;padding:16px 18px;margin:0 0 16px;line-height:1.55;transition:transform .12s ease-out}.nd-h:active{transform:scale(.99)}.nd-h small{display:block;color:var(--gold);font-weight:700;font-size:13px}.nd-h b{display:block;font-size:20px;line-height:1.35;margin:4px 0}.nd-h span{display:block;color:var(--mute);font-size:15px}.nd-h i{display:inline-block;font-style:normal;font-weight:700;color:var(--gold);margin-top:8px;text-decoration:underline;text-underline-offset:3px}</style><!--/nd-->')
-    if "<!--nd-->" in s: t = re.sub(r"<!--nd-->.*?<!--/nd-->", lambda _: k, s, flags=re.S)
-    else: t = s.replace('<div class="vm-tone" id="vmt"></div>', k + '\n<div class="vm-tone" id="vmt"></div>', 1)
-    assert "<!--nd-->" in t, "không thấy chỗ đặt ở mục Vĩ mô"
+    assert "<!--nd-->" in s, "trang chủ thiếu chỗ đặt <!--nd--><!--/nd-->"
+    t = re.sub(r"<!--nd-->.*?<!--/nd-->", lambda _: k, s, flags=re.S)
     if t != s: open(p, "w", encoding="utf-8").write(t)
 
 
