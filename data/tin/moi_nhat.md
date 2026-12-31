@@ -15,6 +15,9 @@
 - **[5] Tin tức thế giới 30-12: Mỹ dỡ lệnh cấm bay qua không phận Cuba; Các cường quốc kêu gọi Mỹ không tấn công Cuba lần nữa** – Tuổi Trẻ Thế giới · 12/30/2026 6:21:
   Các lãnh đạo tập đoàn công nghệ lớn ra điều trần trước Quốc hội Mỹ về AI; Nhiều tiếng nổ vang lên tại Kiev.
   https://tuoitre.vn/tin-tuc-the-gioi-30-12-my-do-lenh-cam-bay-qua-khong-phan-cuba-cac-cuong-quoc-keu-goi-my-khong-tan-cong-cuba-lan-nua-100261230052356982.htm
+- **[5] Ông Trump cấm nhập khẩu xe hơi Trung Quốc đến năm 2042, Bắc Kinh phản ứng** – Thanh Niên Thế giới · Thu, 31 Dec 26 1
+  Mỹ vừa thực hiện một trong những động thái quan trọng nhất trong lĩnh vực ô tô suốt nhiều thập niên qua, khi cấm ô tô Trung Quốc ít nhất đến năm 2042, khiến Bắc Kinh phản ứng gay gắt.
+  https://thanhnien.vn/ong-trump-cam-nhap-khau-xe-hoi-trung-quoc-den-nam-2042-bac-kinh-phan-ung-185261231153309397.htm
 - **[4] Ông Trump 'xem xét nghiêm túc' khả năng tập kích lớn vào Iran** – VnExpress Thế giới · Thu, 31 Dec 2026
   Báo Mỹ cho biết Tổng thống Trump đang cân nhắc nối lại chiến dịch quy mô lớn nhằm vào Iran, sau thời gian "tập kích nhằm mục đích phòng vệ".
   https://vnexpress.net/ong-trump-xem-xet-nghiem-tuc-kha-nang-tap-kich-lon-vao-iran-5162138.html
@@ -72,6 +75,3 @@
 - **[4] Iran cảnh báo Hàn Quốc về kế hoạch triển khai quân gần eo biển Hormuz** – Thanh Niên Thế giới · Wed, 30 Dec 26 1
   Chosun Biz ngày 30.12 đưa tin Iran lên tiếng phản đối kế hoạch mở rộng phạm vi hoạt động của Đơn vị hải quân Cheonghae của Hàn Quốc đến vùng biển gần eo biển Hormuz, đồng thời cảnh báo Seoul về những hệ quả liên quan.
   https://thanhnien.vn/iran-canh-bao-han-quoc-ve-ke-hoach-trien-khai-quan-gan-eo-bien-hormuz-185261230115731715.htm
-- **[4] Hai chiến đấu cơ F-16 va chạm tại Mỹ** – Thanh Niên Thế giới · Wed, 30 Dec 26 0
-  Hai chiến đấu cơ F-16 va chạm khi đang di chuyển trên đường băng vào ngày 29.12 tại một căn cứ của không lực Vệ binh Quốc gia Mỹ tại bang Arizona (Mỹ).
-  https://thanhnien.vn/hai-chien-dau-co-f-16-va-cham-tai-my-185261230092425722.htm
