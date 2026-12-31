@@ -1,4 +1,4 @@
-# Tin nóng 2026-12-31 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2027-01-01 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[7] Fed hướng đến kịch bản tiếp tục tăng lãi suất** – Thanh Niên Thế giới · Thu, 31 Dec 26 0
   Biên bản cuộc họp công bố ngày 30.12 cho thấy các quan chức Cục Dự trữ liên bang Mỹ (Fed) lo ngại lạm phát dai dẳng và nhận định cần tiếp tục tăng lãi suất.
