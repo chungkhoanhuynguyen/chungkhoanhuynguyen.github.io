@@ -1,7 +1,7 @@
-# Lịch đăng kênh chính 2026-12-30
+# Lịch đăng kênh chính 2026-12-31
 ĐỦ: 5 video dài mới (cần 5)
-- Năng Suất 103 Triệu, Thu Nhập 59 Triệu: Chênh Về Đâu?
-- Giá Xăng 2027: Đề Xuất VAT 10%, Mỗi Lít Thêm 1.900 Đồng?
-- Việt Nam Vượt Thái Lan Sức Mua: 2.059 vs 1.984 Tỷ, Túi Tiền?
-- Đổi Tiền 1985: 10 Đồng Cũ Lấy 1 Đồng Mới, Tiền Cất Nhà Sao?
-- Nhập Khẩu Từ Trung Quốc 240 Tỷ USD, Xuất 90,5 Tỷ: Mua Gì?
+- Trợ Cấp Nghỉ Hưu: Dư Gần 3 Năm, Nhận 18 Hay 32 Triệu?
+- Chứng Chỉ Tiền Gửi 7,5% Hay Sổ 6,6%: 300 Triệu Để Đâu?
+- Giá Vàng Mỹ 1933: Nộp Lấy 20,67 Đô, Năm Sau 35 Đô, Mất Gì?
+- Việt Nam Vượt Indonesia 5.259 Vs 5.153 USD: Ai Giàu Hơn?
+- Kiểm Định Khí Thải Xe Máy: Đo 0 Đồng, Sửa Tới 3 Triệu?
