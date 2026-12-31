@@ -6,9 +6,6 @@
 - **[7] Giá vàng thế giới lao dốc sau tin Mỹ tập kích Cuba** – VnExpress Kinh doanh · Mon, 28 Dec 2026
   Giá vàng giao ngay giảm hơn 40 USD mỗi ounce trong phiên giao dịch ngày 28/12 tại Mỹ, sau thông báo tập kích Cuba của ông Trump.
   https://vnexpress.net/gia-vang-the-gioi-lao-doc-sau-tin-my-tap-kich-cuba-5161237.html
-- **[6] Không quân Mỹ 'tích đạn 10 năm, đốt 40 ngày' trong xung đột với Iran** – VnExpress Thế giới · Mon, 28 Dec 2026
-  Không quân Mỹ dường như dùng hết lượng đạn tích trữ 5-10 năm trong 40 ngày đầu chiến dịch tấn công Iran, gây cạn kiệt nghiêm trọng kho dự trữ.
-  https://vnexpress.net/khong-quan-my-tich-dan-10-nam-dot-40-ngay-trong-xung-dot-voi-iran-5160931.html
 - **[5] Loạt nước chỉ trích Mỹ tấn công Cuba** – VnExpress Thế giới · Mon, 28 Dec 2026
   Nga, Belarus và Iran gọi cuộc tập kích của Mỹ vào Cuba là hành vi gây hấn, trong khi Italy gọi đây là "giai đoạn khủng hoảng mới" với Havana.
   https://vnexpress.net/loat-nuoc-chi-trich-my-tan-cong-cuba-5161137.html
@@ -30,9 +27,6 @@
 - **[5] Ngoại trưởng Trung Quốc Vương Nghị bình luận về quan hệ Mỹ - Trung** – Tuổi Trẻ Thế giới · 12/29/2026 1:00:
   Ngoại trưởng Trung Quốc Vương Nghị bình luận 2026 là một năm lịch sử và là cột mốc quan trọng trong quan hệ Mỹ - Trung, trong đó lãnh đạo hai nước đã gặp nhau 4 lần. Tuy nhiên, ông cũng lên án cuộc tấn công của Mỹ nhằm v
   https://tuoitre.vn/ngoai-truong-trung-quoc-vuong-nghi-binh-luan-ve-quan-he-my-trung-100261229115019039.htm
-- **[5] Con trai ông Trump không ủng hộ đánh Iran, lý giải thất bại của đảng Cộng hòa** – Thanh Niên Thế giới · Mon, 28 Dec 26 0
-  Ông Donald Trump Jr., con trai cả của Tổng thống Mỹ Donald Trump, thừa nhận việc vận động tranh cử cho đảng Cộng hòa ngày càng khó khăn, đồng thời nêu nguyên nhân khiến đảng này thất thế trong cuộc bầu cử giữa kỳ hồi thá
-  https://thanhnien.vn/con-trai-ong-trump-khong-ung-ho-danh-iran-ly-giai-that-bai-cua-dang-cong-hoa-185261228072054246.htm
 - **[4] Ông Kim tuyên bố củng cố năng lực hạt nhân sau khi Mỹ tập kích Cuba** – VnExpress Thế giới · Wed, 30 Dec 2026
   Lãnh đạo Triều Tiên Kim Jong-un lên án việc Mỹ tấn công Cuba, đồng thời tuyên bố sẽ củng cố vị thế cường quốc hạt nhân của nước này.
   https://vnexpress.net/ong-kim-tuyen-bo-cung-co-nang-luc-hat-nhan-sau-khi-my-tap-kich-cuba-5161993.html
@@ -51,6 +45,9 @@
 - **[4] Ông Trump lại giục Fed giảm lãi suất** – VnExpress Kinh doanh · Mon, 28 Dec 2026
   Tổng thống Mỹ tiếp tục chỉ trích ngân hàng trung ương nước này, đồng thời thúc giục họ quay về giảm lãi suất.
   https://vnexpress.net/ong-trump-lai-giuc-fed-giam-lai-suat-5160923.html
+- **[4] Tin tức thế giới 31-12: Tổng thống Nga, Mỹ điện đàm về Ukraine, Cuba; Nga - Ukraine ngừng bắn dịp năm mới** – Tuổi Trẻ Thế giới · 12/31/2026 6:21:
+  Các chuyến bay chở hàng, charter trở lại Cuba sau cuộc tập kích của Mỹ; Vòng đàm phán tiếp về Ukraine diễn ra trong tháng 1-2027.
+  https://tuoitre.vn/tin-tuc-the-gioi-31-12-tong-thong-nga-my-dien-dam-ve-ukraine-cuba-nga-ukraine-ngung-ban-dip-nam-moi-100261231060133443.htm
 - **[4] Đài Mỹ: Phó Tổng thống Vance không can dự vào kế hoạch tập kích Cuba** – Tuổi Trẻ Thế giới · 12/30/2026 10:17
   Đài CBS dẫn nhiều nguồn thạo tin khẳng định ông Vance đã không tham gia quá sâu vào quá trình lên kế hoạch và triển khai chiến dịch không kích Havana.
   https://tuoitre.vn/dai-my-pho-tong-thong-vance-khong-can-du-vao-ke-hoach-tap-kich-cuba-100261230215004797.htm
@@ -75,3 +72,6 @@
 - **[4] Đọc nhanh 30-12: Bà Nguyễn Mai Chi được đề cử vào HĐQT Vinamilk** – Tuổi Trẻ Kinh doanh · 12/30/2026 7:19:
   Chứng khoán Mỹ và giá dầu giảm nhẹ sau phiên 29-12. Trong nước, nhiều tin tức đáng chú ý liên quan đến Vinamilk, Tasco, Rau quả Thực phẩm An Giang...
   https://tuoitre.vn/doc-nhanh-30-12-ba-nguyen-mai-chi-duoc-de-cu-vao-hdqt-vinamilk-100261230064808606.htm
+- **[4] AI củng cố vị thế thống trị của doanh nghiệp Mỹ** – Thanh Niên Thế giới · Thu, 31 Dec 26 0
+  Sự bùng nổ của ngành trí tuệ nhân tạo (AI) đã củng cố vị thế thống trị của Mỹ trong hàng ngũ 100 công ty niêm yết có giá trị nhất thế giới năm 2026, với 64 trong số này hiện đặt trụ sở tại Mỹ.
+  https://thanhnien.vn/ai-cung-co-vi-the-thong-tri-cua-doanh-nghiep-my-185261230204220575.htm
