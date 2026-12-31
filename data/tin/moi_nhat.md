@@ -15,9 +15,6 @@
 - **[5] Tin tức thế giới 30-12: Mỹ dỡ lệnh cấm bay qua không phận Cuba; Các cường quốc kêu gọi Mỹ không tấn công Cuba lần nữa** – Tuổi Trẻ Thế giới · 12/30/2026 6:21:
   Các lãnh đạo tập đoàn công nghệ lớn ra điều trần trước Quốc hội Mỹ về AI; Nhiều tiếng nổ vang lên tại Kiev.
   https://tuoitre.vn/tin-tuc-the-gioi-30-12-my-do-lenh-cam-bay-qua-khong-phan-cuba-cac-cuong-quoc-keu-goi-my-khong-tan-cong-cuba-lan-nua-100261230052356982.htm
-- **[5] Bộ Công an Trung Quốc có động thái sau khi AI tấn công hệ thống tài chính** – Tuổi Trẻ Thế giới · 12/29/2026 6:31:
-  Trong vụ tấn công mạng mới đây, một doanh nghiệp tại thành phố Urumqi ở tây bắc Trung Quốc đã trình báo cảnh sát về 'hàng trăm giao dịch bất thường' diễn ra trong 17 tiếng đồng hồ.
-  https://tuoitre.vn/bo-cong-an-trung-quoc-co-dong-thai-sau-khi-ai-tan-cong-he-thong-tai-chinh-100261229180711669.htm
 - **[4] Ông Trump 'xem xét nghiêm túc' khả năng tập kích lớn vào Iran** – VnExpress Thế giới · Thu, 31 Dec 2026
   Báo Mỹ cho biết Tổng thống Trump đang cân nhắc nối lại chiến dịch quy mô lớn nhằm vào Iran, sau thời gian "tập kích nhằm mục đích phòng vệ".
   https://vnexpress.net/ong-trump-xem-xet-nghiem-tuc-kha-nang-tap-kich-lon-vao-iran-5162138.html
@@ -75,3 +72,6 @@
 - **[4] Iran cảnh báo Hàn Quốc về kế hoạch triển khai quân gần eo biển Hormuz** – Thanh Niên Thế giới · Wed, 30 Dec 26 1
   Chosun Biz ngày 30.12 đưa tin Iran lên tiếng phản đối kế hoạch mở rộng phạm vi hoạt động của Đơn vị hải quân Cheonghae của Hàn Quốc đến vùng biển gần eo biển Hormuz, đồng thời cảnh báo Seoul về những hệ quả liên quan.
   https://thanhnien.vn/iran-canh-bao-han-quoc-ve-ke-hoach-trien-khai-quan-gan-eo-bien-hormuz-185261230115731715.htm
+- **[4] Hai chiến đấu cơ F-16 va chạm tại Mỹ** – Thanh Niên Thế giới · Wed, 30 Dec 26 0
+  Hai chiến đấu cơ F-16 va chạm khi đang di chuyển trên đường băng vào ngày 29.12 tại một căn cứ của không lực Vệ binh Quốc gia Mỹ tại bang Arizona (Mỹ).
+  https://thanhnien.vn/hai-chien-dau-co-f-16-va-cham-tai-my-185261230092425722.htm
