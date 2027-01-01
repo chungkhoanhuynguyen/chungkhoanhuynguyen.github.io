@@ -1,0 +1,396 @@
+[
+ {
+  "key": "SN0101VAT",
+  "tieu_de": "Thuế VAT 10% đầu năm mới: suất cơm tăng bao nhiêu là đúng?",
+  "hook": [
+   "THUẾ VAT LÊN 10%",
+   "CƠM THÊM MẤY ĐỒNG?"
+  ],
+  "nhan": "THUẾ VAT · 1/1/2027",
+  "short_caption": "Từ 1/1/2027, hàng hóa, dịch vụ đang chịu thuế VAT 8% trở lại 10%: suất cơm giá gốc 50 nghìn từ 54 lên 55 nghìn đồng (ví dụ tự tính). Nguồn: Afamily/Tiền Phong 1/1/2027, Luật sư Việt Nam 31/12/2026.",
+  "tags": [
+   "thuevat",
+   "thuevat10",
+   "giaca",
+   "luongtoithieu",
+   "chitieugiadinh",
+   "huynguyenchungkhoan"
+  ],
+  "toc": 1.0,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "cau_hoi": {
+   "chu_to": "QUÁN QUEN THÌ SAO?",
+   "loi": "Quán quen của anh chị hôm nay thế nào, A: giữ giá cũ, hay B: đã tăng, và tăng thêm bao nhiêu?",
+   "loi_doc": "Quán quen của anh chị hôm nay thế nào, A: giữ giá cũ, hay B: đã tăng, và tăng thêm bao nhiêu?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "QUÁN QUEN THÌ SAO?",
+    "dong": [
+     [
+      "A: GIỮ GIÁ CŨ",
+      64,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: ĐÃ TĂNG",
+      64,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "video_lien_quan": "https://youtu.be/rxv2eQl51mA",
+  "broll": [
+   {
+    "url": "broll/quan_2.mp4",
+    "tu": 0,
+    "den": 18
+   },
+   {
+    "url": "broll/nha_2.mp4",
+    "tu": 0,
+    "den": 18
+   },
+   {
+    "url": "broll/nha_1.mp4",
+    "tu": 0,
+    "den": 18
+   }
+  ],
+  "broll_tim": "Vietnam street food",
+  "nguon_nen_ngan": "cảnh 3D tự dựng",
+  "canh": [
+   {
+    "chu_to": "THÊM MẤY ĐỒNG?",
+    "loi": "Anh chị đi ăn suất cơm trưa 54 nghìn, hôm nay quán báo 60 nghìn vì thuế tăng, vậy có đúng không? Xem đến cuối nhé, điều thứ hai mới bất ngờ. Từ hôm nay, 1/1/2027, những món đang chịu thuế VAT 8% quay về 10%.",
+    "loi_doc": "Anh chị đi ăn suất cơm trưa năm mươi tư nghìn, hôm nay quán báo sáu mươi nghìn vì thuế tăng, vậy có đúng không? Xem đến cuối nhé, điều thứ hai mới bất ngờ. Từ hôm nay, mùng một tháng một năm hai nghìn không trăm hai mươi bảy, những món đang chịu thuế VAT tám phần trăm quay về mười phần trăm.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "THUẾ VAT TỪ 1/1/2027",
+     "dong": [
+      [
+       "8% → 10%",
+       110,
+       "vang"
+      ],
+      [
+       "HẾT ĐỢT GIẢM THUẾ",
+       54,
+       "trang"
+      ]
+     ],
+     "nguon": "Afamily/Tiền Phong 1/1/2027"
+    },
+    "tu_khoa": [
+     "8%",
+     "10%"
+    ],
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "SUẤT CƠM 54 NGHÌN",
+      "GIỜ THÀNH 60?"
+     ],
+     "lat": "ĐIỀU THỨ 2 MỚI BẤT NGỜ",
+     "tu": "điều thứ hai",
+     "phu": "Afamily/Tiền Phong 1/1/2027"
+    }
+   },
+   {
+    "chu_to": "HẾT HẠN GIẢM",
+    "loi": "Chuyện bắt đầu từ ngày 1/7/2025. Khi đó nhà nước giảm 2 điểm phần trăm thuế cho nhiều hàng hóa, dịch vụ. Đợt giảm kéo dài đúng 18 tháng và hết hạn vào đêm qua, 31/12/2026. Vì vậy sáng nay thuế không có mức nào mới, nó chỉ quay về mức cũ.",
+    "loi_doc": "Chuyện bắt đầu từ ngày mùng một tháng bảy năm hai nghìn không trăm hai mươi lăm. Khi đó nhà nước giảm hai điểm phần trăm thuế cho nhiều hàng hóa, dịch vụ. Đợt giảm kéo dài đúng mười tám tháng và hết hạn vào đêm qua, ba mươi mốt tháng mười hai. Vì vậy sáng nay thuế không có mức nào mới, nó chỉ quay về mức cũ.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "ĐỢT GIẢM THUẾ VAT",
+     "dong": [
+      [
+       "1/7/2025 → 31/12/2026",
+       58,
+       "trang"
+      ],
+      [
+       "18 THÁNG",
+       96,
+       "vang"
+      ],
+      [
+       "NAY HẾT HẠN",
+       60,
+       "do"
+      ]
+     ],
+     "nguon": "Luật sư Việt Nam 31/12/2026"
+    },
+    "tu_khoa": [
+     "18 tháng",
+     "hết hạn"
+    ]
+   },
+   {
+    "chu_to": "TĂNG 1 NGHÌN",
+    "loi": "Giờ em tính thử suất cơm ấy. Giá chưa thuế là 50 nghìn. Hôm qua cộng thuế 8% thành 54 nghìn. Hôm nay cộng 10% thành 55 nghìn. Nếu quán giữ nguyên giá gốc thì phần thuế chỉ làm suất cơm thêm đúng 1 nghìn đồng.",
+    "loi_doc": "Giờ em tính thử suất cơm ấy. Giá chưa thuế là năm mươi nghìn. Hôm qua cộng thuế tám phần trăm thành năm mươi tư nghìn. Hôm nay cộng mười phần trăm thành năm mươi lăm nghìn. Nếu quán giữ nguyên giá gốc thì phần thuế chỉ làm suất cơm thêm đúng một nghìn đồng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "SUẤT CƠM GIÁ GỐC 50 (NGHÌN ĐỒNG)",
+     "nguon": "Ví dụ tự tính; thuế suất: Afamily/Tiền Phong 1/1/2027",
+     "hang": [
+      [
+       "THUẾ 8%",
+       54
+      ],
+      [
+       "THUẾ 10%",
+       55
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 66,
+     "min": 0,
+     "nd": 0
+    },
+    "tu_khoa": [
+     "54 nghìn",
+     "55 nghìn",
+     "1 nghìn"
+    ]
+   },
+   {
+    "chu_to": "CẢ THÁNG THÌ SAO?",
+    "loi": "Còn cả nhà thì sao? Giả sử mỗi tháng nhà mình trả 5 triệu 400 nghìn cho những món đang chịu thuế 8%. Cùng giỏ hàng đó, từ tháng này sẽ thành 5 triệu rưỡi. Tức là thêm 100 nghìn mỗi tháng, cộng đủ 12 tháng là 1 triệu 200 nghìn đồng.",
+    "loi_doc": "Còn cả nhà thì sao? Giả sử mỗi tháng nhà mình trả năm triệu bốn trăm nghìn cho những món đang chịu thuế tám phần trăm. Cùng giỏ hàng đó, từ tháng này sẽ thành năm triệu năm trăm nghìn. Tức là thêm một trăm nghìn mỗi tháng, cộng đủ mười hai tháng là một triệu hai trăm nghìn đồng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "CÙNG GIỎ HÀNG MỖI THÁNG (NGHÌN ĐỒNG)",
+     "nguon": "Ví dụ tự tính; thuế suất: Afamily/Tiền Phong 1/1/2027",
+     "hang": [
+      [
+       "THUẾ 8%",
+       5400
+      ],
+      [
+       "THUẾ 10%",
+       5500
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 6600,
+     "min": 0,
+     "nd": 0
+    },
+    "tu_khoa": [
+     "100 nghìn",
+     "1 triệu 200 nghìn"
+    ]
+   },
+   {
+    "chu_to": "NHƯNG KHOAN",
+    "loi": "Nhưng khoan, đây mới là điều thứ hai. Quán kia báo 60 nghìn chứ đâu phải 55 nghìn. Suất cơm tăng 6 nghìn, thuế chỉ chiếm 1 nghìn, còn 5 nghìn là quán tự tăng giá. Nếu anh chị ăn 22 bữa trưa mỗi tháng, thuế lấy thêm 22 nghìn, còn phần quán tăng thêm là 110 nghìn.",
+    "loi_doc": "Nhưng khoan, đây mới là điều thứ hai. Quán kia báo sáu mươi nghìn chứ đâu phải năm mươi lăm nghìn. Suất cơm tăng sáu nghìn, thuế chỉ chiếm một nghìn, còn năm nghìn là quán tự tăng giá. Nếu anh chị ăn hai mươi hai bữa trưa mỗi tháng, thuế lấy thêm hai mươi hai nghìn, còn phần quán tăng thêm là một trăm mười nghìn.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "22 BỮA TRƯA TỐN THÊM (NGHÌN ĐỒNG)",
+     "nguon": "Ví dụ tự tính",
+     "hang": [
+      [
+       "DO THUẾ",
+       22
+      ],
+      [
+       "QUÁN TỰ TĂNG",
+       110
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 132,
+     "min": 0,
+     "nd": 0
+    },
+    "tu_khoa": [
+     "khoan",
+     "5 nghìn",
+     "110 nghìn"
+    ]
+   },
+   {
+    "chu_to": "QUÁN CŨNG KHỔ",
+    "loi": "Công bằng mà nói, người bán cũng có cái khó. Cũng từ hôm nay, lương tối thiểu ở vùng cao nhất tăng từ 5 triệu 310 nghìn lên 5 triệu 700 nghìn mỗi tháng. Quán nào có 5 người làm đang nhận đúng mức sàn thì mỗi tháng trả thêm gần 2 triệu đồng. Cho nên tăng giá chưa chắc là tham, chỉ là đừng đổ hết cho thuế.",
+    "loi_doc": "Công bằng mà nói, người bán cũng có cái khó. Cũng từ hôm nay, lương tối thiểu ở vùng cao nhất tăng từ năm triệu ba trăm mười nghìn lên năm triệu bảy trăm nghìn mỗi tháng. Quán nào có năm người làm đang nhận đúng mức sàn thì mỗi tháng trả thêm gần hai triệu đồng. Cho nên tăng giá chưa chắc là tham, chỉ là đừng đổ hết cho thuế.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "LƯƠNG TỐI THIỂU VÙNG I (NGHÌN ĐỒNG/THÁNG)",
+     "nguon": "Afamily/Tiền Phong 1/1/2027",
+     "hang": [
+      [
+       "2026",
+       5310
+      ],
+      [
+       "TỪ 1/1/2027",
+       5700
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 6800,
+     "min": 0,
+     "nd": 0
+    },
+    "tu_khoa": [
+     "5 triệu 700 nghìn",
+     "gần 2 triệu"
+    ]
+   },
+   {
+    "chu_to": "LƯƠNG MÌNH CÓ TĂNG?",
+    "loi": "Vậy người đi làm có được bù không? Ai đang lãnh đúng mức sàn ở vùng cao nhất thì thêm 390 nghìn mỗi tháng, nhiều hơn 100 nghìn tiền thuế ở ví dụ lúc nãy. Nhưng mức sàn tăng không có nghĩa là lương ai cũng tăng. Người đang lãnh cao hơn mức sàn còn tùy công ty, trong khi giá cơm thì ai cũng phải trả như nhau.",
+    "loi_doc": "Vậy người đi làm có được bù không? Ai đang lãnh đúng mức sàn ở vùng cao nhất thì thêm ba trăm chín mươi nghìn mỗi tháng, nhiều hơn một trăm nghìn tiền thuế ở ví dụ lúc nãy. Nhưng mức sàn tăng không có nghĩa là lương ai cũng tăng. Người đang lãnh cao hơn mức sàn còn tùy công ty, trong khi giá cơm thì ai cũng phải trả như nhau.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "LƯƠNG SÀN VÙNG I",
+     "dong": [
+      [
+       "+390 NGHÌN/THÁNG",
+       72,
+       "vang"
+      ],
+      [
+       "LÃNH CAO HƠN SÀN:",
+       50,
+       "trang"
+      ],
+      [
+       "TÙY CÔNG TY",
+       70,
+       "do"
+      ]
+     ],
+     "nguon": "Afamily/Tiền Phong 1/1/2027"
+    },
+    "tu_khoa": [
+     "390 nghìn",
+     "tùy công ty"
+    ]
+   },
+   {
+    "chu_to": "MÓN NÀO KHÔNG ĐỔI?",
+    "loi": "Còn một chỗ dễ bị nói nhầm. Viễn thông, ngân hàng, chứng khoán, bảo hiểm và kinh doanh bất động sản không nằm trong đợt giảm vừa rồi. Ai lấy lý do hết giảm thuế để tăng giá mấy khoản này thì anh chị cứ hỏi lại. Riêng xăng dầu có văn bản thuế riêng, em không gộp vào phép tính hôm nay.",
+    "loi_doc": "Còn một chỗ dễ bị nói nhầm. Viễn thông, ngân hàng, chứng khoán, bảo hiểm và kinh doanh bất động sản không nằm trong đợt giảm vừa rồi. Ai lấy lý do hết giảm thuế để tăng giá mấy khoản này thì anh chị cứ hỏi lại. Riêng xăng dầu có văn bản thuế riêng, em không gộp vào phép tính hôm nay.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "KHÔNG NẰM TRONG ĐỢT GIẢM",
+     "dong": [
+      [
+       "VIỄN THÔNG · BẢO HIỂM",
+       54,
+       "trang"
+      ],
+      [
+       "NGÂN HÀNG · CHỨNG KHOÁN",
+       50,
+       "trang"
+      ],
+      [
+       "BẤT ĐỘNG SẢN",
+       60,
+       "vang"
+      ]
+     ],
+     "nguon": "Luật sư Việt Nam 31/12/2026"
+    },
+    "tu_khoa": [
+     "Viễn thông",
+     "hỏi lại"
+    ]
+   },
+   {
+    "chu_to": "XEM HÓA ĐƠN",
+    "loi": "Cách soi rất nhanh, anh chị mở hóa đơn cũ và hóa đơn mới, rồi so dòng giá chưa thuế. Dòng đó giữ nguyên thì phần tăng là do thuế. Dòng đó nhích lên thì người bán đã tăng giá.",
+    "loi_doc": "Cách soi rất nhanh, anh chị mở hóa đơn cũ và hóa đơn mới, rồi so dòng giá chưa thuế. Dòng đó giữ nguyên thì phần tăng là do thuế. Dòng đó nhích lên thì người bán đã tăng giá.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "SO DÒNG GIÁ CHƯA THUẾ",
+     "dong": [
+      [
+       "GIỮ NGUYÊN: DO THUẾ",
+       54,
+       "vang"
+      ],
+      [
+       "NHÍCH LÊN: TĂNG GIÁ",
+       54,
+       "do"
+      ]
+     ]
+    },
+    "tu_khoa": [
+     "giá chưa thuế",
+     "tăng giá"
+    ]
+   }
+  ]
+ }
+]
