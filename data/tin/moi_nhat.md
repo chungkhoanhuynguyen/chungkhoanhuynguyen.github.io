@@ -1,4 +1,4 @@
-# Tin nóng 2027-01-01 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
+# Tin nóng 2027-01-02 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
 - **[7] Mỹ 'chặn cửa' xe Trung Quốc: Ai mừng, ai lo?** – Tuổi Trẻ Thế giới · 1/1/2027 9:09:00
   Sắc lệnh cấm mới của Mỹ không chỉ tác động đến các hãng xe Trung Quốc, mà có thể còn làm thay đổi cục diện cạnh tranh của ngành ô tô toàn cầu.
