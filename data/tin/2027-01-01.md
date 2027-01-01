@@ -27,15 +27,21 @@
 - **[4] Washington nới lệnh cấm máy bay thương mại Mỹ di chuyển qua Cuba** – VnExpress Thế giới · Wed, 30 Dec 2026
   FAA nới một phần lệnh cấm máy bay thương mại Mỹ bay qua không phận Cuba, nhưng nhiều hãng vẫn hủy chuyến vì lo ngại căng thẳng.
   https://vnexpress.net/washington-noi-lenh-cam-may-bay-thuong-mai-my-di-chuyen-qua-cuba-5161639.html
+- **[4] Mỹ tăng thuế nhập khẩu ôtô từ Canada lên 35%** – VnExpress Kinh doanh · Fri, 01 Jan 2027
+  Tổng thống Mỹ Donald Trump vừa nâng thuế nhập khẩu ôtô và linh kiện từ Canada lên 35%, cao hơn 10% so với trước đây.
+  https://vnexpress.net/my-tang-thue-nhap-khau-oto-tu-canada-len-35-5162519.html
+- **[4] Kinh doanh nhà hàng ở Mỹ gặp khó** – VnExpress Kinh doanh · Fri, 01 Jan 2027
+  Lãi vay, chi phí đầu vào tăng cao trong khi thực khách thắt chặt chi tiêu khiến số vụ nộp đơn phá sản nhà hàng tại Mỹ nhiều kỷ lục từ 2018.
+  https://vnexpress.net/kinh-doanh-nha-hang-o-my-gap-kho-5162379.html
 - **[4] Ông Trump ký luật cấm ôtô Trung Quốc** – VnExpress Kinh doanh · Thu, 31 Dec 2026
   Ngày 30/12, một quan chức Nhà Trắng cho biết Tổng thống Mỹ Donald Trump đã ký luật cấm xe hơi Trung Quốc đến ít nhất là năm 2042.
   https://vnexpress.net/ong-trump-ky-luat-cam-oto-trung-quoc-5162348.html
 - **[4] Các thị trường tăng mua, xuất khẩu rau quả lần đầu vượt 10 tỷ USD** – VnExpress Kinh doanh · Wed, 30 Dec 2026
   Xuất khẩu rau quả Việt Nam lần đầu vượt 10 tỷ USD, cả 10 thị trường lớn nhất tăng mua mạnh, nổi bật Trung Quốc, Mỹ, Hà Lan, Đức.
   https://vnexpress.net/cac-thi-truong-tang-mua-xuat-khau-rau-qua-lan-dau-vuot-10-ty-usd-5161472.html
-- **[4] Người Mỹ chi 7 tỷ USD mua đồ chơi 'hộp mù'** – VnExpress Kinh doanh · Tue, 29 Dec 2026
-  Người Mỹ thắt chặt chi tiêu không thiết yếu nhưng đồ chơi hộp mù (blind box) là ngoại lệ, với doanh số tăng 70% lên 7 tỷ USD năm 2026.
-  https://vnexpress.net/nguoi-my-chi-7-ty-usd-mua-do-choi-hop-mu-5161082.html
+- **[4] Tin tức thế giới 1-1-2027: Chủ tịch Cuba nói về đối thoại với Mỹ; Tổng thống Ukraine kêu gọi người dân tiếp tục chiến đấu** – Tuổi Trẻ Thế giới · 1/1/2027 6:36:00
+  Ông Zelensky gọi Ukraine là 'con sư tử bị thương'; Bé gái 9 tuổi bị sát hại ở Hungary, gây chấn động cả nước.
+  https://tuoitre.vn/tin-tuc-the-gioi-1-1-2027-chu-tich-cuba-noi-ve-doi-thoai-voi-my-tong-thong-ukraine-keu-goi-nguoi-dan-tiep-tuc-chien-dau-100270101051902049.htm
 - **[4] Truyền thông Iran đăng video dọa ám sát Tổng thống Trump** – Tuổi Trẻ Thế giới · 12/31/2026 9:58:
   Truyền thông nhà nước Iran đã đăng tải đoạn video, được cho là tạo bằng AI, mô phỏng cảnh Tổng thống Mỹ Donald Trump bị ám sát.
   https://tuoitre.vn/truyen-thong-iran-dang-video-doa-am-sat-tong-thong-trump-100261231093747492.htm
@@ -60,18 +66,12 @@
 - **[4] Thuế VAT trở lại 10%, người dùng tính toán lại túi tiền** – Tuổi Trẻ Kinh doanh · 12/31/2026 11:19
   Thuế giá trị gia tăng chính thức được điều chỉnh trở lại về mức 10% với nhiều hàng hóa, dịch vụ từ ngày 1-1-2027 thay mức 8%. Các nhà bán lẻ, đơn vị kinh doanh đẩy mạnh triển khai chương trình kích cầu tiêu dùng để giữ ổ
   https://tuoitre.vn/thue-vat-tro-lai-10-nguoi-dung-tinh-toan-lai-tui-tien-100261231175658713.htm
-- **[4] Giá vàng hôm nay 31-12: Vàng thế giới chạm đáy 5 tuần, SJC giảm sâu** – Tuổi Trẻ Kinh doanh · 12/31/2026 7:28:
-  Giá vàng thế giới tiếp tục giảm sau khi Fed phát tín hiệu có thể tăng thêm lãi suất trong năm 2027. Trong nước, giá vàng miếng SJC thấp hơn 1,2 triệu đồng/lượng so với sáng qua.
-  https://tuoitre.vn/gia-vang-hom-nay-31-12-vang-the-gioi-cham-day-5-tuan-sjc-giam-sau-100261231072316338.htm
-- **[4] Hãng thời trang, dịch vụ gọi xe, vé máy bay… thông báo thuế VAT trở lại 10% từ 1-1-2027** – Tuổi Trẻ Kinh doanh · 12/30/2026 10:54
-  Sau gần 5 năm áp dụng thuế VAT ở mức 8% nhằm kích thích tiêu dùng, từ ngày 1-1-2027, thuế VAT trở lại 10%.
-  https://tuoitre.vn/hang-thoi-trang-dich-vu-goi-xe-ve-may-bay-thong-bao-thue-vat-tro-lai-10-tu-1-1-2027-100261230222718541.htm
+- **[4] Mỹ tăng thuế đối với xe hơi Canada, Thủ tướng Carney phản ứng mạnh** – Thanh Niên Thế giới · Fri, 01 Jan 27 0
+  Tổng thống Mỹ Donald Trump nâng thuế đối với xe chở khách và phụ tùng ô tô cốt lõi của Canada lên 35%, khiến Canada tuyên bố thực hiện các biện pháp phù hợp để bảo vệ người lao động và doanh nghiệp của mình.
+  https://thanhnien.vn/my-tang-thue-doi-voi-xe-hoi-canada-thu-tuong-carney-phan-ung-manh-185270101072354193.htm
 - **[4] Iran thừa nhận khó bán dầu, cảnh báo đáp trả mạnh nếu Mỹ tấn công** – Thanh Niên Thế giới · Thu, 31 Dec 26 2
   Ngoại trưởng Iran Abbas Araghchi ngày 31.12 tuyên bố Tehran đã sẵn sàng đối phó với một cuộc xung đột mới, giữa lúc truyền thông Mỹ đưa tin chính quyền Tổng thống Donald Trump đang cân nhắc các phương án quân sự đối với 
   https://thanhnien.vn/iran-thua-nhan-kho-ban-dau-canh-bao-dap-tra-manh-neu-my-tan-cong-185261231204124472.htm
 - **[4] Mỹ siết an ninh đêm giao thừa ở Quảng trường Thời đại giữa xung đột với Iran** – Thanh Niên Thế giới · Thu, 31 Dec 26 0
   Giới chức Mỹ tăng cường an ninh dịp đón năm mới tại Quảng trường Thời đại ở New York do Mỹ "phải hoạt động trong một môi trường có mức độ đe dọa cao trong phần lớn thời gian năm 2026".
   https://thanhnien.vn/my-siet-an-ninh-dem-giao-thua-o-quang-truong-thoi-dai-giua-xung-dot-voi-iran-185261231082931725.htm
-- **[4] AI củng cố vị thế thống trị của doanh nghiệp Mỹ** – Thanh Niên Thế giới · Thu, 31 Dec 26 0
-  Sự bùng nổ của ngành trí tuệ nhân tạo (AI) đã củng cố vị thế thống trị của Mỹ trong hàng ngũ 100 công ty niêm yết có giá trị nhất thế giới năm 2026, với 64 trong số này hiện đặt trụ sở tại Mỹ.
-  https://thanhnien.vn/ai-cung-co-vi-the-thong-tri-cua-doanh-nghiep-my-185261230204220575.htm
