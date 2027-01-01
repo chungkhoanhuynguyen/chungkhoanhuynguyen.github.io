@@ -61,7 +61,7 @@ export const FIT: Record<string, FitX> = {
   ba: { vai: "bà – cụ bà, áo bà ba", collar: "baba", pockets: ["lower2"] },
   khach: { vai: "khách", ...SHIRT },
   nv: { vai: "nhân viên ngân hàng (nữ)", collar: "shirt", placket: "buttons", tag: "NGÂN HÀNG", scarf: "#c8202f", logo: "BANK" },
-  cuong: { vai: "Cường Sociu", ...TEE, print: "SOCIU", chain: true },
+  cuong: { vai: "Cường", ...TEE, chain: true },
   tai: { vai: "Ân Hữu Tài – shipper/xe ôm, mũ đỏ", collar: "stand", placket: "zip", stripe: "#f2d36b", capBadge: "#ffffff", hem: true },
   longbh: { vai: "Long – tư vấn bảo hiểm", ...SHIRT, tag: "BẢO HIỂM", o: { tie: "#7a1424" } },
   ngans: { vai: "Ngân – nhân viên bán hàng", ...BLOUSE, tag: "TƯ VẤN" },

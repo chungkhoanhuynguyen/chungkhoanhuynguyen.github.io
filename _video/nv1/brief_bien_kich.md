@@ -192,3 +192,12 @@ Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D
 ## Bổ sung 27/12 01:20 (lỗi người chấm bắt lượt 27/12 – 5 video 2/1)
 - Định nghĩa của cơ quan này không gán cho số của cơ quan khác (TC). So hai kênh giữ tiền: thử đổi cả mốc BẮT ĐẦU (VD). Trợ giá/ưu đãi nước ngoài: có dành cho người nước ngoài không (ML). Giá/thuế đổi: so cả với kỳ gần nhất (TD). Ngưỡng luật: đủ mọi điều kiện đi kèm (XC).
 - Tiêu đề không dùng số tự chia; số giả định của nhân vật trên bìa là cấm.
+
+## Bổ sung 1/1/2027 19:30 (NV1 – 3 video 3/1 Chủ nhật 07:00, 10:00, 17:00 + 2 video 4/1 thứ Hai 07:00, 10:00)
+- HÔM NAY 1/1/2027 (thứ Sáu, nghỉ Tết Dương lịch). Mốc truyện ≤ 1/1/2027 VÀ sau ngày ra tin. 1/1–3/1 ngân hàng, sàn, cơ quan nhà nước NGHỈ. Kiểm THỨ bằng python datetime. Tết Đinh Mùi: tự kiểm ngày trước khi nói còn bao nhiêu ngày.
+- CÔNG THỨC THẮNG TUẦN (PPC Bản 67): 1 khoản tiền quen thuộc của một nhà + câu hỏi "ra / bớt / nhận lại bao nhiêu?". Tiêu đề ≤60 ký tự mở bằng cụm người ta gõ tìm, có 1 SỐ TIỀN trong 40 ký tự đầu.
+- Giữ mọi luật 25–27/12: bối cảnh xoay vòng ≥4, pk ≤25% 3D, vp chỉ lời giải; ≥30% lời ở 3D; 5–8 ảnh 'File:' Commons hợp lời, ưu tiên tệp đã dùng trong lô 20261221–20261227 (máy này không mở được Commons để xem ảnh mới); cuộc gọi ≤3 câu × ≤45 ký tự; số 101–109 có "linh"; ba câu hỏi không gợi hướng; nến không chạy tới mốc manh mối.
+- LỘ LỜI GIẢI: ghi 1 câu lời giải mỗi chi tiết ở comment đầu script, grep ý đó trong tiêu đề/bìa/badge/MT/fb_post/cap/lời trước chương ghép.
+- Luật: nêu đủ điều kiện; tra văn bản sửa/thay trong 60 ngày gần nhất; so cả với kỳ gần nhất. Bìa không dùng số giả định của nhân vật.
+- KHÔNG dùng nhân vật 'cuong' ở cảnh xấu. Không trùng: toàn bộ danh sách trước + các bài 31/12–2/1.
+- Mỗi biên kịch ≤18 lượt WebSearch/WebFetch. WiData KHÔNG gọi.
