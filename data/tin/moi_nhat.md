@@ -3,6 +3,9 @@
 - **[7] Fed hướng đến kịch bản tiếp tục tăng lãi suất** – Thanh Niên Thế giới · Thu, 31 Dec 26 0
   Biên bản cuộc họp công bố ngày 30.12 cho thấy các quan chức Cục Dự trữ liên bang Mỹ (Fed) lo ngại lạm phát dai dẳng và nhận định cần tiếp tục tăng lãi suất.
   https://thanhnien.vn/fed-huong-den-kich-ban-tiep-tuc-tang-lai-suat-185261231092839565.htm
+- **[6] Trung Quốc tuyên bố 'đáp trả' vụ Mỹ cấm nhập khẩu xe** – Tuổi Trẻ Thế giới · 1/1/2027 2:16:00
+  Bắc Kinh chỉ trích quyết định của ông Trump cấm xe Trung Quốc tại thị trường Mỹ là hành động bảo hộ thương mại.
+  https://tuoitre.vn/trung-quoc-tuyen-bo-dap-tra-vu-my-cam-nhap-khau-xe-100270101140027836.htm
 - **[5] Hy hữu: Bão cuốn căn nhà nổi 2 tầng đến tận đường băng sân bay quốc tế Mỹ, cách xa 1,3km** – Tuổi Trẻ Thế giới · 12/30/2026 3:36:
   Gió bão giật đứt dây neo, cuốn căn nhà nổi hai tầng cùng cầu tàu và một chiếc thuyền trôi dạt hơn 1km, trước khi mắc kẹt trên bãi đá sát đường băng một sân bay quốc tế ở Mỹ.
   https://tuoitre.vn/hy-huu-bao-cuon-can-nha-noi-2-tang-den-tan-duong-bang-san-bay-quoc-te-my-cach-xa-13km-10026123015194532.htm
@@ -72,6 +75,3 @@
 - **[4] Iran thừa nhận khó bán dầu, cảnh báo đáp trả mạnh nếu Mỹ tấn công** – Thanh Niên Thế giới · Thu, 31 Dec 26 2
   Ngoại trưởng Iran Abbas Araghchi ngày 31.12 tuyên bố Tehran đã sẵn sàng đối phó với một cuộc xung đột mới, giữa lúc truyền thông Mỹ đưa tin chính quyền Tổng thống Donald Trump đang cân nhắc các phương án quân sự đối với 
   https://thanhnien.vn/iran-thua-nhan-kho-ban-dau-canh-bao-dap-tra-manh-neu-my-tan-cong-185261231204124472.htm
-- **[4] Mỹ siết an ninh đêm giao thừa ở Quảng trường Thời đại giữa xung đột với Iran** – Thanh Niên Thế giới · Thu, 31 Dec 26 0
-  Giới chức Mỹ tăng cường an ninh dịp đón năm mới tại Quảng trường Thời đại ở New York do Mỹ "phải hoạt động trong một môi trường có mức độ đe dọa cao trong phần lớn thời gian năm 2026".
-  https://thanhnien.vn/my-siet-an-ninh-dem-giao-thua-o-quang-truong-thoi-dai-giua-xung-dot-voi-iran-185261231082931725.htm
