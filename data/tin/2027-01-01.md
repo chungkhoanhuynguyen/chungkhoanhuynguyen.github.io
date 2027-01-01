@@ -1,5 +1,8 @@
 # Tin nóng 2027-01-01 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
+- **[7] Mỹ 'chặn cửa' xe Trung Quốc: Ai mừng, ai lo?** – Tuổi Trẻ Thế giới · 1/1/2027 9:09:00
+  Sắc lệnh cấm mới của Mỹ không chỉ tác động đến các hãng xe Trung Quốc, mà có thể còn làm thay đổi cục diện cạnh tranh của ngành ô tô toàn cầu.
+  https://tuoitre.vn/my-chan-cua-xe-trung-quoc-ai-mung-ai-lo-100270101210025733.htm
 - **[7] Fed hướng đến kịch bản tiếp tục tăng lãi suất** – Thanh Niên Thế giới · Thu, 31 Dec 26 0
   Biên bản cuộc họp công bố ngày 30.12 cho thấy các quan chức Cục Dự trữ liên bang Mỹ (Fed) lo ngại lạm phát dai dẳng và nhận định cần tiếp tục tăng lãi suất.
   https://thanhnien.vn/fed-huong-den-kich-ban-tiep-tuc-tang-lai-suat-185261231092839565.htm
@@ -9,6 +12,9 @@
 - **[6] Trung Quốc tuyên bố 'đáp trả' vụ Mỹ cấm nhập khẩu xe** – Tuổi Trẻ Thế giới · 1/1/2027 2:16:00
   Bắc Kinh chỉ trích quyết định của ông Trump cấm xe Trung Quốc tại thị trường Mỹ là hành động bảo hộ thương mại.
   https://tuoitre.vn/trung-quoc-tuyen-bo-dap-tra-vu-my-cam-nhap-khau-xe-100270101140027836.htm
+- **[5] Trung Quốc cam kết tiếp tục hỗ trợ Cuba sau cuộc tấn công của Mỹ** – Tuổi Trẻ Thế giới · 1/1/2027 8:19:00
+  Trung Quốc khẳng định sẽ tiếp tục hỗ trợ Cuba giải quyết tình trạng thiếu điện và cải thiện đời sống người dân.
+  https://tuoitre.vn/trung-quoc-cam-ket-tiep-tuc-ho-tro-cuba-sau-cuoc-tan-cong-cua-my-100270101201150546.htm
 - **[5] Từ ngày mai thuế VAT trở lại 10%: Lúa gạo, rau thịt có tăng giá?** – Tuổi Trẻ Kinh doanh · 12/31/2026 5:04:
   Trước thắc mắc giá cả hàng hóa sẽ tăng khi chính sách giảm thuế VAT trở lại 10% từ 1-1-2027, luật sư lý giải một số mặt hàng có thay đổi nhưng nhiều hàng hóa, dịch vụ vẫn giữ nguyên chính sách thuế ưu đãi.
   https://tuoitre.vn/tu-ngay-mai-thue-vat-tro-lai-10-lua-gao-rau-thit-co-tang-gia-100261231163313255.htm
@@ -51,15 +57,9 @@
 - **[4] Tin tức thế giới 31-12: Tổng thống Nga, Mỹ điện đàm về Ukraine, Cuba; Nga - Ukraine ngừng bắn dịp năm mới** – Tuổi Trẻ Thế giới · 12/31/2026 6:21:
   Các chuyến bay chở hàng, charter trở lại Cuba sau cuộc tập kích của Mỹ; Vòng đàm phán tiếp về Ukraine diễn ra trong tháng 1-2027.
   https://tuoitre.vn/tin-tuc-the-gioi-31-12-tong-thong-nga-my-dien-dam-ve-ukraine-cuba-nga-ukraine-ngung-ban-dip-nam-moi-100261231060133443.htm
-- **[4] Đài Mỹ: Phó Tổng thống Vance không can dự vào kế hoạch tập kích Cuba** – Tuổi Trẻ Thế giới · 12/30/2026 10:17
-  Đài CBS dẫn nhiều nguồn thạo tin khẳng định ông Vance đã không tham gia quá sâu vào quá trình lên kế hoạch và triển khai chiến dịch không kích Havana.
-  https://tuoitre.vn/dai-my-pho-tong-thong-vance-khong-can-du-vao-ke-hoach-tap-kich-cuba-100261230215004797.htm
-- **[4] Mỹ - Iran khẩu chiến vì hành khách Iran mắc kẹt tại Thái Lan** – Tuổi Trẻ Thế giới · 12/30/2026 8:52:
-  Việc nhiều hành khách Iran mắc kẹt tại sân bay Phuket trong dịp Giáng sinh đã châm ngòi cho cuộc khẩu chiến giữa Mỹ và Iran.
-  https://tuoitre.vn/my-iran-khau-chien-vi-hanh-khach-iran-mac-ket-tai-thai-lan-100261230203817985.htm
-- **[4] Ông Medvedev chỉ ra ‘trở ngại' khiến Ukraine chưa chấp nhận kết cục chiến tranh** – Tuổi Trẻ Thế giới · 12/30/2026 8:14:
-  Ông Medvedev cho rằng Tổng thống Zelensky là 'trở ngại lớn nhất' đối với việc Ukraine chấp nhận kết cục của cuộc xung đột.
-  https://tuoitre.vn/ong-medvedev-chi-ra-tro-ngai-khien-ukraine-chua-chap-nhan-ket-cuc-chien-tranh-100261230195058171.htm
+- **[4] Đầu năm mới, có ngân hàng chào lãi suất tiết kiệm tới 9,5%/năm** – Tuổi Trẻ Kinh doanh · 1/1/2027 11:01:0
+  Lãi suất tiết kiệm trực tuyến bất ngờ vượt 9%/năm ngay ngày đầu năm 2027 tại một số ngân hàng nhờ các chương trình ưu đãi. Trong đó, mức cao nhất lên tới 9,5%/năm đối với tiền gửi kỳ hạn 12-13 tháng.
+  https://tuoitre.vn/dau-nam-moi-co-ngan-hang-chao-lai-suat-tiet-kiem-toi-95-nam-100270101224021905.htm
 - **[4] Ngân hàng phải đáp ứng nhu cầu thanh toán dịp Tết, ngăn chặn giao dịch lừa đảo** – Tuổi Trẻ Kinh doanh · 1/1/2027 6:47:00
   Các ngân hàng phải bảo đảm ATM đủ tiền, chủ động đáp ứng nhu cầu giao dịch tăng cao dịp Tết Nguyên đán 2027, đồng thời ngừng cung cấp dịch vụ trực tuyến với khách hàng thuộc danh sách nghi vấn gian lận, lừa đảo.
   https://tuoitre.vn/ngan-hang-phai-dap-ung-nhu-cau-thanh-toan-dip-tet-ngan-chan-giao-dich-lua-dao-100270101181403869.htm
