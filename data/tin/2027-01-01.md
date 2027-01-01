@@ -3,12 +3,12 @@
 - **[7] Fed hướng đến kịch bản tiếp tục tăng lãi suất** – Thanh Niên Thế giới · Thu, 31 Dec 26 0
   Biên bản cuộc họp công bố ngày 30.12 cho thấy các quan chức Cục Dự trữ liên bang Mỹ (Fed) lo ngại lạm phát dai dẳng và nhận định cần tiếp tục tăng lãi suất.
   https://thanhnien.vn/fed-huong-den-kich-ban-tiep-tuc-tang-lai-suat-185261231092839565.htm
+- **[6] Trung Quốc sẽ đáp trả luật cấm nhập khẩu ôtô của Mỹ** – VnExpress Kinh doanh · Fri, 01 Jan 2027
+  Hôm 1/1, Trung Quốc cho biết sẽ có biện pháp đáp trả sau khi Tổng thống Trump ký luật cấm nhập ôtô Trung Quốc vào Mỹ ít nhất đến 2042.
+  https://vnexpress.net/trung-quoc-se-dap-tra-luat-cam-nhap-khau-oto-cua-my-5162656.html
 - **[6] Trung Quốc tuyên bố 'đáp trả' vụ Mỹ cấm nhập khẩu xe** – Tuổi Trẻ Thế giới · 1/1/2027 2:16:00
   Bắc Kinh chỉ trích quyết định của ông Trump cấm xe Trung Quốc tại thị trường Mỹ là hành động bảo hộ thương mại.
   https://tuoitre.vn/trung-quoc-tuyen-bo-dap-tra-vu-my-cam-nhap-khau-xe-100270101140027836.htm
-- **[5] Hy hữu: Bão cuốn căn nhà nổi 2 tầng đến tận đường băng sân bay quốc tế Mỹ, cách xa 1,3km** – Tuổi Trẻ Thế giới · 12/30/2026 3:36:
-  Gió bão giật đứt dây neo, cuốn căn nhà nổi hai tầng cùng cầu tàu và một chiếc thuyền trôi dạt hơn 1km, trước khi mắc kẹt trên bãi đá sát đường băng một sân bay quốc tế ở Mỹ.
-  https://tuoitre.vn/hy-huu-bao-cuon-can-nha-noi-2-tang-den-tan-duong-bang-san-bay-quoc-te-my-cach-xa-13km-10026123015194532.htm
 - **[5] Từ ngày mai thuế VAT trở lại 10%: Lúa gạo, rau thịt có tăng giá?** – Tuổi Trẻ Kinh doanh · 12/31/2026 5:04:
   Trước thắc mắc giá cả hàng hóa sẽ tăng khi chính sách giảm thuế VAT trở lại 10% từ 1-1-2027, luật sư lý giải một số mặt hàng có thay đổi nhưng nhiều hàng hóa, dịch vụ vẫn giữ nguyên chính sách thuế ưu đãi.
   https://tuoitre.vn/tu-ngay-mai-thue-vat-tro-lai-10-lua-gao-rau-thit-co-tang-gia-100261231163313255.htm
@@ -60,12 +60,9 @@
 - **[4] Ông Medvedev chỉ ra ‘trở ngại' khiến Ukraine chưa chấp nhận kết cục chiến tranh** – Tuổi Trẻ Thế giới · 12/30/2026 8:14:
   Ông Medvedev cho rằng Tổng thống Zelensky là 'trở ngại lớn nhất' đối với việc Ukraine chấp nhận kết cục của cuộc xung đột.
   https://tuoitre.vn/ong-medvedev-chi-ra-tro-ngai-khien-ukraine-chua-chap-nhan-ket-cuc-chien-tranh-100261230195058171.htm
-- **[4] Lần đầu tiên 5 'ông trùm' AI ra điều trần trước Quốc hội Mỹ** – Tuổi Trẻ Thế giới · 12/30/2026 5:07:
-  Lãnh đạo 5 tập đoàn công nghệ gồm OpenAI, Meta, Google, Anthropic và SpaceX sẽ cùng điều trần trước Quốc hội Mỹ về việc quản lý AI.
-  https://tuoitre.vn/lan-dau-tien-5-ong-trum-ai-ra-dieu-tran-truoc-quoc-hoi-my-100261230154345949.htm
-- **[4] Trung Quốc chỉ trích Đài Loan vì dự luật chip Mỹ** – Tuổi Trẻ Thế giới · 12/30/2026 3:09:
-  Bắc Kinh cho rằng việc Đài Loan tuyên bố chấp hành các quy định hạn chế trong dự luật chip sắp có hiệu lực của Mỹ là động thái đi ngược lại lợi ích chính các doanh nghiệp trên đảo.
-  https://tuoitre.vn/trung-quoc-chi-trich-dai-loan-vi-du-luat-chip-my-100261230144119574.htm
+- **[4] Ngân hàng phải đáp ứng nhu cầu thanh toán dịp Tết, ngăn chặn giao dịch lừa đảo** – Tuổi Trẻ Kinh doanh · 1/1/2027 6:47:00
+  Các ngân hàng phải bảo đảm ATM đủ tiền, chủ động đáp ứng nhu cầu giao dịch tăng cao dịp Tết Nguyên đán 2027, đồng thời ngừng cung cấp dịch vụ trực tuyến với khách hàng thuộc danh sách nghi vấn gian lận, lừa đảo.
+  https://tuoitre.vn/ngan-hang-phai-dap-ung-nhu-cau-thanh-toan-dip-tet-ngan-chan-giao-dich-lua-dao-100270101181403869.htm
 - **[4] Thuế VAT trở lại 10%, người dùng tính toán lại túi tiền** – Tuổi Trẻ Kinh doanh · 12/31/2026 11:19
   Thuế giá trị gia tăng chính thức được điều chỉnh trở lại về mức 10% với nhiều hàng hóa, dịch vụ từ ngày 1-1-2027 thay mức 8%. Các nhà bán lẻ, đơn vị kinh doanh đẩy mạnh triển khai chương trình kích cầu tiêu dùng để giữ ổ
   https://tuoitre.vn/thue-vat-tro-lai-10-nguoi-dung-tinh-toan-lai-tui-tien-100261231175658713.htm
@@ -75,3 +72,6 @@
 - **[4] Iran thừa nhận khó bán dầu, cảnh báo đáp trả mạnh nếu Mỹ tấn công** – Thanh Niên Thế giới · Thu, 31 Dec 26 2
   Ngoại trưởng Iran Abbas Araghchi ngày 31.12 tuyên bố Tehran đã sẵn sàng đối phó với một cuộc xung đột mới, giữa lúc truyền thông Mỹ đưa tin chính quyền Tổng thống Donald Trump đang cân nhắc các phương án quân sự đối với 
   https://thanhnien.vn/iran-thua-nhan-kho-ban-dau-canh-bao-dap-tra-manh-neu-my-tan-cong-185261231204124472.htm
+- **[4] Mỹ siết an ninh đêm giao thừa ở Quảng trường Thời đại giữa xung đột với Iran** – Thanh Niên Thế giới · Thu, 31 Dec 26 0
+  Giới chức Mỹ tăng cường an ninh dịp đón năm mới tại Quảng trường Thời đại ở New York do Mỹ "phải hoạt động trong một môi trường có mức độ đe dọa cao trong phần lớn thời gian năm 2026".
+  https://thanhnien.vn/my-siet-an-ninh-dem-giao-thua-o-quang-truong-thoi-dai-giua-xung-dot-voi-iran-185261231082931725.htm
