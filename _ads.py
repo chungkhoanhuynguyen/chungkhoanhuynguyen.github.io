@@ -8,7 +8,7 @@ TAG = ('<meta name="google-adsense-account" content="%s">\n'
        '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=%s" crossorigin="anonymous"></script>\n') % (PUB, PUB)
 n = 0
 for d, ds, fs in os.walk(ROOT):
-    ds[:] = [x for x in ds if not x.startswith(('.', '_')) and x != 'node_modules']
+    ds[:] = [x for x in ds if not x.startswith(('.', '_')) and x not in ('node_modules', 'nhandinhthitruong')]
     for f in fs:
         if not f.endswith('.html'): continue
         p = os.path.join(d, f); s = open(p, encoding='utf-8', errors='ignore').read()
@@ -40,7 +40,7 @@ def csp_ph(s):
     return s[:m.start(2)] + out + s[m.end(2):]
 m = 0
 for d, ds, fs in os.walk(ROOT):
-    ds[:] = [x for x in ds if not x.startswith(('.', '_')) and x != 'node_modules']
+    ds[:] = [x for x in ds if not x.startswith(('.', '_')) and x not in ('node_modules', 'nhandinhthitruong')]
     for f in fs:
         if not f.endswith('.html'): continue
         p = os.path.join(d, f); s = open(p, encoding='utf-8', errors='ignore').read(); s0 = s
@@ -138,7 +138,7 @@ def csp_ads(s):
     return s[:m.start(2)] + out + s[m.end(2):]
 na = 0
 for d, ds, fs in os.walk(ROOT):
-    ds[:] = [x for x in ds if not x.startswith(('.', '_')) and x != 'node_modules']
+    ds[:] = [x for x in ds if not x.startswith(('.', '_')) and x not in ('node_modules', 'nhandinhthitruong')]
     for f in fs:
         if not f.endswith('.html'): continue
         p = os.path.join(d, f); s = open(p, encoding='utf-8', errors='ignore').read()
@@ -160,7 +160,7 @@ TRE = ('<script id="tre3p">(function(w,d){var u=0;function L(){if(u)return;u=1;'
        'w.addEventListener("load",function(){setTimeout(L,4000)})})(window,document)</script>') % (GA_ID, PUB)
 nt = 0
 for d, ds, fs in os.walk(ROOT):
-    ds[:] = [x for x in ds if not x.startswith(('.', '_')) and x != 'node_modules']
+    ds[:] = [x for x in ds if not x.startswith(('.', '_')) and x not in ('node_modules', 'nhandinhthitruong')]
     for f in fs:
         if not f.endswith('.html'): continue
         p = os.path.join(d, f); s = open(p, encoding='utf-8', errors='ignore').read()
@@ -193,7 +193,7 @@ def th_hoa(s):
     return TB.sub(one, s)
 t = 0
 for d, ds, fs in os.walk(ROOT):
-    ds[:] = [x for x in ds if not x.startswith(('.', '_')) and x != 'node_modules']
+    ds[:] = [x for x in ds if not x.startswith(('.', '_')) and x not in ('node_modules', 'nhandinhthitruong')]
     for f in fs:
         if not f.endswith('.html'): continue
         p = os.path.join(d, f); s = open(p, encoding='utf-8', errors='ignore').read()
@@ -219,7 +219,7 @@ def csp_cf(s):
     return s[:m.start(2)] + out + s[m.end(2):]
 c = 0
 for d, ds, fs in os.walk(ROOT):
-    ds[:] = [x for x in ds if not x.startswith(('.', '_')) and x != 'node_modules']
+    ds[:] = [x for x in ds if not x.startswith(('.', '_')) and x not in ('node_modules', 'nhandinhthitruong')]
     for f in fs:
         if not f.endswith('.html'): continue
         p = os.path.join(d, f); s = open(p, encoding='utf-8', errors='ignore').read(); s0 = s
