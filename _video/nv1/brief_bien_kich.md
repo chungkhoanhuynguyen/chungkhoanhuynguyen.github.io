@@ -201,3 +201,11 @@ Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D
 - Luật: nêu đủ điều kiện; tra văn bản sửa/thay trong 60 ngày gần nhất; so cả với kỳ gần nhất. Bìa không dùng số giả định của nhân vật.
 - KHÔNG dùng nhân vật 'cuong' ở cảnh xấu. Không trùng: toàn bộ danh sách trước + các bài 31/12–2/1.
 - Mỗi biên kịch ≤18 lượt WebSearch/WebFetch. WiData KHÔNG gọi.
+
+## Bổ sung 1/1/2027 20:00 (lỗi người chấm bắt lượt 1/1 – 5 video 3/1 và 4/1)
+- Đi làm nước ngoài: kiểm NGÀNH được nhận theo thoả thuận trước khi chọn nghề nhân vật (BK thợ cơ khí phải đổi thành thợ xây).
+- Luật: không tự suy "khung này nghiêng về phạt nhẹ"; biểu đồ so các cách xử lý không được để hành vi sai trông "rẻ" hơn cách đúng (CN). Luật sắp thay: đóng dấu "sắp thay", ghi mốc mới theo báo nào.
+- Hết ưu đãi thuế: nói "trở về quy định cũ", không chốt mức nếu chưa mở nguồn (XG). Số một phần thuế phải ghi "chưa kể VAT".
+- Phép thử nợ–vàng so theo LÃI SUẤT, không chia tổng lãi cho số chỉ (VC). Giấy tờ của ai chỉ ghi số của người đó (SM).
+- Nghị định, biểu phí: mở trang GỐC của nơi ban hành, chắc hơn 2 bài báo trái nhau (SM).
+- File nháp của mỗi biên kịch để ở thư mục riêng /tmp/nhap_<KEY> (lượt này 2 lần ghi đè nhau ở /tmp/gen.py).
