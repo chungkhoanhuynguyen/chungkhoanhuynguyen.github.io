@@ -5,6 +5,9 @@ Dòng Short kênh phụ: lấy từ _video/yt/kp_lich_2312_2201.json (có `xong`
 import json, re, subprocess, os, unicodedata
 G = os.path.dirname(os.path.abspath(__file__)); R = "repos/chungkhoanhuynguyen/chungkhoanhuynguyen.github.io"
 P = json.load(open(G + "/yt/kp_lich_2312_2201.json")); P = P if isinstance(P, list) else P["rows"]
+# Bài ghi "CHUYEN sang" chưa chắc đã tải: xem `xong` ở danh sách mới.
+N = {r["key"]: r for r in json.load(open(G + "/yt/kp_lich_3012_0901.json"))}
+def dang(r): return bool(N[r["key"]].get("xong")) if r["key"] in N else bool(r.get("xong")) and "CHUYEN" not in str(r["xong"])
 C = G + "/kho_ma.json"; M = json.load(open(C)) if os.path.exists(C) else {}
 for lo in sorted({r["lo"] for r in P if r["lo"] + "/" + r["key"] not in M}):
     o = subprocess.run(["gh", "api", f"{R}/releases/tags/{lo}", "--jq", '.assets[]|select(.name|endswith(".mp4"))|[.name,.size,.digest]|@tsv'], capture_output=True, text=True).stdout
@@ -22,7 +25,7 @@ for r in P:
     k = r["lo"] + "/" + r["key"]
     if k not in M: thieu.append(k); continue
     s, h = M[k]
-    o.append("\t".join([f"KENH PHU - CHUA DANG\\KENH {r['kenh'][1:]} - {ten(r['ten_kenh'])}\\{r['ngay']} - {ten(r['title'])}.mp4", r["lo"], r["key"] + ".mp4", str(s), h, "da_dang" if r.get("xong") else "kho", r["title"]]))
+    o.append("\t".join([f"KENH PHU - CHUA DANG\\KENH {r['kenh'][1:]} - {ten(r['ten_kenh'])}\\{r['ngay']} - {ten(r['title'])}.mp4", r["lo"], r["key"] + ".mp4", str(s), h, "da_dang" if dang(r) else "kho", r["title"]]))
 p = [l.split("\t")[0].lower() for l in o]; assert len(p) == len(set(p)), "trùng tên"
 open(G + "/kho_du_phong_v2.tsv", "w").write("\n".join(o) + "\n")
 k = [l.split("\t") for l in o[1:] if "\tkho\t" in l]
