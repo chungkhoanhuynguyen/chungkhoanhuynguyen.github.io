@@ -209,3 +209,20 @@ Khi xong, trả lời NV1 (≤25 dòng): tên script, KEY, lô, số chữ, % 3D
 - Phép thử nợ–vàng so theo LÃI SUẤT, không chia tổng lãi cho số chỉ (VC). Giấy tờ của ai chỉ ghi số của người đó (SM).
 - Nghị định, biểu phí: mở trang GỐC của nơi ban hành, chắc hơn 2 bài báo trái nhau (SM).
 - File nháp của mỗi biên kịch để ở thư mục riêng /tmp/nhap_<KEY> (lượt này 2 lần ghi đè nhau ở /tmp/gen.py).
+
+## Bổ sung 2/1/2027 01:00 (NV1 – 1 video 4/1 thứ Hai 17:00 + 4 video 5/1 thứ Ba 07:00, 10:00, 12:00, 17:00)
+- HÔM NAY 2/1/2027 (thứ Bảy, 01:00 sáng). Tin mới nhất đọc được là 1/1/2027. Mốc truyện ≤ 3/1/2027 VÀ sau ngày ra tin. Ngân hàng, cơ quan nhà nước nghỉ 1/1 tới hết 3/1: nhân vật ra quầy thì để 30–31/12 (thứ Tư, thứ Năm) hoặc trước đó. Mùng 1 Tết Đinh Mùi = 6/2/2027. Kiểm THỨ bằng python datetime.
+- Mẫu chính lượt này (đọc 1 mẫu hợp đề): `_video/nv1/ql_luong_bangkok.py` (so nước), `_video/nv1/ql_chuyen_khoan_nham.py` (ngân hàng, luật), `_video/nv1/ql_phi_tin_nhan.py` (khoản tiền quen), `_video/nv1/ql_vang_cuoi.py` (so cách xử lý khoản nợ).
+- CÔNG THỨC: 1 khoản tiền quen + "bao nhiêu?". Tiêu đề ≤60 ký tự, mở bằng cụm người ta gõ tìm, có 1 SỐ TIỀN có nguồn trong 40 ký tự đầu.
+- Giữ MỌI luật 25/12–1/1 ở trên. Nháp để riêng /tmp/nhap_<KEY>. Lời không dùng "hôm nay", "hôm qua", "đêm qua": nói ngày cụ thể. Không "hư cấu". Không dùng nhân vật 'cuong'.
+- Ảnh File: chỉ dùng tệp đã có trong lô 20261221–20270102 (grep "File:" ở meta.json/script), hợp lời cảnh đó; không lặp 1 ảnh >2 lần trong phim.
+- Mỗi biên kịch ≤18 lượt WebSearch/WebFetch. WiData KHÔNG gọi.
+
+## Bổ sung 2/1/2027 02:00 (lỗi người chấm bắt lượt 2/1 – CH0401HQ, CH0501 BX LG HB DH)
+- Bậc đền theo bảng pháp luật là mức "không vượt quá": viết "cao nhất", không viết "thấp nhất" (BX).
+- Biểu đồ so các cách: không thanh nào của cách xấu (vay nóng, giữ tiền nhầm) ngắn hơn cách đúng; số tiền mỗi ngày phải đổi ra tổng số ngày thật (DH).
+- Video hướng dẫn khẩn cấp: nhân vật phải làm ĐÚNG việc nên làm, đúng lúc; không để nhân vật làm chậm rồi mới sửa ở lời giải (LG).
+- "Giữ lại/đóng băng" chưa phải "đã trả"; số đòi được phải kèm trạng thái (LG).
+- Phép thử A/B/C phải loại trừ trường hợp không áp dụng được (HB: bảo hiểm chỉ bảo vệ).
+- Đi làm nước ngoài: một năm có nhiều đợt tuyển, ghi rõ ĐỢT; khoản có điều kiện (ngày nghỉ có lương, tiền thôi việc) nói đủ điều kiện (HQ).
+- Từ 2/1 cảnh 'bars' đã vẽ dòng 'top' (đơn vị, nguồn) ở đầu khung, 2 dòng; viết ≤110 ký tự cho dễ đọc.

@@ -390,7 +390,22 @@ def bars(im, d, sc, t, box=BX):
     lw = int(min((x1-x0)*0.36, max(d.textlength(b[0], font=F("ExtraBold", 34)) for b in bs) + 20)); lw = max(lw, 150)
     fl = F("ExtraBold", min(fit(d, b[0], "ExtraBold", lw-16, 34).size for b in bs))
     avail = max(60, x1 - x0 - lw - 14 - tw - 6)
-    if sc.get("tag"): d.text((box[0]+28, box[1]+14), sc["tag"], font=F("Bold", 24), fill=DIM)
+    # NV1 2/1/2027: kịch bản ghi đơn vị + nguồn ở 'top' nhưng trước đây không vẽ -> dùng làm 'tag'; dài thì xuống 2 dòng, co chữ cho vừa khung
+    _tg = str(sc.get("tag") or sc.get("top") or "")
+    if _tg:
+        _w = box[2] - box[0] - 56; _f = F("Bold", 24); _ds = [_tg]
+        if "\n" in _tg or d.textlength(_tg, font=_f) > _w:
+            _ep = [x.strip() for x in _tg.split("\n") if x.strip()]
+            for _c in range(23, 12, -1):
+                _f = F("Bold", _c); _ds = []
+                for _e in _ep:
+                    _ds.append("")
+                    for _x in _e.split():
+                        _n = (_ds[-1] + " " + _x).strip()
+                        if d.textlength(_n, font=_f) <= _w: _ds[-1] = _n
+                        else: _ds.append(_x)
+                if len(_ds) <= 2: break
+        for _i, _x in enumerate(_ds[:3]): d.text((box[0]+28, box[1] + (14 if len(_ds) == 1 else 8) + _i*int(_f.size*1.15)), _x, font=_f, fill=DIM)
     sc["_hang"] = [(x0 - 14, y0 + rh*i + 4, x1 + 14, y0 + rh*(i+1) - 4) for i in range(n)]   # Studio 26/11: khung sáng
     for i, b in enumerate(bs):
         lab, v, col = b[0], b[1], b[2]; txt = b[3] if len(b) > 3 else fmtp(v)

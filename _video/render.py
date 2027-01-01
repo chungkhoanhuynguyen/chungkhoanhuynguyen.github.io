@@ -641,7 +641,7 @@ try:
     except Exception as _e: qc.append("CẢNH BÁO không kiểm được gói/nhạc: %s" % _e)
     try:  # QL1 11/11: tự bắt lỗi số trên phụ đề (vd "6.000.001 tháng", "tháng 15", chữ số dính chữ)
         _tx = open(os.path.join(OUT, key + ".srt"), encoding="utf-8").read()
-        for _m in re.findall(r"[^\n]*(?:\d{1,3}(?:\.\d{3}){2,}\d*\s*(?:triệu|tỷ|nghìn|tháng|năm)|tháng 1[3-9]\b(?![.,]\d)(?!\s*(?:triệu|nghìn|tỷ|đồng|đô|%|phần trăm))|tháng [2-9]\d\b(?![.,]\d)(?!\s*(?:triệu|nghìn|tỷ|đồng|đô|%|phần trăm))|\d[a-zA-ZÀ-ỹ]{2,})[^\n]*", _tx)[:5]:
+        for _m in re.findall(r"[^\n]*(?:\d{1,3}(?:\.\d{3}){2,}\d*\s*(?:triệu|tỷ|nghìn|tháng|năm)|tháng 1[3-9]\b(?![.,]\d)(?!\s*(?:triệu|nghìn|tỷ|đồng|đô|%|phần trăm))|tháng [2-9]\d\b(?![.,]\d)(?!\s*(?:công|ngày công|triệu|nghìn|tỷ|đồng|đô|%|phần trăm))|\d[a-zA-ZÀ-ỹ]{2,})[^\n]*", _tx)[:5]:
             _t = re.search(r"tháng (\d{2})\b", _m)   # QL1 22/12: "tháng 25" = kỳ trả nợ thứ 25 (CH2312LV bị chặn oan) – phim có nhắc "kỳ/tháng thứ 25" thì chỉ cảnh báo
             _ky = bool(_t and not re.search(r"\d{1,3}(?:\.\d{3}){2,}|\d[a-zA-ZÀ-ỹ]{2,}", _m) and re.search(r"(?:kỳ|tháng) (?:trả nợ )?(?:thứ )%s\b|\bkỳ %s\b" % (_t.group(1), _t.group(1)), _tx, re.I))
             qc.append(("CẢNH BÁO kỳ/tháng thứ mấy, nghe lại: " if _ky else "LỖI phụ đề số nghi sai: ") + _m.strip()[:80])
