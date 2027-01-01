@@ -58,7 +58,7 @@
   Các chuyến bay chở hàng, charter trở lại Cuba sau cuộc tập kích của Mỹ; Vòng đàm phán tiếp về Ukraine diễn ra trong tháng 1-2027.
   https://tuoitre.vn/tin-tuc-the-gioi-31-12-tong-thong-nga-my-dien-dam-ve-ukraine-cuba-nga-ukraine-ngung-ban-dip-nam-moi-100261231060133443.htm
 - **[4] Đầu năm mới, có ngân hàng chào lãi suất tiết kiệm tới 9,5%/năm** – Tuổi Trẻ Kinh doanh · 1/1/2027 11:01:0
-  Lãi suất tiết kiệm trực tuyến bất ngờ vượt 9%/năm ngay ngày đầu năm 2027 tại một số ngân hàng nhờ các chương trình ưu đãi. Trong đó, mức cao nhất lên tới 9,5%/năm đối với tiền gửi kỳ hạn 12-13 tháng.
+  Lãi suất tiết kiệm trực tuyến bất ngờ vượt 9%/năm ngay ngày đầu năm 2027 tại một số ngân hàng nhờ các chương trình ưu đãi. Trong đó mức cao nhất lên tới 9,5%/năm đối với tiền gửi kỳ hạn 12-13 tháng.
   https://tuoitre.vn/dau-nam-moi-co-ngan-hang-chao-lai-suat-tiet-kiem-toi-95-nam-100270101224021905.htm
 - **[4] Ngân hàng phải đáp ứng nhu cầu thanh toán dịp Tết, ngăn chặn giao dịch lừa đảo** – Tuổi Trẻ Kinh doanh · 1/1/2027 6:47:00
   Các ngân hàng phải bảo đảm ATM đủ tiền, chủ động đáp ứng nhu cầu giao dịch tăng cao dịp Tết Nguyên đán 2027, đồng thời ngừng cung cấp dịch vụ trực tuyến với khách hàng thuộc danh sách nghi vấn gian lận, lừa đảo.
