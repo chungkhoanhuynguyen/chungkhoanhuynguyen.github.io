@@ -32,13 +32,17 @@ function ve(){if(!box)return;var l=list().slice(0,MAX),an=box.hasAttribute("data
    return '<li><a class="m" href="/ma/'+m+'.html">'+m+'</a><span class="g">'+g+"</span>"+(s?'<span class="d" role="img" aria-label="'+den+'" title="'+den+'">'+s.rows.map(function(x){return '<i class="'+e(x.den)+'"></i>'}).join("")+"</span>":"<span></span>")+'<button type="button" class="x" data-x="'+m+'" aria-label="Bỏ theo dõi '+m+'">×</button>'+
     (t?'<span class="t">'+dm(t[1])+": "+(u?'<a href="'+e(u)+'" target="_blank" rel="noopener nofollow">'+e(t[5])+"</a>":e(t[5]))+"</span>":"")+"</li>"}).join("")+"</ul>";
   h+='<form autocomplete="off"><input maxlength="3" placeholder="Thêm mã, VD: HPG" aria-label="Thêm mã theo dõi" autocapitalize="characters"><button type="submit">Thêm mã</button></form><p aria-live="polite">'+e(nhac)+"</p>";
-  box.innerHTML=h;nhac=""})}
+  h+=cai();box.innerHTML=h;nhac=""})}
+/* E8: mời thêm vào màn hình chính. Android/Chrome: nút mở hộp thoại của máy. iPhone: Safari không cho mở tự động nên ghi cách làm. */
+function cai(){if(W.navigator.standalone||(W.matchMedia&&matchMedia("(display-mode:standalone)").matches))return"";
+ if(W.hnCai)return'<p class="cai">Mở lại nhanh, xem được cả khi mất mạng:</p><form class="cai" onsubmit="return false"><button type="button" data-cai>Thêm vào màn hình chính</button></form>';
+ return /iPhone|iPad/.test(navigator.userAgent)&&/Safari/.test(navigator.userAgent)&&!/CriOS|FxiOS|FBAN|FBAV|Zalo/.test(navigator.userAgent)?'<p class="cai">Mở lại nhanh trên iPhone: bấm nút Chia sẻ của Safari, chọn "Thêm vào MH chính".</p>':""}
 function moi(){nut();ve()}
 css();nut();
 document.addEventListener("click",function(v){var b=v.target.closest&&v.target.closest("[data-td]");if(b){toggle(b.getAttribute("data-td"));moi()}});
-if(box){box.addEventListener("click",function(v){var b=v.target.closest("[data-x]");if(b){toggle(b.getAttribute("data-x"));moi()}});
+if(box){box.addEventListener("click",function(v){var k=v.target.closest("[data-cai]");if(k&&W.hnCai){var H=W.hnCai;W.hnCai=null;H.prompt();H.userChoice.then(function(r){try{if(W.hnDo)hnDo("moi_man_hinh_chinh",{chon:r.outcome})}catch(x){}ve()}).catch(ve);return}var b=v.target.closest("[data-x]");if(b){toggle(b.getAttribute("data-x"));moi()}});
  box.addEventListener("submit",function(v){v.preventDefault();var m=(box.querySelector("input").value||"").trim().toUpperCase(),l=list();
   if(!ok(m))nhac="Mã cổ phiếu gồm 3 ký tự, ví dụ HPG.";else if(l.indexOf(m)>=0)nhac=m+" đã có trong danh sách.";else if(l.length>=MAX)nhac="Đã đủ "+MAX+" mã. Bỏ bớt một mã rồi thêm "+m+".";
   else{get("/data/c/live.bin").then(function(L){if(L&&L.b&&!L.b[m])nhac="Chưa thấy mã "+m+" trên bảng giá, anh chị kiểm tra lại.";else{toggle(m);nhac="Đã lưu "+m+"."}moi()});return}ve()});
- if(W.HN&&HN.watch)HN.watch.on(moi);W.addEventListener("storage",function(v){if(v.key==="hn_watch"&&!W.HN)moi()});ve()}
+ if(W.HN&&HN.watch)HN.watch.on(moi);document.addEventListener("hn-cai",function(){if(!box.contains(document.activeElement))ve()});W.addEventListener("storage",function(v){if(v.key==="hn_watch"&&!W.HN)moi()});ve()}
 })();

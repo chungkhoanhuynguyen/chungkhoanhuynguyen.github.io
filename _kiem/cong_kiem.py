@@ -10,7 +10,7 @@ def first(pat):
     return "/" + os.path.relpath(L[-1], ROOT) if L else None
 PAGES = {  # trang: các khối bắt buộc (bộ chọn CSS)
     "/index.html": ["#thegioi", "#banggia", "#soima", "#bctc"],
-    "/soi-ma-mien-phi.html": ["#soima"],
+    "/soi-ma-mien-phi.html": ["#soima", "link[rel=manifest]"],
     "/ma/HPG.html": ["table.mt"],
     "/ma/index.html": [],
     "/f0/index.html": [],

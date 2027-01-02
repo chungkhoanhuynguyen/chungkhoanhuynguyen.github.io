@@ -2,7 +2,7 @@
 (function(){
 var b=document.getElementById('bts-gui'),o=document.getElementById('bts-5'),m=document.getElementById('bts-bao');
 if(!b||!o)return;
-var U=location.origin+'/ban-tin-sang.html';
+var U=location.origin+'/ban-tin-sang.html?utm_source=chia_se';
 function tin(){var d=document.querySelector('.meta'),t=['BẢN TIN SÁNG – '+(d?d.textContent.replace(/^Cập nhật /,''):'')];
 [].forEach.call(o.children,function(l){var h=l.querySelector('.h');t.push('• '+h.textContent+': '+l.textContent.slice(h.textContent.length).trim())});return t.join('\n')}
 function bao(s){m.textContent=s}

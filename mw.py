@@ -101,30 +101,8 @@ try:
     vn_close, vn_ch = d[0], d[1]; vn = vn_close / (1 + vn_ch / 100)
 except Exception as e:
     print("chỉ số lỗi", e)
-# đóng góp điểm (ước tính theo vốn hóa, không tính free-float)
-prev_tot = sum(r["mc"] / (1 + r["ch"] / 100) for r in rows)
-for r in rows: r["pt"] = (vn or 1700) * (r["mc"] / (1 + r["ch"] / 100)) / prev_tot * (r["ch"] / 100)
-lead = sorted(rows, key=lambda r: -r["pt"])
-up = [[r["s"], round(r["pt"], 2)] for r in lead[:10] if r["pt"] > 0]
-dn = [[r["s"], round(r["pt"], 2)] for r in lead[::-1][:10] if r["pt"] < 0]
-heat = [[r["s"], round(r["mc"] / 1e9), round(r["ch"], 2), r["n"]] for r in rows[:60]]
-topv = [[r["s"], round(r["v"] / 1e9, 1), round(r["ch"], 2)] for r in sorted(rows, key=lambda r: -r["v"])[:10]]
-intr = old.get("intraday", []) if old.get("date") == today else []
-in_session = now.weekday() < 5 and ("09:00" <= hm <= "15:05")
-if in_session and (not intr or intr[-1][0] != hm): intr.append([hm, adv, unc, dec])
-nganh_ch = {}
-for r in rows[:150]:
-    g = nganh_ch.setdefault(r["n"], [0, 0]); g[0] += r["mc"] * r["ch"]; g[1] += r["mc"]
-sec = sorted([[k, round(v[0] / v[1], 2)] for k, v in nganh_ch.items() if v[1] > 0], key=lambda x: -x[1])
-hncodec.dump(dict(updated=now.strftime("%H:%M %d/%m/%Y"), date=today, n=len(rows), breadth=[adv, unc, dec], intraday=intr,
-                  up=up, dn=dn, heat=heat, topv=topv, sec=sec,
-                  vn=[round(vn_close, 2) if vn_close else None, round(vn_ch, 2) if vn_ch is not None else None], vn_prev=vn),
-             "data/mw.bin")
-hncodec.drop("data/mw.json")
-if len(rows) > 100:  # bản đồ ngành cho trang /ma/ (mục "Cổ phiếu cùng ngành")
-    hncodec.dump({"updated": now.strftime("%H:%M %d/%m/%Y"), "m": {**(hncodec.load("data/sec.bin", {}) or {}).get("m", {}), **{r["s"]: r["n"] for r in rows}}}, "data/sec.bin")
-
-# Bảng giá + nến trong phiên. Ngày nghỉ (giá cao/thấp/đóng của VN-Index trùng phiên trước) thì giữ bản cũ.
+# (2/1/2027 Phòng Web) Hôm nay có phiên không? Ngày lễ, cuối tuần, trước giờ mở cửa: nguồn vẫn trả giá phiên trước. Bản cũ chỉ so cao/thấp/đóng
+# của VN-Index; hai nguồn lệch nhau giá thấp nhất (31/12: 1.565,89 và 1.568,01) nên ngày lễ 1/1 bị ghi thành "Phiên 01/01". Giờ so giá đóng cửa của mọi mã.
 def last_bar(sym):
     r = (hncodec.load("data/c/recent.bin", {}) or {}).get("b", {}).get(sym)
     if r: return r[-1]
@@ -133,15 +111,47 @@ def last_bar(sym):
         d = datetime.date.fromisoformat(j["d0"]) + datetime.timedelta(days=sum(j["g"]))
         return [d.isoformat(), j["o"][-1], j["h"][-1], j["l"][-1], j["c"][-1]]
     return None
+def phien_cu(live, rc, ngay, today):
+    """True nếu bảng giá lấy về vẫn là của phiên `ngay` (trước hôm nay): ≥ 97% mã có giao dịch phiên đó có giá đúng bằng giá đóng cửa."""
+    if not ngay or ngay >= today: return False
+    so = [abs(live[s][3] - b[-1][4]) <= 1 for s, b in rc.items() if b and b[-1][0] == ngay and s in live and live[s][4] > 0]
+    return len(so) >= 200 and sum(so) >= 0.97 * len(so)
 lb = last_bar("VNINDEX")
-stale = bool(lb and lb[0] < today and "VNINDEX" in LIVE and all(abs(a - b) <= 1 for a, b in zip(LIVE["VNINDEX"][1:4], lb[2:5])))
+stale = phien_cu(LIVE, (hncodec.load("data/c/recent.bin", {}) or {}).get("b", {}), lb and lb[0], today)
+phien, gio = (lb[0], "15:00") if stale else (today, hm)   # nhãn phiên ghi lên web
+# đóng góp điểm (ước tính theo vốn hóa, không tính free-float)
+prev_tot = sum(r["mc"] / (1 + r["ch"] / 100) for r in rows)
+for r in rows: r["pt"] = (vn or 1700) * (r["mc"] / (1 + r["ch"] / 100)) / prev_tot * (r["ch"] / 100)
+lead = sorted(rows, key=lambda r: -r["pt"])
+up = [[r["s"], round(r["pt"], 2)] for r in lead[:10] if r["pt"] > 0]
+dn = [[r["s"], round(r["pt"], 2)] for r in lead[::-1][:10] if r["pt"] < 0]
+heat = [[r["s"], round(r["mc"] / 1e9), round(r["ch"], 2), r["n"]] for r in rows[:60]]
+topv = [[r["s"], round(r["v"] / 1e9, 1), round(r["ch"], 2)] for r in sorted(rows, key=lambda r: -r["v"])[:10]]
+intr = old.get("intraday", []) if old.get("date") == phien else []
+in_session = not stale and now.weekday() < 5 and ("09:00" <= hm <= "15:05")
+if in_session and (not intr or intr[-1][0] != hm): intr.append([hm, adv, unc, dec])
+nganh_ch = {}
+for r in rows[:150]:
+    g = nganh_ch.setdefault(r["n"], [0, 0]); g[0] += r["mc"] * r["ch"]; g[1] += r["mc"]
+sec = sorted([[k, round(v[0] / v[1], 2)] for k, v in nganh_ch.items() if v[1] > 0], key=lambda x: -x[1])
+hncodec.dump(dict(updated=gio + datetime.date.fromisoformat(phien).strftime(" %d/%m/%Y"), date=phien, n=len(rows), breadth=[adv, unc, dec], intraday=intr,
+                  up=up, dn=dn, heat=heat, topv=topv, sec=sec,
+                  vn=[round(vn_close, 2) if vn_close else None, round(vn_ch, 2) if vn_ch is not None else None], vn_prev=vn),
+             "data/mw.bin")
+hncodec.drop("data/mw.json")
+if len(rows) > 100:  # bản đồ ngành cho trang /ma/ (mục "Cổ phiếu cùng ngành")
+    hncodec.dump({"updated": now.strftime("%H:%M %d/%m/%Y"), "m": {**(hncodec.load("data/sec.bin", {}) or {}).get("m", {}), **{r["s"]: r["n"] for r in rows}}}, "data/sec.bin")
+
+# Bảng giá + nến trong phiên
 write = now.weekday() < 5 and hm >= "09:00" and bool(LIVE) and not stale
 why = "ghi bảng giá"
-if write:
+if stale and LIVE:
+    hncodec.dump({"d": phien, "t": gio, "b": LIVE}, "data/c/live.bin"); why = "chưa có phiên mới, ghi đúng phiên %s" % phien
+elif write:
     hncodec.dump({"d": today, "t": hm, "b": LIVE}, "data/c/live.bin")
 elif not os.path.exists("data/c/live.bin") and LIVE and lb:
     hncodec.dump({"d": lb[0], "t": "15:00", "b": LIVE}, "data/c/live.bin"); why = "tạo bảng giá phiên %s" % lb[0]
 else:
-    why = "ngày nghỉ, giữ bảng cũ" if stale else "ngoài giờ, giữ bảng cũ"
+    why = "ngoài giờ, giữ bảng cũ"
 hncodec.drop("data/c/live.json")
 print("ok", len(rows), adv, unc, dec, len(intr), len(LIVE), why)

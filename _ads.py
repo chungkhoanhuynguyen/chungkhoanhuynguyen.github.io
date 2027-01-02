@@ -226,3 +226,14 @@ for d, ds, fs in os.walk(ROOT):
         s = csp_cf(s)
         if s != s0: open(p, 'w', encoding='utf-8').write(s); c += 1
 print("mo CSP cloudflare beacon", c, "trang")
+
+# E8 (2/1/2027 Phòng Web): khai báo ứng dụng web (thêm vào màn hình chính) ở trang chủ, trang Soi mã, bản tin sáng. Chạy mất mạng: /sw.js do ph.js bật.
+MF = '<link rel="manifest" href="/manifest.webmanifest">\n'
+k = 0
+for f in ("index.html", "soi-ma-mien-phi.html", "ban-tin-sang.html"):
+    p = os.path.join(ROOT, f)
+    if not os.path.exists(p): continue
+    s = open(p, encoding='utf-8', errors='ignore').read()
+    if 'rel="manifest"' in s or '</head>' not in s: continue
+    open(p, 'w', encoding='utf-8').write(s.replace('</head>', MF + '</head>', 1)); k += 1
+print("gan manifest", k, "trang")
