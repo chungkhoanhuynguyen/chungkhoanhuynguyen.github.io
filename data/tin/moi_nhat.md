@@ -6,9 +6,6 @@
 - **[7] Mỹ - Israel nối lại chiến dịch không kích, Iran đáp trả** – VnExpress Thế giới · Sat, 02 Jan 2027
   Mỹ và Israel nối lại chiến dịch tấn công Iran, nhắm vào cơ sở hạt nhân và hàng loạt quan chức cấp cao nước này, khiến Tehran đáp trả bằng cách tập kích các mục tiêu ở Trung Đông.
   https://vnexpress.net/my-israel-mo-chien-dich-tan-cong-lon-vao-iran-5162735-tong-thuat.html
-- **[7] Iran: Mỹ, Israel tấn công 27/31 tỉnh thành và cơ sở hạt nhân Fordo** – Tuổi Trẻ Thế giới · 1/2/2027 9:14:00
-  Iran tuyên bố chiến dịch đáp trả Mỹ - Israel mang tên 'Chiến thắng hiển nhiên' sẽ tấn công lớn vào các mục tiêu Mỹ - Israel. Trong khi đó, một quan chức Mỹ cho biết nước này lần đầu dùng 'mẹ của các loại bom' trong cuộc 
-  https://tuoitre.vn/iran-tan-cong-dap-tra-my-israel-washington-dung-me-cua-cac-loai-bom-100270102090236827.htm
 - **[7] Mỹ 'chặn cửa' xe Trung Quốc: Ai mừng, ai lo?** – Tuổi Trẻ Thế giới · 1/1/2027 9:09:00
   Sắc lệnh cấm mới của Mỹ không chỉ tác động đến các hãng xe Trung Quốc, mà có thể còn làm thay đổi cục diện cạnh tranh của ngành ô tô toàn cầu.
   https://tuoitre.vn/my-chan-cua-xe-trung-quoc-ai-mung-ai-lo-100270101210025733.htm
@@ -24,6 +21,9 @@
 - **[6] Trung Quốc tuyên bố 'đáp trả' vụ Mỹ cấm nhập khẩu xe** – Tuổi Trẻ Thế giới · 1/1/2027 2:16:00
   Bắc Kinh chỉ trích quyết định của ông Trump cấm xe Trung Quốc tại thị trường Mỹ là hành động bảo hộ thương mại.
   https://tuoitre.vn/trung-quoc-tuyen-bo-dap-tra-vu-my-cam-nhap-khau-xe-100270101140027836.htm
+- **[6] Chiến sự Trung Đông leo thang, Iran cấm tàu dầu cập cảng vùng Vịnh** – Thanh Niên Thế giới · Sat, 02 Jan 27 1
+  Theo truyền thông quốc tế, Mỹ và Israel không kích 27 trong 31 tỉnh của Iran, đánh trúng cơ sở hạt nhân Fordo và thả "mẹ của các loại bom" xuống Iran. Đáp trả, Iran phóng tên lửa khắp khu vực và cấm tàu dầu cập cảng vùng
+  https://thanhnien.vn/chien-su-trung-dong-leo-thang-iran-cam-tau-dau-cap-cang-vung-vinh-185270102135115769.htm
 - **[5] Rộ tin hầm trú ẩn của Lãnh tụ tối cao Iran Mojtaba Khamenei bị Mỹ, Israel không kích** – Tuổi Trẻ Thế giới · 1/2/2027 12:35:0
   Báo New York Times dẫn lời hai quan chức cấp cao Iran tiết lộ hầm trú ẩn của Lãnh tụ tối cao Iran Mojtaba Khamenei tại thành phố Mashhad, đông bắc Iran, đã bị tấn công.
   https://tuoitre.vn/ro-tin-ham-tru-an-cua-lanh-tu-toi-cao-iran-mojtaba-khamenei-bi-my-israel-khong-kich-100270102100957557.htm
@@ -60,18 +60,18 @@
 - **[4] Các thị trường tăng mua, xuất khẩu rau quả lần đầu vượt 10 tỷ USD** – VnExpress Kinh doanh · Wed, 30 Dec 2026
   Xuất khẩu rau quả Việt Nam lần đầu vượt 10 tỷ USD, cả 10 thị trường lớn nhất tăng mua mạnh, nổi bật Trung Quốc, Mỹ, Hà Lan, Đức.
   https://vnexpress.net/cac-thi-truong-tang-mua-xuat-khau-rau-qua-lan-dau-vuot-10-ty-usd-5161472.html
+- **[4] Iran tuyên bố tấn công Hạm đội 5 của Mỹ; Loạt tên lửa mới bay vào Israel** – Tuổi Trẻ Thế giới · 1/2/2027 2:58:00
+  Tại Israel, 108 người bị thương khi vội vã chạy đến nơi trú ẩn. Tại Iran, ít nhất 13 người thiệt mạng và 20 người khác bị thương trong các cuộc tấn công mới của Mỹ và Israel nhằm vào tỉnh Fars.
+  https://tuoitre.vn/iran-tuyen-bo-tan-cong-ham-doi-5-cua-my-loat-ten-lua-moi-bay-vao-israel-100270102141402154.htm
+- **[4] Tòa án Trung Quốc tuyên bố Tập đoàn Bất động sản Evergrande phá sản** – Tuổi Trẻ Thế giới · 1/2/2027 1:50:00
+  Tòa án xác định Tập đoàn Evergrande không còn khả năng thanh toán các khoản nợ đến hạn, đồng thời tổng tài sản hiện có không đủ để chi trả các nghĩa vụ nợ.
+  https://tuoitre.vn/toa-an-trung-quoc-tuyen-bo-tap-doan-bat-dong-san-evergrande-pha-san-100270102130844821.htm
+- **[4] Nghi vấn Phó thư ký Hội đồng An ninh quốc gia tối cao Iran thiệt mạng** – Tuổi Trẻ Thế giới · 1/2/2027 9:14:00
+  Iran tuyên bố chiến dịch đáp trả Mỹ - Israel mang tên 'Chiến thắng hiển nhiên' sẽ tấn công lớn vào các mục tiêu Mỹ - Israel. Trong khi đó, một quan chức Mỹ cho biết nước này lần đầu dùng 'mẹ của các loại bom' trong cuộc 
+  https://tuoitre.vn/iran-tan-cong-dap-tra-my-israel-washington-dung-me-cua-cac-loai-bom-100270102090236827.htm
 - **[4] Tin tức thế giới 2-1: Lệnh ngừng bắn Nga - Ukraine kết thúc; Anh rút nhân viên ngoại giao khỏi Iran** – Tuổi Trẻ Thế giới · 1/2/2027 5:55:00
   Lệnh ngừng bắn năm mới Nga - Ukraine kết thúc; Anh thông báo tạm rút nhân viên ngoại giao khỏi Iran do tình hình an ninh.
   https://tuoitre.vn/tin-tuc-the-gioi-2-1-lenh-ngung-ban-nga-ukraine-ket-thuc-anh-rut-nhan-vien-ngoai-giao-khoi-iran-100270102054410153.htm
 - **[4] Trước khả năng Mỹ không kích trở lại, Iran tuyên bố cứng rắn 'sẵn sàng chiến đấu'** – Tuổi Trẻ Thế giới · 1/1/2027 9:03:00
   Iran tuyên bố sẵn sàng đối đầu nếu Mỹ tiếp tục tấn công, đồng thời thúc đẩy đối thoại với các nước khu vực.
   https://tuoitre.vn/truoc-kha-nang-my-khong-kich-tro-lai-iran-tuyen-bo-cung-ran-san-sang-chien-dau-100270101084252038.htm
-- **[4] Tin tức thế giới 1-1-2027: Chủ tịch Cuba nói về đối thoại với Mỹ; Tổng thống Ukraine kêu gọi người dân tiếp tục chiến đấu** – Tuổi Trẻ Thế giới · 1/1/2027 6:36:00
-  Ông Zelensky gọi Ukraine là 'con sư tử bị thương'; Bé gái 9 tuổi bị sát hại ở Hungary, gây chấn động cả nước.
-  https://tuoitre.vn/tin-tuc-the-gioi-1-1-2027-chu-tich-cuba-noi-ve-doi-thoai-voi-my-tong-thong-ukraine-keu-goi-nguoi-dan-tiep-tuc-chien-dau-100270101051902049.htm
-- **[4] Đầu năm mới, có ngân hàng chào lãi suất tiết kiệm tới 9,5%/năm** – Tuổi Trẻ Kinh doanh · 1/1/2027 11:01:0
-  Lãi suất tiết kiệm trực tuyến bất ngờ vượt 9%/năm ngay ngày đầu năm 2027 tại một số ngân hàng nhờ các chương trình ưu đãi. Trong đó mức cao nhất lên tới 9,5%/năm đối với tiền gửi kỳ hạn 12-13 tháng.
-  https://tuoitre.vn/dau-nam-moi-co-ngan-hang-chao-lai-suat-tiet-kiem-toi-95-nam-100270101224021905.htm
-- **[4] Ngân hàng phải đáp ứng nhu cầu thanh toán dịp Tết, ngăn chặn giao dịch lừa đảo** – Tuổi Trẻ Kinh doanh · 1/1/2027 6:47:00
-  Các ngân hàng phải bảo đảm ATM đủ tiền, chủ động đáp ứng nhu cầu giao dịch tăng cao dịp Tết Nguyên đán 2027, đồng thời ngừng cung cấp dịch vụ trực tuyến với khách hàng thuộc danh sách nghi vấn gian lận, lừa đảo.
-  https://tuoitre.vn/ngan-hang-phai-dap-ung-nhu-cau-thanh-toan-dip-tet-ngan-chan-giao-dich-lua-dao-100270101181403869.htm
