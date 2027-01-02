@@ -1,0 +1,399 @@
+[
+ {
+  "key": "SN0201VANG",
+  "tieu_de": "Giá vàng trong nước đắt hơn thế giới 20 triệu: ai chịu thiệt?",
+  "hook": [
+   "VÀNG TRONG NƯỚC",
+   "ĐẮT HƠN 20 TRIỆU?"
+  ],
+  "nhan": "GIÁ VÀNG · 2/1/2027",
+  "short_caption": "Sáng 2/1/2027 vàng miếng SJC mua vào 129,1 – bán ra 133,1 triệu đồng/lượng, cao hơn giá thế giới quy đổi khoảng 20,2 triệu (chưa thuế, phí). Nguồn: Góc nhìn pháp lý, Kenh14, Báo Nghệ An 2/1/2027; Ngôi Sao 26/12/2026.",
+  "tags": [
+   "giavang",
+   "giavanghomnay",
+   "vangsjc",
+   "vangmieng",
+   "vangthegioi",
+   "huynguyenchungkhoan"
+  ],
+  "toc": 1.0,
+  "nhac": "lofi",
+  "music_db": -2,
+  "hieu_ung": 1,
+  "kieu": "dieu_tra",
+  "theo_doi_som": true,
+  "cau_hoi": {
+   "chu_to": "ANH CHỊ NGHĨ SAO?",
+   "loi": "Theo anh chị, khoản chênh 20 triệu với thế giới sắp tới, A: sẽ hẹp lại, hay B: vẫn giữ như vậy, và vì sao?",
+   "loi_doc": "Theo anh chị, khoản chênh hai mươi triệu với thế giới sắp tới, A: sẽ hẹp lại, hay B: vẫn giữ như vậy, và vì sao?",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "KHOẢN CHÊNH 20 TRIỆU",
+    "dong": [
+     [
+      "A: SẼ HẸP LẠI",
+      64,
+      "vang"
+     ],
+     [
+      "HAY",
+      56,
+      "trang"
+     ],
+     [
+      "B: VẪN GIỮ",
+      64,
+      "do"
+     ]
+    ]
+   }
+  },
+  "keo_web": {
+   "chu_to": "THEO DÕI MỖI NGÀY",
+   "loi": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chungkhoanhuynguyen.com.",
+   "loi_doc": "Tin nóng chạm túi tiền, em cập nhật mỗi ngày trên chứng khoán Huy Nguyễn chấm com.",
+   "anh": [],
+   "the": {
+    "loai": "lon",
+    "tieu": "CHUNGKHOANHUYNGUYEN.COM",
+    "dong": [
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      " ",
+      120,
+      "trang"
+     ],
+     [
+      "TIỀN · NHÀ · CHỨNG KHOÁN",
+      50,
+      "vang"
+     ],
+     [
+      "CẬP NHẬT MỖI NGÀY",
+      50,
+      "trang"
+     ]
+    ]
+   }
+  },
+  "video_lien_quan": "https://youtu.be/tRG8MZcVm1A",
+  "broll": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_crystallization_phenomenon_when_liquid_gold_solidifies_is_full_of_dendrites..webm",
+    "tu": 0,
+    "den": 10
+   },
+   {
+    "url": "broll/nha_1.mp4",
+    "tu": 0,
+    "den": 18
+   },
+   {
+    "url": "broll/nganhang_2.mp4",
+    "tu": 0,
+    "den": 18
+   },
+   {
+    "url": "broll/nha_2.mp4",
+    "tu": 0,
+    "den": 18
+   }
+  ],
+  "broll_tim": "gold bullion bars",
+  "nguon_nen_ngan": "cảnh 3D tự dựng, Wikimedia Commons",
+  "canh": [
+   {
+    "chu_to": "ĐẮT HƠN 20 TRIỆU?",
+    "loi": "Anh chị mua một lượng vàng miếng, có biết mình đang trả cao hơn giá thế giới hơn 20 triệu đồng không? Xem đến cuối nhé, điều thứ hai mới bất ngờ. Sáng 2/1/2027, vàng miếng SJC bán ra 133,1 triệu đồng một lượng.",
+    "loi_doc": "Anh chị mua một lượng vàng miếng, có biết mình đang trả cao hơn giá thế giới hơn hai mươi triệu đồng không? Xem đến cuối nhé, điều thứ hai mới bất ngờ. Sáng mùng hai tháng một năm hai nghìn không trăm hai mươi bảy, vàng miếng SJC bán ra một trăm ba mươi ba phẩy một triệu đồng một lượng.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "VÀNG MIẾNG SJC SÁNG 2/1/2027",
+     "dong": [
+      [
+       "133,1 TRIỆU",
+       104,
+       "vang"
+      ],
+      [
+       "BÁN RA MỖI LƯỢNG",
+       56,
+       "trang"
+      ]
+     ],
+     "nguon": "Góc nhìn pháp lý 2/1/2027"
+    },
+    "tu_khoa": [
+     "20 triệu",
+     "133,1 triệu"
+    ],
+    "dt": {
+     "loai": "lat",
+     "hoi": [
+      "MUA 1 LƯỢNG VÀNG",
+      "TRẢ DƯ 20 TRIỆU?"
+     ],
+     "lat": "ĐIỀU THỨ 2 MỚI BẤT NGỜ",
+     "tu": "điều thứ hai",
+     "phu": "Góc nhìn pháp lý 2/1/2027"
+    }
+   },
+   {
+    "chu_to": "THẾ GIỚI BAO NHIÊU?",
+    "loi": "Còn vàng thế giới, phiên cuối năm 2026 vừa tăng hơn 50 đô la, lên 3.575 đô la mỗi ounce. Đổi ra tiền Việt theo mức 26.200 đồng một đô, một lượng chỉ khoảng 112,9 triệu đồng. Vậy là giá trong nước cao hơn khoảng 20,2 triệu. Phép đổi này chưa tính thuế và phí, nên phần chênh thật sẽ nhỏ hơn.",
+    "loi_doc": "Còn vàng thế giới, phiên cuối năm hai nghìn không trăm hai mươi sáu vừa tăng hơn năm mươi đô la, lên ba nghìn năm trăm bảy mươi lăm đô la mỗi ounce. Đổi ra tiền Việt theo mức hai mươi sáu nghìn hai trăm đồng một đô, một lượng chỉ khoảng một trăm mười hai phẩy chín triệu đồng. Vậy là giá trong nước cao hơn khoảng hai mươi phẩy hai triệu. Phép đổi này chưa tính thuế và phí, nên phần chênh thật sẽ nhỏ hơn.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "MỘT LƯỢNG VÀNG (TRIỆU ĐỒNG)",
+     "nguon": "Góc nhìn pháp lý 2/1/2027; chưa thuế, phí",
+     "hang": [
+      [
+       "THẾ GIỚI QUY ĐỔI",
+       112.9
+      ],
+      [
+       "SJC BÁN RA",
+       133.1
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 160,
+     "min": 0,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "112,9 triệu",
+     "20,2 triệu"
+    ]
+   },
+   {
+    "chu_to": "MỘT CHỈ THÌ SAO?",
+    "loi": "Nhà mình ít ai mua cả lượng, nên em chia nhỏ ra một chỉ. Một chỉ vàng miếng SJC bán 13 triệu 310 nghìn đồng. Nếu tính theo giá thế giới thì chỉ khoảng 11 triệu 290 nghìn. Tức là mỗi chỉ cầm về, anh chị trả cao hơn khoảng 2 triệu đồng.",
+    "loi_doc": "Nhà mình ít ai mua cả lượng, nên em chia nhỏ ra một chỉ. Một chỉ vàng miếng SJC bán mười ba triệu ba trăm mười nghìn đồng. Nếu tính theo giá thế giới thì chỉ khoảng mười một triệu hai trăm chín mươi nghìn. Tức là mỗi chỉ cầm về, anh chị trả cao hơn khoảng hai triệu đồng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "MỘT CHỈ VÀNG (NGHÌN ĐỒNG)",
+     "nguon": "Kenh14, Góc nhìn pháp lý 2/1/2027; tự chia 10",
+     "hang": [
+      [
+       "THẾ GIỚI QUY ĐỔI",
+       11290
+      ],
+      [
+       "SJC BÁN RA",
+       13310
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 16000,
+     "min": 0,
+     "nd": 0
+    },
+    "tu_khoa": [
+     "13 triệu 310 nghìn",
+     "2 triệu"
+    ]
+   },
+   {
+    "chu_to": "BÁN LẠI ĐƯỢC MẤY?",
+    "loi": "Vậy khoản 20 triệu ấy có mất luôn không? Câu trả lời là chưa hẳn. Khi anh chị bán lại, tiệm mua vào 129,1 triệu, vẫn cao hơn giá thế giới quy đổi khoảng 16,2 triệu. Cái mất ngay là khoảng chênh giữa mua và bán, đúng 4 triệu đồng mỗi lượng.",
+    "loi_doc": "Vậy khoản hai mươi triệu ấy có mất luôn không? Câu trả lời là chưa hẳn. Khi anh chị bán lại, tiệm mua vào một trăm hai mươi chín phẩy một triệu, vẫn cao hơn giá thế giới quy đổi khoảng mười sáu phẩy hai triệu. Cái mất ngay là khoảng chênh giữa mua và bán, đúng bốn triệu đồng mỗi lượng.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "VÀNG MIẾNG SJC (TRIỆU ĐỒNG/LƯỢNG)",
+     "nguon": "Góc nhìn pháp lý 2/1/2027",
+     "hang": [
+      [
+       "TIỆM MUA LẠI",
+       129.1
+      ],
+      [
+       "TIỆM BÁN RA",
+       133.1
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 160,
+     "min": 0,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "129,1 triệu",
+     "4 triệu"
+    ]
+   },
+   {
+    "chu_to": "NHƯNG KHOAN",
+    "loi": "Nhưng khoan, đây mới là điều thứ hai. Người giữ vàng trong nước chịu tới hai rủi ro, chứ đâu chỉ có một. Rủi ro đầu là giá thế giới đi xuống. Rủi ro còn lại là khoản chênh 20 triệu kia hẹp dần. Giả sử thế giới đứng yên mà khoản chênh hẹp đi 5 triệu, thì mỗi lượng trong tủ cũng hụt 5 triệu.",
+    "loi_doc": "Nhưng khoan, đây mới là điều thứ hai. Người giữ vàng trong nước chịu tới hai rủi ro, chứ đâu chỉ có một. Rủi ro đầu là giá thế giới đi xuống. Rủi ro còn lại là khoản chênh hai mươi triệu kia hẹp dần. Giả sử thế giới đứng yên mà khoản chênh hẹp đi năm triệu, thì mỗi lượng trong tủ cũng hụt năm triệu.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "GIỮ VÀNG TRONG NƯỚC",
+     "dong": [
+      [
+       "1. THẾ GIỚI GIẢM",
+       66,
+       "trang"
+      ],
+      [
+       "2. CHÊNH LỆCH HẸP",
+       66,
+       "do"
+      ],
+      [
+       "VÍ DỤ HẸP 5 TRIỆU: HỤT 5 TRIỆU",
+       42,
+       "vang"
+      ]
+     ],
+     "nguon": "Ví dụ tự tính"
+    },
+    "tu_khoa": [
+     "khoan",
+     "hai rủi ro",
+     "5 triệu"
+    ]
+   },
+   {
+    "chu_to": "MỘT TUẦN HỤT 6,4",
+    "loi": "Chuyện này nhìn qua một tuần là thấy. Ngày 26/12, vàng miếng SJC bán ra 135,5 triệu. Đến ngày 2/1, tiệm mua lại 129,1 triệu. Ai mua rồi bán trong đúng 7 ngày ấy thì hụt 6,4 triệu mỗi lượng. Trong đó 4 triệu là chênh mua bán, còn 2,4 triệu là do giá giảm.",
+    "loi_doc": "Chuyện này nhìn qua một tuần là thấy. Ngày hai mươi sáu tháng mười hai, vàng miếng SJC bán ra một trăm ba mươi lăm phẩy năm triệu. Đến ngày mùng hai tháng một, tiệm mua lại một trăm hai mươi chín phẩy một triệu. Ai mua rồi bán trong đúng bảy ngày ấy thì hụt sáu phẩy bốn triệu mỗi lượng. Trong đó bốn triệu là chênh mua bán, còn hai phẩy bốn triệu là do giá giảm.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "MUA 26/12, BÁN 2/1 (TRIỆU/LƯỢNG)",
+     "nguon": "Ngôi Sao 26/12/2026; Góc nhìn pháp lý 2/1/2027",
+     "hang": [
+      [
+       "MUA 26/12",
+       135.5
+      ],
+      [
+       "BÁN 2/1",
+       129.1
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 160,
+     "min": 0,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "6,4 triệu",
+     "2,4 triệu"
+    ]
+   },
+   {
+    "chu_to": "CÙNG VÀNG, KHÁC TIỆM",
+    "loi": "Còn một chỗ ít người để ý, đó là nơi bán lại. Cùng là vàng miếng SJC, bảng giá lúc 5 giờ sáng ngày 2/1 ghi tiệm Mi Hồng mua vào 131,6 triệu, trong khi SJC mua vào 129,1 triệu. Chênh nhau 2,5 triệu mỗi lượng, chỉ vì hỏi thêm tiệm khác.",
+    "loi_doc": "Còn một chỗ ít người để ý, đó là nơi bán lại. Cùng là vàng miếng SJC, bảng giá lúc năm giờ sáng ngày mùng hai tháng một ghi tiệm Mi Hồng mua vào một trăm ba mươi mốt phẩy sáu triệu, trong khi SJC mua vào một trăm hai mươi chín phẩy một triệu. Chênh nhau hai phẩy năm triệu mỗi lượng, chỉ vì hỏi thêm tiệm khác.",
+    "anh": [],
+    "the": {
+     "loai": "cot",
+     "tieu": "GIÁ MUA VÀO VÀNG MIẾNG (TRIỆU/LƯỢNG)",
+     "nguon": "Báo Nghệ An 2/1/2027, 5:00",
+     "hang": [
+      [
+       "SJC",
+       129.1
+      ],
+      [
+       "MI HỒNG",
+       131.6
+      ]
+     ],
+     "noi": [
+      1
+     ],
+     "dv": "",
+     "max": 160,
+     "min": 0,
+     "nd": 1
+    },
+    "tu_khoa": [
+     "131,6 triệu",
+     "2,5 triệu"
+    ]
+   },
+   {
+    "chu_to": "CẢ HAI MẶT",
+    "loi": "Công bằng mà nói, khoản chênh ấy cũng có lúc rộng thêm, và khi đó người đang giữ vàng lại được lợi. Vàng vẫn là của để dành quen thuộc của nhiều nhà. Chỉ là khi nghe tin vàng thế giới tăng, anh chị đừng vội nghĩ vàng nhà mình tăng y như vậy, vì còn khoản chênh nằm ở giữa.",
+    "loi_doc": "Công bằng mà nói, khoản chênh ấy cũng có lúc rộng thêm, và khi đó người đang giữ vàng lại được lợi. Vàng vẫn là của để dành quen thuộc của nhiều nhà. Chỉ là khi nghe tin vàng thế giới tăng, anh chị đừng vội nghĩ vàng nhà mình tăng y như vậy, vì còn khoản chênh nằm ở giữa.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "KHOẢN CHÊNH VỚI THẾ GIỚI",
+     "dong": [
+      [
+       "RỘNG RA: NGƯỜI GIỮ LỢI",
+       52,
+       "vang"
+      ],
+      [
+       "HẸP LẠI: NGƯỜI GIỮ THIỆT",
+       52,
+       "do"
+      ]
+     ]
+    },
+    "tu_khoa": [
+     "rộng thêm",
+     "khoản chênh"
+    ]
+   },
+   {
+    "chu_to": "NHÌN 3 CON SỐ",
+    "loi": "Vậy trước khi ra tiệm, anh chị ghi sẵn 3 con số. Số đầu là giá bán ra, số kế tiếp là giá mua vào, số cuối là giá thế giới đã đổi ra tiền Việt. Ba số ấy đặt cạnh nhau thì mình biết ngay đang trả cao hơn bao nhiêu, và bán lại liền thì hụt bao nhiêu.",
+    "loi_doc": "Vậy trước khi ra tiệm, anh chị ghi sẵn ba con số. Số đầu là giá bán ra, số kế tiếp là giá mua vào, số cuối là giá thế giới đã đổi ra tiền Việt. Ba số ấy đặt cạnh nhau thì mình biết ngay đang trả cao hơn bao nhiêu, và bán lại liền thì hụt bao nhiêu.",
+    "anh": [],
+    "the": {
+     "loai": "lon",
+     "tieu": "TRƯỚC KHI RA TIỆM, GHI 3 SỐ",
+     "dong": [
+      [
+       "1. GIÁ BÁN RA",
+       64,
+       "vang"
+      ],
+      [
+       "2. GIÁ MUA VÀO",
+       64,
+       "trang"
+      ],
+      [
+       "3. GIÁ THẾ GIỚI",
+       64,
+       "do"
+      ]
+     ]
+    },
+    "tu_khoa": [
+     "3 con số",
+     "hụt bao nhiêu"
+    ]
+   }
+  ]
+ }
+]
