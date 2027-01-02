@@ -1,5 +1,8 @@
 # Tin nóng 2027-01-02 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
+- **[7] Mỹ nhắm mục tiêu vào Lãnh tụ Tối cao Iran trong chiến dịch mới** – VnExpress Thế giới · Sat, 02 Jan 2027
+  Mỹ và Israel nối lại chiến dịch tấn công Iran, nhắm vào cơ sở hạt nhân và hàng loạt quan chức cấp cao nước này, khiến Tehran đáp trả bằng cách tập kích các mục tiêu ở Trung Đông.
+  https://vnexpress.net/my-israel-mo-chien-dich-tan-cong-lon-vao-iran-5162735.html
 - **[7] Mỹ 'chặn cửa' xe Trung Quốc: Ai mừng, ai lo?** – Tuổi Trẻ Thế giới · 1/1/2027 9:09:00
   Sắc lệnh cấm mới của Mỹ không chỉ tác động đến các hãng xe Trung Quốc, mà có thể còn làm thay đổi cục diện cạnh tranh của ngành ô tô toàn cầu.
   https://tuoitre.vn/my-chan-cua-xe-trung-quoc-ai-mung-ai-lo-100270101210025733.htm
@@ -9,6 +12,9 @@
 - **[6] Trung Quốc sẽ đáp trả luật cấm nhập khẩu ôtô của Mỹ** – VnExpress Kinh doanh · Fri, 01 Jan 2027
   Hôm 1/1, Trung Quốc cho biết sẽ có biện pháp đáp trả sau khi Tổng thống Trump ký luật cấm nhập ôtô Trung Quốc vào Mỹ ít nhất đến 2042.
   https://vnexpress.net/trung-quoc-se-dap-tra-luat-cam-nhap-khau-oto-cua-my-5162656.html
+- **[6] Mỹ tấn công Iran, Bộ trưởng Chiến tranh Mỹ lên tiếng: Iran lên kế hoạch ám sát, dùng vũ khí hóa học tại Mỹ** – Tuổi Trẻ Thế giới · 1/2/2027 5:53:00
+  Ngày 2-1, Mỹ và Israel đã nối lại các cuộc tấn công nhằm vào hàng loạt mục tiêu trên lãnh thổ Iran, sau nhiều tháng gây sức ép kinh tế và nỗ lực ngoại giao không thể chấm dứt xung đột.
+  https://tuoitre.vn/nong-nhieu-tieng-no-vang-len-o-thu-do-iran-nguy-co-xung-dot-tai-bung-phat-100261231134505402.htm
 - **[6] Trung Quốc tuyên bố 'đáp trả' vụ Mỹ cấm nhập khẩu xe** – Tuổi Trẻ Thế giới · 1/1/2027 2:16:00
   Bắc Kinh chỉ trích quyết định của ông Trump cấm xe Trung Quốc tại thị trường Mỹ là hành động bảo hộ thương mại.
   https://tuoitre.vn/trung-quoc-tuyen-bo-dap-tra-vu-my-cam-nhap-khau-xe-100270101140027836.htm
@@ -18,6 +24,9 @@
 - **[5] Từ ngày mai thuế VAT trở lại 10%: Lúa gạo, rau thịt có tăng giá?** – Tuổi Trẻ Kinh doanh · 12/31/2026 5:04:
   Trước thắc mắc giá cả hàng hóa sẽ tăng khi chính sách giảm thuế VAT trở lại 10% từ 1-1-2027, luật sư lý giải một số mặt hàng có thay đổi nhưng nhiều hàng hóa, dịch vụ vẫn giữ nguyên chính sách thuế ưu đãi.
   https://tuoitre.vn/tu-ngay-mai-thue-vat-tro-lai-10-lua-gao-rau-thit-co-tang-gia-100261231163313255.htm
+- **[5] Tin tức quốc tế ngày 2.1: Rộ tin Israel muốn hạ lãnh tụ tối cao Iran** – Thanh Niên Thế giới · Sat, 02 Jan 27 0
+  Mỹ và Israel nối lại các đợt tập kích lớn nhằm vào Iran, Anh trở thành quốc gia châu Âu đầu tiên triển khai cấm bán thuốc lá theo thế hệ là những tin tức quốc tế nổi bật trong sáng 2.1.
+  https://thanhnien.vn/tin-tuc-quoc-te-ngay-21-ro-tin-israel-muon-ha-lanh-tu-toi-cao-iran-185270102064200233.htm
 - **[5] Ông Trump cấm nhập khẩu xe hơi Trung Quốc đến năm 2042, Bắc Kinh phản ứng** – Thanh Niên Thế giới · Thu, 31 Dec 26 1
   Mỹ vừa thực hiện một trong những động thái quan trọng nhất trong lĩnh vực ô tô suốt nhiều thập niên qua, khi cấm ô tô Trung Quốc ít nhất đến năm 2042, khiến Bắc Kinh phản ứng gay gắt.
   https://thanhnien.vn/ong-trump-cam-nhap-khau-xe-hoi-trung-quoc-den-nam-2042-bac-kinh-phan-ung-185261231153309397.htm
@@ -45,6 +54,9 @@
 - **[4] Các thị trường tăng mua, xuất khẩu rau quả lần đầu vượt 10 tỷ USD** – VnExpress Kinh doanh · Wed, 30 Dec 2026
   Xuất khẩu rau quả Việt Nam lần đầu vượt 10 tỷ USD, cả 10 thị trường lớn nhất tăng mua mạnh, nổi bật Trung Quốc, Mỹ, Hà Lan, Đức.
   https://vnexpress.net/cac-thi-truong-tang-mua-xuat-khau-rau-qua-lan-dau-vuot-10-ty-usd-5161472.html
+- **[4] Tin tức thế giới 2-1: Lệnh ngừng bắn Nga - Ukraine kết thúc; Anh rút nhân viên ngoại giao khỏi Iran** – Tuổi Trẻ Thế giới · 1/2/2027 5:55:00
+  Lệnh ngừng bắn năm mới Nga - Ukraine kết thúc; Anh thông báo tạm rút nhân viên ngoại giao khỏi Iran do tình hình an ninh.
+  https://tuoitre.vn/tin-tuc-the-gioi-2-1-lenh-ngung-ban-nga-ukraine-ket-thuc-anh-rut-nhan-vien-ngoai-giao-khoi-iran-100270102054410153.htm
 - **[4] Trước khả năng Mỹ không kích trở lại, Iran tuyên bố cứng rắn 'sẵn sàng chiến đấu'** – Tuổi Trẻ Thế giới · 1/1/2027 9:03:00
   Iran tuyên bố sẵn sàng đối đầu nếu Mỹ tiếp tục tấn công, đồng thời thúc đẩy đối thoại với các nước khu vực.
   https://tuoitre.vn/truoc-kha-nang-my-khong-kich-tro-lai-iran-tuyen-bo-cung-ran-san-sang-chien-dau-100270101084252038.htm
@@ -54,9 +66,6 @@
 - **[4] Truyền thông Iran đăng video dọa ám sát Tổng thống Trump** – Tuổi Trẻ Thế giới · 12/31/2026 9:58:
   Truyền thông nhà nước Iran đã đăng tải đoạn video, được cho là tạo bằng AI, mô phỏng cảnh Tổng thống Mỹ Donald Trump bị ám sát.
   https://tuoitre.vn/truyen-thong-iran-dang-video-doa-am-sat-tong-thong-trump-100261231093747492.htm
-- **[4] Tin tức thế giới 31-12: Tổng thống Nga, Mỹ điện đàm về Ukraine, Cuba; Nga - Ukraine ngừng bắn dịp năm mới** – Tuổi Trẻ Thế giới · 12/31/2026 6:21:
-  Các chuyến bay chở hàng, charter trở lại Cuba sau cuộc tập kích của Mỹ; Vòng đàm phán tiếp về Ukraine diễn ra trong tháng 1-2027.
-  https://tuoitre.vn/tin-tuc-the-gioi-31-12-tong-thong-nga-my-dien-dam-ve-ukraine-cuba-nga-ukraine-ngung-ban-dip-nam-moi-100261231060133443.htm
 - **[4] Đầu năm mới, có ngân hàng chào lãi suất tiết kiệm tới 9,5%/năm** – Tuổi Trẻ Kinh doanh · 1/1/2027 11:01:0
   Lãi suất tiết kiệm trực tuyến bất ngờ vượt 9%/năm ngay ngày đầu năm 2027 tại một số ngân hàng nhờ các chương trình ưu đãi. Trong đó mức cao nhất lên tới 9,5%/năm đối với tiền gửi kỳ hạn 12-13 tháng.
   https://tuoitre.vn/dau-nam-moi-co-ngan-hang-chao-lai-suat-tiet-kiem-toi-95-nam-100270101224021905.htm
@@ -66,12 +75,3 @@
 - **[4] Thuế VAT trở lại 10%, người dùng tính toán lại túi tiền** – Tuổi Trẻ Kinh doanh · 12/31/2026 11:19
   Thuế giá trị gia tăng chính thức được điều chỉnh trở lại về mức 10% với nhiều hàng hóa, dịch vụ từ ngày 1-1-2027 thay mức 8%. Các nhà bán lẻ, đơn vị kinh doanh đẩy mạnh triển khai chương trình kích cầu tiêu dùng để giữ ổ
   https://tuoitre.vn/thue-vat-tro-lai-10-nguoi-dung-tinh-toan-lai-tui-tien-100261231175658713.htm
-- **[4] Mỹ tăng thuế đối với xe hơi Canada, Thủ tướng Carney phản ứng mạnh** – Thanh Niên Thế giới · Fri, 01 Jan 27 0
-  Tổng thống Mỹ Donald Trump nâng thuế đối với xe chở khách và phụ tùng ô tô cốt lõi của Canada lên 35%, khiến Canada tuyên bố thực hiện các biện pháp phù hợp để bảo vệ người lao động và doanh nghiệp của mình.
-  https://thanhnien.vn/my-tang-thue-doi-voi-xe-hoi-canada-thu-tuong-carney-phan-ung-manh-185270101072354193.htm
-- **[4] Iran thừa nhận khó bán dầu, cảnh báo đáp trả mạnh nếu Mỹ tấn công** – Thanh Niên Thế giới · Thu, 31 Dec 26 2
-  Ngoại trưởng Iran Abbas Araghchi ngày 31.12 tuyên bố Tehran đã sẵn sàng đối phó với một cuộc xung đột mới, giữa lúc truyền thông Mỹ đưa tin chính quyền Tổng thống Donald Trump đang cân nhắc các phương án quân sự đối với 
-  https://thanhnien.vn/iran-thua-nhan-kho-ban-dau-canh-bao-dap-tra-manh-neu-my-tan-cong-185261231204124472.htm
-- **[4] Mỹ siết an ninh đêm giao thừa ở Quảng trường Thời đại giữa xung đột với Iran** – Thanh Niên Thế giới · Thu, 31 Dec 26 0
-  Giới chức Mỹ tăng cường an ninh dịp đón năm mới tại Quảng trường Thời đại ở New York do Mỹ "phải hoạt động trong một môi trường có mức độ đe dọa cao trong phần lớn thời gian năm 2026".
-  https://thanhnien.vn/my-siet-an-ninh-dem-giao-thua-o-quang-truong-thoi-dai-giua-xung-dot-voi-iran-185261231082931725.htm
