@@ -1,8 +1,14 @@
 # Tin nóng 2027-01-02 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
-- **[7] Mỹ nhắm mục tiêu vào Lãnh tụ Tối cao Iran trong chiến dịch mới** – VnExpress Thế giới · Sat, 02 Jan 2027
+- **[7] Iran tuyên bố 'chiến tranh xuyên biên giới' với Mỹ - Israel** – VnExpress Thế giới · Sat, 02 Jan 2027
+  Giới chức Iran khẳng định không tìm kiếm chiến tranh, nhưng sẽ tiến hành cuộc chiến xuyên biên giới để trả đũa chiến dịch do Mỹ - Israel tiến hành.
+  https://vnexpress.net/my-israel-tan-cong-27-tinh-cua-iran-5162789.html
+- **[7] Mỹ - Israel nối lại chiến dịch không kích, Iran đáp trả** – VnExpress Thế giới · Sat, 02 Jan 2027
   Mỹ và Israel nối lại chiến dịch tấn công Iran, nhắm vào cơ sở hạt nhân và hàng loạt quan chức cấp cao nước này, khiến Tehran đáp trả bằng cách tập kích các mục tiêu ở Trung Đông.
-  https://vnexpress.net/my-israel-mo-chien-dich-tan-cong-lon-vao-iran-5162735.html
+  https://vnexpress.net/my-israel-mo-chien-dich-tan-cong-lon-vao-iran-5162735-tong-thuat.html
+- **[7] Iran: Mỹ, Israel tấn công 27/31 tỉnh thành và cơ sở hạt nhân Fordo** – Tuổi Trẻ Thế giới · 1/2/2027 9:14:00
+  Iran tuyên bố chiến dịch đáp trả Mỹ - Israel mang tên 'Chiến thắng hiển nhiên' sẽ tấn công lớn vào các mục tiêu Mỹ - Israel. Trong khi đó, một quan chức Mỹ cho biết nước này lần đầu dùng 'mẹ của các loại bom' trong cuộc 
+  https://tuoitre.vn/iran-tan-cong-dap-tra-my-israel-washington-dung-me-cua-cac-loai-bom-100270102090236827.htm
 - **[7] Mỹ 'chặn cửa' xe Trung Quốc: Ai mừng, ai lo?** – Tuổi Trẻ Thế giới · 1/1/2027 9:09:00
   Sắc lệnh cấm mới của Mỹ không chỉ tác động đến các hãng xe Trung Quốc, mà có thể còn làm thay đổi cục diện cạnh tranh của ngành ô tô toàn cầu.
   https://tuoitre.vn/my-chan-cua-xe-trung-quoc-ai-mung-ai-lo-100270101210025733.htm
@@ -18,18 +24,21 @@
 - **[6] Trung Quốc tuyên bố 'đáp trả' vụ Mỹ cấm nhập khẩu xe** – Tuổi Trẻ Thế giới · 1/1/2027 2:16:00
   Bắc Kinh chỉ trích quyết định của ông Trump cấm xe Trung Quốc tại thị trường Mỹ là hành động bảo hộ thương mại.
   https://tuoitre.vn/trung-quoc-tuyen-bo-dap-tra-vu-my-cam-nhap-khau-xe-100270101140027836.htm
+- **[5] Rộ tin hầm trú ẩn của Lãnh tụ tối cao Iran Mojtaba Khamenei bị Mỹ, Israel không kích** – Tuổi Trẻ Thế giới · 1/2/2027 12:35:0
+  Báo New York Times dẫn lời hai quan chức cấp cao Iran tiết lộ hầm trú ẩn của Lãnh tụ tối cao Iran Mojtaba Khamenei tại thành phố Mashhad, đông bắc Iran, đã bị tấn công.
+  https://tuoitre.vn/ro-tin-ham-tru-an-cua-lanh-tu-toi-cao-iran-mojtaba-khamenei-bi-my-israel-khong-kich-100270102100957557.htm
 - **[5] Trung Quốc cam kết tiếp tục hỗ trợ Cuba sau cuộc tấn công của Mỹ** – Tuổi Trẻ Thế giới · 1/1/2027 8:19:00
   Trung Quốc khẳng định sẽ tiếp tục hỗ trợ Cuba giải quyết tình trạng thiếu điện và cải thiện đời sống người dân.
   https://tuoitre.vn/trung-quoc-cam-ket-tiep-tuc-ho-tro-cuba-sau-cuoc-tan-cong-cua-my-100270101201150546.htm
-- **[5] Từ ngày mai thuế VAT trở lại 10%: Lúa gạo, rau thịt có tăng giá?** – Tuổi Trẻ Kinh doanh · 12/31/2026 5:04:
-  Trước thắc mắc giá cả hàng hóa sẽ tăng khi chính sách giảm thuế VAT trở lại 10% từ 1-1-2027, luật sư lý giải một số mặt hàng có thay đổi nhưng nhiều hàng hóa, dịch vụ vẫn giữ nguyên chính sách thuế ưu đãi.
-  https://tuoitre.vn/tu-ngay-mai-thue-vat-tro-lai-10-lua-gao-rau-thit-co-tang-gia-100261231163313255.htm
 - **[5] Tin tức quốc tế ngày 2.1: Rộ tin Israel muốn hạ lãnh tụ tối cao Iran** – Thanh Niên Thế giới · Sat, 02 Jan 27 0
   Mỹ và Israel nối lại các đợt tập kích lớn nhằm vào Iran, Anh trở thành quốc gia châu Âu đầu tiên triển khai cấm bán thuốc lá theo thế hệ là những tin tức quốc tế nổi bật trong sáng 2.1.
   https://thanhnien.vn/tin-tuc-quoc-te-ngay-21-ro-tin-israel-muon-ha-lanh-tu-toi-cao-iran-185270102064200233.htm
 - **[5] Ông Trump cấm nhập khẩu xe hơi Trung Quốc đến năm 2042, Bắc Kinh phản ứng** – Thanh Niên Thế giới · Thu, 31 Dec 26 1
   Mỹ vừa thực hiện một trong những động thái quan trọng nhất trong lĩnh vực ô tô suốt nhiều thập niên qua, khi cấm ô tô Trung Quốc ít nhất đến năm 2042, khiến Bắc Kinh phản ứng gay gắt.
   https://thanhnien.vn/ong-trump-cam-nhap-khau-xe-hoi-trung-quoc-den-nam-2042-bac-kinh-phan-ung-185261231153309397.htm
+- **[4] Ông Trump: Mỹ nhắm vào nơi họp của Lãnh tụ Tối cao Iran** – VnExpress Thế giới · Sat, 02 Jan 2027
+  Tổng thống Trump cho biết Mỹ không kích nhắm vào nơi Lãnh tụ Tối cao Iran đang họp và có 50-70% khả năng ông Mojtaba Khamenei đã thiệt mạng.
+  https://vnexpress.net/ong-trump-my-nham-vao-noi-hop-cua-lanh-tu-toi-cao-iran-5162774.html
 - **[4] Iran cảnh báo 'đạn đã lên nòng', sẵn sàng đáp trả Mỹ** – VnExpress Thế giới · Thu, 31 Dec 2026
   Tehran tuyên bố sẵn sàng đối phó mọi hành động quân sự của Washington, sau thông tin ông Trump đang xem xét nối lại tấn công quy mô lớn.
   https://vnexpress.net/iran-canh-bao-dan-da-len-nong-san-sang-dap-tra-my-5162487.html
@@ -39,9 +48,6 @@
 - **[4] Ông Kim tuyên bố củng cố năng lực hạt nhân sau khi Mỹ tập kích Cuba** – VnExpress Thế giới · Wed, 30 Dec 2026
   Lãnh đạo Triều Tiên Kim Jong-un lên án việc Mỹ tấn công Cuba, đồng thời tuyên bố sẽ củng cố vị thế cường quốc hạt nhân của nước này.
   https://vnexpress.net/ong-kim-tuyen-bo-cung-co-nang-luc-hat-nhan-sau-khi-my-tap-kich-cuba-5161993.html
-- **[4] Washington nới lệnh cấm máy bay thương mại Mỹ di chuyển qua Cuba** – VnExpress Thế giới · Wed, 30 Dec 2026
-  FAA nới một phần lệnh cấm máy bay thương mại Mỹ bay qua không phận Cuba, nhưng nhiều hãng vẫn hủy chuyến vì lo ngại căng thẳng.
-  https://vnexpress.net/washington-noi-lenh-cam-may-bay-thuong-mai-my-di-chuyen-qua-cuba-5161639.html
 - **[4] Mỹ tăng thuế nhập khẩu ôtô từ Canada lên 35%** – VnExpress Kinh doanh · Fri, 01 Jan 2027
   Tổng thống Mỹ Donald Trump vừa nâng thuế nhập khẩu ôtô và linh kiện từ Canada lên 35%, cao hơn 10% so với trước đây.
   https://vnexpress.net/my-tang-thue-nhap-khau-oto-tu-canada-len-35-5162519.html
@@ -63,15 +69,9 @@
 - **[4] Tin tức thế giới 1-1-2027: Chủ tịch Cuba nói về đối thoại với Mỹ; Tổng thống Ukraine kêu gọi người dân tiếp tục chiến đấu** – Tuổi Trẻ Thế giới · 1/1/2027 6:36:00
   Ông Zelensky gọi Ukraine là 'con sư tử bị thương'; Bé gái 9 tuổi bị sát hại ở Hungary, gây chấn động cả nước.
   https://tuoitre.vn/tin-tuc-the-gioi-1-1-2027-chu-tich-cuba-noi-ve-doi-thoai-voi-my-tong-thong-ukraine-keu-goi-nguoi-dan-tiep-tuc-chien-dau-100270101051902049.htm
-- **[4] Truyền thông Iran đăng video dọa ám sát Tổng thống Trump** – Tuổi Trẻ Thế giới · 12/31/2026 9:58:
-  Truyền thông nhà nước Iran đã đăng tải đoạn video, được cho là tạo bằng AI, mô phỏng cảnh Tổng thống Mỹ Donald Trump bị ám sát.
-  https://tuoitre.vn/truyen-thong-iran-dang-video-doa-am-sat-tong-thong-trump-100261231093747492.htm
 - **[4] Đầu năm mới, có ngân hàng chào lãi suất tiết kiệm tới 9,5%/năm** – Tuổi Trẻ Kinh doanh · 1/1/2027 11:01:0
   Lãi suất tiết kiệm trực tuyến bất ngờ vượt 9%/năm ngay ngày đầu năm 2027 tại một số ngân hàng nhờ các chương trình ưu đãi. Trong đó mức cao nhất lên tới 9,5%/năm đối với tiền gửi kỳ hạn 12-13 tháng.
   https://tuoitre.vn/dau-nam-moi-co-ngan-hang-chao-lai-suat-tiet-kiem-toi-95-nam-100270101224021905.htm
 - **[4] Ngân hàng phải đáp ứng nhu cầu thanh toán dịp Tết, ngăn chặn giao dịch lừa đảo** – Tuổi Trẻ Kinh doanh · 1/1/2027 6:47:00
   Các ngân hàng phải bảo đảm ATM đủ tiền, chủ động đáp ứng nhu cầu giao dịch tăng cao dịp Tết Nguyên đán 2027, đồng thời ngừng cung cấp dịch vụ trực tuyến với khách hàng thuộc danh sách nghi vấn gian lận, lừa đảo.
   https://tuoitre.vn/ngan-hang-phai-dap-ung-nhu-cau-thanh-toan-dip-tet-ngan-chan-giao-dich-lua-dao-100270101181403869.htm
-- **[4] Thuế VAT trở lại 10%, người dùng tính toán lại túi tiền** – Tuổi Trẻ Kinh doanh · 12/31/2026 11:19
-  Thuế giá trị gia tăng chính thức được điều chỉnh trở lại về mức 10% với nhiều hàng hóa, dịch vụ từ ngày 1-1-2027 thay mức 8%. Các nhà bán lẻ, đơn vị kinh doanh đẩy mạnh triển khai chương trình kích cầu tiêu dùng để giữ ổ
-  https://tuoitre.vn/thue-vat-tro-lai-10-nguoi-dung-tinh-toan-lai-tui-tien-100261231175658713.htm
