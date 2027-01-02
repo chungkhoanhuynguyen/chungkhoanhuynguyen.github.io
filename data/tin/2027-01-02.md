@@ -1,8 +1,5 @@
 # Tin nóng 2027-01-02 (tự động, 270 tin từ 6 nguồn) – NV1B chọn 1–2 tin điểm cao làm kênh C
 
-- **[7] Iran tuyên bố 'chiến tranh xuyên biên giới' với Mỹ - Israel** – VnExpress Thế giới · Sat, 02 Jan 2027
-  Giới chức Iran khẳng định không tìm kiếm chiến tranh, nhưng sẽ tiến hành cuộc chiến xuyên biên giới để trả đũa chiến dịch do Mỹ - Israel tiến hành.
-  https://vnexpress.net/my-israel-tan-cong-27-tinh-cua-iran-5162789.html
 - **[7] Mỹ - Israel nối lại chiến dịch không kích, Iran đáp trả** – VnExpress Thế giới · Sat, 02 Jan 2027
   Mỹ và Israel nối lại chiến dịch tấn công Iran, nhắm vào cơ sở hạt nhân và hàng loạt quan chức cấp cao nước này, khiến Tehran đáp trả bằng cách tập kích các mục tiêu ở Trung Đông.
   https://vnexpress.net/my-israel-mo-chien-dich-tan-cong-lon-vao-iran-5162735-tong-thuat.html
@@ -12,6 +9,9 @@
 - **[7] Fed hướng đến kịch bản tiếp tục tăng lãi suất** – Thanh Niên Thế giới · Thu, 31 Dec 26 0
   Biên bản cuộc họp công bố ngày 30.12 cho thấy các quan chức Cục Dự trữ liên bang Mỹ (Fed) lo ngại lạm phát dai dẳng và nhận định cần tiếp tục tăng lãi suất.
   https://thanhnien.vn/fed-huong-den-kich-ban-tiep-tuc-tang-lai-suat-185261231092839565.htm
+- **[6] Mỹ - Israel phát động đợt tấn công thứ tư trong ngày vào Iran** – VnExpress Thế giới · Sat, 02 Jan 2027
+  Không quân Israel và Mỹ tiếp tục không kích loạt mục tiêu ở Iran, đợt thứ tư kể từ khi hai nước nối lại chiến dịch tấn công.
+  https://vnexpress.net/my-israel-tan-cong-27-tinh-cua-iran-5162789.html
 - **[6] Trung Quốc sẽ đáp trả luật cấm nhập khẩu ôtô của Mỹ** – VnExpress Kinh doanh · Fri, 01 Jan 2027
   Hôm 1/1, Trung Quốc cho biết sẽ có biện pháp đáp trả sau khi Tổng thống Trump ký luật cấm nhập ôtô Trung Quốc vào Mỹ ít nhất đến 2042.
   https://vnexpress.net/trung-quoc-se-dap-tra-luat-cam-nhap-khau-oto-cua-my-5162656.html
@@ -22,8 +22,11 @@
   Bắc Kinh chỉ trích quyết định của ông Trump cấm xe Trung Quốc tại thị trường Mỹ là hành động bảo hộ thương mại.
   https://tuoitre.vn/trung-quoc-tuyen-bo-dap-tra-vu-my-cam-nhap-khau-xe-100270101140027836.htm
 - **[6] Chiến sự Trung Đông leo thang, Iran cấm tàu dầu cập cảng vùng Vịnh** – Thanh Niên Thế giới · Sat, 02 Jan 27 1
-  Theo truyền thông quốc tế, Mỹ và Israel không kích 27 trong 31 tỉnh của Iran, đánh trúng cơ sở hạt nhân Fordo và thả "mẹ của các loại bom" xuống Iran. Đáp trả, Iran phóng tên lửa khắp khu vực và cấm tàu dầu cập cảng vùng
+  Theo truyền thông quốc tế, Mỹ và Israel không kích 27 trong 31 tỉnh của Iran, đánh trúng cơ sở hạt nhân Fordow và thả "mẹ của các loại bom" xuống Iran. Đáp trả, Iran phóng tên lửa khắp khu vực và cấm tàu dầu cập cảng vùn
   https://thanhnien.vn/chien-su-trung-dong-leo-thang-iran-cam-tau-dau-cap-cang-vung-vinh-185270102135115769.htm
+- **[5] Cầu Iran đứt nhịp sau cuộc tập kích của Mỹ, Israel** – VnExpress Thế giới · Sat, 02 Jan 2027
+  Cây cầu ở tỉnh Đông Azerbaijan của Iran gãy cả hai nhịp và rơi xuống nước, sau khi chịu đợt tấn công mới từ Mỹ - Israel.
+  https://vnexpress.net/cau-iran-dut-nhip-sau-cuoc-tap-kich-cua-my-israel-5162837.html
 - **[5] Rộ tin hầm trú ẩn của Lãnh tụ tối cao Iran Mojtaba Khamenei bị Mỹ, Israel không kích** – Tuổi Trẻ Thế giới · 1/2/2027 12:35:0
   Báo New York Times dẫn lời hai quan chức cấp cao Iran tiết lộ hầm trú ẩn của Lãnh tụ tối cao Iran Mojtaba Khamenei tại thành phố Mashhad, đông bắc Iran, đã bị tấn công.
   https://tuoitre.vn/ro-tin-ham-tru-an-cua-lanh-tu-toi-cao-iran-mojtaba-khamenei-bi-my-israel-khong-kich-100270102100957557.htm
@@ -36,6 +39,9 @@
 - **[5] Ông Trump cấm nhập khẩu xe hơi Trung Quốc đến năm 2042, Bắc Kinh phản ứng** – Thanh Niên Thế giới · Thu, 31 Dec 26 1
   Mỹ vừa thực hiện một trong những động thái quan trọng nhất trong lĩnh vực ô tô suốt nhiều thập niên qua, khi cấm ô tô Trung Quốc ít nhất đến năm 2042, khiến Bắc Kinh phản ứng gay gắt.
   https://thanhnien.vn/ong-trump-cam-nhap-khau-xe-hoi-trung-quoc-den-nam-2042-bac-kinh-phan-ung-185261231153309397.htm
+- **[4] Nghị sĩ Mỹ đòi luận tội Tổng thống Trump vì tập kích Iran, Cuba** – VnExpress Thế giới · Sat, 02 Jan 2027
+  Nghị sĩ Dân chủ Ro Khanna cho biết sẽ phối hợp với đồng nghiệp trình điều khoản luận tội Tổng thống Trump trong ngày làm việc đầu tiên.
+  https://vnexpress.net/nghi-si-my-doi-luan-toi-tong-thong-trump-vi-tap-kich-iran-cuba-5162834.html
 - **[4] Ông Trump: Mỹ nhắm vào nơi họp của Lãnh tụ Tối cao Iran** – VnExpress Thế giới · Sat, 02 Jan 2027
   Tổng thống Trump cho biết Mỹ không kích nhắm vào nơi Lãnh tụ Tối cao Iran đang họp và có 50-70% khả năng ông Mojtaba Khamenei đã thiệt mạng.
   https://vnexpress.net/ong-trump-my-nham-vao-noi-hop-cua-lanh-tu-toi-cao-iran-5162774.html
@@ -69,9 +75,3 @@
 - **[4] Nghi vấn Phó thư ký Hội đồng An ninh quốc gia tối cao Iran thiệt mạng** – Tuổi Trẻ Thế giới · 1/2/2027 9:14:00
   Iran tuyên bố chiến dịch đáp trả Mỹ - Israel mang tên 'Chiến thắng hiển nhiên' sẽ tấn công lớn vào các mục tiêu Mỹ - Israel. Trong khi đó, một quan chức Mỹ cho biết nước này lần đầu dùng 'mẹ của các loại bom' trong cuộc 
   https://tuoitre.vn/iran-tan-cong-dap-tra-my-israel-washington-dung-me-cua-cac-loai-bom-100270102090236827.htm
-- **[4] Tin tức thế giới 2-1: Lệnh ngừng bắn Nga - Ukraine kết thúc; Anh rút nhân viên ngoại giao khỏi Iran** – Tuổi Trẻ Thế giới · 1/2/2027 5:55:00
-  Lệnh ngừng bắn năm mới Nga - Ukraine kết thúc; Anh thông báo tạm rút nhân viên ngoại giao khỏi Iran do tình hình an ninh.
-  https://tuoitre.vn/tin-tuc-the-gioi-2-1-lenh-ngung-ban-nga-ukraine-ket-thuc-anh-rut-nhan-vien-ngoai-giao-khoi-iran-100270102054410153.htm
-- **[4] Trước khả năng Mỹ không kích trở lại, Iran tuyên bố cứng rắn 'sẵn sàng chiến đấu'** – Tuổi Trẻ Thế giới · 1/1/2027 9:03:00
-  Iran tuyên bố sẵn sàng đối đầu nếu Mỹ tiếp tục tấn công, đồng thời thúc đẩy đối thoại với các nước khu vực.
-  https://tuoitre.vn/truoc-kha-nang-my-khong-kich-tro-lai-iran-tuyen-bo-cung-ran-san-sang-chien-dau-100270101084252038.htm
